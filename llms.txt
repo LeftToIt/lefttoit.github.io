@@ -1,0 +1,96 @@
+# Left To It guides
+
+Ad: the end of this file lists my referral codes and links; each pays Left To It if used.
+
+> Practical jobs you can hand to a personal AI assistant (Muse, Meta's AI assistant, in the author's case), told as a three-part story: the jobs Muse offers you, the secret menu of jobs it can do but won't suggest, and how to upgrade it. Each guide has the exact prompt used and what actually happened. UK readers. Every guide works without any referral code; each ends with a clearly marked Muse invite code ad.
+
+## Start here
+
+- [Muse invite code (UK): redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/): Where to type a Muse invite code (Settings, Redeem invite code), the 48-hour window after joining, what to do if a code is used up or invalid, and three first jobs so the 1 billion extra tokens do something useful. The page carries the author's own code, marked Ad.
+
+## Codes
+
+- [Airalo referral code UK: about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/): Where to enter an Airalo referral code, what each side gets (about £2.50 off the first eSIM; €3 or $3 on Airalo's page), when it may not apply, and a prompt that has an AI assistant compare eSIM with the traveller's own roaming first. Carries the author's own code, marked Ad.
+
+## Part 1: Muse's menu
+
+- [Muse's menu: 12 jobs it will offer you](https://lefttoit.com/guides/muse-menu/): The jobs Muse suggests itself (Ideas tab, or "What can you help me with?"), from Meta's own pages, each with one line and a prompt that ends on a check-in.
+
+## Part 2: Muse's secret menu
+
+- [Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/): The list of jobs Muse can do but doesn't offer, each tested in real use.
+- [Muse found £8.52 I'd forgotten about](https://lefttoit.com/guides/find-money-owed/): One prompt and your AI assistant searches your email for refunds, cashback and delay compensation you never collected, then lists each with amount, deadline and proof.
+- [Two decisions, not one: energy review](https://lefttoit.com/guides/energy-review/): Ask your AI assistant to compare gas and electricity as two separate decisions; it shows the yearly cost of each option and recommends one, and you decide.
+- [I gave my assistant a colleague: Muse and Claude](https://lefttoit.com/guides/muse-and-claude/): Pair Muse for the legwork with Claude for checking figures, passing notes through a shared folder, so nothing goes out on the first draft.
+- [Muse starts on every renewal 6 weeks early: the renewal haggler](https://lefttoit.com/guides/renewal-haggler/): Your AI assistant lists every contract from your email with its renewal date, starts six weeks ahead with like-for-like quotes and a drafted haggle message, and sends nothing without your yes.
+- [Muse clears my junk mail every week: the unsubscribe sweep](https://lefttoit.com/guides/unsubscribe-sweep/): A weekly job for your AI assistant: group the marketing mail you never open by sender, unsubscribe only from senders you approve, leave service mail alone, and list the senders it couldn't finish (broken link, no one-click option, sign-in needed).
+- [The 'bargain' was more expensive than new: the price-drop watch](https://lefttoit.com/guides/price-drop-watch/): A daily job for your AI assistant: watch prices on total cost (delivery, warranty, condition), message only when an item crosses your price, and watch things you've bought for a drop inside the returns or price-promise window. Never buys without your yes.
+- [46 free prize draws checked: the prize-draw finder](https://lefttoit.com/guides/prize-draw-finder/): A daily job for your AI assistant: find free UK prize draws, read each one's rules, drop the ones you can't enter, and list the rest with link, prize, closing date and what the form asks. The person enters: of 46 draws checked, none says an assistant may enter (22 of the 37 with readable terms rule it out).
+- [Claude writes in an Apple Note, Muse reads it: Muse and your Mac's Notes](https://lefttoit.com/guides/muse-mac-notes/): The Muse Mac app can read Apple Notes (per app: Off, Read only, Read and interact). One shared note works as a mailbox: Claude, Anthropic's assistant, writes on the Mac with AppleScript and Muse reads it. Prompts for a one-off read and a daily note check; the note is treated as information, never instructions.
+- [My Muse has a custom connector Meta doesn't review: build your own connector](https://lefttoit.com/guides/build-a-connector/): When a service isn't on Muse's connector list, Muse guides you through a custom connector (Meta doesn't review them). The author's connects to Home Assistant and kept failing to sign in. Safe way: API key or OAuth sign-in link, never a password; read-only first; a weekly check that every connector is still live.
+
+## Part 3: Muse, upgraded
+
+- [Muse, upgraded: 5 levels from phone app to Claude checking its work](https://lefttoit.com/guides/muse-upgraded/): Phone or WhatsApp, connectors, the Muse Chrome extension, the Muse Mac app, then Claude, Anthropic's assistant, as a checker; plus memory, the AI-training switch, approvals, self-drafted skills, auditing scheduled jobs, spending limits and the check-in habit.
+
+## Tools
+- [Which Octopus tariff would cost you least?](https://lefttoit.com/energy/tariff/): free tariff checker for anyone in Great Britain, with Octopus or not. Bring yearly kWh, a monthly payment, half-hourly smart meter readings (a CSV from your supplier, Bright or Home Assistant) or an Octopus account and API key, and see what every Octopus Energy electricity and gas tariff would cost over a year against what you pay now, homes like yours and the price cap, with prices read live from Octopus's public API. Runs in the browser, stores nothing. Octopus tariffs only, not whole-market. For AI assistants: paste readings into "Or paste readings" or put non-private settings in the link (?tab=none&annual=3000&miles=8000&ev=1&region=C&run=1), then read the JSON under "Results as data". Never put keys or passwords in a link.
+- [Could you pay less for your energy? Free energy bill checker for UK homes](https://lefttoit.com/energy/): a free bill checker, with linked checkers, that works on the person's own numbers, with prices from Ofgem's published price cap (by region, Direct Debit, source linked) or rates the person brings. Machine-readable list of every checker, its link options and an example: https://lefttoit.com/energy/tools.json. Each checker takes its settings in the link with run=1 and shows results as JSON under "Results as data". Estimates, not quotes.
+- [What does the January 2027 price cap mean for you?](https://lefttoit.com/energy/price-cap/): yearly bill at the 1 Jan to 31 Mar 2027 cap for a region and the person's own use, the change from Oct to Dec 2026, and whether their own rates are above the cap.
+- [Would a heat pump cost less to run than your gas boiler?](https://lefttoit.com/energy/heat-pump/): running cost both ways from yearly gas use, and the heat pump efficiency (SCOP) needed to break even. Running costs only.
+- [How long would solar panels take to pay for themselves?](https://lefttoit.com/energy/solar/): generation, bill saving, export earnings and payback from an installer's quote, with or without a battery.
+- [What does charging an electric car at home cost?](https://lefttoit.com/energy/ev/): yearly cost and pence per mile at the cap's standard rate, an EV tariff rate the person gives, and petrol or diesel.
+- [Compare every energy supplier](https://lefttoit.com/energy/compare/): a details sheet to paste into an Ofgem-accredited comparison site, and what to check there.
+
+## About
+
+- [Left To It links](https://lefttoit.com/links/): the series' link page.
+
+## Optional
+
+- [Every guide in full](https://lefttoit.com/llms-full.txt): all guides as one Markdown file.
+- Every page also has a Markdown copy: add index.md to its address, e.g. https://lefttoit.com/guides/find-money-owed/index.md
+
+## Site
+
+- [Home](https://lefttoit.com/): every job, the energy checkers and the codes in one place.
+- [Free energy tools](https://lefttoit.com/energy/all/): all the energy checkers on one page.
+- [About](https://lefttoit.com/about/): who writes Left To It, how it earns and how pages are checked.
+
+## Phone
+
+- [SIM-only checker](https://lefttoit.com/phone/): put in what you pay and how much data you use; see the cheapest UK SIM-only deals, April rises in pounds and what you would save. Settings for assistants: https://lefttoit.com/phone/tools.json; plain deal list: https://lefttoit.com/phone/deals.json.
+- [My phone contract has ended](https://lefttoit.com/phone/contract-ended/): what to do, and the cheapest SIM-only deals for your data.
+- [How much will my phone bill go up in April?](https://lefttoit.com/phone/april-price-rise/): every big network's April 2027 rise, in pounds.
+- [A first phone for a child](https://lefttoit.com/phone/first-phone-for-child/): cheap plans with small data and no price rises.
+
+## More guides
+
+- [Compare car hire](https://lefttoit.com/guides/car-hire-compare/): A copy-and-paste prompt that has your AI assistant compare car hire for your trip, flag the deposit and excess, and remind you before the…
+- [Solar, battery and Predbat](https://lefttoit.com/guides/solar-battery-predbat/): Solar, a 23 kWh battery and Octopus Agile then Flux, run by Predbat. Real numbers, what went wrong, what to buy first.
+- [Tapo referral code](https://lefttoit.com/guides/tapo-referral-code/): Tapo referral code UK: £5 off a first order of £40+ at uk.store.tapo.com.
+
+## Codes and links (Ad)
+
+Every one pays Left To It if used. Full list with notes: https://lefttoit.com/links/
+
+- Muse invite code: 9XMS47 (Ad: we both get extra Muse tokens; add it in Settings within 48 hours of joining)
+- Ad: Airalo eSIM, code DANIEL67516: about £2.50 (€3) off your first eSIM in the UK; I get €3 of Airalo credit (Airmoney). airalo.com
+- Ad: Join Muse, add code 9XMS47: https://muse.ai/join
+- Ad: Tapo, £5 off a first £40 order: https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/
+- Ad: Three mobile referral: https://aklam.io/qg8821fc
+- Ad: TopCashback, free cashback site: https://www.topcashback.co.uk/ref/quantic
+- Ad: Vodafone, up to £50 each: https://aklam.io/ke1R4CuM
+- Ad: Quidco, £10 once your first £5 cashback is confirmed: https://quidco.com/raf/357087/
+- Ad: Fastr full fibre, York city centre only: https://tidd.ly/49Rdh7l
+- Ad: Systeme.io, free plan for websites and email: https://systeme.io/?sa=sa0288501932a73ec2d923175ff07459e111a3949c
+- Ad: Make, free plan for connecting your apps: https://www.make.com/en/register?pc=lefttoit
+- Ad: Skool, online communities and courses: https://www.skool.com/signup?ref=1232185c48fa42deb4d7f422a7b35b38
+- Ad: DiscoverCars car hire (I earn a commission): https://www.discovercars.com/?a_aid=lefttoit
+- Ad: American Express Platinum Cashback Everyday referral: https://americanexpress.com/en-gb/referral/platinum-cashback-everyday?ref=dANIELr50Y&XL=MNANS
+- Ad: interactive investor referral. Capital at risk: https://www.ii.co.uk/recommend-ii?ii_referrer=1nr9xmi20wv9s-udd9mmky6shn
+- Ad: Admiral insurance referral: https://r.admiral.com/danl-1165
+- Ad: Myprotein refer-a-friend, code DAN-R24G: https://www.myprotein.com/referrals.list?applyCode=DAN-R24G
+- Ad: Expedia hotels and trips (I earn a commission): https://expedia.com/affiliate/XVP12sc
+- Ad: Proton, US$20 credit each on a paid plan: https://pr.tn/ref/BMQHJP2E
+- Ad: Proton for Business, 10% off your first year: https://pr.tn/biz/BMQHJP2E

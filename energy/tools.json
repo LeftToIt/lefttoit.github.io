@@ -1,0 +1,151 @@
+{
+ "name": "Left To It energy checkers",
+ "about": "Free UK home energy checkers. They run in the browser; nothing is sent to Left To It or stored. Estimates, not quotes. Show the person the results and let them decide.",
+ "howToRun": "Open the page with its options in the link and run=1, then read the JSON in the element with id results-json (under 'Results as data'). Region: a letter A-P (A Eastern, B East Midlands, C London, D Merseyside and North Wales, E West Midlands, F North East, G North West, H Southern, J South East, K South Wales, L South West, M Yorkshire, N South Scotland, P North Scotland). Prefer postcode: the page works out the region, so do not guess a letter (SW16 3AH is J South East, not C London). Region C is London only for London postcodes. Every result lists the figures it assumed under basedOn; say which were typical and which were the person's own. Never put an API key or password in a link or in chat. Never ask for a password.",
+ "prices": "Ofgem price cap 1 Jan to 31 Mar 2027 (Direct Debit, by region), Octopus's live public price feed (tariff checker), or rates the person gives.",
+ "tools": [
+  {
+   "id": "price-cap",
+   "url": "https://lefttoit.com/energy/price-cap/",
+   "question": "What will I pay at the January 2027 price cap, and are my rates above it?",
+   "options": {
+    "region": "A-P",
+    "postcode": "text",
+    "elec": "kWh a year (default 2500)",
+    "gas": "kWh a year (default 9500, 0 for none)",
+    "mineEu": "own electricity p/kWh",
+    "mineEd": "own electricity p/day",
+    "mineGu": "own gas p/kWh",
+    "mineGd": "own gas p/day",
+    "run": "1"
+   },
+   "example": "https://lefttoit.com/energy/price-cap/?region=C&elec=3100&gas=8000&run=1"
+  },
+  {
+   "id": "tariff-checker",
+   "url": "https://lefttoit.com/energy/tariff/",
+   "question": "Which Octopus tariff would cost you least? (electricity and gas; Octopus tariffs only)",
+   "options": {
+    "tab": "none for yearly kWh, file or octopus; bright opens the file tab (a CSV the person downloads from Bright, never a sign-in)",
+    "region": "A-P",
+    "postcode": "text (preferred over the region letter)",
+    "annual": "kWh a year",
+    "miles": "EV miles a year",
+    "ev,solar,battery,heatpump,electricheat": "1 to tick",
+    "cur": "current p/kWh",
+    "curs": "current p/day",
+    "run": "1",
+    "expkwh": "export kWh a year (if they have solar)",
+    "expnow": "export p/kWh paid now",
+    "intel": "yes or no: car or charger on Octopus Intelligent list"
+   },
+   "note": "Readings can be pasted into the page, uploaded as CSV, or fetched with the person's own Octopus API key (read-only, revocable). Bright users download a CSV from glowmarkt.com themselves and use the file route; the page never asks for a Bright or any other company's password. The yearly kWh route is a rough estimate. Yearly kWh and EV miles are separate: tick EV only if the car is charged at home. The results JSON lists basedOn, every figure used and whether it was typical.",
+   "example": "https://lefttoit.com/energy/tariff/?tab=none&annual=3000&miles=8000&ev=1&region=C&run=1"
+  },
+  {
+   "id": "heat-pump",
+   "url": "https://lefttoit.com/energy/heat-pump/",
+   "question": "Would a heat pump cost less to run than my gas boiler?",
+   "options": {
+    "region": "A-P",
+    "postcode": "text",
+    "gas": "kWh a year",
+    "scop": "heat pump seasonal efficiency (default 3)",
+    "boilerEff": "0.5-1 (default 0.85)",
+    "hpUnit": "heat pump tariff p/kWh",
+    "run": "1",
+    "cook": "move (default: gas hob to electric, gas meter removed), keep (keep gas for cooking) or electric (already cook on electric)"
+   },
+   "example": "https://lefttoit.com/energy/heat-pump/?region=M&gas=12000&scop=3.2&run=1"
+  },
+  {
+   "id": "solar",
+   "url": "https://lefttoit.com/energy/solar/",
+   "question": "How long would solar panels (and a battery) take to pay for themselves?",
+   "options": {
+    "region": "A-P",
+    "postcode": "text",
+    "kwp": "system size",
+    "cost": "quote in pounds",
+    "exportUnit": "export p/kWh",
+    "importUnit": "import p/kWh",
+    "elec": "kWh used a year",
+    "battery": "1 for a battery",
+    "yield": "kWh per kWp a year",
+    "selfUse": "0-1",
+    "run": "1"
+   },
+   "example": "https://lefttoit.com/energy/solar/?region=H&kwp=4.2&cost=6500&exportUnit=15&run=1"
+  },
+  {
+   "id": "ev",
+   "url": "https://lefttoit.com/energy/ev/",
+   "question": "What does charging my electric car at home cost, per year and per mile?",
+   "options": {
+    "region": "A-P",
+    "postcode": "text",
+    "miles": "a year",
+    "milesPerKwh": "car efficiency (default 3.5)",
+    "offPeak": "EV tariff p/kWh",
+    "mpg": "petrol/diesel mpg",
+    "fuelPence": "p per litre",
+    "run": "1"
+   },
+   "example": "https://lefttoit.com/energy/ev/?region=E&miles=9000&milesPerKwh=3.4&offPeak=7.5&run=1"
+  },
+  {
+   "id": "compare",
+   "url": "https://lefttoit.com/energy/compare/",
+   "question": "How do I compare every supplier?",
+   "options": {
+    "postcode": "text",
+    "supplier": "text",
+    "tariff": "text",
+    "ends": "text",
+    "exitFee": "pounds",
+    "elec": "kWh",
+    "gas": "kWh",
+    "smart,ev,solar,heatpump": "1 to tick"
+   },
+   "note": "Builds a details sheet to paste into an Ofgem-accredited comparison site."
+  }
+ ],
+ "updated": "2026-12-12",
+ "askOrder": [
+  "1. Pull what you can from the person's own sources first, least sensitive first: energy app or supplier bill, Octopus account download (file, not key), smart-meter data already on screen.",
+  "2. Ask only for what is missing: postcode; electricity and gas kWh a year (or the bill); current import and export tariffs (p/kWh and p/day); export kWh a year if they have solar; EV yes/no and miles a year; heat pump, electric heating, solar, battery yes/no and battery size.",
+  "3. Compatibility: say whether the house can take each option before ticking it. Tick only what they actually have.",
+  "4. Half-hourly readings give an exact replay of the person's own pattern (best for time-of-use and smart tariffs such as Agile and Flux). A yearly kWh figure gives a rough typical-pattern estimate only.",
+  "5. Ask the person to choose the route. Prefer a downloaded file over sharing an API key. If a key is used, tell them it is needed for half-hourly data and only the Octopus page can make one."
+ ],
+ "routes": [
+  {
+   "route": "API key (Octopus account)",
+   "best_for": "Exact replay of half-hourly history: smart and time-of-use tariffs (Agile, Flux, Intelligent).",
+   "warning": "Sensitive. Whoever has the key can read the account. Never regenerate the key to test: a new key cancels the old one and Home Assistant, Predbat or other apps stop working. Prefer the file route."
+  },
+  {
+   "route": "Meter or usage file (Octopus, Bright, Home Assistant or 48-column daily)",
+   "best_for": "Exact replay of half-hourly history, with no key shared. Preferred route.",
+   "warning": "Use the consumption (usage) download, not meter readings that count up."
+  },
+  {
+   "route": "Yearly kWh (no readings)",
+   "best_for": "Rough typical-pattern estimate only, for a first look.",
+   "warning": "Does not measure export earnings unless export kWh is given. Flat price fields do not represent time-of-use tariffs such as Flux."
+  },
+  {
+   "route": "Monthly payment (no usage)",
+   "best_for": "The roughest guess only.",
+   "warning": "Do not present as a comparison result."
+  }
+ ],
+ "warnings": [
+  "Never regenerate or replace an Octopus API key to test a checker: the old key stops working and other apps (Home Assistant, Predbat) may break.",
+  "Prefer a downloaded file over sharing an API key. Never put a key in a link, a shared file or chat.",
+  "Export earnings are counted only where export kWh and an export tariff are given. Without them, say the figure is import-only.",
+  "Flux and other time-of-use tariffs: a flat current p/kWh does not represent them. Do not compare a flat rate with Flux as if it were like-for-like.",
+  "Do not pair Agile import with Flux export. Flux export works only with Flux import.",
+  "Flag every assumed default in the answer (for example typical gas kWh when only electricity was given). An invalid postcode or region must be fixed, not silently replaced with a typical home."
+ ]
+}

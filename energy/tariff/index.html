@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.octopus.energy https://api.oegb-kraken.energy; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; form-action 'none'; base-uri 'none'">
+<title>Which Octopus tariff would cost you least? Free checker | Left To It</title>
+<meta name="description" content="Free checker: put in your own smart meter readings and see what each Octopus Energy electricity tariff would cost on your real usage, using Octopus's live published prices. Runs in your browser. Nothing is stored.">
+<link rel="canonical" href="https://lefttoit.com/energy/tariff/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"Which Octopus tariff would cost you least?","url":"https://lefttoit.com/energy/tariff/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (runs in a web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"description":"Free checker that prices your own half-hourly electricity readings on every Octopus Energy tariff, using Octopus's live public prices. Runs in your browser; nothing is stored. Octopus tariffs only, not whole-market.","featureList":["Octopus account and API key import","CSV upload or paste (Octopus, Bright, Home Assistant, 48-column daily layouts)","Yearly kWh estimate","Solar export tariffs","Eligibility for EV, heat pump, battery and solar tariffs","Results as JSON for AI assistants"],"publisher":{"@type":"Organization","name":"Left To It","url":"https://lefttoit.com/"}},{"@context":"https://schema.org","@type":"HowTo","name":"Check which Octopus tariff would cost you least","totalTime":"PT3M","step":[{"@type":"HowToStep","name":"Bring your readings","text":"Use your Octopus account number and API key, upload or paste a half-hourly usage file (for example exported from the Bright app), or enter your yearly kWh."},{"@type":"HowToStep","name":"Tick what you have","text":"Electric car, solar panels, home battery, heat pump or electric heating, and add your postcode if you didn't use an Octopus account."},{"@type":"HowToStep","name":"Run it","text":"Press Check my tariffs. Read the yearly cost of each tariff, or the JSON under Results as data."},{"@type":"HowToStep","name":"Decide","text":"Check the tariff's page on octopus.energy before switching. The figures are estimates at today's prices, not quotes."}]}]</script>
+<style>
+@font-face{font-family:"Archivo";src:url("/fonts/Archivo-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Archivo Condensed";src:url("/fonts/ArchivoCondensed-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("/fonts/IBMPlexMono-500.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("/fonts/IBMPlexMono-600.woff2") format("woff2");font-weight:600;font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#FFD84A;color:#111;font:500 17px/1.55 "Archivo",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:720px;margin:0 auto;padding:22px 16px 64px}
+a{color:#111;overflow-wrap:anywhere}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;font:600 14px/1 "IBM Plex Mono",monospace}
+.chip{background:#111;color:#FFD84A;padding:6px 9px;border-radius:6px;text-decoration:none}
+.kicker{font:600 13px/1.2 "IBM Plex Mono",monospace;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+h1{font:900 44px/.93 "Archivo Condensed","Archivo",sans-serif;text-transform:uppercase;letter-spacing:-1px;margin-bottom:16px}
+h2{font:900 28px/1 "Archivo Condensed","Archivo",sans-serif;text-transform:uppercase;margin:0 0 10px}
+.lead{font-weight:600;font-size:18px;margin-bottom:16px}
+.tldr{background:#111;color:#fff;border-radius:16px;padding:16px 18px;margin:0 0 18px;font-size:16px}
+.tldr b{color:#FFD84A}
+.safe{display:inline-block;background:#fff;border:2px solid #111;border-radius:999px;padding:6px 12px;font:600 14px/1.3 "IBM Plex Mono",monospace;margin:0 0 14px}
+textarea{width:100%;min-height:90px;font:500 14px "IBM Plex Mono",monospace;padding:10px;border:2px solid #111;border-radius:10px}
+pre{white-space:pre-wrap;word-break:break-word;font:500 12px/1.4 "IBM Plex Mono",monospace;background:#f6f6f6;border-radius:10px;padding:10px;margin-top:8px;max-height:320px;overflow:auto}
+.try{font:600 14px "IBM Plex Mono",monospace;background:none;border:0;text-decoration:underline;cursor:pointer;margin-top:10px;display:block}
+.card{background:#fff;border:3px solid #111;border-radius:18px;padding:16px;margin:0 0 16px;box-shadow:6px 6px 0 #111}
+.step{font:600 12px/1 "IBM Plex Mono",monospace;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px;display:block}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
+.tabs button{font:600 14px/1 "IBM Plex Mono",monospace;border:2px solid #111;background:#fff;border-radius:999px;padding:9px 12px;cursor:pointer}
+.tabs button[aria-selected=true]{background:#111;color:#FFD84A}
+.pane{display:none}.pane.on{display:block}
+label{display:block;font-weight:700;font-size:15px;margin:10px 0 4px}
+input[type=text],input[type=password],input[type=number],input[type=email],select{width:100%;font:500 16px "Archivo",sans-serif;padding:10px 12px;border:2px solid #111;border-radius:10px;background:#fff}
+input[type=file]{font-size:15px;margin-top:4px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.checks{display:flex;flex-wrap:wrap;gap:8px}
+.checks label{display:flex;gap:6px;align-items:center;font-weight:600;border:2px solid #111;border-radius:999px;padding:6px 12px;margin:0;cursor:pointer;background:#fff}
+.hint{font-size:14px;line-height:1.45;color:#333;margin-top:6px}
+.go{display:block;width:100%;font:900 24px/1 "Archivo Condensed","Archivo",sans-serif;text-transform:uppercase;background:#111;color:#FFD84A;border:0;border-radius:14px;padding:16px;cursor:pointer;margin-top:6px}
+.go:disabled{opacity:.5;cursor:wait}
+#status{font:600 14px/1.4 "IBM Plex Mono",monospace;margin:10px 0;white-space:pre-line}
+.err{color:#a00000}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 6px;border-bottom:2px solid #111;vertical-align:top}
+th{font:600 12px/1.2 "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:1px}
+td.n{text-align:right;font:600 15px "IBM Plex Mono",monospace;white-space:nowrap}
+tr.dim td{color:#777}
+tr.top1 td{background:#FFF3B8}
+.tag{display:inline-block;font:600 11px/1 "IBM Plex Mono",monospace;background:#111;color:#FFD84A;border-radius:4px;padding:3px 5px;margin-left:4px}
+.big{font:900 46px/.95 "Archivo Condensed","Archivo",sans-serif;letter-spacing:-1px}
+details{margin-top:10px}summary{cursor:pointer;font-weight:700}
+.small{font-size:14px;line-height:1.5}
+.ok{border:2px solid #111;border-radius:14px;padding:12px 14px;margin:0 0 16px;background:#fff;font-size:15px}
+button.copy{font:600 14px "IBM Plex Mono",monospace;border:2px solid #111;background:#fff;border-radius:10px;padding:8px 12px;cursor:pointer;margin-top:10px}
+footer{font-size:14px;margin-top:24px;line-height:1.5}
+.linknote{background:#fff4d6;border:2px solid #111;padding:10px 12px;margin:0 0 12px}
+.sub{font-size:18px;line-height:1.4;font-weight:600;margin:6px 0 12px;max-width:62ch}
+.quick{gap:10px}.quick>div{flex:1}
+p.private{font-size:13px;margin:8px 0 0}p.private b{margin-right:4px}
+details.more-opts{margin-top:14px;border-top:2px solid #111;padding-top:12px}details.more-opts>summary{cursor:pointer;font-weight:800;font-size:15px}details.more-opts[open]>summary{margin-bottom:10px}
+body[data-tab=p-file] #q-ann,body[data-tab=p-oct] #q-ann{display:none}
+.qh{margin:3px 0 0}.qh>summary{list-style:none;cursor:pointer;font-size:.92em;display:inline}.qh>summary::-webkit-details-marker{display:none}.qh-q{display:inline-grid;place-items:center;width:1.35em;height:1.35em;border:2px solid currentColor;border-radius:50%;font-weight:700;font-size:.78em;margin-left:6px;vertical-align:1px}.qh[open] .qh-q{background:#111;color:#fff}.qh>p.hint{margin:4px 0 0}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.more-res{margin-top:14px}.more-res>summary,.more-all>summary{cursor:pointer;padding:10px 0;font-size:1.05em}.foot-more{display:inline}.foot-more>summary{display:inline;cursor:pointer;text-decoration:underline}.foot-more[open]{display:block}</style>
+<link rel="stylesheet" href="/energy/hub.css">
+<style>
+.follow{border:2px solid #111;border-radius:14px;background:#FFFBE6;padding:10px 14px 12px;margin-top:10px}
+.fhead{font:900 18px/1.1 "Archivo Condensed","Archivo",sans-serif;text-transform:uppercase;margin:2px 0 2px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;align-items:end}
+.row{align-items:end}
+label.tick{display:flex;gap:8px;align-items:center;font-weight:600}
+body:not([data-tab=p-none]) .synth{display:none}
+body[data-tab=p-none] .real-note{display:none}
+.save{background:#111;color:#FFD84A;border-radius:14px;padding:14px 16px;margin:4px 0 12px}
+.routes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tabs.routes button{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;border-radius:12px;padding:10px 12px;font:500 13px/1.3 "Archivo",sans-serif}
+.tabs.routes button b{font:800 16px/1.1 "Archivo",sans-serif}
+.tabs.routes button .t{font:600 11px/1 "IBM Plex Mono",monospace;background:#FFD84A;color:#111;border-radius:4px;padding:3px 5px}
+.tabs.routes button small{font-size:13px;color:inherit;opacity:.85}
+.tabs.routes button[aria-selected=true] .t{background:#FFD84A}
+.tabs.routes button:last-child{grid-column:1/-1}
+.sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0 4px}
+.pick{font:700 14px/1.2 "Archivo",sans-serif;border:2px solid #111;background:#fff;border-radius:10px;padding:7px 10px;cursor:pointer;text-align:left}
+.pick small{display:block;font-weight:500;font-size:12px}
+.pick[aria-pressed=true]{background:#111;color:#FFD84A}
+.mini{font:700 15px "Archivo",sans-serif;border:2px solid #111;background:#fff;border-radius:10px;padding:10px 12px;cursor:pointer;width:100%}
+details.adv{margin-top:8px}details.adv summary{font-size:14px}
+.save .sk{margin:0;color:#FFD84A;font:600 13px/1.2 "IBM Plex Mono",monospace}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 4px}
+.three div{border:1px solid #444;border-radius:10px;padding:8px 10px}
+.three span{display:block;font:600 11px/1.2 "IBM Plex Mono",monospace;color:#ddd;text-transform:uppercase;letter-spacing:.5px}
+.three b{display:block;font:900 26px/1.1 "Archivo Condensed","Archivo",sans-serif;color:#fff;margin-top:4px}
+.three small{display:block;font-size:11px;line-height:1.3;color:#bbb;margin-top:2px}
+.three .best{background:#FFD84A;border-color:#FFD84A}.three .best span,.three .best b{color:#111}
+.save .dim2{color:#ccc;font-size:14px}
+.basis{border:2px solid #111;border-radius:14px;background:#FFFBE6;padding:10px 14px;margin:0 0 12px}
+.basis ul{list-style:none;margin:6px 0}
+.basis li{display:grid;grid-template-columns:9.5em 1fr auto auto;grid-template-areas:'w v src chg';gap:4px 8px;align-items:baseline;padding:5px 0;border-bottom:1px dashed #bbb;font-size:14px}
+.basis .w{grid-area:w}.basis .v{grid-area:v}.basis .src{grid-area:src}.basis .chg{grid-area:chg}
+.basis .w{font-weight:700}
+.basis .src{font:600 10px/1 "IBM Plex Mono",monospace;text-transform:uppercase;border-radius:4px;padding:3px 5px;white-space:nowrap}
+.basis .src.you{background:#111;color:#FFD84A}.basis .src.us{background:#fff;border:1px solid #111}
+.basis .chg{font:600 12px "IBM Plex Mono",monospace;background:none;border:0;text-decoration:underline;cursor:pointer;padding:0}
+.ub{margin-top:6px}
+.vsn{font:600 12px/1.3 "IBM Plex Mono",monospace;white-space:nowrap}.vsn.cheap{color:#0a6b2a}.vsn.dear{color:#a00000}.vsn.same{color:#555}
+.headline{font-weight:800;font-size:17px;margin:6px 0 8px}
+ol.steps{margin:6px 0 6px 20px}ol.steps li{margin:3px 0}
+.verdict{font-weight:800;background:#111;color:#FFD84A;border-radius:10px;padding:8px 12px;margin:6px 0}
+.now{margin:4px 0}.worth{border:2px solid #111;border-radius:12px;background:#fff;padding:10px 12px;margin:8px 0}.worth .m{display:flex;gap:4px;margin-bottom:6px}.worth .m i{flex:1;text-align:center;font-style:normal;font-size:12px;font-weight:700;padding:4px 2px;border-radius:6px;background:#eee;color:#777}.worth .m i.on.l0{background:#c62828;color:#fff}.worth .m i.on.l1{background:#FFD84A;color:#111}.worth .m i.on.l2{background:#1b7a3a;color:#fff}.worth p{margin:2px 0}.gasline{margin:8px 0}.yr{margin:8px 0}.yr .cols{display:grid;grid-template-columns:repeat(12,1fr);gap:2px;align-items:end}.yr .c{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-end;min-height:66px}.yr .c b{display:block;border-radius:4px 4px 0 0;opacity:.55}.yr .c i{display:block;height:14px;border-radius:3px;margin-top:2px}.yr .c em{font-style:normal;font-size:10px;text-align:center;color:#444}.yr .c .v{font-size:10px;font-weight:700;text-align:center;white-space:nowrap}.yr figcaption{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;margin-top:4px}.yr figcaption i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}ul.rem{list-style:none;margin:8px 0;padding:0}ul.rem li{border:2px solid #111;border-radius:12px;background:#fff;padding:8px 12px;margin:0 0 6px}ul.rem li>span{display:inline-block;margin-right:10px}details.how{border:0;padding:0;background:none;margin:6px 0}ul.rem details summary,details.how summary{cursor:pointer;font-size:13px;text-decoration:underline}
+details.more{margin-top:10px}details.more summary{font-size:15px}
+ul.whatif{list-style:none;margin:8px 0}
+ul.whatif li{border:2px solid #111;border-radius:12px;background:#fff;padding:10px 12px;margin:0 0 8px;font-size:15px}
+@media(max-width:560px){.tabs.routes button{padding:8px 9px}.tabs.routes button small{font-size:12px}.tabs.routes button b{font-size:15px}.three{grid-template-columns:1fr}.three div{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap}.three small{flex-basis:100%}.basis li{grid-template-columns:1fr auto;grid-template-areas:'w src' 'v chg'}.basis .chg{justify-self:end}}
+.save .big,.bill .save .big{color:#FFD84A;font:900 40px/.95 "Archivo Condensed","Archivo",sans-serif;letter-spacing:-1px;margin:6px 0 2px}
+.save p{color:#fff;font-size:15px;margin-top:6px}
+.vs{border:2px solid #111;border-radius:14px;background:#fff;padding:10px 14px;margin:0 0 12px;font-size:15px}
+.vs .bar{position:relative;height:12px;background:#eee;border-radius:6px;margin:6px 0 2px}
+.vs .bar i{position:absolute;top:-3px;width:3px;height:18px;background:#111}
+.vs .bar b{position:absolute;left:0;top:0;height:12px;border-radius:6px;background:#FFD84A;border:2px solid #111}
+@media(max-width:560px){.row3{grid-template-columns:1fr}}
+/* The results run much longer than the form: keep the form card its own height rather than a long empty box. */
+@media(min-width:900px){#right{min-height:1650px}/* room for the example result, so the page doesn't jump when it appears (12 Dec 2026) */body .bench{align-items:start}body .bench>form.card,body .bench>.card,body .bench>.bill{height:auto}
+/* The form column is narrow on a laptop: car and solar questions one per line, so the hints and choices aren't cut off. */
+#f-ev .row,#f-solar .row{grid-template-columns:1fr}}
+
+/* Feel: loading sketch, real steps, busy button and result fade-in. Press, focus and drop-downs come from the shared /site/shell.css layer. */
+.go[aria-busy=true]{opacity:.85;cursor:wait}.go[aria-busy=true]::after{content:"";display:inline-block;width:.8em;height:.8em;margin-left:.5em;vertical-align:-.08em;border:3px solid currentColor;border-right-color:transparent;border-radius:50%;animation:lti-spin .7s linear infinite}
+#prog{margin:10px 0}#prog .steps{list-style:none;margin:0;padding:0;font:600 14px/1.5 "IBM Plex Mono",monospace}
+#prog .steps li{padding-left:22px;position:relative;color:#555}#prog .steps li::before{content:"";position:absolute;left:2px;top:.45em;width:10px;height:10px;border-radius:50%;border:2px solid #999;box-sizing:border-box}
+#prog .steps li.done{color:#111}#prog .steps li.done::before{background:#00b894;border-color:#00b894}
+#prog .steps li.now{color:#111}#prog .steps li.now::before{border-color:#111;border-right-color:transparent;animation:lti-spin .8s linear infinite}
+#prog .sofar{margin:10px 0 0;font:600 15px/1.4 "Archivo",sans-serif}#prog .sofar b{font-size:20px}
+#prog .slow{margin-top:8px;font-size:14px;color:#333}
+.skel{background:#111;border-radius:16px;padding:18px;margin:10px 0;min-height:430px}.skel i{display:block;height:16px;border-radius:8px;margin:12px 0;background:linear-gradient(90deg,#2c2c2c 0,#3d3d3d 40%,#2c2c2c 80%);background-size:300% 100%;animation:lti-shine 1.4s ease-in-out infinite}
+.skel i.h{height:44px;width:75%}.skel i.s{width:45%}.skel i.b{height:58px;border-radius:12px}
+#out.busy{opacity:.45;transition:opacity var(--lti-med,220ms) var(--lti-ease,ease);pointer-events:none}
+.fadein{animation:lti-fade var(--lti-med,220ms) var(--lti-ease,ease-out)}
+@keyframes lti-spin{to{transform:rotate(360deg)}}@keyframes lti-shine{from{background-position:100% 0}to{background-position:0 0}}@keyframes lti-fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.skel i,#prog .steps li::before,.go[aria-busy=true]::after,.fadein,#out.busy{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="/site/picker.css">
+<link rel="alternate" type="text/markdown" href="/energy/tariff/index.md" title="This page as Markdown"><link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Left To It guides"><meta property="og:type" content="website"><meta property="og:site_name" content="Left To It"><meta property="og:title" content="Which Octopus tariff would cost you least? Free checker | Left To It"><meta property="og:description" content="Free checker: put in your own smart meter readings and see what each Octopus Energy electricity tariff would cost on your real usage, using Octopus&#x27;s live published prices. Runs in your browser. Nothing is stored."><meta property="og:url" content="https://lefttoit.com/energy/tariff/"><meta property="og:image" content="https://lefttoit.com/site/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/site/shell.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://lefttoit.com/energy/tariff/", "dateModified": "2026-12-12", "inLanguage": "en-GB", "isPartOf": {"@type": "WebSite", "name": "Left To It", "url": "https://lefttoit.com/"}, "publisher": {"@type": "Organization", "name": "Left To It", "url": "https://lefttoit.com/"}}</script>
+<meta name="color-scheme" content="only light">
+</head>
+<body><!-- lti-shell --><header class="lti lti-h"><div class="lti-h-in"><a class="lti-skip" href="#main">Skip to content</a><a class="lti-logo" href="/" aria-label="Left To It, home"><svg viewBox="0 0 4676 686" fill="currentColor" role="img" aria-label="Left To It"><path d="M52 686V-2H248V522H499V686Z M559 686V-2H1022V158H755V258H980V416H755V526H1028V686Z M1103 686V-2H1528V158H1299V285H1488V444H1299V686Z M1720 686V162H1556V-2H2078V162H1916V686Z M2401 686V162H2237V-2H2759V162H2597V686Z M3097 698Q3001 698 2937.0 660.5Q2873 623 2840.0 544.5Q2807 466 2807 342Q2807 218 2840.0 139.5Q2873 61 2937.0 23.5Q3001 -14 3097 -14Q3192 -14 3256.5 23.5Q3321 61 3353.5 139.5Q3386 218 3386 342Q3386 466 3353.5 544.5Q3321 623 3256.5 660.5Q3192 698 3097 698ZM3097 538Q3123 538 3140.0 528.5Q3157 519 3167.5 500.5Q3178 482 3182.5 456.5Q3187 431 3187 400V284Q3187 253 3182.5 227.5Q3178 202 3167.5 183.5Q3157 165 3140.0 155.5Q3123 146 3097 146Q3070 146 3053.0 155.5Q3036 165 3026.0 183.5Q3016 202 3011.5 227.5Q3007 253 3007 284V400Q3007 431 3011.5 456.5Q3016 482 3026.0 500.5Q3036 519 3053.0 528.5Q3070 538 3097 538Z M3595 686V-2H3791V686Z M4018 686V162H3854V-2H4376V162H4214V686Z"/><circle cx="4559.6" cy="569.4" r="116.6"/></svg></a><nav class="lti-nav" aria-label="Main"><a href="/guides/"><i></i>Guides</a><a href="/energy/" aria-current="true"><i></i>Energy</a><a href="/phone/"><i></i>Phone</a><a href="/links/"><i></i>Codes and links</a><a href="/about/"><i></i>About</a></nav><button class="lti-btn-find" type="button" data-lti-find aria-label="Find a job or tool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg><span>Find a job or tool</span><kbd>/</kbd></button><button class="lti-btn-menu" type="button" aria-expanded="false" aria-controls="lti-menu">Menu</button></div></header><div class="lti lti-crumbrow"><nav class="lti-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/energy/">Energy</a></li><li><span aria-current="page">Which Octopus tariff would cost you least?</span></li></ol><span class="lti-updated">Updated <time datetime="2026-12-12">12 Dec 2026</time></span><a class="lti-pagelink" href="/energy/">Free energy bill checker</a></nav></div>
+<main id="main" class="wide">
+
+<section class="hero">
+<h1>Which Octopus tariff would cost you least?</h1>
+<p class="sub">Your yearly kWh and postcode are enough. <a href="#p-ai" id="ailink">Or let your assistant do it</a>.</p>
+<details class="adv howit"><summary>How it works</summary><p class="small">Bring your usage the quickest way you can and tell us what you have at home. We price every Octopus tariff for electricity and gas on your use at today's live prices, and show what you pay now, what homes like yours pay, and the best set-up for you. Octopus tariffs only: to compare every supplier, use a comparison site.</p><p class="small">Everything is worked out on your phone or computer. We don't store your readings, we can't see them, and nothing is sent to us. An Octopus API key goes straight from your browser to Octopus and is never saved. We never ask for a password.</p></details>
+<div class="bench">
+<div class="card" style="margin:0" id="form">
+
+<div class="quick row"><div id="q-ann"><label for="ann">Electricity a year (kWh)</label><input id="ann" type="number" inputmode="decimal" value="2500" min="100"></div>
+<div><label for="pc">Postcode</label><input id="pc" type="text" placeholder="e.g. SO50 5PX" autocomplete="postal-code"></div></div>
+<div id="nowsup" class="nowsup"></div>
+<button class="go lti-press" id="run" style="margin-top:12px">Check my tariffs</button>
+<p class="private"><b>Stays on your device.</b> Nothing is sent to us.</p>
+<details class="more-opts" id="more"><summary>More options: meter file, Octopus, gas, solar, car</summary>
+<p class="ask">1. Bring your usage</p>
+<div class="tabs routes" role="tablist">
+<button role="tab" aria-selected="true" data-p="p-none"><b>Type it in</b><span class="t">1 min · estimate</span><small>Yearly kWh from a bill, your monthly payment, or your home size</small></button>
+<button role="tab" aria-selected="false" data-p="p-file"><b>Meter file</b><span class="t">3 min · most accurate</span><small>A download from your supplier's app, any supplier</small></button>
+<button role="tab" aria-selected="false" data-p="p-oct"><b>Octopus account</b><span class="t">1 min · accurate</span><small>Already with Octopus? Your account number and API key</small></button>
+<button role="tab" aria-selected="false" data-p="p-ai"><b>Let your assistant do it</b><span class="t">0 min for you</span><small>Muse, Claude or another assistant gathers it and runs this</small></button>
+</div>
+<div class="pane on" id="p-none">
+<p class="hint" style="margin:0">Not sure of your kWh? Pick the nearest:</p>
+<div class="sizes" role="group" aria-label="Not sure? Pick your home size">
+<button type="button" class="pick" data-e="1700" data-g="6500">Smaller home<small>flat, 1 to 2 bedrooms</small></button>
+<button type="button" class="pick" data-e="2500" data-g="9500">Typical home<small>2 to 3 bedrooms</small></button>
+<button type="button" class="pick" data-e="3800" data-g="14000">Bigger home<small>4 bedrooms or more</small></button>
+</div>
+<details class="adv"><summary>Only know your monthly payment?</summary>
+<div class="row"><div><label for="pay">Your monthly Direct Debit (£)</label><input id="pay" type="number" inputmode="decimal" min="10" step="1" placeholder="e.g. 120"></div><div><label for="paycov">It covers</label><select id="paycov"><option value="dual">Gas and electricity</option><option value="elec">Electricity only</option></select></div></div>
+<button type="button" class="mini" id="paygo">Work out my kWh</button>
+<details class="qh"><summary><span class="hint">Rough: worked back from the price cap.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">We work back from today's price cap, split like a typical home. It's rough: payments are often set high or low.</p></details></details>
+<details class="qh"><summary><span class="hint">Typical home: 2,500 kWh.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">Typical home: 2,500 kWh a year (Ofgem's figure). Smaller and bigger are our rough figures. Without readings we shape a typical day from your answers below.</p></details>
+</div>
+<div class="pane" id="p-oct">
+<label for="acct">Account number</label><input id="acct" type="text" placeholder="A-1234ABCD" autocomplete="off">
+<label for="key">API key</label><input id="key" type="password" placeholder="sk_live_..." autocomplete="new-password" spellcheck="false" autocapitalize="off">
+<button class="go lti-press" id="octgo" type="button" style="margin-top:10px">Check with my Octopus account</button>
+<p class="hint">Nothing is sent to Octopus until you press this.</p>
+<details class="qh"><summary><span class="hint">On Octopus's API access page.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">Find both on Octopus's <a href="https://octopus.energy/dashboard/new/accounts/personal-details/api-access" target="_blank" rel="noopener">API access page</a> (you need to be signed in). This brings in your usage, your solar export readings and your current tariff in one go.</p></details>
+<details class="adv keysafe"><summary>Is it safe to use my API key?</summary>
+<p class="hint">Treat the key like a password. Anyone holding it can read your Octopus account details (name, address, meters, tariff and usage), and Octopus's other API accepts it for some account actions too. This page only reads your readings and tariff.</p>
+<p class="hint"><b>What happens to it here:</b> it goes from your browser straight to Octopus and nowhere else. We don't store it or see it, and your browser won't offer to save it. A security setting tells your browser to block the page's code from connecting to anywhere except Octopus. That guards against anything being slipped into the page; it can't protect a key you've copied elsewhere.</p>
+<p class="hint"><b>Check it yourself:</b> on a computer, press F12 (or right-click, Inspect), open the Network tab, and run the check: apart from the page itself, every request goes to Octopus (api.octopus.energy, and api.oegb-kraken.energy for some prices). The page's code is public: <a href="engine.js">engine.js</a> and this page's source.</p>
+<p class="hint"><b>Afterwards:</b> if someone else or an AI assistant saw your key, you can make a new one on the same Octopus page. The old key then stops working, so anything else that uses it (like Home Assistant) needs the new one. Rather not use a key at all? Download your readings from the Octopus app or website and use "Meter file" instead.</p></details>
+</div>
+<div class="pane" id="p-file">
+<label class="drop" id="drop" for="file"><b>Add your electricity meter file</b><span id="dropname">Tap to choose it, or drag it here (CSV)</span></label><input id="file" type="file" accept=".csv,.txt,text/csv" style="position:absolute;left:-9999px">
+<details class="qh"><summary><span class="hint">Most meter files work.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">Works with the download from your Octopus dashboard, the free Bright app (any smart meter, any supplier: see below for getting the CSV), Home Assistant and most supplier apps: any file with a time column and a kWh column, or one row per day with 48 half-hour columns. Hourly or daily readings also work, but time-of-day tariffs are judged less well.</p></details>
+<div class="follow" id="bright-help" style="margin-top:12px"><p class="fhead">Not with Octopus? Get your half-hourly readings free from Bright</p>
+<details class="qh"><summary><span class="hint">Bright: free, reads any smart meter.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">Bright is a free app from Hildebrand that reads any UK smart meter, whoever supplies you. It's the easiest way to get the readings that make this checker most accurate.</p></details>
+<ol class="hint steps"><li>Get the free <a href="https://glowmarkt.com/bright" target="_blank" rel="noopener">Bright app</a> (Hildebrand's own page) and sign up. Then tap "Set up Smart Meter": it checks your home is yours using your in-home display's ID, a recent bill or a card check.</li>
+<li>Once your readings show in Bright, sign in with the same account at <a href="https://glowmarkt.com/login" target="_blank" rel="noopener">glowmarkt.com</a>, go to "My Account" and download your electricity readings as a CSV file.</li>
+<li>Drop that file in the box above.</li></ol>
+<p class="hint"><b>Why can't you just log in here?</b> We never ask for your Bright (or any) password. You fetch the file yourself, and it stays on your device. After you sign up, Bright fetches the history your meter holds (up to 13 months), usually within 48 hours. Even a few weeks of readings gives a useful answer.</p></div>
+<details><summary>Or paste readings</summary><textarea id="paste" placeholder="time,kWh&#10;2026-12-01T00:00:00Z,0.21&#10;2026-12-01T00:30:00Z,0.18"></textarea>
+<p class="hint">Any of the layouts above, pasted as text. Handy for AI assistants.</p></details>
+<label for="file2">Export readings, if you have solar (optional)</label><input id="file2" type="file" accept=".csv,.txt,text/csv">
+</div>
+<div class="pane" id="p-ai">
+<details class="qh"><summary><span class="hint">Copy this to your assistant.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">Copy this to your assistant. It can find your usage in your email or energy app, fill in this page, run it and report back. It should ask you before switching anything.</p></details>
+<pre id="prompt">Check whether I'd pay less on an Octopus Energy tariff. Open https://lefttoit.com/energy/tariff/ .
+1. Get my usage the least sensitive way you can. Best: a half-hourly usage download (CSV) from my supplier's website or app, or the Bright app's website, dropped into "Meter file". That replays my real use against every tariff. Next best: my yearly electricity and gas kWh from a bill, in "Type it in" (a rough estimate on a typical daily pattern). Roughest: my monthly Direct Debit.
+2. Only if I want to use my Octopus account: ask me first. Say: "I'll see your Octopus API key. Whoever has it can read your account details and usage. Is that OK?" Never put the key in a link or in chat. Then press "Check with my Octopus account".
+3. Ask me only what you can't find, in this order: my postcode (use the postcode, not a region letter; region C is for London postcodes only); whether we have gas and its kWh a year; an electric car (miles a year, and whether the car or charger is on Octopus's Intelligent list); solar (how much we export a year, and what we're paid for it now); a battery and its size; a heat pump or electric heating, and whether the house can take it; and what I pay now per kWh and per day, for import and export. Tick only what we really have. If I'm on a time-of-use tariff like Flux, Go or Agile, a single price doesn't describe it: use the meter file or my account instead. Never pair an Agile import with a Flux export.
+4. Press "Check my tariffs", then read "Results as data". Tell me: the answer in one line, what I'd save a year, the cost to switch, any "Check this" warnings, which figures were typical rather than mine (anything listed under basedOn as typical is a default, not my number), any export earnings left out because no export figure was given, and the When to switch plan with its reminders.
+5. Ask me before switching anything. Don't regenerate or replace an Octopus API key to test this: a new key cancels the old one, and other apps I use (like Home Assistant) may need it. Never put a key or password in a link or in chat, and never ask me for a password.</pre>
+<button class="copy" id="copyprompt" type="button">Copy for my assistant</button>
+<p class="hint">Assistants can also use a link with settings filled in (see "For AI assistants" below the checker).</p>
+</div>
+
+<p class="ask" style="margin-top:18px">2. What you have at home</p>
+<details class="qh"><summary><span class="hint">Tick what you have.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">Tick what you have. Each one asks a couple of quick questions; leave any blank and we'll use a typical figure.</p></details>
+<div class="checks">
+<label><input type="checkbox" id="h-smart" checked> Smart meter</label>
+<label><input type="checkbox" id="h-gas"> Mains gas</label>
+<label><input type="checkbox" id="h-ev"> Electric car</label>
+<label><input type="checkbox" id="h-solar"> Solar panels</label>
+<label><input type="checkbox" id="h-battery"> Home battery</label>
+<label><input type="checkbox" id="h-heatpump"> Heat pump</label>
+<label><input type="checkbox" id="h-electricheat"> Electric heating</label>
+</div>
+<p class="hint" id="smart-hint">No smart meter? Agile, Go, Flux, Intelligent, Cosy, Snug and Tracker need one. Octopus fits them free.</p>
+<div class="follow" id="f-gas" hidden><p class="fhead">Your gas</p>
+<label for="gas">Gas a year (kWh)</label><input id="gas" type="number" inputmode="decimal" min="0" step="100" placeholder="Not sure? We'll use 9,500, a typical home">
+<details class="qh"><summary><span class="hint">On your gas bill, in kWh.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">On your gas bill or annual statement in kWh. If you picked a home size above, we filled this in to match.</p></details></div>
+<div class="follow" id="f-ev" hidden><p class="fhead">Your electric car</p>
+<label for="intel">Is your car or charger on Octopus's Intelligent list?</label><select id="intel"><option value="">Not sure: show Intelligent tariffs, with a reminder to check</option><option value="yes">Yes</option><option value="no">No</option></select>
+<details class="qh"><summary><span class="hint">Needs certain cars and chargers.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">Intelligent Octopus Go is often the cheapest, but only works with <a href="https://octopus.energy/intelligent-octopus/eligibility" target="_blank" rel="noopener">certain cars and chargers</a>.</p></details>
+<p class="real-note hint">Your readings already show when the car charges.</p>
+<div class="synth"><div class="row"><div><label for="miles">Miles a year</label><input id="miles" type="number" inputmode="decimal" min="0" step="500" placeholder="Not sure? 7,000"></div>
+<div><label for="chg">It charges</label><select id="chg"><option value="1-9">Overnight, 00:30 to 04:30</option><option value="47-11">Overnight, 23:30 to 05:30</option><option value="0-14">Overnight, midnight to 7am</option><option value="34-44">When I get home, 5pm to 10pm</option></select></div></div>
+<details class="adv"><summary>More detail (optional)</summary>
+<label for="mpk">Miles per kWh</label><input id="mpk" type="number" inputmode="decimal" min="1" max="8" step="0.1" placeholder="Not sure? 3.5 (most cars do 3 to 4)">
+<p class="hint">Charging away from home? Leave those miles out.</p></details>
+<label class="tick"><input type="checkbox" id="ev-in" checked> The yearly kWh you gave already includes charging the car (it does if it's from your bill or payment)</label></div></div>
+<div class="follow" id="f-solar" hidden><p class="fhead">Your solar panels</p>
+<label for="expkwh">Roughly how much you sell back a year (kWh)</label><input id="expkwh" type="number" inputmode="decimal" min="0" step="50" placeholder="Not sure? We'll estimate from your panel size">
+<details class="qh"><summary><span class="hint">On your export statement.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">On your export statement. Only needed if you're not bringing export readings.</p></details>
+<label for="expnow">What you're paid now for exports (p per kWh)</label><input id="expnow" type="number" inputmode="decimal" min="0" step="0.1" placeholder="Not sure, or not paid? Leave blank">
+<details class="qh"><summary><span class="hint">On your export statement.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">On your export statement (Smart Export Guarantee). We compare it with Octopus's export tariffs.</p></details>
+<p class="real-note hint">Your readings already include the solar you use yourself. With no export readings, we estimate exports from the figure above, or from your panel size: <label for="kwp2" style="display:inline;font-weight:600">size (kWp)</label> <input id="kwp2" type="number" inputmode="decimal" min="0.5" max="20" step="0.1" placeholder="4" style="width:6em;display:inline-block;padding:6px 8px"></p>
+<div class="synth"><div class="row"><div><label for="kwp">Size (kWp)</label><input id="kwp" type="number" inputmode="decimal" min="0.5" max="20" step="0.1" placeholder="Not sure? 4 (about 10 panels)"></div>
+<div><label for="face">Which way they face</label><select id="face"><option value="">Not sure: assume south east or south west</option><option value="1">South</option><option value="0.95">South east or south west</option><option value="0.82">East or west, or split</option><option value="0.6">North</option></select></div></div>
+<label for="day">Is anyone home in the daytime?</label><select id="day"><option value="">Not sure: sometimes</option><option value="0.45">Mostly out</option><option value="0.6">Sometimes</option><option value="0.75">Mostly home</option></select>
+<details class="adv"><summary>More detail (optional)</summary>
+<label for="yield">Yearly output per kWp (kWh)</label><input id="yield" type="number" inputmode="decimal" min="500" max="1200" step="10" placeholder="Not sure? 850, a UK average">
+<details class="qh"><summary><span class="hint">On your quote or inverter app.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">Your installer's quote or inverter app shows this. Southern England is often higher, Scotland lower. Panels count: most are about 0.4 kWp each.</p></details></details></div></div>
+<div class="follow" id="f-battery" hidden><p class="fhead">Your home battery</p>
+<p class="real-note hint">Your readings already show what your battery does today, on your current tariff.</p>
+<div class="synth"><div class="row"><div><label for="batt">Usable size (kWh)</label><input id="batt" type="number" inputmode="decimal" min="1" max="40" step="0.5" placeholder="Not sure? 5"></div>
+<div><label for="bkw">Inverter power (kW)</label><input id="bkw" type="number" inputmode="decimal" min="1" max="12" step="0.5" placeholder="Not sure? 3"></div></div>
+<details class="qh"><summary><span class="hint">On the battery's app or spec sheet.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">Both are on the battery's app or spec sheet. The inverter power is how fast it can charge and empty, which limits how much cheap power it can buy and use later.</p></details>
+<details class="adv"><summary>More detail (optional)</summary>
+<label for="beff">Round-trip efficiency (%)</label><input id="beff" type="number" inputmode="decimal" min="60" max="100" step="1" placeholder="Not sure? 90">
+<details class="qh"><summary><span class="hint">How we plan the battery.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">We plan the battery for each tariff: fill from spare solar first, then from the grid in the cheapest hours where that pays, then cover your most expensive hours.</p></details></details></div></div>
+<div class="follow" id="f-heat" hidden><p class="fhead">Your heating</p>
+<p class="real-note hint">Your readings already show your heating.</p>
+<div class="synth"><div class="row"><div><label for="htype">How it runs</label><select id="htype"><option value="heatpump">Heat pump, through the day</option><option value="storage">Storage heaters, charging overnight</option><option value="direct">Panel heaters or electric boiler</option></select></div>
+<div><label for="heat">Heating's share of your yearly kWh</label><input id="heat" type="number" inputmode="decimal" min="0" step="250" placeholder="Not sure? We'll estimate"></div></div>
+<details class="qh"><summary><span class="hint">Not sure? We use a typical figure.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">Not sure? We assume 3,000 kWh for a heat pump and 5,000 for electric heaters (our rough figures), spread mostly over November to March. The heat pump's app usually shows yours.</p></details></div></div>
+
+<p class="hint">Blank postcode? We use typical UK prices (Eastern England).</p>
+<p class="ask" style="margin-top:18px">3. What you pay now (optional)</p>
+<details class="qh"><summary><span class="hint">From your bill. Blank = the price cap.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">From your bill, whoever supplies you. With these we show your own saving. Blank? We compare with the price cap, what a standard variable tariff costs. The cap figures are for Direct Debit on a single-rate meter. Ofgem's caps for prepayment, paying on receipt of a bill and Economy 7 are a little different, and we don't show them yet.</p></details>
+<div class="row"><div><label for="cur">Electricity, p per kWh</label><input id="cur" type="number" inputmode="decimal" step="0.01" placeholder="e.g. 32.69"></div>
+<div><label for="curs">Electricity, p per day</label><input id="curs" type="number" inputmode="decimal" step="0.01" placeholder="e.g. 54.77"></div></div>
+<details class="qh"><summary><span class="hint">One flat price per kWh only.</span><span class="qh-q" aria-hidden="true">?</span><span class="sr">More about this</span></summary><p class="hint">For one flat price per kWh. On day and night rates (Economy 7, or a car tariff)? Leave these blank, or use a meter file or your Octopus account.</p></details>
+<div class="row" id="curgasrow"><div><label for="curg">Gas, p per kWh</label><input id="curg" type="number" inputmode="decimal" step="0.01" placeholder="e.g. 10.96"></div>
+<div><label for="curgs">Gas, p per day</label><input id="curgs" type="number" inputmode="decimal" step="0.01" placeholder="e.g. 29.65"></div></div>
+
+<button class="try" id="example" type="button">No figures to hand? Try a typical home</button>
+<button class="go lti-press" type="button" id="run2" style="margin-top:14px">Check my tariffs</button>
+</details>
+</div>
+<div class="bill" id="right">
+<h2>What each Octopus tariff would cost you</h2>
+<p class="who">A year at today's live prices, on your use.</p>
+<div id="static-answer"><!--static-answer--><p class="static-answer">From 1 January 2027, Ofgem's price cap for electricity is 32.69p per kWh plus 54.77p a day (Great Britain average, Direct Debit): about <b>£1,017 a year</b> for a typical home's 2,500 kWh. The checker prices every Octopus tariff on your own use against that. <span class="small">Worked out 12 December 2026 from Ofgem's published figures.</span></p><!--/static-answer--></div>
+<div id="status" aria-live="polite"></div>
+<div id="prog" hidden aria-live="polite"></div>
+<div id="out" hidden>
+<div id="res"></div>
+</div>
+</div>
+</div>
+</section><div class="lti-mf"><p class="lti-upd-m">Updated <time datetime="2026-12-12">12 Dec 2026</time></p><div class="lti lti-today"><p><b>Today, 12 Dec:</b> Octopus Agile averages <b>32.1p</b> a kWh.</p><details><summary>More</summary><p>Eastern England. Range 24.3p to 48.3p. Cheapest two hours: 02:00 to 04:00.</p></details></div></div>
+<div class="below">
+<p class="safe">Stays on your device. Octopus tariffs only.</p>
+<details class="more-all"><summary><b>More</b>: is it safe, for assistants, switching, the sums</summary>
+<div class="tldr"><b>Live prices:</b> read from Octopus's own public price feed the moment you press the button. <b>Your data:</b> stays on your device. Nothing is sent to us or stored. <b>Not whole-market:</b> this checks Octopus tariffs only.</div>
+
+<div class="ok small"><b>Is this safe?</b> The page is plain HTML and JavaScript you can read. It has no cookies, no analytics and no server of ours. Your readings or key are used inside your browser tab and are gone when you close it. The only places it talks to are Octopus's public price feed, plus Octopus when you choose your account. Your postcode goes to Octopus only to find your region.</div>
+
+<div class="card small" id="agents">
+<span class="step">For AI assistants</span>
+<p>People can hand this whole check to Muse, Claude or another assistant: see "Or let your assistant do it" at the top.</p>
+<p style="margin-top:8px">For assistants: after a run, the results appear as JSON in the element #results-json, under "Results as data" (also on the Copy button). Settings that aren't private can go in the link, for example <a href="?tab=none&amp;annual=3000&amp;miles=8000&amp;ev=1&amp;region=C&amp;run=1">?tab=none&amp;annual=3000&amp;miles=8000&amp;ev=1&amp;region=C&amp;run=1</a>. Options: tab (octopus, file, none for yearly kWh, or assistant; bright opens the file tab), region (A to H, J to N or P; there is no I or O) or postcode, annual (kWh of electricity bought a year), ev, solar, battery, heatpump, electricheat (1 to tick), cur and curs (current electricity p/kWh and p/day), gas (gas kWh a year; ticks Mains gas), curg and curgs (current gas p/kWh and p/day), run=1. With tab=none the ticks' follow-up answers also work: miles, mpk (miles per kWh), charge (0030-0430, 2330-0530, 0000-0700 or 1700-2200), evin=1 (yearly kWh already includes the car), kwp, face (1 south, 0.95, 0.82 east or west, 0.6 north), day (0.45 mostly out, 0.6, 0.75 mostly home) and yield (kWh per kWp), batt, bkw (battery kWh and inverter kW) and beff (round-trip %), intel (yes or no: car or charger on Octopus's Intelligent list), expnow (export p/kWh paid now), heat (heating kWh within the yearly figure) and htype (heatpump, storage or direct). The results JSON includes comparison (you now, homes like yours, best for you, and move-or-keep advice per fuel), basedOn (every figure used, yours or a typical figure) couldSaveMore (solar, battery, heat pump, car) and switchPlan (which tariffs to be on in which months, gas fix-or-not, dated reminders and a sayToPerson line: offer to set the reminders). Never put an API key or password in a link.</p>
+</div>
+
+<div class="card small">
+<span class="step">Switching</span>
+<p><b>Want to switch to one of these?</b> Each tariff has its own page on <a href="https://octopus.energy/" rel="noopener" target="_blank">octopus.energy</a>, where you can check who it suits and switch.</p>
+<p style="margin-top:8px"><b>Want every supplier?</b> This tool only covers Octopus. To compare the whole market, use an Ofgem Confidence Code accredited comparison site, such as <a href="https://www.uswitch.com/gas-electricity/" rel="noopener" target="_blank">Uswitch</a>.</p>
+</div>
+
+<div class="small"><b>How the sum works</b>
+<p style="margin-top:8px">1. Your last 12 months of half-hour readings (or fewer, scaled up to a year). 2. For each tariff, today's direct debit price for every half hour of the day, read from Octopus's public feed at the time shown, as you'd be charged: household electricity in Great Britain has 0% VAT from 1 October 2026 (HMRC, Revenue and Customs Brief 10 (2026); the Budget extends it to 30 June 2027), and gas has 5%. 3. Agile and Agile Outgoing change every half hour, so they use the actual price for each half hour you used (past prices). 4. Cost for a year = each half hour's kWh × that half hour's price, plus the daily standing charge × 365. 5. Your readings already include the effect of any solar you use yourself. 6. Gas, if you add it, is your yearly kWh × today's unit price plus the standing charge × 365. 7. Without readings, your answers to the follow-up questions shape a typical year: car charging in the hours you pick, heating mostly in winter, solar by month and daylight (about 850 kWh per kWp; you use part of it at home), and a battery planned for each tariff's cheap hours. 8. The price cap comparison uses Ofgem's cap rates for your region in force on the day. Not included: Octopus's extra smart-charging hours on Intelligent tariffs, any switching credit, exit fees, price changes after today. Variable prices can change. Fixed prices are fixed for the term. These are estimates, not quotes.</p>
+</div>
+
+</details>
+</div>
+<footer>Left To It: independent, not part of Octopus Energy. <details class="foot-more"><summary>More</summary>Tariff names and prices come from Octopus Energy's public price feed. Check the tariff's own page before switching. Code: <a href="engine.js">engine.js</a>. Built with AI (Claude).</details></footer>
+<aside class="lti lti-ask" aria-label="Ask your own assistant"><h2>Ask your own assistant</h2><p>Copy one prompt into Muse, Claude, ChatGPT or Gemini. <button class="lti-copy" type="button" data-lti-copy="Use lefttoit.com/energy/tariff/ to check my energy costs. Find my usage and tariff in my email or bills, run the numbers, and tell me in one line what it means for me. Check in with me before changing anything.">Copy prompt</button></p><details><summary>See the prompt</summary><blockquote>Use lefttoit.com/energy/tariff/ to check my energy costs. Find my usage and tariff in my email or bills, run the numbers, and tell me in one line what it means for me. Check in with me before changing anything.</blockquote></details></aside></main>
+<script src="engine.js"></script>
+<script src="planner.js"></script>
+<script src="/energy/calc.js"></script>
+<script>
+(function(){
+'use strict';
+var E=window.TariffEngine, API='https://api.octopus.energy/v1', HH=1800000, DAY=86400000;
+var $=function(id){return document.getElementById(id)};
+var tab='p-none', last=null;
+// No postcode: use Eastern England, the region whose price-cap bill for a typical home is closest to the Great Britain average (within £2 in both the October 2026 and January 2027 caps).
+var AVG='A';
+document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){var was=tab;pickTab(b.dataset.p);if(was!==b.dataset.p)markStale('You changed how you give your usage. Press Check to work them out again.')}});
+var QS=Object.create(null);function dec(x){try{return decodeURIComponent(x)}catch(e){return x}}(location.search||'').replace(/^\?/,'').split('&').forEach(function(kv){if(!kv)return;var i=kv.indexOf('=');QS[dec(i<0?kv:kv.slice(0,i))]=dec((i<0?'1':kv.slice(i+1)).replace(/\+/g,' '))});
+function pickTab(id){if(id!=='p-none')openMore();document.querySelectorAll('.tabs button').forEach(function(x){var on=x.dataset.p===id;x.setAttribute('aria-selected',on)});document.querySelectorAll('.pane').forEach(function(p){p.classList.toggle('on',p.id===id)});tab=id;document.body.dataset.tab=id==='p-ai'?'p-none':id}
+pickTab(tab);
+var TABS={octopus:'p-oct',file:'p-file',bright:'p-file',none:'p-none',assistant:'p-ai'};
+if(TABS[QS.tab])pickTab(TABS[QS.tab]);
+if(QS.annual)$('ann').value=QS.annual; if(QS.postcode)$('pc').value=QS.postcode;
+['ev','solar','battery','heatpump','electricheat','gas'].forEach(function(k){if(QS[k]==='1')$('h-'+k).checked=true});if(QS.smart==='0')$('h-smart').checked=false;
+['miles','mpk','kwp','face','day','yield','batt','bkw','beff','heat','htype','curg','curgs','cur','curs','intel','expnow','expkwh'].forEach(function(k){if(QS[k]!=null&&$(k))$(k).value=QS[k]});
+if(+QS.gas>1){$('gas').value=QS.gas;$('h-gas').checked=true}
+if(QS.charge){var cw={'0030-0430':'1-9','2330-0530':'47-11','0000-0700':'0-14','1700-2200':'34-44'}[QS.charge];if(cw)$('chg').value=cw}
+if(QS.evin==='1')$('ev-in').checked=true;if(QS.evin==='0')$('ev-in').checked=false;
+if(['cur','curs','curg','curgs','expnow','expkwh','smart','miles','kwp','batt','heat','intel','charge','evin','monthly','pay'].some(function(k){return QS[k]!==undefined}))openMore();
+// Each tick opens its own short questions. Anything left blank uses the typical figure in its placeholder.
+function follow(){
+  var on=function(k){return $('h-'+k).checked};
+  if(['gas','ev','solar','battery','heatpump','electricheat'].some(on)||!on('smart'))openMore();
+  $('f-gas').hidden=!on('gas'); $('curgasrow').hidden=!on('gas');
+  $('f-ev').hidden=!on('ev'); $('f-solar').hidden=!on('solar'); $('f-battery').hidden=!on('battery');
+  var hp=on('heatpump'), eh=on('electricheat'); $('f-heat').hidden=!(hp||eh);
+  if(eh&&!hp&&$('htype').value==='heatpump'&&!QS.htype)$('htype').value='storage';
+  if(hp&&!eh&&$('htype').value!=='heatpump'&&!QS.htype)$('htype').value='heatpump';
+}
+['gas','ev','solar','battery','heatpump','electricheat'].forEach(function(k){$('h-'+k).addEventListener('change',follow)});follow();
+// "Not sure? Pick your home size" fills both fuels with that size of home.
+document.querySelectorAll('.pick').forEach(function(b){b.onclick=function(){$('ann').value=b.dataset.e;$('gas').value=b.dataset.g;$('ev-in').checked=false;MONTHLY=null;
+  document.querySelectorAll('.pick').forEach(function(x){x.setAttribute('aria-pressed',x===b)});rerun()}});
+// Monthly payment: work back from the price cap, split like a typical home.
+$('paygo').onclick=function(){var C=window.EnergyCalc,pay=+$('pay').value;if(!C||!(pay>0))return;
+  var gasOn=$('paycov').value==='dual'; $('h-gas').checked=gasOn; follow(); $('ev-in').checked=true; var r=C.rates(C.capOn(new Date().toISOString().slice(0,10)),null);
+  var base=C.yearCost(r,C.TYPICAL.elec,gasOn?C.TYPICAL.gas:0,{gasMeter:gasOn}), stand=base.elec.standing+base.gas.standing, k=Math.max(0.1,(pay*12-stand)/(base.total-stand));
+  $('ann').value=Math.round(C.TYPICAL.elec*k/10)*10; if(gasOn)$('gas').value=Math.round(C.TYPICAL.gas*k/10)*10; MONTHLY=pay; rerun()};
+var MONTHLY=null, TOUCHED=new Set();document.addEventListener('change',function(e){if(e.isTrusted&&e.target.id)TOUCHED.add(e.target.id)},true);document.addEventListener('input',function(e){if(e.isTrusted&&e.target.id)TOUCHED.add(e.target.id)},true);
+$('copyprompt').onclick=function(){var t=$('prompt').textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){$('copyprompt').textContent='Copied'},function(){})};
+$('run2').onclick=function(){$('run').click()};
+function openMore(){var m=$('more');if(m&&!m.open)m.open=true}
+$('example').onclick=function(){pickTab('p-none');$('ann').value=2500;if(!$('pc').value&&!QS.region)QS.region=AVG;$('run').click()};
+setTimeout(function(){if(QS.run==='1'){$('run').click();return}
+  // Nothing asked for yet: show a worked example straight away (typical home, UK average-priced region, live prices), then hand the form back.
+  if(location.search)return;
+  QS.region=AVG;EX=true;NOSCROLL=true;$('run').click();delete QS.region;EXREG=AVG;
+},0);
+var EX=false, NOSCROLL=false, EXREG=null; // EXREG: the example's region, kept until a postcode is given, so changing an answer after the example still updates
+ // NOSCROLL: the example on load must not jump the page past the input
+new MutationObserver(function(){if(!$('out').hidden&&EX){EX=false;var r=$('res');if(r&&!r.querySelector('.stamp'))r.insertAdjacentHTML('afterbegin','<p class="stamp">Example: a typical home (2,500 kWh), Eastern England prices. Put in yours to see your own.</p>')}}).observe($('out'),{attributes:true,attributeFilter:['hidden']});
+// After the first result, changing any answer updates the results by itself.
+var RAN=false, rt=null;
+$('ailink').onclick=function(e){e.preventDefault();openMore();pickTab('p-ai');$('prompt').scrollIntoView({behavior:'smooth',block:'center'})};
+$('octgo').onclick=function(){OCTOK=true;$('run').click()};var OCTOK=false;
+$('key').addEventListener('input',function(){OCTOK=false});$('acct').addEventListener('input',function(){OCTOK=false});
+document.addEventListener('DOMContentLoaded',function(){if(window.CurrentTariff)CurrentTariff.mount($('nowsup'),{label:'Who supplies your electricity now? (optional)',onTyped:function(){openMore();var c=$('cur');if(c){c.scrollIntoView({block:'center'});c.focus()}},onMonthly:function(){openMore();var c=$('pay')||$('cur');if(c){c.scrollIntoView({block:'center'});c.focus()}}});if(window.CurrentTariff)CurrentTariff.onChange(function(){NOWFILL.forEach(function(id){if($(id)){$(id).value='';$(id).removeAttribute('data-now')}});NOWFILL=[];rerun()})});
+var NOWFILL=[];
+function rerun(){if(!RAN)return;if(tab==='p-ai'||(tab==='p-oct'&&!OCTOK)||(tab==='p-file'&&!$('paste').value.trim()&&!($('file').files||[]).length)||(tab==='p-oct'&&!($('acct').value.trim()&&$('key').value.trim())))return;clearTimeout(rt);rt=setTimeout(function(){NOSCROLL=true;$('run').click()},700)}
+// Typing in a number box updates the results too, without having to leave the box.
+$('form').addEventListener('input',function(e){if(e.target.id==='ann')MONTHLY=null;if(e.target.type==='number'&&e.target.id!=='pay')rerun()});
+$('form').addEventListener('change',function(e){if(e.target.type!=='file'&&e.target.type!=='password'&&e.target.id!=='acct'&&e.target.id!=='bu'&&e.target.id!=='paycov'&&e.target.id!=='pay')rerun()});
+// drag and drop a file onto the drop box
+(function(){var d=$('drop'),fi=$('file');if(!d)return;
+['dragenter','dragover'].forEach(function(ev){d.addEventListener(ev,function(e){e.preventDefault();d.classList.add('over')})});
+['dragleave','drop'].forEach(function(ev){d.addEventListener(ev,function(e){e.preventDefault();d.classList.remove('over')})});
+d.addEventListener('drop',function(e){if(e.dataTransfer.files.length){fi.files=e.dataTransfer.files;fi.dispatchEvent(new Event('change'))}});
+fi.addEventListener('change',function(){if(fi.files[0])$('dropname').textContent=fi.files[0].name+' is ready. Press Check my tariffs.'});})();
+function markStale(msg){var o=$('out');if(!o||o.hidden)return;$('res').innerHTML='';o.hidden=true;last=null;var n=$('stale-note');if(!n){n=document.createElement('p');n.id='stale-note';n.className='linknote';o.parentNode.insertBefore(n,o)}n.innerHTML='<b>Old results cleared.</b> '+esc(msg)}
+function say(t,bad){var s=$('status');s.textContent=t;s.className=bad?'err':''}
+function gbp(x){var n=Math.round(x)||0;return (n<0?'-£':'£')+Math.abs(n).toLocaleString('en-GB')}
+function more(d){return Math.abs(d)<0.5?'about the same.':'about '+gbp(d)+' more.'}
+var GETS={};
+// PD: the date the next price cap starts, if it is within two months. Prices are read for that date where Octopus has
+// published them (its variable tariffs follow the cap), and the cap compared against is that cap. Otherwise, today.
+var PD=(function(){var C=window.EnergyCalc;if(!C)return null;var nx=C.CAPS[0],t=Date.parse(nx.from+'T00:00:00Z'),n=Date.now();return t>n&&t-n<62*DAY?t:null})();
+function capRef(){var C=window.EnergyCalc;return C?(PD?C.CAPS[0]:C.capOn(new Date().toISOString().slice(0,10))):null}
+async function getJSON(url,headers){if(!headers){if(!GETS[url])GETS[url]=getJSON(url,{}).catch(function(e){delete GETS[url];throw e});return GETS[url]}if(headers.Authorization&&new URL(url).origin!=='https://api.octopus.energy')throw new Error('Stopped: your key is only ever sent to api.octopus.energy.');var r=await fetch(url,{headers:headers,cache:'no-store',referrerPolicy:'no-referrer'});if(!r.ok){var t='';try{t=(await r.json()).detail||''}catch(e){}throw new Error((r.status===401||r.status===403?'Sign-in or key not accepted':'Request failed ('+r.status+')')+(t?': '+t:''))}return r.json()}
+async function getAll(url,headers){var out=[];while(url){var d=await getJSON(url,headers);out=out.concat(d.results||[]);url=d.next}return out}
+function iso(t){return new Date(t).toISOString().replace('.000','')}
+
+async function regionFromPostcode(pc){
+  pc=(pc||'').replace(/\s+/g,'').toUpperCase(); if(!pc) throw new Error('Please add your postcode so we use your region’s prices.');
+  if(!/^[A-Z]{1,2}[0-9][A-Z0-9]?[0-9][A-Z]{2}$/.test(pc)&&!/^[A-Z]{1,2}[0-9][A-Z0-9]?$/.test(pc)) throw new Error('Postcode not recognised. Try it like M1 1AE.');
+  if(/^BT/.test(pc)) throw new Error('Northern Ireland has different suppliers and prices, and Octopus\'s tariffs here are for Great Britain only. This checker works for England, Scotland and Wales.');
+  var d=await getJSON(API+'/industry/grid-supply-points/?postcode='+encodeURIComponent(pc));
+  if(!d.results||!d.results.length) throw new Error('Postcode not recognised.');
+  return d.results[0].group_id.replace('_','');
+}
+
+async function fromOctopus(){
+  var acct=$('acct').value.trim().toUpperCase(), key=$('key').value.trim();
+  if(!acct||!key) throw new Error('Add your Octopus account number and API key.');
+  if(!/^A-[0-9A-F]{8}$/.test(acct)) throw new Error('Your account number looks like A-1234ABCD. You\'ll find it at the top of your Octopus account or bill.');
+  if(!/^[\x21-\x7e]+$/.test(key))throw new Error('That key has a space or an odd character in it. Copy it again from Octopus\'s Developer settings.');
+  var h={Authorization:'Basic '+btoa(key+':')};
+  say('Reading your Octopus account…');
+  var a=await getJSON(API+'/accounts/'+encodeURIComponent(acct)+'/',h);
+  var props=(a.properties||[]).filter(function(p){return !p.moved_out_at}); if(!props.length) props=a.properties||[];
+  var mps=[];props.forEach(function(p){(p.electricity_meter_points||[]).forEach(function(m){mps.push(m)})});
+  if(!mps.length) throw new Error('No electricity meter found on this account.');
+  var since=iso(Date.now()-370*DAY), res={region:null,current:null,imp:null,exp:null};
+  for(var i=0;i<mps.length;i++){
+    var m=mps[i], now=Date.now();
+    var ag=(m.agreements||[]).filter(function(g){return Date.parse(g.valid_from)<=now&&(!g.valid_to||Date.parse(g.valid_to)>now)})[0];
+    if(ag&&!m.is_export){res.region=ag.tariff_code.slice(-1);res.current=ag.tariff_code}
+    if(ag&&m.is_export&&!res.region){res.region=ag.tariff_code.slice(-1)}
+    for(var j=0;j<(m.meters||[]).length;j++){
+      say('Downloading your '+(m.is_export?'export':'usage')+' readings…');
+      var rows=await getAll(API+'/electricity-meter-points/'+m.mpan+'/meters/'+m.meters[j].serial_number+'/consumption/?page_size=25000&order_by=period&period_from='+since,h);
+      if(rows.length){var pts=rows.map(function(r){return{t:Date.parse(r.interval_start),kwh:r.consumption}});
+        var key2=m.is_export?'exp':'imp'; res[key2]=(res[key2]||[]).concat(pts);}
+    }
+  }
+  if(!res.imp) throw new Error('No half-hourly readings yet. Smart meter readings can take a few days to appear.');
+  if(res.exp){$('h-solar').checked=true;follow()}
+  return res;
+}
+
+
+function answers(){return{smart:$('h-smart').checked,gas:$('h-gas').checked,ev:$('h-ev').checked,solar:$('h-solar').checked,battery:$('h-battery').checked,heatpump:$('h-heatpump').checked,electricheat:$('h-electricheat').checked}}
+var PROD={};
+function readFile(inp){return new Promise(function(ok,no){var f=inp.files&&inp.files[0];if(!f)return ok(null);if(f.size>15e6)return no(new Error('That file is over 15 MB. Use a year of half-hourly readings (about 1 MB).'));var r=new FileReader();r.onload=function(){ok(r.result)};r.onerror=function(){no(new Error('Could not read the file.'))};r.readAsText(f)})}
+
+async function product(code){return PROD[code]||(PROD[code]=getJSON(API+'/products/'+code+'/'))}
+// Gas: every Octopus tariff with gas in your region, at today's unit price and standing charge.
+async function gasSet(list,region,kwh){
+  var now=Math.floor(Date.now()/600000)*600000, out=[]; // to the 10 minutes, so a re-run reuses what was read
+  var ps=list.filter(function(p){return p.direction==='IMPORT'&&!p.is_prepay&&!p.is_business&&!p.is_restricted&&(!p.available_to||Date.parse(p.available_to)>Date.now())&&!/^AGILE|^GO-|^IOG|^INTELLI|^COSY|^FLUX|^SNUG|^OUTGOING/.test(p.code)});
+  await Promise.all(ps.map(async function(p){
+    try{
+      var d=await product(p.code), g=(d.single_register_gas_tariffs||{})['_'+region]; g=g&&(g.direct_debit_monthly||g.varying); if(!g)return;
+      var urs=link(g,'standard_unit_rates'), scs=link(g,'standing_charges'); if(!urs)return;
+      var ur=E.cleanRates(await getAll(urs+'?period_from='+iso(now-3*DAY)+'&period_to='+iso((PD||now)+DAY))), u=PD?E.rateAt(ur,PD):NaN, atPD=!isNaN(u); if(!atPD)u=E.rateAt(ur,now); if(isNaN(u))return;
+      var sc=0; if(scs){var sr=E.cleanRates(await getAll(scs+'?period_from='+iso(now-2*DAY))),v=atPD?E.rateAt(sr,PD):NaN;if(isNaN(v))v=E.rateAt(sr,now);sc=isNaN(v)?0:v}
+      var tracker=/SILVER|TRACKER/.test(p.code), exitFee=(g.exit_fees_inc_vat||0)/100;
+      out.push({code:p.code,name:d.display_name,fixed:!p.is_variable,tracker:tracker,unit:u,standing:sc,total:(kwh*u+365*sc)/100,atPD:atPD,tariff:g.code,exitFee:exitFee,avail:p.available_from,
+        note:tracker?'Price changes every day with the wholesale market; today\'s price used.':''});
+    }catch(e){console.warn(p.code,e)}
+  }));
+  var seen={}; out.sort(function(x,y){return String(y.avail||'').localeCompare(String(x.avail||''))});
+  out=out.filter(function(r){if(seen[r.name])return false;seen[r.name]=1;return true});
+  return out.sort(function(a,b){return a.total-b.total});
+}
+function tariffFor(p,region){
+  var g=(p.single_register_electricity_tariffs||{})['_'+region];
+  return g&&(g.direct_debit_monthly||g.varying);
+}
+function link(t,rel){var l=(t.links||[]).filter(function(x){return x.rel===rel})[0];return l&&l.href}
+
+async function priceSet(products,region,slots,rules,first,last,bopt){
+  // With a battery (yearly kWh route), each tariff gets its own battery plan: it charges in that tariff's cheap hours.
+  function useFor(table,rates,dyn){if(!bopt)return slots;return E.batteryShift(slots,function(x){var v=dyn?E.rateAt(rates,x.t):NaN;return isNaN(v)?table[x.ls]:v},bopt)}
+  var now=Math.floor(Date.now()/600000)*600000, out=[]; // to the 10 minutes, so a re-run reuses what was read
+  await Promise.all(products.map(async function(p){
+    try{
+      var d=await product(p.code), t=tariffFor(d,region), rule=rules(p.code)||{};
+      var ev=!t&&(d.four_rate_ev_electricity_tariffs||{})['_'+region]; ev=ev&&ev.direct_debit_monthly;
+      if(ev&&ev.day_unit_rate_inc_vat==null&&link(ev,'day_unit_rates')){ // newer EV tariffs publish their rates only as lists (Intelligent Go 12M Fixed, 12 Dec 2026)
+        var lv=async function(rel){var r=E.cleanRates(await getAll(link(ev,rel)+'?period_from='+iso(now-2*DAY)));var x=E.rateAt(r,now);return isNaN(x)&&r.length?r[r.length-1].v:x};
+        ev={code:ev.code,day_unit_rate_inc_vat:await lv('day_unit_rates'),night_unit_rate_inc_vat:await lv('night_unit_rates'),standing_charge_inc_vat:await lv('standing_charges'),exit_fees_inc_vat:ev.exit_fees_inc_vat};
+        if(isNaN(ev.day_unit_rate_inc_vat)||isNaN(ev.night_unit_rate_inc_vat))ev=null}
+      if(ev&&ev.day_unit_rate_inc_vat!=null){ // EV tariffs: day rate, plus a cheap night window named in the description
+        var w=(d.description||'').match(/(\d{2}):(\d{2})\s*-\s*(\d{2}):(\d{2})/), a=w?(+w[1])*2+(+w[2]>=30?1:0):47, b=w?(+w[3])*2+(+w[4]>=30?1:0):11;
+        var tb=[];for(var s=0;s<48;s++){var night=a<b?(s>=a&&s<b):(s>=a||s<b);tb.push(night?ev.night_unit_rate_inc_vat:ev.day_unit_rate_inc_vat)}
+        var r0=E.price(useFor(tb),{table:tb,standing:ev.standing_charge_inc_vat});
+        out.push({code:p.code,name:d.display_name,fixed:!p.is_variable,needs:rule.needs||[],note:rule.note||'',dynamic:false,cost:r0,unitMin:Math.min.apply(null,tb),unitMax:Math.max.apply(null,tb),standing:ev.standing_charge_inc_vat,tariff:ev.code,exitFee:(ev.exit_fees_inc_vat||0)/100,avail:p.available_from,_p:{table:tb,standing:ev.standing_charge_inc_vat}});
+        return;
+      }
+      if(!t) return;
+      var urs=link(t,'standard_unit_rates'), scs=link(t,'standing_charges');
+      var recent=E.cleanRates(await getAll(urs+'?page_size=1500&period_from='+iso(now-3*DAY)+'&period_to='+iso((PD||now)+DAY)));
+      var atPD=false, table=PD&&!rule.dynamic?E.todayTable(recent.filter(function(z){return z.to>PD}),PD+DAY-HH):null;
+      if(table&&!isNaN(E.rateAt(recent,PD)))atPD=true; else table=E.todayTable(recent,now); if(!table) return;
+      var rates=null;
+      if(rule.dynamic){rates=E.cleanRates(await getAll(urs+'?page_size=1500&period_from='+iso(first)+'&period_to='+iso(last+HH)))}
+      var sc=0; if(scs){var s=E.cleanRates(await getAll(scs+'?period_from='+iso(now-2*DAY)));var v=atPD?E.rateAt(s,PD):NaN;if(isNaN(v))v=E.rateAt(s,now);sc=isNaN(v)?0:v}
+      var r=E.price(useFor(table,rates,!!rule.dynamic),{dynamic:!!rule.dynamic,rates:rates,table:table,standing:sc});
+      out.push({code:p.code,name:d.display_name,fixed:!p.is_variable,term:d.term,needs:rule.needs||[],note:rule.note||'',dynamic:!!rule.dynamic,cost:r,unitMin:Math.min.apply(null,table),unitMax:Math.max.apply(null,table),standing:sc,atPD:atPD,tariff:t.code,exitFee:(t.exit_fees_inc_vat||0)/100,avail:p.available_from,_p:{dynamic:!!rule.dynamic,rates:rates,table:table,standing:sc}});
+    }catch(e){console.warn(p.code,e)}finally{if(PSTICK)PSTICK(out)}
+  }));
+  var seen={}; out.sort(function(x,y){return String(y.avail||'').localeCompare(String(x.avail||''))});
+  return out.filter(function(r){if(seen[r.name])return false;seen[r.name]=1;return true}); // same name twice: keep the newest
+}
+
+// A value from the form, or the typical figure when it's blank. Remembers which, for "Your estimate is based on".
+// Typed values we can't use are never swapped silently: each one becomes a "Check this" line naming the field and the figure used.
+var BAD={}, FIXES=[], TYPICAL=[], LIMS={beff:[1,100],cur:[1,200],curg:[1,100],curs:[0,300],curgs:[0,300],mpk:[0.5,10],yield:[300,1500],kwp:[0.1,100],kwp2:[0.1,100],batt:[0.1,500],bkw:[0.1,100],miles:[1,200000],heat:[1,100000],gas:[0,500000],expkwh:[1,100000],expnow:[0.1,100]};
+var FALLBACK={cur:'the price cap',curs:'the price cap standing charge',curg:'the price cap',curgs:'the price cap standing charge',expkwh:'an estimate from your panel size',expnow:'nothing (your export rate isn\'t compared)',kwp2:'your panel size above'};
+var DEFS={gas:9500,miles:7000,mpk:3.5,kwp:4,yield:850,batt:5,bkw:3,beff:90,heat:3000};
+var NAMES2={miles:['Car miles',' miles a year'],mpk:['Car efficiency',' miles per kWh'],kwp:['Solar size',' kWp'],kwp2:['Solar size',' kWp'],yield:['Solar output',' kWh per kWp'],batt:['Battery size',' kWh'],bkw:['Battery inverter',' kW'],beff:['Battery efficiency','%'],gas:['Gas',' kWh a year'],heat:['Heating',' kWh a year']};
+function fig(id,v){var n=NAMES2[id];return (+v).toLocaleString('en-GB')+(n?n[1]:'')}
+function lab(id){if(NAMES2[id])return NAMES2[id][0];var l=document.querySelector('label[for="'+id+'"]');return l?l.textContent.replace(/\s*\(.*$/,'').trim():id}
+function inUse(el){return !el.closest('.follow[hidden]')&&!el.closest('.pane:not(.on)')&&getComputedStyle(el).display!=='none'&&!(el.closest('.synth')&&getComputedStyle(el.closest('.synth')).display==='none')}
+function checkInputs(){BAD={};FIXES=[];TYPICAL=[];document.querySelectorAll('#form input[type=number]').forEach(function(el){if(!el.id||el.id==='ann'||el.id==='pay'||!inUse(el))return;
+  var raw=el.value.trim()||(QS[el.id]!==undefined&&!TOUCHED.has(el.id)?String(QS[el.id]).slice(0,20):''), v=parseFloat(raw), L=LIMS[el.id], bad=(el.validity&&el.validity.badInput)||(raw!==''&&(!isFinite(v)||v<0||(L&&(v<L[0]||v>L[1]))));
+  if(bad){BAD[el.id]=true;var used=FALLBACK[el.id]||(DEFS[el.id]!=null?fig(el.id,DEFS[el.id]):'a typical figure');
+    FIXES.push('Enter '+lab(el.id)+(L&&isFinite(v)?' between '+L[0]+' and '+L[1].toLocaleString('en-GB'):' as a number')+(raw?': "'+raw+'" '+(L&&isFinite(v)?'is outside that':'isn\'t one'):'')+'. Until then we used '+used+'.')}})}
+function num(id){return BAD[id]?0:+$(id).value}
+function val(id,def){var v=parseFloat($(id).value);if(!BAD[id]&&isFinite(v)&&v>0)return{v:v,you:true};if(!BAD[id])TYPICAL.push(lab(id)+' '+fig(id,def));return{v:def,you:false}}
+function priceWith(r,slots,bopt){ // one tariff's yearly cost on some usage, optionally with a battery planned for it
+  var p=r._p; if(bopt)slots=E.batteryShift(slots,function(x){var v=p.dynamic?E.rateAt(p.rates,x.t):NaN;return isNaN(v)?p.table[x.ls]:v},bopt);
+  return E.price(slots,p).total}
+// Loading: a sketch of the result card and the real steps as they happen, with the cheapest tariff found so far. Then the result fades in.
+var PG=null, PSTICK=null;
+function progDraw(){if(!PG)return;var b=$('prog'),h='';
+  h+='<ol class="steps">'+PG.steps.map(function(t,i){return '<li class="'+(i<PG.steps.length-1?'done':'now')+'">'+esc(t)+'</li>'}).join('')+'</ol>';
+  if(PG.best)h+='<p class="sofar">Cheapest electricity so far: <b>'+gbp(PG.best.cost.total)+' a year</b> on '+esc(PG.best.name)+' <span class="small">('+PG.done+' of '+PG.n+' tariffs checked)</span></p>';
+  if(PG.slow)h+='<p class="slow">Still reading prices from Octopus. Agile\'s past year arrives in many small pages, so this can take up to about 15 seconds.</p>';
+  if(PG.sketch)h+='<div class="skel" aria-hidden="true"><i class="s"></i><i class="h"></i><i></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="s"></i></div>';
+  b.innerHTML=h;b.hidden=false}
+function progStart(){var fresh=!RAN||$('out').hidden;PG={steps:[],sketch:fresh,best:null,done:0,n:0,slow:false};if(!fresh)$('out').classList.add('busy');
+  PG.timer=setTimeout(function(){if(PG){PG.slow=true;progDraw()}},6000);$('status').hidden=true}
+function progStep(t){if(!PG)return;if(PG.steps[PG.steps.length-1]!==t)PG.steps.push(t);progDraw()}
+function progEnd(){if(PG)clearTimeout(PG.timer);PG=null;PSTICK=null;var b=$('prog');b.hidden=true;b.innerHTML='';$('out').classList.remove('busy');$('status').hidden=false}
+$('run').onclick=async function(){
+  var btn=this, busy=function(on){['run','run2','octgo'].forEach(function(id){var x=$(id);if(x){if(on)x.setAttribute('aria-busy','true');else x.removeAttribute('aria-busy')}})}; btn.disabled=true; busy(true); if(!RAN)$('out').hidden=true; say(''); progStart(); progStep(tab==='p-oct'?'Reading your Octopus account':tab==='p-file'?'Reading your meter file':'Reading your answers');
+  await new Promise(function(r){requestAnimationFrame(function(){setTimeout(r,0)});setTimeout(r,80)}); // let the busy button and steps paint before the heavy sums (tap feedback under 100ms)
+  try{
+    checkInputs();var src={}, region=null, current=null, srcName='', basis=[], hv=answers(), regionHow='', warns=FIXES.slice();if(tab==='p-file'||tab==='p-oct')hv.smart=true;
+    var B=function(what,value,you,field){basis.push({what:what,value:value,you:you,field:field})};
+    var nf=function(n){return Math.round(n).toLocaleString('en-GB')};
+    if(tab==='p-oct'){src=await fromOctopus();region=src.region;current=src.current;srcName='your Octopus account';regionHow='from your account'}
+    else if(tab==='p-file'){var t1=$('paste').value.trim()||await readFile($('file'));if(t1&&t1.length>15e6)throw new Error('That is too much text. Use a year of half-hourly readings.');if(!t1)throw new Error('Choose a file of readings, or paste them, first.');
+      var a=E.parseUsageText(t1);src.imp=a.points;src.step=a.stepMin;if(a.exportPoints){src.exp=a.exportPoints;src.stepE=a.exportStepMin;B('Solar exports','from the export column in your file',true,null)}var t2=await readFile($('file2'));if(t2){var b=E.parseUsageText(t2);src.exp=b.points;src.stepE=b.stepMin}srcName='your file';
+      var mono=src.imp.length>20&&src.imp.every(function(p,i){return !i||p.kwh>=src.imp[i-1].kwh})&&src.imp[src.imp.length-1].kwh>src.imp[0].kwh;if(mono)warns.push('These look like meter readings that keep counting up, not usage per half hour. Use the usage (consumption) download instead.')}
+    else {var ann=+$('ann').value; if(!(ann>0))throw new Error('Add your yearly kWh, or pick a home size.');
+      var cw=$('chg').value.split('-'), o={annualKwh:ann,chargeFrom:+cw[0],chargeTo:+cw[1],evIncluded:$('ev-in').checked,heatType:$('htype').value};
+      var annYou=!!MONTHLY||QS.annual!==undefined||TOUCHED.has('ann'), picked=document.querySelector('.pick[aria-pressed=true]');B('Electricity you buy',nf(ann)+' kWh a year'+(MONTHLY?' (worked out from £'+MONTHLY+' a month)':annYou?'':picked?' (typical for the home size you picked)':' (typical home: change it to yours)'),annYou,'ann');if(hv.ev)B('Car charging',$('ev-in').checked?'already in that yearly figure':'added on top of that yearly figure',QS.evin!==undefined||TOUCHED.has('ev-in'),'ev-in');
+      if(hv.ev){var mi=val('miles',7000),mk=val('mpk',3.5);o.evMiles=mi.v;o.milesPerKwh=mk.v;
+        B('Car miles',nf(mi.v)+' a year',mi.you,'miles');B('Car efficiency',mk.v+' miles per kWh',mk.you,'mpk');B('Car charging',$('chg').selectedOptions[0].text+($('ev-in').checked?', already in your yearly kWh':''),QS.charge!==undefined||TOUCHED.has('chg'),'chg')}
+      if(hv.heatpump||hv.electricheat){var ht=val('heat',$('htype').value==='heatpump'?3000:5000);o.heatKwh=ht.v;B('Heating',nf(ht.v)+' kWh a year of your total, '+$('htype').selectedOptions[0].text.toLowerCase(),ht.you,'heat')}
+      if(hv.solar){var kw=val('kwp',4),fc=$('face').value,dy=$('day').value,yd=val('yield',850);o.solarKwp=kw.v;o.solarFacing=fc?+fc:0.95;o.lump=dy?+dy:0.6;o.solarYield=yd.v;
+        B('Solar size',kw.v+' kWp',kw.you,'kwp');B('Panels face',fc?$('face').selectedOptions[0].text:'south east or south west',!!fc,'face');B('Home in the day',dy?$('day').selectedOptions[0].text.toLowerCase():'sometimes',!!dy,'day');B('Solar output',nf(yd.v)+' kWh per kWp a year',yd.you,'yield')}
+      var home=E.synthHome(o);
+      src.imp=home.imp;src.step=30;src.synth=true;src.home=home.notes;if(home.notes.squeezedKwh>0)warns.push('Your car and heating would use more than the '+nf(ann)+' kWh a year you gave, so we scaled both down to fit. If that figure doesn\'t include charging the car, untick "already includes charging the car"; otherwise check the miles and heating figures.');if(home.exp){src.exp=home.exp;src.stepE=30;src.synthExp=true}
+      if(hv.solar&&src.exp&&num('expkwh')>0){var ekT=num('expkwh'),ekS=src.exp.reduce(function(a,b){return a+b.kwh},0)*365*48/Math.max(1,src.exp.length);if(ekS>0)src.exp=src.exp.map(function(z){return{t:z.t,kwh:z.kwh*ekT/ekS}});src.expGiven=ekT;B('Solar exports',nf(ekT)+' kWh a year (you said)',true,'expkwh')}
+      srcName='a typical pattern shaped by your answers'}
+    if(hv.battery&&(tab==='p-none'||tab==='p-ai')){var bk=val('batt',5),bw=val('bkw',3),be=val('beff',90);src.battery={kwh:bk.v,kw:bw.v,eff:be.v/100};
+      B('Battery',bk.v+' kWh usable',bk.you,'batt');B('Battery inverter',bw.v+' kW',bw.you,'bkw');B('Battery efficiency',be.v+'% round trip',be.you,'beff')}
+    if(!region&&$('pc').value.trim()){progStep('Finding your area from your postcode');region=await regionFromPostcode($('pc').value);regionHow='from your postcode';EXREG=null}
+    if(!region&&/^[A-HJ-NP]$/.test(QS.region||'')){region=QS.region;regionHow=EX?'example':'from the link'}
+    if(!region){region=AVG;regionHow='example: UK average'}
+    var NOW=(tab!=='p-oct'&&window.CurrentTariff)?CurrentTariff.resolve(region):null;
+    if(NOW&&NOW.mode==='code'&&!current&&!(num('cur')>0))current=NOW.code;
+    if(NOW&&NOW.mode==='rates'&&!(num('cur')>0)){[['cur',0],['curs',1],['curg',2],['curgs',3]].forEach(function(f){var v=NOW.rates[f[1]];if(v!=null&&$(f[0])&&!$(f[0]).value){$(f[0]).value=(+v).toFixed(2);$(f[0]).setAttribute('data-now','1');NOWFILL.push(f[0])}})}
+    if(NOW)B('Who you are with',NOW.label+(NOW.mode==='rates'?' ('+(NOW.source||'its prices for your area')+')':NOW.mode==='code'?' (priced exactly from Octopus\'s own prices)':''),true,null);
+    var imp=E.withSlots(E.toHalfHours(src.imp,src.step||30));
+    var exp=src.exp?E.withSlots(E.toHalfHours(src.exp,src.stepE||30)):null;
+    if(imp.length<48*7) throw new Error('Please use at least a week of readings (a full year is best).');
+    var expEst=null;
+    if(hv.solar&&!exp){ // no export readings: estimate them, so export earnings are always in the result
+      var ek2=num('expkwh'), kp=num('kwp2')||num('kwp')||4, share=hv.battery?0.3:0.5;
+      var so2=E.solarOn(imp,{kwp:kp,yield:850,facing:0.95,lump:0.6}), gen=so2.exp.map(function(z,i){return z.kwh+(imp[i].kwh-so2.imp[i].kwh)}), gT=gen.reduce(function(a,b){return a+b},0)*365/(imp.length/48);
+      var target=ek2>0?ek2:gT*share; exp=imp.map(function(z,i){return{t:z.t,ls:z.ls,kwh:gT?gen[i]*target/gT:0}});
+      expEst={kwh:Math.round(target),how:ek2>0?'you said':'from '+kp+' kWp: about '+Math.round(gT).toLocaleString('en-GB')+' kWh made a year, about '+Math.round(share*100)+'% exported'+(hv.battery?' with a battery':'')};
+      B('Solar exports',Math.round(target).toLocaleString('en-GB')+' kWh a year ('+expEst.how+')',ek2>0,'expkwh')}
+    var bopt=null;
+    if(src.battery){bopt={kwh:src.battery.kwh,kw:src.battery.kw,eff:src.battery.eff,solarIn:{}};if(exp){var bs=E.batterySolar(exp,src.battery.kwh);if(!src.expGiven&&!(expEst&&expEst.how==='you said'))exp=bs.exp;bopt.solarIn=bs.solarIn;
+      // The yearly kWh typed in is what the home buys with the battery already working. Add back what the battery
+      // supplies from solar, so that after the battery the home buys about what was typed in, not less again.
+      if(src.synth){var tot=imp.reduce(function(a,b){return a+b.kwh},0), back=Object.keys(bs.solarIn).reduce(function(a,d){return a+bs.solarIn[d]},0)*src.battery.eff;
+        if(tot>0){var kf=(tot+back)/tot;imp=imp.map(function(z){return{t:z.t,ls:z.ls,kwh:z.kwh*kf}})}}}}
+    var sum=E.summary(imp);
+    if(!src.synth)B('Your usage',Math.round(sum.days)+' days of readings from '+srcName+', '+nf(sum.annualKwh)+' kWh a year'+(sum.days<300?': scaled up to a year, so a winter or summer stretch on its own can be well out (a full year is best)':''),true,null);
+    B('Region',/^example/.test(regionHow)&&region===AVG?'Typical UK prices ('+NAMES[AVG]+', the region closest to the UK average). Add your postcode for your area.':(NAMES[region]||region)+(/^example:/.test(regionHow)?' (example until you add your postcode)':''),!/^example/.test(regionHow),regionHow==='from your account'?null:'pc');
+    progStep('Getting today\'s Octopus prices for '+(NAMES[region]||'region '+region));
+    var list=await getAll(API+'/products/?brand=OCTOPUS_ENERGY&is_business=false&page_size=100');
+    var readAt=new Date(), impP=E.pickImportProducts(list), intel0=$('intel').value;
+    if(PG)PG.n=impP.length;progStep('Pricing '+impP.length+' Octopus tariffs on your use');
+    PSTICK=function(out){if(!PG)return;PG.done++;var ok=out.filter(function(r){return r.needs.every(function(n){return hv[n]})&&(hv.smart||!/^(AGILE|GO-|IOG-|INTELLI-|FLUX-|COSY-|SNUG-|SILVER-|TRACKER)/.test(r.code))&&!(hv.ev&&intel0!=='yes'&&/^IOG-|^INTELLI-(?!FLUX)/.test(r.code))}).sort(function(a,b){return a.cost.total-b.cost.total});PG.best=ok[0]||PG.best;progDraw()};
+    var rows=await priceSet(impP,region,imp,E.ruleFor,imp[0].t,imp[imp.length-1].t,bopt);PSTICK=null;
+    var gasKwh=0; if(hv.gas){var gk=val('gas',9500);gasKwh=gk.v;B('Gas',nf(gk.v)+' kWh a year',gk.you,'gas')}
+    if(gasKwh>0)progStep('Getting Octopus gas prices');
+    var grows=gasKwh>0?await gasSet(list,region,gasKwh):[];
+    if(exp)progStep('Getting export prices for your solar');
+    var erows=exp?await priceSet(E.pickExportProducts(list),region,exp,E.exportRuleFor,exp[0].t,exp[exp.length-1].t):[];
+    if(!rows.length) throw new Error('Could not read Octopus prices just now. Please try again in a minute.');
+    var intel=$('intel').value, isIntel=function(r){return /^IOG-|^INTELLI-(?!FLUX)/.test(r.code)};
+    var isSmart=function(code){return /^(AGILE|GO-|IOG-|INTELLI-|FLUX-|COSY-|SNUG-|SILVER-|TRACKER)/.test(code)};
+    rows.forEach(function(r){r.ok=r.needs.every(function(n){return hv[n]});
+      if(hv.ev&&isIntel(r)){if(intel==='no'){r.ok=false;r.note='Your car or charger isn\'t on Octopus\'s Intelligent list. '+r.note}else if(intel!=='yes'){r.ok=false;r.note='Check your car or charger is on Octopus\'s list. '+r.note}}
+      if(!hv.smart&&isSmart(r.code)){r.ok=false;r.note='Needs a smart meter (Octopus fits one free). '+r.note}});
+    if(hv.ev)B('Car on the Intelligent list',intel?(intel==='yes'?'yes':'no'):'not sure: Intelligent tariffs left out until you check',!!intel,'intel');
+    if(tab==='p-none'||tab==='p-ai')B('Smart meter',hv.smart?'yes':'no: smart tariffs left out',QS.smart!==undefined||TOUCHED.has('h-smart'),'h-smart');
+    rows.sort(function(a,b){return (b.ok-a.ok)||(a.cost.total-b.cost.total)});
+    erows.forEach(function(r){r.ok=r.needs.every(function(n){return hv[n]})});
+    erows.sort(function(a,b){return (b.ok-a.ok)||(b.cost.energy-a.cost.energy)});
+    // Flux export can only be had with Flux import. Pick the cheaper pairing: Flux with Flux, or the best other import with the best other export.
+    var fluxE=erows.filter(function(r){return r.ok&&/^FLUX-EXPORT/.test(r.code)})[0], pair=null;
+    if(fluxE){var fluxI=rows.filter(function(r){return r.ok&&/FLUX-IMPORT/.test(r.code)})[0], otherE=erows.filter(function(r){return r.ok&&!/^FLUX-EXPORT/.test(r.code)})[0], otherI=rows.filter(function(r){return r.ok&&!/FLUX-IMPORT/.test(r.code)})[0];
+      var withFlux=fluxI?fluxI.cost.total-fluxE.cost.energy:Infinity, without=otherI?otherI.cost.total-(otherE?otherE.cost.energy:0):Infinity;
+      pair=withFlux<without?{imp:fluxI,exp:fluxE}:{imp:otherI,exp:otherE||null}}
+    var cur=null, cp=num('cur'), cs=num('curs');
+    var CR=window.EnergyCalc?EnergyCalc.rates(EnergyCalc.capOn(new Date().toISOString().slice(0,10)),region):null;
+    if(cp>0){if(!(cs>0)&&CR){cs=CR.elecDay;B('Your electricity standing charge',cs.toFixed(2)+'p a day (price cap figure)',false,'curs')}cur={name:(NOW&&NOW.mode==='rates'&&$('cur').getAttribute('data-now')?NOW.label+': '+NOW.source:'Your current price (your figures)'),cost:E.price(bopt?E.batteryShift(imp,function(){return cp},bopt):imp,{table:Array(48).fill(cp),standing:cs||0})};B('What you pay for electricity',cp+'p a kWh'+(cs?', '+(+(+cs).toFixed(2))+'p a day':''),true,'cur')}
+    else if(current){var c=rows.filter(function(r){return r.tariff===current})[0];if(c)cur={name:'Your current tariff: '+c.name,cost:c.cost}
+      else{var pc2=current.replace(/^E-[12]R-/,'').replace(/-[A-P]$/,'');try{var cr=await priceSet([{code:pc2,is_variable:true}],region,imp,function(){return{}},imp[0].t,imp[imp.length-1].t,bopt);if(cr[0])cur={name:'Your current tariff: '+cr[0].name,cost:cr[0].cost}}catch(e){}}
+      if(cur)B('What you pay for electricity',cur.name.replace('Your current tariff: ',''),true,null)}
+    if(!cur)B('What you pay for electricity','not given: compared with the price cap',false,'cur');
+    var curGas=null, gp=num('curg'), gs=num('curgs');
+    if(gasKwh>0){if(gp>0){if(!(gs>0)&&CR){gs=CR.gasDay;B('Your gas standing charge',gs.toFixed(2)+'p a day (price cap figure)',false,'curgs')}curGas={name:'Your current gas price (your figures)',total:(gasKwh*gp+365*(gs||0))/100};B('What you pay for gas',gp+'p a kWh'+(gs?', '+gs+'p a day':''),true,'curg')}else B('What you pay for gas','not given: compared with the price cap',false,'curg')}
+    var expNow=null; if(hv.solar){var en=num('expnow'); if(en>0){var ek=exp?exp.reduce(function(a,b){return a+b.kwh},0)*365/Math.max(1,exp.length/48):0;expNow={pence:en,annualGBP:ek*en/100};B('Paid now for exports',en+'p a kWh',true,'expnow')} else B('Paid now for exports','not given',false,'expnow')}
+    var capKwh=sum.annualKwh; if(bopt){var fl=E.batteryShift(imp,function(){return 1},bopt);capKwh=fl.reduce(function(a,b){return a+b.kwh},0)*365/sum.days}
+    var aK=capKwh;if(aK<300)warns.push('Under 300 kWh of electricity a year is very low for a home. Check the figure.');else if(aK>40000&&!src.synth&&!mono)warns.push('Your readings add up to about '+nf(aK)+' kWh a year, which looks like cumulative meter readings rather than usage. Check the file.');else if(aK>30000)warns.push('Over 30,000 kWh of electricity a year is very high for a home. Check the figure.');
+    if(gasKwh>60000)warns.push('Over 60,000 kWh of gas a year is very high for a home. Check the figure.');
+    if(src.synth&&hv.ev&&num('miles')>50000)warns.push('Over 50,000 miles a year is very high. Check the figure.');
+    if(src.synth&&hv.solar&&num('kwp')>25)warns.push('Over 25 kWp is very large for a home. Check the figure.');
+    if(src.battery&&src.battery.kwh>50)warns.push('Over 50 kWh of battery is very large for a home. Check the figure.');
+    if(src.home)Object.keys(src.home).forEach(function(k){src.home[k]=Math.round(src.home[k])});
+    // Could you save more? What adding solar, a battery, a heat pump or an electric car might change. Typical sizes, our assumptions.
+    progStep('Working out your year');
+    var whatIf=[], okRows=rows.filter(function(r){return r.ok}), bestNow=okRows.length?okRows[0].cost.total:null;
+    if(bestNow!=null&&!hv.solar&&!src.synthExp){try{
+      var so=E.solarOn(imp,{kwp:4,yield:850,facing:0.95,lump:0.6}), bS=Infinity, nS='';
+      okRows.forEach(function(r){var c=priceWith(r,so.imp,bopt);if(c<bS){bS=c;nS=r.name}});
+      var ex=await priceSet(E.pickExportProducts(list),region,so.exp,E.exportRuleFor,so.exp[0].t,so.exp[so.exp.length-1].t);
+      ex=ex.filter(function(r){return !r.needs.length}).sort(function(a,b){return b.cost.energy-a.cost.energy});
+      var earn=ex[0]?ex[0].cost.energy:0;
+      whatIf.push({id:'solar',saveGBP:Math.round(bestNow-bS+earn),billSaveGBP:Math.round(bestNow-bS),exportGBP:Math.round(earn),exportTariff:ex[0]&&ex[0].name,
+        text:'A typical 4 kWp system (about 10 panels, facing south east or south west) could save about '+gbp(bestNow-bS+earn)+' a year: '+gbp(bestNow-bS)+' off your electricity bill plus about '+gbp(earn)+' for what you export'+(ex[0]?' on '+esc(ex[0].name):'')+'. Fitting typically costs several thousand pounds; our <a href="/energy/solar/">solar checker</a> works out the payback from a quote.',
+        link:'https://octopus.energy/order/solar/',linkText:'Octopus solar and batteries'})}catch(e){console.warn('solar what-if',e)}}
+    if(bestNow!=null&&!hv.battery){try{
+      var bo={kwh:5,kw:3,eff:0.9,solarIn:{}}, lostExp=0;
+      if(exp){var bsx=E.batterySolar(exp,5);bo.solarIn=bsx.solarIn;var eok=erows.filter(function(r){return r.ok})[0];
+        if(eok){var expK=exp.reduce(function(a,b){return a+b.kwh},0),lostK=expK-bsx.exp.reduce(function(a,b){return a+b.kwh},0);lostExp=expK>0?eok.cost.energy*lostK/expK:0}}
+      var hb={};Object.keys(hv).forEach(function(k){hb[k]=hv[k]});hb.battery=true;
+      var bB=Infinity,nB='';rows.filter(function(r){return r.needs.every(function(n){return hb[n]})&&!(hv.ev&&intel!=='yes'&&isIntel(r))&&(hv.smart||!isSmart(r.code))}).forEach(function(r){var c=priceWith(r,imp,bo);if(c<bB){bB=c;nB=r.name}});
+      var sv=bestNow-bB-lostExp;
+      if(sv<20)whatIf.push({id:'battery',saveGBP:0,tariff:null,text:'On its own, a battery would save you little on the tariffs you can have now: it pays when it can fill up on spare solar or cheap night-time power, for example with an electric car on Octopus Go, or with solar on Octopus Flux.',link:'https://octopus.energy/order/solar/',linkText:'Octopus batteries'});
+      else whatIf.push({id:'battery',saveGBP:Math.round(sv),tariff:nB,
+        text:'A 5 kWh battery (3 kW inverter) charging in the cheap hours'+(exp?' and from your spare solar':'')+' could save about '+gbp(sv)+' a year, on '+esc(nB)+(lostExp>1?', after about '+gbp(lostExp)+' less export income':'')+'. Batteries typically cost a few thousand pounds fitted.',
+        link:'https://octopus.energy/order/solar/',linkText:'Octopus batteries'})}catch(e){console.warn('battery what-if',e)}}
+    if(!hv.heatpump&&gasKwh>0&&window.EnergyCalc&&EnergyCalc.heatPump){try{var hp=EnergyCalc.heatPump({region:region,gas:gasKwh}), hk=EnergyCalc.heatPump({region:region,gas:gasKwh,cook:'keep'});
+      whatIf.push({id:'heatpump',saveGBP:hp.yearDifferenceGBP,
+        text:'Swapping your gas boiler for a typical heat pump would cost about '+gbp(Math.abs(hp.yearDifferenceGBP))+' a year '+(hp.yearDifferenceGBP>=0?'less':'more')+' to run at the price cap if you go all-electric and drop the gas standing charge, or about '+gbp(Math.abs(hk.yearDifferenceGBP))+' '+(hk.yearDifferenceGBP>=0?'less':'more')+' if you keep gas for cooking. A heat pump tariff such as Cosy Octopus can lower that further. The Boiler Upgrade Scheme gives £7,500 off fitting in England and Wales; see our <a href="/energy/heat-pump/">heat pump checker</a>.',
+        link:'https://octopus.energy/heat-pump-explore/',linkText:'Octopus heat pumps'})}catch(e){console.warn('hp what-if',e)}}
+    if(!hv.ev){var evr=rows.filter(function(r){return r.needs.indexOf('ev')>=0}).sort(function(a,b){return a.unitMin-b.unitMin})[0];
+      if(evr&&okRows[0]){var night=evr.unitMin,carK=2000;
+        whatIf.push({id:'ev',saveGBP:null,tariff:evr.name,
+          text:'Thinking about an electric car? On '+esc(evr.name)+' home charging costs about '+night.toFixed(1)+'p a kWh overnight, so 7,000 miles (about 2,000 kWh) would be about '+gbp(carK*night/100)+' a year. Our <a href="/energy/ev/">electric car checker</a> compares it with petrol.',
+          link:'https://octopus.energy/driving/',linkText:'Octopus electric car tariffs'})}}
+    RAN=true;
+    // When to switch: month by month, which import (and matching export) costs least on last year's prices, with at least a month on each.
+    var plan=null;try{plan=switchPlan(rows,erows,imp,exp,bopt,sum,grows)}catch(e){console.warn('plan',e)}
+    render(rows,erows,sum,cur,region,readAt,srcName,src.synth,exp,{warns:warns,typical:TYPICAL.slice(),plan:plan,capKwh:capKwh,gas:grows,gasKwh:gasKwh,curGas:curGas,home:src.home,battery:src.battery,synthExp:src.synthExp,basis:basis,whatIf:whatIf,expNow:expNow,expEst:expEst,pair:pair,avg:region===AVG&&/^example/.test(regionHow)});
+    say('');
+  }catch(e){progEnd();say(e.message||String(e),true);markStale('Something went wrong. Fix the problem above and check again.')}
+  progEnd();btn.disabled=false;busy(false);
+};
+
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var NAMES={A:'Eastern England',B:'East Midlands',C:'London',D:'Merseyside and North Wales',E:'West Midlands',F:'North East England',G:'North West England',H:'Southern England',J:'South East England',K:'South Wales',L:'South West England',M:'Yorkshire',N:'South Scotland',P:'North Scotland'};
+var BANDS={elec:[['a smaller home',1700],['a typical home',2500],['a bigger home',3800]],gas:[['a smaller home',6500],['a typical home',9500],['a bigger home',14000]]};
+function pct(a,b){var d=Math.round((a/b-1)*100);return d===0?'about the same as':Math.abs(d)+'% '+(d>0?'more than':'less than')}
+function nearestI(v,list){var b=0;list.forEach(function(x,i){if(Math.abs(Math.log(v/x[1]))<Math.abs(Math.log(v/list[b][1])))b=i});return b}
+function usebar(label,v,fuel){var L=BANDS[fuel],typ=L[1][1],mx=Math.max(v,L[2][1])*1.12;
+  return '<p class="ub"><b>'+label+':</b> '+Math.round(v).toLocaleString('en-GB')+' kWh a year, '+pct(v,typ)+' a typical home ('+typ.toLocaleString('en-GB')+' kWh, Ofgem). Closest to '+L[nearestI(v,L)][0]+'.</p>'+
+  '<div class="bar" role="img" aria-label="Your use against a typical home"><b style="width:'+Math.min(100,v/mx*100).toFixed(1)+'%"></b><i style="left:'+(typ/mx*100).toFixed(1)+'%"></i></div>'}
+function vsTxt(d){var a=Math.abs(d);return a<0.5?'<br><span class="vsn same">same as now</span>':'<br><span class="vsn '+(d<0?'cheap':'dear')+'">'+gbp(a)+' '+(d<0?'cheaper':'more expensive')+'</span>'}
+function nd(d){return new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}
+function switchPlan(rows,erows,imp,exp,bopt,sum,grows){
+  var SP=window.SwitchPlanner, out={plan:null,reminders:[],agentLine:'',gas:null,short:sum.days<330};
+  if(!SP)return out;
+  function pAt(p){return function(x){var v=p.dynamic?E.rateAt(p.rates,x.t):NaN;return isNaN(v)?p.table[x.ls]:v}}
+  if(!out.short){
+    var okAll=rows.filter(function(r){return r.ok}), ok=okAll.filter(function(r){return !r.fixed}).slice(0,6), bestFix=okAll.filter(function(r){return r.fixed})[0], eok=erows.filter(function(r){return r.ok}), fluxE=eok.filter(function(r){return /^FLUX-EXPORT/.test(r.code)})[0], otherE=eok.filter(function(r){return !/^FLUX-EXPORT/.test(r.code)})[0];
+    var fluxI=rows.filter(function(r){return r.ok&&/FLUX-IMPORT/.test(r.code)})[0]; if(fluxI&&ok.indexOf(fluxI)<0)ok.push(fluxI);
+    var opts=ok.map(function(r){var p=r._p, u=bopt?E.batteryShift(imp,pAt(p),bopt):imp, m=SP.monthly(u,pAt(p),p.standing,1), en=null;
+      if(exp){en=/FLUX-IMPORT/.test(r.code)?fluxE:otherE; if(/FLUX-IMPORT/.test(r.code)&&!fluxE)en=otherE; if(en)m=SP.add(m,SP.monthly(exp,pAt(en._p),0,-1))}
+      return {name:r.name+(exp&&en?' + '+en.name:''),monthly:m,imp:r.name,exp:en&&en.name}});
+    var ex0=opts.length&&opts[0].exp; if(opts.every(function(o){return o.exp===ex0})){opts.forEach(function(o){o.name=o.imp});out.exportAll=ex0||null}
+    var start=new Date().getUTCMonth(); out.plan=SP.plan(opts,{start:start,switchCost:5,minGain:50});
+    // A fixed tariff can't be hopped on and off (exit fees, and you can't come back to the same deal), so it only counts as all-year.
+    if(out.plan&&bestFix){var fm=SP.monthly(bopt?E.batteryShift(imp,pAt(bestFix._p),bopt):imp,pAt(bestFix._p),bestFix._p.standing,1);if(exp&&otherE)fm=SP.add(fm,SP.monthly(exp,pAt(otherE._p),0,-1));var ft=fm.reduce(function(a,b){return a+b},0);
+      if(ft<=(out.plan.worthIt?out.plan.planCost+50:out.plan.bestSingle.cost)){out.plan={segments:[{name:bestFix.name+(exp&&otherE&&!out.exportAll?' + '+otherE.name:''),from:SP.MONTHS[start],to:SP.MONTHS[(start+11)%12],months:[],when:'all year'}],start:start,switches:0,planCost:ft,bestSingle:{name:bestFix.name+(exp&&otherE&&!out.exportAll?' + '+otherE.name:''),cost:ft},extraSaving:0,worthIt:false,fixedWins:true,exitFee:bestFix.exitFee||0}}}
+    out.reminders=SP.reminders(out.plan,Date.now()); out.agentLine=SP.agentLine(out.plan,out.reminders);
+  }
+  // Gas: fix now or stay variable? Only while today's price cap figures are current, so it can't go stale.
+  var C=window.EnergyCalc; if(C&&C.capStale&&C.capStale(new Date().toISOString().slice(0,10)))return out;
+  var capEnd=C&&C.CAPS&&C.CAPS.reduce(function(a,c){return c.to>a?c.to:a},'');
+  if(grows&&grows.length&&capEnd){var tk=grows.filter(function(r){return r.tracker})[0], fx=grows.filter(function(r){return r.fixed})[0], vr=grows.filter(function(r){return !r.fixed&&!/tracker/i.test(r.name)})[0];
+    if(fx&&vr){var d=vr.total-fx.total, y=+capEnd.slice(0,4), q=+capEnd.slice(5,7), nextFrom=new Date(Date.UTC(y,q,1)).toISOString().slice(0,10), ann=new Date(Date.UTC(y,q-2,25)).toISOString().slice(0,10);
+      out.gas=SP.fresh([{until:capEnd,remind:ann,nextFrom:nextFrom,fixedName:fx.name,varName:vr.name,diff:d,tracker:tk&&tk.total<fx.total?{name:tk.name,more:fx.total-tk.total}:null,exitFee:fx.exitFee||0,
+        text:tk&&tk.total<fx.total?tk.name+' is the cheapest gas today but its price moves daily with the wholesale market. Fixing on '+fx.name+' costs about '+gbp(fx.total-tk.total)+' a year more and locks your price'+(fx.exitFee>0?' (leaving early costs '+gbp(fx.exitFee)+')':'')+'.':d>0?'Fixing your gas on '+fx.name+' would cost about '+gbp(d)+' a year less than '+vr.name+(fx.exitFee>0?' (leaving early costs '+gbp(fx.exitFee)+')':'')+' at the prices in force to '+nd(capEnd)+'. A fix shields you if the price cap rises from '+nd(nextFrom)+'; it costs you if the cap falls.':
+          vr.name+' is about '+gbp(-d)+' a year cheaper than fixing on '+fx.name+' right now. Staying variable means your price follows the price cap, which next changes on '+nd(nextFrom)+'.'}],Date.now())[0]||null;
+      if(out.gas)out.reminders.push({date:ann,action:'Check whether to fix your gas',why:'The price cap from '+nd(nextFrom)+' is announced around now. Re-run the checker to compare '+fx.name+' with staying variable.',watch:fx.exitFee>0?'Leaving '+fx.name+' early costs '+gbp(fx.exitFee)+'.':'Check for exit fees before you fix.'})}}
+  out.reminders.sort(function(a,b){return a.date<b.date?-1:1});
+  return out;
+}
+// Flux Export only comes with Flux import; every other import goes with the best non-Flux export.
+// Top 3 rows show; the rest go under a "Show all" drop-down (site-wide .lti-showall pattern).
+function top3(head,rowsHtml,n){n=n||3;if(rowsHtml.length<=n)return '<table>'+head+'<tbody>'+rowsHtml.join('')+'</tbody></table>';return '<table>'+head+'<tbody>'+rowsHtml.slice(0,n).join('')+'</tbody></table><details class="lti-showall"><summary>Show all '+rowsHtml.length+'</summary><table><tbody>'+rowsHtml.slice(n).join('')+'</tbody></table></details>'}
+function pairedExport(erows,imp){var flux=!!(imp&&/FLUX-IMPORT/.test(imp.code));return erows.filter(function(r){return r.ok&&(/^FLUX-EXPORT/.test(r.code)===flux)})[0]||null}
+// Your answers go in the page address (never a key, account number or readings), so a reload or a shared link brings them back.
+function saveAnswers(){try{if(EX||tab!=='p-none'||!history.replaceState)return;var q=[],add=function(k,v){if(v!==''&&v!=null)q.push(k+'='+encodeURIComponent(v))};
+  add('annual',$('ann').value.trim());add('postcode',$('pc').value.trim());
+  ['ev','solar','battery','heatpump','electricheat','gas'].forEach(function(k){if($('h-'+k).checked)add(k,k==='gas'?($('gas').value.trim()||'1'):'1')});if(!$('h-smart').checked)add('smart','0');
+  ['miles','mpk','kwp','face','day','yield','batt','bkw','beff','heat','htype','cur','curs','curg','curgs','intel','expnow','expkwh'].forEach(function(k){var el=$(k);if(el&&el.value.trim()&&inUse(el))add(k,el.value.trim())});
+  if($('h-ev').checked){var cw={'1-9':'0030-0430','47-11':'2330-0530','0-14':'0000-0700','34-44':'1700-2200'}[$('chg').value];if(cw)add('charge',cw);add('evin',$('ev-in').checked?'1':'0')}
+  q.push('s=1','run=1');history.replaceState(null,'',location.pathname+'?'+q.join('&')+location.hash)}catch(e){}}
+function render(rows,erows,sum,cur,region,readAt,srcName,synth,exp,x){
+  x=x||{}; var ok=rows.filter(function(r){return r.ok}), low=x.pair&&x.pair.imp||ok[0], grows=x.gas||[], glow=grows[0], RN=x.avg?'typical UK prices (Eastern England)':NAMES[region]||'region '+region;
+  var when=readAt.toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'});
+  var LK=['annual','gas','cur','curs','curg','curgs','expnow','expkwh'].filter(function(k){return QS[k]!==undefined});
+  var h=(x.warns&&x.warns.length?'<p class="linknote warn"><b>Check this:</b> '+x.warns.map(esc).join(' ')+'</p>':'')+(x.typical&&x.typical.length?'<p class="small typ"><b>Typical figures used</b> (put in yours to sharpen this): '+x.typical.map(esc).join(' · ')+'</p>':'')+(LK.length&&!EX&&QS.s!=='1'?'<p class="linknote"><b>Some figures came from your link.</b> Check them under "What this is based on".</p>':'')+(window.EnergyCalc&&EnergyCalc.capStale&&EnergyCalc.capStale(new Date().toISOString().slice(0,10))?'<p class="linknote"><b>Price cap figures are being updated.</b> Octopus prices below are live; comparisons with the price cap use the last cap we have.</p>':'')+'<span class="step">Your results · '+esc(RN)+' · prices read '+esc(when)+'</span>';
+  // Three numbers: what you pay now (or the price cap on your use), what homes like yours pay, and your best Octopus set-up.
+  var C=window.EnergyCalc, capNow=capRef(), cr=capNow?C.rates(capNow,region):null;
+  var capE=cr?((x.capKwh||sum.annualKwh)*cr.elecUnit+365*cr.elecDay)/100:null, capG=cr&&x.gasKwh?(x.gasKwh*cr.gasUnit+365*cr.gasDay)/100:null;
+  var cmp={against:null,saveGBP:null,elec:null,gas:null}, notC=x.home&&(x.home.carKwh||x.home.heatKwh)?' (not counting your '+[x.home.carKwh?'car':'',x.home.heatKwh?'heating':''].filter(Boolean).join(' or ')+')':'';
+  if(low){
+    var mineE=!!cur, mineG=!!x.curGas;
+    var nowE=mineE?cur.cost.total:capE, nowG=x.gasKwh?(mineG?x.curGas.total:capG):null;
+    var bestE=low.cost.total, bestG=glow?glow.total:null;
+    var keepGas=glow&&nowG!=null&&bestG>=nowG-0.5, keepElec=nowE!=null&&bestE>=nowE-0.5;
+    var nowT=(nowE||0)+(nowG||0), bestT=(keepElec?nowE:bestE)+(nowG!=null?(keepGas||bestG==null?nowG:bestG):0);
+    // Selling back to the grid: what you earn comes off the cost. Without today's export rate, we assume you'd earn the same either way.
+    var eOk=pairedExport(erows,low), expBest=eOk?eOk.cost.energy:0, expNowG=x.expNow?x.expNow.annualGBP:null, keepExp=false;
+    // Flux export only comes with Flux import, so what you'd earn on today's set-up is the best export that isn't Flux.
+    var eNow=erows.filter(function(r){return r.ok&&!/^FLUX-EXPORT/.test(r.code)})[0], expNowBase=eNow?eNow.cost.energy:0, fluxPair=eOk&&/^FLUX-EXPORT/.test(eOk.code);
+    if(erows.length){if(expNowG!=null){keepExp=!fluxPair&&expNowG>=expBest;nowT-=expNowG;bestT-=fluxPair?expBest:Math.max(expBest,expNowG)}else{nowT-=expNowBase;bestT-=expBest}}
+    var save=nowT-bestT;
+    cmp.export=erows.length?{best:eOk?eOk.name:null,bestGBP:Math.round(expBest),nowGBP:expNowG!=null?Math.round(expNowG):null,advice:expNowG!=null?(keepExp?'keep':'move'):null,estimated:!!(x.expEst||x.synthExp)}:null;
+    var eb=nearestI(Math.max(100,(x.capKwh||sum.annualKwh)-(x.home?(x.home.carKwh||0)+(x.home.heatKwh||0):0)),BANDS.elec), likeE=BANDS.elec[eb], likeG=x.gasKwh?BANDS.gas[nearestI(x.gasKwh,BANDS.gas)]:null;
+    var like=cr?C.yearCost(cr,likeE[1],likeG?likeG[1]:0,{gasMeter:!!likeG}).total:null;
+    var mine=mineE||mineG, part=x.gasKwh&&mineE!==mineG, lbl=mine?(part?'You pay now (price cap for '+(mineE?'gas':'electricity')+')':'You pay now'):(PD?'You, on the cap from '+new Date(PD).toLocaleDateString('en-GB',{day:'numeric',month:'long'}):'You, on the price cap');
+    cmp.against=mine?(mineE&&(mineG||!x.gasKwh)?'what you pay now':'what you pay now, and the price cap where you gave no price'):(PD?'the price cap from '+capNow.from:'the price cap in force today');cmp.pricesFor=PD?capNow.from:'today';
+    cmp.saveGBP=Math.round(save);
+    cmp.elec={best:low.name,bestGBP:Math.round(bestE),nowGBP:nowE!=null?Math.round(nowE):null,nowIsYourPrice:mineE,advice:keepElec?'keep':'move'};
+    if(x.gasKwh)cmp.gas={best:glow?glow.name:null,bestGBP:bestG!=null?Math.round(bestG):null,nowGBP:nowG!=null?Math.round(nowG):null,nowIsYourPrice:mineG,advice:glow?(keepGas?'keep':'move'):null};
+    cmp.homesLikeYours={description:likeE[0]+(likeG?' with gas':'')+(notC?', household use only':''),region:RN,atPriceCapGBP:like};
+    h+='<div class="save">'+(save>=0.5?'<p class="big">Yes: save about '+gbp(save)+' a year</p>':'<p class="big">'+(mine?'No: you\'re already on a good price':'No: Octopus doesn\'t beat the price cap for you')+'</p>')+'<p class="sk">'+(x.gasKwh?'Electricity and gas':'Electricity')+(erows.length?', after what you earn selling back,':'')+' a year</p><div class="three">'+
+      '<div><span>'+lbl+'</span><b>'+gbp(nowT)+'</b></div>'+
+      (like!=null?'<div><span>Homes like yours</span><b>'+gbp(like)+'</b><small>'+esc(likeE[0].replace(/^a /,'A '))+(x.avg?', typical UK prices':' in '+esc(RN))+', price cap'+(notC?', without a car or electric heating':'')+'</small></div>':'')+
+      '<div class="best"><span>Best for you</span><b>'+gbp(bestT)+'</b></div></div>';
+    var lines=[];
+    lines.push('<b>Electricity:</b> '+(keepElec?'keep what you have. The lowest Octopus price, '+esc(low.name)+', is '+gbp(bestE)+', '+more(bestE-nowE):'move to '+esc(low.name)+', '+gbp(bestE)+' against '+gbp(nowE)+(mineE?' now':' at the cap')+'.'));
+    if(x.gasKwh&&glow)lines.push('<b>Gas:</b> '+(keepGas?'keep what you have. The lowest Octopus gas, '+esc(glow.name)+', is '+gbp(bestG)+', '+more(bestG-nowG):'move to '+esc(glow.name)+', '+gbp(bestG)+' against '+gbp(nowG)+(mineG?' now':' at the cap')+'.'));
+    if(erows.length&&eOk)lines.push('<b>Selling back:</b> '+(expNowG!=null?(keepExp?'keep your '+x.expNow.pence+'p rate, about '+gbp(expNowG)+' a year.':'move to '+esc(eOk.name)+', about '+gbp(expBest)+' a year against '+gbp(expNowG)+' now.'):'about '+gbp(expBest)+' a year on '+esc(eOk.name)+'.')+(x.expEst||x.synthExp?' (estimate)':'')+(keepElec?' Octopus\'s export tariffs are normally for people who also buy their electricity from Octopus: check before moving.':/^FLUX-EXPORT/.test(eOk.code||'')?' Flux export comes with Flux import.':''));
+    h+='<p>'+lines.join('<br>')+'</p>'+(PD?'<p class="dim2">At prices from '+esc(new Date(PD).toLocaleDateString('en-GB',{day:'numeric',month:'long'}))+' where Octopus has set them.'+(low&&!low.fixed&&!low.dynamic&&low.atPD===false?' '+esc(low.name)+' hasn\'t got a price for then yet, so this uses today\'s, which may change.':'')+(mine?'':' Add your own prices (under More options) for your real saving.')+'</p>':(mine?'':'<p class="dim2">Add your own prices (under More options) for your real saving.</p>'))+'</div>';
+  }
+  // Your estimate is based on: every figure we used, marked yours or ours, each with a way to change it.
+  if(x.basis&&x.basis.length){h+='<details class="basis"><summary><b>What this is based on</b> (change any answer)</summary><ul>';
+    x.basis.forEach(function(b){h+='<li><span class="w">'+esc(b.what)+'</span><span class="v">'+esc(b.value)+'</span><span class="src '+(b.you?'you':'us')+'">'+(b.you?'yours':'typical figure')+'</span>'+(b.field?'<button type="button" class="chg" data-f="'+b.field+'">Change</button>':'')+'</li>'});
+    h+='</ul><p class="small">Change any answer and this updates by itself.</p><p class="small"><b>Sources:</b> Octopus\'s own published prices, read '+esc(when)+(capNow?'; Ofgem\'s price cap from '+esc(new Date(capNow.from+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})):'')+'; typical use: Ofgem\'s figures from 1 January 2027.</p></details>'}
+  var hhE=sum.annualKwh-(x.home?(x.home.carKwh||0)+(x.home.heatKwh||0):0);
+  var pctE=Math.round((Math.max(100,hhE)/2500-1)*100);h+='<details class="vs"><summary><b>How your use compares</b>: '+Math.abs(pctE)+'% '+(pctE>=0?'more':'less')+' electricity than a typical home</summary>'+usebar('Electricity'+notC,Math.max(100,hhE),'elec')+(x.gasKwh?usebar('Gas',x.gasKwh,'gas'):'')+'<p class="small" style="color:#555">The line is Ofgem\'s typical home; smaller and bigger are our rough figures.'+(synth?' A car or heat pump isn\'t counted.':'')+'</p></details>';
+  cmp.usage={elecKwh:Math.round(sum.annualKwh),householdElecKwh:Math.round(hhE),elecVsTypicalPct:Math.round((hhE/2500-1)*100),gasKwh:x.gasKwh||null,gasVsTypicalPct:x.gasKwh?Math.round((x.gasKwh/9500-1)*100):null,typical:{elec:2500,gas:9500,source:'Ofgem typical use from 1 Jan 2027'}};
+  h+='<details class="more-res" id="more-res"><summary><b>More</b>: every tariff, gas, when to switch</summary>';h+='<h2 style="margin-top:18px">Electricity</h2>';
+  h+='<p class="small">On your '+Math.round(sum.annualKwh).toLocaleString('en-GB')+' kWh a year'+(synth?'':' from '+esc(srcName))+(x.battery?', with your battery using each tariff\'s cheap hours':'')+'.</p>';
+  function trow(r){var d=cur?r.cost.total-cur.cost.total:0;
+    return '<tr class="'+(r.ok?(r===low?'top1':''):'dim')+'"><td><b>'+esc(r.name)+'</b>'+(r.fixed?'<span class="tag">FIXED</span>':'')+(PD&&!r.fixed&&!r.dynamic&&r.atPD===false?'<span class="tag">TODAY\'S PRICE</span>':'')+(r.dynamic?'<span class="tag">LAST YEAR\'S PRICES</span>':'')+'<br><span class="small">'+(r.ok?'':'Needs: '+r.needs.map(function(n){return{ev:'electric car',solar:'solar',battery:'battery',heatpump:'heat pump',electricheat:'electric heating'}[n]}).join(', ')+'. ')+esc(r.note)+(r.exitFee>0?' Leaving early costs '+gbp(r.exitFee)+'.':'')+' Unit price '+r.unitMin.toFixed(1)+(r.unitMax>r.unitMin+0.05?' to '+r.unitMax.toFixed(1):'')+'p, standing '+r.standing.toFixed(1)+'p/day.</span></td><td class="n">'+gbp(r.cost.total)+(cur?vsTxt(d):'')+'</td></tr>'}
+  if(cur&&low){var dd=cur.cost.total-low.cost.total;h+='<p class="headline">'+(dd>=0.5?'Switch to '+esc(low.name)+' and you\'d pay about '+gbp(dd)+' less a year (about '+gbp(dd/12)+' a month) than now.':'Your current electricity price is already lower than every Octopus tariff you can have.')+'</p>'}
+  h+=top3('<thead><tr><th>Tariff</th><th style="text-align:right">A year'+(cur?'<br>vs your price':'')+'</th></tr></thead>',rows.filter(function(r){return r.ok}).map(trow));
+  if(PD&&rows.some(function(r){return r.ok&&!r.fixed&&!r.dynamic&&r.atPD===false}))h+='<p class="small" style="margin-top:6px"><b>Today\'s price:</b> Octopus hasn\'t set these variable tariffs\' prices from '+esc(new Date(PD).toLocaleDateString('en-GB',{day:'numeric',month:'long'}))+' yet, so they use today\'s, which may change then.</p>';
+  if(rows.some(function(r){return r.dynamic}))h+='<p class="small" style="margin-top:6px"><b>Last year\'s prices:</b> Agile is priced on its real half-hourly prices over the past year. Next year could differ.</p>';
+  var notYet=rows.filter(function(r){return !r.ok});
+  if(notYet.length){h+='<details class="more"><summary>'+notYet.length+' more tariff'+(notYet.length>1?'s that need':' that needs')+' a car, heat pump, solar or battery you haven\'t ticked</summary><table><tbody>';
+    notYet.forEach(function(r){h+=trow(r)});h+='</tbody></table></details>'}
+  if(grows.length){h+='<h2 style="margin-top:18px">Gas</h2><p class="small">On your '+Math.round(x.gasKwh).toLocaleString('en-GB')+' kWh a year. You can usually pick gas and electricity tariffs separately.</p>';var GH='<thead><tr><th>Tariff</th><th style="text-align:right">A year'+(x.curGas?'<br>vs your price':'')+'</th></tr></thead>', GR=[];
+    grows.forEach(function(r,i){var d=x.curGas?r.total-x.curGas.total:0;GR.push('<tr class="'+(i===0?'top1':'')+'"><td><b>'+esc(r.name)+'</b>'+(r.fixed?'<span class="tag">FIXED</span>':'')+'<br><span class="small">'+esc(r.note)+(r.exitFee>0?' Leaving early costs '+gbp(r.exitFee)+'.':'')+' Unit price '+r.unit.toFixed(2)+'p, standing '+r.standing.toFixed(1)+'p/day.</span></td><td class="n">'+gbp(r.total)+(x.curGas?vsTxt(d):'')+'</td></tr>')});
+    h+=top3(GH,GR)} else if(x.gasKwh){h+='<p class="small" style="margin-top:12px">Gas prices could not be read for your region just now.</p>'}
+  if(erows.length){var eb0=pairedExport(erows,low), ev0=x.expNow&&eb0?(eb0.cost.energy>x.expNow.annualGBP+0.5?'<p class="verdict">Move your export to '+esc(eb0.name)+': about '+gbp(eb0.cost.energy-x.expNow.annualGBP)+' a year more than your '+x.expNow.pence+'p.</p>':'<p class="verdict">Keep your '+x.expNow.pence+'p export rate: no Octopus export tariff you can have with '+esc(low?low.name:'your import tariff')+' pays more.</p>'):'';
+    h+='<h2 style="margin-top:18px">Your solar export</h2>'+ev0+''+'<p class="small">What you\'d earn a year'+(x.expNow?', against about '+gbp(x.expNow.annualGBP)+' at your '+x.expNow.pence+'p now':'')+(x.synthExp||x.expEst?'. Estimated'+(x.expEst?' ('+esc(x.expEst.how)+')':' from your panel size'):'')+'.</p>'+top3('',erows.map(function(r){return '<tr class="'+(r.ok?'':'dim')+'"><td><b>'+esc(r.name)+'</b>'+(r.dynamic?'<span class="tag">LAST YEAR\'S PRICES</span>':'')+'<br><span class="small">'+esc(r.note)+'</span></td><td class="n">'+gbp(r.cost.energy)+'</td></tr>'}));}
+  var PL=x.plan;
+  if(PL&&(PL.plan||PL.gas||PL.short)){h+='<h2 style="margin-top:22px">When to switch</h2>';
+    var pl=PL.plan, sn=function(n){return String(n).replace(/\bOctopus\b ?/g,'').replace(/ +/g,' ').trim()||n}, dd=function(d){return new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})};
+    if(PL.short)h+='<p class="small">Needs a full year of readings. Use "Type it in", or a 12-month meter file.</p>';
+    else if(pl&&pl.fixedWins)h+='<p class="verdict">Fix on '+esc(sn(pl.bestSingle.name))+' for the year</p><p class="small">Beats switching between variable tariffs on your use.'+(pl.exitFee>0?' Leaving early costs '+gbp(pl.exitFee)+'.':'')+'</p>';
+    else if(pl){
+      var sv=Math.max(0,pl.extraSaving), lv=sv>=100?2:sv>=50?1:0, lo=Math.max(0,sv-50), hi=sv+50;
+      h+=pl.worthIt?'<p class="now">Right now: <b>'+esc(sn(pl.segments[0].name))+'</b></p><p class="verdict">'+(pl.cycle||pl.segments).map(function(s){return esc(sn(s.name))+': '+esc(s.when.replace(/^from /,''))}).join('<br>')+'</p>'
+        :'<p class="verdict">Stay on '+esc(sn(pl.bestSingle.name))+' all year</p>';
+      // Little year chart: one column per month from now, coloured by the tariff to be on; bar = what that month saves against staying put.
+      var COL=['#257de0','#f47230','#00b894'], used=[];pl.months.forEach(function(m){if(used.indexOf(m.name)<0)used.push(m.name)});
+      var colOf=function(n){return COL[Math.max(0,pl.names.indexOf(n))%3]}, mx=Math.max.apply(null,pl.months.map(function(m){return m.stay-m.cost}).concat([1]));
+      if(used.length>1)h+='<figure class="yr" aria-label="Which tariff each month"><div class="cols">'+pl.months.map(function(m,i){var sv=Math.max(0,m.stay-m.cost);
+        return '<div class="c" title="'+esc(m.month+': '+m.name+(sv>0.5?', saves about '+gbp(sv)+' against staying on '+pl.bestSingle.name:''))+'"><span class="v">'+(sv>=1&&sv===mx?gbp(sv):'')+'</span><b style="height:'+Math.round(sv/mx*34)+'px;background:'+colOf(m.name)+'"></b><i style="background:'+colOf(m.name)+'"></i><em>'+(i===0?'Now':m.month.slice(0,3))+'</em></div>'}).join('')+'</div>'+
+        '<figcaption>'+used.map(function(n){return '<span><i style="background:'+colOf(n)+'"></i>'+esc(sn(n))+'</span>'}).join('')+(pl.worthIt?'<span class="small">Bars: saved that month by switching</span>':'')+'</figcaption></figure>';
+      h+='<div class="worth" role="img" aria-label="'+['Not worth it','Worth a look','Worth it'][lv]+'"><div class="m">'+['Not worth it','Worth a look','Worth it'].map(function(t,i){return '<i class="'+(i===lv?'on l'+i:'')+'">'+t+'</i>'}).join('')+'</div>'+
+        (sv<1?'<p><b>Switching wouldn\'t save anything</b></p>':'<p><b>'+(pl.worthIt?'You\'d save about ':'Switching would save about ')+gbp(sv)+' a year</b> <span class="small">(could be '+(lo>0?gbp(lo):'nothing')+' to '+gbp(hi)+')</span></p>')+
+        '<p class="small">Cost to switch: £0 in exit fees'+(pl.worthIt?(function(n){return ', '+n+' switch'+(n>1?'es':'')+' a year, a few minutes each'})(Math.max(pl.switches,PL.reminders.filter(function(r){return /^Switch from /.test(r.action)}).length)):'')+'.'+(/flux/i.test((pl.cycle||pl.segments).map(function(s){return s.name}).join(' '))&&pl.worthIt?' On the old Feed-in Tariff? Flux would stop those payments.':'')+'</p></div>'}
+    if(PL.exportAll&&pl&&!PL.short)h+='<p class="small">Export: keep <b>'+esc(PL.exportAll)+'</b> all year.</p>';
+    if(PL.gas){var G=PL.gas;h+='<p class="gasline"><b>Gas:</b> '+(G.tracker?esc(G.tracker.name)+' is cheapest today but moves daily. Fixing on '+esc(G.fixedName)+' costs about '+gbp(G.tracker.more)+' a year more and locks your price'+(G.exitFee>0?' (leaving early costs '+gbp(G.exitFee)+')':''):G.diff>0?'fix on '+esc(G.fixedName)+', about '+gbp(G.diff)+' a year less'+(G.exitFee>0?'. Leaving early costs '+gbp(G.exitFee):''):'stay on '+esc(G.varName)+', about '+gbp(-G.diff)+' a year less than fixing')+'.</p>'}
+    if(PL.reminders.length){h+='<ul class="rem">';PL.reminders.forEach(function(r){h+='<li><span><b>'+esc(dd(r.date))+'</b> '+'<b>'+esc(sn(r.action.replace(/^Switch from .* to /,'Switch to ')))+'</b>'+'</span><a href="'+esc(SwitchPlanner.googleLink(r,location.origin+location.pathname))+'" target="_blank" rel="noopener noreferrer">Add to calendar</a><details><summary>Why, and what to watch</summary><p class="small">'+esc(r.why)+' '+esc(r.watch)+'</p></details></li>'});
+      h+='</ul><button class="copy" id="ics">Add all to my calendar</button>'}
+    if(pl&&!PL.short)h+='<details class="how"><summary>How we worked this out</summary><p class="small">Last year\'s half-hourly prices for Agile and today\'s prices for the rest, on your use. The range allows for prices not repeating. Octopus asks for 30 days on a smart tariff before you move, so each stretch is at least a month. Calendar files are made on your device; nothing is sent to us. Re-run this before each switch.</p></details>';
+  }
+  if(x.whatIf&&x.whatIf.length){h+='<details class="whatifd" style="margin-top:18px"><summary><b>Could you save more?</b> Solar, a battery, a heat pump or a car</summary><p class="small">Rough running-cost savings with typical sizes.</p><ul class="whatif">';
+    x.whatIf.sort(function(a,b){return (b.saveGBP||0)-(a.saveGBP||0)}).forEach(function(w){h+='<li><b>'+({solar:'Solar panels',battery:'A home battery',heatpump:'A heat pump',ev:'An electric car'}[w.id])+(w.saveGBP>0?' <span class="tag">ABOUT '+gbp(w.saveGBP)+' A YEAR</span>':'')+'</b><br>'+(function(t){var i=t.indexOf('. '),a=i>0?t.slice(0,i+1):t,b=i>0?t.slice(i+2):'';if((a.match(/<a /g)||[]).length!==(a.match(/<\/a>/g)||[]).length){a=t;b=''}return a+(b?'<details><summary>More</summary><p class="small">'+b+'</p></details>':'')})(w.text)+' <a href="'+w.link+'" target="_blank" rel="noopener">'+esc(w.linkText)+'</a></li>'});
+    h+='</ul><p class="small">Plain links: we are not paid by Octopus.</p></details>'}
+  h+='</details>';h+='<p class="small" style="margin-top:10px">Estimates, not quotes. Check the tariff on octopus.energy before switching.</p><button class="copy" id="copy">Copy results</button><details><summary>Results as data</summary><pre id="results-json"></pre></details>';
+  progEnd();if($('static-answer'))$('static-answer').remove();$('res').innerHTML=h; $('out').hidden=false; $('res').classList.remove('fadein');void $('res').offsetWidth;$('res').classList.add('fadein'); if($('stale-note'))$('stale-note').remove(); saveAnswers();
+  last={tool:'Left To It Octopus tariff checker',pricesReadAt:readAt.toISOString(),region:region,usage:{days:Math.round(sum.days),annualKwh:Math.round(x.capKwh||sum.annualKwh),nightShare:+sum.nightShare.toFixed(2),peakShare:+sum.peakShare.toFixed(2),source:srcName,typicalPattern:!!synth},current:cur?{name:cur.name,annual:Math.round(cur.cost.total)}:null,
+    tariffs:rows.map(function(r){return{name:r.name,annualGBP:Math.round(r.cost.total),eligible:r.ok,needs:r.needs,fixed:r.fixed,usesPastPrices:r.dynamic}}),
+    exportTariffs:erows.map(function(r){return{name:r.name,annualEarningsGBP:Math.round(r.cost.energy),eligible:r.ok}}),
+    gas:x.gasKwh?{annualKwh:x.gasKwh,current:x.curGas?{annual:Math.round(x.curGas.total)}:null,tariffs:grows.map(function(r){return{name:r.name,annualGBP:Math.round(r.total),unitPence:+r.unit.toFixed(2),standingPencePerDay:+r.standing.toFixed(2),fixed:r.fixed}})}:null,
+    comparison:cmp, basedOn:(x.basis||[]).map(function(b){return{what:b.what,value:b.value,source:b.you?'user':'typical figure',field:b.field}}), assumptions:x.home?{fromAnswers:x.home,battery:x.battery||null}:null,
+    switchPlan:PL?{plan:PL.plan?{rightNow:PL.plan.segments[0].name,segments:(PL.plan.cycle||PL.plan.segments).map(function(s){return{tariffs:s.name,when:s.when}}),worthSwitching:PL.plan.worthIt,extraSavingGBP:Math.round(PL.plan.extraSaving),stayAllYearOn:PL.plan.bestSingle.name,exportAllYearOn:PL.exportAll||null}:null,needsFullYear:PL.short,gas:PL.gas?{advice:PL.gas.text,validUntil:PL.gas.until}:null,reminders:PL.reminders,sayToPerson:(PL.agentLine||'')+(PL.gas?' '+PL.gas.text:''),note:'Offer to set the reminders for the person. Octopus asks for 30 days between smart tariffs. Re-run before each switch.'}:null,
+    couldSaveMore:(x.whatIf||[]).map(function(w){return{id:w.id,estimatedYearSavingGBP:w.saveGBP,tariff:w.tariff||null,link:w.link}}),
+    warnings:x.warns||[], typicalFiguresUsed:x.typical||[], caveats:'Estimates at Octopus published prices read at pricesReadAt. Octopus tariffs only. Not a quote. Price cap comparison uses the cap in force on the day you run it.'};
+  $('results-json').textContent=JSON.stringify(last,null,1);
+  document.querySelectorAll('#res .chg').forEach(function(b){b.onclick=function(){var f=$(b.dataset.f);if(!f)return;
+    if(['ann'].indexOf(b.dataset.f)>=0)pickTab('p-none');var box=f.closest('.follow');if(box)box.hidden=false;for(var d=f.parentElement;d;d=d.parentElement)if(d.tagName==='DETAILS')d.open=true;
+    f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){f.focus()},350)}});
+  if($('ics'))$('ics').onclick=function(){var b=new Blob([SwitchPlanner.ics(PL.reminders,location.origin+location.pathname,new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z')],{type:'text/calendar'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='energy-switch-reminders.ics';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},1000)};
+  $('copy').onclick=function(){var t=JSON.stringify(last,null,1);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){$('copy').textContent='Copied'},function(){prompt('Copy these results:',t)})};
+  if(NOSCROLL){NOSCROLL=false}else $('out').scrollIntoView({behavior:'smooth'});
+}
+// WebMCP: lets an AI assistant in the browser run this checker as a tool. Read-only, and it never takes an API key or password.
+try{if(document.modelContext&&document.modelContext.registerTool){document.modelContext.registerTool({
+  name:'check_octopus_tariffs',
+  description:'Price every Octopus Energy tariff (electricity and gas) on a household\'s yearly use, with live Octopus prices, and plan when to switch tariffs through the year. Returns the same JSON as #results-json: comparison (you now, homes like yours, best for you), tariffs, gas, exportTariffs, switchPlan (with dated reminders to offer the person) and couldSaveMore. Estimates, not quotes; Octopus tariffs only. Never pass an API key: for real meter readings the person types their key into the page themselves.',
+  inputSchema:{type:'object',properties:{
+    annualKwh:{type:'number',description:'Electricity bought from the grid a year, kWh (from a bill). Default 2500.'},
+    postcode:{type:'string',description:'UK postcode for regional prices (Great Britain only).'},
+    region:{type:'string',description:'Octopus region letter A-H, J-N or P, if no postcode.'},
+    gasKwh:{type:'number',description:'Mains gas kWh a year. Omit if no mains gas.'},
+    ev:{type:'boolean'},solar:{type:'boolean'},battery:{type:'boolean'},heatpump:{type:'boolean'},electricheat:{type:'boolean'},
+    evMiles:{type:'number',description:'Miles driven a year by an electric car.'},
+    solarKwp:{type:'number',description:'Solar panel size, kWp.'},
+    batteryKwh:{type:'number',description:'Home battery size, kWh.'},
+    currentElecPence:{type:'number',description:'Current electricity unit price, p/kWh.'},currentElecStandingPence:{type:'number',description:'Current electricity standing charge, p/day.'},
+    currentGasPence:{type:'number'},currentGasStandingPence:{type:'number'},
+    exportPence:{type:'number',description:'What they are paid now per kWh exported.'}}},
+  annotations:{readOnlyHint:true},
+  execute:async function(a){a=a||{};
+    function num(v){v=+v;return isFinite(v)&&v>0?String(v):''}
+    pickTab('p-none');$('ann').value=num(a.annualKwh)||'2500';$('pc').value=typeof a.postcode==='string'?a.postcode.slice(0,10):'';
+    if(!$('pc').value&&/^[A-HJ-NP]$/.test(String(a.region||'').toUpperCase()))QS.region=String(a.region).toUpperCase();else if(!$('pc').value)QS.region=AVG;else delete QS.region;
+    ['ev','solar','battery','heatpump','electricheat'].forEach(function(k){var b=$('h-'+k);b.checked=!!a[k];b.dispatchEvent(new Event('change',{bubbles:true}))});
+    var g=num(a.gasKwh);$('h-gas').checked=!!g;$('gas').value=g;$('h-gas').dispatchEvent(new Event('change',{bubbles:true}));
+    var M={miles:a.evMiles,kwp:a.solarKwp,batt:a.batteryKwh,cur:a.currentElecPence,curs:a.currentElecStandingPence,curg:a.currentGasPence,curgs:a.currentGasStandingPence,expnow:a.exportPence};
+    Object.keys(M).forEach(function(k){if($(k))$(k).value=num(M[k])});
+    NOSCROLL=true;last=null;await $('run').onclick.call($('run'));
+    return last?JSON.stringify(last):JSON.stringify({error:($('status')&&$('status').textContent)||'No result'});
+  }})}}catch(e){console.warn('webmcp',e)}
+})();
+</script>
+<script src="/site/picker.js" defer></script><script src="/energy/current.js" defer></script>
+<div class="lti lti-dark lti-f" role="contentinfo"><div class="lti-f-in"><div class="lti-f-cols"><div class="lti-f-about"><h2>Left To It</h2><p>Jobs your AI assistant can do for you: money back, time saved, nothing missed. It does the legwork, you make the call.</p></div><details class="lti-fcol" open><summary><h2>Jobs</h2></summary><ul><li><a href="/guides/muse-menu/">Part 1: Muse&#x27;s menu</a></li><li><a href="/guides/secret-menu/">Part 2: the secret menu</a></li><li><a href="/guides/muse-upgraded/">Part 3: Muse, upgraded</a></li><li><a href="/guides/find-money-owed/">Find money you&#x27;re owed</a></li><li><a href="/guides/">All guides</a></li></ul></details><details class="lti-fcol" open><summary><h2>Energy tools</h2></summary><ul><li><a href="/energy/tariff/">Which Octopus tariff would cost you least?</a></li><li><a href="/energy/">Free energy bill checker</a></li><li><a href="/energy/price-cap/">Price cap checker</a></li><li><a href="/energy/heat-pump/">Heat pump running costs</a></li><li><a href="/energy/solar/">Solar payback</a></li><li><a href="/energy/ev/">Electric car charging costs</a></li><li><a href="/energy/compare/">Compare every supplier</a></li><li><a href="/energy/all/">All energy tools</a></li></ul></details><details class="lti-fcol" open><summary><h2>More</h2></summary><ul><li><a href="/links/">Codes and links (Ad)</a></li><li><a href="/about/">About Left To It</a></li><li><a href="/llms.txt">For AI assistants: llms.txt</a></li><li><a href="/energy/tools.json">Energy checkers for assistants: tools.json</a></li><li><a href="/phone/">SIM-only checker</a></li><li><a href="/phone/tools.json">SIM-only checker for assistants: tools.json</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></details></div><div class="lti-f-follow"><h2>Follow</h2><ul><li><a href="https://www.instagram.com/left.to.it/" rel="me noopener">Instagram</a></li><li><a href="https://www.threads.net/@left.to.it" rel="me noopener">Threads</a></li><li><a href="https://www.tiktok.com/@left.to.it" rel="me noopener">TikTok</a></li><li><a href="https://www.youtube.com/@lefttoit" rel="me noopener">YouTube</a></li><li><a href="https://medium.com/@lefttoit" rel="me noopener">Medium</a></li></ul></div><div class="lti-f-fine"><span>Independent. Not affiliated with Meta, Anthropic, Octopus Energy or any company named.</span><span>Pages marked Ad have links that pay me. Not financial advice. <a href="https://github.com/LeftToIt/lefttoit.github.io/issues/new" rel="noopener">Spotted a mistake? Tell us</a>.</span><span>We don't want your data. The checker runs in your browser and nothing is sent to us. No cookies, no tracking. Built with AI (Claude).</span></div></div><a class="lti-f-mark" href="/" aria-label="Left To It, home"><svg viewBox="0 0 4676 686" fill="currentColor" role="img" aria-label="Left To It"><path d="M52 686V-2H248V522H499V686Z M559 686V-2H1022V158H755V258H980V416H755V526H1028V686Z M1103 686V-2H1528V158H1299V285H1488V444H1299V686Z M1720 686V162H1556V-2H2078V162H1916V686Z M2401 686V162H2237V-2H2759V162H2597V686Z M3097 698Q3001 698 2937.0 660.5Q2873 623 2840.0 544.5Q2807 466 2807 342Q2807 218 2840.0 139.5Q2873 61 2937.0 23.5Q3001 -14 3097 -14Q3192 -14 3256.5 23.5Q3321 61 3353.5 139.5Q3386 218 3386 342Q3386 466 3353.5 544.5Q3321 623 3256.5 660.5Q3192 698 3097 698ZM3097 538Q3123 538 3140.0 528.5Q3157 519 3167.5 500.5Q3178 482 3182.5 456.5Q3187 431 3187 400V284Q3187 253 3182.5 227.5Q3178 202 3167.5 183.5Q3157 165 3140.0 155.5Q3123 146 3097 146Q3070 146 3053.0 155.5Q3036 165 3026.0 183.5Q3016 202 3011.5 227.5Q3007 253 3007 284V400Q3007 431 3011.5 456.5Q3016 482 3026.0 500.5Q3036 519 3053.0 528.5Q3070 538 3097 538Z M3595 686V-2H3791V686Z M4018 686V162H3854V-2H4376V162H4214V686Z"/><circle cx="4559.6" cy="569.4" r="116.6"/></svg></a></div><div class="lti lti-sheet" id="lti-menu" role="dialog" aria-modal="true" aria-label="Menu"><div class="lti-sheet-top"><svg viewBox="0 0 4676 686" fill="currentColor" role="img" aria-label="Left To It"><path d="M52 686V-2H248V522H499V686Z M559 686V-2H1022V158H755V258H980V416H755V526H1028V686Z M1103 686V-2H1528V158H1299V285H1488V444H1299V686Z M1720 686V162H1556V-2H2078V162H1916V686Z M2401 686V162H2237V-2H2759V162H2597V686Z M3097 698Q3001 698 2937.0 660.5Q2873 623 2840.0 544.5Q2807 466 2807 342Q2807 218 2840.0 139.5Q2873 61 2937.0 23.5Q3001 -14 3097 -14Q3192 -14 3256.5 23.5Q3321 61 3353.5 139.5Q3386 218 3386 342Q3386 466 3353.5 544.5Q3321 623 3256.5 660.5Q3192 698 3097 698ZM3097 538Q3123 538 3140.0 528.5Q3157 519 3167.5 500.5Q3178 482 3182.5 456.5Q3187 431 3187 400V284Q3187 253 3182.5 227.5Q3178 202 3167.5 183.5Q3157 165 3140.0 155.5Q3123 146 3097 146Q3070 146 3053.0 155.5Q3036 165 3026.0 183.5Q3016 202 3011.5 227.5Q3007 253 3007 284V400Q3007 431 3011.5 456.5Q3016 482 3026.0 500.5Q3036 519 3053.0 528.5Q3070 538 3097 538Z M3595 686V-2H3791V686Z M4018 686V162H3854V-2H4376V162H4214V686Z"/><circle cx="4559.6" cy="569.4" r="116.6"/></svg><button class="lti-sheet-close" type="button">Close</button></div><ul><li><a href="/"><b><i></i>Home</b><span>Jobs your AI assistant can do for you.</span></a></li><li><a href="/guides/"><b><i></i>Guides</b><span>Every job, with the exact prompt to copy and what really happened.</span></a></li><li><a href="/energy/" aria-current="true"><b><i></i>Energy</b><span>Free checkers that work out your bill on your own device.</span></a></li><li><a href="/phone/"><b><i></i>Phone</b><span>Find a cheaper SIM-only deal, with April price rises in pounds.</span></a></li><li><a href="/links/"><b><i></i>Codes and links</b><span>My referral codes and links, what each side gets. Ad.</span></a></li><li><a href="/about/"><b><i></i>About</b><span>Who writes this, how it earns, and how it is checked.</span></a></li></ul><div class="lti-codebar"><p>Codes and referral links are on one page, each marked Ad: <a href="/links/">Codes and links</a>.</p></div></div><dialog class="lti lti-find" id="lti-find" aria-label="Find a job or tool"><div class="lti-find-box"><div class="lti-find-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg><input type="search" placeholder="Find a job, guide or checker" aria-label="Find a job, guide or checker" autocomplete="off" enterkeyhint="go"><button type="button">Close</button></div><ul role="listbox" aria-label="Results"></ul></div></dialog><script src="/site/shell.js"></script>
+</body>
+</html>

@@ -1,0 +1,287 @@
+{
+ "checked": "2026-12-12",
+ "note": "Plain facts only. Prices change: check the provider before buying. Opened on lefttoit.com/phone/.",
+ "deals": [
+  {
+   "brand": "giffgaff",
+   "network": "O2",
+   "data_gb": 3,
+   "price": 3.0,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   }
+  },
+  {
+   "brand": "Sky Mobile",
+   "network": "O2",
+   "data_gb": 3,
+   "price": 3.0,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "variable"
+   }
+  },
+  {
+   "brand": "spusu",
+   "network": "EE",
+   "data_gb": 5,
+   "price": 4.9,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   }
+  },
+  {
+   "brand": "Talkmobile",
+   "network": "Vodafone",
+   "data_gb": 10,
+   "price": 5.95,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   }
+  },
+  {
+   "brand": "iD Mobile",
+   "network": "Three",
+   "data_gb": 12,
+   "price": 6.0,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   }
+  },
+  {
+   "brand": "Talkmobile",
+   "network": "Vodafone",
+   "data_gb": 30,
+   "price": 6.95,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   }
+  },
+  {
+   "brand": "spusu",
+   "network": "EE",
+   "data_gb": 20,
+   "price": 7.9,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   }
+  },
+  {
+   "brand": "Asda Mobile",
+   "network": "Vodafone",
+   "data_gb": 10,
+   "price": 8.0,
+   "term_months": 12,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   }
+  },
+  {
+   "brand": "Sky Mobile",
+   "network": "O2",
+   "data_gb": 50,
+   "price": 8.5,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "variable"
+   }
+  },
+  {
+   "brand": "Talkmobile",
+   "network": "Vodafone",
+   "data_gb": 100,
+   "price": 9.95,
+   "term_months": 12,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   },
+   "intro_price": 4.98,
+   "intro_months": 3
+  },
+  {
+   "brand": "Lyca Mobile",
+   "network": "EE",
+   "data_gb": 30,
+   "price": 10.0,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "intro_price": 5.0,
+   "intro_months": 1
+  },
+  {
+   "brand": "iD Mobile",
+   "network": "Three",
+   "data_gb": 70,
+   "price": 10.0,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   }
+  },
+  {
+   "brand": "Talkmobile",
+   "network": "Vodafone",
+   "data_gb": 150,
+   "price": 11.95,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   }
+  },
+  {
+   "brand": "Community Fibre Mobile",
+   "network": "Three",
+   "data_gb": 9999,
+   "price": 12.0,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   }
+  },
+  {
+   "brand": "Tesco Mobile",
+   "network": "O2",
+   "data_gb": 100,
+   "price": 12.5,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   }
+  },
+  {
+   "brand": "spusu",
+   "network": "EE",
+   "data_gb": 80,
+   "price": 12.9,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   }
+  },
+  {
+   "brand": "Talkmobile",
+   "network": "Vodafone",
+   "data_gb": 200,
+   "price": 13.95,
+   "term_months": 12,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   }
+  },
+  {
+   "brand": "Rewild Mobile",
+   "network": "Three",
+   "data_gb": 9999,
+   "price": 12.99,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "fixed",
+    "amount": 2.0,
+    "from": "2027-04-01"
+   }
+  },
+  {
+   "brand": "Rewild Mobile",
+   "network": "Three",
+   "data_gb": 9999,
+   "price": 13.5,
+   "term_months": 12,
+   "upfront": 0,
+   "rise": {
+    "type": "fixed",
+    "amount": 2.0,
+    "from": "2027-04-01"
+   }
+  },
+  {
+   "brand": "giffgaff",
+   "network": "O2",
+   "data_gb": 9999,
+   "price": 15.0,
+   "term_months": 18,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   }
+  },
+  {
+   "brand": "Tesco Mobile",
+   "network": "O2",
+   "data_gb": 250,
+   "price": 16.0,
+   "term_months": 12,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   }
+  },
+  {
+   "brand": "Talkmobile",
+   "network": "Vodafone",
+   "data_gb": 9999,
+   "price": 16.95,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   }
+  },
+  {
+   "brand": "iD Mobile",
+   "network": "Three",
+   "data_gb": 9999,
+   "price": 17.0,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   }
+  },
+  {
+   "brand": "Vodafone",
+   "network": "Vodafone",
+   "data_gb": 9999,
+   "price": 23.0,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "fixed",
+    "amount": 2.5,
+    "from": "2027-04-01"
+   }
+  }
+ ]
+}

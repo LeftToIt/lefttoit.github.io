@@ -1,0 +1,121 @@
+/* Left To It energy hub: shared page code. Reads the form (or the link), runs EnergyCalc live as you type,
+   shows the result as a bill and the same result as JSON for assistants. */
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var QS = Object.create(null); function dec(x) { try { return decodeURIComponent(x); } catch (e) { return x; } }
+  (location.search || '').replace(/^\?/, '').split('&').forEach(function (kv) {
+    if (!kv) return; var i = kv.indexOf('=');
+    QS[dec(i < 0 ? kv : kv.slice(0, i))] = dec((i < 0 ? '1' : kv.slice(i + 1)).replace(/\+/g, ' '));
+  });
+  var C = window.EnergyCalc;
+  function gbp(x) { return (x < 0 ? '-£' : '£') + Math.abs(Math.round(x)).toLocaleString('en-GB'); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function kwh(x) { return Math.round(x).toLocaleString('en-GB') + ' kWh'; }
+
+  function fillRegions(sel) {
+    var o = '<option value="">Not sure</option>';
+    Object.keys(C.REGIONS).forEach(function (k) { o += '<option value="' + k + '">' + esc(C.REGIONS[k]) + '</option>'; });
+    sel.innerHTML = o;
+  }
+  // Postcode to region: asks Octopus's public feed which electricity region a postcode is in. Nothing else is sent.
+  function regionFromPostcode(pc) {
+    pc = (pc || '').replace(/\s+/g, '').toUpperCase();
+    if (!pc) return Promise.resolve(null);
+    if (/^BT/.test(pc)) return Promise.resolve('NI'); // Northern Ireland: not under Ofgem's cap
+    return fetch('https://api.octopus.energy/v1/industry/grid-supply-points/?postcode=' + encodeURIComponent(pc))
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { var g = d && d.results && d.results[0] && d.results[0].group_id; return g ? g.replace(/^_/, '') : null; })
+      .catch(function () { return 'offline'; });
+  }
+  var NI_MSG = 'Northern Ireland has its own regulator and isn\u2019t covered by Ofgem\u2019s price cap, so these Great Britain figures don\u2019t apply to you.';
+  function wirePostcode(form, after) {
+    var pc = form.elements.postcode, st = $('status');
+    if (!pc) return;
+    pc.addEventListener('change', function () {
+      if (!pc.value.trim()) return;
+      st.className = ''; st.textContent = 'Finding your region…';
+      regionFromPostcode(pc.value).then(function (r) {
+        if (r && C.REGIONS[r]) { form.elements.region.value = r; st.textContent = 'Region: ' + C.REGIONS[r] + '.'; }
+        else if (r === 'NI') { st.className = 'err'; st.textContent = NI_MSG; }
+        else if (r === 'offline') { st.className = 'err'; st.textContent = 'The region lookup couldn\u2019t be reached. Pick your region from the list instead.'; }
+        else { st.className = 'err'; st.textContent = 'That postcode wasn’t found. Pick your region from the list instead.'; }
+        after();
+      });
+    });
+  }
+
+  function read(form) {
+    var p = {};
+    Array.prototype.forEach.call(form.elements, function (el) {
+      if (!el.name || el.name === 'postcode') return;
+      if (el.type === 'checkbox') p[el.name] = el.checked ? '1' : '0';
+      else if (el.value !== '') p[el.name] = el.value;
+    });
+    return p;
+  }
+  function prefill(form) {
+    var any = false;
+    Array.prototype.forEach.call(form.elements, function (el) {
+      if (!el.name || QS[el.name] === undefined) return;
+      any = true;
+      if (el.type === 'checkbox') el.checked = QS[el.name] === '1'; else el.value = QS[el.name];
+    });
+    return any;
+  }
+  /* Phone: a bar pinned to the bottom shows the headline result while the result itself is off screen. */
+  function peek(out) {
+    var a = document.createElement('a'); a.className = 'peek'; a.href = '#' + out.id; a.hidden = true; document.body.appendChild(a);
+    var seen = false;
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; a.hidden = seen || !a.innerHTML; }).observe(out);
+    return function () {
+      var b = out.querySelector('.total b, .stat b'), l = out.querySelector('.total span, .stat span');
+      var d = out.querySelector('[data-peek]');
+      a.innerHTML = b ? '<span>' + esc(d ? d.getAttribute('data-peek') : (l ? l.textContent : 'Your result')) + '</span><b>' + esc(b.textContent) + '</b>' : '';
+      a.hidden = seen || !b;
+    };
+  }
+  function debounce(fn, ms) { var t; return function () { clearTimeout(t); t = setTimeout(fn, ms); }; }
+
+  /* page: { tool, render(result, helpers) -> html, shape(params) -> params for calc } */
+  window.EnergyPage = function (page) {
+    var form = $('f'), out = $('out'), status = $('status');
+    if (form.elements.region) fillRegions(form.elements.region);
+    var touched = prefill(form);
+    var last = null, showPeek = peek(out), pcErr = '';
+    function run() {
+      var p = read(form);
+      if (page.shape) p = page.shape(p);
+      try { last = C[page.tool](p); } catch (err) { status.className = 'err'; status.textContent = 'That didn’t work: ' + err.message; return; }
+      last.example = !touched; if (pcErr && !form.elements.region.value) (last.warnings = last.warnings || []).push(pcErr);
+      last.page = location.origin + location.pathname;
+      last.checkedAt = new Date().toISOString();
+      out.innerHTML = (touched ? '' : '<p class="stamp">Example: a typical home. Type yours to update.</p>') +
+        (last.warnings && last.warnings.length ? '<p class="warnbox"><b>Check this:</b> ' + last.warnings.map(esc).join(' ') + '</p>' : '') +
+        page.render(last, { gbp: gbp, esc: esc, kwh: kwh }) +
+        '<p class="fine">Estimates, not quotes. Check with your supplier or installer before you decide.</p>' +
+        '<details class="data"><summary>Results as data</summary><pre id="results-json"></pre><button class="copy" id="copy" type="button">Copy results</button></details>';
+      $('results-json').textContent = JSON.stringify(last, null, 1);
+      $('copy').onclick = function () { navigator.clipboard && navigator.clipboard.writeText(JSON.stringify(last, null, 1)); this.textContent = 'Copied'; };
+      var notes = Array.prototype.filter.call(out.querySelectorAll('p.small'), function (x) { return !x.querySelector('b'); });
+      if (notes.length) { var d = document.createElement('details'); d.className = 'worked'; d.innerHTML = '<summary>How this was worked out</summary>'; notes.forEach(function (x) { d.appendChild(x); }); var fine = out.querySelector('.fine'); out.insertBefore(d, fine); }
+      out.hidden = false; showPeek();
+      // Your answers go in the page address, so a reload or a shared link brings them back.
+      try { if (touched && history.replaceState) { var q = []; Array.prototype.forEach.call(form.elements, function (el) {
+        if (!el.name || el.type === 'file' || el.type === 'submit' || el.type === 'button') return;
+        if (el.name === 'region' && form.elements.postcode && form.elements.postcode.value.trim()) return;
+        var x = el.type === 'checkbox' ? (el.checked ? '1' : '') : el.value.trim(); if (x !== '') q.push(el.name + '=' + encodeURIComponent(x)); });
+        history.replaceState(null, '', location.pathname + (q.length ? '?' + q.join('&') : '') + location.hash); } } catch (e) {}
+    }
+    var later = debounce(run, 200);
+    form.addEventListener('input', function (e) { if (e.target.name !== 'postcode') { touched = true; later(); } });
+    form.addEventListener('change', function (e) { if (e.target.name !== 'postcode') { touched = true; run(); } });
+    form.addEventListener('submit', function (e) { e.preventDefault(); touched = true; run(); });
+    wirePostcode(form, function () { touched = true; run(); });
+    if (QS.postcode && form.elements.postcode && !QS.region) {
+      form.elements.postcode.value = QS.postcode;
+      regionFromPostcode(QS.postcode).then(function (r) { if (r && C.REGIONS[r]) form.elements.region.value = r; else { status.className = 'err'; status.textContent = r === 'NI' ? NI_MSG : 'We couldn\u2019t find the postcode "' + QS.postcode + '", so this uses typical Great Britain prices. Pick your region from the list.'; pcErr = status.textContent; } run(); });
+    } else run();
+  };
+  window.EnergyUI = { NI_MSG: NI_MSG, $: $, QS: QS, gbp: gbp, esc: esc, kwh: kwh, regionFromPostcode: regionFromPostcode, fillRegions: fillRegions, peek: peek, wirePostcode: wirePostcode, debounce: debounce };
+})();

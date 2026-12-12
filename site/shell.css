@@ -1,0 +1,482 @@
+/* Left To It: the shared site shell (header, menu, find, breadcrumbs, footer) and the site's own pages
+   (home, tools, about). Every colour, face and radius comes from the Left To It design system:
+   Signal ground #FFD84A, ink #111111, card white, cream card #FFF7D1, dim #EBC22F, brake #B3261A.
+   Class names all start lti- so the pages' own styles never collide with these. */
+@font-face{font-family:"Archivo";src:url("/fonts/Archivo-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Archivo Condensed";src:url("/fonts/ArchivoCondensed-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("/fonts/IBMPlexMono-500.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("/fonts/IBMPlexMono-600.woff2") format("woff2");font-weight:600;font-display:swap}
+:root{--lti-y:#FFD84A;--lti-ink:#111111;--lti-card:#FFFFFF;--lti-cream:#FFF7D1;--lti-dim:#EBC22F;--lti-soft:#4D4000;--lti-brake:#B3261A;
+ --lti-disp:"Archivo Condensed","Arial Narrow",Impact,sans-serif;--lti-sans:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;--lti-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+ --lti-w:1180px;--lti-pad:clamp(16px,4vw,40px)}
+html{scroll-padding-top:84px}
+.lti-skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--lti-ink);color:var(--lti-y);font:600 14px/1 var(--lti-mono);padding:12px 14px;border-radius:8px;text-decoration:none}
+.lti-skip:focus{top:12px}
+.lti *,.lti *::before,.lti *::after{box-sizing:border-box}
+.lti :focus-visible{outline:3px solid var(--lti-ink);outline-offset:3px;border-radius:6px}
+.lti-dark :focus-visible{outline-color:var(--lti-y)}
+
+/* ---------- Header: sticky, on Signal ground, a 3px ink rule underneath ---------- */
+.lti-h{position:sticky;top:0;z-index:50;background:var(--lti-y);border-bottom:3px solid var(--lti-ink);margin:0;padding:0}
+.lti-h-in{max-width:var(--lti-w);margin:0 auto;padding:0 var(--lti-pad);height:64px;display:flex;align-items:center;gap:28px}
+.lti-logo{display:flex;align-items:center;color:var(--lti-ink);text-decoration:none;flex:none}
+.lti-logo svg{height:24px;width:auto;display:block}
+.lti-nav{display:flex;gap:4px;margin:0 0 0 auto;padding:0;list-style:none}
+.lti-nav a{display:flex;align-items:center;gap:8px;color:var(--lti-ink);text-decoration:none;font:700 16px/1 var(--lti-sans);padding:10px 12px;border-radius:999px;white-space:nowrap}
+.lti-nav a:hover{background:var(--lti-dim)}
+/* the signal dot: a solid dot marks where you are */
+.lti-nav a i{width:10px;height:10px;border-radius:50%;border:2.5px solid var(--lti-ink);display:none;flex:none}
+.lti-nav a[aria-current] i{display:block;background:var(--lti-ink)}
+.lti-btn-find{display:flex;align-items:center;gap:10px;background:var(--lti-ink);color:var(--lti-y);border:0;border-radius:999px;padding:11px 14px 11px 16px;font:600 14px/1 var(--lti-mono);cursor:pointer;flex:none}
+.lti-btn-find svg{width:16px;height:16px;flex:none}
+.lti-btn-find kbd{font:600 12px/1 var(--lti-mono);border:1.5px solid var(--lti-y);border-radius:5px;padding:3px 6px;color:var(--lti-y);background:none}
+.lti-btn-menu{display:none;background:none;border:2.5px solid var(--lti-ink);color:var(--lti-ink);border-radius:999px;padding:9px 14px;font:700 15px/1 var(--lti-sans);cursor:pointer}
+/* breadcrumbs, with the page's own Ad chip or extra link on the right */
+.lti-crumbs{max-width:var(--lti-cw,var(--lti-w));margin:0 auto;padding:14px var(--lti-pad) 0;font:600 13px/1.4 var(--lti-mono);display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap}
+.lti-crumbs ol{flex:1 1 auto;min-width:0}
+.lti-pagechip{background:var(--lti-ink);color:var(--lti-y);font:600 13px/1 var(--lti-mono);padding:6px 9px;border-radius:6px;white-space:nowrap}
+.lti-pagelink{color:var(--lti-ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;white-space:nowrap}
+.lti-crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 0}
+.lti-crumbs li{margin:0;display:flex;align-items:center;min-width:0}
+.lti-crumbs li+li::before{content:"/";margin:0 10px;opacity:.55}
+.lti-crumbs a{color:var(--lti-ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.lti-crumbs [aria-current]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:46ch;color:var(--lti-soft)}
+@media(max-width:900px){
+ .lti-nav,.lti-btn-find kbd,.lti-btn-find span{display:none}
+ .lti-btn-find{margin-left:auto;padding:11px 12px}
+ .lti-btn-menu{display:block}
+ .lti-h-in{height:58px;gap:10px}
+ .lti-logo svg{height:21px}
+}
+
+/* ---------- Phone menu: a full-height Night sheet with big condensed links ---------- */
+.lti-sheet{position:fixed;inset:0;z-index:80;background:var(--lti-ink);color:#fff;overflow-y:auto;padding:0 0 40px;transform:translateY(-100%);visibility:hidden;transition:transform .32s cubic-bezier(.2,.8,.2,1),visibility 0s .32s}
+.lti-sheet.lti-open{transform:none;visibility:visible;transition:transform .32s cubic-bezier(.2,.8,.2,1)}
+.lti-sheet-top{display:flex;align-items:center;justify-content:space-between;height:58px;padding:0 var(--lti-pad);border-bottom:3px solid var(--lti-y)}
+.lti-sheet-top svg{height:21px;width:auto;color:var(--lti-y)}
+.lti-sheet-close{background:var(--lti-y);color:var(--lti-ink);border:0;border-radius:999px;padding:10px 16px;font:700 15px/1 var(--lti-sans);cursor:pointer}
+.lti-sheet ul{list-style:none;margin:0;padding:8px var(--lti-pad) 0}
+.lti-sheet li{margin:0;border-bottom:1.5px solid #333}
+.lti-sheet li a{display:block;padding:18px 0 16px;color:var(--lti-y);text-decoration:none}
+.lti-sheet li a b{display:flex;align-items:center;gap:12px;font:900 46px/.9 var(--lti-disp);text-transform:uppercase;letter-spacing:-1px}
+.lti-sheet li a b i{width:14px;height:14px;border-radius:50%;border:3px solid var(--lti-y);flex:none}
+.lti-sheet li a[aria-current] b i{background:var(--lti-y)}
+.lti-sheet li a span{display:block;color:#ddd;font:500 15px/1.4 var(--lti-sans);margin-top:8px}
+.lti-sheet .lti-codebar{margin:22px var(--lti-pad) 0}
+
+/* ---------- Find: a quick search over every page ---------- */
+.lti-find{border:0;padding:0;margin:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%}
+.lti-find::backdrop{background:rgba(17,17,17,.55)}
+.lti-find-box{max-width:640px;margin:10vh auto 0;background:var(--lti-card);border:3px solid var(--lti-ink);border-radius:20px;overflow:hidden;box-shadow:8px 8px 0 var(--lti-ink)}
+.lti-find-top{display:flex;align-items:center;gap:12px;padding:6px 8px 6px 18px;border-bottom:3px solid var(--lti-ink)}
+.lti-find-top svg{width:20px;height:20px;flex:none}
+.lti-find-top input{flex:1;border:0;outline:0;font:600 20px/1.2 var(--lti-sans);padding:14px 0;background:none;color:var(--lti-ink);min-width:0}
+.lti-find-top button{background:var(--lti-ink);color:var(--lti-y);border:0;border-radius:999px;padding:9px 14px;font:600 13px/1 var(--lti-mono);cursor:pointer}
+.lti-find ul{list-style:none;margin:0;padding:8px;max-height:56vh;overflow-y:auto}
+.lti-find li{margin:0}
+.lti-find li a{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;padding:12px;border-radius:12px;color:var(--lti-ink);text-decoration:none}
+.lti-find li a[aria-selected="true"],.lti-find li a:hover{background:var(--lti-y)}
+.lti-find li em{grid-row:span 2;align-self:start;font:600 11px/1 var(--lti-mono);font-style:normal;background:var(--lti-ink);color:var(--lti-y);border-radius:5px;padding:5px 7px;margin-top:2px;min-width:62px;text-align:center}
+.lti-find li b{font:700 16px/1.3 var(--lti-sans)}
+.lti-find li small{font:500 14px/1.4 var(--lti-sans);color:#444}
+.lti-find-empty{padding:18px 20px;font:500 15px/1.5 var(--lti-sans)}
+@media(max-width:640px){.lti-find-box{margin:0;border-radius:0;border-width:0 0 3px;height:100%;box-shadow:none}.lti-find ul{max-height:none}}
+
+/* ---------- The Muse code bar (Ad), shared by home, menu and footer ---------- */
+.lti-codebar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--lti-ink);color:#fff;border-radius:16px;padding:14px 16px;font:500 15px/1.4 var(--lti-sans)}
+.lti-dark .lti-codebar,.lti-sheet .lti-codebar{background:var(--lti-y);color:var(--lti-ink)}
+.lti-ad{display:inline-block;background:var(--lti-y);color:var(--lti-ink);font:600 13px/1 var(--lti-mono);padding:6px 9px;border-radius:6px;flex:none}
+.lti-sheet .lti-ad,.lti-dark .lti-ad{background:var(--lti-ink);color:var(--lti-y)}
+.lti-codebar code{font:600 22px/1 var(--lti-mono);letter-spacing:1px;color:var(--lti-y);background:none;padding:0;user-select:all}
+.lti-sheet .lti-codebar code,.lti-dark .lti-codebar code{color:var(--lti-ink)}
+.lti-codebar p{margin:0;flex:1 1 220px;color:inherit}
+.lti-f .lti-codebar{margin-top:18px}
+.lti-f .lti-codebar p{color:var(--lti-ink)}
+.lti-f .lti-codebar a{color:inherit;text-decoration-color:currentColor}
+.lti-codebar a{color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.lti-copy{background:var(--lti-y);color:var(--lti-ink);border:0;border-radius:999px;padding:9px 14px;font:600 13px/1 var(--lti-mono);cursor:pointer;flex:none}
+.lti-sheet .lti-copy,.lti-dark .lti-copy{background:var(--lti-ink);color:var(--lti-y)}
+
+/* ---------- Footer: Night, with the wordmark set across the full width ---------- */
+.lti-f{background:var(--lti-ink);color:#fff;margin:56px 0 0;padding:56px 0 0;font:500 15px/1.5 var(--lti-sans);border:0}
+.lti-f-in{max-width:var(--lti-w);margin:0 auto;padding:0 var(--lti-pad)}
+.lti-f-cols{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:32px}
+.lti-f h2{font:900 26px/1 var(--lti-disp);text-transform:uppercase;letter-spacing:-.3px;color:var(--lti-y);margin:0 0 14px;padding:0;border:0}
+.lti-f p{margin:0 0 12px;color:#ddd}
+.lti-f ul{list-style:none;margin:0;padding:0}
+.lti-f li{margin:0 0 9px}
+.lti-f a{color:#fff;text-decoration:underline;text-decoration-color:#555;text-decoration-thickness:2px;text-underline-offset:4px}
+.lti-f a:hover{text-decoration-color:var(--lti-y)}
+.lti-f-fine{border-top:1.5px solid #333;margin-top:36px;padding:18px 0;font:500 13px/1.6 var(--lti-mono);color:#bbb;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+.lti-f a.lti-f-mark{display:block;color:var(--lti-y);text-decoration:none;padding:8px 0 0;line-height:0;overflow:hidden}
+.lti-f a.lti-f-mark svg{width:100%;height:auto;display:block;margin-bottom:-1.2%}
+@media(max-width:900px){.lti-f-cols{grid-template-columns:1fr 1fr}.lti-f-about{grid-column:1/-1}}
+@media(max-width:480px){.lti-f-cols{grid-template-columns:1fr}}
+
+/* ---------- Site pages (home, tools, about) ---------- */
+.lti-page{background:var(--lti-y);color:var(--lti-ink);font:500 17px/1.55 var(--lti-sans);margin:0;-webkit-text-size-adjust:100%}
+.lti-wrap{max-width:var(--lti-w);margin:0 auto;padding:0 var(--lti-pad)}
+.lti-hook{font:900 clamp(54px,9.2vw,132px)/.86 var(--lti-disp);text-transform:uppercase;letter-spacing:-.02em;margin:0;color:var(--lti-ink)}
+.lti-h2{font:900 clamp(38px,5vw,64px)/.9 var(--lti-disp);text-transform:uppercase;letter-spacing:-.015em;margin:0}
+.lti-lead{font:600 clamp(18px,1.6vw,21px)/1.45 var(--lti-sans);margin:0;max-width:34ch}
+.lti-label{font:600 13px/1.2 var(--lti-mono);letter-spacing:2px;text-transform:uppercase;margin:0 0 12px}
+.lti-btn{display:inline-flex;align-items:center;gap:10px;background:var(--lti-ink);color:var(--lti-y);text-decoration:none;border-radius:999px;padding:15px 22px;font:700 17px/1 var(--lti-sans);border:2.5px solid var(--lti-ink)}
+.lti-btn.lti-ghost{background:none;color:var(--lti-ink)}
+.lti-btn:hover{background:var(--lti-card);color:var(--lti-ink)}
+.lti-btn.lti-ghost:hover{background:var(--lti-ink);color:var(--lti-y)}
+
+/* hero: the hook on the left, a working prompt card on the right */
+.lti-hero{display:grid;grid-template-columns:1fr 1.1fr;grid-template-areas:'hook hook' 'lead ticket';column-gap:clamp(28px,5vw,72px);row-gap:28px;align-items:start;padding:clamp(28px,5vw,64px) 0 clamp(28px,5vw,48px)}
+.lti-hero .lti-hook{grid-area:hook;font-size:clamp(52px,10.4vw,136px)}
+.lti-hero-l{grid-area:lead;display:flex;flex-direction:column;gap:24px;padding-top:6px}
+.lti-hero .lti-ticket{grid-area:ticket;margin-top:-4px}
+.lti-ctas{display:flex;flex-wrap:wrap;gap:10px}
+.lti-ticket{background:var(--lti-card);border:3px solid var(--lti-ink);border-radius:22px;overflow:hidden;transform:rotate(1.2deg);box-shadow:8px 8px 0 var(--lti-ink)}
+.lti-ticket-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:3px solid var(--lti-ink);font:600 13px/1.2 var(--lti-mono);letter-spacing:1.5px;text-transform:uppercase}
+.lti-ticket-top .lti-dots{display:flex;gap:6px}
+.lti-dots i{width:12px;height:12px;border-radius:50%;border:2.5px solid var(--lti-ink);display:block}
+.lti-dots i.on{background:var(--lti-ink)}
+.lti-ticket pre{margin:0;padding:18px 20px 6px;font:500 15px/1.6 var(--lti-mono);white-space:pre-wrap;color:var(--lti-ink);background:none}
+.lti-ticket mark{background:linear-gradient(var(--lti-y),var(--lti-y)) no-repeat 0 0/100% 100%;color:var(--lti-ink);padding:0;border-radius:2px;box-shadow:0 0 0 2px var(--lti-y)}
+.lti-ticket-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px 18px}
+.lti-result{display:flex;align-items:baseline;gap:10px}
+.lti-result b{font:900 54px/.9 var(--lti-disp);letter-spacing:-.02em}
+.lti-result span{font:600 13px/1.3 var(--lti-mono);max-width:16ch}
+.lti-ticket .lti-copy{background:var(--lti-ink);color:var(--lti-y)}
+@media (prefers-reduced-motion:no-preference){
+ .lti-ticket mark{animation:lti-mark .5s cubic-bezier(.2,.8,.2,1) both}
+ .lti-ticket mark:nth-of-type(1){animation-delay:.45s}.lti-ticket mark:nth-of-type(2){animation-delay:.75s}.lti-ticket mark:nth-of-type(3){animation-delay:1.05s}.lti-ticket mark:nth-of-type(4){animation-delay:1.35s}
+ @keyframes lti-mark{from{background-size:0 100%}to{background-size:100% 100%}}
+}
+@media(max-width:900px){.lti-hero{grid-template-columns:1fr;grid-template-areas:'hook' 'lead' 'ticket'}.lti-ticket{transform:none;box-shadow:6px 6px 0 var(--lti-ink);margin-right:6px}}
+
+/* section heads */
+.lti-sec{padding:clamp(40px,6vw,80px) 0 0}
+.lti-sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin:0 0 24px;flex-wrap:wrap}
+.lti-sec-head p{margin:8px 0 0;max-width:52ch;font-size:17px}
+.lti-more{font:700 16px/1 var(--lti-sans);color:var(--lti-ink);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px;white-space:nowrap}
+
+/* job cards: result first, then the job */
+.lti-jobs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;margin:0;padding:0}
+.lti-jobs li{margin:0;display:flex}
+.lti-job{flex:1;display:flex;flex-direction:column;gap:10px;background:var(--lti-card);border:2.5px solid var(--lti-ink);border-radius:18px;padding:18px 18px 16px;color:var(--lti-ink);text-decoration:none;transition:transform .15s,box-shadow .15s}
+.lti-job:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--lti-ink)}
+.lti-job .lti-stamp{align-self:flex-start;font:900 40px/.9 var(--lti-disp);letter-spacing:-.01em;text-transform:uppercase}
+.lti-job .lti-stamp small{display:block;font:600 12px/1.3 var(--lti-mono);letter-spacing:.5px;text-transform:none;margin-top:6px;color:var(--lti-soft)}
+.lti-job h3{font:800 19px/1.25 var(--lti-sans);margin:0}
+.lti-job p{margin:0;font-size:15px;line-height:1.45;color:#333}
+.lti-job .lti-meta{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;align-items:center;font:600 12px/1.2 var(--lti-mono);letter-spacing:1px;text-transform:uppercase}
+.lti-job.lti-feature{background:var(--lti-ink);color:#fff}
+.lti-job.lti-feature p{color:#ddd}.lti-job.lti-feature .lti-dots i{border-color:var(--lti-y)}.lti-job.lti-feature .lti-dots i.on{background:var(--lti-y)}.lti-job.lti-feature .lti-stamp{color:var(--lti-y)}.lti-job.lti-feature .lti-stamp small{color:#ccc}
+@media(max-width:900px){.lti-jobs{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.lti-jobs{grid-template-columns:1fr}}
+
+/* the three-part story */
+.lti-parts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:3px solid var(--lti-ink);border-radius:22px;overflow:hidden;background:var(--lti-card);list-style:none;margin:0;padding:0}
+.lti-parts li{margin:0;border-left:3px solid var(--lti-ink)}
+.lti-parts li:first-child{border-left:0}
+.lti-parts a{display:flex;flex-direction:column;gap:10px;height:100%;padding:22px 22px 24px;color:var(--lti-ink);text-decoration:none}
+.lti-parts a:hover{background:var(--lti-cream)}
+.lti-parts .lti-n{font:900 64px/.8 var(--lti-disp)}
+.lti-parts h3{font:900 30px/.95 var(--lti-disp);text-transform:uppercase;margin:0}
+.lti-parts p{margin:0;font-size:15px;line-height:1.45}
+@media(max-width:800px){.lti-parts{grid-template-columns:1fr}.lti-parts li{border-left:0;border-top:3px solid var(--lti-ink)}.lti-parts li:first-child{border-top:0}}
+
+/* energy band: Night */
+.lti-band{background:var(--lti-ink);color:#fff;border-radius:28px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(24px,4vw,56px)}
+.lti-band .lti-h2{color:var(--lti-y)}
+.lti-band p{color:#ddd;margin:14px 0 22px}
+.lti-band .lti-btn{background:var(--lti-y);color:var(--lti-ink);border-color:var(--lti-y)}
+.lti-band .lti-btn:hover{background:#fff;border-color:#fff}
+.lti-tools{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lti-tools li{margin:0;display:flex}
+.lti-tools a{flex:1;display:flex;flex-direction:column;gap:4px;border:2px solid #444;border-radius:14px;padding:14px 16px;color:#fff;text-decoration:none}
+.lti-tools a:hover{border-color:var(--lti-y);background:#1c1c1c}
+.lti-tools b{font:800 17px/1.25 var(--lti-sans);color:var(--lti-y)}
+.lti-tools span{font-size:14px;line-height:1.4;color:#ccc}
+.lti-tools a.lti-big{grid-column:1/-1;background:var(--lti-y);border-color:var(--lti-y)}
+.lti-tools a.lti-big b{color:var(--lti-ink);font:900 30px/.95 var(--lti-disp);text-transform:uppercase}
+.lti-tools a.lti-big span{color:var(--lti-ink)}
+@media(max-width:900px){.lti-band{grid-template-columns:1fr}}
+@media(max-width:520px){.lti-tools{grid-template-columns:1fr}}
+
+/* codes teaser */
+.lti-split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.lti-panel{background:var(--lti-card);border:2.5px solid var(--lti-ink);border-radius:22px;padding:24px}
+.lti-panel h3{font:900 32px/.95 var(--lti-disp);text-transform:uppercase;margin:0 0 10px}
+.lti-panel p{margin:0 0 16px}
+.lti-panel.lti-cream{background:var(--lti-cream)}
+@media(max-width:800px){.lti-split{grid-template-columns:1fr}}
+.lti-small{font:500 13px/1.55 var(--lti-mono);color:var(--lti-soft);margin:12px 0 0}
+
+/* simple list pages (tools, about) */
+.lti-pagehead{padding:clamp(24px,5vw,56px) 0 24px;display:flex;flex-direction:column;gap:18px}
+.lti-pagehead .lti-hook{font-size:clamp(48px,7vw,96px)}
+.lti-prose{max-width:68ch}
+.lti-prose h2{font:900 34px/.95 var(--lti-disp);text-transform:uppercase;margin:36px 0 12px}
+.lti-prose p,.lti-prose li{font-size:18px}
+.lti-prose ul{margin:0 0 16px 22px;padding:0}
+.lti-prose a{color:var(--lti-ink);text-decoration-thickness:2px;text-underline-offset:3px}
+/* pages with the energy checkers' phone bottom bar (.peek): leave room so it never covers the footer */
+@media(max-width:900px){body:has(.peek) .lti-f{padding-bottom:84px}}
+.lti-find-top input:focus,.lti-find-top input:focus-visible{outline:0}
+.lti-find-top input::-webkit-search-cancel-button{display:none}
+
+/* the page's Ad chip, first in the header (brand kicker row: chip, wordmark, label) */
+.lti-hchip{flex:none;background:var(--lti-ink);color:var(--lti-y);font:600 13px/1 var(--lti-mono);padding:7px 9px;border-radius:6px;white-space:nowrap;order:-1}
+.lti-h-in .lti-hchip+.lti-skip+.lti-logo{margin-left:-14px}
+@media(max-width:900px){.lti-hchip-more{display:none}.lti-h-in .lti-hchip+.lti-skip+.lti-logo{margin-left:0}}
+.lti-codebar:not(:has(code)) {font-size:15px}
+
+.lti-f-follow{margin-top:32px;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 24px}.lti-f-follow h2{margin:0}.lti-f-follow ul{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0;padding:0;list-style:none}
+/* phone first screen: show the real result (the ticket) sooner, like the best money apps do */
+@media(max-width:600px){.lti-hero{row-gap:18px;padding-top:22px}.lti-hero-l{gap:16px}.lti-hero-l .lti-lead,.lti-hero-l p{font-size:17px;line-height:1.45}.lti-ctas{flex-wrap:nowrap;gap:8px}.lti-ctas .lti-btn{padding:13px 15px;font-size:15px;white-space:nowrap}.lti-hero .lti-ticket pre{max-height:7.6em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}}
+/* Q&A drop-downs: the answer is in the line you see; the detail opens under it */
+.lti-qa details{border-top:2.5px solid var(--lti-ink);padding:16px 0}.lti-qa details:last-child{border-bottom:2.5px solid var(--lti-ink)}
+.lti-qa summary{cursor:pointer;list-style:none;font:800 19px/1.35 var(--lti-sans);display:flex;justify-content:space-between;gap:16px}
+.lti-qa summary::-webkit-details-marker{display:none}.lti-qa summary::after{content:'+';font:700 22px/1 var(--lti-mono);flex:none}
+.lti-qa details[open] summary::after{content:'\2212'}.lti-qa details>*:not(summary){margin:12px 0 0}
+.tldr-more{margin-top:8px}.tldr-more summary{cursor:pointer;list-style:none;display:inline-flex;gap:8px;font:600 13px/1 var(--lti-mono);color:var(--lti-y);text-decoration:underline;text-underline-offset:3px}
+.tldr-more summary::-webkit-details-marker{display:none}.tldr-more summary::after{content:'+'}.tldr-more[open] summary::after{content:'\2212'}.tldr-more p{margin:8px 0 0}
+/* guides page as a card grid */
+main.lti-gwide>h1,main.lti-gwide>.lead,main.lti-gwide>.kicker,main.lti-gwide>.adtop{max-width:760px}
+.lti-gsec{margin:40px 0 0}.lti-gsec-head{max-width:760px;margin-bottom:16px}
+.lti-gsec-head .kicker{margin:0 0 6px}.lti-gsec-head h2{font:900 clamp(30px,4.4vw,44px)/1 var(--lti-disp);text-transform:uppercase;margin:0 0 8px}.lti-gsec-head p{margin:0}
+main.lti-gwide>.btn{margin-top:40px}
+/* laptops: the find button reads as a search box (Wirecutter, The Pudding) */
+@media(min-width:1100px){.lti-btn-find{min-width:250px;background:var(--lti-card);color:var(--lti-soft);border:2.5px solid var(--lti-ink);padding:9px 10px 9px 14px;font-weight:500}.lti-btn-find svg{color:var(--lti-ink)}.lti-btn-find kbd{margin-left:auto;border-color:var(--lti-ink);color:var(--lti-ink)}.lti-btn-find:hover{box-shadow:4px 4px 0 var(--lti-ink)}}
+@media(max-width:600px){.lti-crumbs .lti-pagelink{display:none}}
+
+/* 'Updated' date in the breadcrumb row (12 Dec 2026) */
+.lti-updated{font-size:13px;color:#555;white-space:nowrap;margin-left:auto;padding-left:12px}
+.lti-updated+.lti-pagelink{margin-left:16px}
+@media(max-width:600px){.lti-updated{font-size:12px}}
+
+/* Energy pages: today's Agile line (12 Dec 2026) */
+.lti-today{max-width:var(--lti-cw,1132px);margin:0 auto;padding:0 16px}
+.lti-today p{margin:6px 0 10px;padding:8px 12px;border:2px solid #111;border-radius:10px;background:#fff;font-size:14px;line-height:1.4}
+
+/* calm (12 Dec 2026): progressive disclosure */
+.lti-check{max-width:var(--lti-cw,1132px);margin:0 auto;padding:0 16px}
+.lti-check p{margin:2px 0 8px;font-size:13px;line-height:1.35;color:#333}
+main.lti-guide .lti-fold{padding-top:0;padding-bottom:0}
+main.lti-guide .lti-fold>details>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
+main.lti-guide .lti-fold>details>summary::-webkit-details-marker{display:none}
+main.lti-guide .lti-fold>details>summary h2{margin:0}
+main.lti-guide .lti-fold>details>summary::after{content:"+";font:700 28px/1 var(--lti-disp,sans-serif);flex:none}
+main.lti-guide .lti-fold>details[open]>summary::after{content:"\2212"}
+main.lti-guide .lti-fold>details[open]{padding-bottom:18px}
+main.lti-guide .strip{display:block;background:#fff;border:2px solid #111;border-radius:14px;padding:2px 14px}
+main.lti-guide .strip div{border:0;border-radius:0;background:none;padding:8px 0;font-size:14px}
+main.lti-guide .strip div+div{border-top:1px solid #e3e3e3}
+main.lti-guide .strip span{display:inline;margin:0 8px 0 0;font-size:11px}
+@media(max-width:600px){main.lti-guide h1{font-size:clamp(32px,9vw,40px)}}
+.lti-after{margin:18px 0 0}
+.lti-showall{margin-top:14px}
+.lti-showall>summary{display:inline-block;cursor:pointer;list-style:none;font-weight:700;border:2px solid #111;border-radius:999px;padding:10px 20px;background:#fff}
+.lti-showall>summary::-webkit-details-marker{display:none}
+.lti-showall[open]>summary{display:none}
+.lti-showall>.lti-jobs{margin-top:0}
+@media(max-width:600px){
+ .lti-jobs .lti-job p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+ .lti-fcol>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #333;padding:12px 0}
+ .lti-fcol>summary::-webkit-details-marker{display:none}
+ .lti-fcol>summary h2{margin:0!important}
+ .lti-fcol>summary::after{content:"+";color:var(--lti-y);font-size:24px}
+ .lti-fcol[open]>summary::after{content:"\2212"}
+ .lti-fcol ul{padding-bottom:10px!important}
+}
+@media(min-width:601px){.lti-fcol>summary{list-style:none;pointer-events:none}.lti-fcol>summary::-webkit-details-marker{display:none}}
+
+/* Copy code buttons on Codes and links (12 Dec 2026) */
+.lti-copycode{display:inline-block;margin-top:10px;font:600 13px/1 var(--lti-mono,monospace);background:#111;color:#FFD84A;border-radius:999px;padding:9px 14px;cursor:pointer;min-height:20px}
+.lti-copycode:focus-visible{outline:3px solid #111;outline-offset:2px}
+
+/* ---------- 12 Dec 2026 UX research pass ---------- */
+/* Phones and tablets: the four sections stay visible as a row under the logo, not only behind "Menu"
+   (NN/g: hidden menus get used far less). The row scrolls sideways if it ever runs out of room. */
+@media(max-width:900px){
+ .lti-h-in{flex-wrap:wrap;height:auto;padding-top:8px;row-gap:0}
+ .lti-logo,.lti-btn-find,.lti-btn-menu{margin-top:1px;margin-bottom:1px}
+ .lti-nav{display:flex;order:9;flex:0 0 100%;margin:2px 0 0;padding:0 0 5px;gap:0 2px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .lti-nav::-webkit-scrollbar{display:none}
+ .lti-nav a{font-size:15px;padding:9px 11px;min-height:38px}
+ .lti-nav a:first-child{margin-left:-11px}
+ html{scroll-padding-top:116px}
+}
+/* Phones: reading text at 19px (GOV.UK's phone body size); small print stays small */
+@media(max-width:600px){
+ main.lti-guide .card p,main.lti-guide .card li,main.lti-guide .card dd,main.lti-guide .lead{font-size:19px;line-height:1.5}
+ main.lti-guide .card summary{font-size:18px}
+ .lti-prose p,.lti-prose li{font-size:19px;line-height:1.5}
+ .lti-lead,.lti-hero-l .lti-lead,.lti-hero-l p{font-size:18px}
+ .lti-job p,.lti-parts p{font-size:16px}
+}
+/* very small phones (360px and under): the four section links fit without scrolling; hero buttons wrap instead of running off the screen */
+@media(max-width:380px){.lti-nav a{font-size:14px;padding:9px 8px}.lti-nav a:first-child{margin-left:-8px}.lti-ctas{flex-wrap:wrap}.lti-hero .lti-hook{font-size:clamp(40px,12vw,52px)}}
+
+/* ---------- 12 Dec 2026: smooth feel (transitions and button feedback) ----------
+   Shared tokens the energy pages can reuse: --lti-ease, --lti-fast (150ms), --lti-med (220ms), class .lti-press.
+   Everything here switches off under prefers-reduced-motion (bottom of this block). */
+:root{--lti-ease:cubic-bezier(.2,.8,.2,1);--lti-fast:150ms;--lti-med:220ms}
+html{-webkit-tap-highlight-color:transparent}
+
+/* 1. Page to page: a quick cross-fade instead of a white flash (Chrome, Edge, Safari 18.2+; others just load) */
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+::view-transition-old(root),::view-transition-new(root){animation-duration:180ms;animation-timing-function:var(--lti-ease)}
+.lti-h{view-transition-name:lti-header}   /* the header stays put while the page underneath changes */
+
+/* 2. Every button and tappable card answers a press: colour eases, it sinks slightly, it springs back */
+.lti a,.lti button,main a,main button,main summary,.lti-press{transition:background-color var(--lti-fast) var(--lti-ease),color var(--lti-fast) var(--lti-ease),border-color var(--lti-fast) var(--lti-ease),box-shadow var(--lti-fast) var(--lti-ease),transform var(--lti-fast) var(--lti-ease),opacity var(--lti-fast) var(--lti-ease)}
+.lti-btn,.btn,.lti-btn-find,.lti-btn-menu,.lti-sheet-close,.lti-copy,.copy,.lti-copycode,main button,.lti-press{touch-action:manipulation}
+.lti-btn:active,.btn:active,.lti-btn-find:active,.lti-btn-menu:active,.lti-sheet-close:active,.lti-copy:active,.copy:active,.lti-copycode:active,main button:active,.lti-press:active{transform:scale(.96)}
+.lti-nav a:active,.lti-crumbs a:active,.lti-f a:active{opacity:.6}
+/* whole-card links: lift a touch on hover (mouse only), press down on tap */
+@media (hover:hover){a.lti-job:hover,a.card:hover,.lti-tools a:hover,.lti-grid a:hover{transform:translateY(-2px)}}
+a.lti-job:active,a.card:active,.lti-tools a:active,.lti-grid a:active{transform:translateY(1px) scale(.99)}
+
+/* 3. Copy buttons: a short pop when "Copied" appears */
+@keyframes lti-pop{0%{transform:scale(.9)}60%{transform:scale(1.05)}100%{transform:none}}
+.lti-copied,main button.ok{animation:lti-pop 260ms var(--lti-ease)}
+
+/* 4. Drop-downs open and close smoothly (Chrome/Edge 131+; elsewhere they open instantly, as before) */
+:root{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow-y:clip;transition:block-size var(--lti-med) var(--lti-ease),content-visibility var(--lti-med) allow-discrete}
+details[open]::details-content{block-size:auto}
+summary::after,summary::marker{transition:transform var(--lti-med) var(--lti-ease)}
+
+/* 5. Leaving the page: a slim yellow bar at the top shows the next page is coming (shell.js adds .lti-going) */
+.lti-going-bar{position:fixed;top:0;left:0;height:3px;width:100%;z-index:200;background:var(--lti-ink);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+.lti-going .lti-going-bar{transform:scaleX(.8);transition:transform 1.6s var(--lti-ease)}
+
+/* 6. Keyboard users: the focus ring glides in rather than snapping */
+.lti :focus-visible,main :focus-visible{transition:outline-offset var(--lti-fast) var(--lti-ease)}
+
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after,::details-content{transition-duration:0s !important;animation-duration:0s !important;animation-iteration-count:1 !important}
+ .lti-btn:active,.btn:active,main button:active,.lti-press:active,a.lti-job:active,a.card:active{transform:none}
+}
+
+/* ---------- 12 Dec 2026: "Ask your own assistant" box (every page) ---------- */
+.lti-ask{max-width:760px;margin:40px auto 24px;padding:20px 22px 22px;background:var(--lti-ink);color:#fff;border-radius:18px;box-sizing:border-box}
+.lti-ask h2{margin:0 0 6px;font:800 22px/1.15 var(--lti-sans);color:var(--lti-y)}
+.lti-ask p{margin:0 0 10px;font-size:15px;line-height:1.45;color:#ddd}
+.lti-ask blockquote{margin:0 0 14px;padding:12px 14px;border-left:4px solid var(--lti-y);background:#1d1d1d;border-radius:8px;font:500 15px/1.5 var(--lti-mono);color:#fff}
+.lti-ask .lti-copy{background:var(--lti-y);color:var(--lti-ink);border:0;border-radius:999px;padding:12px 18px;min-height:44px;font:700 15px/1 var(--lti-sans);cursor:pointer}
+@media(max-width:600px){.lti-ask{margin:32px 16px 20px;padding:18px}.lti-ask blockquote{font-size:15px}}
+
+/* ---------- 12 Dec 2026: dark mode, the Left To It "Night" look (follows the phone's setting) ----------
+   Ink ground, warm off-white text, Signal yellow for accents and the header. Only on pages built with class
+   "lti-dm" on <html> (not the energy checkers, which the energy thread styles). */
+@media (prefers-color-scheme:dark){
+html.lti-dm{color-scheme:dark;--dm-bg:#121211;--dm-card:#1f1e1a;--dm-line:#45412f;--dm-tx:#f3efe2;--dm-tx2:#c9c3ad;--dm-cream:#2b2717}
+html.lti-dm body{background:var(--dm-bg)!important;color:var(--dm-tx)!important}
+/* shell */
+html.lti-dm .lti-crumbs a,html.lti-dm .lti-pagelink{color:var(--dm-tx)}
+html.lti-dm .lti-crumbs [aria-current],html.lti-dm .lti-updated{color:var(--dm-tx2)}
+html.lti-dm .lti-pagechip{background:var(--lti-y);color:var(--lti-ink)}
+html.lti-dm .lti-check p{color:var(--dm-tx2)}
+html.lti-dm .lti-today p{background:var(--dm-card);border-color:var(--dm-line);color:var(--dm-tx)}
+html.lti-dm .lti-ask{background:var(--dm-card);border:2px solid var(--dm-line)}
+/* home and site pages */
+html.lti-dm .lti-job,html.lti-dm .lti-parts>*,html.lti-dm .lti-panel,html.lti-dm .lti-card,html.lti-dm .lti-codebar{background:var(--dm-card)!important;color:var(--dm-tx)!important;border-color:var(--dm-line)!important}
+html.lti-dm .lti-panel.lti-cream{background:var(--dm-cream)!important}
+html.lti-dm .lti-job p,html.lti-dm .lti-parts p,html.lti-dm .lti-sec-head p,html.lti-dm .lti-after{color:var(--dm-tx2)!important}
+html.lti-dm main a:not([class]),html.lti-dm .lti-prose a{color:var(--dm-tx)}
+/* guides (shared guide template) */
+html.lti-dm .stat,html.lti-dm .strip div,html.lti-dm .card,html.lti-dm .btn,html.lti-dm .g,html.lti-dm .lvl{background:var(--dm-card)!important;color:var(--dm-tx)!important;border-color:var(--dm-line)!important}
+html.lti-dm .stat{box-shadow:6px 6px 0 var(--lti-y)}
+html.lti-dm .tldr,html.lti-dm .copy,html.lti-dm .next{background:#000!important;border:2px solid var(--dm-line)}
+html.lti-dm .ad{background:var(--dm-cream)!important;border-color:var(--lti-y)!important}
+html.lti-dm .btn:hover,html.lti-dm .btn:active,html.lti-dm .g:hover,html.lti-dm .g:active{background:var(--lti-y)!important;color:#111!important}
+html.lti-dm main a{color:inherit}
+html.lti-dm code{background:var(--dm-cream);color:var(--lti-y)}
+html.lti-dm em{color:var(--dm-tx2)}
+html.lti-dm .fine{color:var(--dm-tx2)!important}
+html.lti-dm th,html.lti-dm td,html.lti-dm .faq details,html.lti-dm footer,html.lti-dm details.cat{border-color:var(--dm-line)!important}
+html.lti-dm .lvl h3 .n{color:#111;border-color:var(--lti-y)}
+html.lti-dm .wm,html.lti-dm .top a{color:var(--dm-tx)}
+/* codes and links page */
+html.lti-dm a.l,html.lti-dm div.l,html.lti-dm .find{background:var(--dm-card)!important;color:var(--dm-tx)!important;border-color:var(--dm-line)!important}
+html.lti-dm a.l:hover,html.lti-dm a.l:active{background:var(--lti-y)!important;color:#111!important}
+html.lti-dm .find input{color:var(--dm-tx)}
+html.lti-dm .code,html.lti-dm a.guides{background:#000!important;border:2px solid var(--dm-line)}
+html.lti-dm a.o:not(.y){color:var(--dm-tx);border-color:var(--dm-tx2)}
+html.lti-dm .chip{background:var(--lti-y);color:#111}
+}
+@media (prefers-color-scheme:dark){html.lti-dm .lti-hook{color:var(--lti-y)}html.lti-dm main small,html.lti-dm .lti-small{color:var(--dm-tx2)!important}html.lti-dm .lti-codebar p,html.lti-dm .lti-codebar a{color:var(--dm-tx)!important}html.lti-dm .lti-codebar code{color:var(--lti-y)!important;background:#000!important}}
+@media (prefers-color-scheme:dark){html.lti-dm .lti-ticket{color:#111}}
+@media (prefers-color-scheme:dark){html.lti-dm .lti-ghost{color:var(--dm-tx);border-color:var(--dm-tx)}html.lti-dm .lti-dark .lti-ghost,html.lti-dm .lti-ticket .lti-ghost{color:inherit;border-color:currentColor}}
+@media (prefers-color-scheme:dark){html.lti-dm .lti-hero .lti-btn:not(.lti-ghost){background:var(--lti-y);color:#111;border-color:var(--lti-y)}}
+/* five sections now (Phone added): tighter row on phones so all fit */
+@media(max-width:430px){.lti-nav a{font-size:14px;padding:9px 7px}.lti-nav a:first-child{margin-left:-7px}}
+@media (prefers-color-scheme:dark){html.lti-dm .lti-showall>summary{color:var(--dm-tx)!important;border-color:var(--dm-line)!important;background:var(--dm-card)!important}}
+@media(max-width:430px){.lti-nav a{font-size:13.5px;padding:9px 6px;gap:5px}.lti-nav a:first-child{margin-left:-6px}.lti-nav a i{width:8px;height:8px}}
+:root{color-scheme:only light}   /* 12 Dec 16:21: brand colours always, no dark version */
+
+/* ---------- 12 Dec 2026: codes and links in plain view, one tap to copy ---------- */
+.lti-jobs>li{display:flex;flex-direction:column}
+.lti-cardcode{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:-6px 0 0;padding:16px 14px 12px;background:#111;color:#fff;border-radius:0 0 18px 18px;font:600 13px/1.3 var(--lti-mono)}
+.lti-cardcode .lti-ad{background:var(--lti-y);color:#111;padding:4px 7px;border-radius:5px}
+.lti-cardcode .lti-cc-l{color:#ccc}
+.lti-cardcode b{color:var(--lti-y);font:600 16px/1.2 var(--lti-mono);letter-spacing:.5px;user-select:all;word-break:break-all}
+.lti-cardcode .lti-copycode{margin:0 0 0 auto;background:var(--lti-y);color:#111;border:0}
+button.lti-copycode{border:0;min-height:36px}
+.lti-cc-inline{margin:0 0 0 8px!important;vertical-align:middle;padding:8px 12px!important}
+div.l.lr{position:relative;border-style:solid;align-items:flex-start;padding-right:62px;cursor:pointer}
+div.l.lr:hover{background:#111;color:#fff}
+div.l.lr .t{min-width:0}
+.lr-name{color:inherit;text-decoration:none}
+.lr-name::after{content:"";position:absolute;inset:0;border-radius:16px}   /* tap anywhere on the card: straight to the provider */
+.lr-url{display:block;margin-top:6px;font:500 12.5px/1.4 var(--lti-mono);word-break:break-all;opacity:.8}
+.lr-code{position:relative;z-index:2;display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:8px}
+.lr-code b{font:600 18px/1.2 var(--lti-mono);background:#111;color:var(--lti-y);padding:6px 10px;border-radius:8px;user-select:all}
+.lr-code .lti-copycode{margin-top:0}
+.lr-copy{position:absolute;top:10px;right:10px;z-index:2;min-width:42px;height:42px;padding:0 10px;border:0;border-radius:12px;background:#111;color:var(--lti-y);font:600 12px/1 var(--lti-mono);cursor:pointer}
+div.l.lr:hover .lr-copy{background:var(--lti-y);color:#111}
+.lr-copy:empty::before,.lr-copy:empty::after{content:"";position:absolute;width:13px;height:15px;border:2px solid currentColor;border-radius:3px}
+.lr-copy:empty::before{left:12px;top:10px;opacity:.6}
+.lr-copy:empty::after{left:17px;top:15px;background:inherit}
+.lr-musecopy{background:var(--lti-y)!important;color:#111!important;margin:6px 0 4px!important}
+div.l.lr .t{flex:1;font-weight:700}div.l.lr .n{display:block;font-weight:500;font-size:14px;line-height:1.4;margin-top:4px}
+/* 12 Dec 2026: free checkers at the top of the codes and links page */
+.lti-freetools{margin:18px 0 8px}.lti-freetools a{display:block;background:#111;color:#fff;text-decoration:none;border-radius:16px;padding:14px 16px;margin-bottom:10px}.lti-freetools a b{display:block;color:var(--lti-y);font:900 22px/1.05 var(--lti-disp);text-transform:uppercase}.lti-freetools a span{display:block;font-size:14px;line-height:1.4;margin-top:4px;color:#ddd}
+
+/* Mobile first (12 Dec 2026 16:43): the first phone screen holds the useful thing; no table ever scrolls sideways */
+main .lti-mf .lti-today,main .lti-mf .lti-check{max-width:none;padding:0;margin:0}
+main .lti-mf{margin:12px 0 4px}main .lti-mf .adtop{margin:10px 0}
+.lti-upd-m{display:none}
+@media(max-width:600px){
+ body:not(.lti-nomf) .lti-crumbrow{display:none}
+ .lti-upd-m{display:block;margin:0 0 6px;font:500 12px/1.3 var(--lti-mono);color:#3F3C2C}
+ main.lti-guide>.kicker,main.lti-gwide>.kicker{display:none}
+ main.lti-guide h1,main.lti-gwide>h1{font-size:clamp(26px,7.6vw,32px);line-height:1.02;margin-top:12px}
+ main.lti-guide>.stat{padding-top:10px;padding-bottom:10px}
+ main.lti-guide .adtop,main.lti-gwide .adtop{font-size:14px;line-height:1.35;padding:8px 10px}
+ .lti-freetools{margin:10px 0 6px}.lti-freetools .sec{margin-bottom:6px}
+ .lti-freetools a{padding:10px 14px;margin-bottom:6px;border-radius:12px}.lti-freetools a b{font-size:18px}.lti-freetools a span{display:none}
+ main p.fine{font-size:12px;line-height:1.4}
+ main .tw,.lti .tw{overflow-x:visible!important}
+ main table{min-width:0!important;max-width:100%}
+ main table th,main table td{white-space:normal;overflow-wrap:anywhere}main table th{overflow-wrap:normal;word-break:keep-all}
+ main table[data-lti-stack=stack],main table[data-lti-stack=stack]>tbody,main table[data-lti-stack=stack]>tbody>tr,main table[data-lti-stack=stack]>tbody>tr>td,main table[data-lti-stack=stack]>tr,main table[data-lti-stack=stack]>tr>td{display:block;width:auto}
+ main table[data-lti-stack=stack]>thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+ main table[data-lti-stack=stack] tr{border:2px solid #111;border-radius:12px;padding:8px 12px;margin:0 0 10px;background:#fff;color:#111}
+ main table[data-lti-stack=stack] td{display:flex!important;justify-content:space-between;align-items:baseline;gap:12px;border:0!important;padding:4px 0!important;text-align:right;background:none}
+ main table[data-lti-stack=stack] td::before{content:attr(data-label);font-weight:700;text-align:left;flex:0 0 auto;max-width:55%}
+ main table[data-lti-stack=stack] td:first-child{display:block!important;text-align:left;font-weight:800;font-size:1.05em;padding-bottom:6px!important}
+ main table[data-lti-stack=stack] td:first-child::before{content:none}
+}
+main .lti-cardcode.lti-cc-top{margin:4px 0 12px;border-radius:14px;font-size:14px}main .lti-cardcode.lti-cc-top b{font-size:16px}
+
+/* Fewer words (12 Dec 2026 16:52) */
+.lti-adnote{margin:4px 0 12px}.lti-adnote summary{cursor:pointer;font:600 13px/1.3 var(--lti-mono);color:#3F3C2C;text-decoration:underline;text-underline-offset:3px}.lti-adnote .fine{margin:6px 0 0}
+@media(max-width:600px){
+ main.lti-guide>p.lead,main.lti-gwide>p.lead{display:none}
+ main:has(>.lti-adnote)>h1{font-size:clamp(28px,8vw,36px)}
+ main:has(>.lti-adnote)>.lead{font-size:17px;line-height:1.35}
+}
+
+/* One line first, the rest under More (12 Dec 2026 17:26) */
+.lti-today p{margin-bottom:0}.lti-today details{margin:2px 0 10px;font-size:13px}.lti-today details summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-weight:600}.lti-today details p{border:0;background:none;padding:4px 0 0;margin:0}
+.lti-ask p .lti-copy{margin-left:6px;vertical-align:middle}.lti-ask details summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-weight:600;margin-top:8px}

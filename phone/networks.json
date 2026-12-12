@@ -1,0 +1,522 @@
+{
+ "checked": "2026-12-12",
+ "note": "Who people are with now: names, other spellings, host network, April rise rule and our checked plans. Used by /site/picker.js.",
+ "top": [
+  "ee",
+  "o2",
+  "vodafone",
+  "three",
+  "giffgaff",
+  "tesco",
+  "sky",
+  "voxi"
+ ],
+ "items": [
+  {
+   "id": "ee",
+   "name": "EE",
+   "aliases": [
+    "e e",
+    "everything everywhere",
+    "orange",
+    "t mobile",
+    "tmobile"
+   ],
+   "group": "EE",
+   "rise": "EE",
+   "help": "Your plan: EE app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": []
+  },
+  {
+   "id": "o2",
+   "name": "O2",
+   "aliases": [
+    "o 2",
+    "02",
+    "o two",
+    "otwo"
+   ],
+   "group": "O2",
+   "rise": "O2",
+   "help": "Your plan: O2 app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": []
+  },
+  {
+   "id": "vodafone",
+   "name": "Vodafone",
+   "aliases": [
+    "vodaphone",
+    "voda",
+    "vodafon",
+    "vodofone",
+    "vodaf"
+   ],
+   "group": "Vodafone",
+   "rise": "Vodafone",
+   "help": "Your plan: Vodafone app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": [
+    {
+     "id": "vodafone-unl-24",
+     "label": "Unlimited",
+     "sub": "£23 a month · 24 months, £25.50/mo from Apr 2027",
+     "values": {
+      "need": 9999,
+      "now": 23.0,
+      "months": 24
+     }
+    }
+   ]
+  },
+  {
+   "id": "three",
+   "name": "Three",
+   "aliases": [
+    "3",
+    "three mobile",
+    "3 mobile",
+    "thre"
+   ],
+   "group": "Three",
+   "rise": "Three",
+   "help": "Your plan: Three app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": []
+  },
+  {
+   "id": "giffgaff",
+   "name": "giffgaff",
+   "aliases": [
+    "giff gaff",
+    "gifgaf",
+    "giffgaf",
+    "gif gaff"
+   ],
+   "group": "O2",
+   "rise": "none",
+   "help": "Your plan: giffgaff app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": [
+    {
+     "id": "giffgaff-3",
+     "label": "3GB",
+     "sub": "£3 a month · 30-day",
+     "values": {
+      "need": 3,
+      "now": 3.0,
+      "months": 1
+     }
+    },
+    {
+     "id": "giffgaff-unl-18",
+     "label": "Unlimited",
+     "sub": "£15 a month · 18 months",
+     "values": {
+      "need": 9999,
+      "now": 15.0,
+      "months": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "tesco",
+   "name": "Tesco Mobile",
+   "aliases": [
+    "tesco",
+    "tescos",
+    "tesco mobile"
+   ],
+   "group": "O2",
+   "rise": "Tesco Mobile",
+   "help": "Your plan: Tesco Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": [
+    {
+     "id": "tesco-100-24",
+     "label": "100GB",
+     "sub": "£12.50 a month · 24 months",
+     "values": {
+      "need": 100,
+      "now": 12.5,
+      "months": 24
+     }
+    },
+    {
+     "id": "tesco-250-12",
+     "label": "250GB",
+     "sub": "£16 a month · 12 months",
+     "values": {
+      "need": 250,
+      "now": 16.0,
+      "months": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "sky",
+   "name": "Sky Mobile",
+   "aliases": [
+    "sky"
+   ],
+   "group": "O2",
+   "rise": "Sky Mobile",
+   "help": "Your plan: Sky Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": [
+    {
+     "id": "sky-3-24",
+     "label": "3GB",
+     "sub": "£3 a month · 24 months",
+     "values": {
+      "need": 3,
+      "now": 3.0,
+      "months": 24
+     }
+    },
+    {
+     "id": "sky-50-24",
+     "label": "50GB",
+     "sub": "£8.50 a month · 24 months",
+     "values": {
+      "need": 50,
+      "now": 8.5,
+      "months": 24
+     }
+    }
+   ]
+  },
+  {
+   "id": "voxi",
+   "name": "VOXI",
+   "aliases": [
+    "voxy",
+    "voxi mobile"
+   ],
+   "group": "Vodafone",
+   "rise": "none",
+   "help": "Your plan: VOXI app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": []
+  },
+  {
+   "id": "smarty",
+   "name": "SMARTY",
+   "aliases": [
+    "smartie",
+    "smarty mobile"
+   ],
+   "group": "Three",
+   "rise": "none",
+   "help": "Your plan: SMARTY app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": []
+  },
+  {
+   "id": "id",
+   "name": "iD Mobile",
+   "aliases": [
+    "id",
+    "i d",
+    "idmobile",
+    "currys"
+   ],
+   "group": "Three",
+   "rise": "none",
+   "help": "Your plan: iD Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": [
+    {
+     "id": "id-12",
+     "label": "12GB",
+     "sub": "£6 a month · 30-day",
+     "values": {
+      "need": 12,
+      "now": 6.0,
+      "months": 1
+     }
+    },
+    {
+     "id": "id-70",
+     "label": "70GB",
+     "sub": "£10 a month · 30-day",
+     "values": {
+      "need": 70,
+      "now": 10.0,
+      "months": 1
+     }
+    },
+    {
+     "id": "id-unl-24",
+     "label": "Unlimited",
+     "sub": "£17 a month · 24 months",
+     "values": {
+      "need": 9999,
+      "now": 17.0,
+      "months": 24
+     }
+    }
+   ]
+  },
+  {
+   "id": "lebara",
+   "name": "Lebara",
+   "aliases": [
+    "lebarra",
+    "lebara mobile"
+   ],
+   "group": "Vodafone",
+   "rise": "none",
+   "help": "Your plan: Lebara app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": []
+  },
+  {
+   "id": "lyca",
+   "name": "Lyca Mobile",
+   "aliases": [
+    "lyca",
+    "lycamobile",
+    "lica"
+   ],
+   "group": "EE",
+   "rise": "none",
+   "help": "Your plan: Lyca Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": [
+    {
+     "id": "lyca-30",
+     "label": "30GB",
+     "sub": "£5 then £10 a month · 30-day",
+     "values": {
+      "need": 30,
+      "now": 10.0,
+      "months": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "talkmobile",
+   "name": "Talkmobile",
+   "aliases": [
+    "talk mobile",
+    "talk"
+   ],
+   "group": "Vodafone",
+   "rise": "none",
+   "help": "Your plan: Talkmobile app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": [
+    {
+     "id": "talk-10",
+     "label": "10GB",
+     "sub": "£5.95 a month · 30-day",
+     "values": {
+      "need": 10,
+      "now": 5.95,
+      "months": 1
+     }
+    },
+    {
+     "id": "talk-30",
+     "label": "30GB",
+     "sub": "£6.95 a month · 30-day",
+     "values": {
+      "need": 30,
+      "now": 6.95,
+      "months": 1
+     }
+    },
+    {
+     "id": "talk-100-12",
+     "label": "100GB",
+     "sub": "£4.98 then £9.95 a month · 12 months",
+     "values": {
+      "need": 100,
+      "now": 9.95,
+      "months": 12
+     }
+    },
+    {
+     "id": "talk-150",
+     "label": "150GB",
+     "sub": "£11.95 a month · 30-day",
+     "values": {
+      "need": 150,
+      "now": 11.95,
+      "months": 1
+     }
+    },
+    {
+     "id": "talk-200-12",
+     "label": "200GB",
+     "sub": "£13.95 a month · 12 months",
+     "values": {
+      "need": 200,
+      "now": 13.95,
+      "months": 12
+     }
+    },
+    {
+     "id": "talk-unl",
+     "label": "Unlimited",
+     "sub": "£16.95 a month · 30-day",
+     "values": {
+      "need": 9999,
+      "now": 16.95,
+      "months": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "asda",
+   "name": "Asda Mobile",
+   "aliases": [
+    "asda"
+   ],
+   "group": "Vodafone",
+   "rise": "check",
+   "help": "Your plan: Asda Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": [
+    {
+     "id": "asda-10-12",
+     "label": "10GB",
+     "sub": "£8 a month · 12 months",
+     "values": {
+      "need": 10,
+      "now": 8.0,
+      "months": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "bt",
+   "name": "BT Mobile",
+   "aliases": [
+    "bt",
+    "british telecom"
+   ],
+   "group": "EE",
+   "rise": "check",
+   "help": "Your plan: BT Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": []
+  },
+  {
+   "id": "plusnet",
+   "name": "Plusnet Mobile",
+   "aliases": [
+    "plusnet",
+    "plus net"
+   ],
+   "group": "EE",
+   "rise": "check",
+   "help": "Your plan: Plusnet Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": []
+  },
+  {
+   "id": "virgin",
+   "name": "Virgin Media O2",
+   "aliases": [
+    "virgin",
+    "virgin mobile",
+    "virgin media"
+   ],
+   "group": "O2",
+   "rise": "check",
+   "help": "Your plan: Virgin Media O2 app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": []
+  },
+  {
+   "id": "spusu",
+   "name": "spusu",
+   "aliases": [
+    "spusu mobile",
+    "spuso"
+   ],
+   "group": "EE",
+   "rise": "none",
+   "help": "Your plan: spusu app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": [
+    {
+     "id": "spusu-5",
+     "label": "5GB",
+     "sub": "£4.90 a month · 30-day",
+     "values": {
+      "need": 5,
+      "now": 4.9,
+      "months": 1
+     }
+    },
+    {
+     "id": "spusu-20",
+     "label": "20GB",
+     "sub": "£7.90 a month · 30-day",
+     "values": {
+      "need": 20,
+      "now": 7.9,
+      "months": 1
+     }
+    },
+    {
+     "id": "spusu-80",
+     "label": "80GB",
+     "sub": "£12.90 a month · 30-day",
+     "values": {
+      "need": 80,
+      "now": 12.9,
+      "months": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "rewild",
+   "name": "Rewild Mobile",
+   "aliases": [
+    "rewild",
+    "re wild"
+   ],
+   "group": "Three",
+   "rise": "check",
+   "help": "Your plan: Rewild Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": [
+    {
+     "id": "rewild-unl-24",
+     "label": "Unlimited",
+     "sub": "£12.99 a month · 24 months, £14.99/mo from Apr 2027",
+     "values": {
+      "need": 9999,
+      "now": 12.99,
+      "months": 24
+     }
+    },
+    {
+     "id": "rewild-unl-12",
+     "label": "Unlimited",
+     "sub": "£13.50 a month · 12 months, £15.50/mo from Apr 2027",
+     "values": {
+      "need": 9999,
+      "now": 13.5,
+      "months": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "communityfibre",
+   "name": "Community Fibre Mobile",
+   "aliases": [
+    "community fibre",
+    "community fiber"
+   ],
+   "group": "Three",
+   "rise": "none",
+   "help": "Your plan: Community Fibre Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
+   "children": [
+    {
+     "id": "cf-unl",
+     "label": "Unlimited",
+     "sub": "£12 a month · 30-day",
+     "values": {
+      "need": 9999,
+      "now": 12.0,
+      "months": 1
+     }
+    }
+   ]
+  }
+ ]
+}

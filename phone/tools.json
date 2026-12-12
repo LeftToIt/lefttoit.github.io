@@ -1,0 +1,49 @@
+{
+ "name": "Left To It SIM-only checker",
+ "page": "https://lefttoit.com/phone/",
+ "checked": "2026-12-12",
+ "how": "Open the page with settings after the #. Nothing is sent to Left To It; the page works it out in the browser.",
+ "settings": {
+  "need": "least GB a month (9999 = unlimited)",
+  "now": "what the person pays now, £ a month",
+  "net": "EE, O2, Three or Vodafone",
+  "term": "rolling (30-day only) or norise (no set price rises)",
+  "sort": "cost, data or monthly",
+  "cur": "who they are with now, an id from /phone/networks.json (e.g. vodafone, tesco, giffgaff) or unsure",
+  "type": "their plan now: contract, rolling (30-day), payg or phone (paying off a phone)",
+  "end": "when their contract ends, YYYY-MM"
+ },
+ "networks": "https://lefttoit.com/phone/networks.json",
+ "example": "https://lefttoit.com/phone/#need=30&now=28",
+ "questions": [
+  {
+   "question": "My phone contract has ended",
+   "url": "https://lefttoit.com/phone/contract-ended/"
+  },
+  {
+   "question": "How much will my bill go up in April?",
+   "url": "https://lefttoit.com/phone/april-price-rise/"
+  },
+  {
+   "question": "First phone for my child",
+   "url": "https://lefttoit.com/phone/first-phone-for-child/"
+  },
+  {
+   "question": "I barely use data",
+   "url": "https://lefttoit.com/phone/#need=0&term=rolling"
+  },
+  {
+   "question": "I want a price that won’t go up",
+   "url": "https://lefttoit.com/phone/#term=norise"
+  },
+  {
+   "question": "I use loads of data or a hotspot",
+   "url": "https://lefttoit.com/phone/#need=9999"
+  },
+  {
+   "question": "I want a plan I can leave any month",
+   "url": "https://lefttoit.com/phone/#need=30&term=rolling"
+  }
+ ],
+ "webmcp_tool": "compare_sim_only_deals"
+}

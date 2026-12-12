@@ -1,0 +1,3139 @@
+{
+ "version": 1,
+ "built": "2026-12-12",
+ "eonChecked": "2026-12-12",
+ "checked": "12 Dec 2026",
+ "notes": "Every GB domestic supplier trading on the check date. top>0 = one-tap tiles in order. price: cap | typed | monthly | unsure | rates (rates[region] = [elec p/kWh, elec p/day, gas p/kWh, gas p/day]) | octopus-code (priced exactly from Octopus's public API by tariff code).",
+ "dropped": {
+  "Tulo Energy": "on Citizens Advice's smaller suppliers list, but tuloenergy.co.uk did not load on 12 Dec 2026",
+  "Rebel Energy": "rebelenergy.com did not load on 12 Dec 2026"
+ },
+ "items": [
+  {
+   "id": "octopus",
+   "name": "Octopus Energy",
+   "top": 1,
+   "aliases": [
+    "agile",
+    "ampower",
+    "avro",
+    "bulb",
+    "bulb energy",
+    "cosy",
+    "cozy",
+    "flex",
+    "flux",
+    "intelligent",
+    "intelligent flux",
+    "intelligent go",
+    "m&s energy",
+    "marks and spencer energy",
+    "ms energy",
+    "ocotpus",
+    "octo",
+    "octopus",
+    "octopus energy",
+    "octopussy",
+    "octupus",
+    "power pack",
+    "shell",
+    "shell energy",
+    "tracker"
+   ],
+   "verified": "Citizens Advice ratings Apr-Jun 2026 (5th); octopus.energy loads; 35 current tariffs in its public API",
+   "tariffSource": "octopus-api",
+   "tariffs": [
+    {
+     "id": "AGILE-24-10-01",
+     "name": "Agile Octopus",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": [
+      "agile"
+     ]
+    },
+    {
+     "id": "COSY-22-12-08",
+     "name": "Cosy Octopus",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": [
+      "cosy",
+      "cozy"
+     ]
+    },
+    {
+     "id": "COSY-FIX-12M-26-12-12",
+     "name": "Cosy Octopus 12M Fixed",
+     "price": "octopus-code",
+     "fixed": true,
+     "aliases": []
+    },
+    {
+     "id": "VAR-22-11-01",
+     "name": "Flexible Octopus",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": [
+      "flexible",
+      "flex"
+     ]
+    },
+    {
+     "id": "SMART-PREPAY-VAR-22-10-22",
+     "name": "Flexible Octopus Smart Pay as You Go",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": []
+    },
+    {
+     "id": "INTELLI-FLUX-IMPORT-23-07-14",
+     "name": "Intelligent Octopus Flux Import",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": []
+    },
+    {
+     "id": "IOG-SMB-VAR-26-11-04",
+     "name": "Intelligent Octopus Go",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": [
+      "intelligent",
+      "iog",
+      "intelligent go"
+     ]
+    },
+    {
+     "id": "IOG-SMB-FIX-12M-26-12-12",
+     "name": "Intelligent Octopus Go 12M Fixed",
+     "price": "octopus-code",
+     "fixed": true,
+     "aliases": []
+    },
+    {
+     "id": "IOG-SMB-FIX-OEV-12M-26-12-12",
+     "name": "Intelligent Octopus Go 12M Fixed - EV Saver",
+     "price": "octopus-code",
+     "fixed": true,
+     "aliases": []
+    },
+    {
+     "id": "IOG-SMB-VAR-26-10-29",
+     "name": "Intelligent Octopus Go Max",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": []
+    },
+    {
+     "id": "OE-FIX-12M-26-12-10",
+     "name": "Octopus 12M Fixed",
+     "price": "octopus-code",
+     "fixed": true,
+     "aliases": [
+      "octopus fixed",
+      "fixed",
+      "12m fixed"
+     ]
+    },
+    {
+     "id": "SMART-PREPAY-FIX-12M-26-12-11",
+     "name": "Octopus 12M Fixed Smart Pay as You Go",
+     "price": "octopus-code",
+     "fixed": true,
+     "aliases": []
+    },
+    {
+     "id": "OE-FIX-18M-26-12-10",
+     "name": "Octopus 18M Fixed",
+     "price": "octopus-code",
+     "fixed": true,
+     "aliases": []
+    },
+    {
+     "id": "SMART-PREPAY-FIX-18M-26-12-11",
+     "name": "Octopus 18M Fixed Smart Pay as You Go",
+     "price": "octopus-code",
+     "fixed": true,
+     "aliases": []
+    },
+    {
+     "id": "FLUX-IMPORT-23-02-14",
+     "name": "Octopus Flux Import",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": []
+    },
+    {
+     "id": "GO-VAR-26-02-11",
+     "name": "Octopus Go",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": [
+      "go"
+     ]
+    },
+    {
+     "id": "GO-FIX-12M-26-12-12",
+     "name": "Octopus Go 12M Fixed",
+     "price": "octopus-code",
+     "fixed": true,
+     "aliases": []
+    },
+    {
+     "id": "PREPAY-VAR-18-09-21",
+     "name": "Octopus Key and Card",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": []
+    },
+    {
+     "id": "SCOOT-FIX-12M-26-12-03",
+     "name": "Octopus Scoot 12M Fixed",
+     "price": "octopus-code",
+     "fixed": true,
+     "aliases": []
+    },
+    {
+     "id": "PREPAY-TWIN2-VAR-25-07-01",
+     "name": "Octopus Twin 2 rate Key and Card",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": []
+    },
+    {
+     "id": "PREPAY-TWIN3-VAR-25-07-01",
+     "name": "Octopus Twin 3 rate Key and Card",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": []
+    },
+    {
+     "id": "ZERO-IMPORT-60M-25-01-01",
+     "name": "Octopus Zero Bills (Upgrade) Import",
+     "price": "octopus-code",
+     "fixed": true,
+     "aliases": []
+    },
+    {
+     "id": "ZERO-IMPORT-120M-22-05-01",
+     "name": "Octopus Zero Import",
+     "price": "octopus-code",
+     "fixed": true,
+     "aliases": []
+    },
+    {
+     "id": "SNUG-24-11-07",
+     "name": "Snug Octopus",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": [
+      "snug"
+     ]
+    },
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": "octopus-products"
+  },
+  {
+   "id": "british-gas",
+   "name": "British Gas",
+   "top": 2,
+   "aliases": [
+    "bg",
+    "brit gas",
+    "british",
+    "british gas",
+    "british gass",
+    "britishgas",
+    "centrica"
+   ],
+   "verified": "Citizens Advice ratings Apr-Jun 2026 (14th); britishgas.co.uk loads",
+   "tariffSource": "cap-or-typed",
+   "tariffs": [
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "eon-next",
+   "name": "E.ON Next",
+   "top": 3,
+   "aliases": [
+    "e on",
+    "e.on",
+    "e.on next",
+    "eon",
+    "eon energy",
+    "eon next",
+    "eon uk",
+    "eonnext",
+    "n power",
+    "npower"
+   ],
+   "verified": "Citizens Advice ratings Apr-Jun 2026 (3rd); eonnext.com loads; tariffs in its public API (npower customers moved to E.ON Next)",
+   "tariffSource": "eon-api",
+   "tariffs": [
+    {
+     "id": "SNC_NEXT_FLEX",
+     "name": "Next Flex",
+     "price": "rates",
+     "fixed": false,
+     "aliases": [],
+     "rates": {
+      "A": [
+       26.613,
+       51.835,
+       7.911,
+       29.339
+      ],
+      "B": [
+       25.355,
+       51.452,
+       7.822,
+       29.414
+      ],
+      "C": [
+       26.595,
+       42.915,
+       8.146,
+       30.199
+      ],
+      "D": [
+       27.862,
+       67.657,
+       7.904,
+       30.078
+      ],
+      "E": [
+       25.603,
+       57.23,
+       7.901,
+       29.708
+      ],
+      "F": [
+       25.455,
+       61.583,
+       7.924,
+       29.794
+      ],
+      "G": [
+       26.489,
+       45.676,
+       7.862,
+       29.811
+      ],
+      "H": [
+       26.466,
+       47.81,
+       8.167,
+       29.157
+      ],
+      "J": [
+       26.879,
+       52.317,
+       8.046,
+       29.258
+      ],
+      "K": [
+       26.554,
+       55.408,
+       8.085,
+       29.958
+      ],
+      "L": [
+       26.582,
+       55.58,
+       8.117,
+       29.313
+      ],
+      "M": [
+       25.602,
+       61.668,
+       7.895,
+       29.771
+      ],
+      "N": [
+       26.106,
+       61.408,
+       7.871,
+       29.886
+      ],
+      "P": [
+       26.346,
+       55.136,
+       7.871,
+       29.875
+      ]
+     }
+    },
+    {
+     "id": "NEXT_SMART_SAVER_FIXED_12M_V57",
+     "name": "Next Smart Saver Fixed 12m V57",
+     "price": "rates",
+     "fixed": true,
+     "aliases": [],
+     "rates": {
+      "A": [
+       24.606,
+       51.756,
+       null,
+       null
+      ],
+      "B": [
+       24.199,
+       51.38,
+       null,
+       null
+      ],
+      "C": [
+       24.731,
+       42.879,
+       null,
+       null
+      ],
+      "D": [
+       25.132,
+       67.594,
+       null,
+       null
+      ],
+      "E": [
+       24.002,
+       57.158,
+       null,
+       null
+      ],
+      "F": [
+       24.836,
+       61.512,
+       null,
+       null
+      ],
+      "G": [
+       24.891,
+       45.624,
+       null,
+       null
+      ],
+      "H": [
+       25.311,
+       47.736,
+       null,
+       null
+      ],
+      "J": [
+       24.063,
+       52.246,
+       null,
+       null
+      ],
+      "K": [
+       24.921,
+       55.345,
+       null,
+       null
+      ],
+      "L": [
+       24.689,
+       55.509,
+       null,
+       null
+      ],
+      "M": [
+       24.164,
+       61.586,
+       null,
+       null
+      ],
+      "N": [
+       24.29,
+       61.334,
+       null,
+       null
+      ],
+      "P": [
+       26.607,
+       55.071,
+       null,
+       null
+      ]
+     }
+    },
+    {
+     "id": "NEXT_SMART_SAVER_FIXED_24M_V22",
+     "name": "Next Smart Saver Fixed 24m V22",
+     "price": "rates",
+     "fixed": true,
+     "aliases": [],
+     "rates": {
+      "A": [
+       27.299,
+       51.756,
+       null,
+       null
+      ],
+      "B": [
+       26.717,
+       51.38,
+       null,
+       null
+      ],
+      "C": [
+       27.491,
+       42.879,
+       null,
+       null
+      ],
+      "D": [
+       27.982,
+       67.594,
+       null,
+       null
+      ],
+      "E": [
+       26.644,
+       57.158,
+       null,
+       null
+      ],
+      "F": [
+       28.639,
+       61.512,
+       null,
+       null
+      ],
+      "G": [
+       27.673,
+       45.624,
+       null,
+       null
+      ],
+      "H": [
+       27.959,
+       47.736,
+       null,
+       null
+      ],
+      "J": [
+       26.682,
+       52.246,
+       null,
+       null
+      ],
+      "K": [
+       27.581,
+       55.345,
+       null,
+       null
+      ],
+      "L": [
+       27.526,
+       55.509,
+       null,
+       null
+      ],
+      "M": [
+       27.721,
+       61.586,
+       null,
+       null
+      ],
+      "N": [
+       26.851,
+       61.334,
+       null,
+       null
+      ],
+      "P": [
+       29.705,
+       55.071,
+       null,
+       null
+      ]
+     }
+    },
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "edf",
+   "name": "EDF",
+   "top": 4,
+   "aliases": [
+    "e d f",
+    "edf",
+    "edf energy",
+    "electricite de france"
+   ],
+   "verified": "Citizens Advice ratings Apr-Jun 2026 (10th); edfenergy.com loads",
+   "tariffSource": "cap-or-typed",
+   "tariffs": [
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "ovo",
+   "name": "OVO",
+   "top": 5,
+   "aliases": [
+    "boost",
+    "boost power",
+    "ovo",
+    "ovo energy",
+    "spark",
+    "spark energy",
+    "sse",
+    "sse energy"
+   ],
+   "verified": "Citizens Advice ratings Apr-Jun 2026 (6th); ovoenergy.com loads; boostpower.co.uk now opens OVO; SSE customers moved to OVO",
+   "tariffSource": "cap-or-typed",
+   "tariffs": [
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "scottish-power",
+   "name": "ScottishPower",
+   "top": 6,
+   "aliases": [
+    "scotish power",
+    "scottish",
+    "scottish power",
+    "scottishpower",
+    "sp"
+   ],
+   "verified": "Citizens Advice ratings Apr-Jun 2026 (12th); site refuses automated visits (403), so checked on the ratings only",
+   "tariffSource": "cap-or-typed",
+   "tariffs": [
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "utility-warehouse",
+   "name": "Utility Warehouse",
+   "top": 7,
+   "aliases": [
+    "telecom plus",
+    "utility",
+    "utility warehouse",
+    "uw"
+   ],
+   "verified": "Citizens Advice ratings Apr-Jun 2026 (13th); uw.co.uk loads",
+   "tariffSource": "cap-or-typed",
+   "tariffs": [
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "co-op",
+   "name": "Co-op Energy",
+   "top": 8,
+   "aliases": [
+    "co op",
+    "co-op",
+    "co-op energy",
+    "co-operative energy",
+    "community power",
+    "coop",
+    "cooperative energy",
+    "energy coop",
+    "energycoop"
+   ],
+   "verified": "Citizens Advice ratings Apr-Jun 2026 as EnergyCoop (7th; contact coop@octopus.energy); new Co-op tariffs dated 10 Dec 2026 in Octopus's public API",
+   "tariffSource": "octopus-api",
+   "tariffs": [
+    {
+     "id": "COOP-FIX-12M-26-12-10",
+     "name": "Co-op 12M Fixed",
+     "price": "octopus-code",
+     "fixed": true,
+     "aliases": []
+    },
+    {
+     "id": "COOP-FIX-18M-26-12-10",
+     "name": "Co-op 18M Fixed",
+     "price": "octopus-code",
+     "fixed": true,
+     "aliases": []
+    },
+    {
+     "id": "CP-12M-26-12-10",
+     "name": "Co-op Community Power",
+     "price": "octopus-code",
+     "fixed": true,
+     "aliases": []
+    },
+    {
+     "id": "CP-18M-26-12-10",
+     "name": "Co-op Community Power 18M",
+     "price": "octopus-code",
+     "fixed": true,
+     "aliases": []
+    },
+    {
+     "id": "COOP-VAR-23-04-01",
+     "name": "Co-op Flexible",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": []
+    },
+    {
+     "id": "COOP-PP-VAR-20-04-01",
+     "name": "Co-op Key and Card",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": []
+    },
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": "octopus-products"
+  },
+  {
+   "id": "sainsburys",
+   "name": "Sainsbury's Energy",
+   "top": 0,
+   "aliases": [
+    "nectar",
+    "sainsbury",
+    "sainsbury's",
+    "sainsburys",
+    "sainsburys energy"
+   ],
+   "verified": "sainsburysenergy.com loads and names E.ON Next (its supplier); it sells its own tariffs, so the general choices apply",
+   "tariffSource": "cap-or-typed",
+   "tariffs": [
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "so",
+   "name": "So Energy",
+   "top": 0,
+   "aliases": [
+    "ebico",
+    "so",
+    "so energy",
+    "soenergy"
+   ],
+   "verified": "Citizens Advice ratings Apr-Jun 2026 (11th); so.energy loads",
+   "tariffSource": "cap-or-typed",
+   "tariffs": [
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "utilita",
+   "name": "Utilita",
+   "top": 0,
+   "aliases": [
+    "utilita",
+    "utility ta"
+   ],
+   "verified": "Citizens Advice ratings Apr-Jun 2026 (15th); utilita.co.uk loads",
+   "tariffSource": "cap-or-typed",
+   "tariffs": [
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "outfox",
+   "name": "Outfox Energy",
+   "top": 0,
+   "aliases": [
+    "otm",
+    "outfox",
+    "outfox energy",
+    "outfox the market"
+   ],
+   "verified": "Citizens Advice ratings Apr-Jun 2026 (1st); outfoxthemarket.co.uk now opens outfox.energy",
+   "tariffSource": "cap-or-typed",
+   "tariffs": [
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "100green",
+   "name": "100Green",
+   "top": 0,
+   "aliases": [
+    "100 green",
+    "100green",
+    "geuk",
+    "green energy",
+    "green energy uk"
+   ],
+   "verified": "Citizens Advice ratings Apr-Jun 2026 (2nd); greenenergyuk.com now opens 100green.com",
+   "tariffSource": "cap-or-typed",
+   "tariffs": [
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "good-energy",
+   "name": "Good Energy",
+   "top": 0,
+   "aliases": [
+    "good energy",
+    "goodenergy"
+   ],
+   "verified": "Citizens Advice ratings Apr-Jun 2026 (4th); goodenergy.co.uk loads",
+   "tariffSource": "cap-or-typed",
+   "tariffs": [
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "ecotricity",
+   "name": "Ecotricity",
+   "top": 0,
+   "aliases": [
+    "eco tricity",
+    "ecotricity",
+    "ecotrisity"
+   ],
+   "verified": "Citizens Advice ratings Apr-Jun 2026 (8th); ecotricity.co.uk loads",
+   "tariffSource": "cap-or-typed",
+   "tariffs": [
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "e-gas-electricity",
+   "name": "E (Gas and Electricity)",
+   "top": 0,
+   "aliases": [
+    "e",
+    "e gas",
+    "e gas and electricity",
+    "e.org"
+   ],
+   "verified": "Citizens Advice ratings Apr-Jun 2026 (9th); e.org loads",
+   "tariffSource": "cap-or-typed",
+   "tariffs": [
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "truenergy",
+   "name": "TruEnergy",
+   "top": 0,
+   "aliases": [
+    "tru energy",
+    "true energy",
+    "truenergy"
+   ],
+   "verified": "Citizens Advice ratings Apr-Jun 2026 (16th); truenergy.co.uk loads",
+   "tariffSource": "cap-or-typed",
+   "tariffs": [
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "fuse",
+   "name": "Fuse Energy",
+   "top": 0,
+   "aliases": [
+    "fuse",
+    "fuse energy"
+   ],
+   "verified": "Citizens Advice smaller suppliers list; fuseenergy.com loads",
+   "tariffSource": "cap-or-typed",
+   "tariffs": [
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "home-energy",
+   "name": "Home Energy",
+   "top": 0,
+   "aliases": [
+    "home energy"
+   ],
+   "verified": "Citizens Advice smaller suppliers list; homeenergy.co.uk loads",
+   "tariffSource": "cap-or-typed",
+   "tariffs": [
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": null
+  },
+  {
+   "id": "london-power",
+   "name": "London Power",
+   "top": 0,
+   "aliases": [
+    "london power",
+    "londonpower",
+    "my london"
+   ],
+   "verified": "Citizens Advice smaller suppliers list; londonpower.com loads; tariffs in Octopus's public API",
+   "tariffSource": "octopus-api",
+   "tariffs": [
+    {
+     "id": "LP-VAR-23-04-01",
+     "name": "my london flexible plan",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": []
+    },
+    {
+     "id": "cap",
+     "name": "Standard variable (price cap)",
+     "price": "cap",
+     "aliases": [
+      "standard variable",
+      "standard",
+      "variable",
+      "svt",
+      "flexible",
+      "flex",
+      "default",
+      "default tariff",
+      "price cap",
+      "cap",
+      "out of contract",
+      "rolled over",
+      "deemed",
+      "simpler energy",
+      "standard variable tariff"
+     ]
+    },
+    {
+     "id": "fixed",
+     "name": "Fixed deal",
+     "price": "typed",
+     "aliases": [
+      "fixed",
+      "fix",
+      "fixed price",
+      "fixed rate",
+      "12 month fixed",
+      "12m fixed",
+      "1 year fixed",
+      "18 month fixed",
+      "2 year fixed",
+      "24 month fixed",
+      "fixed tariff",
+      "fixed deal",
+      "locked"
+     ]
+    },
+    {
+     "id": "tou",
+     "name": "Economy 7, time-of-use or EV tariff",
+     "price": "typed",
+     "aliases": [
+      "economy 7",
+      "e7",
+      "economy7",
+      "economy 10",
+      "e10",
+      "day night",
+      "off peak",
+      "offpeak",
+      "ev",
+      "ev tariff",
+      "electric vehicle",
+      "time of use",
+      "tou",
+      "smart tariff",
+      "charge anytime",
+      "night rate"
+     ]
+    },
+    {
+     "id": "prepay",
+     "name": "Prepay (pay as you go, key or card)",
+     "price": "typed",
+     "aliases": [
+      "prepay",
+      "prepayment",
+      "pay as you go",
+      "payg",
+      "key",
+      "card",
+      "top up",
+      "topup",
+      "smart prepay",
+      "meter key"
+     ]
+    },
+    {
+     "id": "other",
+     "name": "Something else: type it from your bill",
+     "price": "typed",
+     "aliases": [
+      "other",
+      "something else"
+     ]
+    },
+    {
+     "id": "monthly",
+     "name": "I only know my monthly payment",
+     "price": "monthly",
+     "aliases": [
+      "monthly",
+      "direct debit amount",
+      "i pay"
+     ]
+    },
+    {
+     "id": "unsure",
+     "name": "Not sure (most people are on the price cap)",
+     "price": "unsure",
+     "aliases": [
+      "not sure",
+      "dont know",
+      "unsure",
+      "no idea",
+      "?"
+     ]
+    }
+   ],
+   "search": "octopus-products"
+  }
+ ]
+}
