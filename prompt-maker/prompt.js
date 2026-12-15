@@ -25,15 +25,16 @@
   function lc(s) { return s.charAt(0).toLowerCase() + s.slice(1); }
   function clean(s) { return String(s || '').replace(/[\u0000-\u001f]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 200); }
 
-  function rules(g, o) {
+  function rules(g, o, affiliate) {
     var r = [LOOK[o.look], HOW[o.how], CHECK];
+    if (affiliate && g.affiliateNeed) r.push(g.affiliateNeed);
     if (!g.once && OFTEN[o.often]) r.push(OFTEN[o.often]);
     if (clean(o.extra)) r.push('Something to know: ' + clean(o.extra));
     return r;
   }
 
-  function make(g, o, who) {
-    var steps = g.steps, r = rules(g, o), i, out = [];
+  function make(g, o, who, affiliate) {
+    var steps = g.steps, r = rules(g, o, affiliate), i, out = [];
     if (who === 'muse') {
       out.push('Hi Muse. I want to ' + lc(g.title) + '.', '');
       for (i = 0; i < steps.length; i++) out.push((i + 1) + '. ' + steps[i]);
@@ -112,6 +113,13 @@
     var p = make(g, st, st.who);
     pre.textContent = p;
     copy.setAttribute('data-lti-copy', p);
+    var paid = $('.pmaffcopy'), note = $('.pmaffnote');
+    if (paid && note) {
+      paid.parentElement.hidden = note.hidden = !g.affiliateNeed;
+      copy.textContent = g.affiliateNeed ? 'Copy plain prompt' : 'Copy prompt';
+      if (g.affiliateNeed) paid.setAttribute('data-lti-copy', make(g, st, st.who, true));
+      else paid.removeAttribute('data-lti-copy');
+    }
     open.href = who.url; open.textContent = 'Open ' + who.name;
     tip.textContent = who.tip;
     lbl.textContent = (touched ? 'Your prompt for ' : 'Example prompt for ') + who.name;
@@ -127,7 +135,7 @@
     var b = e.target.closest('button');
     if (!b || !box.contains(b)) return;
     if (b.classList.contains('pmrs')) { reset(); touched = false; if (extra) extra.value = ''; draw(); return; }
-    if (b.classList.contains('pmcopy')) return;
+    if (b.classList.contains('pmcopy') || b.classList.contains('pmaffcopy')) return;
     if (b.hasAttribute('data-grp') && b.classList.contains('pmgrp')) {
       st.group = b.getAttribute('data-grp');
       if (G[st.goal].group !== st.group) { for (var id in G) if (G[id].group === st.group) { st.goal = id; break; } st.often = G[st.goal].often || 'once'; }

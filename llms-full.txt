@@ -1761,12 +1761,14 @@ Your assistant compares prices and spots the extras you don't need, before you b
 
 Copy this into your assistant
 
+**Choosing a prompt:** The text here is the plain prompt. The guide also has a separate **Copy with affiliate link (Ad)** button; use it only if you choose that version.
+
 Copy this
 
 Compare car hire on DiscoverCars for [place] from [date and time] to [date and time], main driver aged [age]. For the three best options, show the total price, the …
 
 ```
-Compare car hire on DiscoverCars for [place] from [date and time] to [date and time], main driver aged [age]. For the three best options, show the total price, the deposit, the excess, the fuel policy and the supplier's review score side by side. Show what the desk charges to cut the excess to zero, and say whether separate excess cover would cost less. Say which you'd pick and why. Book nothing; check in with me first.
+Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
 ```
 
 How to ask Dots
@@ -1776,7 +1778,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again each week until I say stop. Compare car hire on DiscoverCars for [place] from [date and time] to [date and time], main driver aged [age]. For the three best options, show the total price, the deposit, the excess, the fuel policy and the supplier's review score side by side. Show what the desk charges to cut the excess to zero, and say whether separate excess cover would cost less. Say which you'd pick and why. Book nothing; check in with me first. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying. Run this once. Ask me separately before scheduling a follow-up.
 ```
 
 [You do this](https://lefttoit.com/guides/car-hire-compare/#do)
@@ -3840,12 +3842,14 @@ Your assistant shortlists three, books on your yes and watches the price.
 
 Copy this into your assistant
 
+**Choosing a prompt:** The text here is the plain prompt. The guide also has a separate **Copy with affiliate link (Ad)** button; use it only if you choose that version.
+
 Copy this
 
 Find three hotels near [place] for [dates], [number] adults, under £[budget] in total, rated 8 or more out of 10. Search Expedia and one other site. For each, show the …
 
 ```
-Find three hotels near [place] for [dates], [number] adults, under £[budget] in total, rated 8 or more out of 10. Search Expedia and one other site. For each, show the total price for the whole stay with taxes and fees, the rating and number of reviews, the walk to [place], and the exact cancellation rule with its deadline. Link each one. Put free-cancellation rooms first if the price gap is small. Say which you'd pick and why, then check in with me.
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
 ```
 
 How to ask Dots
@@ -3855,7 +3859,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again each week until I say stop. Find three hotels near [place] for [dates], [number] adults, under £[budget] in total, rated 8 or more out of 10. Search Expedia and one other site. For each, show the total price for the whole stay with taxes and fees, the rating and number of reviews, the walk to [place], and the exact cancellation rule with its deadline. Link each one. Put free-cancellation rooms first if the price gap is small. Say which you'd pick and why, then check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying. Run this once. Ask me separately before scheduling a follow-up.
 ```
 
 [You do this](https://lefttoit.com/guides/hotel-shortlist/#do)
@@ -3901,7 +3905,7 @@ You do this
 Copy this
 
 ```
-Go: book [hotel] on Expedia, the free-cancellation rate, for [names]. Pay with the card I give you at checkout. Send me the confirmation number, add the stay to my calendar with the address, and put a reminder two days before the free cancellation deadline. Then check in with me.
+Show me the exact room link, final total and cancellation cutoff so I can review and book it myself. Do not book or pay for me.
 ```
 
 Ad: through my link, [Expedia (my link)](https://expedia.com/affiliate/XVP12sc), or direct at [expedia.co.uk](https://www.expedia.co.uk) or [hotels.com](https://uk.hotels.com).
@@ -3913,7 +3917,7 @@ Needs your email connected, so it can read the confirmation (Muse can do this).
 Copy this
 
 ```
-Here's my hotel confirmation. Three days before the free cancellation deadline, search once for the same hotel, room and dates. If the total drops by £[amount] or more, tell me the new price, the cancellation rule and any fee for cancelling mine, and check in. When I say go, book the new rate first, then cancel the old one in Expedia Trips, and send me both confirmations.
+Find my cancellation cutoff and remind me three days before it. Ask me to open my booking site if I want to compare prices manually. Do not monitor or scrape Expedia, and do not cancel or rebook anything.
 ```
 
 **Book the new room before you cancel the old one.** Then you're never left with nothing.
