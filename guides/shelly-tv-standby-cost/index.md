@@ -1,0 +1,151 @@
+Source: https://lefttoit.com/guides/shelly-tv-standby-cost/
+Updated: 2026-12-15
+
+Left To It guide · written with AI help
+
+# What does your TV cost when it’s off?
+
+Use a week of readings to estimate what your TV costs on standby.
+
+```
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data and don’t control anything.
+```
+
+[Copy the prompt](https://lefttoit.com/guides/shelly-tv-standby-cost/#prompt)
+
+[Give it a normal week](https://lefttoit.com/guides/shelly-tv-standby-cost/#give-it-a-normal-week)
+
+[Ask your own assistant](https://lefttoit.com/guides/shelly-tv-standby-cost/#ask-your-own-assistant)
+
+[Get next week's task](https://lefttoit.com/guides/shelly-tv-standby-cost/#get-next-week-s-task)
+
+[What to do next](https://lefttoit.com/guides/shelly-tv-standby-cost/#what-to-do-next)
+
+-
+
+## Before you start
+
+Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
+
+The TV remote says it’s off. I’d like to know what “off” costs before I buy another gadget to save electricity.
+
+**This is a seven-day test plan. I haven’t measured a saving at my house yet.**
+
+-
+
+## Give it a normal week
+
+Start with the TV on its own. A soundbar, console or set-top box might be doing its own thing in the background. Put them all behind one meter and you won’t know which one to blame. Measure those separately if the TV turns out to be uninteresting.
+
+Use a UK energy-monitoring plug, such as the [Shelly Plus Plug UK](https://kb.shelly.cloud/knowledge-base/shelly-plus-plug-uk), with a compatible TV. Add it using the [Shelly integration in Home Assistant](https://www.home-assistant.io/integrations/shelly/) and check that you can see power in watts and accumulated energy in kWh. The [Energy dashboard](https://www.home-assistant.io/dashboards/energy/) can show the TV as an individual device.
+
+Leave the plug on. Use the TV as normal and make a rough note of when it goes into standby and when you turn it back on. That gives your assistant something better than a chart to guess from. If you spot an overnight spike, keep it in the data and don’t assume it was an update.
+
+For a flat tariff, multiply **standby kWh × your unit rate in £/kWh**. For a time-of-use tariff, match the readings to the right rates where the timestamps allow. Leave out the standing charge. You pay that whether the TV is plugged in or not.
+
+-
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data and don’t control anything.
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## What to do next
+
+Put one TV behind the meter for seven normal days before deciding whether another test is worth it. [Next: Compare open windows with heating](https://lefttoit.com/guides/shelly-window-open-heating/).
+
+Updated 15 Dec 2026
+
+More guides
+
+[Next in the story Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 35**
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+
+[Guide What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
+
+[Guide Would you know if your under-sink leak sensor had gone offline?](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).

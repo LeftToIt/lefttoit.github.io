@@ -1,0 +1,149 @@
+Source: https://lefttoit.com/guides/shelly-leak-sensor-test/
+Updated: 2026-12-15
+
+Left To It guide · written with AI help
+
+# Would you know if your under-sink leak sensor had gone offline?
+
+Check whether your leak sensor’s warning reaches you when you test it.
+
+```
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the redacted sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices.
+```
+
+[Copy the prompt](https://lefttoit.com/guides/shelly-leak-sensor-test/#prompt)
+
+[Check that the message arrives](https://lefttoit.com/guides/shelly-leak-sensor-test/#check-that-the-message-arrives)
+
+[Ask your own assistant](https://lefttoit.com/guides/shelly-leak-sensor-test/#ask-your-own-assistant)
+
+[Get next week's task](https://lefttoit.com/guides/shelly-leak-sensor-test/#get-next-week-s-task)
+
+[What to do next](https://lefttoit.com/guides/shelly-leak-sensor-test/#what-to-do-next)
+
+-
+
+## Before you start
+
+Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
+
+A leak sensor can go months without making a sound. That’s what I want from the plumbing. It doesn’t tell me whether the sensor can still reach me.
+
+The [Shelly Flood Gen4](https://www.shelly.com/blogs/documentation/shelly-flood-gen4) has a sensing cable and an onboard alarm. I want to check the whole route, from the sensor under the sink to the notification I’d actually notice. **I haven’t run this test at my house yet.**
+
+-
+
+## Check that the message arrives
+
+- **Use Shelly’s test guidance.** Have someone there to witness it and follow the device and sensing-cable instructions. Don’t pour water under the sink or wet the main unit. Verify what happens at the sensor and whether the expected message arrives on your phone.
+- **Keep the alarm rule simple.** If your chosen connection exposes a leak state in Home Assistant, use it for a fixed notification like “Water detected under the kitchen sink. Check it now.” If Home Assistant doesn’t see a leak state, use the manufacturer’s supported alert route and test that instead. The alert should work without a language model. A local rule doesn’t make a phone notification internet-independent. Verify both parts on your own setup.
+- **Read battery, last contact and last successful test together.** Check what your connection exposes and how often it normally reports. No leak events is normal. An old battery reading or a gap in the history is a reason to investigate or retest, not proof it’s offline. [Shelly device settings guide](https://www.shelly.com/blogs/documentation/shelly-flood-gen4-device-smart-control)
+
+This is an extra warning, not a substitute for checking plumbing or responding to a leak. Don’t connect this test to automatic water shutoff.
+
+-
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the redacted sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices.
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## What to do next
+
+Arrange one supervised test and check what reaches your phone. [Next: Go back to the smart-light plan](https://lefttoit.com/guides/shelly-keep-your-light-switches/).
+
+Updated 15 Dec 2026
+
+More guides
+
+[Next in the story Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 35**
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+
+[Guide What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+
+[Guide Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/)
+
+[Guide What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).

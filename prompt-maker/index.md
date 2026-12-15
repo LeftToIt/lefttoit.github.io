@@ -75,3 +75,7 @@ Use the plain prompt unless the reader explicitly chooses the affiliate version.
 
 - [Car hire prompt choices](https://lefttoit.com/guides/car-hire-compare/index.md#optional-affiliate-prompt-ad): compare across providers; the Ad prompt can start with Discover Cars in the reader’s permitted booking browser.
 - [Hotel prompt choices](https://lefttoit.com/guides/hotel-shortlist/index.md#optional-affiliate-prompt-ad): compare across providers; the Ad prompt gives the reader the Expedia link when their action is needed. The assistant never opens it.
+
+## Home Assistant prompts
+
+[See all five Home Assistant prompts](https://lefttoit.com/guides/#smart-home-series).

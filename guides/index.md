@@ -115,3 +115,11 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 **See the prompt**
 
 Look at lefttoit.com/guides/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
+
+## A Smart Home for a Real House
+
+- [Keep your light switches](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+- [Measure TV standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+- [Check windows and heating](https://lefttoit.com/guides/shelly-window-open-heating/)
+- [Compare bathroom drying](https://lefttoit.com/guides/shelly-bathroom-drying/)
+- [Test your leak alert](https://lefttoit.com/guides/shelly-leak-sensor-test/)
