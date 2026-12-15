@@ -164,3 +164,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 **See the prompt**
 
 Look at lefttoit.com and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
+
+## A Smart Home for a Real House
+
+[See the five Home Assistant guides](https://lefttoit.com/guides/#smart-home-series).
