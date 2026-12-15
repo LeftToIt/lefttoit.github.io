@@ -16,7 +16,7 @@ body{font:500 17px/1.5 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif)}
 .pmtasks{margin-top:12px;padding-top:12px;border-top:2px dashed rgba(0,0,0,.18)}
 .pmtask[hidden]{display:none!important}
 .pmq{border:0;margin:0 0 14px;padding:0;min-width:0}
-.pmq legend,.pmxl{display:block;font:600 13px/1.2 "Plus Jakarta Sans",system-ui,sans-serif,ui-monospace,monospace;text-transform:uppercase;letter-spacing:.05em;margin:0 0 8px;padding:0}
+.pmq legend,.pmxl{display:block;font:600 13px/1.2 "IBM Plex Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.05em;margin:0 0 8px;padding:0}
 .pmxl{text-transform:none;letter-spacing:0;font-size:14px;margin:8px 0}
 .pmoften[hidden]{display:none}
 
@@ -35,7 +35,7 @@ body{font:500 17px/1.5 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif)}
 
 /* the prompt: glossy black box, mono text, never clipped (it grows; data-ui-free tells the checks it may) */
 .pmlbl{margin:16px 0 8px;font-weight:700;font-size:15px}
-.pmout{margin:0;background:#111;color:#FFF7D1;border-radius:16px;padding:16px;font:500 14.5px/1.5 "Plus Jakarta Sans",system-ui,sans-serif,ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.pmout{margin:0;background:#111;color:#FFF7D1;border-radius:16px;padding:16px;font:500 14.5px/1.5 "IBM Plex Mono",ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
 .pmout:focus-visible{outline:3px solid #B3261A;outline-offset:3px}
 .pmtip{margin:10px 0 0;font-size:14px;color:#4D4000}
 
@@ -63,3 +63,6 @@ body{font:500 17px/1.5 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif)}
 .pmq{margin-bottom:12px}
 .pmwhos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 .pmwhos .pmbtn{padding:8px 4px;font-size:14px}
+.pm [hidden],.pmaffcopy[hidden],.pmaffnote[hidden]{display:none!important}.pmaffnote{margin:.6rem 0;font-size:.9rem}.pmaffcopy{white-space:normal}
+
+.pmacts .pmaffwrap[hidden]{display:none!important}

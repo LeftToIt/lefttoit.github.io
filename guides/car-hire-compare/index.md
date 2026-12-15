@@ -11,12 +11,14 @@ Your assistant compares prices and spots the extras you don't need, before you b
 
 Copy this into your assistant
 
+**Choosing a prompt:** The text here is the plain prompt. The guide also has a separate **Copy with affiliate link (Ad)** button; use it only if you choose that version.
+
 Copy this
 
 Compare car hire on DiscoverCars for [place] from [date and time] to [date and time], main driver aged [age]. For the three best options, show the total price, the …
 
 ```
-Compare car hire on DiscoverCars for [place] from [date and time] to [date and time], main driver aged [age]. For the three best options, show the total price, the deposit, the excess, the fuel policy and the supplier's review score side by side. Show what the desk charges to cut the excess to zero, and say whether separate excess cover would cost less. Say which you'd pick and why. Book nothing; check in with me first.
+Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
 ```
 
 How to ask Dots
@@ -26,7 +28,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again each week until I say stop. Compare car hire on DiscoverCars for [place] from [date and time] to [date and time], main driver aged [age]. For the three best options, show the total price, the deposit, the excess, the fuel policy and the supplier's review score side by side. Show what the desk charges to cut the excess to zero, and say whether separate excess cover would cost less. Say which you'd pick and why. Book nothing; check in with me first. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying. Run this once. Ask me separately before scheduling a follow-up.
 ```
 
 [You do this](https://lefttoit.com/guides/car-hire-compare/#do)
