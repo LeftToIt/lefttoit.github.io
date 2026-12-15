@@ -1755,17 +1755,15 @@ Updated: 2026-12-15
 
 Tasks · Compare car hire · written with AI help (Claude)
 
-# Pay less for car hire
+# Use your own AI assistant to find car hire
 
-Your assistant compares prices and spots the extras you don't need, before you book.
+Get three options for your trip, with the price and terms side by side. You choose and book.
 
 Copy this into your assistant
 
 **Choosing a prompt:** The text here is the plain prompt. The guide also has a separate **Copy with affiliate link (Ad)** button; use it only if you choose that version.
 
 Copy this
-
-Compare car hire on DiscoverCars for [place] from [date and time] to [date and time], main driver aged [age]. For the three best options, show the total price, the …
 
 ```
 Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
@@ -1817,13 +1815,13 @@ Ad DiscoverCars link **[discovercars.com/?a_aid=lefttoit](https://www.discoverca
 
 Updated 15 Dec 2026
 
-The deposit and excess can matter more than the daily price.
+The total price is what you pay. The deposit is money the supplier may hold, and the excess is what you may owe on a covered claim. Check all three separately.
 
 -
 
 ## What do I need at the desk?
 
-Driving licence, ID, a credit card in the main driver's name (with room for the deposit) and your voucher.
+Check the offer’s hire conditions for the documents and payment card the supplier accepts. Bring your driving licence, any required ID and your voucher. Make sure the main driver can cover any deposit. [Where to find the hire conditions](https://www.discovercars.com/uk/help/articles/before-you-book/rental-policies-rules/where-to-find-the-specific-rental-conditions).
 
 -
 
@@ -1835,18 +1833,20 @@ You do this
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/car-hire-compare/#prompt)
 
+[Try Discover Cars’ own AI Search](https://www.discovercars.com/ai-search) instead. Discover Cars’ AI Search shows offers from its own site. Use it if you’d rather search there directly.
+
 ### 2 You book, it keeps watch
 
 - Book your pick (Ad: through my link, [discovercars.com](https://www.discovercars.com/?a_aid=lefttoit)
 
 [or go to DiscoverCars directly](https://www.discovercars.com/), if you like).
 - Let your assistant find the confirmation email.
-- DiscoverCars (its terms, checked 12 Dec): cancel 48 hours or more before pick-up in My Booking and you get DiscoverCars credit; you can ask for money back within a year. Booked under 48 hours before pick-up: no refund. Cancel with the rental firm instead: DiscoverCars refunds nothing.
+- Check the exact local cancellation cutoff and refund terms on your offer and voucher. For Discover Cars bookings, use My Booking and check whether you’ll get booking credit or can request a refund.
 
 Copy this
 
 ```
-Here's my car hire confirmation. Remind me three days before free cancellation ends, and again the day before pick-up with what I need to bring. If prices for the same car drop before then, tell me and check in.
+Here’s my car-hire confirmation. Find the exact cancellation cutoff and time zone on the voucher. Remind me before it and tell me what to bring at pickup. Do not cancel or book anything.
 ```
 
 ### 3 Every trip, automatically
@@ -1866,31 +1866,31 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** the same price as booking direct.
-- **Me:** 70% of DiscoverCars' profit on the rental (30% of its Full Coverage revenue) if you book through my link; DiscoverCars says that averages about $20 a booking (DiscoverCars' own page, read 14 Dec 2026). That's why this is an ad.
+- **Me:** Left To It earns a commission on qualifying bookings through the marked links. You can use the plain links instead.
 
 ## FAQ
 
 **Is the cheapest headline price the best deal?**
 
-Not always. A big deposit or excess can cost more.
+The total price is what you pay. The deposit is money the supplier may hold, and the excess is what you may owe on a covered claim. Check all three separately.
 
 **Can I cancel and get my money back?**
 
-Cancel in My Booking 48 hours or more before pick-up: you get DiscoverCars credit, and can ask for money back within a year. Booked under 48 hours ahead, or cancelled through the rental firm: no refund.
+Check the exact local cancellation cutoff and refund terms on your offer and voucher. For Discover Cars bookings, use My Booking and check whether you’ll get booking credit or can request a refund. [Read the provider’s cancellation terms](https://www.discovercars.com/uk/terms-and-conditions).
 
 **Does the assistant book for me?**
 
-Only if you tell it to.
+This prompt stops at the shortlist. You check the terms and book.
 
 **Do I need an AI assistant for this?**
 
-No. I use Muse, Meta's AI assistant, free in the UK.
+No. The prompt is for your own assistant, or you can use Discover Cars’ AI Search directly.
 
 Ad
 
 Our paid DiscoverCars link: [discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)
 
-[or go to DiscoverCars directly](https://www.discovercars.com/). If you book through it I earn 70% of DiscoverCars' profit on the rental (about $20 a booking on average, says DiscoverCars); you pay the same. Not endorsed by DiscoverCars. Every step above works without the link.
+[or go to DiscoverCars directly](https://www.discovercars.com/). Left To It earns a commission on qualifying bookings through the marked links. You can use the plain links instead. Not endorsed by DiscoverCars. Every step above works without the link.
 
 ## Ask your own assistant
 
@@ -1915,11 +1915,11 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## Key facts
 
-**48h** before pick-up: free cancellation ends then on DiscoverCars. Your assistant reminds you
+**Before you book** Check the accepted card, deposit and cancellation deadline on the offer before you book.
 
 Time 5 minutes
 
-Needs Place, dates, driver's age, a credit card in the driver's name
+Needs Locations, dates, driver’s age and country of residence
 
 Cost Free to search
 
