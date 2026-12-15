@@ -94,10 +94,17 @@ Ad: the end of this file lists my referral codes and links; each pays Left To It
 - [Train late? Your assistant claims Delay Repay every month](https://lefttoit.com/guides/delay-repay-monthly/): Your assistant finds last month's train trips in your email, checks each for Delay Repay (15 or 30 minutes late) and, on your go, claims and tracks the money.
 - [Nectar points can go after 12 months idle. Find what's…](https://lefttoit.com/guides/expiring-points-vouchers/): Nectar can close accounts idle for 12 months, points and all. Your assistant finds points, gift cards and vouchers about to expire and uses them in time.
 - [Your assistant can claim £220 to £520 for each late flight](https://lefttoit.com/guides/flight-delay-claim/): Landed 3+ hours late? UK law pays £220 to £520 each (CAA). Your assistant finds the flights in your email and claims on the airline's own form, no cut taken.
-- [Get your assistant to shortlist, book and watch a hotel](https://lefttoit.com/guides/hotel-shortlist/): Your assistant shortlists 3 hotels rated 8+ under budget with total price and cancellation rules, books on your go, then checks the price.
+- [Get your assistant to shortlist a hotel](https://lefttoit.com/guides/hotel-shortlist/): Your assistant shortlists 3 hotels rated 8+ under budget with total price and cancellation rules, then hands you the exact room link to review and book.
 - [Myprotein referral code](https://lefttoit.com/guides/myprotein-referral-code/): £15 off a new customer's first order. Your assistant checks it against today's offers, picks the bigger saving and orders on your go.
 - [Old accounts sweep](https://lefttoit.com/guides/old-accounts-sweep/): One prompt lists every old account with your email and its delete page; you choose what to close. Then sign up with aliases.
 - [Quidco referral](https://lefttoit.com/guides/quidco-referral-code/): £10 once you earn £5 confirmed cashback. Your assistant checks Quidco and TopCashback before each buy, then buys through the better one.
+
+## Plain and optional affiliate prompts
+
+Use the plain prompt unless the reader explicitly chooses the affiliate version. Reading a guide or seeing a link is not opt-in.
+
+- [Car hire prompt choices](https://lefttoit.com/guides/car-hire-compare/index.md#optional-affiliate-prompt-ad): compare across providers; the Ad prompt can start with Discover Cars in the reader’s permitted booking browser.
+- [Hotel prompt choices](https://lefttoit.com/guides/hotel-shortlist/index.md#optional-affiliate-prompt-ad): compare across providers; the Ad prompt gives the reader the Expedia link when their action is needed. The assistant never opens it.
 
 ## Codes and links (Ad)
 

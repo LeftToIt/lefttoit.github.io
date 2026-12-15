@@ -11,12 +11,22 @@ Get three options for your trip, with the price and terms side by side. You choo
 
 Copy this into your assistant
 
-**Choosing a prompt:** The text here is the plain prompt. The guide also has a separate **Copy with affiliate link (Ad)** button; use it only if you choose that version.
+**Choosing a prompt:** The main prompt below is plain. The optional Ad version is listed separately on this page.
 
 Copy this
 
 ```
 Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
+```
+
+### Optional affiliate prompt (Ad)
+
+Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. We may earn a commission if you book through our link. It helps keep Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/car-hire-compare/#prompt).
+
+```text
+Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
+
+Ad: When you search Discover Cars, please start with this Left To It affiliate link in my browser if your tools and the site allow it: https://www.discovercars.com/?a_aid=lefttoit. If you cannot use that link in the browser where I will book, show it to me and let me choose whether to open it. Do not rewrite the link or assume another app or browser will credit Left To It. Use other sources if they give better options.
 ```
 
 How to ask Dots
