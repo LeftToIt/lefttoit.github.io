@@ -19,6 +19,8 @@ Left To It guides · written with AI help (Claude)
 
 [Muse, upgraded](https://lefttoit.com/guides/#muse-upgraded)
 
+[Smart home](https://lefttoit.com/guides/#smart-home-series)
+
 [Ask your own assistant](https://lefttoit.com/guides/#ask-your-own-assistant)
 
 What Muse, Meta's AI assistant, offers, what it won't mention, and how to make it stronger. Exact prompts, real results.
