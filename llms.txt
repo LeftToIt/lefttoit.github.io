@@ -68,7 +68,7 @@ Ad: the end of this file lists my referral codes and links; each pays Left To It
 
 ## Phone
 
-- [SIM-only checker](https://lefttoit.com/phone/): put in what you pay and how much data you use; see the cheapest UK SIM-only deals, April rises in pounds and what you would save. Settings for assistants: [/phone/tools.json](https://lefttoit.com/phone/tools.json); plain deal list: [/phone/deals.json](https://lefttoit.com/phone/deals.json).
+- [SIM-only checker](https://lefttoit.com/phone/): choose data and commitment. See the cheapest verified matches, actual bills and full contract costs. Rolling is the default; claim-based cashback is off. Settings for assistants: [/phone/tools.json](https://lefttoit.com/phone/tools.json); plain deal list: [/phone/deals.json](https://lefttoit.com/phone/deals.json).
 - [My phone contract has ended](https://lefttoit.com/phone/contract-ended/): what to do, and the cheapest SIM-only deals for your data.
 - [How much will my phone bill go up in April?](https://lefttoit.com/phone/april-price-rise/): every big network's April 2027 rise, in pounds.
 - [A first phone for a child](https://lefttoit.com/phone/first-phone-for-child/): cheap plans with small data and no price rises.

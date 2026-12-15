@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "note": "Who people are with now: names, other spellings, host network, April rise rule and our checked plans. Used by /site/picker.js.",
  "top": [
   "ee",
@@ -197,18 +197,7 @@
    "rise": "Sky Mobile",
    "acct": "https://www.sky.com/myaccount",
    "help": "Your plan: Sky Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "sky-50-24",
-     "label": "50GB",
-     "sub": "£8.50 a month · 24 months",
-     "values": {
-      "need": 50,
-      "now": 8.5,
-      "months": 24
-     }
-    }
-   ]
+   "children": []
   },
   {
    "id": "voxi",
@@ -261,16 +250,6 @@
    "acct": "https://www.idmobile.co.uk/",
    "help": "Your plan: iD Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
    "children": [
-    {
-     "id": "id-12",
-     "label": "12GB",
-     "sub": "£6 a month · 30-day",
-     "values": {
-      "need": 12,
-      "now": 6.0,
-      "months": 1
-     }
-    },
     {
      "id": "id-100-24",
      "label": "100GB",
@@ -370,6 +349,16 @@
      "values": {
       "need": 30,
       "now": 6.95,
+      "months": 1
+     }
+    },
+    {
+     "id": "talk-60",
+     "label": "60GB",
+     "sub": "£7.95 a month · 30-day",
+     "values": {
+      "need": 60,
+      "now": 7.95,
       "months": 1
      }
     },

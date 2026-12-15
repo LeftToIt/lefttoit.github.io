@@ -1,20 +1,26 @@
 {
  "name": "Left To It SIM-only checker",
  "page": "https://lefttoit.com/phone/",
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "how": "Open the page with settings after the #. Nothing is sent to Left To It; the page works it out in the browser.",
  "settings": {
   "need": "least GB a month (9999 = unlimited)",
   "now": "what the person pays now, £ a month",
   "net": "EE, O2, Three or Vodafone",
-  "term": "rolling (30-day only) or norise (no set price rises)",
-  "sort": "cost, data or monthly",
+  "term": "rolling (default), 12, 24, or norise (rolling with no set rise)",
+  "norise": "1 excludes scheduled rises",
+  "intro": "1 shows introductory offers only",
+  "esim": "1 requires confirmed eSIM",
+  "roaming": "1 requires confirmed EU roaming",
+  "cashback": "1 shows a separate conditional comparison, off by default",
   "cur": "who they are with now, an id from /phone/networks.json (e.g. vodafone, tesco, giffgaff) or unsure",
   "type": "their plan now: contract, rolling (30-day), payg or phone (paying off a phone)",
   "end": "when their contract ends, YYYY-MM"
  },
  "networks": "https://lefttoit.com/phone/networks.json",
- "example": "https://lefttoit.com/phone/#need=30&now=28",
+ "verified_winners": "https://lefttoit.com/phone/deals.json",
+ "scope": "Cheapest deals we verified for your data and contract length. 29 deals from 12 providers checked 15 Dec 2026.",
+ "example": "https://lefttoit.com/phone/#need=30&term=rolling",
  "questions": [
   {
    "question": "Monthly rolling (no contract)",

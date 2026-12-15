@@ -97,7 +97,7 @@
   function readHash() {
     var s = {};
     location.hash.replace(/^#/, '').split('&').forEach(function (kv) {
-      var i = kv.indexOf('='); if (i > 0) s[decodeURIComponent(kv.slice(0, i))] = decodeURIComponent(kv.slice(i + 1));
+      var i = kv.indexOf('='); if (i > 0) { try { s[decodeURIComponent(kv.slice(0, i))] = decodeURIComponent(kv.slice(i + 1)); } catch (_) {} }
     });
     return s;
   }
@@ -139,10 +139,12 @@
       now: h.now || preset.now || '',
       need: h.need || preset.need || '30',
       net: h.net || preset.net || 'any',
-      term: h.term || preset.term || 'any',
-      sort: h.sort || preset.sort || 'cost',
+      term: normalizeTerm(h.term || preset.term),
+      norise: (h.term || preset.term) === 'norise' || h.norise === '1',
+      intro: h.intro === '1', esim: h.esim === '1', roaming: h.roaming === '1', cashback: h.cashback === '1',
       cur: h.cur || '', type: h.type || '', end: h.end || ''
     };
+    this.preset = preset;
     this.net0 = null;   // the picked network item (from /phone/networks.json via the shared picker)
     var who = root.querySelector('.who'), whoMore = root.querySelector('.who-more'), endRow = root.querySelector('.endrow'), endIn = root.querySelector('[name=end]');
     var showMore = function () {
@@ -178,75 +180,84 @@
     this.$$('[data-set]').forEach(function (b) {
       b.addEventListener('click', function () {
         var k = b.getAttribute('data-set'), v = b.getAttribute('data-val');
-        self.s[k] = v; if (self.showMore) self.showMore(); self.update();
+        self.s[k] = v; if (k === 'need' && inputNeed) inputNeed.value = ''; if (self.showMore) self.showMore(); self.update();
       });
     });
     var gbr = this.$('.gbr'), payr = this.$('.payr');
     if (gbr) gbr.addEventListener('input', function () { self.s.need = String(GBS[+gbr.value]); self.update(); });
     if (payr) payr.addEventListener('input', function () { self.s.now = payr.value; if (nowIn) nowIn.value = payr.value; self.update(); });
+    var inputNeed = this.$('[name=need_custom]');
+    if (inputNeed) {
+      if (GBS.indexOf(+this.s.need) === -1) inputNeed.value = this.s.need;
+      inputNeed.addEventListener('input', function () { if (inputNeed.value !== '' && inputNeed.validity.valid) { self.s.need = inputNeed.value; self.update(); } });
+    }
+    this.$$('[data-filter]').forEach(function (input) {
+      input.addEventListener('change', function () { self.s[input.dataset.filter] = input.checked; self.update(); });
+    });
     var optBox = this.$('details.opt');
-    if (optBox && root.hasAttribute('data-hash') && (this.s.net !== 'any' || this.s.term !== 'any')) optBox.open = true;
+    if (optBox && root.hasAttribute('data-hash') && (this.s.net !== 'any' || this.s.norise || this.s.cashback || this.s.esim || this.s.roaming || this.s.intro)) optBox.open = true;
     var form = this.$('form');
     if (form) form.addEventListener('submit', function (e) { e.preventDefault(); self.update(); var r = self.$('.results'); if (r && r.scrollIntoView) r.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
     this.update();
   }
-  Checker.prototype.list = function () {
-    var s = this.s, start = new Date(), need = +s.need || 0;
-    var out = DEALS.filter(function (d) {
-      if (d.data_gb < need) return false;
-      if (s.net !== 'any' && d.network !== s.net) return false;
-      if (s.term === 'rolling' && d.term_months !== 1) return false;
-      if (s.term === 'norise' && d.rise.type !== 'none') return false;
-      return true;
-    }).map(function (d) { return { d: d, c: cost12(d, start) }; });
-    out.sort(function (a, b) {
-      if (s.sort === 'data') return (b.d.data_gb - a.d.data_gb) || (a.c - b.c);
-      if (s.sort === 'monthly') return ((a.d.intro_months ? a.d.intro_price : a.d.price) - (b.d.intro_months ? b.d.intro_price : b.d.price)) || (a.c - b.c);
-      return a.c - b.c;
+  function normalizeTerm(term) {
+    return ['12', '24', 'any'].indexOf(String(term)) !== -1 ? String(term) : 'rolling';
+  }
+  function amount(p) { return gbp(p / 100); }
+  function scope(d) { return d.term_months === 1 ? 'over 12 months at today’s terms' : 'over the ' + d.term_months + '-month contract'; }
+  function displayPrice(d) {
+    var p = d.summary;
+    return amount(p.average_pence) + '/month' + (d.term_months === 1 && p.bills.length === 1 && p.upfront_pence === 0 ? '' : ' average');
+  }
+  function bills(d) {
+    return d.summary.bills.map(function (b) {
+      return (b.from_month === b.through_month ? 'Month ' + b.from_month : 'Months ' + b.from_month + '–' + b.through_month) + ': ' + amount(b.monthly_pence) + '/month';
+    }).join(' · ');
+  }
+  function score(d, s, reward) {
+    var p = d.summary;
+    return (s.term === 'any' ? p.first_year_pence : p.total_pence) - (reward ? p.cashback_pence : 0);
+  }
+  function shortlist(s,reward) {
+    return DEALS.filter(function (d) {
+      if ((d.ongoing_data_gb == null ? d.data_gb : d.ongoing_data_gb) < (+s.need || 0)) return false;
+      if (s.net && s.net !== 'any' && s.net !== d.network) return false;
+      if (s.term !== 'any' && d.term_months !== (s.term === 'rolling' ? 1 : +s.term)) return false;
+      if (s.norise && d.rise.type !== 'none') return false;
+      if (s.intro && !d.intro_months || s.esim && !d.esim || s.roaming && !d.eu_roaming) return false;
+      if (reward) return s.term !== 'any' && d.summary.cashback_pence !== null;
+      return !d.cashback || d.cashback.kind !== 'redemption';
+    }).sort(function (a,b) { return score(a,s,reward)-score(b,s,reward) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0); });
+  }
+  function settingsHash(s) {
+    var parts=[];
+    ['need','now','net','term','cur','type','end','norise','intro','esim','roaming','cashback'].forEach(function (k) {
+      if (s[k] && !(k === 'net' && s[k] === 'any') && !(k === 'term' && s[k] === 'rolling')) parts.push(k + '=' + encodeURIComponent(s[k] === true ? '1' : s[k]));
     });
-    return out;
-  };
-  // Live result bar (13 Dec 2026): while the form is on screen and the results are below it, the best deal and
-  // the saving sit in a bar at the bottom of the screen, so every tap and slider move shows its effect at once.
-  Checker.prototype.liveBar = function (r) {
-    var self = this;
-    if (!this.bar) {
-      var b = this.bar = document.createElement('div');
-      b.className = 'livebar'; b.setAttribute('data-ui-free', ''); b.hidden = true;
-      b.innerHTML = '<div class="lbt"><span class="lb1"></span><span class="lb2"></span></div><button type="button" class="lbgo">See deals</button>';
-      document.body.appendChild(b);
-      b.querySelector('.lbgo').addEventListener('click', function () { var t = self.$('.results'); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
-      var card = this.$('.card'), res = this.$('.results'), ticking = false;
-      var check = function () {
-        ticking = false;
-        var c = card.getBoundingClientRect(), t = res.getBoundingClientRect(), vh = innerHeight;
-        var show = c.bottom > 80 && c.top < vh - 80 && t.top > vh - 40;
-        b.classList.toggle('on', show); b.hidden = false; b.setAttribute('aria-hidden', String(!show));
-        b.querySelector('.lbgo').tabIndex = show ? 0 : -1;
-      };
-      var ask = function () { if (!ticking) { ticking = true; requestAnimationFrame(check); } };
-      addEventListener('scroll', ask, { passive: true }); addEventListener('resize', ask); this.barCheck = ask; ask();
-    }
-    var l1 = this.bar.querySelector('.lb1'), l2 = this.bar.querySelector('.lb2');
-    var t1 = r ? r.name + ' · ' + r.price : 'No deals match', t2 = r ? r.save : 'Try less data or any network';
-    if (l1.textContent !== t1 || l2.textContent !== t2) {
-      l1.textContent = t1; l2.textContent = t2; this.bar.querySelector('.lbgo').textContent = r ? 'See ' + this.list().length + ' deals' : 'Change';
-      this.bar.classList.remove('pop'); void this.bar.offsetWidth; this.bar.classList.add('pop');
-    }
-  };
-  // The answer line under the heading (main page only): the visitor's own result first once they give their bill,
-  // else the cheapest for the data they picked, of the N deals we check, dated (fresh-eyes fixes, 13 Dec 2026).
-  Checker.prototype.answerLine = function (rows) {
-    var el = this.root.hasAttribute('data-hash') && document.querySelector('p.answer.live'); if (!el) return;
-    var s = this.s, d = this.cheapest, need = +s.need || 0, what = need >= 9999 ? ' unlimited' : need ? ' ' + need + 'GB+' : '';
-    var kind = s.term === 'rolling' ? ' 30-day' : s.term === 'norise' ? ' fixed-price' : '', who = this.net0 ? this.net0.name + ' ' : 'You pay ';
-    var h;
-    if (!d) h = 'None of the ' + DEALS.length + ' deals we check fit: try less data or any network.';
-    else if (this.own) h = esc(who) + gbp(this.now) + ' a month: ' + (this.save > 0 ? 'you’d save <b>' + gbp(this.save) + ' a year</b> with ' + esc(SHORT[d.brand] || d.brand) + ' ' + gbText(d.data_gb) + (this.riseIn ? ', price rise included.' : '.')
-      : 'already a good price. Cheapest here: ' + esc(SHORT[d.brand] || d.brand) + ' ' + esc(nowLine(d)) + '.');
-    else h = 'Cheapest' + what + kind + ' deal of the ' + DEALS.length + ' we check, ' + niceDate(DATA.checked) + ': <b>' + esc(SHORT[d.brand] || d.brand) + (need >= 9999 ? '' : ' ' + gbText(d.data_gb)) + ' ' + esc(nowLine(d)) + '</b>.';
-    if (el.innerHTML !== h) el.innerHTML = h;
-  };
+    return parts.length ? '#' + parts.join('&') : '';
+  }
+  function resultCard(d,s) {
+    if (!d) return '<div class="card"><h3>No verified match</h3><p>Try another contract length, less data or fewer filters.</p></div>';
+    var p=d.summary;
+    return '<div class="card simwinner"><span class="label">Cheapest verified match</span><h3>' + esc(d.brand + ' · ' + dataText(d.data_gb)) +
+      '</h3><p>' + esc(termText(d) + ' · ' + d.network + ' network') + '</p><p class="simprice">' + esc(displayPrice(d)) + '</p><p><b>' +
+      amount(p.total_pence) + ' total ' + scope(d) + '</b> · ' + amount(p.upfront_pence) + ' upfront</p><p>' + esc(bills(d)) + '</p>' +
+      '<p>' + esc(futureLine(d)) + (d.rise.type === 'fixed' ? ' (scheduled rise)' : '') + '</p>' +
+      (notes(d) ? '<p class="hint">' + esc(notes(d)) + '</p>' : '') +
+      (s.term === 'any' ? '<p class="hint">Mixed terms ranked by first-year cost. Fixed plans still show their full commitment.</p>' : '') +
+      '<details class="more shareq"><summary>Copy or explain this price</summary><p>' + amount(p.total_pence) + ' divided by ' + p.months + ' months, rounded to the nearest penny.</p><p class="quoteline"></p></details>' + goBtn(d) + refLine(d) + '</div>';
+  }
+  function cashbackCard(d) {
+    if (!d) return '<div class="card"><h3>Claimed cashback</h3><p>No verified claim-based offers match.</p></div>';
+    var p=d.summary, net=p.total_pence-p.cashback_pence, reward=d.cashback;
+    var steps=reward.claims.map(function (c) { return '<li>Month ' + c.month + ': claim ' + gbp(c.amount) + ' within ' + c.deadline_days + ' days of that bill.</li>'; }).join('');
+    return '<div class="card simwinner"><span class="label">Best if you claim cashback</span><h3>' + esc(d.brand + ' · ' + dataText(d.data_gb)) +
+      '</h3><p class="simprice">' + gbp(Math.round(net/p.months)/100) + '/month average if you claim all cashback</p><p><b>' +
+      amount(p.total_pence) + ' total without cashback ' + scope(d) + '</b> · ' + amount(p.upfront_pence) + ' upfront</p><p>' +
+      esc(bills(d)) + ' · ' + esc(futureLine(d)) + '</p><p>Claim ' + amount(p.cashback_pence) + ' separately. You still pay the full bills.</p><ul>' +
+      steps + '</ul>' + (reward.eligibility ? '<p>' + esc(reward.eligibility) + '</p>' : '') +
+      '<p><a href="' + esc(reward.terms_url) + '">Claim terms</a></p>' + goBtn(d) + '</div>';
+  }
   // Step 3, "Your switch plan": the saving, the PAC code, when to switch, and a reminder for when the new deal's price changes.
   Checker.prototype.planFill = function () {
     var sv = this.$('.p-save'), wh = this.$('.p-when'), d = this.cheapest, s = this.s, start = new Date();
@@ -276,120 +287,56 @@
     return { d: t, what: 'Check SIM-only deals again', note: 'A reminder on ' + on(t) + ' to check prices again.' };
   };
   Checker.prototype.update = function () {
-    var s = this.s, self = this;
-    var band = function (g) { g = +g || 0; return g >= 9999 ? '9999' : g > 30 ? '100' : g > 5 ? '30' : '5'; };   // data tiles light up for the band the slider is in
-    this.$$('[data-set]').forEach(function (b) { var k = b.getAttribute('data-set'), v = b.getAttribute('data-val'); b.setAttribute('aria-pressed', String(k === 'need' ? band(s.need) === v : s[k] === v)); });
-    var gbr = this.$('.gbr'), gbv = this.$('.gbv'), payr = this.$('.payr');
-    if (gbr) { var gi = 0; GBS.forEach(function (g, i) { if (+s.need >= g) gi = i; }); gbr.value = gi; gbr.style.setProperty('--p', gi / 8 * 100 + '%'); gbr.setAttribute('aria-valuetext', gbText(+s.need)); }
-    if (gbv) gbv.textContent = gbText(+s.need);
-    if (payr) { var pv = Math.min(60, Math.max(5, parseFloat(s.now) > 0 ? parseFloat(s.now) : 18)); if (document.activeElement !== payr) payr.value = pv; payr.style.setProperty('--p', (pv - 5) / 55 * 100 + '%'); payr.setAttribute('aria-valuetext', '£' + pv); }
-    var rows = this.list();
-    var cheapest = rows.slice().sort(function (a, b) { return a.c - b.c; })[0];
-    // example until they fill it (13 Dec 2026): a typical UK SIM-only bill, Ofcom, Q2 2025 (report 26 Feb 2026)
-    var TYPICAL = 18, own = parseFloat(s.now) > 0, now = own ? parseFloat(s.now) : TYPICAL;
-    var crx = curRise(s, this.net0), cr0 = crx && crx.amt ? crx.amt * monthsFromApril(new Date()) : 0;
-    // ONE yearly figure for what they pay now (fresh-eyes fix, 13 Dec 2026): the card, the bars, the chart line, the
-    // answer line, the live bar and the switch plan all use yr and save, so they can never disagree.
-    var yr = Math.round((now * 12 + (own ? cr0 : 0)) * 100) / 100, save = cheapest ? Math.round((yr - cheapest.c) * 100) / 100 : 0;
-    this.yr = yr; this.save = save; this.own = own; this.now = now; this.cheapest = cheapest ? cheapest.d : null; this.riseIn = own && cr0 > 0;
-    var best = this.$('.best');
-    if (best) {
-      var bar = function (label, w, val, cls) { return '<div' + (cls ? ' class="' + cls + '"' : '') + '><span>' + label + '</span><i style="width:' + w + '%"></i><b>' + val + '</b></div>'; };
-      if (!cheapest) {
-        best.innerHTML = '<div class="bmain"><span class="label">Best for you</span><div class="big"><span class="l1">No deals</span><span class="l1">match</span></div><p class="price">Try less data or any network.</p><p class="why"><span class="l1">Fewer filters show more deals.</span><span class="l1">&nbsp;</span></p><p class="why">&nbsp;</p></div>' +
-          '<div class="bside"><div class="save soft">Nothing fits yet</div><div class="vs">' + bar(own ? 'You now' : 'Typical', 100, gbp(yr) + ' a year') + bar('This deal', 0, '–', 'us') + '</div><p class="curline">Pick less data, or any network, to see deals.</p></div>';
-      } else {
-        var start = new Date(), cr = curRise(s, this.net0), rise = cr && cr.amt ? cr.amt : 0;
-        var d = cheapest.d;
-        var ends = inContract(s, start);
-        var ct = cr ? (cr.text.length <= 48 ? cr.text : cr.typical ? 'We’ve used the usual £2.50 April rise.' : (self.net0 ? self.net0.name + '’s April rise' : 'Your April rise') + ' is in your contract.') : '';
-        var cur = (cr && own ? '<p class="curline"><b>You now:</b> ' + esc(ct) + (rise && monthsFromApril(start) ? ' So ' + gbp(now + rise) + '/mo, ' + gbp(yr) + ' a year.' : '') + '</p>' : cr ? '<p class="curline">' + esc(ct) + '</p>' : '<p class="curline">Pick your network above to see your April rise.</p>') +
-          (ends ? '<p class="curnote">In contract until ' + esc(ends) + ': leaving early costs a fee (text INFO to 85075). Free to switch from then: text PAC to 65075 to keep your number, or STAC to 75075, both free. <a href="' + OFCOM_SWITCH + '" rel="noopener" target="_blank">How switching works (Ofcom)</a></p>' : '');
-        this.yearNow = own ? yr : 0; this.host = this.net0 ? this.net0.group : '';
-        // always what they pay (or the typical bill) against this deal: no unexplained "Highest" bar
-        var top = Math.max(yr, cheapest.c) || 1;
-        var bars = '<div class="vs">' + bar(own ? 'You now' : 'Typical', Math.max(4, Math.round(yr / top * 100)), gbp(yr) + ' a year') + bar('This deal', Math.max(4, Math.round(cheapest.c / top * 100)), gbp(cheapest.c), 'us') + '</div>';
-        best.innerHTML = '<div class="bmain"><span class="label">Best for you</span><div class="big"><span class="l1">' + esc(SHORT[d.brand] || d.brand) + '</span><span class="l1">' + esc(dataText(d.data_gb).replace(' data', '')) + '</span></div>' +
-          '<p class="price">' + esc(nowLine(d)) + ' <span class="future">' + esc(futureLine(d)) + '</span></p>' +
-          '<p class="why"><span class="l1">' + esc(d.network) + ' network · ' + esc(termText(d)) + '</span><span class="l1">' + upfrontText(d) + (this.host && d.network === this.host ? '<span class="tag">' + (yr && cheapest.c < yr ? 'Same network, cheaper' : 'Same network') + '</span>' : '') + '</span></p>' + '<p class="why" data-ui-free>' + (notes(d) ? esc(notes(d)) : gbp(cheapest.c) + ' over 12 months, all in.') + '</p>' +
-          goBtn(d) + refLine(d) + '<details class="more shareq"><summary>Copy this answer</summary><p class="quoteline" data-ui-free></p></details></div>' +
-          '<div class="bside">' +
-          '<div class="save' + (save > 0 ? '' : ' soft') + '"><span class="savel">' + (own ? 'You pay ' + gbp(now) + ' a month' : 'Typical bill ' + gbp(TYPICAL) + ' a month') + '</span>' +
-            '<span class="savebig" data-ui-free>' + (save > 0 ? 'Save ' + gbp(save) + '<small> a year</small>' : 'Already a good price') + '</span>' +
-            '<span class="saveto">' + (own ? (this.riseIn ? 'Your price rise included' : 'Over the next 12 months') : 'Type yours above for your saving') + '</span></div>' +
-          bars + cur + '</div>';
-      }
-    }
-    var rb = this.$('.rbars');
-    if (rb) {
-      var top = rows.slice().sort(function (a, b) { return a.c - b.c; }).slice(0, 5), yrRef = Math.round(yr);
-      var max = Math.max(yrRef, top.length ? top[top.length - 1].c : 0) || 1;
-      rb.innerHTML = '<span class="rref' + (yrRef / max < .5 ? ' rt' : '') + '" style="--w:' + (yrRef / max).toFixed(4) + '"><b>' + (own ? 'You now ' : 'Typical ') + gbp(yr) + '</b></span>' + [0, 1, 2, 3, 4].map(function (i) {
-        var r = top[i]; if (!r) return '<div class="rb empty"><div class="rtrack"></div><span class="rn">&nbsp;</span></div>';
-        var d = r.d, base = d.price * 12 + (d.upfront || 0), up = Math.max(0, r.c - base);
-        var cls = i === 0 ? ' lo' : (i === top.length - 1 && top.length > 2 ? ' hi' : '');
-        return '<div class="rb' + cls + '"><div class="rtrack"><i class="rfill" style="--w:' + Math.max(.06, r.c / max).toFixed(4) + '">' + (up > 0.5 ? '<i class="rrise" style="width:' + Math.max(8, up / r.c * 100) + '%" title="Price rise in the 12 months"></i>' : '') + '</i><b class="rv">' + gbp(Math.round(r.c)) + '</b></div>' +
-          '<span class="rn">' + esc(SHORT[d.brand] || d.brand) + ' ' + esc(gbText(d.data_gb)) + (up > 0.5 ? ' · includes April rise' : '') + '</span></div>';
-      }).join('');
-      rb.setAttribute('aria-label', top.length ? '12-month cost, cheapest first: ' + top.map(function (r) { return (SHORT[r.d.brand] || r.d.brand) + ' ' + gbp(Math.round(r.c)); }).join(', ') + '. ' + (own ? 'You now ' : 'Typical bill ') + gbp(yr) + '.' : 'No deals match.');
-    }
-    this.liveBar(cheapest ? { name: (SHORT[cheapest.d.brand] || cheapest.d.brand) + ' ' + gbText(cheapest.d.data_gb), price: gbp(cheapest.d.intro_months ? cheapest.d.intro_price : cheapest.d.price) + '/mo' + (cheapest.d.intro_months ? ' at first' : ''),
-      save: save > 0 ? 'Save ' + gbp(save) + ' a year' : 'Already a good price' } : null);
-    this.answerLine(rows);
+    var s=this.s, d=shortlist(s,false)[0], best=this.$('.best'), cash=this.$('.cashback-result');
+    this.cheapest=d || null;
+    this.own=parseFloat(s.now)>0; this.now=this.own ? parseFloat(s.now) : 0;
+    var cr=curRise(s,this.net0), current=this.now*12+(cr && cr.amt ? cr.amt*monthsFromApril(new Date()) : 0);
+    this.save=d && this.own ? Math.round((current-d.summary.first_year_pence/100)*100)/100 : 0;
+    this.$$('[data-set]').forEach(function (b) {
+      var v=b.dataset.set==='need' ? String(s.need) : s[b.dataset.set];
+      b.setAttribute('aria-pressed', String(v === b.dataset.val));
+    });
+    this.$$('[data-filter]').forEach(function (i) { i.checked=!!s[i.dataset.filter]; });
+    if (best) best.innerHTML=resultCard(d,s);
+    if (cash) cash.innerHTML=!s.cashback ? '' : s.term==='any' ? '<div class="card"><h3>Claimed cashback</h3><p>Pick one contract length to compare cashback on the same number of bills.</p></div>' : cashbackCard(shortlist(s,true)[0]);
+    var hash=settingsHash(s), quote=this.$('.quoteline');
+    if (this.root.hasAttribute('data-hash') && history.replaceState) history.replaceState(null,'',location.pathname+location.search+hash);
+    var share=document.getElementById('share-link');
+    if (share) share.textContent='lefttoit.com'+location.pathname+hash;
+    if (quote && d) quote.textContent=d.brand+' '+dataText(d.data_gb)+', '+displayPrice(d)+', '+amount(d.summary.total_pence)+' total '+scope(d)+'. '+bills(d)+'. '+DATA.scope+' https://lefttoit.com/phone/'+hash;
+    var el=this.root.hasAttribute('data-hash') && document.querySelector('p.answer.live');
+    if (el) el.textContent=d ? 'Cheapest verified match: '+d.brand+' '+dataText(d.data_gb)+' · '+displayPrice(d)+' · '+termText(d)+'. '+DATA.scope : 'No verified match for these settings. '+DATA.scope;
     this.planFill();
-    var gob = this.$('button.go');
-    if (gob) gob.textContent = rows.length ? 'Show ' + rows.length + (rows.length === 1 ? ' deal' : ' deals') + ' from ' + gbp(rows.reduce(function (m, r) { return Math.min(m, r.d.intro_months ? r.d.intro_price : r.d.price); }, 1e9)) : 'No deals: try less data';
-    var count = this.$('.count');
-    if (count) count.textContent = rows.length + (rows.length === 1 ? ' matching deal' : ' matching deals');
-    var list = this.$('.list');
-    if (list) {
-      var lim = this.all ? rows.length : (+this.root.getAttribute('data-limit') || rows.length);
-      list.innerHTML = rows.slice(0, lim).map(function (r) {
-        var d = r.d, ad = !!d.paid;
-        return '<div class="deal' + (r === cheapest ? ' top1' : '') + '"><div><div class="name l1">' + esc(d.brand) + ' <span class="data">' + esc(dataText(d.data_gb).replace(' data', '')) + '</span></div>' +
-          '<div class="why">' + esc(d.network) + ' · ' + esc(termText(d)) + (self.host && d.network === self.host ? '<span class="tag">' + (self.yearNow && r.c < self.yearNow ? 'Same network, cheaper' : 'Same network') + '</span>' : '') + (notes(d) ? '<br>' + esc(shortNote(notes(d))) : '') + (/not shown/.test(d.upfront_note || '') ? '<br>Upfront not shown' : '') + '</div></div>' +
-          '<div class="costcell"><div class="price">' + esc(nowLine(d)) + '</div><div class="future l1">' + esc(futureLine(d)) + '</div>' +
-          '<div class="upfront l1">' + gbp(r.c) + ' over 12 months</div></div>' +
-          '<div class="gocell">' + goBtn(d) + refLine(d) + '</div></div>';
-      }).join('') + (this.all || rows.length >= lim || !rows.length ? '' : '<div class="deal fill" style="--fill:' + (lim - rows.length) + '"><p>' + (rows.length === 1 ? 'Only this deal fits.' : 'Only these ' + rows.length + ' deals fit.') + ' Pick less data or any network to see more.</p></div>') +
-        (rows.length > lim ? '<button type="button" class="showall">Show all ' + rows.length + ' deals</button>' : (this.all ? '' : '<button type="button" class="showall ghost" tabindex="-1" aria-hidden="true">Show all</button>'));
-      var more = list.querySelector('.showall');
-      if (more) more.addEventListener('click', function () { self.all = true; self.update(); });
-    }
-    if (this.root.hasAttribute('data-hash') && history.replaceState) {
-      var parts = [];
-      ['now', 'need', 'net', 'term', 'sort', 'cur', 'type', 'end'].forEach(function (k) { if (s[k] && !(k === 'net' && s[k] === 'any') && !(k === 'term' && s[k] === 'any') && !(k === 'sort' && s[k] === 'cost')) parts.push(k + '=' + encodeURIComponent(s[k])); });
-      history.replaceState(null, '', location.pathname + location.search + (parts.length ? '#' + parts.join('&') : ''));
-      var share = document.getElementById('share-link');
-      if (share) share.textContent = 'lefttoit.com' + location.pathname + (parts.length ? '#' + parts.join('&') : '');
-    }
-    // ready-to-quote answer with this result's own link, so a person or assistant passing it on carries the link back (agent-link test, 13 Dec 2026)
-    var q = this.$('.quoteline'), cd = this.cheapest;
-    if (q && cd) {
-      q.textContent = 'Cheapest SIM-only deal of the ' + DEALS.length + ' we check for these settings, ' + niceDate(DATA.checked) + ': ' + (SHORT[cd.brand] || cd.brand) + ' ' +
-        dataText(cd.data_gb).replace(' data', '') + ', ' + nowLine(cd) + ' (' + cd.network + ' network, ' + termText(cd) + '). See it and switch: ' +
-        'https://lefttoit.com' + location.pathname + location.hash + (REF[cd.brand] ? ' · New to ' + cd.brand + '? Our referral link (Ad): ' + REF[cd.brand][0] + ' (' + REF[cd.brand][1] + '; same price)' : '');
-    }
+    var sv=this.$('.p-save');
+    if (sv) sv.textContent=!d ? 'No verified deal fits these settings.' : !this.own ? 'Add your current bill to compare first-year costs.' :
+      (this.save>0 ? 'Estimated first-year saving: '+gbp(this.save)+'.' : 'This deal does not beat your estimated first-year cost.') +
+      (cr && cr.amt === null ? ' Your current provider’s unverified rise is not included.' : '');
   };
   function cap(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
   function esc(t) { return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
 
   var checkers = Array.prototype.slice.call(document.querySelectorAll('.checker')).map(function (el) { return new Checker(el); });
-  // Situation shortcuts ("Monthly rolling", "Unlimited data"...) change only what they name: the network picked, what
-  // you pay and your data stay as they are (fresh-eyes fix, 13 Dec 2026). Without JavaScript they are plain links.
   document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('.qs a[href^="#"]'); if (!a) return;
-    var c = checkers.filter(function (x) { return x.root.hasAttribute('data-hash'); })[0]; if (!c) return;
-    e.preventDefault();
-    c.s.term = 'any'; c.s.net = 'any';   // a shortcut starts clean: a filter from the last shortcut never sticks (Gemini 13 Dec 04#8)
-    a.getAttribute('href').slice(1).split('&').forEach(function (kv) { var i = kv.indexOf('='); if (i > 0) c.s[kv.slice(0, i)] = decodeURIComponent(kv.slice(i + 1)); });
-    var w = c.$('[name=net]'); if (w) w.value = c.s.net;
-    var o = c.$('details.opt'); if (o && c.s.term !== 'any') o.open = true;
-    c.all = false; c.update();
-    var r = c.$('.results'); if (r && r.scrollIntoView) r.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    var a=e.target.closest && e.target.closest('.qs a[href^="#"]');
+    if (!a || a.getAttribute('href').indexOf('=')===-1) return;
+    e.preventDefault(); location.hash=a.getAttribute('href');
   });
-  window.addEventListener('hashchange', function () {
-    checkers.forEach(function (c) { if (c.root.hasAttribute('data-hash')) { var h = readHash(); ['now', 'need', 'type', 'end'].forEach(function (k) { if (h[k]) c.s[k] = h[k]; }); c.s.net = h.net || 'any'; c.s.term = h.term || 'any'; c.s.sort = h.sort || 'cost'; if (c.picker && (h.cur || '') !== c.s.cur) { if (!h.cur) c.picker.clear(); else if (h.cur === 'unsure') c.picker.set(null, null, 'not-sure'); else c.picker.set(h.cur); } var e = c.$('[name=end]'); if (e) e.value = c.s.end; if (c.showMore) c.showMore(); var n = c.$('[name=now]'); if (n) n.value = c.s.now; var w = c.$('[name=net]'); if (w) w.value = c.s.net; c.update(); } });
+  window.addEventListener('hashchange',function () {
+    var h=readHash();
+    checkers.forEach(function(c) {
+      if (!c.root.hasAttribute('data-hash')) return;
+      c.s.need=h.need || c.preset.need || '30'; c.s.net=h.net || 'any';
+      c.s.term=normalizeTerm(h.term || c.preset.term);
+      c.s.norise=(h.term || c.preset.term)==='norise' || h.norise==='1';
+      ['intro','esim','roaming','cashback'].forEach(function(k) { c.s[k]=h[k]==='1'; });
+      ['now','cur','type','end'].forEach(function(k) { c.s[k]=h[k] || ''; });
+      ['net','now','end'].forEach(function(k) { var i=c.$('[name='+k+']'); if (i) i.value=c.s[k]; });
+      var custom=c.$('[name=need_custom]'); if (custom) custom.value=GBS.indexOf(+c.s.need)===-1 ? c.s.need : '';
+      if (c.picker && c.s.cur) { if (c.s.cur==='unsure') c.picker.set(null,null,'not-sure'); else c.picker.set(c.s.cur); }
+      else if (c.picker && c.net0) c.picker.clear();
+      if (c.showMore) c.showMore();
+      c.update();
+    });
   });
 
   // April rise calculator (question page)
@@ -426,32 +373,36 @@
     try {
       mc.registerTool({
         name: 'compare_sim_only_deals',
-        description: 'Compare UK SIM-only deals on lefttoit.com. Returns the cheapest matching deals with the price now, any April price rise in pounds, and the total over the next 12 months. Runs in the browser; nothing is sent to Left To It.',
+        description: 'Find the cheapest verified SIM-only match for the requested data and commitment. Reports actual bills, averages, full costs and a Left To It result link. Claim-based cashback is a separate opt-in.',
         inputSchema: { type: 'object', properties: {
-          need_gb: { type: 'number', description: 'Least data needed per month in GB (9999 = unlimited)' },
-          current_monthly: { type: 'number', description: 'What the person pays now per month in pounds (optional)' },
-          network: { type: 'string', enum: ['any', 'EE', 'O2', 'Three', 'Vodafone'] },
-          contract: { type: 'string', enum: ['any', 'rolling', 'norise'], description: 'rolling = 30-day plans only; norise = no set price rises' },
-          current_provider: { type: 'string', description: 'Who the person is with now, as they would say it (e.g. Vodafone, voda, Tesco, giff gaff). Optional.' },
-          plan_type: { type: 'string', enum: ['contract', 'rolling', 'payg', 'phone'], description: 'Their current plan: contract, 30-day rolling, pay as you go, or paying off a phone. Optional.' },
-          contract_end: { type: 'string', description: 'When their contract ends, YYYY-MM. Optional.' }
-        } },
+          need_gb:{type:'number',minimum:0,maximum:9999,description:'Minimum data per month; 9999 = unlimited'},
+          contract:{type:'string',enum:['rolling','12','24','any','norise'],description:'30-day rolling by default. Any is a legacy mixed-term first-year comparison.'},
+          network:{type:'string',enum:['any','EE','O2','Three','Vodafone']},
+          no_scheduled_rise:{type:'boolean'}, intro_only:{type:'boolean'}, esim:{type:'boolean'}, eu_roaming:{type:'boolean'},
+          include_claim_cashback:{type:'boolean'}, current_monthly:{type:'number'}, current_provider:{type:'string'}, plan_type:{type:'string'}, contract_end:{type:'string'}
+        }},
         execute: function (a) {
-          var finish = function (items) {
-            var it = a.current_provider && window.LTIPicker ? (LTIPicker.match(items, a.current_provider, 1)[0] || null) : null;
-            var st = { need: String(a.need_gb || 0), type: a.plan_type || '', cur: a.current_provider ? (it ? it.id : 'unsure') : '', end: a.contract_end || '' };
-            var cr = a.current_provider ? curRise(st, it) : null, ends = inContract(st, new Date());
-          var c = { s: { now: a.current_monthly || '', need: String(a.need_gb || 0), net: a.network || 'any', term: a.contract || 'any', sort: 'cost' } };
-          var rows = Checker.prototype.list.call(c).slice(0, 5).map(function (r) {
-            var yr = a.current_monthly ? a.current_monthly * 12 + (cr && cr.amt ? cr.amt * monthsFromApril(new Date()) : 0) : 0;
-            return { provider: r.d.brand, network: r.d.network, data: dataText(r.d.data_gb), price_now: nowLine(r.d), after: futureLine(r.d), total_12_months: gbp(r.c), saving_12_months: yr ? (yr > r.c ? gbp(Math.round((yr - r.c) * 100) / 100) : 'none') : undefined, notes: notes(r.d) || undefined, link: r.d.link, pays_us: !!r.d.paid };
-          });
-          var link = 'https://lefttoit.com/phone/#need=' + (a.need_gb || 0) + (a.current_monthly ? '&now=' + a.current_monthly : '');
-          link += (a.network && a.network !== 'any' ? '&net=' + a.network : '') + (a.contract && a.contract !== 'any' ? '&term=' + a.contract : '');
-          link += (it ? '&cur=' + it.id : '') + (a.plan_type ? '&type=' + a.plan_type : '') + (a.contract_end ? '&end=' + a.contract_end : '');
-          return { content: [{ type: 'text', text: JSON.stringify({ checked: DATA.checked, current: a.current_provider ? { matched: it ? it.name : 'not matched', host_network: it ? it.group : null, april: cr ? cr.text : null, in_contract_until: ends } : undefined, deals: rows, open_on_lefttoit: link }) }] };
+          var s={need:String(a.need_gb == null ? 30 : a.need_gb),net:a.network || 'any',term:normalizeTerm(a.contract),
+            norise:a.contract==='norise' || !!a.no_scheduled_rise,intro:!!a.intro_only,esim:!!a.esim,roaming:!!a.eu_roaming,
+            cashback:!!a.include_claim_cashback,now:a.current_monthly || '',type:a.plan_type || '',end:a.contract_end || ''};
+          var finish=function(items){
+            var it=a.current_provider && window.LTIPicker ? (LTIPicker.match(items,a.current_provider,1)[0] || null) : null;
+            s.cur=it ? it.id : a.current_provider ? 'unsure' : '';
+            var cur=a.current_provider ? curRise(s,it) : null, ends=inContract(s,new Date());
+            var d=shortlist(s,false)[0], c=s.cashback ? shortlist(s,true)[0] : null;
+            function fact(x) { return x ? {provider:x.brand,network:x.network,data:dataText(x.data_gb),term_months:x.term_months,price_now:nowLine(x),
+              after:futureLine(x),average_monthly:displayPrice(x),total:amount(x.summary.total_pence),total_12_months:amount(x.summary.first_year_pence),
+              cost:x.summary,actual_bills:bills(x),notes:notes(x),link:x.link,pays_us:!!x.paid,checked:x.checked || DATA.checked} : null; }
+            var result=fact(d), conditional=c ? Object.assign(fact(c),{cashback:c.cashback,net_total_if_claimed:amount(c.summary.total_pence-c.summary.cashback_pence)}) : null;
+            if (result && a.current_monthly>0) {
+              var prior=a.current_monthly*12+(cur && cur.amt ? cur.amt*monthsFromApril(new Date()) : 0);
+              result.saving_12_months=prior>d.summary.first_year_pence/100 ? gbp(Math.round((prior-d.summary.first_year_pence/100)*100)/100) : 'none';
+            }
+            return {content:[{type:'text',text:JSON.stringify({checked:DATA.checked,scope:DATA.scope,deals:result ? [result] : [],conditional_cashback:conditional,cashback_note:s.cashback && s.term==='any' ? 'Pick one contract length to compare claim-based cashback.' : undefined,
+              current:a.current_provider ? {matched:it ? it.name : 'not matched',host_network:it ? it.group : null,april:cur ? cur.text : null,in_contract_until:ends} : undefined,
+              open_on_lefttoit:'https://lefttoit.com/phone/'+settingsHash(s)})}]};
           };
-          return fetch('/phone/networks.json').then(function (r) { return r.json(); }).then(function (j) { return finish(j.items); }, function () { return finish([]); });
+          return a.current_provider ? fetch('/phone/networks.json').then(function(r){return r.json();}).then(function(j){return finish(j.items);}).catch(function(){return finish([]);}) : finish([]);
         }
       });
     } catch (e) {}
