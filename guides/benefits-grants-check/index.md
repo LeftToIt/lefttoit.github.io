@@ -1,0 +1,227 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/benefits-grants-check/
+Updated: 2026-12-15
+
+Tasks · Bills · Benefits · written with AI help (Claude)
+
+# Claim the benefits and grants you're missing
+
+Your assistant checks what you could get, like £150 off electricity this winter.
+
+Copy this into your assistant
+
+Copy this
+
+Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators GOV.UK lists on gov.uk/benefits-calculators. Ask me for what the …
+
+```
+Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators GOV.UK lists on gov.uk/benefits-calculators. Ask me for what the calculator needs, one question at a time: income (mine and my partner's), savings, rent or mortgage, childcare, current benefits and my council tax bill. Then list each benefit I may get, the rough amount, the official GOV.UK page to claim, and anything I need to have ready. Also check the Warm Home Discount and Council Tax Reduction. Keep it plain. Show me the list and check in with me before starting any claim.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again each month. Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators GOV.UK lists on gov.uk/benefits-calculators. Ask me for what the calculator needs, one question at a time: income (mine and my partner's), savings, rent or mortgage, childcare, current benefits and my council tax bill. Then list each benefit I may get, the rough amount, the official GOV.UK page to claim, and anything I need to have ready. Also check the Warm Home Discount and Council Tax Reduction. Keep it plain. Show me the list and check in with me before starting any claim. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+Source: [GOV.UK, Warm Home Discount Scheme](https://www.gov.uk/the-warm-home-discount-scheme), checked 13 Dec.
+
+Updated 15 Dec 2026
+
+GOV.UK calls the calculators it lists free and anonymous. Your assistant sends nothing until you say go.
+
+[How do I check](https://lefttoit.com/guides/benefits-grants-check/#how-do-i-check-what-i-m-entitled-to)
+
+[Who gets the Warm](https://lefttoit.com/guides/benefits-grants-check/#who-gets-the-warm-home-discount)
+
+[Next step](https://lefttoit.com/guides/benefits-grants-check/#next-step)
+
+[FAQ](https://lefttoit.com/guides/benefits-grants-check/#faq-2)
+
+[Ask your own assistant](https://lefttoit.com/guides/benefits-grants-check/#ask-your-own-assistant)
+
+[Get next week's task](https://lefttoit.com/guides/benefits-grants-check/#get-next-week-s-task)
+
+[Key facts](https://lefttoit.com/guides/benefits-grants-check/#key-facts)
+
+-
+
+## How do I check what I'm entitled to?
+
+### 1 The check
+
+GOV.UK lists three free, independent calculators: [Turn2us](https://benefits-calculator.turn2us.org.uk/), [Policy in Practice](https://www.betteroffcalculator.co.uk/) and [entitledto](https://www.entitledto.co.uk/) ([GOV.UK, Benefits calculators](https://www.gov.uk/benefits-calculators), checked 13 Dec). Use only those and GOV.UK.
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/benefits-grants-check/#prompt)
+
+### 2 It helps you claim
+
+Copy this
+
+```
+Let's claim the ones we agreed. For each, open the official GOV.UK or council form, fill in what you can from what I've told you, and ask me for anything missing. Show me each form before it goes. When I say go, submit it, save the reference and the date, and add a reminder to chase if I hear nothing. Check in with me after each one.
+```
+
+Some forms need you to sign in yourself. Your assistant tells you when, and carries on after.
+
+### 3 Keep an eye on it
+
+Copy this
+
+```
+Watch my email for letters about my claims and the Warm Home Discount. Tell me when a decision arrives, when a payment is due, or when a form needs an answer, and check in with me with what to do next. In early January 2027, if no Warm Home Discount letter has come, tell me and help me contact the scheme before 26 February.
+```
+
+-
+
+## Who gets the Warm Home Discount?
+
+In England and Wales, you may qualify if on 23 August 2026 you or your partner got Universal Credit, Housing Benefit, income-related ESA or Pension Credit, your supplier is in the scheme and your name is on the electricity bill (GOV.UK, checked 13 Dec).
+
+- Letters go out from late October 2026 to early January 2027.
+- If you qualify, your supplier takes it off your bill by 31 March 2027.
+- No letter by early January? Call the Warm Home Discount helpline (number on [GOV.UK](https://www.gov.uk/the-warm-home-discount-scheme)) before 26 February 2027.
+
+Scotland has its own rules: check the [GOV.UK page](https://www.gov.uk/the-warm-home-discount-scheme/if-you-live-in-scotland).
+
+-
+
+You decide
+
+## Next step
+
+Start with [GOV.UK: Benefits calculators](https://www.gov.uk/benefits-calculators). Worried about energy bills too? See [the energy guide](https://lefttoit.com/energy/).
+
+## FAQ
+
+**Is the Warm Home Discount paid to me?**
+
+No. It comes off your electricity bill. The money is not paid to you (GOV.UK).
+
+**Can Council Tax Reduction cut my bill?**
+
+It can, by up to 100% if you're on a low income or get benefits. Each council runs its own scheme ([GOV.UK](https://www.gov.uk/apply-council-tax-reduction), checked 13 Dec).
+
+**Are the calculators safe?**
+
+GOV.UK calls them independent, free and anonymous. They don't work for under-18s and may be wrong for students and some others.
+
+**Do I need Muse for this?**
+
+No. I use Muse, Meta's AI assistant, free in the UK. A local benefits adviser can help too.
+
+Ad
+
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/benefits-grants-check/ and do this task for me: Am I missing a benefit? Check it, plus the £150 Warm Home…. Show me what you find and check in with me before you buy, book or send anything.
+
+[Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=benefits)
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**£150** Warm Home Discount off your electricity bill this winter (GOV.UK)
+
+Time About 15 minutes of questions
+
+Needs Income, savings, rent or mortgage, current benefits, your council tax bill
+
+Cost Free
+
+More guides
+
+[Next in the story can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 30**
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[GOV.UK: benefits calculators](https://www.gov.uk/benefits-calculators)
+
+[GOV.UK: Warm Home Discount](https://www.gov.uk/the-warm-home-discount-scheme)
+
+[Check your energy bill](https://lefttoit.com/energy/)

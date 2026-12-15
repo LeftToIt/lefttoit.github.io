@@ -1,0 +1,56 @@
+{
+ "name": "Left To It SIM-only checker",
+ "page": "https://lefttoit.com/phone/",
+ "checked": "2026-12-14",
+ "how": "Open the page with settings after the #. Nothing is sent to Left To It; the page works it out in the browser.",
+ "settings": {
+  "need": "least GB a month (9999 = unlimited)",
+  "now": "what the person pays now, £ a month",
+  "net": "EE, O2, Three or Vodafone",
+  "term": "rolling (30-day only) or norise (no set price rises)",
+  "sort": "cost, data or monthly",
+  "cur": "who they are with now, an id from /phone/networks.json (e.g. vodafone, tesco, giffgaff) or unsure",
+  "type": "their plan now: contract, rolling (30-day), payg or phone (paying off a phone)",
+  "end": "when their contract ends, YYYY-MM"
+ },
+ "networks": "https://lefttoit.com/phone/networks.json",
+ "example": "https://lefttoit.com/phone/#need=30&now=28",
+ "questions": [
+  {
+   "question": "Monthly rolling (no contract)",
+   "url": "https://lefttoit.com/phone/#term=rolling"
+  },
+  {
+   "question": "My contract’s ended",
+   "url": "https://lefttoit.com/phone/contract-ended/"
+  },
+  {
+   "question": "April price rise: how much?",
+   "url": "https://lefttoit.com/phone/april-price-rise/"
+  },
+  {
+   "question": "SIM for my child",
+   "url": "https://lefttoit.com/phone/first-phone-for-child/"
+  },
+  {
+   "question": "Cheapest, low data",
+   "url": "https://lefttoit.com/phone/#need=0&term=rolling"
+  },
+  {
+   "question": "Fixed price, no April rises",
+   "url": "https://lefttoit.com/phone/#term=norise"
+  },
+  {
+   "question": "Unlimited data",
+   "url": "https://lefttoit.com/phone/#need=9999"
+  }
+ ],
+ "webmcp_tool": "compare_sim_only_deals",
+ "travel_esim": {
+  "page": "https://lefttoit.com/phone/travel-esim/",
+  "how": "Open with settings after the #: to = destination id from travel.json, days = trip length, use = light, normal, heavy or unlimited.",
+  "example": "https://lefttoit.com/phone/travel-esim/#to=spain&days=7&use=normal",
+  "data": "https://lefttoit.com/phone/travel.json",
+  "webmcp_tool": "compare_travel_esims"
+ }
+}

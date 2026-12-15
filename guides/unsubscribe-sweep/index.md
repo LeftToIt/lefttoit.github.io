@@ -1,0 +1,242 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/unsubscribe-sweep/
+Updated: 2026-12-15
+
+Part 2 · Secret menu, entry 5 · written with AI help (Claude)
+
+# Keep junk mail out of your inbox
+
+Your assistant unsubscribes and clears it every week.
+
+Copy this into your assistant
+
+Copy this
+
+Scan my connected email for marketing mail I never open. Group it by sender and show me the list first. Unsubscribe me only from the senders I approve. Never touch …
+
+```
+Scan my connected email for marketing mail I never open. Group it by sender and show me the list first. Unsubscribe me only from the senders I approve. Never touch service mail: bills, delivery notices, security alerts, booking confirmations, even if they contain offers. Where unsubscribing needs me to sign in or change settings myself, or the link is broken, put the sender on a separate stuck list with the reason. Keep going until every approved sender is done or on the stuck list, then check in with me with both lists.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again every week. Scan my connected email for marketing mail I never open. Group it by sender and show me the list first. Unsubscribe me only from the senders I approve. Never touch service mail: bills, delivery notices, security alerts, booking confirmations, even if they contain offers. Where unsubscribing needs me to sign in or change settings myself, or the link is broken, put the sender on a separate stuck list with the reason. Keep going until every approved sender is done or on the stuck list, then check in with me with both lists. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+[The problem](https://lefttoit.com/guides/unsubscribe-sweep/#problem)
+
+[You do this](https://lefttoit.com/guides/unsubscribe-sweep/#do)
+
+[What it finds](https://lefttoit.com/guides/unsubscribe-sweep/#finds)
+
+[Check it](https://lefttoit.com/guides/unsubscribe-sweep/#check)
+
+[You decide](https://lefttoit.com/guides/unsubscribe-sweep/#decide)
+
+[Key facts](https://lefttoit.com/guides/unsubscribe-sweep/#facts)
+
+Muse is Meta's free AI assistant in the UK.
+
+The hard part is knowing what not to unsubscribe from.
+
+Updated 15 Dec 2026
+
+-
+
+The problem
+
+## Why does the stuck list matter?
+
+A failed unsubscribe fails quietly and the mail keeps coming. The list turns it into two minutes of clicking.
+
+-
+
+You do this
+
+## How do I set it up?
+
+### 1 One sweep, right now
+
+Connect every inbox you use ("Connect my Gmail" or Settings, Connectors).
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/unsubscribe-sweep/#prompt)
+
+### 2 A weekly sweep
+
+Copy this
+
+```
+Set up a weekly task called 'Unsubscribe sweep'. Once a week, find new marketing senders in my connected email that I never open and add them to a list for me to approve. Unsubscribe me only from senders I've approved. Never touch bills, delivery notices, security alerts or booking confirmations, and leave any sender you're unsure about. Send me one short summary: what was removed, what is stuck and why, and any new senders waiting for my yes. Show me proof the task is scheduled and how often it runs, then check in.
+```
+
+**Check how often it really runs.** My "weekly" sweep ran 19 times in seven days.
+
+-
+
+What it finds
+
+## What happened when I let Muse sweep my inbox?
+
+- **Easy ones first:** working one-click links.
+- **Then a stuck list:** broken links, no one-click, or "sign in to change preferences".
+- **Some left alone on purpose:** senders that mix offers with order updates.
+
+-
+
+## What does a good result look like?
+
+Example only, made up to show the format:
+
+- **Unsubscribed (9 you approved).**
+- **Stuck (3):** a supermarket (sign in needed), a phone shop (link broken), a cinema (no one-click).
+- **Left alone (2):** offers mixed with delivery updates.
+- **New this week:** 4 senders. Approve any?
+
+-
+
+Check it
+
+## Is it safe to let an assistant unsubscribe for me?
+
+Yes, with the approval step: you OK every sender, and service mail stays off limits.
+
+-
+
+You decide
+
+## Next: the price-drop watch
+
+A daily price watch on total cost, not sticker price. **[Read the price-drop watch →](https://lefttoit.com/guides/price-drop-watch/)**
+
+## FAQ
+
+**Will it unsubscribe me from things I need?**
+
+Not if you keep the approval step.
+
+**Does it delete my emails?**
+
+No. It only unsubscribes.
+
+**Do I need Muse?**
+
+No. Any assistant that reads email and uses a browser can do it.
+
+Ad
+
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/unsubscribe-sweep/ and do this task for me: Unsubscribe sweep. Show me what you find and check in with me before you buy, book or send anything.
+
+[Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=unsub)
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**19** runs in 7 days by my "weekly" sweep after its timing changed: check yours
+
+**TL;DR:** A weekly sweep that unsubscribes you from junk mail.
+
+**More**
+
+Muse, Meta's AI assistant, can sweep your inbox once a week: it groups the marketing mail you never open by sender, unsubscribes from the ones you approve, leaves bills, deliveries and security alerts alone (that's the rule you give it), and hands you a short "stuck list" of the senders it couldn't finish.
+
+Time About 2 minutes to paste, then once a week
+
+Needs Your email connected (every inbox you actually use)
+
+Cost Muse is free for UK adults 18+, with a usage limit and optional paid plans
+
+More guides
+
+[Next in the story The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 30**
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Open Muse](https://muse.ai/)

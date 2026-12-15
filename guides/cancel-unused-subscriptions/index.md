@@ -1,0 +1,253 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/cancel-unused-subscriptions/
+Updated: 2026-12-15
+
+Tasks · Bills · Subscriptions · written with AI help (Claude)
+
+# Stop paying for subscriptions you don't use
+
+Your assistant lists every subscription in your email; you pick what to cancel.
+
+Copy this into your assistant
+
+Copy this
+
+Search my connected email for every subscription I pay for: receipts, renewal notices, trial-ending emails, price-change emails and payment alert emails. For each one, …
+
+```
+Search my connected email for every subscription I pay for: receipts, renewal notices, trial-ending emails, price-change emails and payment alert emails. For each one, show the firm, the price and how often I pay, the next renewal date, the last sign I used it, and a link to the email that proves it. Put the ones I seem not to use at the top. Find each firm's own cancel page and link it. Cancel nothing yet. Show me the list and check in with me.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again each month. Search my connected email for every subscription I pay for: receipts, renewal notices, trial-ending emails, price-change emails and payment alert emails. For each one, show the firm, the price and how often I pay, the next renewal date, the last sign I used it, and a link to the email that proves it. Put the ones I seem not to use at the top. Find each firm's own cancel page and link it. Cancel nothing yet. Show me the list and check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+[You do this](https://lefttoit.com/guides/cancel-unused-subscriptions/#do)
+
+[What it finds](https://lefttoit.com/guides/cancel-unused-subscriptions/#finds)
+
+[Check it](https://lefttoit.com/guides/cancel-unused-subscriptions/#check)
+
+[You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/#decide)
+
+[Key facts](https://lefttoit.com/guides/cancel-unused-subscriptions/#facts)
+
+Updated 15 Dec 2026
+
+Not tried at home yet · Checked 15 Dec
+
+Source: [GOV.UK](https://www.gov.uk/government/consultations/consultation-on-the-implementation-of-the-new-subscription-contracts-regime/outcome/government-response-to-consultation-on-the-implementation-of-the-new-subscription-contracts-regime-web-accessible-version), checked 13 Dec.
+
+That's about 5.8% of active subscriptions, the same estimate says. It reads email only: no logins, no passwords.
+
+-
+
+## What changes on 1 January 2027?
+
+New subscription rules come into force on 1 January 2027 ([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2026/1275/regulation/1/made), checked 13 Dec). The government says firms will have to:
+
+- send reminders, especially before a trial or a 12-month-plus contract renews;
+- make leaving straightforward, and online if you joined online;
+- give you 14 days to change your mind after a trial or a 12-month-plus renewal.
+
+Until then, your assistant does the reminding.
+
+-
+
+You do this
+
+## How do I get my assistant to do it?
+
+### 1 The list
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/cancel-unused-subscriptions/#prompt)
+
+### 2 You pick, it cancels
+
+Copy this
+
+```
+Cancel the ones I've ticked. Use each firm's own cancel page or account settings, not a third-party service. Before each one, tell me the last day I'll have access and any fee. After each one, show me the cancellation confirmation, then check my email for the confirmation message. If one won't cancel online, draft the message to the firm for me. When all are done, show me what I'll save each month and check in.
+```
+
+### 3 Before every renewal
+
+Copy this
+
+```
+From now on, watch my email for new subscriptions, free trials and price changes. Seven days before any trial ends or any subscription renews, tell me the price and the last sign I used it, and ask if I want it cancelled. Tell me now that this is set up.
+```
+
+-
+
+What it finds
+
+## What does a good result look like?
+
+Made-up example of the format:
+
+- **Streaming:** £10.99 a month. Last sign of use: a "new episode" email you opened in July. Renews 3 Jan.
+- **App:** £4.99 a month. Free trial turned paid in October. No sign of use since.
+- **Couldn't find a price:** a gym. Needs you: check the app once.
+
+-
+
+Check it
+
+## Is it safe?
+
+It cancels only what you tick, through the firm's own page. It sends nothing else.
+
+-
+
+You decide
+
+## Next: clear the marketing mail too
+
+Once the subscriptions are gone, the [unsubscribe sweep](https://lefttoit.com/guides/unsubscribe-sweep/) clears the emails you never open.
+
+## FAQ
+
+**How much do people spend on subscriptions they don't want?**
+
+The government estimates £1.6 billion a year in the UK.
+
+**Can my assistant cancel a subscription for me?**
+
+Yes, through the firm's own cancel page, once you say which ones.
+
+**Does it need my passwords?**
+
+No. It reads your connected email and uses the firm's own page.
+
+**When do the new subscription rules start?**
+
+1 January 2027, the regulations say.
+
+**Do I need Muse for this?**
+
+No. I use Muse, Meta's AI assistant, free in the UK. Claude works too.
+
+Ad
+
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/cancel-unused-subscriptions/ and do this task for me: £1.6 billion a year goes on subscriptions people don't want. Show me what you find and check in with me before you buy, book or send anything.
+
+[Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=subs)
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**£1.6bn** a year spent on subscriptions people don't want (UK government)
+
+**TL;DR:** The government estimates £1.6 billion a year goes on unwanted subscriptions (GOV.UK, checked 13 Dec).
+
+**More**
+
+Your assistant lists yours from your email, checks in, and cancels the ones you pick.
+
+Time 2 minutes to paste
+
+Needs Your email connected
+
+Cost Your time
+
+More guides
+
+[Next in the story Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 30**
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Open Muse](https://muse.ai/)
+
+[Clear the junk mail too](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Find money you're owed](https://lefttoit.com/guides/find-money-owed/)

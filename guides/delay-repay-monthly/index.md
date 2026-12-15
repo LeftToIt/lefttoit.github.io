@@ -1,0 +1,255 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/delay-repay-monthly/
+Updated: 2026-12-15
+
+Tasks · Money back · Delay Repay · written with AI help (Claude)
+
+# Get paid for every late train
+
+Your assistant finds each delay and drafts the Delay Repay claims every month.
+
+Copy this into your assistant
+
+Copy this
+
+Search my email for train tickets and journeys from the last 28 days. For each one, find the operator, the train I was booked on and how late it actually arrived. Check …
+
+```
+Search my email for train tickets and journeys from the last 28 days. For each one, find the operator, the train I was booked on and how late it actually arrived. Check it against that operator's own Delay Repay page: does it pay from 15 or 30 minutes, and what share of my fare is due? Show me a list with the date, the train, the minutes late, the amount due, the claim deadline and a link to the operator's claim form. When I say go, fill in each claim form with the ticket from my email, send it, and keep the confirmation. Check in with me before you send anything.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again every month. Search my email for train tickets and journeys from the last 28 days. For each one, find the operator, the train I was booked on and how late it actually arrived. Check it against that operator's own Delay Repay page: does it pay from 15 or 30 minutes, and what share of my fare is due? Show me a list with the date, the train, the minutes late, the amount due, the claim deadline and a link to the operator's claim form. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+[You do this](https://lefttoit.com/guides/delay-repay-monthly/#do)
+
+[You decide](https://lefttoit.com/guides/delay-repay-monthly/#decide)
+
+[Key facts](https://lefttoit.com/guides/delay-repay-monthly/#facts)
+
+£5
+
+£10
+
+£20
+
+£40
+
+15 min 30 min 1 hour 2 hours+
+
+Example: £40 return. GWR Delay Repay
+
+Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay) (checked 12 Dec)
+
+**Figures**
+
+| | Figure |
+| --- | --- |
+| 15 min | £5 |
+| 30 min | £10 |
+| 1 hour | £20 |
+| 2 hours+ | £40 |
+
+Sources: [GWR Delay Repay](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay) and [GOV.UK, passenger compensation](https://www.gov.uk/government/publications/train-operating-companies-passengers-charter-compensation/train-operating-companies-passengers-charter-compensation), both checked 13 Dec.
+
+Updated 15 Dec 2026
+
+-
+
+## How much does Delay Repay pay?
+
+GOV.UK says every operator pays from 30 minutes late, and 13 operators also pay from 15 minutes (updated 26 Feb 2026, checked 13 Dec). GWR is one of the 13. Its rates, checked 13 Dec:
+
+| How late | Single | Return |
+| --- | --- | --- |
+| 15 to 29 min | 25% | 12.5% |
+| 30 to 59 min | 50% | 25% |
+| 60 to 119 min | 100% | 50% |
+| Over 120 min | 100% | 100% |
+
+GWR needs your claim within 28 days of the delay. Other operators set their own rules in their Passenger's Charter, says [National Rail](https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/) (checked 13 Dec). You claim from the train company, not National Rail.
+
+-
+
+## The catch
+
+GWR's window is 28 days. A journey on the 2nd can run out before the 1st of next month, so Level 3 is the safer one. You type any bank details yourself: GWR pays by bank transfer, card, cheque, voucher or charity donation.
+
+-
+
+You do this
+
+## How do I set it up?
+
+### 1 Last month, right now
+
+Connect your email (Muse: ask "Connect my Gmail"). I use Muse, Meta's AI assistant, free in the UK. Claude or Gemini with Gmail work too.
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/delay-repay-monthly/#prompt)
+
+### 2 The monthly task
+
+Copy this
+
+```
+Set up a task called 'Delay Repay'. On the 1st of each month at 9am UK time, run the Delay Repay check above on the last month's journeys. Flag any claim whose deadline is within 7 days first. Show me the list and check in. When I say go, file each claim on the operator's own form, then watch my email for each decision and payment, and chase any that are late. Show me proof the task is scheduled, then check in with me.
+```
+
+**Ask for proof it's scheduled.** Assistants sometimes say "done" when it isn't.
+
+### 3 Always on
+
+Copy this
+
+```
+From now on, whenever a train ticket or journey email arrives, check two days after the journey whether the train was late enough for Delay Repay. If it was, tell me the amount and the deadline, and file the claim when I say go. Tell me now that this is set up, then check in with me once a week.
+```
+
+-
+
+You decide
+
+## Next: find the rest of what you're owed
+
+Muse found £54.96 of train delay pay that was never claimed. The same prompt also looks for refunds and cashback. **[Find money you're owed →](https://lefttoit.com/guides/find-money-owed/)**
+
+## FAQ
+
+**How late does my train need to be for Delay Repay?**
+
+30 minutes on every operator; 15 minutes on 13 of them, GWR included (GOV.UK, checked 13 Dec).
+
+**How long do I have to claim?**
+
+GWR: 28 days from the delay. Check your operator's own page.
+
+**Does the assistant send the claims itself?**
+
+Yes, when you say go. It shows you each one first.
+
+**Do I need Muse?**
+
+No. Any assistant that can read your email works. Muse is free in the UK.
+
+**Do I claim from National Rail?**
+
+No. National Rail says you claim directly from your train company.
+
+Ad
+
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/delay-repay-monthly/ and do this task for me: Train late? Your assistant claims Delay Repay every month. Show me what you find and check in with me before you buy, book or send anything.
+
+[Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=trains)
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**15 min** late can pay 25% of your single on GWR. Claim within 28 days
+
+Time 2 minutes to set up
+
+Needs Your email connected; tickets bought by email or app
+
+Cost Muse is free for UK adults 18+
+
+More guides
+
+[Next in the story Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 30**
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Train delay refunds](https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/)
+
+[Find money you're owed](https://lefttoit.com/guides/find-money-owed/)
+
+[Open Muse](https://muse.ai/)

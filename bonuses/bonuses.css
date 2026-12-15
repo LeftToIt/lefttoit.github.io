@@ -1,0 +1,72 @@
+/* Sign-up bonuses (/bonuses/), 14 Dec 2026: Lovable's design (bonuses/lovable/src/styles.css), scoped under .lv so it
+   cannot clash with the shell. Changed for the rules: Ad uses the shell's .lti-ad (14px small print, H3);
+   category and "Checked" lines 14px (H3); the font comes from the shell; no page background or width of its own. */
+.lv{--ink:#111;--brand:#FFD84A;--cream:#FFF7D1;--grey:#4D4D4D;--pill-top:#FFF0A8;--pill-mid:#FFD84A;--pill-low:#B58E12;--pill-edge:#7D6108;
+  font-family:var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);color:var(--ink);display:flex;flex-direction:column;gap:22px}
+.lv *{-webkit-tap-highlight-color:transparent}
+.lv p{margin:0}
+.lv a,.lv button{touch-action:manipulation}
+.lv :focus-visible{outline:3px solid #B3261A;outline-offset:3px}
+html:not(.lvjs) .lv-js{display:none}
+
+.lv-masthead .stamp{font-size:14px;margin:0 0 4px}
+.lv-masthead h1{margin:8px 0 0;font-size:clamp(30px,9vw,44px);line-height:1.05;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
+.lv-lede{margin-top:10px!important;font-size:17px;font-weight:600}
+.lv h2{font-size:22px;font-weight:800;letter-spacing:-.02em;margin:0 0 12px}
+.lv-hint{font-size:14px;font-weight:600;margin:-6px 0 14px!important}
+.lv-tool{display:flex;flex-direction:column;gap:22px}
+
+/* White panel: 2px black border, 22px radius, hard 6px black shadow */
+.lv-panel{background:#fff;border:2px solid var(--ink);border-radius:22px;box-shadow:6px 6px 0 var(--ink);margin-right:6px;margin-bottom:6px}
+.lv-notice{padding:18px;font-weight:700}
+.lv-notice[hidden]{display:none}
+
+/* Glossy 3D pill: every button on the page */
+.lv-pill{position:relative;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;
+  min-height:44px;padding:0 20px;margin-bottom:5px;border:2px solid var(--ink);border-radius:999px;
+  background:linear-gradient(180deg,var(--pill-top) 0%,var(--pill-mid) 52%,var(--pill-low) 100%);color:var(--ink);font-family:inherit;font-size:15px;font-weight:800;line-height:1;
+  white-space:nowrap;text-decoration:none;cursor:pointer;user-select:none;
+  box-shadow:inset 0 2px 0 rgb(255 255 255 / .85),0 5px 0 var(--pill-edge);transition:transform 70ms ease-out,box-shadow 70ms ease-out}
+.lv-pill::before{content:"";position:absolute;top:3px;left:9%;right:9%;height:42%;border-radius:999px;background:linear-gradient(180deg,rgb(255 255 255 / .75),rgb(255 255 255 / 0));pointer-events:none}
+.lv-pill:active{transform:translateY(4px);box-shadow:inset 0 2px 0 rgb(255 255 255 / .85),0 1px 0 var(--pill-edge)}
+.lv-pill-on{background:linear-gradient(180deg,#3a3a3a 0%,#1d1d1d 45%,#0c0c0c 100%);color:var(--brand);box-shadow:inset 0 2px 0 rgb(255 255 255 / .22),0 5px 0 #000}
+.lv-pill-on::before{background:linear-gradient(180deg,rgb(255 255 255 / .22),rgb(255 255 255 / 0))}
+.lv-round{width:52px;height:52px;min-height:52px;padding:0;flex:none}
+.lv-round::before{left:16%;right:16%}
+
+/* Live total: stays in view while you tick */
+.lv-total{position:sticky;top:8px;z-index:10;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;padding:14px 14px 12px 18px;min-height:76px;box-sizing:border-box}
+.lv-tmain{font-size:clamp(19px,5.6vw,26px);font-weight:800;line-height:1.15;min-height:2.3em;display:flex;align-items:center;letter-spacing:-.02em;text-wrap:balance}
+.lv-tmore{margin-top:2px!important;font-size:15px;font-weight:700}
+.lv-tmore[hidden]{display:none}
+
+/* Step 1: tick cards (the whole card taps) */
+.lv-picks,.lv-results{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.lv-pick{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;min-height:76px;padding:12px 12px 8px 16px;cursor:pointer;box-sizing:border-box}
+.lv-pick-on{background:var(--cream)}
+.lv-ptext{min-width:0}
+.lv-pname,.lv-result h3{font-size:18px;font-weight:800;line-height:1.2;letter-spacing:-.01em;margin:0}
+.lv-cat{font-size:14px;font-weight:600;color:var(--grey);line-height:1.25}
+.lv-pickbtn{width:184px;padding:0 10px;font-size:14px}  /* fixed width: the tick mark never resizes the card (C6) */
+
+/* Step 2: result cards */
+.lv-result{padding:16px}
+.lv-result[hidden]{display:none}
+.lv-rhead{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:10px}
+.lv-rank{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:999px;background:var(--ink);color:var(--brand);font-size:15px;font-weight:800;line-height:1}
+.lv-get{margin-top:12px!important;font-size:20px;font-weight:800;line-height:1.2;letter-spacing:-.01em}
+.lv-cond{margin-top:6px!important;font-size:15px;line-height:1.4}
+.lv-actions{margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.lv-paid{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.lv-paid .lti-ad{margin-bottom:5px}
+.lv-code{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;margin-bottom:5px;border:2px solid var(--ink);border-radius:999px;box-sizing:border-box;
+  background:var(--cream);font:800 15px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.06em;user-select:all}
+.lv-copy{min-width:92px}
+.lv-plain{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;margin-bottom:5px;font-size:15px;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.lv-checked{display:flex;align-items:center;min-height:44px;margin-top:2px!important;font-size:14px;font-weight:600;color:var(--grey);text-decoration:underline;text-underline-offset:3px}
+p.lv-checked{text-decoration:none}
+.lv-foot{margin-top:8px;font-size:14px;font-weight:700;text-align:center;text-wrap:balance}
+
+@media (max-width:379px){.lv-pickbtn{width:176px}}
+@media (prefers-reduced-motion:reduce){.lv-pill{transition:none}}
+.lv-share{min-width:92px}

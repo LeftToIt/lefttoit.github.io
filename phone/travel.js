@@ -1,0 +1,427 @@
+/* Left To It travel eSIM finder (lefttoit.com/phone/travel-esim/). Plain browser JS, CSP-safe (script-src 'self'), no network
+   calls except the map file from our own site. Data: the JSON in <script id="travel-data">. Settings live after the #:
+   to=spain&days=7&use=normal (to also takes a two-letter country code, e.g. to=pe). Nothing you pick leaves the page.
+   Step 1: where (spinning globe, search, regions). Step 2: how long and how much data. Then the answer and the top 3. */
+(function () {
+  var el = document.getElementById('travel-data'); if (!el) return;
+  var D = JSON.parse(el.textContent), UNL = 9999, W = D.world || { regions: [], countries: [] };
+  var RATE = { light: 0.3, normal: 0.75, heavy: 1.5 };          // GB a day
+  var USE = { light: 1, normal: 1, heavy: 1, unlimited: 1 };
+  var AWIN = 'https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=';
+  var REDUCED = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function gbp(n) { return '£' + (Math.round(n * 100) % 100 ? n.toFixed(2) : String(Math.round(n))); }
+  function gbText(g) { return g >= UNL ? 'Unlimited' : (g % 1 ? g.toFixed(1) : g) + 'GB'; }
+  var GBS = [1, 3, 5, 10, 15, 20, 30, 50, 9999];   // slider stops; the last is Unlimited
+  function snap(gb) { for (var i = 0; i < GBS.length; i++) if (GBS[i] >= gb) return GBS[i]; return GBS[GBS.length - 1]; }
+  function band(gb, days) { return gb >= UNL ? 'unlimited' : gb <= need('light', days) ? 'light' : gb <= need('normal', days) ? 'normal' : 'heavy'; }
+  function need(use, days) { if (typeof use === 'number') return use; return use === 'unlimited' ? UNL : Math.max(1, Math.ceil(RATE[use] * days)); }
+  function byId(id) { for (var i = 0; i < D.countries.length; i++) if (D.countries[i].id === id) return D.countries[i]; return null; }
+  function link(c, prov) { var u = c.links[prov]; return prov === 'Simbye' ? AWIN + encodeURIComponent(u) : u; }
+  function flag(cc) { return cc && cc.length === 2 ? String.fromCodePoint(0x1F1E6 + cc.charCodeAt(0) - 65, 0x1F1E6 + cc.charCodeAt(1) - 65) : ''; }
+  function rank(c, days, use) {          // cheapest plan per provider that lasts the trip and has enough data
+    var n = need(use, days), out = [];
+    Object.keys(c.plans).forEach(function (prov) {
+      var best = null;
+      c.plans[prov].forEach(function (p) {
+        if (p.days < days) return;
+        if (use === 'unlimited' ? p.gb < UNL : p.gb < n) return;
+        if (!best || p.price < best.price || (p.price === best.price && p.gb > best.gb)) best = p;
+      });
+      if (best) out.push({ prov: prov, p: best, url: link(c, prov), plain: c.links[prov], ad: prov === 'Simbye', code: prov === 'Airalo' ? D.codes.Airalo : null });
+    });
+    return out.sort(function (a, b) { return a.p.price - b.p.price; });
+  }
+  // every place: country code -> {c, n, r, ll, a, p}; plus the two plans that cover many countries
+  var BYCC = {}, BYNUM = {}; W.countries.forEach(function (w) { BYCC[w.c] = w; if (w.id) BYNUM[w.id] = w; });
+  var OURS = {}; W.countries.forEach(function (w) { if (w.p) OURS[w.p] = w; });
+  var MULTI = { europe: { c: '', n: 'Europe (several countries)', p: 'europe', r: 'Europe' }, world: { c: '', n: 'Worldwide (several regions)', p: 'world', r: '' } };
+  function place(key) {                  // an id after the # (spain, pe, europe) -> a place
+    if (!key) return null; key = String(key).toLowerCase();
+    if (MULTI[key] && byId(key)) return MULTI[key];
+    if (OURS[key]) return OURS[key];
+    return BYCC[key.toUpperCase()] || null;
+  }
+  function planFor(w) {                  // our priced data for a place, or the regional plan that may cover it
+    if (w.p && byId(w.p)) return { c: byId(w.p), wide: false };
+    var c = byId(w.r === 'Europe' ? 'europe' : 'world');
+    return c ? { c: c, wide: true } : null;
+  }
+  function keyOf(w) { return w.p || w.c.toLowerCase(); }
+  window.LTITravel = { data: D, rank: rank, need: need, byId: byId, place: place };
+
+  var root = document.querySelector('.tw'); if (!root) return;
+  document.documentElement.classList.add('js');
+  var s = { to: null, days: 7, use: 'normal', gb: 10, manual: false }, all = false;
+  var slider = root.querySelector('#tgb'), sval = root.querySelector('.tgbv');
+  function tileGb() { s.gb = snap(need(s.use, s.days)); }
+  function paintSlider() {
+    if (!slider) return; var i = GBS.indexOf(s.gb); if (i < 0) i = GBS.indexOf(snap(s.gb));
+    slider.value = i; var t = gbText(s.gb); sval.textContent = t; slider.setAttribute('aria-valuetext', t === 'Unlimited' ? 'Unlimited data' : t + ' for the trip');
+    slider.style.setProperty('--p', (i / (GBS.length - 1) * 100) + '%');
+  }
+  var out = root.querySelector('.tout'), ans = document.querySelector('.answer.tans'), picked = root.querySelector('.tpicked');
+  var custom = root.querySelector('.tcustom input');
+  var ans0 = ans ? ans.innerHTML : '', out0 = out ? out.innerHTML : '';   // the page's own Spain example, put back by Reset (Gemini 13 Dec 04#15)
+
+  var cur = null;   // the place on screen, for the Share text and link
+  function shareBtn(r) {
+    if (!cur) return '';
+    var t = cur.name + ' eSIM: ' + r.prov + ' ' + gbText(r.p.gb) + ', ' + r.p.days + ' days, ' + gbp(r.p.price) +
+      (r.code ? '. Left To It’s code ' + r.code + ' takes £2.50 off a first Airalo eSIM (we get £2.50 of Airalo credit too)' : '') + '. Found on Left To It:';
+    var q = 'days=' + s.days + '&use=' + s.use + (s.manual ? '&gb=' + (s.gb >= UNL ? 'unl' : s.gb) : '');
+    var u = 'https://lefttoit.com/phone/travel-esim/' + (cur.page ? cur.page + '/#' + q : '#to=' + cur.key + '&' + q);
+    return '<button type="button" class="lti-share" data-share-url="' + esc(u) + '" data-share-text="' + esc(t) + '" aria-label="Share this ' + esc(r.prov) + ' plan"><span>Share</span></button>';
+  }
+  function go(r) {   // one row of actions: Go, Share, and one quiet "Ad" only where the link is paid (the same widths on every row)
+    var a = !r.ad ? '<a class="btn" href="' + esc(r.url) + '" rel="noopener noreferrer" target="_blank">Go to ' + esc(r.prov) + '</a>'
+      : '<a class="btn ad" href="' + esc(r.url) + '" rel="sponsored noopener" target="_blank" data-lti-name="' + esc(r.prov) + '" data-lti-plain="' + esc(r.plain) + '">Go to ' + esc(r.prov) + '</a>';
+    return '<span class="tacts">' + a + shareBtn(r) + (r.ad ? '<span class="adq">Ad</span>' : '<span class="adslot" aria-hidden="true"></span>') + '</span>';
+  }
+  function tcode(rows) {   // the plain Simbye address beside its paid buttons; the Airalo code only when Airalo is listed (Gemini 13 Dec 04#3)
+    var sim = null, air = false; rows.forEach(function (r) { if (r.prov === 'Simbye' && !sim) sim = r; if (r.prov === 'Airalo') air = true; });
+    var b = (sim ? 'Simbye buttons pay us. <a href="' + esc(sim.plain) + '" rel="noopener noreferrer" target="_blank">Or go to Simbye directly</a>. ' : '') +
+      (air ? 'Airalo code <b>' + esc(D.codes.Airalo) + '</b> takes £2.50 off your first eSIM; we get £2.50 of Airalo credit too.' : '');
+    return '<p class="tcode">' + (b ? '<span class="adq">Ad</span> ' + b : '') + '</p>';
+  }
+  function row(r, i) {
+    return '<li class="trow' + (i === 0 ? ' top1' : '') + '"><div><b class="tprov">' + esc(r.prov) + '</b> <span class="tdata">' + esc(gbText(r.p.gb)) + ', ' + r.p.days + ' days</span></div>' +
+      '<span class="tp">' + gbp(r.p.price) + '</span>' + go(r) + '</li>';
+  }
+  function update() {
+    var w = place(s.to); if (!w) return;
+    root.querySelectorAll('[data-set]').forEach(function (b) { b.setAttribute('aria-pressed', String(String(s[b.getAttribute('data-set')]) === b.getAttribute('data-val'))); });
+    if (!s.manual) tileGb(); else s.use = band(s.gb, s.days);
+    root.querySelectorAll('[data-set=use]').forEach(function (b) { b.setAttribute('aria-pressed', String(s.use === b.getAttribute('data-val'))); });
+    paintSlider();
+    var pl = planFor(w), rows = pl ? rank(pl.c, s.days, s.gb) : [], n = s.gb;
+    var nm = w.c ? w.n : w.n.replace(/ \(.*\)$/, '');
+    cur = { name: nm, key: keyOf(w), page: pl && !pl.wide ? pl.c.id : null };
+    var note = '<p class="twide">' + (pl && pl.wide ? (pl.c.id === 'europe' ? 'Europe' : 'Worldwide') + ' plan. Check ' + 'it covers ' + esc(nm) + '.' : esc(nm) + ' plans, from ' + Object.keys((pl && pl.c.plans) || {}).length + ' providers.') + '</p>';
+    picked.innerHTML = '<span class="tflag" aria-hidden="true">' + flag(w.c) + '</span><b class="tname' + (w.n.length > 13 ? ' tlong' : '') + '">' + esc(w.n) + '</b><button type="button" class="tchange">Change</button>';
+    if (!rows.length) {
+      ans.innerHTML = 'No plan we check fits ' + esc(nm) + ', ' + s.days + ' days.';
+      var alt = s.use === 'unlimited' ? 'heavy' : s.use === 'heavy' ? 'normal' : s.use === 'normal' ? 'light' : null;   // step down, never up (Gemini 13 Dec 04#15)
+      out.innerHTML = note + '<p class="hint">Nothing fits that much data for ' + s.days + ' days.</p><ol class="tlist"><li class="trow tnone"><div>' + (alt === 'heavy' ? 'Unlimited isn’t sold here' : alt ? 'Try less data' : 'Try a shorter trip') + '</div><span class="tp"></span>' + (alt ? '<a class="btn" href="#to=' + esc(keyOf(w)) + '&days=' + s.days + '&use=' + alt + '">Try ' + alt + '</a>' : '<a class="btn" href="#to=' + esc(keyOf(w)) + '&days=7&use=light">Try 7 days</a>') + '</li></ol>' +
+        tcode([]) + '<button type="button" class="showall tghost" tabindex="-1" aria-hidden="true">Show all</button>';
+    } else {
+      var b = rows[0];
+      ans.innerHTML = 'Cheapest in ' + esc(nm) + ', ' + s.days + ' days: <b>' + esc(b.prov) + ' ' + esc(gbText(b.p.gb)) + ' ' + gbp(b.p.price) + '</b>';
+      var lim = all ? rows.length : 3;
+      out.innerHTML = note +
+        '<p class="hint">' + (s.gb >= UNL ? 'Unlimited data' : n + 'GB or more') + ', ' + s.days + '+ days. Cheapest first.</p>' +
+        '<ol class="tlist">' + rows.slice(0, lim).map(row).join('') + '</ol>' +
+        tcode(rows.slice(0, lim)) +
+        (rows.length > 3 ? '<button type="button" class="showall">' + (all ? 'Show top 3' : 'Show all ' + rows.length) + '</button>' : '<button type="button" class="showall tghost" tabindex="-1" aria-hidden="true">Show all</button>');
+    }
+    if (history.replaceState) history.replaceState(null, '', '#to=' + keyOf(w) + '&days=' + s.days + '&use=' + s.use + (s.manual ? '&gb=' + (s.gb >= UNL ? 'unl' : s.gb) : ''));
+  }
+  if (slider) slider.addEventListener('input', function () { s.gb = GBS[+slider.value]; s.manual = true; all = false; update(); });
+  function choose(w, how) {               // a place was picked: move to step 2
+    if (!w) return;
+    if (w.c === 'GB') { showList('<p class="thome">You’re home: no eSIM needed. Going somewhere else?</p>'); return; }
+    s.to = keyOf(w); all = false;
+    root.classList.add('picked'); picked.hidden = false;
+    if (globe && w.ll) { globe.select(w.c); globe.fly(w.ll, how === 'load' ? 0 : 700); } else if (globe) globe.select(null);
+    update();
+    if (how !== 'load') { var f = root.querySelector('.ts2'); f.classList.remove('tin'); void f.offsetWidth; f.classList.add('tin'); f.querySelector('legend').scrollIntoView({ block: 'nearest', behavior: REDUCED ? 'auto' : 'smooth' }); }
+  }
+  function back() { root.classList.remove('picked'); picked.hidden = true; var q = root.querySelector('#tq'); if (q) { q.value = ''; q.focus(); } }
+
+  root.addEventListener('click', function (e) {
+    var t = e.target.closest ? e.target : null; if (!t) return;
+    var b = t.closest('[data-set]');
+    if (b) { var k = b.getAttribute('data-set'), v = b.getAttribute('data-val'); s[k] = k === 'days' ? +v : v; if (k === 'use') s.manual = false; if (k === 'days' && custom) custom.value = ''; all = false; update(); return; }
+    if (t.closest('.tchange')) { back(); return; }
+    if (t.closest('.trs')) { s.days = 7; s.use = 'normal'; s.manual = false; s.gb = 10; paintSlider(); all = false; if (custom) custom.value = ''; root.querySelectorAll('.treg').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); }); showList(''); if (globe) { globe.region(null); globe.select(null); } if (history.replaceState) history.replaceState(null, '', location.pathname); if (ans) ans.innerHTML = ans0; if (out) out.innerHTML = out0; cur = null; back(); return; }
+    if (t.closest('.showall')) { all = !all; update(); return; }
+    var r = t.closest('.treg'); if (r) { region(r.getAttribute('data-reg'), r); return; }
+    var c = t.closest('button[data-cc]'); if (c) { var k2 = c.getAttribute('data-cc'); choose(MULTI[k2] || BYCC[k2], 'list'); }
+  });
+  if (custom) custom.addEventListener('input', function () { var v = Math.round(+custom.value); if (v >= 1 && v <= 90) { s.days = v; all = false; update(); } });
+  var sel = root.querySelector('select[name=to]');
+  if (sel) sel.addEventListener('change', function () { choose(place(sel.value), 'list'); });
+
+  // ---------- regions: fly the globe there and list its places ----------
+  var listc = root.querySelector('.tlistc');
+  function showList(h) { listc.innerHTML = h; listc.hidden = !h; }
+  function chip(w) { return '<button type="button" class="tcty' + (w.p ? ' priced' : '') + '" data-cc="' + esc(w.c) + '"><span aria-hidden="true">' + flag(w.c) + '</span>' + esc(w.n) + '</button>'; }
+  function region(name, btn) {
+    root.querySelectorAll('.treg').forEach(function (x) { x.setAttribute('aria-pressed', String(x === btn)); });
+    if (name === 'Worldwide') { choose(MULTI.world, 'list'); return; }
+    var R = null; W.regions.forEach(function (x) { if (x.r === name) R = x; });
+    var list = W.countries.filter(function (w) { return w.r === name; });
+    var top = list.filter(function (w) { return w.p; }), rest = list.filter(function (w) { return !w.p; });
+    var multi = name === 'Europe' ? '<button type="button" class="tcty multi" data-cc="europe">Several countries: one Europe plan</button>' : '<button type="button" class="tcty multi" data-cc="world">Several countries: one worldwide plan</button>';
+    showList('<p class="tlh">' + esc(name) + '</p><div class="tcts">' + multi + top.map(chip).join('') +
+      (rest.length ? '<details class="tmore"><summary>' + rest.length + ' more places</summary><div class="tcts">' + rest.map(chip).join('') + '</div></details>' : '') + '</div>');
+    if (globe) { if (globe.flyRegion) globe.flyRegion(name); else { globe.region(name); if (R) globe.fly(R.ll, 800); } }
+  }
+
+  // ---------- search: the shared picker's matching (aliases, typos), shown as a combobox ----------
+  var q = root.querySelector('#tq'), lb = root.querySelector('#tqlist'), act = -1, hits = [];
+  var ITEMS = W.countries.map(function (w) { return { id: w.c, name: w.n, aliases: w.a, w: w }; })
+    .concat([{ id: 'europe', name: 'Europe (several countries)', aliases: ['europe', 'eu', 'interrail', 'european'], w: MULTI.europe },
+             { id: 'world', name: 'Worldwide (several regions)', aliases: ['worldwide', 'world', 'global', 'round the world', 'travelling', 'backpacking'], w: MULTI.world }]);
+  function match(text, n) { return window.LTIPicker ? LTIPicker.match(ITEMS, text, n) : ITEMS.filter(function (i) { return i.name.toLowerCase().indexOf(String(text).toLowerCase()) === 0; }).slice(0, n); }
+  function paint() {
+    lb.innerHTML = hits.map(function (it, i) {
+      var w = it.w, tag = w.c === 'GB' ? 'home' : w.p ? 'priced' : (w.r === 'Europe' ? 'Europe plan' : 'worldwide plan');
+      return '<li role="option" id="tqo' + i + '" aria-selected="' + (i === act) + '" data-i="' + i + '"><span aria-hidden="true">' + flag(w.c) + '</span>' + esc(it.name) + '<small>' + tag + '</small></li>';
+    }).join('');
+    lb.hidden = !hits.length; q.setAttribute('aria-expanded', String(!!hits.length));
+    if (act >= 0) q.setAttribute('aria-activedescendant', 'tqo' + act); else q.removeAttribute('aria-activedescendant');
+  }
+  if (q) {
+    q.addEventListener('input', function () { hits = match(q.value, 6); act = hits.length ? 0 : -1; paint(); if (globe && hits[0] && hits[0].w.ll) globe.peek(hits[0].w); });
+    q.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown' && hits.length) { act = (act + 1) % hits.length; paint(); e.preventDefault(); }
+      else if (e.key === 'ArrowUp' && hits.length) { act = (act - 1 + hits.length) % hits.length; paint(); e.preventDefault(); }
+      else if (e.key === 'Enter' && hits[act]) { var w = hits[act].w; hits = []; paint(); q.value = w.n; choose(w, 'search'); e.preventDefault(); }
+      else if (e.key === 'Escape') { hits = []; paint(); }
+    });
+    lb.addEventListener('mousedown', function (e) { var li = e.target.closest('li'); if (!li) return; e.preventDefault(); var w = hits[+li.getAttribute('data-i')].w; hits = []; paint(); q.value = w.n; choose(w, 'search'); });
+    q.addEventListener('blur', function () { setTimeout(function () { hits = []; paint(); }, 150); });
+  }
+
+  // ---------- the globe: d3-geo orthographic, world-atlas 110m, drawn as SVG; drag, keys, tap ----------
+  var globe = null, svg = root.querySelector('.tglobe svg');
+  function makeGlobe(topo) {
+    // Zoom (pinch, wheel, ctrl+wheel trackpad pinch, + / - buttons), hover or tap for a name and price, tap a country to fly
+    // to its region, names that appear as you get close. Everything is drawn once per animation frame at most.
+    var NS = 'http://www.w3.org/2000/svg', R = 188, rot = [-4, -38], vel = [0, 0], idle = true, raf = 0, selected = null, hot = null, z = 1, ZMIN = 1, ZMAX = 8;
+    var proj = d3.geoOrthographic().scale(R).translate([200, 200]).clipAngle(90).precision(0.6), path = d3.geoPath(proj);
+    var feats = topojson.feature(topo, topo.objects.countries).features.filter(function (f) { return f.id !== '010'; });
+    function mk(tag, attrs, parent) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); (parent || svg).appendChild(e); return e; }
+    svg.innerHTML = '';
+    var defs = mk('defs', {});
+    var g1 = mk('radialGradient', { id: 'tsea', cx: '36%', cy: '30%', r: '75%' }, defs);
+    mk('stop', { offset: '0', 'stop-color': '#4a4a4a' }, g1); mk('stop', { offset: '.55', 'stop-color': '#1a1a1a' }, g1); mk('stop', { offset: '1', 'stop-color': '#000' }, g1);
+    var g2 = mk('linearGradient', { id: 'tglare', x1: '0', y1: '0', x2: '0', y2: '1' }, defs);
+    mk('stop', { offset: '0', 'stop-color': '#fff', 'stop-opacity': '.38' }, g2); mk('stop', { offset: '1', 'stop-color': '#fff', 'stop-opacity': '0' }, g2);
+    var sea = mk('circle', { cx: 200, cy: 200, r: R, fill: 'url(#tsea)' });
+    var grat = mk('path', { class: 'tgrat' }), gland = mk('g', {}), gdots = mk('g', {}), glab = mk('g', { class: 'tlabs', 'pointer-events': 'none', 'aria-hidden': 'true' });
+    var rim = mk('circle', { cx: 200, cy: 200, r: R, fill: 'none', stroke: '#111', 'stroke-width': 3 });
+    var glare = mk('ellipse', { cx: 168, cy: 92, rx: 104, ry: 48, fill: 'url(#tglare)', transform: 'rotate(-24 168 92)', 'pointer-events': 'none' });
+    var gratData = d3.geoGraticule10();
+    var shapes = feats.map(function (f) {
+      var w = BYNUM[f.id], e = mk('path', { class: 'tc' + (w && w.p ? ' priced' : '') + (w ? '' : ' none') }, gland);
+      if (w) { e.setAttribute('data-cc', w.c); var t = mk('title', {}, e); t.textContent = w.n; }
+      return { f: f, e: e, w: w, a: d3.geoArea(f), c: w && w.ll ? w.ll : d3.geoCentroid(f) };
+    });
+    var have = {}; shapes.forEach(function (s2) { if (s2.w) have[s2.w.c] = 1; });
+    var dots = W.countries.filter(function (w) { return w.p && w.ll && !have[w.c]; }).map(function (w) {  // small priced places with no shape at this scale (Malta)
+      var e = mk('circle', { r: 5, class: 'tdot priced', 'data-cc': w.c }, gdots); var t = mk('title', {}, e); t.textContent = w.n; return { w: w, e: e };
+    });
+    // names: biggest places first; a name shows once its place would be big enough on screen to carry it
+    var labs = shapes.filter(function (s2) { return s2.w; }).concat(dots.map(function (d) { return { w: d.w, a: 0.00002, c: d.w.ll, dot: 1 }; }))
+      .sort(function (a, b) { return b.a - a.a; }).map(function (s2) {
+        var t = mk('text', { class: 'tlab' + (s2.w.p ? ' priced' : '') }, glab); t.textContent = short(s2.w.n); t.style.display = 'none';
+        return { s: s2, t: t, wd: short(s2.w.n).length * 6.6 + 6 };
+      });
+    function short(n) { return n.replace(/ \(.*\)$/, '').replace(/^United Kingdom$/, 'UK').replace(/^United States.*$/, 'USA').replace(/^United Arab Emirates$/, 'UAE').replace(/^Democratic Republic of the Congo$/, 'DR Congo').replace(/^Bosnia and Herzegovina$/, 'Bosnia').replace(/^Central African Republic$/, 'C. African Rep.'); }
+    function labels() {
+      if (z < 1.25) { labs.forEach(function (l) { if (l.on) { l.t.style.display = 'none'; l.on = 0; } }); return; }
+      var c = [-rot[0], -rot[1]], taken = [], px = R * z, k = 400 / svg.getBoundingClientRect().width, fs = Math.max(10, Math.min(15, 12 * k)), lim = 900 * k * k;
+      for (var i = 0; i < labs.length; i++) {
+        var l = labs[i], show = false, p = null;
+        if (d3.geoDistance(l.s.c, c) < 1.35 && (l.s.a * px * px > lim || (l.s.dot && z > 5) || (l.s.w.p && l.s.a * px * px > lim * .35))) {
+          p = proj(l.s.c);
+          var w2 = l.wd * fs / 11 / 2, h2 = fs * .62;
+          if (p && [[-w2, -h2], [w2, -h2], [-w2, h2], [w2, h2]].every(function (o) { return Math.hypot(p[0] + o[0] - 200, p[1] + o[1] - 200) < 194; })) {  // whole name inside the round window
+            var box = [p[0] - w2, p[1] - h2, p[0] + w2, p[1] + h2];
+            show = !taken.some(function (b) { return box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1]; });
+            if (show) taken.push(box);
+          }
+        }
+        if (show) { l.t.setAttribute('x', p[0]); l.t.setAttribute('y', p[1]); l.t.style.fontSize = fs + 'px'; if (!l.on) { l.t.style.display = ''; l.on = 1; } }
+        else if (l.on) { l.t.style.display = 'none'; l.on = 0; }
+      }
+    }
+    var pend = 0;
+    function draw() {                     // at most once per frame
+      if (pend) return;
+      pend = requestAnimationFrame(function () { pend = 0; paint(); });
+    }
+    function paint() {
+      proj.rotate(rot).scale(R * z).precision(z > 2 ? 0.3 : 0.6);
+      sea.setAttribute('r', R * z); rim.setAttribute('r', R * z); glare.style.display = z > 1.3 ? 'none' : '';
+      grat.setAttribute('d', path(gratData) || '');
+      for (var i = 0; i < shapes.length; i++) shapes[i].e.setAttribute('d', path(shapes[i].f) || '');
+      var c = [-rot[0], -rot[1]];
+      dots.forEach(function (d) { var on = d3.geoDistance(d.w.ll, c) < 1.45, p = proj(d.w.ll); d.e.setAttribute('cx', p[0]); d.e.setAttribute('cy', p[1]); d.e.setAttribute('r', Math.min(9, 4 + z)); d.e.style.display = on ? '' : 'none'; });
+      labels();
+      svg.parentNode.classList.toggle('tzoomed', z > 1.05);
+    }
+    function mark() {
+      shapes.forEach(function (s2) { s2.e.classList.toggle('sel', !!(s2.w && s2.w.c === selected)); s2.e.classList.toggle('reg', !!(s2.w && hot && s2.w.r === hot)); });
+      dots.forEach(function (d) { d.e.classList.toggle('sel', d.w.c === selected); });
+    }
+    var visible = true, hinted = false;
+    function stopHint() { hinted = true; }
+    function hint() {                    // show, don't tell: the globe turns a little one way, then the other, then back (once)
+      if (hinted || REDUCED || root.classList.contains('picked')) return; hinted = true;
+      var a0 = rot[0], t0 = performance.now(), D2 = 1400;
+      raf = requestAnimationFrame(function step(t) {
+        if (!idle) return;
+        var k = Math.min(1, (t - t0) / D2); rot[0] = a0 + 22 * Math.sin(k * Math.PI * 2) * (1 - k * .3); paint();
+        if (k < 1) raf = requestAnimationFrame(step); else { rot[0] = a0; paint(); }
+      });
+    }
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; if (es[0].intersectionRatio >= .6) setTimeout(hint, 300); }, { threshold: [0, .6] }).observe(svg);
+    if (q) q.addEventListener('input', stopHint);
+    function loop() {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(function step() {
+        var moving = false;
+        if (Math.abs(vel[0]) > 0.02 || Math.abs(vel[1]) > 0.02) { rot[0] += vel[0]; rot[1] = Math.max(-80, Math.min(80, rot[1] + vel[1])); vel[0] *= 0.93; vel[1] *= 0.93; moving = true; }
+        if (moving) paint();
+        if (moving && visible && !document.hidden) raf = requestAnimationFrame(step);
+      });
+    }
+    function clampZ(v) { return Math.max(ZMIN, Math.min(ZMAX, v)); }
+    function fly(ll, ms, zt) {          // turn (and zoom) smoothly to a place; jumps when the visitor asked for less motion
+      idle = false; vel = [0, 0]; cancelAnimationFrame(raf); stopHint();
+      var a = rot.slice(), b = [-ll[0], Math.max(-80, Math.min(80, -ll[1]))], z0 = z, z1 = zt ? clampZ(zt) : z;
+      var d = ((b[0] - a[0]) % 360 + 540) % 360 - 180; b[0] = a[0] + d;
+      if (!ms || REDUCED) { rot = b; z = z1; paint(); return; }
+      var t0 = performance.now();
+      raf = requestAnimationFrame(function step(t) {
+        var k = Math.min(1, (t - t0) / ms), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+        rot = [a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e]; z = z0 * Math.pow(z1 / z0, e); paint();
+        if (k < 1) raf = requestAnimationFrame(step);
+      });
+    }
+    function zoomBy(f) { stopHint(); idle = false; cancelAnimationFrame(raf); vel = [0, 0]; z = clampZ(z * f); draw(); }
+    // a region's shapes: centre and the zoom that fits them on the globe's face
+    var regFit = {};
+    function fitRegion(r) {
+      if (regFit[r]) return regFit[r];
+      var fs = shapes.filter(function (s2) { return s2.w && s2.w.r === r; }).map(function (s2) { return s2.f; });
+      if (!fs.length) return null;
+      var fc = { type: 'FeatureCollection', features: fs }, RR = null;  // fc: centre when the region has none
+      W.regions.forEach(function (x) { if (x.r === r) RR = x; });
+      var c = RR && RR.ll ? RR.ll : d3.geoCentroid(fc);
+      // fit most of the region's countries (the outliers, such as Russia for Europe, may run off the edge)
+      var ds = shapes.filter(function (s2) { return s2.w && s2.w.r === r; }).map(function (s2) { return d3.geoDistance(s2.c, c); }).sort(function (x, y) { return x - y; });
+      var far = Math.min(1.5, ds[Math.floor((ds.length - 1) * 0.85)] + 0.1);
+      return (regFit[r] = { ll: c, z: clampZ(Math.max(1.4, 0.95 / Math.sin(Math.max(far, 0.12)))) });
+    }
+    function flyRegion(r) { var f = fitRegion(r); if (!f) return; hot = r; mark(); fly(f.ll, 900, f.z); }
+    // tooltip: a fixed-size label, so nothing on the page moves
+    var tip = document.createElement('div'); tip.className = 'ttip'; tip.setAttribute('aria-hidden', 'true'); tip.hidden = true; svg.parentNode.appendChild(tip);
+    function tipFor(w, x, y) {
+      if (!w) { tip.hidden = true; return; }
+      var pl = planFor(w), r = pl && !pl.wide ? rank(pl.c, s.days, s.gb) : [];
+      tip.innerHTML = '<b>' + esc(short(w.n)) + '</b><span>' + (r.length ? 'from ' + gbp(r[0].p.price) + ', ' + s.days + ' days' : (pl ? (w.r === 'Europe' ? 'Europe plan' : 'Worldwide plan') : '')) + '</span>';
+      var box = svg.parentNode.getBoundingClientRect(), tw = 168;
+      var lx = Math.max(0, Math.min(box.width - tw, x - box.left - tw / 2)), ly = y - box.top - 64; if (ly < 0) ly = y - box.top + 22;
+      tip.style.transform = 'translate(' + Math.round(lx) + 'px,' + Math.round(ly) + 'px)'; tip.hidden = false;
+    }
+    function hitAt(x, y) { var t = document.elementFromPoint(x, y), cc = t && t.getAttribute && t.getAttribute('data-cc'); return cc && BYCC[cc] ? BYCC[cc] : null; }
+    // pointers: one drags to spin, two pinch to zoom; a tap flies to the region, a second tap on the same place picks it
+    var pts = {}, down = null, last = null, moved = 0, pinch = null;
+    function n() { return Object.keys(pts).length; }
+    function pdist() { var k = Object.keys(pts), a = pts[k[0]], b = pts[k[1]]; return Math.hypot(a[0] - b[0], a[1] - b[1]); }
+    svg.addEventListener('pointerdown', function (e) {
+      stopHint(); pts[e.pointerId] = [e.clientX, e.clientY]; idle = false; vel = [0, 0]; cancelAnimationFrame(raf);
+      try { svg.setPointerCapture(e.pointerId); } catch (x) {}
+      svg.classList.add('grab'); root.classList.add('tused');
+      if (n() === 2) { pinch = { d: pdist(), z: z }; down = null; moved = 99; return; }
+      down = last = [e.clientX, e.clientY, e.timeStamp]; moved = 0;
+    });
+    svg.addEventListener('pointermove', function (e) {
+      if (pts[e.pointerId]) pts[e.pointerId] = [e.clientX, e.clientY];
+      if (pinch && n() >= 2) { z = clampZ(pinch.z * pdist() / Math.max(1, pinch.d)); tip.hidden = true; draw(); return; }
+      if (!down) { if (e.pointerType === 'mouse') tipFor(hitAt(e.clientX, e.clientY), e.clientX, e.clientY); return; }
+      var k = 90 / (R * z) * (400 / svg.getBoundingClientRect().width), dx = e.clientX - last[0], dy = e.clientY - last[1];
+      moved += Math.abs(dx) + Math.abs(dy); if (moved > 8) tip.hidden = true;
+      rot[0] += dx * k; rot[1] = Math.max(-80, Math.min(80, rot[1] - dy * k));
+      var dt = Math.max(8, e.timeStamp - last[2]); vel = [dx * k * 16 / dt, -dy * k * 16 / dt];
+      last = [e.clientX, e.clientY, e.timeStamp]; draw();
+    });
+    function up(e) {
+      delete pts[e.pointerId];
+      if (pinch) { if (n() < 2) pinch = null; if (!n()) svg.classList.remove('grab'); return; }
+      if (!down) return; svg.classList.remove('grab');
+      var tap = moved < 8; down = null;
+      if (!tap) { loop(); return; }
+      vel = [0, 0];
+      var w = hitAt(e.clientX, e.clientY); if (!w) { tip.hidden = true; return; }
+      tipFor(w, e.clientX, e.clientY);
+      var f = w.r ? fitRegion(w.r) : null;
+      if (f && (hot !== w.r || z < f.z * 0.8)) flyRegion(w.r);      // first tap: go to its part of the world
+      else choose(w, 'globe');                                       // close enough already: pick it
+    }
+    svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+    svg.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse' && !down) tip.hidden = true; });
+    svg.addEventListener('wheel', function (e) {   // mouse wheel and trackpad pinch (ctrl+wheel); at the limits the page scrolls as usual
+      var f = Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0025));
+      if ((f > 1 && z >= ZMAX) || (f < 1 && z <= ZMIN)) return;
+      e.preventDefault(); tip.hidden = true; zoomBy(f);
+    }, { passive: false });
+    svg.addEventListener('keydown', function (e) {
+      var st = { ArrowLeft: [-12, 0], ArrowRight: [12, 0], ArrowUp: [0, -10], ArrowDown: [0, 10] }[e.key];
+      if (st) { stopHint(); idle = false; vel = [0, 0]; rot[0] += st[0] / z; rot[1] = Math.max(-80, Math.min(80, rot[1] + st[1] / z)); draw(); e.preventDefault(); return; }
+      if (e.key === '+' || e.key === '=') { zoomBy(1.4); e.preventDefault(); return; }
+      if (e.key === '-' || e.key === '_') { zoomBy(1 / 1.4); e.preventDefault(); return; }
+      if (e.key === 'Enter' || e.key === ' ') {
+        var c = [-rot[0], -rot[1]], hit = null;
+        shapes.forEach(function (s2) { if (!hit && s2.w && d3.geoContains(s2.f, c)) hit = s2.w; });
+        if (hit) choose(hit, 'globe'); e.preventDefault();
+      }
+    });
+    var zb = svg.parentNode.querySelector('.tzoom');
+    if (zb) zb.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      if (b.classList.contains('tzin')) zoomBy(1.6);
+      else if (b.classList.contains('tzout')) zoomBy(1 / 1.6);
+      else { hot = null; mark(); tip.hidden = true; fly([-rot[0], -rot[1]], 600, 1); }
+    });
+    paint();
+    return {
+      fly: fly, select: function (cc) { selected = cc; mark(); }, region: function (r) { hot = r; mark(); }, flyRegion: flyRegion,
+      peek: function (w) { if (w.ll) { hot = null; selected = w.c; mark(); fly(w.ll, 500); } }
+    };
+  }
+  var gs = document.querySelector('script[data-globe]');
+  if (svg && window.d3 && d3.geoOrthographic && window.topojson && gs) {
+    fetch(gs.getAttribute('data-globe')).then(function (r) { return r.json(); }).then(function (topo) {
+      globe = makeGlobe(topo);
+      var w = place(s.to); if (w && w.ll) { globe.select(w.c); globe.fly(w.ll, 0); }
+    }).catch(function () { root.classList.add('noglobe'); });
+  } else root.classList.add('noglobe');
+
+  // ---------- start: from the address if it names a place, otherwise at step 1 ----------
+  function readHash() { var h = {}; location.hash.replace(/^#/, '').split('&').forEach(function (kv) { var p = kv.split('='); if (p[0]) h[p[0]] = decodeURIComponent(p[1] || ''); }); return h; }
+  function fromHash(how) { var h = readHash(); if (+h.days) s.days = Math.max(1, Math.min(90, Math.round(+h.days))); if (USE[h.use]) { s.use = h.use; s.manual = false; } if (h.gb) { var g = h.gb === 'unl' ? UNL : snap(+h.gb || 10); s.gb = g; s.manual = true; } if (h.to && place(h.to)) choose(place(h.to), how); }
+  if (custom && [3, 7, 10, 14, 30].indexOf(s.days) < 0) custom.value = '';
+  fromHash('load');
+  if (custom && s.to && [3, 7, 10, 14, 30].indexOf(s.days) < 0) custom.value = s.days;
+  window.addEventListener('hashchange', function () { fromHash('hash'); });
+  root.classList.add('on');
+
+  // WebMCP (draft standard): lets an assistant in the browser run the same comparison. Read-only.
+  var mc = navigator.modelContext || document.modelContext;
+  if (mc && typeof mc.registerTool === 'function') {
+    try {
+      mc.registerTool({
+        name: 'compare_travel_esims',
+        description: 'Compare travel eSIM prices for a trip from the UK on lefttoit.com: cheapest plans from Simbye, Airalo and Saily that last the trip and have enough data, in pounds, read on each provider\'s own site. Any country; places not priced on their own get Europe or worldwide plans, flagged. Runs in the browser; nothing is sent anywhere.',
+        inputSchema: { type: 'object', properties: {
+          destination: { type: 'string', description: 'Country, island, city or region as the person says it (e.g. Spain, USA, america, Bali, Dubai, Europe, worldwide)' },
+          days: { type: 'number', description: 'Trip length in days' },
+          data_use: { type: 'string', enum: ['light', 'normal', 'heavy', 'unlimited'], description: 'light = maps and messages, normal = plus social media, heavy = video and hotspot' }
+        }, required: ['destination'] },
+        execute: function (a) {
+          var it = match(a.destination || '', 1)[0], w = it ? it.w : null, pl = w ? planFor(w.c ? w : { p: w.p, r: w.r }) : null;
+          var days = Math.max(1, Math.round(a.days || 7)), use = USE[a.data_use] ? a.data_use : 'normal';
+          if (w && w.c === 'GB') return { content: [{ type: 'text', text: JSON.stringify({ checked: D.checked, destination: w.n, plans: [], note: 'Home for a UK visitor: no travel eSIM needed, your own UK plan works here.' }) }] };
+          var rows = pl ? rank(pl.c, days, use).map(function (r) { return { provider: r.prov, data: gbText(r.p.gb), days: r.p.days, price: gbp(r.p.price), link: r.url, plain_link: r.plain, ad: r.ad || !!r.code, code: r.code }; }) : [];
+          return { content: [{ type: 'text', text: JSON.stringify({ checked: D.checked, destination: w ? w.n : 'not matched', plan_type: pl ? (pl.wide ? (pl.c.id === 'europe' ? 'Europe plan: check the country is covered' : 'worldwide plan: check the country is covered') : 'country plan') : null,
+            days: days, data_use: use, plans: rows, page: 'https://lefttoit.com/phone/travel-esim/#to=' + (w ? keyOf(w) : '') + '&days=' + days + '&use=' + use }) }] };
+        }
+      });
+    } catch (e) {}
+  }
+})();

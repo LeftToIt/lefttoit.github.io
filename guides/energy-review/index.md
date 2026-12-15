@@ -1,0 +1,288 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/energy-review/
+Updated: 2026-12-15
+
+Part 2 · Secret menu, entry 2 · written with AI help (Claude)
+
+# Pay less for your energy
+
+Your assistant prices gas and electricity separately. Mine: about £200 a year less.
+
+Copy this into your assistant
+
+Copy this
+
+Review my gas and electricity separately, not just as a combined deal: unit rates, standing charges, usage, contract end dates, exit fees, and any solar export payments. …
+
+```
+Review my gas and electricity separately, not just as a combined deal: unit rates, standing charges, usage, contract end dates, exit fees, and any solar export payments. Compare like-for-like and split-fuel options, show estimated yearly cost for each, and recommend one. Never switch or accept a tariff without my approval. Tell me what you'd do and why.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again each month. Review my gas and electricity separately, not just as a combined deal: unit rates, standing charges, usage, contract end dates, exit fees, and any solar export payments. Compare like-for-like and split-fuel options, show estimated yearly cost for each, and recommend one. Never switch or accept a tariff without my approval. Tell me what you'd do and why. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+[The problem](https://lefttoit.com/guides/energy-review/#problem)
+
+[You do this](https://lefttoit.com/guides/energy-review/#do)
+
+[What it finds](https://lefttoit.com/guides/energy-review/#finds)
+
+[Check it](https://lefttoit.com/guides/energy-review/#check)
+
+[You decide](https://lefttoit.com/guides/energy-review/#decide)
+
+[Key facts](https://lefttoit.com/guides/energy-review/#facts)
+
+Muse is Meta's free AI assistant in the UK.
+
+Price cap, typical home, a year. Ofgem
+
+Price cap, typical home, a year. [Ofgem](https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027) (checked 13 Dec)
+
+**Figures**
+
+| | Figure |
+| --- | --- |
+| Apr 2026 | £1,641 |
+| Jul 2026 | £1,663 |
+| Oct 2026 | £1,723 |
+| Jan 2027 | £2,166 |
+
+You get your options side by side, a pick and the sums behind it.
+
+Updated 15 Dec 2026
+
+-
+
+The problem
+
+## Why should I treat gas and electricity as two decisions?
+
+The best deal for one may not be the best for the other.
+
+**Muse said: don't touch the electricity** (my export payments are good). **Fix the gas alone for 12 months.**
+
+Its estimate: **about £200 a year less** for my usage and solar. An estimate, not a promise for yours.
+
+-
+
+You do this
+
+## How do I set it up?
+
+### 1 One review, right now
+
+**Give it your bills:** connect your email, or paste or photograph them.
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/energy-review/#prompt)
+
+**Check its sums.** Usage × unit rate, plus standing charge × 365, minus export. If it guessed your usage, give it the real figure.
+
+**Decide.** Tell it to go ahead, or switch yourself from its notes.
+
+### 2 A monthly check
+
+Copy this
+
+```
+Set up a task called 'Energy review'. Review my gas and electricity separately, not just as a combined deal: unit rates, standing charges, usage, contract end dates, exit fees, and any solar export payments. Compare like-for-like and split-fuel options, show estimated yearly cost for each, and recommend one. Never switch or accept a tariff without my approval. Run monthly on the 1st at 9am UK time; message me if a contract ends within 60 days. Show me proof it is scheduled, then check in with me.
+```
+
+**Ask for proof it's scheduled.**
+
+### 3 Always on
+
+Copy this
+
+```
+From now on, whenever an email from my energy supplier mentions a price change, a contract ending, a new tariff offer or my export payments, read it and tell me in two lines what changed and what it means for my yearly cost. If it looks worth re-running the energy review, offer to. Never switch or accept a tariff without my approval. Tell me now that this is set up.
+```
+
+-
+
+What it finds
+
+## What does a good result look like?
+
+Made-up example:
+
+| Option | Electricity | Gas | Total a year |
+| --- | --- | --- | --- |
+| Stay as you are | £1,040 | £760 | £1,800 |
+| Dual-fuel fix | £1,010 | £690 | £1,700 |
+| Split: keep electricity, fix gas | £1,040 | £640 | £1,680 |
+
+Plus the catches: exit fees, end dates, anything it guessed.
+
+-
+
+Check it
+
+## Check it on live prices
+
+**[Which Octopus tariff would cost you least? →](https://lefttoit.com/energy/tariff/)** Live Octopus prices on your own readings, in your browser.
+
+Copy this
+
+```
+Use lefttoit.com/energy/tariff with my usage (ask me for it, or read my latest bill) and tell me which Octopus tariff would cost me least, in pounds a year. Show me the sums and check in with me before switching anything.
+```
+
+**[Free energy checkers →](https://lefttoit.com/energy/)** The 1 January price cap, heat pump, solar and car charging, on your numbers.
+
+-
+
+You decide
+
+## Next: what happened when I gave my assistant a colleague
+
+Muse does the legwork. Claude, Anthropic's assistant, checks it. **[Read how they work together →](https://lefttoit.com/guides/muse-and-claude/)**
+
+## FAQ
+
+**Can an AI assistant compare energy tariffs for me?**
+
+Yes. Give it your bills; check its sums before you act.
+
+**Will it switch my supplier without asking?**
+
+No. The prompts forbid it.
+
+**Is splitting suppliers always cheaper?**
+
+No. Sometimes the bundle wins. That's why it compares both.
+
+**How accurate is its estimate?**
+
+As good as your figures. Give it your real usage.
+
+**Do I need Muse?**
+
+No. Any assistant that reads your bills works. Muse is free in the UK.
+
+Ad
+
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/energy-review/, then run my usage through lefttoit.com/energy/tariff and tell me the cheapest tariff for it. Check in with me before you buy, switch or send anything.
+
+[Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=energy)
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**~£200** a year less, by Muse's estimate for my usage
+
+**TL;DR:** Treat gas and electricity as two decisions, not one.
+
+**More**
+
+Your assistant (I use Muse, Meta's AI assistant) prices each option in yearly pounds and recommends one. You decide.
+
+Time 1 minute to paste
+
+Needs Your latest gas and electricity bills
+
+Cost Muse is free for UK adults 18+
+
+More guides
+
+[Next in the story I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 30**
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Check your bill](https://lefttoit.com/energy/)
+
+[Cheapest hours today](https://lefttoit.com/energy/agile-today/)
+
+[Octopus tariffs](https://octopus.energy/tariffs/)
+
+[Ofgem: how to switch](https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/switch-your-home-energy-supplier)

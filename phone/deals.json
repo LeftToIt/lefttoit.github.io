@@ -1,0 +1,419 @@
+{
+ "checked": "2026-12-14",
+ "note": "Plain facts only. Prices change: check the provider before buying. Opened on lefttoit.com/phone/.",
+ "deals": [
+  {
+   "brand": "giffgaff",
+   "network": "O2",
+   "data_gb": 3,
+   "price": 3.0,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "data_note": "1GB plan plus 2GB extra for 12 months, for sign-ups before 5 Jan 2027",
+   "offer_ends": "2027-01-04",
+   "price_after": "No set rise"
+  },
+  {
+   "brand": "spusu",
+   "network": "EE",
+   "data_gb": 5,
+   "price": 4.9,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "price_note": "Special Deal until 7 Jan 2027",
+   "offer_ends": "2027-01-07",
+   "price_after": "No set rise"
+  },
+  {
+   "brand": "Talkmobile",
+   "network": "Vodafone",
+   "data_gb": 10,
+   "price": 5.95,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "price_after": "No set rise"
+  },
+  {
+   "brand": "iD Mobile",
+   "network": "Three",
+   "data_gb": 12,
+   "price": 6.0,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "upfront_note": "upfront not shown on listing",
+   "price_after": "No set rise"
+  },
+  {
+   "brand": "Talkmobile",
+   "network": "Vodafone",
+   "data_gb": 30,
+   "price": 6.95,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "price_after": "No set rise"
+  },
+  {
+   "brand": "Asda Mobile",
+   "network": "Vodafone",
+   "data_gb": 10,
+   "price": 7.0,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   },
+   "price_note": "Asda says no mid-contract price rises",
+   "price_after": "Fixed price"
+  },
+  {
+   "brand": "spusu",
+   "network": "EE",
+   "data_gb": 20,
+   "price": 7.9,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "price_note": "Special Deal until 7 Jan 2027",
+   "offer_ends": "2027-01-07",
+   "price_after": "No set rise"
+  },
+  {
+   "brand": "Asda Mobile",
+   "network": "Vodafone",
+   "data_gb": 10,
+   "price": 8.0,
+   "term_months": 12,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   },
+   "price_after": "Fixed price"
+  },
+  {
+   "brand": "Sky Mobile",
+   "network": "O2",
+   "data_gb": 50,
+   "price": 8.5,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "variable"
+   },
+   "price_note": "Sky: prices may change during minimum term",
+   "price_after": "No set rise; can change with notice"
+  },
+  {
+   "brand": "Talkmobile",
+   "network": "Vodafone",
+   "data_gb": 100,
+   "price": 9.95,
+   "term_months": 12,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   },
+   "price_note": "half price for the first 3 months (then £9.95 from 13 Mar 2027)",
+   "intro_price": 4.98,
+   "intro_months": 3,
+   "price_after": "then £9.95/mo"
+  },
+  {
+   "brand": "Lyca Mobile",
+   "network": "EE",
+   "data_gb": 30,
+   "price": 10.0,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "intro_price": 5.0,
+   "intro_months": 1,
+   "price_after": "then £10/mo"
+  },
+  {
+   "brand": "Talkmobile",
+   "network": "Vodafone",
+   "data_gb": 100,
+   "price": 9.95,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "price_after": "No set rise"
+  },
+  {
+   "brand": "SMARTY",
+   "network": "Three",
+   "data_gb": 80,
+   "price": 10.0,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "data_note": "special offer: 40GB plan with 80GB of data for £10",
+   "price_note": "SMARTY says no annual price rises",
+   "price_after": "No set rise"
+  },
+  {
+   "brand": "giffgaff",
+   "network": "O2",
+   "data_gb": 60,
+   "price": 10.0,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "data_note": "20GB plan with a 40GB data boost (extra free)",
+   "price_after": "No set rise"
+  },
+  {
+   "brand": "Tesco Mobile",
+   "network": "O2",
+   "data_gb": 30,
+   "price": 10.0,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   },
+   "price_note": "Clubcard Price (needs a free Tesco Clubcard), frozen for the contract; offer ends 29 Dec 2026; £12.50 without Clubcard",
+   "offer_ends": "2026-12-29",
+   "price_after": "Fixed price"
+  },
+  {
+   "brand": "iD Mobile",
+   "network": "Three",
+   "data_gb": 100,
+   "price": 10.0,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   },
+   "price_note": "iD says no annual price rises",
+   "price_after": "Fixed price"
+  },
+  {
+   "brand": "Talkmobile",
+   "network": "Vodafone",
+   "data_gb": 150,
+   "price": 11.95,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "price_after": "No set rise"
+  },
+  {
+   "brand": "Community Fibre Mobile",
+   "network": "Three",
+   "data_gb": 9999,
+   "price": 12.0,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "data_note": "eSIM only, UK only; £12 sale price for new eSIM customers ends 16 Dec 2026",
+   "offer_ends": "2026-12-16",
+   "price_after": "No set rise"
+  },
+  {
+   "brand": "Tesco Mobile",
+   "network": "O2",
+   "data_gb": 100,
+   "price": 12.5,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   },
+   "price_note": "Clubcard Price (needs a free Tesco Clubcard), frozen for the contract; offer ends 29 Dec 2026; £17.50 without Clubcard",
+   "offer_ends": "2026-12-29",
+   "price_after": "Fixed price"
+  },
+  {
+   "brand": "spusu",
+   "network": "EE",
+   "data_gb": 80,
+   "price": 12.9,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "price_after": "No set rise"
+  },
+  {
+   "brand": "Talkmobile",
+   "network": "Vodafone",
+   "data_gb": 200,
+   "price": 13.95,
+   "term_months": 12,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   },
+   "price_after": "Fixed price"
+  },
+  {
+   "brand": "Rewild Mobile",
+   "network": "Three",
+   "data_gb": 9999,
+   "price": 12.99,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "fixed",
+    "amount": 2.0,
+    "from": "2027-04-01"
+   },
+   "price_after": "£14.99/mo from Apr 2027, £16.99 from Apr 2028"
+  },
+  {
+   "brand": "EE",
+   "network": "EE",
+   "data_gb": 25,
+   "price": 13.0,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "fixed",
+    "amount": 2.5,
+    "from": "2027-03-31"
+   },
+   "price_note": "online only Christmas offer; £15.50 from 31 Mar 2027, £18 from 31 Mar 2028",
+   "price_after": "£15.50/mo from 31 Mar 2027, £18 from 31 Mar 2028"
+  },
+  {
+   "brand": "Rewild Mobile",
+   "network": "Three",
+   "data_gb": 9999,
+   "price": 13.5,
+   "term_months": 12,
+   "upfront": 0,
+   "rise": {
+    "type": "fixed",
+    "amount": 2.0,
+    "from": "2027-04-01"
+   },
+   "price_after": "£15.50/mo from Apr 2027"
+  },
+  {
+   "brand": "giffgaff",
+   "network": "O2",
+   "data_gb": 9999,
+   "price": 15.0,
+   "term_months": 18,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   },
+   "data_note": "100GB plan with an unlimited data boost for the 18 months; activate by 15 Jan 2027",
+   "price_note": "no mid-contract price rises on 18-month plans bought before the end of 2027",
+   "offer_ends": "2027-01-15",
+   "price_after": "Fixed price"
+  },
+  {
+   "brand": "Tesco Mobile",
+   "network": "O2",
+   "data_gb": 250,
+   "price": 16.0,
+   "term_months": 12,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   },
+   "price_note": "Clubcard Price (needs a free Tesco Clubcard), frozen for the contract; offer ends 29 Dec 2026; £25 without Clubcard",
+   "offer_ends": "2026-12-29",
+   "price_after": "Fixed price"
+  },
+  {
+   "brand": "Talkmobile",
+   "network": "Vodafone",
+   "data_gb": 9999,
+   "price": 16.95,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "price_after": "No set rise"
+  },
+  {
+   "brand": "iD Mobile",
+   "network": "Three",
+   "data_gb": 9999,
+   "price": 17.0,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   },
+   "price_note": "iD says no annual price rises",
+   "price_after": "Fixed price"
+  },
+  {
+   "brand": "Lyca Mobile",
+   "network": "EE",
+   "data_gb": 9999,
+   "price": 25.0,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "price_note": "Christmas sale: 50% off the first 30 days",
+   "intro_price": 12.5,
+   "intro_months": 1,
+   "price_after": "then £25/mo"
+  },
+  {
+   "brand": "Vodafone",
+   "network": "Vodafone",
+   "data_gb": 9999,
+   "price": 23.0,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "fixed",
+    "amount": 2.5,
+    "from": "2027-04-01"
+   },
+   "price_note": "sale price (was £35); £25.50 from 1 Apr 2027, £28 from 1 Apr 2028",
+   "price_after": "£25.50/mo from Apr 2027, £28 from Apr 2028"
+  }
+ ]
+}

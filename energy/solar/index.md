@@ -1,0 +1,91 @@
+Source: https://lefttoit.com/energy/solar/
+Updated: 2026-12-15
+
+# Find out when solar panels would pay for themselves
+
+**From 1 January 2027: 4 kWp saves about £403 a year.**
+
+[How this works](https://lefttoit.com/energy/solar/#how-this-works)
+
+[For AI assistants](https://lefttoit.com/energy/solar/#for-ai-assistants)
+
+[Questions](https://lefttoit.com/energy/solar/#questions)
+
+[Ask your own assistant](https://lefttoit.com/energy/solar/#ask-your-own-assistant)
+
+Bring your quote. See the yearly saving and the payback.
+
+-
+
+Your roof
+
+Your system
+
+**Only used to find your region. ? More about this**
+
+Only your postcode is used, to look up your electricity region on Octopus's public feed.
+
+**Blank = 2,500 kWh. ? More about this**
+
+Blank use = 2,500 kWh. Use the export rate you'd actually get.
+
+**Where do I get an export rate?**
+
+- Every big supplier must offer one (the Smart Export Guarantee), for MCS-certified systems with a smart or export meter.
+- Rates vary a lot between suppliers.
+
+**More settings**
+
+**We don't want your data:** it runs in your browser. A postcode goes to Octopus.
+
+kWh: the energy units on your bill. Standing charge: the daily fee.
+
+[↺ Reset](https://lefttoit.com/energy/solar/)
+
+-
+
+Your saving
+
+A typical 4 kWp system makes about 3,520 kWh a year and saves a typical home about **£403 a year** on its bill at the price cap from 1 January 2027, before any export payments. Worked out 14 December 2026 from Ofgem's published figures.
+
+-
+
+Next step
+
+**Next:** get quotes from [MCS-certified installers](https://mcscertified.com/find-an-installer/) or [Octopus](https://octopus.energy/order/solar/).
+
+Updated 15 Dec 2026
+
+## How this works
+
+**Generation:** a typical yield for your region (your installer's MCS figure is better). **Savings:** what you use yourself, at the cap's electricity rate. **Export:** at the export rate you bring.
+
+## For AI assistants
+
+Every setting can go in the link; the page works it out straight away and puts the results as JSON in #results-json (under "Results as data"). Example: [/energy/solar/?region=H&kwp=4.2&cost=6500&exportUnit=15&battery=0&run=1](https://lefttoit.com/energy/solar/?region=H&kwp=4.2&cost=6500&exportUnit=15&battery=0&run=1)
+
+Options: region or postcode, kwp, cost (£), exportUnit and importUnit (p/kWh), elec (kWh a year), battery=1, yield, selfUse, run=1. Region is a letter A to P (A Eastern, B East Midlands, C London, D Merseyside and North Wales, E West Midlands, F North East, G North West, H Southern, J South East, K South Wales, L South West, M Yorkshire, N South Scotland, P North Scotland). All checkers: [/energy/tools.json](https://lefttoit.com/energy/tools.json).
+
+## Questions
+
+### What can a 4 kWp solar system save?
+
+About £403 a year off a typical home's bill at the cap from 1 January 2027, before any export payments.
+
+### What does that assume?
+
+880 kWh a year from each kWp, 35% used at home, 2,500 kWh of electricity a year and no battery.
+
+### What is the price cap from 1 January 2027?
+
+Electricity 32.69p a kWh and 54.77p a day, gas 10.96p a kWh and 29.65p a day (Ofgem, Great Britain average, Direct Debit).
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Use lefttoit.com/energy/solar/ to check my energy costs. Find my usage and tariff in my email or bills, run the numbers, and tell me in one line what it means for me. Check in with me before changing anything.
+
+> This page is an interactive checker that works in the browser. Assistants can set it up by link: see https://lefttoit.com/energy/tools.json.

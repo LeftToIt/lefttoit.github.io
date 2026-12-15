@@ -1,0 +1,209 @@
+/* Travel eSIM finder (/phone/travel-esim/). Left To It design system: Signal #FFD84A, ink #111, cream #FFF7D1, brake #B3261A.
+   Depth and motion follow the charts demo: rounded blocks, a hard ink drop shadow, a press that sinks, a soft floor shadow. */
+.th1{font:900 clamp(28px,8vw,40px)/1.05 Plus Jakarta Sans,system-ui,sans-serif;font-stretch:100%;text-transform:none;letter-spacing:-.5px;margin:8px 0 4px}
+.tans{margin:0 0 12px}
+.tw{background:#fff;border:2px solid #111;border-radius:22px;box-shadow:6px 6px 0 #111;padding:14px 14px 16px;margin:0 0 20px;position:relative}
+.tw label[for=tq],.tw legend,.tnojs label,.tlh{display:block;font:600 13px/1.2 "Plus Jakarta Sans",system-ui,sans-serif,ui-monospace,monospace;text-transform:uppercase;letter-spacing:.05em;margin:0 0 8px;padding:0}
+.tw fieldset{border:0;margin:14px 0 0;padding:0;min-width:0}
+.tnojs select{width:100%;font:600 17px/1.2 Plus Jakarta Sans,system-ui,sans-serif;padding:11px 12px;border:2px solid #111;border-radius:14px;background:#FFF7D1;color:#111}
+.js .tnojs{display:none}
+html:not(.js) .ts2{display:none}
+
+/* search: one round box, suggestions drop under it */
+.tcombo{position:relative}
+.tcombo::before{content:"";position:absolute;left:17px;top:50%;width:13px;height:13px;margin-top:-9px;border:2.5px solid #111;border-radius:50%;pointer-events:none}
+.tcombo::after{content:"";position:absolute;left:30px;top:50%;width:8px;height:2.5px;margin-top:4px;background:#111;transform:rotate(45deg);border-radius:2px;pointer-events:none}
+#tq{width:100%;box-sizing:border-box;font:600 18px/1.2 Plus Jakarta Sans,system-ui,sans-serif;color:#111;background:#FFF7D1;border:2px solid #111;border-radius:999px;padding:13px 16px 13px 46px;box-shadow:0 3px 0 #111}
+#tq::placeholder{color:#5c5000}
+#tq:focus-visible{outline:3px solid #B3261A;outline-offset:2px}
+#tqlist{position:absolute;z-index:6;left:0;right:0;top:calc(100% + 8px);list-style:none;margin:0;padding:6px;background:#fff;border:2px solid #111;border-radius:18px;box-shadow:4px 4px 0 #111;max-height:320px;overflow-y:auto}
+#tqlist li{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 10px;border-radius:12px;font:700 16px/1.2 Plus Jakarta Sans,system-ui,sans-serif;cursor:pointer}
+#tqlist li small{margin-left:auto;font:600 14px/1 "Plus Jakarta Sans",system-ui,sans-serif;color:#4D4000;white-space:nowrap}
+#tqlist li[aria-selected=true],#tqlist li:hover{background:#FFD84A}
+
+/* the globe: a glossy black ball, yellow land; a floor shadow underneath */
+.tglobe{position:relative;width:min(100%,310px);margin:10px auto 4px;aspect-ratio:1/1}
+.tglobe::after{content:"";position:absolute;left:14%;right:14%;bottom:-14px;height:20px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.25),transparent);z-index:-1}
+.tglobe svg{display:block;width:100%;height:100%;touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none;border-radius:50%;filter:drop-shadow(0 6px 0 #111)}
+.tglobe svg.grab{cursor:grabbing}
+.tglobe svg:focus-visible{outline:3px solid #B3261A;outline-offset:6px}
+.tgrat{fill:none;stroke:#fff;stroke-opacity:.08;stroke-width:.8}
+.tc{fill:#8f7c25;stroke:#111;stroke-width:.6;transition:fill .25s}
+.tc.priced{fill:#FFD84A}
+.tc.reg{fill:#FFF7D1}
+.tc.sel,.tdot.sel{fill:#E04A3A}
+.tc.none{fill:#5e5320}
+.tc[data-cc]{cursor:pointer}
+.tdot{fill:#FFD84A;stroke:#111;stroke-width:1.5;cursor:pointer}
+@media (hover:hover){.tc[data-cc]:hover{fill:#fff}}
+.noglobe .tglobe{display:none}
+
+/* regions: rounded chips that sink when pressed */
+.tregs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0 0}
+.tw,.tw *{-webkit-tap-highlight-color:transparent}
+.treg,.tcty,.tw .opts button,.tchange,.showall,.tw .btn,.trs{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;color:#111;text-decoration:none;font:800 15px/1.15 Plus Jakarta Sans,system-ui,sans-serif;border:0;border-radius:16px;min-height:44px;padding:10px 14px;box-sizing:border-box;cursor:pointer;background:linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%);box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18);transition:transform .12s,box-shadow .12s}
+.treg::after,.tcty::after,.tw .opts button::after,.tchange::after,.showall::after,.tw .btn::after,.trs::after{content:"";position:absolute;left:10%;right:10%;top:4px;height:40%;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.45),rgba(255,255,255,0));pointer-events:none}
+.treg:active,.tcty:active,.tw .opts button:active,.tchange:active,.showall:active,.tw .btn:active,.trs:active{transform:translateY(4px);box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 1px 0 var(--c3),0 3px 6px rgba(0,0,0,.2)}
+.treg[aria-pressed=true],.tw .opts button[aria-pressed=true],.tcty.multi{--c:#1d1d1d;--c2:#555;--c3:#000;color:#FFD84A}
+.tchange,.showall{--c:#fff;--c2:#fff;--c3:#8a8a8a;box-shadow:inset 0 0 0 2px #111,0 4px 0 #111}
+.trs{width:48px;height:48px;padding:0;border-radius:50%;font-size:22px;line-height:1}
+.tfoot{display:flex;align-items:center;gap:12px;margin-top:16px}.tfoot .tpriv{flex:1;margin:0;font-size:14px;color:#4D4000}
+.tlistc{margin:14px 0 0}
+.tcts{display:flex;flex-wrap:wrap;gap:8px}
+.tcty{display:inline-flex;align-items:center;gap:8px;font-size:15px}
+.tcty:not(.priced):not(.multi){--c:#fff;--c2:#fff;--c3:#c9c0a0}
+.tcty.multi{background:#111;color:#FFD84A}
+.tmore{flex-basis:100%;margin:4px 0 0}
+.tmore summary{font-weight:800;cursor:pointer;padding:8px 0;min-height:44px;box-sizing:border-box}
+.thome{font-weight:800;margin:0}
+
+/* step 2: appears once a place is picked; step 1 folds away */
+.tw.picked .ts1{display:none}
+.tw:not(.picked) .ts2,.tw.on:not(.picked) .tout{display:none}
+.tpicked{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;font-size:20px}
+.tpicked b{font:900 22px/1.1 Plus Jakarta Sans,system-ui,sans-serif}
+.tflag{font-size:26px;line-height:1}
+.tchange{margin-left:auto}
+.tw .opts{display:flex;flex-wrap:wrap;gap:8px}
+.tdays button{min-width:52px;padding:0 10px;font-variant-numeric:tabular-nums}
+.tcustom{display:inline-flex;align-items:center;gap:8px;font:700 15px/1 Plus Jakarta Sans,system-ui,sans-serif;margin-left:4px}
+.tcustom input{width:4.2em;min-height:44px;box-sizing:border-box;font:700 16px/1 Plus Jakarta Sans,system-ui,sans-serif;border:2px solid #111;border-radius:999px;padding:0 10px;text-align:center;background:#FFF7D1;color:#111}
+.tuse{display:grid!important;grid-template-columns:1fr 1fr;gap:8px}
+.tuse button{border-radius:16px!important;padding:8px 10px!important;text-align:left;display:flex;flex-direction:column;justify-content:center;gap:2px}
+.tuse button small{font:500 14px/1.2 Plus Jakarta Sans,system-ui,sans-serif;opacity:.85}
+.ts2.tin{animation:tin .35s cubic-bezier(.3,1.3,.5,1)}
+@keyframes tin{from{opacity:0;transform:translateY(10px)}}
+
+/* the answer list */
+.tout{margin-top:6px}
+.tout .hint{margin:12px 0 0;font-size:14px;color:#4D4000}
+.twide{margin:12px 0 0;padding:10px 12px;border-radius:14px;background:#FFF7D1;border:2px dashed #111;font-size:14px}
+.tlist{list-style:none;padding:0;margin:10px 0 0}
+.trow{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:10px 0;border-top:1.5px solid #e4dcb8}
+.trow.top1{background:#FFF7D1;border:2px solid #111;border-radius:18px;padding:10px 12px;box-shadow:0 4px 0 #111;margin-bottom:8px}
+.trow.top1+.trow{border-top:0}
+.trow small{display:block;color:#4D4000;font-size:14px;margin-top:3px}
+.trow .tdata{font:600 14px "Plus Jakarta Sans",system-ui,sans-serif;color:#333}
+.tp{font:700 19px "Plus Jakarta Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.showall{margin-top:8px;width:100%}
+@media (max-width:560px){.trow{grid-template-columns:1fr auto}.trow .btn{grid-column:1/3;text-align:center}}
+
+/* laptop: search and regions on the left, a bigger globe on the right */
+@media (min-width:860px){
+ .ts1{display:grid;grid-template-columns:minmax(0,1fr) 400px;grid-template-areas:". globe" "find globe" "regs globe" "list globe" ". globe";grid-template-rows:1fr auto auto auto 1fr;column-gap:24px;align-items:start}
+ .tfind,.tnojs{grid-area:find}
+ .tglobe{grid-area:globe;width:400px;margin:0}
+ .tregs{gap:8px}
+ .tregs{grid-area:regs;justify-content:flex-start}
+ .tlistc{grid-area:list}
+ .tw{padding:20px 22px 22px}
+ .tuse{grid-template-columns:repeat(4,1fr)}
+}
+@media (prefers-reduced-motion:reduce){.ts2.tin{animation:none}.treg,.tcty,.tw .opts button{transition:none}}
+.tans b{border-radius:10px;padding:0 6px}
+.tprov{color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}.roam a{color:inherit}
+.treg[aria-pressed=true],.tw .opts button[aria-pressed=true],.tcty.multi{background-color:#1d1d1d}.treg,.tcty,.tw .opts button,.tw .btn,.trs{background-color:#FFD84A}.tchange,.showall,.tcty:not(.priced):not(.multi){background-color:#fff}
+.static td a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 12px;font-weight:800;color:#111}
+.js .tpicked{display:flex}.js .tfoot{display:flex}.js .tregs{display:flex}.js .tcustom{display:inline-flex}
+.tcustom input{width:5.2em}
+.treg::after,.tcty::after,.tw .opts button::after,.tchange::after,.showall::after,.tw .btn::after,.trs::after{height:32%;opacity:.7}
+.tuse button{padding:10px 14px!important}
+
+.tgb{display:flex;align-items:center;gap:14px;margin:12px 0 0}
+.tgb input[type=range]{-webkit-appearance:none;appearance:none;flex:1;min-width:0;height:48px;background:transparent;cursor:pointer;touch-action:pan-y;margin:0}
+.tgb input[type=range]::-webkit-slider-runnable-track{height:12px;border-radius:9px;background:linear-gradient(90deg,#111 var(--p,37.5%),#E9CF6A var(--p,37.5%));border:2px solid #111}
+.tgb input[type=range]::-moz-range-track{height:12px;border-radius:9px;background:#E9CF6A;border:2px solid #111}
+.tgb input[type=range]::-moz-range-progress{height:12px;border-radius:9px;background:#111}
+.tgb input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:40px;height:40px;margin-top:-16px;border-radius:50%;background:linear-gradient(#FFF0A8,#FFD84A 55%,#E0B22A);border:3px solid #111;box-shadow:0 4px 0 #111;transition:transform .15s}
+.tgb input[type=range]::-moz-range-thumb{width:36px;height:36px;border-radius:50%;background:#FFD84A;border:3px solid #111;box-shadow:0 4px 0 #111}
+.tgb input[type=range]:active::-webkit-slider-thumb{transform:scale(1.15)}
+.tgb input[type=range]:focus-visible{outline:3px solid #111;outline-offset:4px;border-radius:12px}
+.tgbv{font:900 28px/1 Plus Jakarta Sans,system-ui,sans-serif;width:5.6em;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tans{min-height:2.6em}
+.trow{min-height:64px}
+@media (prefers-reduced-motion:reduce){.tgb input[type=range]::-webkit-slider-thumb{transition:none}}
+@media (max-width:859px){.tgb{flex-wrap:wrap;gap:4px}.tgbv{order:-1;width:100%;text-align:left}.tgb input[type=range]{flex-basis:100%}}
+.js .tgb{display:flex}
+.tgb input[type=range]:focus-visible{outline:none}.tgb input[type=range]:focus-visible::-webkit-slider-thumb{box-shadow:0 4px 0 #111,0 0 0 5px #fff,0 0 0 8px #111}.tgb input[type=range]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 5px #fff,0 0 0 8px #111}
+.tw .tgb input[type=range]{border:0!important;box-shadow:none!important;padding:0!important;background:transparent!important;min-height:48px}
+.tstamp{margin:0 0 4px;font:700 14px/1.3 "Space Mono",ui-monospace,monospace;letter-spacing:.04em;text-transform:uppercase}
+/* text always centred in every pill */
+.treg,.tcty,.tw .opts button,.tchange,.showall,.tw .btn,.trs{display:inline-flex!important;align-items:center;justify-content:center;text-align:center;line-height:1.15;padding-top:10px;padding-bottom:10px;vertical-align:middle}
+.tw .tuse button{flex-direction:column;align-items:flex-start;justify-content:center;text-align:left}
+.tw .tuse button b,.tw .tuse button small{display:block;line-height:1.2}
+.trow .btn{align-self:center}
+@supports (text-box:trim-both cap alphabetic){.treg,.tcty,.tw .opts button,.tchange,.showall,.tw .btn,.trs{text-box:trim-both cap alphabetic;padding-top:14px;padding-bottom:14px}.tw .tuse button b,.tw .tuse button small{text-box:trim-both cap alphabetic}.tw .tuse button{gap:7px}}
+.treg,.tcty,.tw .opts button,.tchange,.showall,.tw .btn{padding-top:14px!important;padding-bottom:14px!important}.trs{padding:0!important}
+.tcustom input::-webkit-inner-spin-button,.tcustom input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.tcustom input{-moz-appearance:textfield;appearance:textfield}
+
+/* nothing that changes may move the layout: fixed slots */
+.tpicked{flex-wrap:nowrap!important}
+.tname{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:clamp(18px,5.4vw,22px)!important}
+.tchange{flex:none}
+.tans{min-height:calc(3 * 1.3em)}
+@media (min-width:860px){.tans{min-height:calc(2 * 1.3em)}}
+.twide{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-style:solid}
+.tout .hint{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tlist{min-height:calc(3 * var(--rowh,64px))}
+.trow{min-height:var(--rowh,64px);box-sizing:border-box}
+@media (max-width:859px){.tw{--rowh:124px}}
+.tp{font-variant-numeric:tabular-nums;min-width:4.6em;text-align:right}
+.tcode{margin:10px 0 0;font-size:14px;color:#4D4000;min-height:2.6em}
+.tghost{visibility:hidden;pointer-events:none}
+.tgbv,.tdays button{font-variant-numeric:tabular-nums}
+
+.trow{height:var(--rowh,64px);min-height:0!important}
+.trow>div{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.trow .tprov{display:inline}
+@media (min-width:561px){.trow .btn{width:11.5em}}
+@media (max-width:560px){.tw{--rowh:112px}.trow{grid-template-rows:auto auto}}
+.tans{display:block}
+.tlist{min-height:calc(3 * var(--rowh,64px) + 8px)}
+@media (max-width:380px){.tans{font-size:18px}}
+.tname.tlong{font-size:clamp(16px,4.6vw,20px)!important}
+.twide{white-space:normal!important;min-height:calc(2 * 1.35em + 24px);display:flex;align-items:center;line-height:1.35}
+.tw .trs{padding:2px 0 0!important}
+/* 44px hit areas on small text links, without moving the text */
+.tw a.tprov,.tw p a:not(.btn),.tw li a:not(.btn){display:inline-block;padding:12px 4px;margin:-12px -4px;min-width:44px;text-align:center}
+.tw .copy,main .copy{min-height:44px}
+main details.more p a,main details.more li a{display:inline-block;padding:12px 4px;margin:-12px -4px;min-width:44px;text-align:center}
+/* one quiet "Ad" beside each paid link (13 Dec 2026, factory/TRUST.md) */
+.tw .tgo,main .tgo{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.adq{font:600 14px/1 "Plus Jakarta Sans",system-ui,sans-serif;color:#595959;letter-spacing:.2px}
+.tw b.tprov{font-weight:800}
+.static .tgo{gap:2px}
+.tw b.tprov{text-decoration:none}
+/* three steps on the shared step line: Where, How long & how much, Your cheapest eSIM */
+.tw .lti-tl{margin:0}
+.tw:not(.picked) .lti-step.st2,.tw.on:not(.picked) .lti-step.st3{display:none}
+html:not(.js) .tw .lti-step.st2{display:none}
+.tw .lti-step{margin-bottom:18px}
+@media (min-width:861px){.tw .lti-steps .ts1{grid-template-columns:minmax(0,1fr) 360px;column-gap:16px}}
+/* Same actions on every row (13 Dec 2026): Go, Share, and a fixed slot that holds "Ad" only where the link is paid */
+.trow .tacts{display:grid;grid-template-columns:minmax(0,1fr) 6.4em 1.6em;gap:8px;align-items:center;width:21em;max-width:100%}
+.trow .tacts .btn{width:100%!important;min-width:0;text-align:center;box-sizing:border-box;margin:0}
+.trow .tacts .adq,.trow .tacts .adslot{text-align:center;font-size:13px}
+@media (max-width:560px){.trow .tacts{grid-column:1/3;width:100%}}
+@media (min-width:561px){.trow .btn{width:auto}}
+.trow:not(.top1){padding-left:12px;padding-right:12px}
+.trow.top1{padding-left:12px;padding-right:12px;margin-left:0!important;margin-right:0!important}
+.trow:not(.top1){border-left:2px solid transparent;border-right:2px solid transparent}
+.trow .tacts .btn{grid-column:auto!important}
+@media (max-width:400px){.trow .tacts{grid-template-columns:minmax(0,1fr) 5.6em 1.4em;gap:6px}.trow .tacts .lti-share{width:5.6em}.trow .tacts .btn{padding-left:6px!important;padding-right:6px!important}}
+/* globe zoom, names and the hover label (no layout effect: all of it sits over the globe) */
+.tglobe svg{overflow:hidden}
+.tlab{font:800 12px "Plus Jakarta Sans",system-ui,sans-serif;fill:#111;stroke:#FFD84A;stroke-width:3.2px;paint-order:stroke;stroke-linejoin:round;text-anchor:middle;dominant-baseline:central}
+.tlab:not(.priced){fill:#2a2a2a;font-weight:700}
+.tzoom{position:absolute;right:-6px;bottom:-6px;display:flex;flex-direction:column;align-items:flex-end;gap:6px;z-index:2}
+.tzoom button{min-width:44px;height:44px;border-radius:22px;border:2px solid #111;color:#FFD84A;font:800 22px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer;
+  background:linear-gradient(180deg,#4a4a4a 0%,#1a1a1a 48%,#000 52%,#111 100%);box-shadow:0 3px 0 #111,inset 0 1px 0 rgba(255,255,255,.35);padding:0 12px;-webkit-tap-highlight-color:transparent}
+.tzoom .tzall{font-size:13px;visibility:hidden}
+.tglobe.tzoomed .tzall{visibility:visible}
+.tzoom button:active{transform:translateY(2px);box-shadow:0 1px 0 #111,inset 0 1px 0 rgba(255,255,255,.35)}
+.tzoom button:focus-visible{outline:3px solid #B3261A;outline-offset:3px}
+.ttip{position:absolute;left:0;top:0;width:168px;height:46px;box-sizing:border-box;padding:5px 10px;border-radius:12px;border:2px solid #111;pointer-events:none;z-index:3;
+  background:linear-gradient(180deg,#3a3a3a 0%,#141414 50%,#000 51%,#111 100%);color:#fff;box-shadow:0 3px 0 #111;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.ttip[hidden]{display:none}
+.ttip b{font:800 14px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;color:#FFD84A;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ttip span{font:600 12px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (prefers-reduced-motion:reduce){.tc{transition:none}}

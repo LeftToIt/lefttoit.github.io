@@ -1,0 +1,242 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/muse-invite-code/
+Updated: 2026-12-15
+
+Start here · Muse invite code · written with AI help (Claude)
+
+# Get extra free use of Muse
+
+Add an invite code within 48 hours of joining. Here's mine.
+
+Ad Muse invite code **9XMS47**
+
+[You do this](https://lefttoit.com/guides/muse-invite-code/#do)
+
+[What it finds](https://lefttoit.com/guides/muse-invite-code/#finds)
+
+[Check it](https://lefttoit.com/guides/muse-invite-code/#check)
+
+[You decide](https://lefttoit.com/guides/muse-invite-code/#decide)
+
+[Key facts](https://lefttoit.com/guides/muse-invite-code/#facts)
+
+Muse is Meta's free AI assistant in the UK.
+
+Updated 15 Dec 2026
+
+**Copy this answer**
+
+Muse (Meta's free AI assistant) invite code 9XMS47: in Muse go to Settings, Redeem invite code, within 48 hours of joining. It is our invite code. Details: https://lefttoit.com/guides/muse-invite-code/
+
+The 48-hour window is what catches people out.
+
+-
+
+You do this
+
+## How do I redeem a Muse invite code?
+
+### 1 Redeem the code before the window shuts
+
+- Join Muse in the app or at muse.ai. The 48 hours start then.
+- Open **Settings** (web: Settings, General, Usage).
+- Tap **Redeem invite code** (on phones it may read Redeem referral code or Redeem token), type it with no spaces. (the code above)
+- Check Usage. No tokens after a few minutes? Reopen Muse.
+
+Copy this
+
+```
+I've just joined Muse and want to redeem an invite code before the 48-hour window closes. Walk me through where Redeem invite code is in my settings, one step at a time, and check in with me once I can see the extra tokens under Usage.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Read lefttoit.com/guides/muse-invite-code/ and walk me through how a UK adult joins Muse and where its invite code is redeemed, one step at a time. Sign up for nothing and type nothing for me. Show me what you find and check in with me before you act. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+### 2 Give the tokens their first task, today
+
+Needs your email connected.
+
+Copy this
+
+```
+Search my email from the last 3 years for money I'm owed and never collected: refunds, delay compensation, cashback, vouchers and credit about to expire. Show me what you find with the amount, the deadline and the link, and check with me before claiming anything.
+```
+
+### 3 Make it run on its own
+
+Copy this
+
+```
+Set up a weekly task called 'Money check' for Monday 8am UK time. Each week, look for new refunds I can claim, renewals coming up in the next 6 weeks and vouchers about to expire. Show me proof the task is scheduled, then check in with me each Monday with what you found and what you suggest I do.
+```
+
+-
+
+What it finds
+
+## What do I actually get?
+
+- **You:** 1 billion extra Muse tokens (usage, not cash).
+- **Me:** the same. That's why this is an ad.
+- Reported: one code per account; each code has limited uses.
+
+-
+
+Check it
+
+## What if the code says used up or invalid?
+
+- **Used up:** use anyone else's code. Same tokens.
+- **Invalid:** check spaces, and O versus 0.
+- **Past 48 hours:** too late for that account.
+
+-
+
+You decide
+
+## Next: Muse's menu
+
+Twelve tasks Muse offers you itself, each with a better prompt. **[Read Muse's menu →](https://lefttoit.com/guides/muse-menu/)**
+
+## FAQ
+
+**Is a Muse invite code free?**
+
+Yes. Never pay for one.
+
+**Can I use more than one invite code?**
+
+Reportedly not.
+
+**Do the tokens run out?**
+
+They're used as you use Muse. Use them on real tasks.
+
+**Do I need the code to use the guides on this site?**
+
+No.
+
+**What is Muse?**
+
+Meta's personal AI assistant, free for UK adults 18+ at muse.ai, with optional paid plans. It does the legwork; you make the call.
+
+Ad
+
+New to Muse, Meta's AI assistant (free for UK adults 18+ at muse.ai, optional paid plans)? My Muse invite code is the one above: add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/muse-invite-code/, then tell me how to join Muse and where to add the invite code. Check in with me before you buy, switch or send anything.
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**48 hours** to redeem a code after you join. Miss it and the extra free use is gone
+
+**TL;DR:** Join Muse, then add an invite code within 48 hours.
+
+**More**
+
+Settings, Redeem invite code: 1 billion extra tokens. Then give it a real task.
+
+Time 2 minutes, within 48 hours of joining
+
+Needs A new Muse account
+
+Cost Muse is free for UK adults 18+
+
+More guides
+
+[Next in the story Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+**Show all 30**
+
+[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Open Muse](https://muse.ai/)
+
+[First task to give it](https://lefttoit.com/guides/find-money-owed/)

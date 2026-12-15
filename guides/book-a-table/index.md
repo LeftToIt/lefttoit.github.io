@@ -1,0 +1,225 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/book-a-table/
+Updated: 2026-12-15
+
+Tasks · Travel · Restaurants · written with AI help (Claude)
+
+# Get a restaurant table booked for you
+
+Your assistant finds three, books the one you pick and reminds you.
+
+Copy this into your assistant
+
+Copy this
+
+Find three restaurants near [area] with a table for [number] on [date] at about [time], around £[amount] a head. For each, show the menu link, a typical main course …
+
+```
+Find three restaurants near [area] with a table for [number] on [date] at about [time], around £[amount] a head. For each, show the menu link, a typical main course price, the review score, how to book (its own site, OpenTable or ResDiary), the times free on that night, and the cancellation rule or card hold. Link each one. Say which you'd pick and why, then check in with me.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again each week until I say stop. Find three restaurants near [area] with a table for [number] on [date] at about [time], around £[amount] a head. For each, show the menu link, a typical main course price, the review score, how to book (its own site, OpenTable or ResDiary), the times free on that night, and the cancellation rule or card hold. Link each one. Say which you'd pick and why, then check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+[You do this](https://lefttoit.com/guides/book-a-table/#do)
+
+[You decide](https://lefttoit.com/guides/book-a-table/#decide)
+
+[Key facts](https://lefttoit.com/guides/book-a-table/#facts)
+
+Updated 15 Dec 2026
+
+Not tried at home yet · Checked 15 Dec
+
+Source: [OpenTable UK terms of use](https://www.opentable.co.uk/c/legal/terms-and-conditions/), checked 13 Dec.
+
+-
+
+## What if they want a card?
+
+Some restaurants need a card to hold the table ([OpenTable terms, checked 13 Dec](https://www.opentable.co.uk/c/legal/terms-and-conditions/)). OpenTable may put a temporary hold on it to check it works, usually removed within a few days. The restaurant's own cancellation rule is shown when you book. Miss it and you may be charged.
+
+-
+
+## The catch
+
+Miss a booking without cancelling at least 30 minutes ahead and OpenTable emails you a no-show notice. So ask your assistant to cancel the moment plans change.
+
+-
+
+You do this
+
+## How do I get my assistant to book a table?
+
+### 1 Three options with menus
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/book-a-table/#prompt)
+
+### 2 You say go, it books
+
+Copy this
+
+```
+Go: book [restaurant] for [number] on [date] at [time] in my name, on its own booking page or the site it uses. Add [dietary needs] to the notes. If it needs a card, tell me the cancellation rule first. Send me the confirmation, add it to my calendar with the address, and remind me the morning before. Then check in with me.
+```
+
+### 3 Every occasion, sorted
+
+Needs your calendar and email connected (Muse can do this).
+
+Copy this
+
+```
+Watch my calendar for birthdays, anniversaries and nights out with no table booked. Two weeks before each, run the restaurant search above for that date and check in with me before booking anything. If plans change, check in with me, then cancel on my go and tell me it's done.
+```
+
+-
+
+You decide
+
+## Next: book it
+
+Book on the restaurant's own page, or at [opentable.co.uk](https://www.opentable.co.uk) or [resdiary.com](https://www.resdiary.com).
+
+## FAQ
+
+**Can my assistant book a restaurant for me?**
+
+Yes. It finds options, checks in, then books when you say go.
+
+**Will I be charged if I don't turn up?**
+
+Only if the restaurant holds a card and you miss its cancellation rule. Your assistant tells you the rule before it books.
+
+**How late can I cancel?**
+
+On OpenTable, at least 30 minutes ahead. The restaurant may set an earlier deadline.
+
+**Do I need Muse?**
+
+No. Any assistant that can search and book works. I use Muse, Meta's AI assistant, free in the UK.
+
+Ad
+
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/book-a-table/ and do this task for me: Your assistant finds three tables, books one and reminds you. Show me what you find and check in with me before you buy, book or send anything.
+
+[Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=table)
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**30 min** notice to cancel an OpenTable booking, or it counts as a no-show
+
+**TL;DR:** Yes. Your assistant shortlists three restaurants with menus, prices and free tables, books on your go, and adds a reminder.
+
+**More**
+
+Can't make it? OpenTable says cancel at least 30 minutes ahead (checked 13 Dec).
+
+Time 1 minute to paste
+
+Needs Date, time, party size, budget, area
+
+Cost The meal; any card hold is shown before you book
+
+More guides
+
+[Next in the story Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 30**
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[OpenTable](https://www.opentable.co.uk/)
+
+[ResDiary](https://www.resdiary.com/)
+
+[Open Muse](https://muse.ai/)

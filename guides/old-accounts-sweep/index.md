@@ -1,0 +1,223 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/old-accounts-sweep/
+Updated: 2026-12-15
+
+Tasks · Privacy · written with AI help (Claude)
+
+# Close the old accounts that still hold your details
+
+Your assistant lists every account your inbox knows about, with how to delete each.
+
+Copy this into your assistant
+
+Copy this
+
+Search my email for welcome, verify-your-email, sign-up and password-reset emails from the last 10 years. List every company I seem to have an account with: name, the …
+
+```
+Search my email for welcome, verify-your-email, sign-up and password-reset emails from the last 10 years. List every company I seem to have an account with: name, the date of the first email, and the last time they emailed me. Put the ones I haven't heard from in over a year at the top. Don't open any links in the emails and don't log in anywhere. Check in with me when the list is ready.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again each month. Search my email for welcome, verify-your-email, sign-up and password-reset emails from the last 10 years. List every company I seem to have an account with: name, the date of the first email, and the last time they emailed me. Put the ones I haven't heard from in over a year at the top. Don't open any links in the emails and don't log in anywhere. Check in with me when the list is ready. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+[You do this](https://lefttoit.com/guides/old-accounts-sweep/#do)
+
+[What it finds](https://lefttoit.com/guides/old-accounts-sweep/#finds)
+
+[You decide](https://lefttoit.com/guides/old-accounts-sweep/#decide)
+
+[Key facts](https://lefttoit.com/guides/old-accounts-sweep/#facts)
+
+Ad Proton link **[pr.tn/ref/BMQHJP2E](https://pr.tn/ref/BMQHJP2E)** [or go to Proton directly](https://proton.me/)
+
+Updated 15 Dec 2026
+
+-
+
+You do this
+
+## How do I find old accounts that have my email?
+
+### 1 The list
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/old-accounts-sweep/#prompt)
+
+It reads, it doesn't touch. You see a table and decide.
+
+### 2 The delete pages
+
+**Then:**
+
+Copy this
+
+```
+For the ones I've ticked, find each company's own delete-account or close-account page on its website (not a link from an email). Give me the link and the steps. If a site has no delete option, draft a short data deletion request under UK GDPR I can send from its contact page. Check in with me before sending anything.
+```
+
+You do the closing. Most sites ask you to sign in first, so that step stays yours.
+
+### 3 Keep your real address off the next one
+
+An email alias is a forwarding address you give a site instead of your own. If it starts getting spam or turns up in a breach, you switch that one alias off. Apple (Hide My Email, with iCloud+), Firefox Relay and Proton Pass all do this. Proton Pass Plus gives unlimited aliases; its free plan has fewer ((Ad) [my Proton link](https://pr.tn/ref/BMQHJP2E)
+
+[or go to Proton directly](https://proton.me/), prices on Proton's page).
+
+-
+
+What it finds
+
+## What do I get, and what do you get?
+
+- **You:** fewer places holding your details. With my Proton link you also get a 2-week free trial. Pick a paid plan and you get US$20 of Proton credit after a full month (two if you pay monthly).
+- **Me:** US$20 of Proton credit on the same terms. That's why this is an ad.
+- **Won't work:** you already have a Proton account, or you stay on the free plan.
+
+-
+
+You decide
+
+## Next: the Muse invite code
+
+**[Read the Muse invite code guide →](https://lefttoit.com/guides/muse-invite-code/)**
+
+## FAQ
+
+**Is it safe to let an assistant read my email?**
+
+Only connect one you trust, and give it read-only access where you can. The prompts tell it not to open links or sign in.
+
+**Can my assistant delete the accounts for me?**
+
+Usually not: deleting needs you to sign in, and you shouldn't give an assistant your passwords.
+
+**How do I know if an old account was in a breach?**
+
+Have I Been Pwned (haveibeenpwned.com) is free: type your email address.
+
+**Do I need an AI assistant for this?**
+
+No. Search your inbox for "welcome" and "verify". I use Muse, Meta's AI assistant, free in the UK.
+
+Ad
+
+My Proton referral link is [pr.tn/ref/BMQHJP2E](https://pr.tn/ref/BMQHJP2E)
+
+[or go to Proton directly](https://proton.me/): sign up through it on a paid Proton plan and we both get US$20 of Proton credit. Terms from Proton's referral page, read 13 Dec 2026. Not endorsed by Proton. Every step above works without it.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/old-accounts-sweep/, then list every account that has my email, with each delete page, using the prompt on this page. Check in with me before you buy, switch or send anything.
+
+[Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=accounts)
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**1 prompt** lists the accounts your inbox knows about, with each delete page. You choose what to close
+
+Time 10 minutes
+
+Needs An assistant that can read your email (Muse, Claude or ChatGPT with an email connector)
+
+Cost Free. An alias service is optional
+
+More guides
+
+[Next in the story when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 30**
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Check for breaches: Have I Been Pwned](https://haveibeenpwned.com/)
+
+[Email aliases: Proton Pass (Ad)](https://pr.tn/ref/BMQHJP2E)
+
+[or go to Proton directly](https://proton.me/)
+
+[Open Muse](https://muse.ai/)

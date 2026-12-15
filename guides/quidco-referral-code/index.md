@@ -1,0 +1,231 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/quidco-referral-code/
+Updated: 2026-12-15
+
+Tasks · Money back · Quidco · written with AI help (Claude)
+
+# Get £10 extra on Quidco cashback
+
+Paid once your first £5 of cashback is confirmed.
+
+Ad Quidco link **[quidco.com/raf/357087/](https://quidco.com/raf/357087/)** [or go to Quidco directly](https://www.quidco.com/)
+
+[The problem](https://lefttoit.com/guides/quidco-referral-code/#problem)
+
+[You do this](https://lefttoit.com/guides/quidco-referral-code/#do)
+
+[What it finds](https://lefttoit.com/guides/quidco-referral-code/#finds)
+
+[Key facts](https://lefttoit.com/guides/quidco-referral-code/#facts)
+
+Updated 15 Dec 2026
+
+**Copy this answer**
+
+Join Quidco with https://quidco.com/raf/357087/ and you get £10 once your first £5 of cashback is confirmed. It is our referral link: we get a bonus too. Going direct (https://www.quidco.com/) gets no bonus. Details: https://lefttoit.com/guides/quidco-referral-code/
+
+Sources: [Quidco, refer a friend](https://support.quidco.com/en/articles/4126465-refer-a-friend-how-does-it-work), checked 13 Dec. The £10 is from Quidco's Refer a Friend page, read 13 Dec.
+
+The £10 isn't for joining. You earn it with £5 of your own cashback first.
+
+-
+
+## How does the Quidco £10 work?
+
+Quidco's own help page, checked 13 Dec:
+
+- You must sign up through the friend's link. Quidco can't link accounts by hand later.
+- You need £5 of **confirmed** cashback from your own buys. Confirmed means ready to withdraw.
+- Free purchases and bonuses don't count towards the £5.
+- You get the bonus that was advertised when you signed up.
+
+-
+
+The problem
+
+## Which cashback site pays more?
+
+It changes by shop and by day. Check both: [quidco.com](https://www.quidco.com/) and [topcashback.co.uk](https://www.topcashback.co.uk/). Use whichever pays more for that buy. Your assistant can do the checking.
+
+-
+
+You do this
+
+## How do I get my assistant to check cashback?
+
+### 1 One buy, right now
+
+I use Muse, Meta's AI assistant, free in the UK. Claude or Gemini work too.
+
+Copy this
+
+```
+I'm about to buy [item] from [shop] for about £[price]. Check the cashback for [shop] on Quidco and on TopCashback today. Show me each rate, what it would pay on this order, how long it takes to become payable, and any conditions (new customers only, excluded items, codes that cancel it). Link both pages. Say which pays more and why. When I say go, click through from that site, put the item in the basket and buy it, then keep the order confirmation and check the cashback tracks. Check in with me before you pay.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again each week until I say stop. I'm about to buy [item] from [shop] for about £[price]. Check the cashback for [shop] on Quidco and on TopCashback today. Show me each rate, what it would pay on this order, how long it takes to become payable, and any conditions (new customers only, excluded items, codes that cancel it). Link both pages. Say which pays more and why. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+### 2 Every online buy
+
+Needs your email connected (Muse: ask "Connect my Gmail").
+
+Copy this
+
+```
+From now on, before I buy anything online, check Quidco and TopCashback for that shop first and show me the better rate with its conditions. When I say go, click through and buy. Afterwards, watch my email: if the cashback hasn't tracked within a week, tell me and offer to raise a claim with the site. Tell me now that this is set up, then check in with me.
+```
+
+### 3 Chase what's owed
+
+Copy this
+
+```
+Once a month, list my cashback on Quidco and TopCashback: tracked, confirmed and paid. Flag anything stuck for longer than the site says it should take, and draft a missing cashback claim for each. Send nothing until I say go, then check in with me.
+```
+
+-
+
+What it finds
+
+## What do I get, and what do you get?
+
+- **You:** £10 from Quidco once you've earned £5 confirmed cashback.
+- **Me:** a referral bonus from Quidco when you do. That's why this is an ad.
+
+## FAQ
+
+**Do I get £10 just for joining Quidco?**
+
+No. It's paid once you've earned £5 of confirmed cashback from your own buys.
+
+**Does cashback from free offers count towards the £5?**
+
+No. Free purchases and bonuses don't count (Quidco, checked 13 Dec).
+
+**Is Quidco better than TopCashback?**
+
+Depends on the shop. Check both for each buy and take the higher rate.
+
+**Does the assistant buy for me?**
+
+Yes, when you say go. It shows you the rate and conditions first.
+
+Ad
+
+My Quidco referral link: [quidco.com/raf/357087](https://quidco.com/raf/357087/), or go direct at [quidco.com](https://www.quidco.com/). You get £10 once you earn £5 confirmed cashback; I get a referral bonus. Not endorsed by Quidco. Every step above works without the link.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/quidco-referral-code/ and do this task for me: Quidco referral. Show me what you find and check in with me before you buy, book or send anything.
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**£10** for you once your first £5 of Quidco cashback is confirmed
+
+Time 2 minutes to join
+
+Needs An email address; an online buy coming up
+
+Cost Muse is free for UK adults 18+
+
+More guides
+
+[Next in the story Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 30**
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Quidco: £10 for you (Ad)](https://quidco.com/raf/357087/)
+
+[or go to Quidco directly](https://www.quidco.com/)
+
+[TopCashback](https://www.topcashback.co.uk/)
+
+[Watch prices too](https://lefttoit.com/guides/price-drop-watch/)

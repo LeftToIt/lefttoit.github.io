@@ -1,0 +1,282 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/solar-battery-predbat/
+Updated: 2026-12-15
+
+Builds · Solar, battery and Predbat · written with AI help (Claude)
+
+# Run solar and a home battery on the cheapest Octopus rates
+
+Predbat plans when to charge and discharge, so you don't have to.
+
+Copy this into your assistant
+
+Copy this
+
+Use lefttoit.com/energy/solar and lefttoit.com/energy/tariff to check whether solar or a smart tariff would pay for me. Ask me for my bills or meter readings, show me …
+
+```
+Use lefttoit.com/energy/solar and lefttoit.com/energy/tariff to check whether solar or a smart tariff would pay for me. Ask me for my bills or meter readings, show me the sums, and check in with me before switching or buying anything.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again each month. Use lefttoit.com/energy/solar and lefttoit.com/energy/tariff to check whether solar or a smart tariff would pay for me. Ask me for my bills or meter readings, show me the sums, and check in with me before switching or buying anything. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+[The problem](https://lefttoit.com/guides/solar-battery-predbat/#problem)
+
+[What it finds](https://lefttoit.com/guides/solar-battery-predbat/#finds)
+
+[Check it](https://lefttoit.com/guides/solar-battery-predbat/#check)
+
+[Check it](https://lefttoit.com/guides/solar-battery-predbat/#check)
+
+[What it finds](https://lefttoit.com/guides/solar-battery-predbat/#finds)
+
+[Key facts](https://lefttoit.com/guides/solar-battery-predbat/#facts)
+
+14 of 18
+
+5 of 30
+
+0 of 12
+
+Aug Sep Oct
+
+Days that ended in credit, 19 of 60 complete days. My Octopus account
+
+Days that ended in credit, 19 of 60 complete days. [My Octopus account](https://octopus.energy/dashboard/) (checked 12 Dec)
+
+**Figures**
+
+| | Figure |
+| --- | --- |
+| Aug | 14 of 18 |
+| Sep | 5 of 30 |
+| Oct | 0 of 12 |
+
+**Not a standard setup.** The panels, battery and inverter are an ordinary install; the clever part (Home Assistant, Predbat) I added and look after myself.
+
+Ad Octopus link **[share.octopus.energy/clean-bison-919](https://share.octopus.energy/clean-bison-919)** [or go to Octopus Energy directly](https://octopus.energy/)
+
+Updated 15 Dec 2026
+
+-
+
+## What do the numbers say?
+
+- On Agile, 14 Aug to 13 Oct 2026, export beat import plus standing charge on **19 of 60 complete days**: 14 of 18 in August, 5 of 30 in September, 0 of 12 in October.
+- Meter readings at tariff rates, not invoices; includes household use, so not "battery profit". Not a payback figure.
+
+Don't buy this expecting a credit all year.
+
+-
+
+The problem
+
+## What is the kit?
+
+- 7.2 kWp of solar in two arrays (January 2026), a 23.04 kWh battery, a FoxESS H1 G2 6 kW hybrid inverter.
+- Added by me: an Intel NUC running Home Assistant, a Waveshare Modbus adapter, the FoxESS and Octopus integrations, a Solcast forecast, and Predbat.
+
+-
+
+What it finds
+
+## What does it do?
+
+Predbat reads prices, the solar forecast, recent use and battery level, then plans when to charge, run from the battery or sell. It re-plans every few minutes.
+
+-
+
+## Agile or Flux?
+
+Agile was great in summer, not in winter. We moved to Flux, import and export, on 12 November 2026.
+
+Our Flux rates, late November 2026, per kWh (they vary by region):
+
+| Time | Buy | Sell |
+| --- | --- | --- |
+| 02:00 to 05:00 | 16.34p | 4.77p |
+| 16:00 to 19:00 | 37.78p | 30.64p |
+| Rest of the day | 27.06p | 11.23p |
+
+-
+
+Check it
+
+## What went wrong?
+
+- **Forecast four times too high:** data dropouts turned 15 kWh into 60 kWh.
+- **Forecast stopped updating:** Solcast limit set to 99; the free account allows 10.
+- **Router moved the adapter:** reserve a fixed address on day one.
+
+-
+
+## What should I buy first?
+
+- **A smart meter** sending half-hourly readings.
+- **An inverter you can control locally** that Predbat supports.
+- **A small always-on computer** with a fixed-address link to the inverter.
+- **Then the battery size**, from your own half-hourly use.
+
+Set alerts for missing inverter readings and a stale forecast.
+
+-
+
+Check it
+
+## Check your own numbers
+
+**[Solar payback checker →](https://lefttoit.com/energy/solar/)** and **[Which Octopus tariff would cost you least? →](https://lefttoit.com/energy/tariff/)** Both run in your browser.
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/solar-battery-predbat/#prompt)
+
+-
+
+## What about Saving Sessions?
+
+An automation joins every Octopus Saving Session and Power Down event. I haven't totalled the earnings.
+
+-
+
+What it finds
+
+## What do I get, and what do you get?
+
+You and I each get £50 Octopus credit when you switch through my link. That's why this is an ad.
+
+## FAQ
+
+**Is Agile or Flux better with solar and a battery?**
+
+For my house, Agile was great in summer, not in winter. We moved to Flux, import and export, on 12 November 2026.
+
+**How often did the days end in credit?**
+
+On Agile, 19 of 60 complete days, 14 August to 13 October 2026, most of them in August. Meter readings at tariff rates, not invoices.
+
+**What do you need to copy it?**
+
+Solar, a battery, a smart meter and an inverter you can control locally. Home Assistant and Predbat are free software; the hardware is not.
+
+Ad
+
+My Octopus refer-a-friend link: [share.octopus.energy/clean-bison-919](https://share.octopus.energy/clean-bison-919)
+
+[or go to Octopus Energy directly](https://octopus.energy/). Octopus Energy is an energy supplier: if you switch to it through the link, we each get £50 credit once your first direct debit has been taken. Not endorsed by Octopus. Everything above works without the link.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/solar-battery-predbat/, then check lefttoit.com/energy/solar and lefttoit.com/energy/tariff against my own usage and show me the figures. Check in with me before you buy, switch or send anything.
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**TL;DR:** 19 of 60 complete days ended in credit (checked 12 Dec).
+
+**More**
+
+Solar, a 23 kWh battery and Octopus smart tariffs, planned by Predbat. Agile was great in summer and stopped making sense in winter, so we moved to Flux all year round. This is not a standard install: the clever part I added myself.
+
+Time 4 minutes to read
+
+Needs To copy it: solar, a battery, a smart meter and an inverter you can control locally
+
+Cost Home Assistant and Predbat are free software; the hardware is not
+
+More guides
+
+[Next in the story find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 30**
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Octopus Flux](https://octopus.energy/smart/flux/)
+
+[Predbat docs](https://springfall2008.github.io/batpred/)
+
+[Cheapest hours today](https://lefttoit.com/energy/agile-today/)

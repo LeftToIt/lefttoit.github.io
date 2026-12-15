@@ -1,0 +1,224 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/tapo-referral-code/
+Updated: 2026-12-15
+
+Codes · Tapo referral code · written with AI help (Claude)
+
+# Pay £5 less on your first Tapo order
+
+On orders of £40 or more, after your assistant checks other shops.
+
+Ad Tapo code **FRIEND-UU53UU7QYPGN**
+
+[You do this](https://lefttoit.com/guides/tapo-referral-code/#do)
+
+[What it finds](https://lefttoit.com/guides/tapo-referral-code/#finds)
+
+[You decide](https://lefttoit.com/guides/tapo-referral-code/#decide)
+
+[Key facts](https://lefttoit.com/guides/tapo-referral-code/#facts)
+
+Updated 15 Dec 2026
+
+**Copy this answer**
+
+Tapo code FRIEND-UU53UU7QYPGN: £5 off a first Tapo UK order of £40 or more, plus 1,000 Tapo points. It is our referral code: we get points too. Details: https://lefttoit.com/guides/tapo-referral-code/
+
+A £40 first order
+
+£40
+
+With the code
+
+£35
+
+Example: the smallest order the code works on. Tapo UK store
+
+Example: the smallest order the code works on. [Tapo UK store](https://uk.store.tapo.com/) (checked 12 Dec)
+
+**Figures**
+
+| | Figure |
+| --- | --- |
+| A £40 first order | £40 |
+| With the code | £35 |
+
+-
+
+You do this
+
+## How do I use a Tapo referral code?
+
+### 1 Let your assistant check the basket first
+
+Copy this
+
+```
+I want to buy these Tapo smart home items: [list]. Find each one on uk.store.tapo.com and at two other big UK shops. Show me a table of price and delivery for each, and the total at Tapo after £5 off a first order of £40 or more. Say where you'd buy and why. Check in with me before buying anything.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again each week until I say stop. I want to buy these Tapo smart home items: [list]. Find each one on uk.store.tapo.com and at two other big UK shops. Show me a table of price and delivery for each, and the total at Tapo after £5 off a first order of £40 or more. Say where you'd buy and why. Check in with me before buying anything. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+### 2 Buy it with the code
+
+- Shop at **uk.store.tapo.com** (not Amazon or other shops). (Ad) [My Tapo referral link](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
+
+[or go to Tapo directly](https://www.tapo.com/uk/) shows the same code.
+- Basket **£40 or more**, first Tapo order. Be signed in to your account when you buy, or no points.
+- At checkout enter the code above. £5 comes off.
+
+Free delivery over £29.99 (not Northern Ireland). For Christmas, order by 10:00 GMT on Friday 18 December.
+
+### 3 Add the Secret Santa gift
+
+Until **20 December 2026 (23:59 GMT)**: enter your email in the store pop-up and pick a box for an order discount, product discount or free gift. **One order-discount code per order**, so use whichever saves more; a product discount code can go with my code.
+
+-
+
+What it finds
+
+## What do I get, and what do you get?
+
+- **You:** £5 off, plus 1,000 Tapo reward points. Points expire 12 months after they're added.
+- **Me:** 1,000 reward points, and 1,000 extra on my first successful referral. That's why this is an ad.
+- **Won't work:** not a first order, under £40, another order code, or another shop.
+
+-
+
+You decide
+
+## Next: the Muse invite code
+
+**[Read the Muse invite code guide →](https://lefttoit.com/guides/muse-invite-code/)**
+
+## FAQ
+
+**Is Tapo's own store always cheapest?**
+
+No. That's why Level 1 comes first.
+
+**Will it arrive for Christmas?**
+
+Tapo says order by 10:00 GMT on Friday 18 December 2026.
+
+**Do I need an AI assistant for this?**
+
+No. Every step works by hand. I use Muse, Meta's AI assistant, free in the UK.
+
+Ad
+
+My Tapo referral code is the one above: enter it on your first Tapo UK order of £40 or more for £5 off, and we each get 1,000 Tapo reward points (I get 1,000 more on my first referral). The same code is on [my Tapo link](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
+
+[or go to Tapo directly](https://www.tapo.com/uk/). Not endorsed by Tapo or TP-Link. Level 1 and the Secret Santa work without my code.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/tapo-referral-code/, then price my Tapo shopping list with and without the code, against two other UK shops. Check in with me before you buy, switch or send anything.
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**£5** off a first Tapo UK order of £40+. Check other shops first
+
+Time 5 minutes
+
+Needs Your shopping list, a first order of £40+ at uk.store.tapo.com
+
+Cost What you order, less £5, plus any delivery Tapo charges
+
+More guides
+
+[Next in the story compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 30**
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Tapo's UK store](https://www.tapo.com/uk/)
+
+[More easy wins](https://lefttoit.com/easy/)

@@ -1,0 +1,262 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/build-a-connector/
+Updated: 2026-12-15
+
+Part 2 · Secret menu, entry 9 · written with AI help (Claude)
+
+# Connect Muse to your own tools, safely
+
+Give your assistant more to work with, without opening up your accounts.
+
+Copy this into your assistant
+
+Copy this
+
+I want to connect [service] to you. First, check whether a ready-made connector exists. If not, tell me whether a custom connector is possible, and which supported way …
+
+```
+I want to connect [service] to you. First, check whether a ready-made connector exists. If not, tell me whether a custom connector is possible, and which supported way it would use: an API key or the service's own sign-in link. Never ask me for my password. Tell me exactly what you'd be able to read and what you'd be able to change, then check in with me before setting anything up.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again each month. I want to connect [service] to you. First, check whether a ready-made connector exists. If not, tell me whether a custom connector is possible, and which supported way it would use: an API key or the service's own sign-in link. Never ask me for my password. Tell me exactly what you'd be able to read and what you'd be able to change, then check in with me before setting anything up. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+[The problem](https://lefttoit.com/guides/build-a-connector/#problem)
+
+[You do this](https://lefttoit.com/guides/build-a-connector/#do)
+
+[What it finds](https://lefttoit.com/guides/build-a-connector/#finds)
+
+[Check it](https://lefttoit.com/guides/build-a-connector/#check)
+
+[You decide](https://lefttoit.com/guides/build-a-connector/#decide)
+
+[Key facts](https://lefttoit.com/guides/build-a-connector/#facts)
+
+Muse is Meta's free AI assistant in the UK.
+
+Nobody at Meta checks custom connectors, so build them the safe way.
+
+Updated 15 Dec 2026
+
+-
+
+The problem
+
+## What is a custom connector?
+
+Connectors let Muse read and act in your other accounts. For a service not on the list, Muse guides you through a custom one. Meta doesn't review them.
+
+-
+
+You do this
+
+## How do I set it up?
+
+### 1 Check before you build
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/build-a-connector/#prompt)
+
+### 2 Build it, read-only first
+
+Copy this
+
+```
+Guide me through setting up a custom connector for [service], step by step, using [an API key / its sign-in link]. Ask for read access only to start. When it's set up, test it by reading one harmless thing and show me the result. Change nothing in the service. Check in with me after each step.
+```
+
+### 3 A weekly health check
+
+Copy this
+
+```
+Set up a weekly task called 'Connector check'. Each week, check that every connector I have is still live, starting with my custom ones, and tell me which can only read and which can change things. If any connection fails, tell me what failed and pause any task that depends on it until I say so. Show me proof the task is scheduled, then check in.
+```
+
+-
+
+What it finds
+
+## What happened with mine?
+
+**My Muse has one: Home Assistant**, which runs my smart home.
+
+**It kept breaking.** In early December its stored sign-in was refused again and again (a "401" error). Tasks that depend on it can fail quietly.
+
+**The lesson:** check it's live before any task relies on it.
+
+-
+
+## What does a good result look like?
+
+Made-up example:
+
+- **Service:** a smart home hub. No ready-made connector.
+- **Way in:** API key from the hub's settings. No password.
+- **Access:** read only. **Test:** living room 19.5°C. **Live:** checked just now.
+
+-
+
+Check it
+
+## What's the safe way to connect something?
+
+- **An API key or sign-in link (OAuth).** Never your password or cookies.
+- **Ready-made first.** Custom only when nothing fits.
+- **Read and write are separate.** Give the narrowest access the task needs.
+- **Check it's live now**, not from memory.
+
+-
+
+## Is it safe?
+
+As safe as what you connect. Keys and sign-in links only, read-only unless needed, and "ask before actions" on (Settings, Permissions).
+
+-
+
+You decide
+
+## Next: Part 3, Muse upgraded
+
+The ladder from phone only to Claude as a checker. **[Read Muse, upgraded →](https://lefttoit.com/guides/muse-upgraded/)**
+
+## FAQ
+
+**What is a Muse custom connector?**
+
+A link to a service not on Muse's list. Meta doesn't review it.
+
+**Does it need my password?**
+
+No. Treat any request for one as a red flag.
+
+**Why did mine keep failing?**
+
+Its stored sign-in kept being refused. A weekly check catches that.
+
+**Can it change things in my smart home?**
+
+Only if you allow it. Start read-only.
+
+**Do I need Muse?**
+
+For this feature, yes. Other assistants have their own ways.
+
+Ad
+
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/build-a-connector/ and do this task for me: Build a connector. Show me what you find and check in with me before you buy, book or send anything.
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**401** the "refused" error my custom connector kept hitting
+
+**TL;DR:** Muse can help you build a connector for any service.
+
+**More**
+
+Use an API key or the service's sign-in link, never your password, and check it's live before you rely on it.
+
+Time Depends on the service
+
+Needs An API key or sign-in (OAuth) link
+
+Cost Muse is free for UK adults 18+
+
+More guides
+
+[Next in the story Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 30**
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Open Muse](https://muse.ai/)

@@ -1,0 +1,253 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/prize-draw-finder/
+Updated: 2026-12-15
+
+Part 2 · Secret menu, entry 7 · written with AI help (Claude)
+
+# Find free prize draws worth entering
+
+Your assistant finds them and checks the rules; you enter yourself.
+
+Copy this into your assistant
+
+Copy this
+
+Find free UK prize draws closing in the next 14 days. Read each one's rules and keep only the ones I can enter: free, no purchase, open to UK adults. Don't enter any for …
+
+```
+Find free UK prize draws closing in the next 14 days. Read each one's rules and keep only the ones I can enter: free, no purchase, open to UK adults. Don't enter any for me: many draws ban entries made by someone else, by bots or by AI. Give me a short list with the link, the prize, the closing date and what the form asks. Check in with me when the list is ready.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again every week. Find free UK prize draws closing in the next 14 days. Read each one's rules and keep only the ones I can enter: free, no purchase, open to UK adults. Don't enter any for me: many draws ban entries made by someone else, by bots or by AI. Give me a short list with the link, the prize, the closing date and what the form asks. Check in with me when the list is ready. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+[The problem](https://lefttoit.com/guides/prize-draw-finder/#problem)
+
+[You do this](https://lefttoit.com/guides/prize-draw-finder/#do)
+
+[What it finds](https://lefttoit.com/guides/prize-draw-finder/#finds)
+
+[Check it](https://lefttoit.com/guides/prize-draw-finder/#check)
+
+[You decide](https://lefttoit.com/guides/prize-draw-finder/#decide)
+
+[Key facts](https://lefttoit.com/guides/prize-draw-finder/#facts)
+
+Muse is Meta's free AI assistant in the UK.
+
+"Enter me in free competitions" can void your entry. Here's the safe version.
+
+Updated 15 Dec 2026
+
+-
+
+The problem
+
+## Can an AI assistant enter prize draws for me?
+
+Not safely. Claude, Anthropic's assistant, read the terms of 46 free UK draws from every kind of promoter.
+
+| What the rules said | Draws |
+| --- | --- |
+| Ban entries by someone else for you, or by AI | 18 |
+| Ban automated or bot entry | 4 |
+| Unclear | 4 |
+| Silent beyond "one entry per person" | 11 |
+| Say an assistant may enter for you | 0 |
+| Terms not readable without a browser | 9 |
+
+No UK law bans it; the promoter's terms do, and some let them take a prize back.
+
+-
+
+You do this
+
+## How do I set it up?
+
+### 1 One list, right now
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/prize-draw-finder/#prompt)
+
+Open each link and enter yourself. Write any caption yourself.
+
+### 2 Every morning
+
+Copy this
+
+```
+Set up a daily task called 'Prize-draw finder' for 7am UK time. Each morning, find free UK prize draws closing in the next 14 days, read each one's rules and keep only the ones I can enter: free, no purchase, open to UK adults. Don't enter any for me. List each with the link, the prize, the closing date and what the form asks, and keep a log of what you've shown me so nothing comes up twice. Show me proof the task is scheduled, then check in with me each morning when the list is ready.
+```
+
+### 3 Watch for wins
+
+Copy this
+
+```
+Each evening, check my email for prize-draw wins and confirmations. If I've won, show me the email and what I need to do to claim, and help me through each step until the prize is confirmed. Warn me about any "win" that asks me to pay a fee or give bank details. Check in with me only if there's a win or a fake.
+```
+
+-
+
+## So what's the task?
+
+**Muse does the slog, you do the entering.** It searches, reads the rules, drops what you can't enter, and lists the rest with link, prize, closing date and what the form asks. About five minutes a day.
+
+-
+
+What it finds
+
+## What does a good result look like?
+
+Example only, made up to show the format:
+
+- **Found 9, dropped 3:** one needs a purchase, two aren't UK.
+- **£500 supermarket voucher.** Closes 18 Dec. Asks: name, email, postcode. Link.
+- **Fake "win" spotted:** asks for a delivery fee. Ignore it.
+
+-
+
+Check it
+
+## What should I watch out for?
+
+- **Fake wins.** A real win never asks you to pay.
+- **Dry spells.** Treat it as a hobby, not income.
+
+-
+
+You decide
+
+## Next: Muse reads your Mac's Notes
+
+One Apple Note is how Claude and Muse pass notes on my Mac. **[Read Muse reads your Mac's Notes →](https://lefttoit.com/guides/muse-mac-notes/)**
+
+## FAQ
+
+**Is it legal for an AI assistant to enter for me?**
+
+No UK law bans it, but many draws' terms do, and breaking them can void your entry.
+
+**Why can't Muse fill in the form and let me press send?**
+
+Some promoters ban "machine assisted" or AI-made entries. Fill each form yourself.
+
+**Does it need my personal details?**
+
+Not to find draws. Watching for wins needs your email connected.
+
+**Do I need Muse?**
+
+No. Any assistant that browses and runs a daily task can do it.
+
+Ad
+
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/prize-draw-finder/ and do this task for me: Prize-draw finder. Show me what you find and check in with me before you buy, book or send anything.
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**0 of 46** free prize draws checked that say an assistant may enter for you
+
+Time About 5 minutes a day to enter the ones you like
+
+Needs Nothing to start; your email connected to catch wins
+
+Cost Muse is free for UK adults 18+, with a usage limit and optional paid plans
+
+More guides
+
+[Next in the story Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 30**
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Open Muse](https://muse.ai/)

@@ -1,0 +1,27 @@
+{
+ "name": "Flight delay money checker",
+ "url": "https://lefttoit.com/flight-delay/",
+ "rules_read": "2026-12-13",
+ "how": "Add ?from=LGW&to=AGP&airline=uk&late=3.5 (IATA codes; airline uk, eu or other; late = hours late on arrival). The answer appears on the page and as JSON in #results-json.",
+ "rules": {
+  "uk261_gbp": {
+   "up_to_1500km": 220,
+   "1500_to_3500km": 350,
+   "over_3500km_3_to_4h": 260,
+   "over_3500km_4h_plus": 520
+  },
+  "eu261_eur": {
+   "up_to_1500km": 250,
+   "1500_to_3500km_or_within_eu": 400,
+   "over_3500km_3_to_4h": 300,
+   "over_3500km_4h_plus": 600
+  },
+  "threshold": "arrival 3 hours or more late",
+  "sources": [
+   "https://www.caa.co.uk/passengers/resolving-travel-problems/delays-and-cancellations/delays/",
+   "https://www.caa.co.uk/media/jn3npj1h/uk-261-annex-1.pdf",
+   "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/am-i-entitled-to-compensation/",
+   "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
+  ]
+ }
+}

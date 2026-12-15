@@ -1,0 +1,243 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/ai-assistants-compared/
+Updated: 2026-12-15
+
+Start here · Personal AI assistants compared · written with AI help (Claude)
+
+# Find the AI assistant that works for you in the UK
+
+13 assistants side by side: which work here, what they cost, and what yours can really do.
+
+Copy this into your assistant
+
+Copy this
+
+Tell me exactly what you can do for me in the UK today, in five bullet points: which of my apps and accounts you can read, which you can act in, whether you can keep …
+
+```
+Tell me exactly what you can do for me in the UK today, in five bullet points: which of my apps and accounts you can read, which you can act in, whether you can keep working when I close the app, whether you can run a task on a schedule, and whether you can buy anything. Say which need a paid plan. Then check in with me about the one task you'd start with.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again each month. Tell me exactly what you can do for me in the UK today, in five bullet points: which of my apps and accounts you can read, which you can act in, whether you can keep working when I close the app, whether you can run a task on a schedule, and whether you can buy anything. Say which need a paid plan. Then check in with me about the one task you'd start with. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+[The problem](https://lefttoit.com/guides/ai-assistants-compared/#problem)
+
+[You decide](https://lefttoit.com/guides/ai-assistants-compared/#decide)
+
+[Key facts](https://lefttoit.com/guides/ai-assistants-compared/#facts)
+
+Muse is Meta's free AI assistant in the UK.
+
+MuseMeta. Free
+
+£0
+
+Alexa+with Prime
+
+£8.99
+
+CopilotMicrosoft 365 Premium
+
+£18.99
+
+ChatGPTagent and dots, Plus
+
+£20
+
+Grok Botwith SuperGrok
+
+£30
+
+Cost a month in the UK, cheapest first. Meta, Amazon, Microsoft, OpenAI and xAI prices
+
+Cost a month in the UK, cheapest first. [Meta, Amazon, Microsoft, OpenAI and xAI prices](https://www.microsoft.com/en-gb/copilot/pricing/individuals) (checked 13 Dec)
+
+**Figures**
+
+| | Figure |
+| --- | --- |
+| Muse | £0 |
+| Alexa+ | £8.99 |
+| Copilot | £18.99 |
+| ChatGPT | £20 |
+| Grok Bot | £30 |
+
+These are assistants that do tasks for you, not just chat: they check, book, buy and follow up, asking you first. Checked 13 December 2026.
+
+Updated 15 Dec 2026
+
+-
+
+The problem
+
+## Which personal AI assistants work in the UK?
+
+| Assistant | In the UK? | Cost a month | What it does for you |
+| --- | --- | --- | --- |
+| Muse (Meta) | Yes | Free | Keeps working after you close it: browses, emails, books and buys, asking first |
+| Alexa+ (Amazon) | Yes, since March 2026 | Free with Prime (£8.99), or £19.99 | Books tables, orders from Amazon, runs your smart home |
+| Copilot (Microsoft) | Yes. Tasks is a waitlist preview | Free with limits; tasks with 365 Premium, £18.99 | Books appointments and cancels unused subscriptions, asking first |
+| ChatGPT agent and dots (OpenAI) | Yes. dots since 2 Dec | With Plus, £20 | Does tasks in its own browser; dots chases goals like price-match refunds |
+| Claude Cowork (Anthropic) | Yes | With Claude Pro, from £16 + VAT | Works through files and apps on your computer |
+| Claude Duet (Anthropic) | Not yet ("next") | Paid Claude plans | Checks your email and diary, picks up tasks |
+| Grok Bot (xAI) | Yes | With SuperGrok, £30 | Runs scheduled tasks on its own cloud computer |
+| Gemini Task (Google) | No | Google AI Pro and up | Background tasks, shopping and booking |
+| Personal Computer (Perplexity) | Yes, Mac app | Free app; tasks use Pro credits ($20) | Works in the background on a Mac across files, apps and the web |
+| Manus | Yes | Free plan; Pro from $20 | Long research and booking tasks on its own cloud computer |
+| Poke | Not stated | Free to start, then by use | You text it: plans your day, diary and reminders |
+| Lindy | Yes, online | 7 days free, then $49.99 | Email and diary help in iMessage or Slack |
+| OpenClaw | Yes, you run it | Free; you pay for the AI model | Runs on your computer; message it on WhatsApp or Telegram |
+
+Prices in $ are billed in US dollars, so the pound figure moves with the exchange rate.
+
+-
+
+## Which one should I try?
+
+- **Free, today:** Muse. Nothing to pay, just a Meta account.
+- **Already pay for Prime:** try Alexa+ for bookings and Amazon orders.
+- **Already pay for ChatGPT Plus, Claude Pro or SuperGrok:** use the one you pay for.
+- **Happy to tinker:** OpenClaw is free and runs on your own computer.
+- **Want two:** one does the task, the other checks it. I use Muse and Claude.
+
+-
+
+## Where do these facts come from?
+
+Read 13 December 2026: [Muse plans (Meta help)](https://www.meta.com/help/subscriptions/1021145227643680/), [Muse's 100 million free tokens](https://www.roborhythms.com/is-meta-muse-free/), [Alexa+ in the UK (TechRadar, 19 Mar)](https://www.techradar.com/home/smart-home/tough-night-for-chelsea-mate-amazon-alexa-has-arrived-in-the-uk-and-its-got-more-than-just-a-british-accent), [Alexa+ price and Prime (GB News)](https://www.gbnews.com/tech/amazon-alexa-plus-uk-release-date-price), [Copilot UK prices (Microsoft)](https://www.microsoft.com/en-gb/copilot/pricing/individuals), [Copilot Tasks (Microsoft)](https://www.microsoft.com/en-us/microsoft-copilot/blog/?p=7226), [dots reaches the UK (9to5Google, 2 Dec)](https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/), [Claude Pro and Cowork UK prices](https://aitoolsreview.co.uk/insights/claude-cowork-pricing), [Duet opens in 150 countries, UK "next" (9to5Mac, 10 Dec)](https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries), [Grok Bot plans (Engadget)](https://engadget.com/2309308/spacexai-grok-bot-availability-plans), [Gemini Task countries (Google help)](https://support.google.com/gemini/answer/17094507?hl=en-GB), [Personal Computer for all Macs (Perplexity)](https://perplexity.ai/hub/blog/personal-computer-is-available-to-all-mac-users), [Manus prices (Manus help)](https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus), [Poke review (Unite.AI)](https://www.unite.ai/poke-review/), [Lindy prices](https://lindy.ai/pricing), [OpenClaw](https://openclaw.ai/).
+
+-
+
+You decide
+
+## Next: check what yours can do
+
+Ask it straight out.
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/ai-assistants-compared/#prompt)
+
+Then give it a first task: **[find money you're owed →](https://lefttoit.com/guides/find-money-owed/)**
+
+## FAQ
+
+Ad
+
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta, Amazon, Microsoft, OpenAI, Anthropic, xAI, Google, Perplexity or the other makers.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/ai-assistants-compared/ and do this task for me: Personal AI assistants compared. Show me what you find and check in with me before you buy, book or send anything.
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**TL;DR:** Ten of these 13 work in the UK, and only Muse is free with nothing else to pay.
+
+**More**
+
+Alexa+ comes with Prime (£8.99 a month), ChatGPT's agent with Plus (£20) and Grok Bot with SuperGrok (£30). Claude Duet and Gemini Task aren't here yet.
+
+Time 4 minutes to read
+
+Needs Nothing
+
+Cost Muse is free; most others come with a paid plan
+
+More guides
+
+[Next in the story Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+**Show all 30**
+
+[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Open Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Grok](https://grok.com/)

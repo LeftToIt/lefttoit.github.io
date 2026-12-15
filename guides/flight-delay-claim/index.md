@@ -1,0 +1,259 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/flight-delay-claim/
+Updated: 2026-12-15
+
+Tasks · Travel · Flight delay · written with AI help (Claude)
+
+# Claim up to £520 for a late flight
+
+Landed 3+ hours late? Your assistant checks what you're owed and drafts the claim.
+
+Copy this into your assistant
+
+Copy this
+
+Search my email for flight bookings, then for any delay or cancellation emails about them. For each flight, find the airline, route, date and how late I landed, and …
+
+```
+Search my email for flight bookings, then for any delay or cancellation emails about them. For each flight, find the airline, route, date and how late I landed, and check it against the CAA's rules at caa.co.uk: does UK law cover it, was it 3+ hours late or cancelled under 14 days before, and did the airline blame extraordinary circumstances? Work out what I'm owed per person using the CAA's amounts, and link the airline's own claim form. List them, best first, then check in with me.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again each month. Search my email for flight bookings, then for any delay or cancellation emails about them. For each flight, find the airline, route, date and how late I landed, and check it against the CAA's rules at caa.co.uk: does UK law cover it, was it 3+ hours late or cancelled under 14 days before, and did the airline blame extraordinary circumstances? Work out what I'm owed per person using the CAA's amounts, and link the airline's own claim form. List them, best first, then check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+[The problem](https://lefttoit.com/guides/flight-delay-claim/#problem)
+
+[You do this](https://lefttoit.com/guides/flight-delay-claim/#do)
+
+[You decide](https://lefttoit.com/guides/flight-delay-claim/#decide)
+
+[Key facts](https://lefttoit.com/guides/flight-delay-claim/#facts)
+
+Flight UK law covers
+
+£220 Under 1,500 km e.g. Glasgow to Amsterdam
+
+£350 1,500 to 3,500 km e.g. East Midlands to Marrakesh
+
+£520 Over 3,500 km £260 if 3 to 4h late
+
+Per person, landing 3+ hours late. CAA
+
+Per person, landing 3+ hours late. [CAA](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/) (checked 13 Dec)
+
+**Figures**
+
+| | Figure |
+| --- | --- |
+| Under 1,500 km | £220 |
+| 1,500 to 3,500 km | £350 |
+| Over 3,500 km | £520 |
+
+Source: [CAA, Delays](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/), checked 13 Dec. Not linked to what you paid for the ticket.
+
+Updated 15 Dec 2026
+
+-
+
+The problem
+
+## Which flights count?
+
+The CAA says UK law covers ([checked 13 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations/)):
+
+- any flight leaving a UK airport, on any airline;
+- a flight landing in the UK on a UK or EU airline;
+- a flight landing in the EU on a UK airline.
+
+**Cancelled with under 14 days' notice?** You may be owed £110 to £520 each, depending on the new flight's times (CAA, same page).
+
+**No pay for "extraordinary circumstances":** bad weather, air traffic control or airport staff strikes, security risks ([CAA, checked 13 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/am-i-entitled-to-compensation/)).
+
+-
+
+## Why not use a claims company?
+
+They usually charge "a significant proportion of the compensation", says the [CAA (checked 13 Dec)](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-to-make-a-complaint/). The airline's form is free. Some airlines won't deal with a claims company at all.
+
+-
+
+## The catch
+
+Six years is the window for the free complaint schemes, five if you live in Scotland ([CAA, ADR, checked 13 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/)). Old emails may be gone, so older flights can be harder to prove.
+
+-
+
+You do this
+
+## How do I get my assistant to claim?
+
+### 1 Find every flight that might pay
+
+**Connect your email** (Muse: ask "Connect my Gmail"). Gemini or Claude with Gmail work too.
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/flight-delay-claim/#prompt)
+
+### 2 You say go, it claims
+
+Copy this
+
+```
+Go: claim [flight] on [airline]'s own claim form, for [names]. Use the booking reference and details from my email. Don't use a claims company. Show me the form before you submit, then submit it, save the reference and the confirmation, and remind me in 8 weeks if there's no answer. Check in with me after each step.
+```
+
+### 3 It chases until it's paid
+
+Copy this
+
+```
+Watch my email for replies on my flight claims. If the airline pays, tell me the amount. If it refuses, tell me why and whether the CAA lists that as extraordinary. If it says no or takes over 8 weeks, find whether the airline uses an ADR scheme or the CAA's PACT team, draft the complaint and check in with me before sending.
+```
+
+-
+
+You decide
+
+## Next: check one flight now
+
+Put in your flight and see what you're owed: **[lefttoit.com/flight-delay/ →](https://lefttoit.com/flight-delay/)** Then claim on the airline's own form.
+
+## FAQ
+
+**How much is a late flight worth?**
+
+£220 under 1,500 km, £350 for 1,500 to 3,500 km, and £520 over 3,500 km (£260 if 3 to 4 hours late). Per person.
+
+**How far back can I claim?**
+
+The free complaint schemes take cases from the last six years, five in Scotland.
+
+**Does the assistant send the claim for me?**
+
+Yes, when you say go. It shows you the form first.
+
+**What if the airline ignores me?**
+
+After 8 weeks you can go to its ADR scheme or the CAA's PACT team.
+
+**Do I need Muse?**
+
+No. Any assistant that reads your email works. I use Muse, Meta's AI assistant, free in the UK.
+
+Ad
+
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/flight-delay-claim/ and do this task for me: Your assistant can claim £220 to £520 for each late flight. Show me what you find and check in with me before you buy, book or send anything.
+
+[Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=flights)
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**£220 to £520** each for a flight 3+ hours late, by distance (CAA)
+
+Time 2 minutes to paste
+
+Needs Your email connected
+
+Cost Nothing: you claim from the airline yourself
+
+More guides
+
+[Next in the story Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 30**
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Check your flight](https://lefttoit.com/flight-delay/)
+
+[CAA: delays](https://www.caa.co.uk/passengers-and-public/resolving-travel-problems/delays-and-cancellations/)
+
+[Open Muse](https://muse.ai/)

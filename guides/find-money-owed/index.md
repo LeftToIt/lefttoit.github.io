@@ -1,0 +1,314 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/find-money-owed/
+Updated: 2026-12-15
+
+Part 2 · Secret menu, entry 1 · written with AI help (Claude)
+
+# Get back the money you're owed
+
+Your assistant searches your email for unclaimed refunds, cashback and delay pay. Mine found £54.96.
+
+Copy this into your assistant
+
+Copy this
+
+Search my connected email from the last three years for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges …
+
+```
+Search my connected email from the last three years for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. List each with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again each month. Search my connected email from the last three years for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. List each with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+[The problem](https://lefttoit.com/guides/find-money-owed/#problem)
+
+[You do this](https://lefttoit.com/guides/find-money-owed/#do)
+
+[What it finds](https://lefttoit.com/guides/find-money-owed/#finds)
+
+[Check it](https://lefttoit.com/guides/find-money-owed/#check)
+
+[You decide](https://lefttoit.com/guides/find-money-owed/#decide)
+
+[Key facts](https://lefttoit.com/guides/find-money-owed/#facts)
+
+Muse is Meta's free AI assistant in the UK.
+
+Updated 15 Dec 2026
+
+[Tried at home: £13.52 back, £54.96 approved, on its way](https://lefttoit.com/about/#receipts) · Checked 15 Dec
+
+Each line comes with the amount, the deadline and the email that proves it.
+
+-
+
+The problem
+
+## Can an AI assistant find money I'm owed?
+
+Yes, if it can read your email. Muse searched three of my inboxes, three years back.
+
+**Most was already paid. Two lines weren't:** two late GWR trains, £54.96 of Delay Repay I never claimed. Both claims are in, and GWR says the money is on its way.
+
+**Late trains pay more the later you are:**
+
+£5
+
+£10
+
+£20
+
+£40
+
+15 min 30 min 1 hour 2 hours+
+
+Example: £40 return. GWR Delay Repay
+
+Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay) (checked 12 Dec)
+
+**Figures**
+
+| | Figure |
+| --- | --- |
+| 15 min | £5 |
+| 30 min | £10 |
+| 1 hour | £20 |
+| 2 hours+ | £40 |
+
+-
+
+You do this
+
+## How do I set it up?
+
+### 1 One search, right now
+
+**Connect your email** (Muse: ask "Connect my Gmail", or Settings, Connectors). Gemini or Claude with Gmail work too.
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/find-money-owed/#prompt)
+
+**Pick what to chase.** It drafts each claim, you read it, it checks in after each step.
+
+### 2 A monthly sweep
+
+Copy this
+
+```
+Set up a task called 'Find money owed'. Search my connected email for refunds promised but unpaid, cashback that never tracked, train/flight delay compensation, duplicate charges and group claims I might qualify for. List each with value, deadline and evidence. File nothing and share no details without my approval. Run on the 1st monthly at 9am UK time; message me only for a new claim worth doing or a deadline within 30 days. Show me proof it is scheduled, then check in with me.
+```
+
+**Ask for proof it's scheduled.** Assistants sometimes say "done" when it isn't.
+
+### 3 Always on
+
+Copy this
+
+```
+From now on, whenever an email promises me a refund, cashback or compensation, note the amount and the date it should arrive. If it hasn't arrived a week after that date, tell me and offer to draft a chase. Send nothing without my approval. Check in with me once a week with a short list of anything still open, and tell me now that this is set up.
+```
+
+-
+
+What it finds
+
+## What does a good result look like?
+
+Made-up example of the format:
+
+- **Train delay, 14 Oct:** £12.40. Claim by 11 Jan. Proof: booking email.
+- **Cashback:** £6.15 tracked, not paid. Proof: confirmation, 2 Sep.
+- **Charged twice:** £7.99 in March. Proof: two receipts.
+
+-
+
+Check it
+
+## Is it safe to let an assistant read my email for this?
+
+It files and shares nothing without your yes. You can disconnect your email any time.
+
+-
+
+You decide
+
+## Next: the bill that hides two decisions
+
+Gas and electricity are two decisions. Muse's estimate for mine: about £200 a year. **[Read the energy guide →](https://lefttoit.com/guides/energy-review/)**
+
+## FAQ
+
+**Can an AI assistant find refunds I've forgotten about?**
+
+Yes, if it can read the email where the refund was promised.
+
+**Does it file claims for me?**
+
+Only when you say so. You read each one first.
+
+**Do I need Muse?**
+
+No. Any assistant that reads your email can run the prompt. Muse is free in the UK.
+
+**What if it finds nothing?**
+
+Then you know. The monthly task keeps watching.
+
+**How far back should it look?**
+
+I used three years. Recent items matter most: claim windows are short.
+
+Ad
+
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/find-money-owed/ and do this task for me: Find money you're owed. Show me what you find and check in with me before you buy, book or send anything.
+
+[Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=owed)
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**£54.96** in train delay pay I never claimed, approved and on its way
+
+**TL;DR:** One prompt finds money you're owed in your email.
+
+**More**
+
+Your assistant (I use Muse, Meta's AI assistant) lists refunds, cashback and delay pay you never collected.
+
+How it goes. My real result: £54.96, approved
+
+- You
+
+Search my email from the last 3 years for money I'm owed: refunds, cashback, delay pay. Show the proof.
+
+- Muse
+
+Searching 3 inboxes, 3 years back
+
+- Muse
+
+Two late trains you never claimed:
+
+- GWR, late trainDelay Repay, email attached **£36.64**
+
+- GWR, another late trainDelay Repay, email attached **£18.32**
+
+Other refunds: all paid. Draft both claims? You see them before they go.
+
+- You
+
+Yes, draft both.
+
+- Muse
+
+Ready for your check. I'll watch for GWR's reply.
+
+- **£54.96** GWR: "payment is on its way"
+
+Time 1 minute to paste
+
+Needs Your email connected
+
+Cost Muse is free for UK adults 18+
+
+More guides
+
+[Next in the story Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 30**
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Open Muse](https://muse.ai/)
+
+[Flight delay money](https://lefttoit.com/flight-delay/)
+
+[Train delay refunds](https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/)

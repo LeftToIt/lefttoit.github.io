@@ -1,0 +1,292 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/muse-upgraded/
+Updated: 2026-12-15
+
+Part 3 of 3 · Muse, upgraded · written with AI help (Claude)
+
+# Get Muse doing bigger tasks for you
+
+Five steps, from your phone to working with Claude.
+
+Copy this into your assistant
+
+Copy this (to Muse)
+
+Tell me what you can do for me with no apps connected, in five bullet points. Then suggest the one task you'd start with for me, and ask before setting it up.
+
+```
+Tell me what you can do for me with no apps connected, in five bullet points. Then suggest the one task you'd start with for me, and ask before setting it up.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Read lefttoit.com/guides/muse-upgraded/. Tell me in five bullet points what you can do for me with no apps connected, then which of its five levels I am at and what the next one needs. Connect nothing until I say. Show me what you find and check in with me before you act. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+[The problem](https://lefttoit.com/guides/muse-upgraded/#problem)
+
+[You do this](https://lefttoit.com/guides/muse-upgraded/#do)
+
+[Check it](https://lefttoit.com/guides/muse-upgraded/#check)
+
+[You decide](https://lefttoit.com/guides/muse-upgraded/#decide)
+
+[Key facts](https://lefttoit.com/guides/muse-upgraded/#facts)
+
+Muse is Meta's free AI assistant in the UK.
+
+Stop on any rung. Each level has one prompt to try.
+
+Updated 15 Dec 2026
+
+-
+
+The problem
+
+## What can Muse do at each level?
+
+### 0 Phone or WhatsApp only
+
+Chat in the app, at muse.ai or in WhatsApp, with one memory everywhere. Reminders, repeat tasks, research, documents. Mine is called Edison.
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/muse-upgraded/#prompt)
+
+### 1 Add connectors
+
+Muse reads (and, if you allow, acts in) your email, calendar, Drive or Instagram. Ask "Connect my Gmail" or use Settings, Connectors. With three inboxes connected, one prompt found [£54.96 of train delay pay](https://lefttoit.com/guides/find-money-owed/).
+
+Copy this (to Muse)
+
+```
+List every connector you have for me and, for each, whether you can only read or can also act. Then check Settings and tell me if your list matches. Change nothing; check in with me.
+```
+
+### 2 Add the Chrome extension
+
+Muse browses in **your** Chrome, in its own tab group, using sites you're signed in to. Meta says it can't see saved passwords or history; press Esc to take over. Ask Muse in chat to download it. **Watch out:** give it its own Chrome profile, as I did, so other sites stay out of reach.
+
+Copy this (to Muse)
+
+```
+Using my Chrome, open [site I'm signed in to] and find [what I want: my last order, a renewal date, a price]. Show me what you found and where. Click nothing that changes anything; check in with me.
+```
+
+### 3 Add the Mac app
+
+Muse reads your Mac's files and apps like Mail, Notes and iMessage. Per app: Off, Read only, or Read and interact. **Watch out:** macOS asks for Full Disk Access, which is broad. Surprise in my set-up: Claude and Muse now share one Apple Note as a mailbox.
+
+Copy this (to Muse, on the Mac)
+
+```
+Look in my Notes for anything I wrote this month with a date in it, and list each with the note it came from. Don't edit or delete anything. Then tell me exactly which Mac apps you can read and which you can act in, and check in.
+```
+
+### 4 Link it to Claude (or another assistant)
+
+Muse does the legwork; Claude, Anthropic's assistant, checks it. When a referral offer changed under four of my posts, Claude [caught all four before any went out](https://lefttoit.com/guides/muse-and-claude/).
+
+Copy this (to Muse)
+
+```
+When you finish a task for me, put your results in the shared folder as a short list: what you found, the figures, and the link to each source page. Then tell me it's there and what you'd do next, and check in with me before anything goes out.
+```
+
+-
+
+You do this
+
+## How do I get more out of Muse at any level?
+
+### How do I teach it to remember?
+
+Ask what it remembers; ask it to forget a topic. Moving from another assistant? Settings, Data controls, **Import memory**.
+
+Copy this (to Muse)
+
+```
+Show me everything you remember about me, grouped as facts, preferences and rules. Mark anything that looks out of date. Change nothing until I say which to keep, fix or forget, then check in.
+```
+
+### Which settings are worth changing on day one?
+
+- **AI training is on by default** (Meta's help page). Turn off "Help improve our AI models" in Settings, Data controls.
+- **Approvals:** Settings, Permissions, "Always ask" or "Ask for some actions".
+
+### Can Muse write its own skills?
+
+Yes. **Let it draft them in its own words, then approve.** When I pasted ready-made instruction files at it, it refused them as a possible attack.
+
+Copy this (to Muse)
+
+```
+I keep asking you to [repeat task]. Draft a skill for it in your own words: what to look for, what to bring back, and when to stop and ask me. Check whether one of your skills already covers it first. Show me the draft and don't save it until I say yes.
+```
+
+### How do I know a scheduled task is really set?
+
+Check the **Upcoming** tab, then audit. One of Edison's tasks ran **336 times a week**; Edison's own advice was to cut it.
+
+Copy this (to Muse)
+
+```
+List every scheduled task and reminder you run for me, how often each runs, when it last ran and whether it worked. Mark any that run more often than they need to or keep failing. Change nothing; check in with your suggestions.
+```
+
+### Can Muse buy things for me?
+
+Yes. Meta says it asks before every purchase, with a one-off card number each time. Tell it a monthly ceiling too.
+
+-
+
+Check it
+
+## What mistakes should I avoid?
+
+- **Pasting bossy files at it.** Give it the goal; let it write the method.
+- **Trusting its own list of connections.** Check Settings.
+- **Letting tasks pile up.** Audit them monthly.
+
+-
+
+You decide
+
+## Next: back to the start
+
+The series: [Muse's menu](https://lefttoit.com/guides/muse-menu/), the [secret menu](https://lefttoit.com/guides/secret-menu/), and this one. Give your upgraded Muse a first real task: [find money you're owed](https://lefttoit.com/guides/find-money-owed/).
+
+## FAQ
+
+**What is the Muse Chrome extension?**
+
+Muse in Chrome's side panel, browsing in your own Chrome in its own tab group. Ask Muse in chat to download it.
+
+**What can the Muse Mac app access?**
+
+Only what you allow in macOS and in Muse's settings, app by app.
+
+**Is the AI-training setting on by default?**
+
+Yes, says Meta. Switch it off in Settings, Data controls.
+
+**Can Muse spend money without asking?**
+
+Meta says every purchase needs your approval. Add your own monthly limit too.
+
+**Do I need to climb every level?**
+
+No. Levels 0 and 1 cover most tasks.
+
+Ad
+
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/muse-upgraded/ and do this task for me: Muse, upgraded. Show me what you find and check in with me before you buy, book or send anything.
+
+[Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=better)
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**336** runs a week, by one of my Muse's own tasks, before I checked
+
+Time 5 to 20 minutes a level
+
+Needs Muse; then email or calendar, Chrome, a Mac, or Claude
+
+Cost Muse is free for UK adults 18+, with a usage limit and optional paid plans. Some Claude features may need a paid Claude plan
+
+More guides
+
+[Next in the story Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+**Show all 30**
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Open Muse](https://muse.ai/)
+
+[Add a second assistant](https://lefttoit.com/guides/muse-and-claude/)

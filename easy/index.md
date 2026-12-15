@@ -1,0 +1,132 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/easy/
+Updated: 2026-12-15
+
+# Get money back, freebies and codes in 5 minutes
+
+Ad: pick what happened to you; each card says what you get. Marked links pay us.
+
+[Money back](https://lefttoit.com/easy/#money-back)
+
+[Free stuff](https://lefttoit.com/easy/#free-stuff)
+
+[Money off with a code](https://lefttoit.com/easy/#money-off-with-a-code)
+
+[Ask your own assistant](https://lefttoit.com/easy/#ask-your-own-assistant)
+
+## Money back
+
+### Your flight landed 3+ hours late
+
+£220 to £520 each under UK law
+
+[Check what you're owed](https://lefttoit.com/flight-delay/)
+
+### Your train was late
+
+Delay Repay money, from 15 or 30 minutes late
+
+[Find money you're owed](https://lefttoit.com/guides/find-money-owed/)
+
+Ad
+
+### Quidco cashback
+
+£10 once your first £5 cashback is confirmed
+
+Free to join. [How it works](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Get it](https://quidco.com/raf/357087/)
+
+[or go to Quidco directly](https://www.quidco.com/)
+
+Ad
+
+### TopCashback
+
+Free cashback on shopping
+
+Nothing extra for you; we get a bonus once you earn £10.
+
+[Get it](https://www.topcashback.co.uk/ref/quantic)
+
+[or go to TopCashback directly](https://www.topcashback.co.uk/)
+
+## Free stuff
+
+### A free SIM
+
+giffgaff sends one free
+
+[giffgaff free SIM](https://www.giffgaff.com/free-sim-cards)
+
+### Octopus customer with a smart meter?
+
+Octopoints for shifting when you use power
+
+[Join Saving Sessions](https://octopus.energy/saving-sessions/)
+
+### Free prize draws
+
+Your assistant finds them; you enter
+
+[Prize draw finder](https://lefttoit.com/guides/prize-draw-finder/)
+
+## Money off with a code
+
+Ad
+
+### Muse, Meta's free AI assistant
+
+Extra free use for us both
+
+Type it in Muse, Settings, Redeem invite code, within 48 hours of joining. [How it works](https://lefttoit.com/guides/muse-invite-code/)
+
+9XMS47 [Open](https://muse.ai/join)
+
+Ad
+
+### Airalo travel eSIM
+
+About £2.50 off your first eSIM
+
+Enter it at checkout on your first Airalo purchase. [How it works](https://lefttoit.com/guides/airalo-referral-code/)
+
+DANIEL67516 [Open](https://www.airalo.com/)
+
+Ad
+
+### Tapo smart home kit
+
+£5 off a first order of £40+
+
+New customers; enter the code at checkout. [How it works](https://lefttoit.com/guides/tapo-referral-code/)
+
+FRIEND-UU53UU7QYPGN [Open](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
+
+[or go to Tapo directly](https://www.tapo.com/uk/)
+
+Ad
+
+### Myprotein
+
+£15 off a first order of £45+
+
+New customers; not with another site discount. [How it works](https://lefttoit.com/guides/myprotein-referral-code/)
+
+DAN-R24G [Open](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G)
+
+[or go to Myprotein directly](https://www.myprotein.com/)
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Look at lefttoit.com/easy/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
+
+**Next:**[Every code and link](https://lefttoit.com/links/)
+
+[Flight delay money](https://lefttoit.com/flight-delay/)

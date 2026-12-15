@@ -1,0 +1,1131 @@
+@font-face{ascent-override:100.25%;descent-override:25.75%;line-gap-override:0%;font-family:"Plus Jakarta Sans";src:url("/fonts/PlusJakartaSans-Variable.woff2") format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{ascent-override:100.25%;descent-override:25.75%;line-gap-override:0%;font-family:"Plus Jakarta Sans";src:url("/fonts/PlusJakartaSans-Variable-ext.woff2") format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+/* Left To It: the shared site shell (header, menu, find, breadcrumbs, footer) and the site's own pages
+   (home, tools, about). Every colour, face and radius comes from the Left To It design system:
+   Signal ground #FFD84A, ink #111111, card white, cream card #FFF7D1, dim #EBC22F, brake #B3261A.
+   Class names all start lti- so the pages' own styles never collide with these. */
+@font-face{ascent-override:100.25%;descent-override:25.75%;line-gap-override:0%;font-family:"Plus Jakarta Sans";src:url("/fonts/PlusJakartaSans-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{ascent-override:100.25%;descent-override:25.75%;line-gap-override:0%;font-family:"Plus Jakarta Sans";src:url("/fonts/PlusJakartaSans-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("/fonts/IBMPlexMono-500.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("/fonts/IBMPlexMono-600.woff2") format("woff2");font-weight:600;font-display:swap}
+:root{--lti-y:#FFD84A;--lti-ink:#111111;--lti-card:#FFFFFF;--lti-cream:#FFF7D1;--lti-dim:#EBC22F;--lti-soft:#4D4000;--lti-brake:#B3261A;
+ --lti-disp:"Plus Jakarta Sans","Arial Narrow",Impact,sans-serif;--lti-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--lti-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+ --lti-w:1180px;--lti-pad:clamp(16px,4vw,40px)}
+html{scroll-padding-top:84px}
+.lti-skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--lti-ink);color:var(--lti-y);font:600 14px/1 "Plus Jakarta Sans",system-ui,sans-serif;padding:12px 14px;border-radius:8px;text-decoration:none}
+.lti-skip:focus{top:12px}
+.lti *,.lti *::before,.lti *::after{box-sizing:border-box}
+.lti :focus-visible{outline:3px solid var(--lti-ink);outline-offset:3px;border-radius:6px}
+.lti-dark :focus-visible{outline-color:var(--lti-y)}
+
+/* ---------- Header: sticky, on Signal ground, a 3px ink rule underneath ---------- */
+.lti-h{position:sticky;top:0;z-index:50;background:var(--lti-y);border-bottom:3px solid var(--lti-ink);margin:0;padding:0}
+.lti-h-in{max-width:var(--lti-w);margin:0 auto;padding:0 var(--lti-pad);height:64px;display:flex;align-items:center;gap:28px}
+.lti-logo{display:flex;align-items:center;color:var(--lti-ink);text-decoration:none;flex:none}
+.lti-logo svg{height:24px;width:auto;display:block}
+.lti-nav{display:flex;gap:4px;margin:0 0 0 auto;padding:0;list-style:none}
+.lti-nav a{display:flex;align-items:center;gap:8px;color:var(--lti-ink);text-decoration:none;font:700 16px/1 var(--lti-sans);padding:10px 12px;border-radius:999px;white-space:nowrap}
+.lti-nav a:hover{background:var(--lti-dim)}
+/* the signal dot: a solid dot marks where you are */
+.lti-nav a i{width:10px;height:10px;border-radius:50%;border:2.5px solid var(--lti-ink);display:none;flex:none}
+.lti-nav a[aria-current] i{display:block;background:var(--lti-ink)}
+.lti-btn-find{display:flex;align-items:center;gap:10px;background:var(--lti-ink);color:var(--lti-y);border:0;border-radius:999px;padding:11px 14px 11px 16px;font:600 14px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer;flex:none}
+.lti-btn-find svg{width:16px;height:16px;flex:none}
+.lti-btn-find kbd{font:600 12px/1 var(--lti-mono);border:1.5px solid var(--lti-y);border-radius:5px;padding:3px 6px;color:var(--lti-y);background:none}
+.lti-btn-menu{display:none;background:none;border:2.5px solid var(--lti-ink);color:var(--lti-ink);border-radius:999px;padding:9px 14px;font:700 15px/1 var(--lti-sans);cursor:pointer}
+/* breadcrumbs, with the page's own Ad chip or extra link on the right */
+.lti-crumbs{max-width:var(--lti-cw,var(--lti-w));margin:0 auto;padding:14px var(--lti-pad) 0;font:600 13px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap}
+.lti-crumbs ol{flex:1 1 auto;min-width:0}
+.lti-pagechip{background:var(--lti-ink);color:var(--lti-y);font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;padding:6px 9px;border-radius:6px;white-space:nowrap}
+.lti-pagelink{color:var(--lti-ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;white-space:nowrap}
+.lti-crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 0}
+.lti-crumbs li{margin:0;display:flex;align-items:center;min-width:0}
+.lti-crumbs li+li::before{content:"/";margin:0 10px;opacity:.55}
+.lti-crumbs a{color:var(--lti-ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.lti-crumbs [aria-current]{max-width:46ch;color:var(--lti-soft)}
+@media(max-width:900px){
+ .lti-nav,.lti-btn-find kbd,.lti-btn-find span{display:none}
+ .lti-btn-find{margin-left:auto;padding:11px 12px}
+ .lti-btn-menu{display:block}
+ .lti-h-in{height:58px;gap:10px}
+ .lti-logo svg{height:21px}
+}
+
+/* ---------- Phone menu: a full-height Night sheet with big condensed links ---------- */
+.lti-sheet{position:fixed;inset:0;z-index:80;background:var(--lti-ink);color:#fff;overflow-y:auto;padding:0 0 40px;transform:translateY(-100%);visibility:hidden;transition:transform .32s cubic-bezier(.2,.8,.2,1),visibility 0s .32s}
+.lti-sheet.lti-open{transform:none;visibility:visible;transition:transform .32s cubic-bezier(.2,.8,.2,1)}
+.lti-sheet-top{display:flex;align-items:center;justify-content:space-between;height:58px;padding:0 var(--lti-pad);border-bottom:3px solid var(--lti-y)}
+.lti-sheet-top svg{height:21px;width:auto;color:var(--lti-y)}
+.lti-sheet-close{background:var(--lti-y);color:var(--lti-ink);border:0;border-radius:999px;padding:10px 16px;font:700 15px/1 var(--lti-sans);cursor:pointer}
+.lti-sheet ul{list-style:none;margin:0;padding:8px var(--lti-pad) 0}
+.lti-sheet li{margin:0;border-bottom:1.5px solid #333}
+.lti-sheet li a{display:block;padding:18px 0 16px;color:var(--lti-y);text-decoration:none}
+.lti-sheet li a b{display:flex;align-items:center;gap:12px;font:900 46px/.9 var(--lti-disp);text-transform:uppercase;letter-spacing:-1px}
+.lti-sheet li a b i{width:14px;height:14px;border-radius:50%;border:3px solid var(--lti-y);flex:none}
+.lti-sheet li a[aria-current] b i{background:var(--lti-y)}
+.lti-sheet li a span{display:block;color:#ddd;font:500 15px/1.4 var(--lti-sans);margin-top:8px}
+.lti-sheet .lti-codebar{margin:22px var(--lti-pad) 0}
+
+/* ---------- Find: a quick search over every page ---------- */
+.lti-find{border:0;padding:0;margin:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%}
+.lti-find::backdrop{background:rgba(17,17,17,.55)}
+.lti-find-box{max-width:640px;margin:10vh auto 0;background:var(--lti-card);border:3px solid var(--lti-ink);border-radius:20px;overflow:hidden;box-shadow:8px 8px 0 var(--lti-ink)}
+.lti-find-top{display:flex;align-items:center;gap:12px;padding:6px 8px 6px 18px;border-bottom:3px solid var(--lti-ink)}
+.lti-find-top svg{width:20px;height:20px;flex:none}
+.lti-find-top input{flex:1;border:0;outline:0;font:600 20px/1.2 var(--lti-sans);padding:14px 0;background:none;color:var(--lti-ink);min-width:0}
+.lti-find-top button{background:var(--lti-ink);color:var(--lti-y);border:0;border-radius:999px;padding:9px 14px;font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
+.lti-find ul{list-style:none;margin:0;padding:8px;max-height:56vh;overflow-y:auto}
+.lti-find li{margin:0}
+.lti-find li a{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;padding:12px;border-radius:12px;color:var(--lti-ink);text-decoration:none}
+.lti-find li a[aria-selected="true"],.lti-find li a:hover{background:var(--lti-y)}
+.lti-find li em{grid-row:span 2;align-self:start;font:600 11px/1 "Plus Jakarta Sans",system-ui,sans-serif;font-style:normal;background:var(--lti-ink);color:var(--lti-y);border-radius:5px;padding:5px 7px;margin-top:2px;min-width:62px;text-align:center}
+.lti-find li b{font:700 16px/1.3 var(--lti-sans)}
+.lti-find li small{font:500 14px/1.4 var(--lti-sans);color:#444}
+.lti-find-empty{padding:18px 20px;font:500 15px/1.5 var(--lti-sans)}
+@media(max-width:640px){.lti-find-box{margin:0;border-radius:0;border-width:0 0 3px;height:100%;box-shadow:none}.lti-find ul{max-height:none}}
+
+/* ---------- The Muse code bar (Ad), shared by home, menu and footer ---------- */
+.lti-codebar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--lti-ink);color:#fff;border-radius:16px;padding:14px 16px;font:500 15px/1.4 var(--lti-sans)}
+.lti-dark .lti-codebar,.lti-sheet .lti-codebar{background:var(--lti-y);color:var(--lti-ink)}
+.lti-ad{display:inline-block;background:var(--lti-y);color:var(--lti-ink);font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;padding:6px 9px;border-radius:6px;flex:none}
+.lti-sheet .lti-ad,.lti-dark .lti-ad{background:var(--lti-ink);color:var(--lti-y)}
+.lti-codebar code{font:600 22px/1 var(--lti-mono);letter-spacing:1px;color:var(--lti-y);background:none;padding:0;user-select:all}
+.lti-sheet .lti-codebar code,.lti-dark .lti-codebar code{color:var(--lti-ink)}
+.lti-codebar p{margin:0;flex:1 1 220px;color:inherit}
+.lti-f .lti-codebar{margin-top:18px}
+.lti-f .lti-codebar p{color:var(--lti-ink)}
+.lti-f .lti-codebar a{color:inherit;text-decoration-color:currentColor}
+.lti-codebar a{color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.lti-copy{background:var(--lti-y);color:var(--lti-ink);border:0;border-radius:999px;padding:9px 14px;font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer;flex:none}
+.lti-sheet .lti-copy,.lti-dark .lti-copy{background:var(--lti-ink);color:var(--lti-y)}
+
+/* ---------- Footer: Night, with the wordmark set across the full width ---------- */
+.lti-f{background:var(--lti-ink);color:#fff;margin:56px 0 0;padding:56px 0 0;font:500 15px/1.5 var(--lti-sans);border:0}
+.lti-f-in{max-width:var(--lti-w);margin:0 auto;padding:0 var(--lti-pad)}
+.lti-f-cols{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:32px}
+.lti-f h2{font:900 26px/1 var(--lti-disp);text-transform:uppercase;letter-spacing:-.3px;color:var(--lti-y);margin:0 0 14px;padding:0;border:0}
+.lti-f p{margin:0 0 12px;color:#ddd}
+.lti-f ul{list-style:none;margin:0;padding:0}
+.lti-f li{margin:0 0 9px}
+.lti-f a{color:#fff;text-decoration:underline;text-decoration-color:#555;text-decoration-thickness:2px;text-underline-offset:4px}
+.lti-f a:hover{text-decoration-color:var(--lti-y)}
+.lti-f-fine{border-top:1.5px solid #333;margin-top:36px;padding:18px 0;font:500 13px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;color:#bbb;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+.lti-f a.lti-f-mark{display:block;color:var(--lti-y);text-decoration:none;padding:8px 0 0;line-height:0;overflow:hidden}
+.lti-f a.lti-f-mark svg{width:100%;height:auto;display:block;margin-bottom:-1.2%}
+@media(max-width:900px){.lti-f-cols{grid-template-columns:1fr 1fr}.lti-f-about{grid-column:1/-1}}
+@media(max-width:480px){.lti-f-cols{grid-template-columns:1fr}}
+
+/* ---------- Site pages (home, tools, about) ---------- */
+.lti-page{background:var(--lti-y);color:var(--lti-ink);font:500 17px/1.55 var(--lti-sans);margin:0;-webkit-text-size-adjust:100%}
+.lti-wrap{max-width:var(--lti-w);margin:0 auto;padding:0 var(--lti-pad)}
+.lti-hook{font:900 clamp(54px,9.2vw,132px)/.86 var(--lti-disp);text-transform:uppercase;letter-spacing:-.02em;margin:0;color:var(--lti-ink)}
+.lti-h2{font:900 clamp(38px,5vw,64px)/.9 var(--lti-disp);text-transform:uppercase;letter-spacing:-.015em;margin:0}
+.lti-lead{font:600 clamp(18px,1.6vw,21px)/1.45 var(--lti-sans);margin:0;max-width:34ch}
+.lti-label{font:600 13px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:2px;text-transform:uppercase;margin:0 0 12px}
+.lti-btn{display:inline-flex;align-items:center;gap:10px;background:var(--lti-ink);color:var(--lti-y);text-decoration:none;border-radius:999px;padding:15px 22px;font:700 17px/1 var(--lti-sans);border:2.5px solid var(--lti-ink)}
+.lti-btn.lti-ghost{background:none;color:var(--lti-ink)}
+.lti-btn:hover{background:var(--lti-card);color:var(--lti-ink)}
+.lti-btn.lti-ghost:hover{background:var(--lti-ink);color:var(--lti-y)}
+
+/* hero: the hook on the left, a working prompt card on the right */
+.lti-hero{display:grid;grid-template-columns:1fr 1.1fr;grid-template-areas:'hook hook' 'lead ticket';column-gap:clamp(28px,5vw,72px);row-gap:28px;align-items:start;padding:clamp(28px,5vw,64px) 0 clamp(28px,5vw,48px)}
+.lti-hero .lti-hook{grid-area:hook;font-size:clamp(52px,10.4vw,136px)}
+.lti-hero-l{grid-area:lead;display:flex;flex-direction:column;gap:24px;padding-top:6px}
+.lti-hero .lti-ticket{grid-area:ticket;margin-top:-4px}
+.lti-ctas{display:flex;flex-wrap:wrap;gap:10px}
+.lti-ticket{background:var(--lti-card);border:3px solid var(--lti-ink);border-radius:22px;overflow:hidden;transform:rotate(1.2deg);box-shadow:8px 8px 0 var(--lti-ink)}
+.lti-ticket-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:3px solid var(--lti-ink);font:600 13px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:1.5px;text-transform:uppercase}
+.lti-ticket-top .lti-dots{display:flex;gap:6px}
+.lti-dots i{width:12px;height:12px;border-radius:50%;border:2.5px solid var(--lti-ink);display:block}
+.lti-dots i.on{background:var(--lti-ink)}
+.lti-ticket pre{margin:0;padding:18px 20px 6px;font:500 15px/1.6 var(--lti-mono);white-space:pre-wrap;color:var(--lti-ink);background:none}
+.lti-ticket mark{background:linear-gradient(var(--lti-y),var(--lti-y)) no-repeat 0 0/100% 100%;color:var(--lti-ink);padding:0;border-radius:2px;box-shadow:0 0 0 2px var(--lti-y)}
+.lti-ticket-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 12px;padding:14px 18px 18px}
+.lti-result{display:flex;align-items:baseline;gap:10px}
+.lti-result b{font:900 clamp(40px,11vw,54px)/.9 var(--lti-disp);letter-spacing:-.02em;white-space:nowrap}
+.lti-result span{font:600 13px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;max-width:20ch}
+.lti-ticket-foot .lti-copy{align-self:center;margin-left:auto}   /* wide site font: the button drops under the figure on phones instead of squeezing it (13 Dec 14:17) */
+.lti-ticket .lti-copy{background:var(--lti-ink);color:var(--lti-y)}
+@media (prefers-reduced-motion:no-preference){
+ .lti-ticket mark{animation:lti-mark .5s cubic-bezier(.2,.8,.2,1) both}
+ .lti-ticket mark:nth-of-type(1){animation-delay:.45s}.lti-ticket mark:nth-of-type(2){animation-delay:.75s}.lti-ticket mark:nth-of-type(3){animation-delay:1.05s}.lti-ticket mark:nth-of-type(4){animation-delay:1.35s}
+ @keyframes lti-mark{from{background-size:0 100%}to{background-size:100% 100%}}
+}
+@media(max-width:900px){.lti-hero{grid-template-columns:1fr;grid-template-areas:'hook' 'lead' 'ticket'}.lti-ticket{transform:none;box-shadow:6px 6px 0 var(--lti-ink);margin-right:6px}}
+
+/* section heads */
+.lti-sec{padding:clamp(40px,6vw,80px) 0 0}
+.lti-sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin:0 0 24px;flex-wrap:wrap}
+.lti-sec-head p{margin:8px 0 0;max-width:52ch;font-size:17px}
+.lti-more{font:700 16px/1 var(--lti-sans);color:var(--lti-ink);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px;white-space:nowrap}
+
+/* job cards: result first, then the job */
+.lti-jobs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;margin:0;padding:0}
+.lti-jobs li{margin:0;display:flex}
+.lti-job{flex:1;display:flex;flex-direction:column;gap:10px;background:var(--lti-card);border:2.5px solid var(--lti-ink);border-radius:18px;padding:18px 18px 16px;color:var(--lti-ink);text-decoration:none;transition:transform .15s,box-shadow .15s}
+.lti-job:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--lti-ink)}
+.lti-job .lti-stamp{align-self:flex-start;font:900 40px/.9 var(--lti-disp);letter-spacing:-.01em;text-transform:uppercase}
+.lti-job .lti-stamp small{display:block;font:600 12px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.5px;text-transform:none;margin-top:6px;color:var(--lti-soft)}
+.lti-job h3{font:800 19px/1.25 var(--lti-sans);margin:0}
+.lti-job p{margin:0;font-size:15px;line-height:1.45;color:#333}
+.lti-job .lti-meta{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;align-items:center;font:600 12px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:1px;text-transform:uppercase}
+.lti-job.lti-feature{background:var(--lti-ink);color:#fff}
+.lti-job.lti-feature p{color:#ddd}.lti-job.lti-feature .lti-dots i{border-color:var(--lti-y)}.lti-job.lti-feature .lti-dots i.on{background:var(--lti-y)}.lti-job.lti-feature .lti-stamp{color:var(--lti-y)}.lti-job.lti-feature .lti-stamp small{color:#ccc}
+@media(max-width:900px){.lti-jobs{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.lti-jobs{grid-template-columns:1fr}}
+
+/* the three-part story */
+.lti-parts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:3px solid var(--lti-ink);border-radius:22px;overflow:hidden;background:var(--lti-card);list-style:none;margin:0;padding:0}
+.lti-parts li{margin:0;border-left:3px solid var(--lti-ink)}
+.lti-parts li:first-child{border-left:0}
+.lti-parts a{display:flex;flex-direction:column;gap:10px;height:100%;padding:22px 22px 24px;color:var(--lti-ink);text-decoration:none}
+.lti-parts a:hover{background:var(--lti-cream)}
+.lti-parts .lti-n{font:900 64px/.8 var(--lti-disp)}
+.lti-parts h3{font:900 30px/.95 var(--lti-disp);text-transform:uppercase;margin:0}
+.lti-parts p{margin:0;font-size:15px;line-height:1.45}
+@media(max-width:800px){.lti-parts{grid-template-columns:1fr}.lti-parts li{border-left:0;border-top:3px solid var(--lti-ink)}.lti-parts li:first-child{border-top:0}}
+
+/* energy band: Night */
+.lti-band{background:var(--lti-ink);color:#fff;border-radius:28px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(24px,4vw,56px)}
+.lti-band .lti-h2{color:var(--lti-y)}
+.lti-band p{color:#ddd;margin:14px 0 22px}
+.lti-band .lti-btn{background:var(--lti-y);color:var(--lti-ink);border-color:var(--lti-y)}
+.lti-band .lti-btn:hover{background:#fff;border-color:#fff}
+.lti-tools{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lti-tools li{margin:0;display:flex}
+.lti-tools a{flex:1;display:flex;flex-direction:column;gap:4px;border:2px solid #444;border-radius:14px;padding:14px 16px;color:#fff;text-decoration:none}
+.lti-tools a:hover{border-color:var(--lti-y);background:#1c1c1c}
+.lti-tools b{font:800 17px/1.25 var(--lti-sans);color:var(--lti-y)}
+.lti-tools span{font-size:14px;line-height:1.4;color:#ccc}
+.lti-tools a.lti-big{grid-column:1/-1;background:var(--lti-y);border-color:var(--lti-y)}
+.lti-tools a.lti-big b{color:var(--lti-ink);font:900 30px/.95 var(--lti-disp);text-transform:uppercase}
+.lti-tools a.lti-big span{color:var(--lti-ink)}
+@media(max-width:900px){.lti-band{grid-template-columns:1fr}}
+@media(max-width:520px){.lti-tools{grid-template-columns:1fr}}
+
+/* codes teaser */
+.lti-split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.lti-panel{background:var(--lti-card);border:2.5px solid var(--lti-ink);border-radius:22px;padding:24px}
+.lti-panel h3{font:900 32px/.95 var(--lti-disp);text-transform:uppercase;margin:0 0 10px}
+.lti-panel p{margin:0 0 16px}
+.lti-panel.lti-cream{background:var(--lti-cream)}
+@media(max-width:800px){.lti-split{grid-template-columns:1fr}}
+.lti-small{font:500 13px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--lti-soft);margin:12px 0 0}
+
+/* simple list pages (tools, about) */
+.lti-pagehead{padding:clamp(24px,5vw,56px) 0 24px;display:flex;flex-direction:column;gap:18px}
+.lti-pagehead .lti-hook{font-size:clamp(48px,7vw,96px)}
+.lti-prose{max-width:68ch}
+.lti-prose h2{font:900 34px/.95 var(--lti-disp);text-transform:uppercase;margin:36px 0 12px}
+.lti-prose p,.lti-prose li{font-size:18px}
+.lti-prose ul{margin:0 0 16px 22px;padding:0}
+.lti-prose a{color:var(--lti-ink);text-decoration-thickness:2px;text-underline-offset:3px}
+/* pages with the energy checkers' phone bottom bar (.peek): leave room so it never covers the footer */
+@media(max-width:900px){body:has(.peek) .lti-f{padding-bottom:84px}}
+.lti-find-top input:focus,.lti-find-top input:focus-visible{outline:0}
+.lti-find-top input::-webkit-search-cancel-button{display:none}
+
+/* the page's Ad chip, first in the header (brand kicker row: chip, wordmark, label) */
+.lti-hchip{flex:none;background:var(--lti-ink);color:var(--lti-y);font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;padding:7px 9px;border-radius:6px;white-space:nowrap;order:-1}
+.lti-h-in .lti-hchip+.lti-skip+.lti-logo{margin-left:-14px}
+@media(max-width:1099px){.lti-hchip-more{display:none}.lti-h-in .lti-hchip+.lti-skip+.lti-logo{margin-left:0}}
+.lti-codebar:not(:has(code)) {font-size:15px}
+
+.lti-f-follow{margin-top:32px;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 24px}.lti-f-follow h2{margin:0}.lti-f-follow ul{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0;padding:0;list-style:none}
+/* phone first screen: show the real result (the ticket) sooner, like the best money apps do */
+@media(max-width:600px){.lti-hero{row-gap:18px;padding-top:22px}.lti-hero-l{gap:16px}.lti-hero-l .lti-lead,.lti-hero-l p{font-size:17px;line-height:1.45}.lti-ctas{flex-wrap:nowrap;gap:8px}.lti-ctas .lti-btn{padding:13px 15px;font-size:15px;white-space:nowrap}.lti-hero .lti-ticket pre{max-height:7.6em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}}
+/* Q&A drop-downs: the answer is in the line you see; the detail opens under it */
+.lti-qa details{border-top:2.5px solid var(--lti-ink);padding:16px 0}.lti-qa details:last-child{border-bottom:2.5px solid var(--lti-ink)}
+.lti-qa summary{cursor:pointer;list-style:none;font:800 19px/1.35 var(--lti-sans);display:flex;justify-content:space-between;gap:16px}
+.lti-qa summary::-webkit-details-marker{display:none}.lti-qa summary::after{content:'+';font:700 22px/1 "Plus Jakarta Sans",system-ui,sans-serif;flex:none}
+.lti-qa details[open] summary::after{content:'\2212'}.lti-qa details>*:not(summary){margin:12px 0 0}
+.tldr-more{margin-top:8px}.tldr-more summary{cursor:pointer;list-style:none;display:inline-flex;gap:8px;font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--lti-y);text-decoration:underline;text-underline-offset:3px}
+.tldr-more summary::-webkit-details-marker{display:none}.tldr-more summary::after{content:'+'}.tldr-more[open] summary::after{content:'\2212'}.tldr-more p{margin:8px 0 0}
+/* guides page as a card grid */
+main.lti-gwide>h1,main.lti-gwide>.lead,main.lti-gwide>.kicker,main.lti-gwide>.adtop{max-width:760px}
+.lti-gsec{margin:40px 0 0}.lti-gsec-head{max-width:760px;margin-bottom:16px}
+.lti-gsec-head .kicker{margin:0 0 6px}.lti-gsec-head h2{font:900 clamp(30px,4.4vw,44px)/1 var(--lti-disp);text-transform:uppercase;margin:0 0 8px}.lti-gsec-head p{margin:0}
+main.lti-gwide>.btn{margin-top:40px}
+/* laptops: the find button reads as a search box (Wirecutter, The Pudding) */
+@media(min-width:1100px){.lti-btn-find{min-width:250px;background:var(--lti-card);color:var(--lti-soft);border:2.5px solid var(--lti-ink);padding:9px 10px 9px 14px;font-weight:500}.lti-btn-find svg{color:var(--lti-ink)}.lti-btn-find kbd{margin-left:auto;border-color:var(--lti-ink);color:var(--lti-ink)}.lti-btn-find:hover{box-shadow:4px 4px 0 var(--lti-ink)}}
+@media(max-width:600px){.lti-crumbs .lti-pagelink{display:none}}
+
+/* 'Updated' date in the breadcrumb row (12 Dec 2026) */
+.lti-updated{font-size:13px;color:#555;white-space:nowrap;margin-left:auto;padding-left:12px}
+.lti-updated+.lti-pagelink{margin-left:16px}
+@media(max-width:600px){.lti-updated{font-size:12px}}
+
+/* Energy pages: today's Agile line (12 Dec 2026) */
+.lti-today{max-width:var(--lti-cw,1132px);margin:0 auto;padding:0 16px}
+.lti-today p{margin:6px 0 10px;padding:8px 12px;border:2px solid #111;border-radius:10px;background:#fff;font-size:14px;line-height:1.4}
+
+/* calm (12 Dec 2026): progressive disclosure */
+.lti-check{max-width:var(--lti-cw,1132px);margin:0 auto;padding:0 16px}
+.lti-check p{margin:2px 0 8px;font-size:13px;line-height:1.35;color:#333}
+main.lti-guide .lti-fold{padding-top:0;padding-bottom:0}
+main.lti-guide .lti-fold>details>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
+main.lti-guide .lti-fold>details>summary::-webkit-details-marker{display:none}
+main.lti-guide .lti-fold>details>summary h2{margin:0}
+main.lti-guide .lti-fold>details>summary::after{content:"+";font:700 28px/1 var(--lti-disp,sans-serif);flex:none}
+main.lti-guide .lti-fold>details[open]>summary::after{content:"\2212"}
+main.lti-guide .lti-fold>details[open]{padding-bottom:18px}
+main.lti-guide .strip{display:block;background:#fff;border:2px solid #111;border-radius:14px;padding:2px 14px}
+main.lti-guide .strip div{border:0;border-radius:0;background:none;padding:8px 0;font-size:14px}
+main.lti-guide .strip div+div{border-top:1px solid #e3e3e3}
+main.lti-guide .strip span{display:inline;margin:0 8px 0 0;font-size:11px}
+@media(max-width:600px){main.lti-guide h1{font-size:clamp(32px,9vw,40px)}}
+.lti-after{margin:18px 0 0}
+.lti-showall{margin-top:14px}
+.lti-showall>summary{display:inline-block;cursor:pointer;list-style:none;font-weight:700;border:2px solid #111;border-radius:999px;padding:10px 20px;background:#fff}
+.lti-showall>summary::-webkit-details-marker{display:none}
+.lti-showall[open]>summary{display:none}
+.lti-showall>.lti-jobs{margin-top:0}
+@media(max-width:600px){
+ .lti-fcol>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #333;padding:12px 0}
+ .lti-fcol>summary::-webkit-details-marker{display:none}
+ .lti-fcol>summary h2{margin:0!important}
+ .lti-fcol>summary::after{content:"+";color:var(--lti-y);font-size:24px}
+ .lti-fcol[open]>summary::after{content:"\2212"}
+ .lti-fcol ul{padding-bottom:10px!important}
+}
+@media(min-width:601px){.lti-fcol>summary{list-style:none;pointer-events:none}.lti-fcol>summary::-webkit-details-marker{display:none}}
+
+/* Copy code buttons on Codes and links (12 Dec 2026) */
+.lti-copycode{display:inline-block;margin-top:10px;font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;background:#111;color:#FFD84A;border-radius:999px;padding:9px 14px;cursor:pointer;min-height:20px}
+.lti-copycode:focus-visible{outline:3px solid #111;outline-offset:2px}
+
+/* ---------- 12 Dec 2026 UX research pass ---------- */
+/* Phones and tablets: the four sections stay visible as a row under the logo, not only behind "Menu"
+   (NN/g: hidden menus get used far less). The row scrolls sideways if it ever runs out of room. */
+@media(max-width:900px){
+ .lti-h-in{flex-wrap:wrap;height:auto;padding-top:8px;row-gap:0}
+ .lti-logo,.lti-btn-find,.lti-btn-menu{margin-top:1px;margin-bottom:1px}
+ .lti-nav{display:flex;order:9;flex:0 0 100%;margin:2px 0 0;padding:0 0 5px;gap:0 2px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .lti-nav::-webkit-scrollbar{display:none}
+ .lti-nav a{font-size:15px;padding:9px 11px;min-height:38px}
+ .lti-nav a:first-child{margin-left:-11px}
+ html{scroll-padding-top:116px}
+}
+/* Phones: reading text at 19px (GOV.UK's phone body size); small print stays small */
+@media(max-width:600px){
+ main.lti-guide .card p,main.lti-guide .card li,main.lti-guide .card dd,main.lti-guide .lead{font-size:19px;line-height:1.5}
+ main.lti-guide .card summary{font-size:18px}
+ .lti-prose p,.lti-prose li{font-size:19px;line-height:1.5}
+ .lti-lead,.lti-hero-l .lti-lead,.lti-hero-l p{font-size:18px}
+ .lti-job p,.lti-parts p{font-size:16px}
+}
+/* very small phones (360px and under): the four section links fit without scrolling; hero buttons wrap instead of running off the screen */
+@media(max-width:380px){.lti-nav a{font-size:14px;padding:9px 8px}.lti-nav a:first-child{margin-left:-8px}.lti-ctas{flex-wrap:wrap}.lti-hero .lti-hook{font-size:clamp(40px,12vw,52px)}}
+
+/* ---------- 12 Dec 2026: smooth feel (transitions and button feedback) ----------
+   Shared tokens the energy pages can reuse: --lti-ease, --lti-fast (150ms), --lti-med (220ms), class .lti-press.
+   Everything here switches off under prefers-reduced-motion (bottom of this block). */
+:root{--lti-ease:cubic-bezier(.2,.8,.2,1);--lti-fast:150ms;--lti-med:220ms}
+html{-webkit-tap-highlight-color:transparent}
+
+/* 1. Page to page: a quick cross-fade instead of a white flash (Chrome, Edge, Safari 18.2+; others just load) */
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+::view-transition-old(root),::view-transition-new(root){animation-duration:180ms;animation-timing-function:var(--lti-ease)}
+.lti-h{view-transition-name:lti-header}   /* the header stays put while the page underneath changes */
+
+/* 2. Every button and tappable card answers a press: colour eases, it sinks slightly, it springs back */
+.lti a,.lti button,main a,main button,main summary,.lti-press{transition:background-color var(--lti-fast) var(--lti-ease),color var(--lti-fast) var(--lti-ease),border-color var(--lti-fast) var(--lti-ease),box-shadow var(--lti-fast) var(--lti-ease),transform var(--lti-fast) var(--lti-ease),opacity var(--lti-fast) var(--lti-ease)}
+.lti-btn,.btn,.lti-btn-find,.lti-btn-menu,.lti-sheet-close,.lti-copy,.copy,.lti-copycode,main button,.lti-press{touch-action:manipulation}
+.lti-btn:active,.btn:active,.lti-btn-find:active,.lti-btn-menu:active,.lti-sheet-close:active,.lti-copy:active,.copy:active,.lti-copycode:active,main button:active,.lti-press:active{transform:scale(.96)}
+.lti-nav a:active,.lti-crumbs a:active,.lti-f a:active{opacity:.6}
+/* whole-card links: lift a touch on hover (mouse only), press down on tap */
+@media (hover:hover){a.lti-job:hover,a.card:hover,.lti-tools a:hover,.lti-grid a:hover{transform:translateY(-2px)}}
+a.lti-job:active,a.card:active,.lti-tools a:active,.lti-grid a:active{transform:translateY(1px) scale(.99)}
+
+/* 3. Copy buttons: a short pop when "Copied" appears */
+@keyframes lti-pop{0%{transform:scale(.9)}60%{transform:scale(1.05)}100%{transform:none}}
+.lti-copied,main button.ok{animation:lti-pop 260ms var(--lti-ease)}
+
+/* 4. Drop-downs open and close smoothly (Chrome/Edge 131+; elsewhere they open instantly, as before) */
+:root{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow-y:clip;transition:block-size var(--lti-med) var(--lti-ease),content-visibility var(--lti-med) allow-discrete}
+details[open]::details-content{block-size:auto}
+summary::after,summary::marker{transition:transform var(--lti-med) var(--lti-ease)}
+
+/* 5. Leaving the page: a slim yellow bar at the top shows the next page is coming (shell.js adds .lti-going) */
+.lti-going-bar{position:fixed;top:0;left:0;height:3px;width:100%;z-index:200;background:var(--lti-ink);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+.lti-going .lti-going-bar{transform:scaleX(.8);transition:transform 1.6s var(--lti-ease)}
+
+/* 6. Keyboard users: the focus ring glides in rather than snapping */
+.lti :focus-visible,main :focus-visible{transition:outline-offset var(--lti-fast) var(--lti-ease)}
+
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after,::details-content{transition-duration:0s !important;animation-duration:0s !important;animation-iteration-count:1 !important}
+ .lti-btn:active,.btn:active,main button:active,.lti-press:active,a.lti-job:active,a.card:active{transform:none}
+}
+
+/* ---------- 12 Dec 2026: "Ask your own assistant" box (every page) ---------- */
+.lti-ask{max-width:760px;margin:40px auto 24px;padding:20px 22px 22px;background:var(--lti-ink);color:#fff;border-radius:18px;box-sizing:border-box}
+.lti-ask h2{margin:0 0 6px;font:800 22px/1.15 var(--lti-sans);color:var(--lti-y)}
+.lti-ask p{margin:0 0 10px;font-size:15px;line-height:1.45;color:#ddd}
+.lti-ask blockquote{margin:0 0 14px;padding:12px 14px;border-left:4px solid var(--lti-y);background:#1d1d1d;border-radius:8px;font:500 15px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;color:#fff}
+.lti-ask .lti-copy{background:var(--lti-y);color:var(--lti-ink);border:0;border-radius:999px;padding:12px 18px;min-height:44px;font:700 15px/1 var(--lti-sans);cursor:pointer}
+@media(max-width:600px){.lti-ask{margin:32px 16px 20px;padding:18px}.lti-ask blockquote{font-size:15px}}
+
+/* ---------- 12 Dec 2026: dark mode, the Left To It "Night" look (follows the phone's setting) ----------
+   Ink ground, warm off-white text, Signal yellow for accents and the header. Only on pages built with class
+   "lti-dm" on <html> (not the energy checkers, which the energy thread styles). */
+@media (prefers-color-scheme:dark){
+html.lti-dm{color-scheme:dark;--dm-bg:#121211;--dm-card:#1f1e1a;--dm-line:#45412f;--dm-tx:#f3efe2;--dm-tx2:#c9c3ad;--dm-cream:#2b2717}
+html.lti-dm body{background:var(--dm-bg)!important;color:var(--dm-tx)!important}
+/* shell */
+html.lti-dm .lti-crumbs a,html.lti-dm .lti-pagelink{color:var(--dm-tx)}
+html.lti-dm .lti-crumbs [aria-current],html.lti-dm .lti-updated{color:var(--dm-tx2)}
+html.lti-dm .lti-pagechip{background:var(--lti-y);color:var(--lti-ink)}
+html.lti-dm .lti-check p{color:var(--dm-tx2)}
+html.lti-dm .lti-today p{background:var(--dm-card);border-color:var(--dm-line);color:var(--dm-tx)}
+html.lti-dm .lti-ask{background:var(--dm-card);border:2px solid var(--dm-line)}
+/* home and site pages */
+html.lti-dm .lti-job,html.lti-dm .lti-parts>*,html.lti-dm .lti-panel,html.lti-dm .lti-card,html.lti-dm .lti-codebar{background:var(--dm-card)!important;color:var(--dm-tx)!important;border-color:var(--dm-line)!important}
+html.lti-dm .lti-panel.lti-cream{background:var(--dm-cream)!important}
+html.lti-dm .lti-job p,html.lti-dm .lti-parts p,html.lti-dm .lti-sec-head p,html.lti-dm .lti-after{color:var(--dm-tx2)!important}
+html.lti-dm main a:not([class]),html.lti-dm .lti-prose a{color:var(--dm-tx)}
+/* guides (shared guide template) */
+html.lti-dm .stat,html.lti-dm .strip div,html.lti-dm .card,html.lti-dm .btn,html.lti-dm .g,html.lti-dm .lvl{background:var(--dm-card)!important;color:var(--dm-tx)!important;border-color:var(--dm-line)!important}
+html.lti-dm .stat{box-shadow:6px 6px 0 var(--lti-y)}
+html.lti-dm .tldr,html.lti-dm .copy,html.lti-dm .next{background:#000!important;border:2px solid var(--dm-line)}
+html.lti-dm .ad{background:var(--dm-cream)!important;border-color:var(--lti-y)!important}
+html.lti-dm .btn:hover,html.lti-dm .btn:active,html.lti-dm .g:hover,html.lti-dm .g:active{background:var(--lti-y)!important;color:#111!important}
+html.lti-dm main a{color:inherit}
+html.lti-dm code{background:var(--dm-cream);color:var(--lti-y)}
+html.lti-dm em{color:var(--dm-tx2)}
+html.lti-dm .fine{color:var(--dm-tx2)!important}
+html.lti-dm th,html.lti-dm td,html.lti-dm .faq details,html.lti-dm footer,html.lti-dm details.cat{border-color:var(--dm-line)!important}
+html.lti-dm .lvl h3 .n{color:#111;border-color:var(--lti-y)}
+html.lti-dm .wm,html.lti-dm .top a{color:var(--dm-tx)}
+/* codes and links page */
+html.lti-dm a.l,html.lti-dm div.l,html.lti-dm .find{background:var(--dm-card)!important;color:var(--dm-tx)!important;border-color:var(--dm-line)!important}
+html.lti-dm a.l:hover,html.lti-dm a.l:active{background:var(--lti-y)!important;color:#111!important}
+html.lti-dm .find input{color:var(--dm-tx)}
+html.lti-dm .code,html.lti-dm a.guides{background:#000!important;border:2px solid var(--dm-line)}
+html.lti-dm a.o:not(.y){color:var(--dm-tx);border-color:var(--dm-tx2)}
+html.lti-dm .chip{background:var(--lti-y);color:#111}
+}
+@media (prefers-color-scheme:dark){html.lti-dm .lti-hook{color:var(--lti-y)}html.lti-dm main small,html.lti-dm .lti-small{color:var(--dm-tx2)!important}html.lti-dm .lti-codebar p,html.lti-dm .lti-codebar a{color:var(--dm-tx)!important}html.lti-dm .lti-codebar code{color:var(--lti-y)!important;background:#000!important}}
+@media (prefers-color-scheme:dark){html.lti-dm .lti-ticket{color:#111}}
+@media (prefers-color-scheme:dark){html.lti-dm .lti-ghost{color:var(--dm-tx);border-color:var(--dm-tx)}html.lti-dm .lti-dark .lti-ghost,html.lti-dm .lti-ticket .lti-ghost{color:inherit;border-color:currentColor}}
+@media (prefers-color-scheme:dark){html.lti-dm .lti-hero .lti-btn:not(.lti-ghost){background:var(--lti-y);color:#111;border-color:var(--lti-y)}}
+/* five sections now (Phone added): tighter row on phones so all fit */
+@media(max-width:430px){.lti-nav a{font-size:14px;padding:9px 7px}.lti-nav a:first-child{margin-left:-7px}}
+@media (prefers-color-scheme:dark){html.lti-dm .lti-showall>summary{color:var(--dm-tx)!important;border-color:var(--dm-line)!important;background:var(--dm-card)!important}}
+@media(max-width:430px){.lti-nav a{font-size:13.5px;padding:9px 6px;gap:5px}.lti-nav a:first-child{margin-left:-6px}.lti-nav a i{width:8px;height:8px}}
+:root{color-scheme:only light}   /* 12 Dec 16:21: brand colours always, no dark version */
+
+/* ---------- 12 Dec 2026: codes and links in plain view, one tap to copy ---------- */
+.lti-jobs>li{display:flex;flex-direction:column}
+.lti-cardcode{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:-6px 0 0;padding:16px 14px 12px;background:#111;color:#fff;border-radius:0 0 18px 18px;font:600 13px/1.3 "Plus Jakarta Sans",system-ui,sans-serif}
+.lti-cardcode .lti-ad{background:var(--lti-y);color:#111;padding:4px 7px;border-radius:5px}
+.lti-cardcode .lti-cc-l{color:#ccc}
+.lti-cardcode b{color:var(--lti-y);font:600 16px/1.2 var(--lti-mono);letter-spacing:.5px;user-select:all;word-break:break-all}
+.lti-cardcode .lti-copycode{margin:0 0 0 auto;background:var(--lti-y);color:#111;border:0}
+.lti-cardcode b a{color:inherit;text-decoration:underline}.lti-cardcode .lti-direct{color:#ccc;text-decoration:underline}   /* a paid link in the code box is tappable, plain link beside it (03#9) */
+button.lti-copycode{border:0;min-height:36px}
+.lti-cc-inline{margin:0 0 0 8px!important;vertical-align:middle;padding:8px 12px!important}
+div.l.lr{position:relative;border-style:solid;align-items:flex-start;padding-right:62px;cursor:pointer}
+div.l.lr:hover{background:#111;color:#fff}
+div.l.lr .t{min-width:0}
+.lr-name{color:inherit;text-decoration:none}
+.lr-name::after{content:"";position:absolute;inset:0;border-radius:16px}   /* tap anywhere on the card: straight to the provider */
+.lr-url{display:block;margin-top:6px;font:500 12.5px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;word-break:break-all;opacity:.8}
+.lr-code{position:relative;z-index:2;display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:8px}
+.lr-code b{font:600 18px/1.2 var(--lti-mono);background:#111;color:var(--lti-y);padding:6px 10px;border-radius:8px;user-select:all}
+.lr-code .lti-copycode{margin-top:0}
+.lr-copy{position:absolute;top:10px;right:10px;z-index:2;min-width:42px;height:42px;padding:0 10px;border:0;border-radius:12px;background:#111;color:var(--lti-y);font:600 12px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
+div.l.lr:hover .lr-copy{background:var(--lti-y);color:#111}
+.lr-copy:empty::before,.lr-copy:empty::after{content:"";position:absolute;width:13px;height:15px;border:2px solid currentColor;border-radius:3px}
+.lr-copy:empty::before{left:12px;top:10px;opacity:.6}
+.lr-copy:empty::after{left:17px;top:15px;background:inherit}
+.lr-musecopy{background:var(--lti-y)!important;color:#111!important;margin:6px 0 4px!important}
+div.l.lr .t{flex:1;font-weight:700}div.l.lr .n{display:block;font-weight:500;font-size:14px;line-height:1.4;margin-top:4px}
+/* 12 Dec 2026: free checkers at the top of the codes and links page */
+.lti-freetools{margin:18px 0 8px}.lti-freetools a{display:block;background:#111;color:#fff;text-decoration:none;border-radius:16px;padding:14px 16px;margin-bottom:10px}.lti-freetools a b{display:block;color:var(--lti-y);font:900 22px/1.05 var(--lti-disp);text-transform:uppercase}.lti-freetools a span{display:block;font-size:14px;line-height:1.4;margin-top:4px;color:#ddd}
+
+/* Mobile first (12 Dec 2026 16:43): the first phone screen holds the useful thing; no table ever scrolls sideways */
+main .lti-mf .lti-today,main .lti-mf .lti-check{max-width:none;padding:0;margin:0}
+main .lti-mf{margin:12px 0 4px}main .lti-mf .adtop{margin:10px 0}
+.lti-upd-m{display:none}
+@media(max-width:600px){
+ body:not(.lti-nomf) .lti-crumbrow{display:none}
+ .lti-upd-m{display:block;margin:0 0 6px;font:500 12px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:#3F3C2C}
+ main.lti-guide>.kicker,main.lti-gwide>.kicker{display:none}
+ main.lti-guide h1,main.lti-gwide>h1{font-size:clamp(26px,7.6vw,32px);line-height:1.02;margin-top:12px}
+ main.lti-guide>.stat{padding-top:10px;padding-bottom:10px}
+ main.lti-guide .adtop,main.lti-gwide .adtop{font-size:14px;line-height:1.35;padding:8px 10px}
+ .lti-freetools{margin:10px 0 6px}.lti-freetools .sec{margin-bottom:6px}
+ .lti-freetools a{padding:10px 14px;margin-bottom:6px;border-radius:12px}.lti-freetools a b{font-size:18px}.lti-freetools a span{display:none}
+ main p.fine{font-size:12px;line-height:1.4}
+ main .tw,.lti .tw{overflow-x:visible!important}
+ main table{min-width:0!important;max-width:100%}
+ main table th,main table td{white-space:normal;overflow-wrap:anywhere}main table th{overflow-wrap:normal;word-break:keep-all}
+ main table[data-lti-stack=stack],main table[data-lti-stack=stack]>tbody,main table[data-lti-stack=stack]>tbody>tr,main table[data-lti-stack=stack]>tbody>tr>td,main table[data-lti-stack=stack]>tr,main table[data-lti-stack=stack]>tr>td{display:block;width:auto}
+ main table[data-lti-stack=stack]>thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+ main table[data-lti-stack=stack] tr{border:2px solid #111;border-radius:12px;padding:8px 12px;margin:0 0 10px;background:#fff;color:#111}
+ main table[data-lti-stack=stack] td{display:flex!important;justify-content:space-between;align-items:baseline;gap:12px;border:0!important;padding:4px 0!important;text-align:right;background:none}
+ main table[data-lti-stack=stack] td::before{content:attr(data-label);font-weight:700;text-align:left;flex:0 0 auto;max-width:55%}
+ main table[data-lti-stack=stack] td:first-child{display:block!important;text-align:left;font-weight:800;font-size:1.05em;padding-bottom:6px!important}
+ main table[data-lti-stack=stack] td:first-child::before{content:none}
+}
+main .lti-cardcode.lti-cc-top{margin:4px 0 12px;border-radius:14px;font-size:14px}main .lti-cardcode.lti-cc-top b{font-size:16px}
+
+/* Fewer words (12 Dec 2026 16:52) */
+.lti-adnote{margin:4px 0 12px}.lti-adnote summary{cursor:pointer;font:600 13px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:#3F3C2C;text-decoration:underline;text-underline-offset:3px}.lti-adnote .fine{margin:6px 0 0}
+@media(max-width:600px){
+ main.lti-guide>p.lead,main.lti-gwide>p.lead{display:none}
+ main:has(>.lti-adnote)>h1{font-size:clamp(28px,8vw,36px)}
+ main:has(>.lti-adnote)>.lead{font-size:17px;line-height:1.35}
+}
+
+/* One line first, the rest under More (12 Dec 2026 17:26) */
+.lti-today p{margin-bottom:0}.lti-today details{margin:2px 0 10px;font-size:13px}.lti-today details summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-weight:600}.lti-today details p{border:0;background:none;padding:4px 0 0;margin:0}
+.lti-ask p .lti-copy{margin-left:6px;vertical-align:middle}.lti-ask details summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-weight:600;margin-top:8px}
+
+/* Next step row (13 Dec 2026: every answer leads to an action) */
+.lti-next{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0 12px}
+.lti-next b{font:900 15px/1 var(--lti-disp);text-transform:uppercase;margin-right:2px}
+.lti-next a{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:2px solid #111;border-radius:999px;background:#111;color:#FFD84A;font-weight:700;font-size:15px;text-decoration:none}
+.lti-next a+a{background:#fff;color:#111}
+.lti-next a:focus-visible{outline:3px solid #111;outline-offset:2px}
+.lti-next-end{margin:24px 0 8px;padding-top:14px;border-top:2px solid #111}
+
+/* find box (13 Dec 2026): "Most asked" heading and the typo note */
+.lti-find .lti-find-h{padding:10px 12px 4px;font:700 13px/1.2 var(--lti-sans);color:#444}
+.lti-find .lti-find-fix{padding:8px 12px 2px;font:500 14px/1.4 var(--lti-sans);color:#444}
+.lti-find .lti-find-fix b{color:var(--lti-ink)}
+
+/* UI check fixes (13 Dec 2026, factory/UI-RULES.md): 44px tap areas, rounded chips, the laptop find box never pushes the page sideways */
+.lti-logo{min-height:44px}
+.lti-crumbs{padding-top:4px}
+.lti-crumbs a{display:inline-flex;align-items:center;min-height:44px}
+@media(min-width:1100px) and (max-width:1420px){.lti-btn-find{min-width:0}.lti-btn-find kbd{display:none}}
+@media(min-width:901px) and (max-width:1299px){.lti-btn-find{padding:9px 12px;min-width:0}.lti-btn-find span,.lti-btn-find kbd{display:none}}
+.lti-pagechip,.lti-ad,.lti-hchip,.lti-find li em,.lti-cardcode .lti-ad{border-radius:999px}
+.lti-btn-find kbd{border-radius:8px}
+/* Copy buttons sit centred and are 44px tall (13 Dec 2026, UI-RULES C7 and D1) */
+.lti-copy,.lti-copycode{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:44px}
+/* follow box at the end of every guide + footer email line (13 Dec 2026) */
+.lti-ico{width:20px;height:20px;flex:none}
+.lti-follow-box{max-width:760px;margin:24px auto;padding:20px 22px;background:var(--lti-y);color:var(--lti-ink);border:3px solid var(--lti-ink);border-radius:18px;box-sizing:border-box}
+.lti-follow-box h2{margin:0 0 12px;font:800 22px/1.15 var(--lti-sans);color:var(--lti-ink)}
+.lti-follow-box ul{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;padding:0;list-style:none}
+.lti-follow-box a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:2px solid var(--lti-ink);border-radius:999px;background:#fff;color:var(--lti-ink);font:700 15px/1 var(--lti-sans);text-decoration:none;-webkit-tap-highlight-color:transparent;max-width:100%;box-sizing:border-box}
+.lti-follow-box li:first-child a[aria-label^="Get it"]{background:var(--lti-ink);color:var(--lti-y)}
+.lti-follow-box a:focus-visible{outline:3px solid var(--lti-ink);outline-offset:2px}
+.lti-follow-box p{margin:0;font-size:14px;line-height:1.45}
+.lti-f-follow a{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.lti-f-mail{margin:28px 0 0}.lti-f-mail a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700}
+.lti-f-follow ul{gap:0 20px}.lti-f-follow li{margin:0}
+/* Guide 'Copy' buttons (build_guides .copy button): text centred, 44px tall (13 Dec 2026, UI-RULES C7 and D1) */
+main .copy button{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:44px}
+
+/* Outside UX adviser, phones (13 Dec 2026): icon menu button that becomes an X, smaller menu text, footer off the screen edges */
+.lti-btn-menu{width:44px;height:44px;padding:0;align-items:center;justify-content:center}
+.lti-btn-menu svg,.lti-sheet-top .lti-sheet-close svg{width:22px;height:22px;display:block;color:currentColor}
+/* 14 Dec 2026: the menu button shows on desktop too, so the pages beyond the five header links (bonuses, prompt maker, easy wins...) can be reached without scrolling to the footer */
+.lti-h-in .lti-btn-menu{display:inline-flex}
+.lti-sheet-close{width:44px;height:44px;padding:0;display:inline-flex;align-items:center;justify-content:center}
+@media(max-width:600px){
+ .lti-sheet li a{padding:14px 0 12px}
+ .lti-sheet li a b{font-size:32px}
+ .lti-sheet li a span{font-size:14px;margin-top:6px}
+ .lti-f-in{padding-left:max(20px,var(--lti-pad));padding-right:max(20px,var(--lti-pad))}
+}
+.lti-nav.lti-more{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}
+
+/* Phone fixes, part 2 (13 Dec 2026): menu without scripts, nothing flush to the screen edge, no text cut off for good */
+.lti-h-in a.lti-mlink,.lti-sheet-top a.lti-mlink{display:none}
+@media (scripting:none){
+ .lti-h-in button.lti-btn-menu,.lti-h-in .lti-btn-find,.lti-sheet button.lti-sheet-close{display:none!important}
+ .lti-sheet:target{transform:none;visibility:visible}
+ .lti-sheet-top a.lti-mlink{display:inline-flex}
+}
+@media (scripting:none) and (max-width:900px){.lti-h-in a.lti-mlink{display:inline-flex;margin-left:auto}}
+.lti-h-in a.lti-mlink{color:var(--lti-ink);border:2.5px solid var(--lti-ink);border-radius:999px}
+.lti-sheet-top a.lti-mlink{color:var(--lti-ink)}
+.lti-sheet-top a.lti-mlink svg{color:var(--lti-ink);height:22px;width:22px}
+.lti-wrap+.lti-next-end{max-width:var(--lti-w);margin-left:auto;margin-right:auto;padding-left:var(--lti-pad);padding-right:var(--lti-pad)}
+.lti-whole{display:none}
+@media(max-width:600px){
+ .lti-f a.lti-f-mark{padding-left:max(20px,var(--lti-pad));padding-right:max(20px,var(--lti-pad));padding-bottom:12px}
+ .lti-next a{min-height:44px}
+ .lti-hero .lti-whole{display:flex;align-items:center;justify-content:center;min-height:44px;margin:0 18px;font-weight:700;color:var(--lti-ink)}
+}
+/* a tapped line that was cut short opens in full (shell.js) */
+.lti-uncut{display:block!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;-webkit-line-clamp:unset!important;height:auto!important;max-height:none!important;-webkit-mask-image:none!important;mask-image:none!important}
+
+/* Our links are optional (factory/TRUST.md, 13 Dec 2026): the plain provider link beside each paid link; About "Why we're different" */
+a.lti-direct{position:relative;z-index:3;font:500 14px/1.4 var(--lti-sans);color:inherit;text-decoration:underline;text-underline-offset:3px;margin-left:8px;white-space:nowrap;display:inline-flex;align-items:center;min-height:44px}
+.lti-next a.lti-direct{background:none;border:0;padding:0 6px;font-weight:600}
+.lti-different{margin:8px 0 24px;padding:20px;border:3px solid var(--lti-ink);border-radius:20px;background:var(--lti-card)}
+.lti-different h2{margin:0 0 10px}
+.lti-different ul{margin:0;padding-left:20px}
+.lti-different li{margin:0 0 10px}
+
+/* home v2 (13 Dec 2026 mock-up): one real task as a story, then why we're different. Scoped to .lti-v2 */
+.lti-v2{max-width:680px}
+.lti-v2hero{padding:18px 0 6px}
+.lti-v2kick{font:700 15px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 10px}
+.lti-v2 h1{font:800 clamp(34px,9.5vw,52px)/1.04 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:-1.2px;margin:0 0 14px}
+.lti-v2lead{font-size:18px;line-height:1.5;margin:0 0 18px;max-width:34ch}
+.lti-v2btns{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+.lti-v2tag{font:800 17px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 8px}
+.lti-v2trust{display:flex;flex-wrap:wrap;gap:6px 14px;font:600 14px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;color:#4D4000;margin:0}
+.lti-v2trust span::before{content:"\2713  ";font-weight:800;color:#111}
+.lti-v2 h2{font:800 28px/1.1 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:-.6px;margin:0 0 6px}
+.lti-v2story{margin:36px 0 10px}
+.lti-v2story>p,.lti-v2sec>p{margin:0 0 20px;color:#4D4000}
+.lti-v2card{background:#fff;border:2.5px solid #111;border-radius:20px;padding:16px;box-shadow:5px 5px 0 #111}
+.lti-v2card pre{white-space:pre-wrap;font:500 14px/1.6 "IBM Plex Mono",ui-monospace,monospace;margin:0 0 12px}
+.lti-v2row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.lti-v2small{font:600 14px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;color:#4D4000;margin:0}
+.lti-v2found{list-style:none;margin:0;padding:0}
+.lti-v2found li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1.5px solid rgba(0,0,0,.12)}
+.lti-v2found li:last-child{border:0}
+.lti-v2found b{font-weight:800;white-space:nowrap}
+.lti-v2found small{display:block;color:#4D4000;font-size:14px}
+.lti-v2ask{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.lti-v2ask span{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font:800 15px/1 "Plus Jakarta Sans",system-ui,sans-serif;border:2.5px solid #111;background:#fff}
+.lti-v2ask .lti-v2yes{background:#1E7A45;border-color:#1E7A45;color:#fff}
+.lti-v2big{font:800 clamp(64px,20vw,96px)/.95 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:-3px;margin:0 0 6px}
+.lti-v2sec{margin:40px 0 0}
+.lti-v2diff,.lti-v2tasks{display:grid;gap:12px}
+.lti-v2diff>div,.lti-v2task{background:#fff;border:2.5px solid #111;border-radius:18px;padding:14px 16px}
+.lti-v2diff b,.lti-v2task b{display:block;font:800 18px/1.25 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 4px}
+.lti-v2diff p,.lti-v2task span{margin:0;color:#4D4000;font-size:15px;display:block}
+.lti-v2diff details{margin-top:6px;font-size:15px;color:#4D4000}
+.lti-v2diff summary{display:inline-flex;align-items:center;min-height:44px;font-weight:800;color:#111;cursor:pointer}
+.lti-v2eg{margin-top:10px}
+.lti-v2task{text-decoration:none;color:#111}
+.lti-v2task em{font-style:normal;font-weight:800;color:#111}
+.lti-v2tools{margin:16px 0 0;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.lti-v2tools a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:#111}
+
+/* steps on a line (13 Dec 2026, UI-RULES K12): problem, you do, it finds, you decide. Used by guides and the home story */
+.lti-tl{position:relative;margin:8px 0 24px}
+.lti-steps{list-style:none;margin:0;padding:0 0 0 30px;position:relative}
+.lti-steps::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:3px;border-radius:2px;background:rgba(0,0,0,.18)}
+.lti-tlfill{position:absolute;left:10px;top:8px;width:3px;border-radius:2px;background:#111;height:0;z-index:1;transition:height .4s cubic-bezier(.2,.8,.2,1)}
+html:not(.lti-tljs) .lti-tlfill{bottom:8px;height:auto}
+.lti-step{position:relative;margin:0 0 22px}
+.lti-step::before{content:"";position:absolute;box-sizing:border-box;left:-28px;top:6px;width:16px;height:16px;border-radius:50%;background:#FFD84A;border:3px solid #111;z-index:2}
+.lti-step.in::before,html:not(.lti-tljs) .lti-step::before{background:#111}
+.lti-tljs .lti-step{opacity:.15;transform:translateY(18px);transition:opacity .4s cubic-bezier(.2,.8,.2,1),transform .4s cubic-bezier(.2,.8,.2,1)}
+.lti-tljs .lti-step.in{opacity:1;transform:none}
+.lti-steplbl{font:800 14px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.5px;margin:0 0 8px;color:#4D4000}
+.lti-step>section.card{margin-top:0;margin-bottom:0}
+.lti-step h3{font:800 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 10px;letter-spacing:-.3px}
+@media(max-width:600px){.lti-steps{padding-left:26px}.lti-steps::before,.lti-tlfill{left:7px}.lti-step::before{left:-26px}}
+@media(prefers-reduced-motion:reduce){.lti-tljs .lti-step{opacity:1;transform:none;transition:none}.lti-tlfill{transition:none}}
+@media print{.lti-tljs .lti-step{opacity:1;transform:none}}
+
+/* Why we're different: Fair. Private. Free. as three tap-to-open cards (13 Dec 2026) */
+.lti-why{display:grid;gap:12px}
+.lti-w{background:#fff;border:2.5px solid #111;border-radius:18px;padding:4px 16px}
+.lti-w summary{display:flex;align-items:center;justify-content:space-between;min-height:52px;cursor:pointer;list-style:none}
+.lti-w summary::-webkit-details-marker{display:none}
+.lti-w summary b{font:800 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif}
+.lti-w summary span{font:800 24px/1 "Plus Jakarta Sans",system-ui,sans-serif;transition:transform .2s}
+.lti-w[open] summary span{transform:rotate(45deg)}
+.lti-w>p{margin:0 0 10px}
+.lti-w-small{font-size:14px;color:#4D4000}
+.lti-w-eg{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.lti-w-eg a:not(.lti-btn){display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:#111}
+.lti-different{margin:0 0 24px}
+@media(prefers-reduced-motion:reduce){.lti-w summary span{transition:none}}
+.lti-different{background:none;border:0;box-shadow:none;padding:0}   /* the three cards carry the boxes */
+
+/* the choice on every paid link (13 Dec 2026, TRUST.md): "Use our link to X?" Yes, use ours / No, go direct */
+.lti-lc{position:fixed;inset:0;display:none;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.45);z-index:200}
+.lti-lc.open{display:flex}
+.lti-lc-box{background:#fff;color:#111;width:100%;max-width:520px;border-radius:24px 24px 0 0;border:2.5px solid #111;border-bottom:0;padding:22px 20px max(26px,env(safe-area-inset-bottom))}
+.lti-lc-box h3{font:800 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 6px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.lti-lc-box p{margin:0 0 16px;color:#4D4000}
+.lti-lc-two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lti-lc-two a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 12px;border-radius:999px;border:2.5px solid #111;font:800 16px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;text-align:center;text-decoration:none}
+.lti-lc-two a:first-child{background:#111;color:#FFD84A}
+.lti-lc-two a:last-child{background:#fff;color:#111}
+.lti-lc label{display:flex;align-items:center;gap:10px;min-height:44px;margin:12px 0 0;font-weight:700}
+.lti-lc label input{width:22px;height:22px;accent-color:#111}
+.lti-lc .lti-lc-note{font-size:14px;margin:4px 0 0}
+.lti-forget{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin:0 0 10px;border-radius:999px;border:2px solid #111;background:#fff;font:700 15px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;color:#111;cursor:pointer}
+.lti-forget[hidden]{display:none}
+.lti-lc [hidden]{display:none}
+
+/* Phones: a long stat number pushes its words into a thin column; let the words drop under it (13 Dec) */
+@media (max-width:480px){main .stat{flex-wrap:wrap;row-gap:6px}main .stat b{font-size:46px}main .stat span{flex:1 1 170px}}
+
+/* ===== One button style everywhere (13 Dec: every page matches the travel finder; UI-RULES C5).
+   The travel eSIM finder's glossy yellow pill. Main action = glossy pill; a second action = the same pill in outline. ===== */
+html body main a.btn,html body main .lti-btn:not(.lti-ghost),html body main .lti-next a:first-of-type,
+html body main .copy .bar button,html body main button.lti-copycode,html body main span.lti-copycode,
+html body main button.lti-copy:not(.ez-btn),html body main .lr-copy,html body .lti-ask button,html body .lti-follow a.lti-fbtn,
+html body main .lti-v2 .lti-copy{
+  --c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  color:#111;text-decoration:none;font-family:Plus Jakarta Sans,system-ui,sans-serif;font-weight:800;border:0;border-radius:16px;min-height:44px;
+  padding:10px 16px;box-sizing:border-box;cursor:pointer;line-height:1.15;vertical-align:middle;
+  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%);
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18);
+  transition:transform .12s,box-shadow .12s;margin-bottom:5px}
+html body main a.btn::after,html body main .lti-btn:not(.lti-ghost)::after,html body main .lti-next a:first-of-type::after,
+html body main .copy .bar button::after,html body main button.lti-copycode::after,html body main span.lti-copycode::after,
+html body main button.lti-copy:not(.ez-btn)::after,html body main .lr-copy::after,html body .lti-ask button::after{
+  content:"";position:absolute;left:10%;right:10%;top:4px;height:40%;border-radius:999px;
+  background:linear-gradient(180deg,rgba(255,255,255,.45),rgba(255,255,255,0));pointer-events:none}
+html body main a.btn:active,html body main .lti-btn:not(.lti-ghost):active,html body main .lti-next a:first-of-type:active,
+html body main .copy .bar button:active,html body main .lti-copycode:active,html body main button.lti-copy:not(.ez-btn):active,
+html body main .lr-copy:active,html body .lti-ask button:active{
+  transform:translateY(4px);box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 1px 0 var(--c3),0 3px 6px rgba(0,0,0,.2)}
+/* the second action: same pill, outline */
+html body main .lti-btn.lti-ghost,html body main .lti-next a+a{
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border-radius:16px;box-sizing:border-box;
+  background:#fff;color:#111;border:2.5px solid #111;box-shadow:0 4px 0 #111;font-weight:800;text-decoration:none;margin-bottom:5px}
+html body main .lti-btn.lti-ghost:active,html body main .lti-next a+a:active{transform:translateY(3px);box-shadow:0 1px 0 #111}
+/* a copy button inside a sentence stays small enough for the line */
+html body main .lti-copycode.lti-cc-inline{min-height:32px;padding:5px 12px;font-size:13px;border-radius:12px;margin:0 2px 4px}
+html body main .lr-copy{position:absolute;min-width:44px;height:44px;padding:0 10px;border-radius:14px}
+html body main .lr-copy svg{stroke:#111}
+html body main .lti-next a{font-size:15px}
+@media (prefers-reduced-motion:reduce){html body main a,html body main button{transition:none}}
+/* folds with a heading inside: marker and heading on one line */
+html body main details.fold>summary{display:flex;align-items:center;gap:10px;list-style:none;min-height:44px}
+html body main details.fold>summary::-webkit-details-marker{display:none}
+html body main details.fold>summary::before{content:"+";flex:0 0 auto;font:800 22px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.fold[open]>summary::before{content:"\2212"}
+html body main details.fold>summary h2{margin:0;font-size:22px;line-height:1.1}
+html body main .copy .bar button,html body main button.lti-copycode:not(.lti-cc-inline),html body main button.lti-copy:not(.ez-btn),html body .lti-ask button{font-size:15px}
+html body main .lti-copycode.lti-cc-inline{font-size:14px}
+
+/* ===== Travel finder top section on every guide (13 Dec): the answer as one line, its figure highlighted ===== */
+html body main.lti-guide>.stat{display:block;transform:none;border:0;background:none;box-shadow:none;padding:0;margin:6px 0 14px;border-radius:0}
+html body main.lti-guide>.stat b{display:inline-block;background:#111;color:#FFD84A;border-radius:10px;padding:3px 10px 5px;font:800 30px/1.1 Plus Jakarta Sans,system-ui,sans-serif;letter-spacing:-.5px;margin:0 6px 4px 0;white-space:nowrap;vertical-align:baseline}
+html body main.lti-guide>.stat span{font:700 19px/1.35 Plus Jakarta Sans,system-ui,sans-serif;color:#111}
+/* ===== Picker tiles and choice chips: the finder's glossy tiles; the chosen one goes dark ===== */
+html body main .ltp-tile,html body main button.pick,html body main button.size{
+  --c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;color:#111;border:0;border-radius:16px;min-height:44px;padding:10px 14px;
+  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%);
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18);
+  font-weight:800;margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main .ltp-tile:active,html body main button.pick:active,html body main button.size:active{transform:translateY(4px);
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 1px 0 var(--c3),0 3px 6px rgba(0,0,0,.2)}
+html body main .ltp-tile[aria-pressed="true"],html body main .ltp-tile[aria-expanded="true"],
+html body main button.pick[aria-pressed="true"],html body main button.size[aria-pressed="true"],html body main button.pick.on,html body main button.pick.sel{
+  --c:#1d1d1d;--c2:#555;--c3:#000;background-color:#1d1d1d;color:#FFD84A}
+html body main .ltp-tile.ltp-soft{--c:#fff;--c2:#fff;--c3:#999;background:#fff;border:2px dashed #111;box-shadow:0 4px 0 #111}
+html body main button.pick small{color:inherit;opacity:.8}
+
+/* ===== The last flat buttons (13 Dec sweep): tools, flight delay, Easy wins, Codes and links ===== */
+html body main form.card>button:not([class]),html body main button.copy,html body main button.mini,html body main button.try,
+html body main .ag-btn,html body main .fd-copy,html body main button.ez-btn.lti-copy,html body main button.lr-musecopy,
+html body main .how>button[role=tab]{
+  --c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;color:#111!important;border:0!important;border-radius:16px!important;min-height:44px;
+  padding:10px 16px;font-weight:800;cursor:pointer;
+  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%)!important;
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18)!important;
+  margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main form.card>button:not([class]):active,html body main button.copy:active,html body main button.mini:active,html body main button.try:active,
+html body main .ag-btn:active,html body main .fd-copy:active,html body main button.ez-btn.lti-copy:active,html body main button.lr-musecopy:active,
+html body main .how>button[role=tab]:active{transform:translateY(4px);
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 1px 0 var(--c3),0 3px 6px rgba(0,0,0,.2)!important}
+html body main .how>button[role=tab][aria-selected="true"]{--c:#1d1d1d;--c2:#555;--c3:#000;background-color:#1d1d1d!important;color:#FFD84A!important}
+/* second actions: the outline pill with its raised edge */
+html body main button.chg,html body main .ltp-change,html body main a.go-reset,html body main .apps a.o{
+  border:2.5px solid #111!important;border-radius:16px!important;background:#fff!important;color:#111!important;box-shadow:0 4px 0 #111!important;
+  min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:8px 14px;font-weight:800;text-decoration:none;margin-bottom:6px}
+html body main button.chg:active,html body main .ltp-change:active,html body main a.go-reset:active,
+html body main .apps a.o:active{transform:translateY(3px);box-shadow:0 1px 0 #111!important}
+/* stacked table cards: label and value never touch (O1) */
+main table[data-lti-stack=stack] td{align-items:flex-start!important;gap:14px!important;line-height:1.4!important;padding:6px 0!important}
+main table[data-lti-stack=stack] td::before{line-height:1.4;padding-right:2px}
+main table[data-lti-stack=stack] td>*{margin:0}
+main table[data-lti-stack=stack]>thead th{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ===== Chat replay: the prompt goes in, the assistant works, the result comes back (13 Dec) ===== */
+.lti-chat{margin:8px 0 22px;background:#fff;border:3px solid #111;border-radius:22px;box-shadow:0 6px 0 #111;padding:14px 14px 16px;max-width:560px}
+.lti-chat-cap{display:flex;align-items:center;gap:8px;font:700 13px/1.3 Plus Jakarta Sans,system-ui,sans-serif;color:#444;margin:0 0 10px;min-height:28px}
+.lti-chat-dot{width:10px;height:10px;border-radius:50%;background:#1fa463;flex:0 0 auto;box-shadow:0 0 0 3px rgba(31,164,99,.2)}
+.lti-chat-again{margin-left:auto;border:2px solid #111;background:#fff;border-radius:999px;font:800 13px/1 Plus Jakarta Sans,system-ui,sans-serif;min-height:32px;padding:6px 12px;cursor:pointer;box-shadow:0 3px 0 #111}
+.lti-chat-log{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.lti-msg{max-width:86%;border-radius:18px;padding:10px 13px 11px;font:500 15px/1.35 Plus Jakarta Sans,system-ui,sans-serif;position:relative}
+.lti-msg p{margin:0}
+.lti-msg .lti-who{display:block;font:800 11px/1 Plus Jakarta Sans,system-ui,sans-serif;letter-spacing:.02em;margin:0 0 5px;opacity:.75}
+.lti-msg.me{align-self:flex-end;background:#111;color:#fff;border-bottom-right-radius:6px}
+.lti-msg.me .lti-who{color:#FFD84A;opacity:1}
+.lti-msg.ai{align-self:flex-start;background:#FFF3C4;color:#111;border:2px solid #111;border-bottom-left-radius:6px}
+.lti-found ul{list-style:none;margin:8px 0;padding:0;border-top:1.5px solid rgba(0,0,0,.2)}
+.lti-found li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1.5px solid rgba(0,0,0,.2)}
+.lti-found li span{display:flex;flex-direction:column;font-weight:700}
+.lti-found li small{font-weight:500;font-size:12px;color:#555}
+.lti-found li b{font:800 18px/1 Plus Jakarta Sans,system-ui,sans-serif;background:#111;color:#FFD84A;border-radius:8px;padding:4px 8px;white-space:nowrap}
+.lti-chat-result{align-self:center;display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:4px}
+.lti-chat-result b{font:800 42px/1 Plus Jakarta Sans,system-ui,sans-serif;background:#111;color:#FFD84A;border-radius:14px;padding:6px 14px 8px}
+.lti-chat-result span{font:700 14px/1.3 Plus Jakarta Sans,system-ui,sans-serif}
+.lti-dots{display:inline-flex;gap:3px;margin-left:6px;vertical-align:middle}
+.lti-dots i{width:6px;height:6px;border-radius:50%;background:#111;opacity:.3}
+/* playing: steps wait their turn but keep their space, so nothing below jumps */
+.lti-chat.is-play [data-step]{visibility:hidden;opacity:0;transform:translateY(8px)}
+.lti-chat.is-play [data-step].on{visibility:visible;opacity:1;transform:none;transition:opacity .35s,transform .35s}
+.lti-chat.is-play .lti-typed.typing::after{content:"";display:inline-block;width:2px;height:1em;background:#FFD84A;margin-left:2px;vertical-align:-2px;animation:lti-blink .8s steps(1) 5}
+.lti-chat.is-play [data-step="think"].on .lti-dots i{animation:lti-dot 1s 3}
+.lti-chat.is-play [data-step="think"].on .lti-dots i:nth-child(2){animation-delay:.15s}
+.lti-chat.is-play [data-step="think"].on .lti-dots i:nth-child(3){animation-delay:.3s}
+@keyframes lti-dot{0%,100%{opacity:.25;transform:none}50%{opacity:1;transform:translateY(-3px)}}
+@keyframes lti-blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.lti-chat.is-play [data-step]{visibility:visible;opacity:1;transform:none}}
+.lti-msg.me[data-step="type"]{width:86%;box-sizing:border-box}
+.lti-chat-again[hidden]{display:inline-block;visibility:hidden}
+.lti-chat-log{gap:8px}
+.lti-found ul{margin:6px 0}
+.lti-found li{padding:6px 0}
+.lti-chat-again{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;min-height:36px;padding:0 12px;line-height:1;flex:0 0 auto}
+/* fresh-eyes fixes (13 Dec 2026): what you get with our link, on each card; what our links have earned */
+.lr-gets{display:block;margin-top:8px;font-size:14px;line-height:1.45;font-weight:500}
+.lr-gets b{font-weight:700}
+.lti-earned{background:#111;color:#fff;border-radius:16px;padding:14px 16px;margin:14px 0;font-size:15px;line-height:1.5}
+.lti-earned b{color:var(--lti-y)}
+.lead-tools{font-size:16px;line-height:1.5;margin:6px 0 12px}
+.lead-tools a{color:inherit;font-weight:700;text-underline-offset:3px}
+
+/* Home page (approved 13 Dec): steps not yet reached are hidden, not half-faded (contrast); FAQ cards */
+.lti-tljs .lti-step:not(.in){opacity:0}
+.lti-v2 .lti-codebar p,.lti-v2 .lti-codebar a{color:#fff}
+.hp-whole summary{display:inline-flex;align-items:center;min-height:44px;font-weight:800;cursor:pointer}
+.hp-faq details{background:#fff;border:2.5px solid #111;border-radius:18px;padding:4px 16px;margin:0 0 10px}
+.hp-faq summary{display:flex;align-items:center;min-height:52px;cursor:pointer}
+.hp-faq summary h3{font:800 17px/1.3 var(--lti-sans);margin:0;padding:6px 0}
+.hp-faq details p{margin:0 0 12px}
+.lti-v2 a:not(.lti-btn){-webkit-tap-highlight-color:transparent}
+.lti-v2 .lti-step .lti-chat{margin-top:12px}
+
+/* ===== One look for every button (13 Dec, 18:37): the glossy pill, yellow on white or black, black on yellow.
+   No white, outline or dashed buttons. shell.js adds .lti-bk to a button that sits on yellow. ===== */
+html body main .lti-btn.lti-ghost,html body main .lti-next a+a,html body main button.chg,html body main .ltp-change,html body main a.go-reset,
+html body main .apps a.o,html body main .ltp-tile.ltp-soft,html body main details.lti-showall>summary{
+  --c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;display:inline-flex;align-items:center;justify-content:center;
+  color:#111!important;border:0!important;border-radius:16px!important;min-height:44px;padding:10px 16px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%)!important;
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18)!important;
+  margin-bottom:6px;list-style:none;transition:transform .12s,box-shadow .12s}
+html body main details.lti-showall>summary::-webkit-details-marker{display:none}
+html body main .lti-btn.lti-ghost:active,html body main .lti-next a+a:active,html body main button.chg:active,html body main .ltp-change:active,
+html body main a.go-reset:active,html body main .apps a.o:active,html body main details.lti-showall>summary:active{transform:translateY(4px);
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 1px 0 var(--c3),0 3px 6px rgba(0,0,0,.2)!important}
+/* the black version, for a button on yellow */
+html body .lti-bk,html body main .lti-bk{--c:#2b2b2b!important;--c2:#5c5c5c!important;--c3:#000!important;background-color:#1d1d1d!important;color:#FFD84A!important}
+html body main .lti-bk svg{stroke:#FFD84A}
+html body main .lti-bk small,html body main .lti-bk span{color:inherit}
+/* a chosen tile on yellow turns yellow, so it still stands out */
+html body main .lti-bk[aria-pressed="true"],html body main .lti-bk.on,html body main .lti-bk.sel{--c:#FFD84A!important;--c2:#FFF0A8!important;--c3:#B58E12!important;background-color:#FFD84A!important;color:#111!important}
+
+/* ===== One look for every drop-down: black on yellow between ruled lines, one +/− on the right (like the guides' folds) ===== */
+html body main details.fold,html body main details.more:not(.aifoot),html body main .hp-faq details,html body main details.lti-w{
+  background:none!important;border:0!important;border-top:2.5px solid #111!important;border-radius:0!important;box-shadow:none!important;
+  padding:0!important;margin:0!important}
+html body main details.fold:last-of-type,html body main details.more:not(.aifoot):last-of-type,html body main .hp-faq details:last-of-type,
+html body main details.lti-w:last-of-type{border-bottom:2.5px solid #111!important}
+html body main details.fold>summary,html body main details.more:not(.aifoot)>summary,html body main .hp-faq details>summary,html body main details.lti-w>summary{
+  display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;
+  list-style:none;cursor:pointer;font-weight:800;color:#111;background:none!important;border:0!important}
+html body main details.fold>summary::-webkit-details-marker,html body main details.more:not(.aifoot)>summary::-webkit-details-marker,
+html body main .hp-faq details>summary::-webkit-details-marker,html body main details.lti-w>summary::-webkit-details-marker{display:none}
+html body main details.fold>summary::before,html body main details.fold>summary h2::after,html body main details.fold>summary h2::before,
+html body main details.more:not(.aifoot)>summary::before{content:none!important;display:none!important}
+html body main details.lti-w>summary>span[aria-hidden]{display:none}
+html body main details.fold>summary::after,html body main details.more:not(.aifoot)>summary::after,html body main .hp-faq details>summary::after,
+html body main details.lti-w>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.fold[open]>summary::after,html body main details.more:not(.aifoot)[open]>summary::after,html body main .hp-faq details[open]>summary::after,
+html body main details.lti-w[open]>summary::after{content:"\2212"}
+html body main details.fold>summary h2,html body main .hp-faq details>summary h3{margin:0}
+html body main details.fold[open],html body main details.more:not(.aifoot)[open],html body main .hp-faq details[open],html body main details.lti-w[open]{padding-bottom:14px!important}
+html body main details.lti-w>summary b{font-size:20px}
+
+/* phone and travel finders: sort chips, Show all, "start from your situation" rows get the same pill */
+html body main button.showall:not(.ghost):not(.tghost),html body main button[data-set],html body main .qs>a{
+  --c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;color:#111!important;border:0!important;border-radius:16px!important;min-height:44px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%)!important;
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18)!important;margin-bottom:8px}
+html body main button[data-set][aria-pressed="true"]{--c:#2b2b2b;--c2:#5c5c5c;--c3:#000;background-color:#1d1d1d!important;color:#FFD84A!important}
+html body main .qs>a{display:flex!important;justify-content:space-between}
+/* the black pill wins over every older colour rule */
+html body main .lti-bk.lti-bk.lti-bk,html body .lti-bk.lti-bk.lti-bk{--c:#2b2b2b!important;--c2:#5c5c5c!important;--c3:#000!important;background-color:#1d1d1d!important;color:#FFD84A!important}
+html body main .lti-bk.lti-bk.lti-bk[aria-pressed="true"]{--c:#FFD84A!important;--c2:#FFF0A8!important;--c3:#B58E12!important;background-color:#FFD84A!important;color:#111!important}
+
+/* follow buttons and the free-checker links get the pill too (black on yellow via .lti-bk) */
+html body .lti-follow-box li>a,html body main .lti-freetools a{
+  --c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;color:#111!important;border:0!important;
+  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%)!important;
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18)!important;
+  border-radius:16px!important;font-weight:800;margin-bottom:8px}
+html body .lti-follow-box li>a{padding:0 16px}
+html body main .lti-freetools a.lti-bk b{color:#FFD84A}
+html body main .lti-freetools a:not(.lti-bk) b{color:#111}
+html body main .lti-freetools a.lti-bk span{color:#fff}
+
+/* the black pill must beat every older rule, including :not() ones */
+html body main .lti-bk.lti-bk.lti-bk.lti-bk.lti-bk,html body .lti-bk.lti-bk.lti-bk.lti-bk.lti-bk{--c:#2b2b2b!important;--c2:#5c5c5c!important;--c3:#000!important;background-color:#1d1d1d!important;color:#FFD84A!important}
+/* a chosen chip on yellow stays black, with a yellow ring and a tick, so nothing yellow sits on yellow */
+html body main .lti-bk.lti-bk.lti-bk.lti-bk.lti-bk[aria-pressed="true"],html body main .lti-bk.lti-bk.lti-bk.lti-bk.lti-bk.on,html body main .lti-bk.lti-bk.lti-bk.lti-bk.lti-bk.sel{
+  --c:#000!important;--c2:#333!important;--c3:#000!important;background-color:#000!important;color:#FFD84A!important;
+  box-shadow:inset 0 0 0 3px #FFD84A,0 2px 0 #000,0 4px 8px rgba(0,0,0,.25)!important;transform:translateY(3px)}
+html body main button.tchange{--c:#FFD84A!important;--c2:#FFF0A8!important;--c3:#B58E12!important;background-color:#FFD84A!important;
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18)!important}
+html body main .checker button.showall:not(.ghost){--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12}
+
+/* energy tool: its help drop-down joins the one drop-down style; tabs and home-size tiles stack on phones (no squeezed columns) */
+html body main details.help{background:none!important;border:0!important;border-top:2.5px solid #111!important;border-bottom:2.5px solid #111!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:10px 0!important}
+html body main details.help>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;list-style:none;cursor:pointer;font-weight:800;color:#111;background:none!important;border:0!important}
+html body main details.help>summary::-webkit-details-marker{display:none}
+html body main details.help>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.help[open]>summary::after{content:"\2212"}
+html body main details.help[open]{padding-bottom:14px!important}
+@media (max-width:560px){
+  html body main .how{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:8px}
+  html body main .how>button[role=tab]{width:100%!important;max-width:none!important}
+  html body main .checks:has(>button.size){display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:8px}
+  html body main .checks>button.size{width:100%!important;max-width:none!important;text-align:left}
+}
+/* who runs this + receipts (13 Dec 2026) */
+.lti-tried{display:inline-block;margin:10px 0 4px;padding:6px 12px;border-radius:999px;background:#111;color:#fff;font-size:14px;font-weight:600}
+.lti-tried a{color:#fff;text-decoration:underline}
+.lti-tried-no{background:transparent;color:#111;border:1.5px solid #111}
+.lti-receipt{margin:14px 0;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 2px 0 #111}
+.lti-receipt img{display:block;width:100%;height:auto}
+.lti-receipt figcaption{font-size:14px;padding:8px 12px;color:#111}
+
+/* narrow phones and large text: the main menu wraps instead of cutting off the last item */
+@media (max-width:480px){html body .lti-nav,html body .lti-nav.lti-more{flex-wrap:wrap!important;overflow:visible!important;-webkit-mask-image:none!important;mask-image:none!important;row-gap:0!important}}
+
+/* ===== First screen (13 Dec 19:30): goal title, one line on how it helps, then the action ===== */
+html body main .lti-goal{font:700 19px/1.35 Plus Jakarta Sans,system-ui,sans-serif;color:#111;margin:6px 0 12px}
+html body main .lti-action{margin:0 0 20px}
+html body main .lti-action-h{font:800 15px/1.2 Plus Jakarta Sans,system-ui,sans-serif;margin:0 0 6px;color:#111}
+html body main .lti-action .copy{margin:0}
+html body main .lti-promptup{margin:6px 0}
+html body main .lti-promptup a{font-weight:800;color:#111}
+html body main button.lti-prompt-all{display:none}
+@media (max-width:560px){
+  html body main .lti-action:has(.lti-prompt-all) .copy pre{display:none}
+  html body main .lti-action.open .copy pre{display:block}
+  html body main .lti-action:has(.lti-prompt-all) .lti-pv{display:block}
+  html body main .lti-action.open .lti-pv{display:none!important}
+  html body main button.lti-prompt-all{display:inline-flex;margin-top:10px;min-height:40px;padding:8px 14px;font-size:14px}
+  html body main .lti-action.open button.lti-prompt-all{display:none}
+}
+html body main button.lti-prompt-all{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;align-items:center;justify-content:center;border:0;border-radius:14px;font-weight:800;cursor:pointer;color:#111;
+  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%);
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 4px 0 var(--c3),0 7px 12px rgba(0,0,0,.18)}
+/* Next row: one main pill, the plain "go direct" link as small text, the rest compact */
+html body main nav.lti-next{display:flex;flex-wrap:wrap;align-items:center;gap:8px 8px}
+html body main nav.lti-next a+a:not(.lti-direct){min-height:36px!important;padding:6px 12px!important;font-size:14px!important;border-radius:12px!important;margin-bottom:4px!important}
+html body main nav.lti-next a.lti-direct.lti-direct{background:none!important;box-shadow:none!important;color:#111!important;text-decoration:underline!important;
+  font-weight:600!important;font-size:14px!important;min-height:44px!important;padding:0 2px!important;border:0!important;display:inline-flex;align-items:center}
+html body main nav.lti-next a.lti-direct::after{content:none!important}
+
+/* home task cards and the chat Replay button: the glossy style too (C9) */
+html body main a.lti-v2task,html body main button.lti-chat-again{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;border:0!important;color:#111!important;text-decoration:none;
+  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%)!important;
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18)!important;border-radius:18px!important}
+html body main a.lti-v2task{margin-bottom:6px}
+html body main a.lti-v2task.lti-bk span{color:#fff!important}
+html body main a.lti-v2task.lti-bk em,html body main a.lti-v2task.lti-bk b{color:#FFD84A!important}
+html body main button.lti-chat-again{padding:6px 14px;font-weight:800}
+
+/* "More guides" cards at the end of each guide: glossy too (C9) */
+html body main a.g{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;border:0!important;color:#111!important;text-decoration:none;
+  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%)!important;
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18)!important;border-radius:18px!important;margin-bottom:10px}
+html body main a.g.lti-bk,html body main a.g.lti-bk *{color:#fff!important}
+html body main a.g.lti-bk b,html body main a.g.lti-bk strong,html body main a.g.lti-bk h2,html body main a.g.lti-bk h3,html body main a.g.lti-bk .t{color:#FFD84A!important}
+html body main a.g.lti-bk>span:first-child{background:#FFD84A!important;color:#111!important}
+
+html body main .lti-pv{display:none;margin:0;padding:10px 16px 14px;color:#fff;font:500 14px/1.5 "Plus Jakarta Sans",system-ui,sans-serif,ui-monospace,monospace;white-space:normal}
+
+/* Glossy 3D bars (UI-RULES F1, 13 Dec 2026): pill ends, top shine, soft shadow.
+   On phones each row stacks: name above, bar and figure below. */
+html body figure.ltc-fig .ltc-br .bar{position:relative;border-radius:999px;
+  background:linear-gradient(180deg,#5c5c5c 0%,#262626 42%,#000 100%);
+  box-shadow:0 6px 14px rgba(0,0,0,.28),inset 0 -3px 0 rgba(0,0,0,.35)}
+html body figure.ltc-fig .ltc-br .bar::after{content:"";position:absolute;left:10px;right:10px;top:3px;height:38%;
+  border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0))}
+html body figure.ltc-fig .ltc-br .row.zero .bar{border-left:0;width:max(26px,calc(var(--u)*72))!important;min-width:26px;
+  aspect-ratio:1;border-radius:50%}
+html body figure.ltc-fig .ltc-br .row.zero .bar::after{left:5px;right:5px}
+html body figure.ltc-fig .ltc-br .row.mark .bar{background:linear-gradient(180deg,#e0574b 0%,#B3261A 45%,#7a160e 100%)}
+html body figure.ltc-fig .ltc-br .row{margin-bottom:6px}
+@media (max-width:480px){
+  html body figure.ltc-fig .ltc-br .row{grid-template-columns:1fr;gap:4px;margin-bottom:10px}
+  html body figure.ltc-fig .ltc-br .row .lb small{display:inline;margin-left:6px}
+}
+
+html body main .card.next .lti-promptup a,html body main .lti-promptup a.lti-onDark{color:inherit;text-decoration:underline}
+
+/* Free (zero) bar: a green glossy dot. Stacked table cards: the last, longer cell
+   reads label above value, left aligned, full width (13 Dec 2026). */
+html body figure.ltc-fig .ltc-br .row.zero .bar{background:linear-gradient(180deg,#7fe39a 0%,#1f9d45 50%,#11692c 100%)!important}
+main table[data-lti-stack=stack] td:last-child:not(:first-child){display:block!important;text-align:left}
+main table[data-lti-stack=stack] td:last-child:not(:first-child)::before{display:block;max-width:none;margin-bottom:2px}
+
+/* Key facts block at the bottom of each guide (13 Dec 2026) */
+html body main .lti-facts{margin:28px 0 8px}
+html body main .lti-facts>h2{margin:0 0 10px}
+html body main .lti-facts>div{margin:0 0 12px}
+
+/* copy this answer (agent-link, 13 Dec 2026) */
+.lti-quote{margin:10px 0;font-size:14px}.lti-quote .quoteline{overflow-wrap:anywhere;margin:6px 0}
+
+/* One finish for every black box (13 Dec 2026): the glossy dark card of the guides "Start here" tile.
+   shell.js adds .lti-gbox to any flat near-black box in main (code boxes, answer lines, TL;DR, panels, cards). */
+html body main .lti-gbox{background-image:linear-gradient(160deg,#5a5a5a 0%,#2e2e2e 36%,#151515 70%,#000 100%)!important;
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.16),0 5px 0 #000,0 10px 18px rgba(0,0,0,.25)!important}
+html body main .lti-gbox.lti-gbox-s{box-shadow:inset 0 1px 1px rgba(255,255,255,.18),0 3px 0 #000,0 6px 10px rgba(0,0,0,.22)!important}
+html body main .lti-gbox.lti-gbox-r{border-radius:16px!important}
+html body main .lti-gbox.lti-gbox-s.lti-gbox-r{border-radius:10px!important}
+
+/* Section chips on yellow: black glossy pills; the section on screen turns yellow with a black ring (13 Dec 2026) */
+html body main nav.lti-onpage a.lti-bk{background:linear-gradient(155deg,#5c5c5c 0%,#2b2b2b 38%,#1d1d1d 70%,#000 100%)!important;color:#FFD84A!important;box-shadow:inset 0 2px 1px rgba(255,255,255,.2),0 4px 0 #000!important}
+html body main nav.lti-onpage a.lti-bk.lti-bk.lti-bk.lti-bk.lti-bk.lti-bk[aria-current=true]{background:linear-gradient(155deg,#FFF0A8 0%,#FFD84A 38%,#FFD84A 70%,#B58E12 100%)!important;color:#111!important;box-shadow:inset 0 0 0 3px #111,0 4px 0 #000!important}
+
+/* How to ask Dots (14 Dec 2026): sits under the Muse prompt, same box, its own Copy */
+html body main .lti-dots-ask{margin:0 0 20px}
+html body main .lti-dots-ask .lti-action-h{margin:0 0 4px}
+html body main .lti-dots-ask .lti-dots-note{font-size:14px;line-height:1.4;margin:0 0 6px}
+html body main .lti-dots-ask .copy{margin:0}
+
+/* 14 Dec 2026 (owner: "find all the things within a page"): desktop drop-downs under the main links, "On this page" lists */
+.lti-dd{display:none}
+@media(min-width:901px){
+ .lti-h-in{position:relative}
+ .lti-dd{position:absolute;left:var(--lti-pad,20px);right:var(--lti-pad,20px);top:100%;z-index:70;background:#fff;color:var(--lti-ink);border:2.5px solid var(--lti-ink);border-radius:18px;box-shadow:6px 6px 0 var(--lti-ink);padding:14px 16px}
+ .lti-dd::before{content:"";position:absolute;left:0;right:0;top:-26px;height:26px}
+ .lti-nav>a:hover+.lti-dd,.lti-dd.lti-open,.lti-dd:hover{display:block}
+ .lti-dd ul{list-style:none;margin:0;padding:0;columns:3 240px;column-gap:12px}
+ .lti-dd li{margin:0;break-inside:avoid}
+ .lti-nav .lti-dd a{display:flex;align-items:center;min-height:44px;padding:8px 12px;border-radius:12px;font:600 15px/1.25 var(--lti-sans);white-space:normal}
+ .lti-nav .lti-dd a:hover,.lti-nav .lti-dd a:focus-visible{background:var(--lti-dim)}
+}
+.lti-jump{margin:14px 0 6px}
+.lti-jump ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.lti-jump li{margin:0}
+.lti-jump a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:2px solid var(--lti-ink);border-radius:999px;color:var(--lti-ink);text-decoration:none;font:600 15px/1.2 var(--lti-sans);background:#fff}
+.lti-jump a:hover{background:var(--lti-dim)}
+[id]{scroll-margin-top:calc(var(--lti-hdr,64px) + 16px)}
+
+/* 14 Dec 2026 (17:13 request): gloss kept over line breaks; fold-outs with no arrow of their own get +/- */
+html body main .lti-gbox,html body .lti-gbox{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+summary.lti-sumarrow::after{content:"+";font-weight:800;margin-left:.45em;display:inline-block}
+details[open]>summary.lti-sumarrow::after{content:"\2212"}
+
+/* phone menu: each section opens to its pages (14 Dec 2026) */
+.lti-sheet .lti-msub{margin:-6px 0 14px}
+.lti-sheet .lti-msub>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:0 4px 0 0;color:#fff;font:700 16px/1.2 var(--lti-sans);cursor:pointer}
+.lti-sheet .lti-msub>summary::-webkit-details-marker{display:none}
+.lti-sheet .lti-msub>summary::after{content:"+";font:800 24px/1 var(--lti-sans);color:var(--lti-y)}
+.lti-sheet .lti-msub[open]>summary::after{content:"\2212"}
+.lti-sheet .lti-msub ul{padding:4px 0 6px 14px;border-left:3px solid var(--lti-y)}
+.lti-sheet .lti-msub li{border:0}
+.lti-sheet .lti-msub li a{display:flex;align-items:center;min-height:44px;padding:6px 0;color:#fff;font:600 16px/1.3 var(--lti-sans);text-decoration:none}
+.lti-sheet .lti-msub li a:active{opacity:.6}
+/* loading placeholders are black boxes too: glossy from the first frame (14 Dec 2026, C12 on /energy/tariff/ while prices load) */
+html body main .skel{background-image:linear-gradient(160deg,#5a5a5a 0%,#2e2e2e 36%,#151515 70%,#000 100%);box-shadow:inset 0 2px 1px rgba(255,255,255,.16),0 5px 0 #000,0 10px 18px rgba(0,0,0,.25)}
+
+/* ===== One site, one look (14 Dec 2026). Request: "make sure that everything done on one place, is everywhere else. I don't want it to feel
+   strange with different UX rules for different pages." Each block is the ONE shared version of a part that pages used to draw their own
+   way; the travel eSIM finder is the reference. factory/ux_same.mjs (rules.py check ui-same) compares every page against these. ===== */
+
+/* S1 one font and one ground on every page: a page built elsewhere (Lovable's /bonuses/) never falls back to Times or a white page */
+html body{font-family:var(--lti-sans);background-color:var(--lti-y);margin:0}
+
+/* S2 one page title style, the travel finder's: sentence case, bold, one size scale (to go back to capitals: text-transform:uppercase here) */
+html body main h1{font-family:var(--lti-sans)!important;font-weight:800!important;text-transform:none!important;letter-spacing:-.02em!important;
+  font-size:clamp(30px,2.4vw + 21px,52px)!important;line-height:1.08!important}
+html body main h2{text-transform:none!important}
+
+/* S3 one "On this page": the sticky chip row (site/shared/sections.css + sections.js); the old folded list never shows */
+html body details.lti-jump{display:none!important}
+
+/* S4 one drop-down: black text, one +/− on the right, a 44px tap, never the browser's triangle (rule: "drop-downs black on yellow with +/-") */
+html body main details:not(.lti-showall)>summary,html body .lti-ask details>summary{display:flex!important;align-items:center;
+  justify-content:space-between;gap:12px;min-height:44px;list-style:none!important;cursor:pointer;font-weight:800}
+html body main details:not(.lti-showall)>summary::-webkit-details-marker,html body .lti-ask details>summary::-webkit-details-marker{display:none}
+html body main details:not(.lti-showall)>summary::after,html body .lti-ask details>summary::after{content:"+"!important;display:block!important;
+  flex:none;margin-left:auto;width:24px;text-align:center;font:800 26px/1 var(--lti-sans)!important;position:static!important;transform:none!important;
+  border:0!important;background:none!important;box-shadow:none!important;height:auto!important}
+html body main details:not(.lti-showall)[open]>summary::after,html body .lti-ask details[open]>summary::after{content:"\2212"!important}
+html body main details.pmmore>summary::before,html body main summary.lti-sumarrow::before{content:none!important;display:none!important}
+
+/* S5 one "Ad": a small grey word beside the paid link or code (RULES Trust and Ad; the travel finder's .adq), never a chip or corner badge */
+html body .lti-adl.lti-adl.lti-adl{display:inline-block!important;position:static!important;background:none!important;background-image:none!important;
+  box-shadow:none!important;border:0!important;border-radius:0!important;padding:0 2px!important;margin:0 4px!important;color:#595959!important;
+  font:600 14px/1 var(--lti-sans)!important;letter-spacing:.2px;vertical-align:middle;text-transform:none!important}
+
+/* S6 one field style: the finder's 2px ink border and 14px corners, Plus Jakarta Sans, 48px tall; never a browser-default drop-down.
+   Pill fields (the finder's place search and day stepper, the prompt maker's line) keep their pill ends. */
+html body main select,html body main input:is([type=text],[type=number],[type=email],[type=tel],[type=month],:not([type])):not([role=combobox]):not(#pmx):not([inputmode=numeric][min="1"][max="90"]){
+  -webkit-appearance:none!important;appearance:none!important;border:2px solid #111!important;border-radius:14px!important;color:#111!important;
+  font:600 17px/1.2 var(--lti-sans)!important;min-height:48px;padding:10px 12px!important;box-sizing:border-box}
+html body main select{padding-right:42px!important;background:#FFF7D1 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 9l7 7 7-7' fill='none' stroke='%23111' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center/16px!important;cursor:pointer}
+
+/* S7 one tappable card: the glossy yellow card of the home tasks and "More guides" (C9: never a white card you tap) */
+html body main a.lti-job{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;border:0!important;color:#111!important;text-decoration:none;
+  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%)!important;
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18)!important;border-radius:18px!important;margin-bottom:6px}
+html body main a.lti-job p,html body main a.lti-job .lti-stamp small,html body main a.lti-job .lti-meta{color:#3a3200!important}
+html body main a.lti-job.lti-bk p,html body main a.lti-job.lti-bk .lti-stamp small,html body main a.lti-job.lti-bk .lti-meta{color:#eee!important}
+html body main a.lti-job.lti-feature{--c:#2b2b2b;--c2:#5c5c5c;--c3:#000;background-color:#1d1d1d!important;color:#FFD84A!important}
+html body main a.lti-job.lti-feature p,html body main a.lti-job.lti-feature .lti-stamp small,html body main a.lti-job.lti-feature .lti-meta{color:#ddd!important}
+html body main a.lti-job.lti-feature h3,html body main a.lti-job.lti-feature .lti-stamp{color:#FFD84A!important}
+
+/* S8 one Reset: the finder's round glossy ↺ (48px), the same on every tool (UI-RULES B7). The link keeps its words for screen readers. */
+html body main a.go-reset.go-reset{position:relative;width:48px!important;height:48px!important;min-height:48px!important;padding:0!important;border-radius:50%!important;
+  overflow:hidden;white-space:nowrap;color:transparent!important;font-size:15px!important;line-height:48px!important;flex:none}
+html body main a.go-reset.go-reset::before{content:"\21BA";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 22px/1 var(--lti-sans);color:#111}
+
+/* S8 one Copy pill, code boxes too (the first-screen code box's Copy had lost its gloss) */
+html body main button.lti-copycode.lti-copycode{background:#FFD84A linear-gradient(155deg,#FFF0A8 0%,#FFD84A 38%,#FFD84A 70%,#B58E12 100%)!important;
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 #B58E12,0 9px 14px rgba(0,0,0,.18)!important;color:#111!important;border:0!important}
+/* the shell's Reset (tools that had none): the finder's round glossy ↺, right under the answer line; black because it sits on yellow (C9) */
+html body main .lti-resetrow{display:flex;justify-content:flex-end;margin:-4px 0 8px}
+html body main .lti-reset{margin:0;width:48px;height:48px;border:0;border-radius:50%;cursor:pointer;color:#FFD84A;flex:none;
+  display:inline-flex;align-items:center;justify-content:center;font:800 22px/1 var(--lti-sans);padding:0;
+  background:#1d1d1d linear-gradient(155deg,#5c5c5c 0%,#2b2b2b 38%,#1d1d1d 70%,#000 100%);
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.2),0 4px 0 #000,0 8px 12px rgba(0,0,0,.22);-webkit-tap-highlight-color:transparent}
+html body main .lti-reset:active{transform:translateY(3px);box-shadow:inset 0 2px 1px rgba(255,255,255,.2),0 1px 0 #000}
+
+/* S10 one text link: ink and underlined, never the browser's blue (on dark boxes it takes the box's own text colour) */
+:where(main a:not([class])){color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}   /* zero weight: a page's own link colour still wins */
+/* an "Ad" on a dark box reads light (shell.js marks it lti-adl-dk) */
+html body .lti-adl.lti-adl.lti-adl.lti-adl-dk{color:#cfcfcf!important}
+/* footer links stay white on every page (a tool's own link styles, such as /phone/'s, must not reach the footer) */
+html body .lti-f .lti-fcol li>a{color:#fff!important;background:none!important;display:inline!important;padding:0!important;margin:0!important;
+  font-weight:500!important;border-radius:0!important;box-shadow:none!important;text-decoration:underline!important;text-decoration-color:#555!important}
+/* S11 one button height (14 Dec 2026): every action pill (Copy, Open, Get it, Show all, Next, Ask) is 48px tall on every page,
+   text centred, so buttons side by side line up. Picker tiles, chips and round buttons keep their own size. */
+html body main :is(a.btn,.lti-btn,.lti-next a:not(.lti-direct),button.lti-prompt-all,.copy .bar button,button.lti-copycode,span.lti-copycode,
+  button.lti-copy,.lr-copy,.ez-btn,.pmbtn,button.showall,button.copy,button.try,.ag-btn,.fd-copy,button.lr-musecopy,.apps a.o,button.lti-chat-again,button.go,a.go:not(.go-reset),.lti-follow-box li>a,.lti-share,.lv-pill:not(.lv-round):not(.lv-pickbtn),
+  button.chg,button.tchange,.treg,button.btn,.ltp-change),
+html body .lti-ask button{
+  box-sizing:border-box!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  min-height:48px!important;height:auto!important;padding-top:4px!important;padding-bottom:4px!important;line-height:1.15!important;vertical-align:middle;flex-shrink:0;max-width:100%}
+/* the Next row's second links were 36px: same 48px now, still smaller text */
+html body main nav.lti-next a+a:not(.lti-direct),html body main nav.lti-next a:not(.lti-direct){min-height:48px!important;padding-top:4px!important;padding-bottom:4px!important}
+html body main :is(.ez-act,.bar,.lti-next,.lr-row,.lti-codebar){align-items:center}
+/* S8b the shared Reset sits on the tool: top-right of the tool's own box (shell.js moves it there) */
+html body main .lti-reset-fl.lti-reset-fl{float:right;margin:0 0 8px 12px!important;position:relative;z-index:2}
+html body main .lti-reset-abs.lti-reset-abs{position:absolute!important;top:12px;right:12px;margin:0!important;z-index:2}
+/* footer: the glossy black box too: rounded corners, raised edge, same finish as every black box on the page */
+html body .lti-f{background-color:#111!important;background-image:linear-gradient(160deg,#4a4a4a 0%,#262626 30%,#141414 65%,#000 100%)!important;
+  border-radius:24px!important;margin:56px 10px 12px!important;overflow:hidden;
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.16),0 5px 0 #000,0 10px 18px rgba(0,0,0,.25)!important}
+html body .lti-f h2{text-transform:none!important}
+/* S14 buttons never touch what comes below them: the raised edge needs room */
+html body main :is(a.btn,.lti-btn,button.lti-prompt-all,button.lti-copy,.ez-btn,.pmbtn,button.showall,button.btn,a.go:not(.go-reset),button.go,.lti-share,.lv-pill:not(.lv-round),button.lti-copycode,button.lr-musecopy,.apps a.o){margin-bottom:20px}
+/* card titles follow the one title rule too: sentence case, never capitals */
+html body main a.g b,html body main a.g strong{text-transform:none!important}
+html body main button.lr-musecopy.lr-musecopy{margin-bottom:20px!important}
+/* the ask box's Copy sits on its own line under the words, not inside the sentence */
+html body .lti-ask button,html body main .lti-ask button.lti-copy.lti-copy{display:flex!important;width:max-content;max-width:100%;margin:14px 0 4px!important}
+/* the links page's free-checker cards: sentence case like every title, 48px at least */
+html body main .lti-freetools a{min-height:48px;text-transform:none!important;box-sizing:border-box}
+html body main .lti-freetools a b{text-transform:none!important}
