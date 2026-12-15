@@ -68,3 +68,10 @@ Look at lefttoit.com/prompt-maker/ and pick the one task that would save me the 
 [The 12 tasks Muse offers](https://lefttoit.com/guides/muse-menu/)
 
 [Every task](https://lefttoit.com/guides/)
+
+## Plain and optional affiliate prompts
+
+Use the plain prompt unless the reader explicitly chooses the affiliate version. Reading a guide or seeing a link is not opt-in.
+
+- [Car hire prompt choices](https://lefttoit.com/guides/car-hire-compare/index.md#optional-affiliate-prompt-ad): compare across providers; the Ad prompt can start with Discover Cars in the reader’s permitted booking browser.
+- [Hotel prompt choices](https://lefttoit.com/guides/hotel-shortlist/index.md#optional-affiliate-prompt-ad): compare across providers; the Ad prompt gives the reader the Expedia link when their action is needed. The assistant never opens it.

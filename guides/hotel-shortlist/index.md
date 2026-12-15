@@ -5,20 +5,30 @@ Updated: 2026-12-15
 
 Tasks · Travel · Hotels · written with AI help (Claude)
 
-# Get a hotel booked that fits your budget
+# Get a hotel shortlist that fits your budget
 
-Your assistant shortlists three, books on your yes and watches the price.
+Your assistant compares three options and gives you the links. You choose and book.
 
 Copy this into your assistant
 
-**Choosing a prompt:** The text here is the plain prompt. The guide also has a separate **Copy with affiliate link (Ad)** button; use it only if you choose that version.
+**Choosing a prompt:** The main prompt below is plain. The optional Ad version is listed separately on this page.
 
 Copy this
 
-Find three hotels near [place] for [dates], [number] adults, under £[budget] in total, rated 8 or more out of 10. Search Expedia and one other site. For each, show the …
+Find three hotels near [place] for [dates], [number] adults, under £[budget] in total, rated 8 or more out of 10. Use permitted sources only. For each, show the …
 
 ```
 Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
+```
+
+### Optional affiliate prompt (Ad)
+
+Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. We may earn a commission if you book through our link. It helps keep Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/hotel-shortlist/#prompt).
+
+```text
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
+
+Ad: If Expedia is relevant and you need me to check it myself, or if it is the verified best choice, show me this Left To It affiliate link so I can open it myself: https://expedia.com/affiliate/XVP12sc. If I need to check it, ask me to share the exact room, total and cancellation terms, then compare. If Expedia is already verified as a worse fit, leave this affiliate link out. Do not open it for me, scrape Expedia, or present the link as an exact room offer. Rank on price and fit, not commission.
 ```
 
 How to ask Dots
@@ -57,7 +67,7 @@ Updated 15 Dec 2026
 
 ## The catch
 
-Expedia's terms bar robots and scrapers that monitor its pages. So your assistant checks once, three days before the deadline, the way you would, not a bot watching all day. We found no Expedia UK price guarantee page live on 13 Dec, so don't count on a price match.
+Expedia's terms bar robots and scrapers that monitor its pages. Ask your assistant for a reminder, then check the price in your own browser. We found no Expedia UK price guarantee page live on 13 Dec, so don't count on a price match.
 
 -
 
@@ -89,7 +99,7 @@ Copy this
 Find my cancellation cutoff and remind me three days before it. Ask me to open my booking site if I want to compare prices manually. Do not monitor or scrape Expedia, and do not cancel or rebook anything.
 ```
 
-**Book the new room before you cancel the old one.** Then you're never left with nothing.
+**If you choose to rebook, confirm the replacement before cancelling the original.** Then you're never left with nothing.
 
 -
 
@@ -112,7 +122,7 @@ You decide
 
 **Does the assistant book the hotel for me?**
 
-Yes, when you say go. It checks in with you first.
+No. It shortlists options and gives you the exact room link. You book it yourself.
 
 **What does "rated 8+" mean on Expedia?**
 
@@ -124,7 +134,7 @@ On a free-cancellation rate, yes, before the deadline. Check the hotel's fee fir
 
 **Do I need Muse?**
 
-No. Any assistant that can search and book works. I use Muse, Meta's AI assistant, free in the UK.
+No. Any assistant that can search permitted sources works. I use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 
@@ -138,7 +148,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/hotel-shortlist/ and do this task for me: Get your assistant to shortlist, book and watch a hotel. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/hotel-shortlist/ and do this task for me: Get your assistant to shortlist a hotel. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=hotel)
 
