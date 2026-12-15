@@ -60,6 +60,11 @@
     return t;
   }
   var targets = links.map(function (a) { return box(document.getElementById(a.getAttribute('href').slice(1))); });
+  targets.forEach(function (t) { if (t) t.classList.add('lti-sec-target'); });
+  function sectionHash(h) {
+    return !h || !!document.getElementById(h.slice(1));
+  }
+
 
   function mark(i) {
     links.forEach(function (a, j) { if (j === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
@@ -76,7 +81,9 @@
       var p = t.closest('details:not([open])'); if (p) p.open = true;
       if (t.parentElement && t.parentElement.tagName === 'DETAILS' && t.tagName === 'SUMMARY') t.parentElement.open = true;
       t.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
-      if (history.replaceState) history.replaceState(null, '', location.pathname + location.search + location.hash.replace(/^#?$/, ''));
+      // Keep parameter hashes that hold tool settings. Ordinary section links are shareable.
+      if (history.replaceState && sectionHash(location.hash))
+        history.replaceState(history.state, '', location.pathname + location.search + a.getAttribute('href'));
       mark(i);
     });
   });
