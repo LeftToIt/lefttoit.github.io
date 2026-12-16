@@ -147,3 +147,5 @@ More guides
 [Left To It links and codes](https://lefttoit.com/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Compare bathroom drying](https://lefttoit.com/guides/shelly-bathroom-drying/)

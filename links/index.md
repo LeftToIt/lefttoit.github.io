@@ -5,6 +5,8 @@ Updated: 2026-12-15
 
 # Codes and links
 
+Looking for a phone plan? [Compare SIM-only deals](https://lefttoit.com/phone/) (free checker)
+
 Ad: our codes and links. Each card says what you get with ours or going direct. Same price either way.
 
 Came to save money? Start with the free [SIM checker](https://lefttoit.com/phone/) or [energy bill checker](https://lefttoit.com/energy/).
@@ -125,7 +127,7 @@ Ad Nomad eSIM, code BHPARGIDOAMO: US$5 off your first eSIM; we get US$5 credit. 
 
 Free checkers, no sign-up
 
-[Cheapest SIM-only deal we check Answer two questions, see what you would save](https://lefttoit.com/phone/)
+[Compare SIM-only deals See verified prices, actual bills and total cost](https://lefttoit.com/phone/)
 
 [Free energy bill checker Your bill, worked out in your browser](https://lefttoit.com/energy/)
 

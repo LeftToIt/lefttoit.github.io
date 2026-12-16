@@ -157,3 +157,5 @@ More guides
 [Left To It links and codes](https://lefttoit.com/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Check your TV standby cost](https://lefttoit.com/guides/shelly-tv-standby-cost/)

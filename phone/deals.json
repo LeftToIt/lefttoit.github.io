@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-15",
+ "checked": "2026-12-16",
  "schema_version": 2,
- "note": "Cheapest deals we verified for your data and contract length. 29 deals from 12 providers checked 15 Dec 2026.",
+ "note": "Cheapest deals we verified for your data and contract length. 29 deals from 12 providers checked 16 Dec 2026.",
  "deals": [
   {
    "id": "spusu-5",
@@ -16,7 +16,7 @@
    },
    "price_note": "Special Deal until 7 Jan 2027",
    "offer_ends": "2027-01-07",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -48,7 +48,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -81,7 +81,7 @@
     "fixed_term": true
    },
    "price_note": "Asda says no mid-contract price rises",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -112,7 +112,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -143,7 +143,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -176,7 +176,7 @@
     "fixed_term": true
    },
    "price_note": "half price for the first 3 months (then £9.95 from 13 Mar 2027)",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "intro_price": 4.98,
    "intro_months": 3,
    "price_after": "then £9.95/mo",
@@ -216,7 +216,7 @@
     "fixed_term": true
    },
    "price_note": "iD says no annual price rises",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -248,7 +248,7 @@
     "type": "none"
    },
    "data_note": "EU roaming up to 5GB.",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "esim": true,
    "eu_roaming": true,
    "price_after": "No set rise",
@@ -281,7 +281,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -314,7 +314,7 @@
    },
    "data_note": "eSIM only, UK only; £12 sale price for new eSIM customers ends 16 Dec 2026",
    "offer_ends": "2026-12-16",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -347,7 +347,7 @@
     "amount": 2.0,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "price_after": "£15.50/mo from Apr 2027",
    "cost": {
     "months": 12,
@@ -385,7 +385,7 @@
     "amount": 2.0,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "price_after": "£14.99/mo from Apr 2027, £16.99 from Apr 2028",
    "cost": {
     "months": 24,
@@ -434,7 +434,7 @@
     },
     "price_note": "Special Deal until 7 Jan 2027",
     "offer_ends": "2027-01-07",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -471,7 +471,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "price_after": "Fixed price",
     "cost": {
      "months": 12,
@@ -509,7 +509,7 @@
      "fixed_term": true
     },
     "price_note": "Asda says no mid-contract price rises",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -545,7 +545,7 @@
     "rise": {
      "type": "none"
     },
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -582,7 +582,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "price_after": "Fixed price",
     "cost": {
      "months": 12,
@@ -620,7 +620,7 @@
      "fixed_term": true
     },
     "price_note": "Asda says no mid-contract price rises",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -656,7 +656,7 @@
     "rise": {
      "type": "none"
     },
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -694,7 +694,7 @@
      "fixed_term": true
     },
     "price_note": "half price for the first 3 months (then £9.95 from 13 Mar 2027)",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "intro_price": 4.98,
     "intro_months": 3,
     "price_after": "then £9.95/mo",
@@ -739,7 +739,7 @@
      "fixed_term": true
     },
     "price_note": "iD says no annual price rises",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -776,7 +776,7 @@
      "type": "none"
     },
     "data_note": "EU roaming up to 5GB.",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "esim": true,
     "eu_roaming": true,
     "price_after": "No set rise",
@@ -816,7 +816,7 @@
      "fixed_term": true
     },
     "price_note": "half price for the first 3 months (then £9.95 from 13 Mar 2027)",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "intro_price": 4.98,
     "intro_months": 3,
     "price_after": "then £9.95/mo",
@@ -861,7 +861,7 @@
      "fixed_term": true
     },
     "price_note": "iD says no annual price rises",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -897,7 +897,7 @@
     "rise": {
      "type": "none"
     },
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -935,7 +935,7 @@
      "fixed_term": true
     },
     "price_note": "half price for the first 3 months (then £9.95 from 13 Mar 2027)",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "intro_price": 4.98,
     "intro_months": 3,
     "price_after": "then £9.95/mo",
@@ -980,7 +980,7 @@
      "fixed_term": true
     },
     "price_note": "iD says no annual price rises",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -1018,7 +1018,7 @@
     },
     "data_note": "eSIM only, UK only; £12 sale price for new eSIM customers ends 16 Dec 2026",
     "offer_ends": "2026-12-16",
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -1056,7 +1056,7 @@
      "amount": 2.0,
      "from": "2027-04-01"
     },
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "price_after": "£15.50/mo from Apr 2027",
     "cost": {
      "months": 12,
@@ -1099,7 +1099,7 @@
      "amount": 2.0,
      "from": "2027-04-01"
     },
-    "checked": "2026-12-15",
+    "checked": "2026-12-16",
     "price_after": "£14.99/mo from Apr 2027, £16.99 from Apr 2028",
     "cost": {
      "months": 24,
