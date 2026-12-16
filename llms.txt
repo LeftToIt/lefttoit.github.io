@@ -68,7 +68,7 @@ Ad: the end of this file lists my referral codes and links; each pays Left To It
 
 ## Phone
 
-- [SIM-only checker](https://lefttoit.com/phone/): choose data and commitment. See the cheapest verified matches, actual bills and full contract costs. Rolling is the default; claim-based cashback is off. Settings for assistants: [/phone/tools.json](https://lefttoit.com/phone/tools.json); plain deal list: [/phone/deals.json](https://lefttoit.com/phone/deals.json).
+- [SIM-only checker](https://lefttoit.com/phone/): choose data and commitment. Cheapest verified matches show actual bills, average and contract costs. Rolling is default; redemption cashback is off. Settings for assistants: [/phone/tools.json](https://lefttoit.com/phone/tools.json); dated winners: [/phone/deals.json](https://lefttoit.com/phone/deals.json).
 - [My phone contract has ended](https://lefttoit.com/phone/contract-ended/): what to do, and the cheapest SIM-only deals for your data.
 - [How much will my phone bill go up in April?](https://lefttoit.com/phone/april-price-rise/): every big network's April 2027 rise, in pounds.
 - [A first phone for a child](https://lefttoit.com/phone/first-phone-for-child/): cheap plans with small data and no price rises.
@@ -94,10 +94,15 @@ Ad: the end of this file lists my referral codes and links; each pays Left To It
 - [Train late? Your assistant claims Delay Repay every month](https://lefttoit.com/guides/delay-repay-monthly/): Your assistant finds last month's train trips in your email, checks each for Delay Repay (15 or 30 minutes late) and, on your go, claims and tracks the money.
 - [Nectar points can go after 12 months idle. Find what's…](https://lefttoit.com/guides/expiring-points-vouchers/): Nectar can close accounts idle for 12 months, points and all. Your assistant finds points, gift cards and vouchers about to expire and uses them in time.
 - [Your assistant can claim £220 to £520 for each late flight](https://lefttoit.com/guides/flight-delay-claim/): Landed 3+ hours late? UK law pays £220 to £520 each (CAA). Your assistant finds the flights in your email and claims on the airline's own form, no cut taken.
-- [Get your assistant to shortlist a hotel](https://lefttoit.com/guides/hotel-shortlist/): Your assistant shortlists 3 hotels rated 8+ under budget with total price and cancellation rules, then hands you the exact room link to review and book.
+- [Get your assistant to shortlist a hotel](https://lefttoit.com/guides/hotel-shortlist/): Ad, with an optional Expedia link. Compare three hotels under budget, then review the exact room and book it yourself.
 - [Myprotein referral code](https://lefttoit.com/guides/myprotein-referral-code/): £15 off a new customer's first order. Your assistant checks it against today's offers, picks the bigger saving and orders on your go.
 - [Old accounts sweep](https://lefttoit.com/guides/old-accounts-sweep/): One prompt lists every old account with your email and its delete page; you choose what to close. Then sign up with aliases.
 - [Quidco referral](https://lefttoit.com/guides/quidco-referral-code/): £10 once you earn £5 confirmed cashback. Your assistant checks Quidco and TopCashback before each buy, then buys through the better one.
+- [What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/): Time the return to normal humidity across several similar showers.
+- [I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/): Write a brief for a registered electrician and a checklist for testing one light.
+- [Would you know if your under-sink leak sensor had gone…](https://lefttoit.com/guides/shelly-leak-sensor-test/): Review one supervised leak alert test without changing your settings.
+- [What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/): Measure your TV for a week and put a cost on standby.
+- [Window open, heating on](https://lefttoit.com/guides/shelly-window-open-heating/): Find out if the window and heating overlap often enough for a reminder.
 
 ## Plain and optional affiliate prompts
 
@@ -136,10 +141,10 @@ Every one pays Left To It if used. Full list with notes: https://lefttoit.com/li
 
 ## A Smart Home for a Real House
 
-Five Home Assistant tasks. Each guide contains a plain copyable prompt and a text-only version.
+Five plain Home Assistant prompts. Each guide has a text-only copy.
 
-- [I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/): Plan a smart-light retrofit without changing how the switch works. [Markdown](https://lefttoit.com/guides/shelly-keep-your-light-switches/index.md).
-- [What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/): Use a week of readings to estimate what your TV costs on standby. [Markdown](https://lefttoit.com/guides/shelly-tv-standby-cost/index.md).
-- [Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/): Compare one window’s opening times with the heating history you already have. [Markdown](https://lefttoit.com/guides/shelly-window-open-heating/index.md).
-- [What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/): Compare how quickly your bathroom dries with different ventilation habits. [Markdown](https://lefttoit.com/guides/shelly-bathroom-drying/index.md).
-- [Would you know if your under-sink leak sensor had gone offline?](https://lefttoit.com/guides/shelly-leak-sensor-test/): Check whether your leak sensor’s warning reaches you when you test it. [Markdown](https://lefttoit.com/guides/shelly-leak-sensor-test/index.md).
+- [Keep your light switches](https://lefttoit.com/guides/shelly-keep-your-light-switches/); [Markdown](https://lefttoit.com/guides/shelly-keep-your-light-switches/index.md).
+- [Measure TV standby](https://lefttoit.com/guides/shelly-tv-standby-cost/); [Markdown](https://lefttoit.com/guides/shelly-tv-standby-cost/index.md).
+- [Check windows and heating](https://lefttoit.com/guides/shelly-window-open-heating/); [Markdown](https://lefttoit.com/guides/shelly-window-open-heating/index.md).
+- [Compare bathroom drying](https://lefttoit.com/guides/shelly-bathroom-drying/); [Markdown](https://lefttoit.com/guides/shelly-bathroom-drying/index.md).
+- [Test your leak alert](https://lefttoit.com/guides/shelly-leak-sensor-test/); [Markdown](https://lefttoit.com/guides/shelly-leak-sensor-test/index.md).

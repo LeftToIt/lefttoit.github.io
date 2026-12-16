@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-insurance-renewal/
-Updated: 2026-12-15
+Updated: 2026-12-16
 
 Tasks · Bills · Car insurance · written with AI help (Claude)
 
@@ -16,7 +16,7 @@ Copy this
 Find my car insurance renewal date in my connected email. Thirty days before it, remind me and get three like-for-like quotes: same cover, same excess, same drivers, …
 
 ```
-Find my car insurance renewal date in my connected email. Thirty days before it, remind me and get three like-for-like quotes: same cover, same excess, same drivers, same add-ons. Show each price with a link to the quote and what's different. Check the details on my renewal match what I've told you: mileage, where the car is kept overnight, drivers, job and any claims. Flag anything that's wrong. Put the cheapest like-for-like quote first, say which you'd pick and why, then check in with me.
+Find my car insurance renewal date in my connected email. Thirty days before it, remind me and get three like-for-like quotes: same cover, same excess, same drivers, same add-ons. Show each price with a link to the quote and what's different. Check the details on my renewal match what I've told you: mileage, where the car is kept overnight, drivers, occupation and any claims. Flag anything that's wrong. Put the cheapest like-for-like quote first, say which you'd pick and why, then check in with me.
 ```
 
 How to ask Dots
@@ -26,7 +26,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again every week. Find my car insurance renewal date in my connected email. Thirty days before it, remind me and get three like-for-like quotes: same cover, same excess, same drivers, same add-ons. Show each price with a link to the quote and what's different. Check the details on my renewal match what I've told you: mileage, where the car is kept overnight, drivers, job and any claims. Flag anything that's wrong. Put the cheapest like-for-like quote first, say which you'd pick and why, then check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Make this an ongoing dot and run it now, then again every week. Find my car insurance renewal date in my connected email. Thirty days before it, remind me and get three like-for-like quotes: same cover, same excess, same drivers, same add-ons. Show each price with a link to the quote and what's different. Check the details on my renewal match what I've told you: mileage, where the car is kept overnight, drivers, occupation and any claims. Flag anything that's wrong. Put the cheapest like-for-like quote first, say which you'd pick and why, then check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
 [You do this](https://lefttoit.com/guides/car-insurance-renewal/#do)
@@ -39,9 +39,9 @@ Make this an ongoing dot and run it now, then again every week. Find my car insu
 
 Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
-Updated 15 Dec 2026
+Updated 16 Dec 2026
 
-Not tried at home yet · Checked 15 Dec
+Not tried at home yet · Checked 16 Dec
 
 Source: [FCA](https://www.fca.org.uk/news/press-releases/fca-confirms-measures-protect-customers-loyalty-penalty-home-motor-insurance-markets), checked 13 Dec.
 
@@ -165,13 +165,13 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 30**
+**Show all 35**
 
 [Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
 
 [Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
 
-[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+[Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
@@ -183,7 +183,7 @@ More guides
 
 [Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
 
-[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+[Guide can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
 [Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
 
@@ -196,6 +196,16 @@ More guides
 [Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+
+[Guide What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+
+[Guide Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/)
+
+[Guide What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
+
+[Guide Would you know if your under-sink leak sensor had gone offline?](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

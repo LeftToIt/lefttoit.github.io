@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/ai-assistants-compared/
-Updated: 2026-12-15
+Updated: 2026-12-16
 
 Start here · Personal AI assistants compared · written with AI help (Claude)
 
@@ -73,7 +73,7 @@ Cost a month in the UK, cheapest first. [Meta, Amazon, Microsoft, OpenAI and xAI
 
 These are assistants that do tasks for you, not just chat: they check, book, buy and follow up, asking you first. Checked 13 December 2026.
 
-Updated 15 Dec 2026
+Updated 16 Dec 2026
 
 -
 
@@ -113,7 +113,7 @@ Prices in $ are billed in US dollars, so the pound figure moves with the exchang
 
 ## Where do these facts come from?
 
-Read 13 December 2026: [Muse plans (Meta help)](https://www.meta.com/help/subscriptions/1021145227643680/), [Muse's 100 million free tokens](https://www.roborhythms.com/is-meta-muse-free/), [Alexa+ in the UK (TechRadar, 19 Mar)](https://www.techradar.com/home/smart-home/tough-night-for-chelsea-mate-amazon-alexa-has-arrived-in-the-uk-and-its-got-more-than-just-a-british-accent), [Alexa+ price and Prime (GB News)](https://www.gbnews.com/tech/amazon-alexa-plus-uk-release-date-price), [Copilot UK prices (Microsoft)](https://www.microsoft.com/en-gb/copilot/pricing/individuals), [Copilot Tasks (Microsoft)](https://www.microsoft.com/en-us/microsoft-copilot/blog/?p=7226), [dots reaches the UK (9to5Google, 2 Dec)](https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/), [Claude Pro and Cowork UK prices](https://aitoolsreview.co.uk/insights/claude-cowork-pricing), [Duet opens in 150 countries, UK "next" (9to5Mac, 10 Dec)](https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries), [Grok Bot plans (Engadget)](https://engadget.com/2309308/spacexai-grok-bot-availability-plans), [Gemini Task countries (Google help)](https://support.google.com/gemini/answer/17094507?hl=en-GB), [Personal Computer for all Macs (Perplexity)](https://perplexity.ai/hub/blog/personal-computer-is-available-to-all-mac-users), [Manus prices (Manus help)](https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus), [Poke review (Unite.AI)](https://www.unite.ai/poke-review/), [Lindy prices](https://lindy.ai/pricing), [OpenClaw](https://openclaw.ai/).
+Read 13 December 2026: [Muse plans (Meta help)](https://www.meta.com/help/subscriptions/1021145227643680/), [Alexa+ in the UK (TechRadar, 19 Mar)](https://www.techradar.com/home/smart-home/tough-night-for-chelsea-mate-amazon-alexa-has-arrived-in-the-uk-and-its-got-more-than-just-a-british-accent), [Alexa+ price and Prime (GB News)](https://www.gbnews.com/tech/amazon-alexa-plus-uk-release-date-price), [Copilot UK prices (Microsoft)](https://www.microsoft.com/en-gb/copilot/pricing/individuals), [Copilot Tasks (Microsoft)](https://www.microsoft.com/en-us/microsoft-copilot/blog/?p=7226), [dots reaches the UK (9to5Google, 2 Dec)](https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/), [Claude Pro and Cowork UK prices](https://aitoolsreview.co.uk/insights/claude-cowork-pricing), [Duet opens in 150 countries, UK "next" (9to5Mac, 10 Dec)](https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries), [Grok Bot plans (Engadget)](https://engadget.com/2309308/spacexai-grok-bot-availability-plans), [Gemini Task countries (Google help)](https://support.google.com/gemini/answer/17094507?hl=en-GB), [Personal Computer for all Macs (Perplexity)](https://perplexity.ai/hub/blog/personal-computer-is-available-to-all-mac-users), [Manus prices (Manus help)](https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus), [Poke review (Unite.AI)](https://www.unite.ai/poke-review/), [Lindy prices](https://lindy.ai/pricing), [OpenClaw](https://openclaw.ai/).
 
 -
 
@@ -128,6 +128,8 @@ Ask it straight out.
 Then give it a first task: **[find money you're owed →](https://lefttoit.com/guides/find-money-owed/)**
 
 ## FAQ
+
+**Checked today, 16 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -154,7 +156,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## Key facts
 
-**TL;DR:** Ten of these 13 work in the UK, and only Muse is free with nothing else to pay.
+**TL;DR:** Ten of these 13 work in the UK, and Muse is free with nothing else to pay (Manus has a free plan too, with daily limits).
 
 **More**
 
@@ -174,9 +176,9 @@ More guides
 
 [Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
 
-**Show all 30**
+**Show all 35**
 
-[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+[Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
@@ -192,7 +194,7 @@ More guides
 
 [Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
 
-[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+[Guide can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
 [Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
 
@@ -205,6 +207,16 @@ More guides
 [Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+
+[Guide What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+
+[Guide Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/)
+
+[Guide What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
+
+[Guide Would you know if your under-sink leak sensor had gone offline?](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

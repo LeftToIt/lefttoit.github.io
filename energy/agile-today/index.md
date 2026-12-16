@@ -21,13 +21,13 @@ On Octopus Agile? Pick your region to see today's cheapest two hours.
 
 Today's cheapest hours
 
-Cheapest today: **22:00 to 00:00**, 23.3p a kWh.
+Cheapest today: **04:00 to 06:00**, 21.3p a kWh.
 
 Cheapest two hours. Dashed line: the price cap now (GB average).
 
 Agile is Octopus's tariff whose price changes every half hour. **We don't want your data:** it runs in your browser.
 
-**29.9p** average **22.6p** lowest **47.7p** highest
+**28.5p** average **20.6p** lowest **45.4p** highest
 
 -
 
@@ -45,7 +45,7 @@ Every morning at 7am, read lefttoit.com/energy/agile-today/?region=A and tell me
 
 Updated 14 Dec 2026
 
-14 Dec 2026. Prices a kWh, including VAT, from Octopus Energy's public prices, read 23:53 UK time. Ofgem cap: 1 October to 31 December 2026.
+16 Dec 2026. Prices a kWh, including VAT, from Octopus Energy's public prices, read 09:40 UK time. Ofgem cap: 1 October to 31 December 2026.
 
 [Would Agile cost you less? Check on your usage](https://lefttoit.com/energy/tariff/)
 
@@ -53,20 +53,20 @@ Updated 14 Dec 2026
 
 | Region | Cheapest 2 hours | Then | Average |
 | --- | --- | --- | --- |
-| East Midlands | 22:00 to 00:00 | 22.0p | 28.5p |
-| Eastern England | 22:00 to 00:00 | 23.3p | 29.9p |
-| London | 22:00 to 00:00 | 22.0p | 28.2p |
-| Merseyside and North Wales | 22:00 to 00:00 | 24.6p | 31.4p |
-| North East England | 22:00 to 00:00 | 23.3p | 29.7p |
-| North Scotland | 22:00 to 00:00 | 27.1p | 34.2p |
-| North West England | 22:00 to 00:00 | 23.3p | 29.7p |
-| South East England | 22:00 to 00:00 | 24.6p | 31.2p |
-| South Scotland | 22:00 to 00:00 | 23.3p | 29.9p |
-| South Wales | 22:00 to 00:00 | 24.6p | 31.2p |
-| South West England | 22:00 to 00:00 | 25.8p | 32.6p |
-| Southern England | 22:00 to 00:00 | 23.3p | 29.7p |
-| West Midlands | 22:00 to 00:00 | 23.3p | 29.7p |
-| Yorkshire | 22:00 to 00:00 | 22.0p | 28.4p |
+| East Midlands | 04:00 to 06:00 | 20.1p | 27.2p |
+| Eastern England | 04:00 to 06:00 | 21.3p | 28.5p |
+| London | 04:00 to 06:00 | 20.1p | 26.9p |
+| Merseyside and North Wales | 04:00 to 06:00 | 22.4p | 29.9p |
+| North East England | 04:00 to 06:00 | 21.3p | 28.4p |
+| North Scotland | 04:00 to 06:00 | 24.8p | 32.7p |
+| North West England | 04:00 to 06:00 | 21.3p | 28.4p |
+| South East England | 04:00 to 06:00 | 22.4p | 29.8p |
+| South Scotland | 04:00 to 06:00 | 21.3p | 28.5p |
+| South Wales | 04:00 to 06:00 | 22.4p | 29.8p |
+| South West England | 04:00 to 06:00 | 23.6p | 31.1p |
+| Southern England | 04:00 to 06:00 | 21.3p | 28.4p |
+| West Midlands | 04:00 to 06:00 | 21.3p | 28.4p |
+| Yorkshire | 04:00 to 06:00 | 20.1p | 27.1p |
 
 ## What is Agile?
 
@@ -80,11 +80,11 @@ Today's figures for every region as plain data: [today.json](https://lefttoit.co
 
 ### When is Octopus Agile cheapest today?
 
-In Eastern England, 22:00 to 00:00 at 23.3p a kWh on average (14 Dec). Every region is in the table below.
+In Eastern England, 04:00 to 06:00 at 21.3p a kWh on average (16 Dec). Every region is in the table below.
 
 ### What does Agile cost on average today?
 
-29.9p a kWh in Eastern England, against the 26.32p price cap (GB average, 1 October to 31 December 2026). Range 22.6p to 47.7p.
+28.5p a kWh in Eastern England, against the 26.32p price cap (GB average, 1 October to 31 December 2026). Range 20.6p to 45.4p.
 
 ### When are tomorrow's Agile prices out?
 

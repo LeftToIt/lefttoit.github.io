@@ -1,5 +1,7 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
 Source: https://lefttoit.com/
-Updated: 2026-12-14
+Updated: 2026-12-16
 
 # Let your AI assistant do the money admin.
 
@@ -20,6 +22,8 @@ About 1 minute, in [Muse](https://muse.ai/) (Meta's free AI assistant), [Claude]
 [See one example](https://lefttoit.com/#story)
 
 [Browse tasks](https://lefttoit.com/guides/)
+
+[Compare SIM-only deals](https://lefttoit.com/phone/)
 
 Fair. Private. Free.
 
@@ -125,11 +129,13 @@ Pick one.
 
 **Free checkers:** [Energy bill](https://lefttoit.com/energy/)
 
-[SIM deals](https://lefttoit.com/phone/)
+[Compare SIM-only deals](https://lefttoit.com/phone/)
 
 [Flight delay](https://lefttoit.com/flight-delay/)
 
 [Sign-up bonuses](https://lefttoit.com/bonuses/)
+
+**Car hire:** [Compare car hire guide](https://lefttoit.com/guides/car-hire-compare/) Ad [Compare on Discover Cars](https://www.discovercars.com/?a_aid=lefttoit) [Discover Cars (plain link)](https://www.discovercars.com/)
 
 [See all the tasks](https://lefttoit.com/guides/)
 
@@ -155,7 +161,7 @@ Then you know. You can ask it to check again every month.
 
 Some links and codes pay us a small fee, and each one is clearly labelled. Every task works without them.
 
-Updated 14 Dec 2026
+Updated 16 Dec 2026
 
 ## Ask your own assistant
 

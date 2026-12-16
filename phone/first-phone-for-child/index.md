@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/phone/first-phone-for-child/
-Updated: 2026-12-15
+Updated: 2026-12-16
 
-Checked 15 Dec 2026
+Checked 16 Dec 2026
 
 # First phone for my child: which plan?
 
@@ -29,13 +29,13 @@ How long do you want to commit?
 
 What kind of plan?
 
-Cheapest deals we verified for your data and contract length. 29 deals from 12 providers checked 15 Dec 2026.
+Cheapest deals we verified for your data and contract length. 29 deals from 12 providers checked 16 Dec 2026.
 
 **How we compare prices**
 
 We add upfront costs and actual bills, including introductory prices and known rises. Fixed plans use the full contract. Rolling plans compare 12 months at today’s terms, with no 12-month commitment. Cashback paid later and gift cards do not reduce the main price.
 
-Cheapest deals we verified for your data and contract length. 29 deals from 12 providers checked 15 Dec 2026.
+Cheapest deals we verified for your data and contract length. 29 deals from 12 providers checked 16 Dec 2026.
 
 Cheapest verified offers |
 
@@ -94,7 +94,7 @@ Paste this into your assistant, such as Muse (Meta’s free AI assistant):
 
 My child is getting their first phone. Use lefttoit.com/phone/first-phone-for-child to find a cheap 30-day SIM-only plan with about 15GB, and tell me how to turn on content blocks and a spend cap on that network. Check in with me before you order anything.
 
-Checked 15 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
+Checked 16 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
 
 ## Ask your own assistant
 
@@ -103,3 +103,5 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 **See the prompt**
 
 Look at lefttoit.com/phone/first-phone-for-child/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
+
+**Done? Next:**[Compare SIM-only plans](https://lefttoit.com/phone/)

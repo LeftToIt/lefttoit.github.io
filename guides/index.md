@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/
-Updated: 2026-12-15
+Updated: 2026-12-16
 
 Left To It guides · written with AI help (Claude)
 
@@ -25,7 +25,7 @@ Left To It guides · written with AI help (Claude)
 
 What Muse, Meta's AI assistant, offers, what it won't mention, and how to make it stronger. Exact prompts, real results.
 
-Updated 15 Dec 2026
+Updated 16 Dec 2026
 
 Start here
 
@@ -49,16 +49,21 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Bills ### Living alone? Get 25% off council tax, and check your band Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
 - [Bills ### Can my car insurance renewal cost more than a new customer… My Admiral link. Since 1 Jan 2022 your renewal can't cost more than a new customer pays (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
 
-**Show all 12**
+**Show all 17**
 
 - [Bills ### Am I missing a benefit? Check, plus the £150 Warm Home Discount The Warm Home Discount is £150 off your electricity bill this winter (GOV.UK).Bills](https://lefttoit.com/guides/benefits-grants-check/)
-- [Travel ### can my AI assistant find and book a hotel rated 8+ under budget? My Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget, books on your go.Travel](https://lefttoit.com/guides/hotel-shortlist/)
+- [Travel ### can my AI assistant shortlist hotels rated 8+ under budget? My Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
 - [Travel ### Your assistant can claim £220 to £520 for each late flight Landed 3+ hours late? UK law pays £220 to £520 each.Travel](https://lefttoit.com/guides/flight-delay-claim/)
 - [Travel ### Can my AI assistant book a restaurant table for me? Yes Copy one prompt: your assistant finds three restaurants with menus, prices and free tables, books your pick.Travel](https://lefttoit.com/guides/book-a-table/)
 - [Money back ### Train 15 minutes late? Delay Repay can pay 25% of your single A monthly task for your AI assistant. It finds last month's train journeys in your email.Money back](https://lefttoit.com/guides/delay-repay-monthly/)
 - [Money back ### Nectar points can go after 12 months with none earned or spent Nectar can close an account with no points earned or spent for 12 months, and the points go with it.Money back](https://lefttoit.com/guides/expiring-points-vouchers/)
 - [Money back ### Myprotein referral code My Myprotein referral code: £15 off a new customer's first order.Money back](https://lefttoit.com/guides/myprotein-referral-code/)
 - [Money back ### Quidco referral My Quidco referral link. £10 bonus once you earn £5 confirmed cashback.Money back](https://lefttoit.com/guides/quidco-referral-code/)
+- [Smart home ### I wish I’d known about Shelly before I bought smart bulbs Write a brief for a registered electrician and a checklist for testing one light.Smart home](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+- [Smart home ### What does your TV cost when it’s off? Measure your TV for a week and put a cost on standby.Smart home](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+- [Smart home ### Window open, heating on Find out if the window and heating overlap often enough for a reminder.Smart home](https://lefttoit.com/guides/shelly-window-open-heating/)
+- [Smart home ### What dries your bathroom fastest after a shower? Time the return to normal humidity across several similar showers.Smart home](https://lefttoit.com/guides/shelly-bathroom-drying/)
+- [Smart home ### Would you know if your under-sink leak sensor had gone offline? Review one supervised leak alert test without changing your settings.Smart home](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
 Codes
 
@@ -75,7 +80,7 @@ Tasks and builds
 
 A task before you book, and the real numbers from a house with solar.
 
-- [Deposit and excess beside each price ### compare car hire with your AI assistant before you book Our paid DiscoverCars link. A copy-and-paste prompt that has your AI assistant compare car hire for your trip, flag the deposit and excess.Car hire](https://lefttoit.com/guides/car-hire-compare/)
+- [Deposit and excess beside each price ### Use your own AI assistant to find car hire Use your personal AI assistant to compare car hire for your dates, then check the payment and cancellation terms before you book.Car hire](https://lefttoit.com/guides/car-hire-compare/)
 - [23 kWh battery, planned by Predbat ### solar, a big battery and Octopus smart tariffs run by Predbat My Octopus refer-a-friend link. Solar, a 23 kWh battery and Octopus Agile then Flux, run by Predbat.Solar](https://lefttoit.com/guides/solar-battery-predbat/)
 
 Part 2

@@ -1,5 +1,7 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
 Source: https://lefttoit.com/prompt-maker/
-Updated: 2026-12-14
+Updated: 2026-12-16
 
 Free · Works on your phone
 
@@ -44,6 +46,8 @@ You can search my email. Draft anything that needs sending, but don't send it. C
 Meta's free AI assistant.
 
 We don't want your data: nothing you pick or type leaves this page.
+
+We may earn a commission if you book through our link. This helps keep Left To It free.
 
 [Open Muse](https://muse.ai/)
 

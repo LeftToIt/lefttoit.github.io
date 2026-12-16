@@ -66,6 +66,18 @@
   }
 
 
+  // Keep the selected heading active until the reader scrolls away.
+  var selected=-1;
+  // An observer can report an intermediate heading during a jump.
+  // Only user scrolling relinquishes the explicitly selected destination.
+  function releaseSelection() { selected=-1; }
+  addEventListener('wheel',releaseSelection,{passive:true});
+  addEventListener('touchmove',releaseSelection,{passive:true});
+  addEventListener('pointerdown',function(e){ if (!nav.contains(e.target)) releaseSelection(); });
+  addEventListener('keydown',function(e){
+    if (['ArrowDown','ArrowUp','PageDown','PageUp','Home','End',' ','Tab'].indexOf(e.key)>=0) releaseSelection();
+  });
+  addEventListener('hashchange',releaseSelection);
   function mark(i) {
     links.forEach(function (a, j) { if (j === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
     var a = links[i]; if (!a) return;
@@ -84,7 +96,7 @@
       // Keep parameter hashes that hold tool settings. Ordinary section links are shareable.
       if (history.replaceState && sectionHash(location.hash))
         history.replaceState(history.state, '', location.pathname + location.search + a.getAttribute('href'));
-      mark(i);
+      selected=i; mark(i);
     });
   });
 
@@ -92,6 +104,7 @@
     var seen = targets.map(function () { return false; });
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) { var i = targets.indexOf(e.target); if (i >= 0) seen[i] = e.isIntersecting; });
+      if (selected>=0) return;
       var i = seen.lastIndexOf(true); if (i >= 0) mark(i);
     }, { rootMargin: '-35% 0px -55% 0px' });
     targets.forEach(function (t) { if (t) io.observe(t); });

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-hire-compare/
-Updated: 2026-12-15
+Updated: 2026-12-16
 
 Tasks · Compare car hire · written with AI help (Claude)
 
@@ -13,7 +13,9 @@ Copy this into your assistant
 
 **Choosing a prompt:** The main prompt below is plain. The optional Ad version is listed separately on this page.
 
-Copy this
+Plain prompt
+
+Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you …
 
 ```
 Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
@@ -29,15 +31,19 @@ Find three car-hire options for [pickup and return locations, dates and local ti
 Ad: When you search Discover Cars, please start with this Left To It affiliate link in my browser if your tools and the site allow it: https://www.discovercars.com/?a_aid=lefttoit. If you cannot use that link in the browser where I will book, show it to me and let me choose whether to open it. Do not rewrite the link or assume another app or browser will credit Left To It. Use other sources if they give better options.
 ```
 
+We may earn a commission if you book through our link. It helps keep Left To It free.
+
 How to ask Dots
 
 ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
 
-Copy for Dots
+Plain prompt for Dots
 
 ```
-Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying. Run this once. Ask me separately before scheduling a follow-up.
+Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying. Run this once. If I want follow-up monitoring, ask me separately. Do not request a refund, send mail or use a saved password without my approval.
 ```
+
+We may earn a commission if you book through this link.
 
 [You do this](https://lefttoit.com/guides/car-hire-compare/#do)
 
@@ -73,7 +79,7 @@ Source: [Which?, June 2024](https://www.which.co.uk/policy-and-insight/article/w
 
 Ad DiscoverCars link **[discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)** [or go to DiscoverCars directly](https://www.discovercars.com/)
 
-Updated 15 Dec 2026
+Updated 16 Dec 2026
 
 The total price is what you pay. The deposit is money the supplier may hold, and the excess is what you may owe on a covered claim. Check all three separately.
 
@@ -97,9 +103,7 @@ You do this
 
 ### 2 You book, it keeps watch
 
-- Book your pick (Ad: through my link, [discovercars.com](https://www.discovercars.com/?a_aid=lefttoit)
-
-[or go to DiscoverCars directly](https://www.discovercars.com/), if you like).
+- Book your pick (Ad: through my link, [discovercars.com](https://www.discovercars.com/?a_aid=lefttoit), if you like).
 - Let your assistant find the confirmation email.
 - Check the exact local cancellation cutoff and refund terms on your offer and voucher. For Discover Cars bookings, use My Booking and check whether you’ll get booking credit or can request a refund.
 
@@ -146,6 +150,8 @@ This prompt stops at the shortlist. You check the terms and book.
 
 No. The prompt is for your own assistant, or you can use Discover Cars’ AI Search directly.
 
+**Checked today, 16 Dec:** My DiscoverCars link and Muse's sign-up page work.
+
 Ad
 
 Our paid DiscoverCars link: [discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)
@@ -158,9 +164,11 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/car-hire-compare/, then compare car hire for my dates and show me total price, deposit and excess for each. Check in with me before you buy, switch or send anything.
+Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=carhire)
+
+We may earn a commission if you book through this link.
 
 ## Get next week's task.
 
@@ -177,6 +185,8 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 **Before you book** Check the accepted card, deposit and cancellation deadline on the offer before you book.
 
+**TL;DR:** Get three options for your trip, with the price and terms side by side. You choose and book.
+
 Time 5 minutes
 
 Needs Locations, dates, driver’s age and country of residence
@@ -191,7 +201,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 30**
+**Show all 35**
 
 [Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
 
@@ -209,7 +219,7 @@ More guides
 
 [Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
 
-[Guide can my AI assistant find and book a hotel rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+[Guide can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
 [Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
 
@@ -222,6 +232,16 @@ More guides
 [Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+
+[Guide What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+
+[Guide Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/)
+
+[Guide What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
+
+[Guide Would you know if your under-sink leak sensor had gone offline?](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

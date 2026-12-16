@@ -1144,3 +1144,6 @@ html body .lti-ask button,html body main .lti-ask button.lti-copy.lti-copy{displ
 /* the links page's free-checker cards: sentence case like every title, 48px at least */
 html body main .lti-freetools a{min-height:48px;text-transform:none!important;box-sizing:border-box}
 html body main .lti-freetools a b{text-transform:none!important}
+
+/* Long fact labels share the same card as numeric highlights. */
+@media(max-width:480px){html body main .lti-facts .stat b{max-width:100%;font-size:clamp(24px,7vw,32px);white-space:normal;overflow-wrap:anywhere;box-sizing:border-box}}

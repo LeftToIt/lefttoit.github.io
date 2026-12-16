@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/phone/april-price-rise/
-Updated: 2026-12-15
+Updated: 2026-12-16
 
-Checked 15 Dec 2026
+Checked 16 Dec 2026
 
 # How much will my phone bill go up in April?
 
@@ -35,13 +35,13 @@ How long do you want to commit?
 
 What kind of plan?
 
-Cheapest deals we verified for your data and contract length. 29 deals from 12 providers checked 15 Dec 2026.
+Cheapest deals we verified for your data and contract length. 29 deals from 12 providers checked 16 Dec 2026.
 
 **How we compare prices**
 
 We add upfront costs and actual bills, including introductory prices and known rises. Fixed plans use the full contract. Rolling plans compare 12 months at today’s terms, with no 12-month commitment. Cashback paid later and gift cards do not reduce the main price.
 
-Cheapest deals we verified for your data and contract length. 29 deals from 12 providers checked 15 Dec 2026.
+Cheapest deals we verified for your data and contract length. 29 deals from 12 providers checked 16 Dec 2026.
 
 Cheapest verified offers |
 
@@ -91,7 +91,7 @@ Your contract summary and the letter or email your provider sends before April. 
 
 **How sure are these amounts?**
 
-They’re the published amounts for plans started on the dates shown, from public listings checked 15 Dec 2026. Older plans may use a percentage instead. Your own letter wins.
+They’re the published amounts for plans started on the dates shown, from public listings checked 16 Dec 2026. Older plans may use a percentage instead. Your own letter wins.
 
 **We don’t want your data**
 
@@ -103,7 +103,7 @@ Paste this into your assistant, such as Muse (Meta’s free AI assistant):
 
 Find my phone provider’s price change email or letter. Tell me what I’ll pay from April 2027. Then use lefttoit.com/phone/april-price-rise to check if a SIM-only deal with no rise would cost less. Check in with me before you order or switch anything.
 
-Checked 15 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
+Checked 16 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
 
 ## Ask your own assistant
 
@@ -112,3 +112,5 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 **See the prompt**
 
 Look at lefttoit.com/phone/april-price-rise/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
+
+**Done? Next:**[Check your contract terms](https://lefttoit.com/guides/broadband-mobile-contract-end/)

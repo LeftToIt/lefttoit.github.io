@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/hotel-shortlist/
-Updated: 2026-12-15
+Updated: 2026-12-16
 
 Tasks · Travel · Hotels · written with AI help (Claude)
 
@@ -13,9 +13,9 @@ Copy this into your assistant
 
 **Choosing a prompt:** The main prompt below is plain. The optional Ad version is listed separately on this page.
 
-Copy this
+Plain prompt
 
-Find three hotels near [place] for [dates], [number] adults, under £[budget] in total, rated 8 or more out of 10. Use permitted sources only. For each, show the …
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room …
 
 ```
 Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
@@ -31,15 +31,19 @@ Find three hotels near [place] for [dates] for [number] adults, under £[total b
 Ad: If Expedia is relevant and you need me to check it myself, or if it is the verified best choice, show me this Left To It affiliate link so I can open it myself: https://expedia.com/affiliate/XVP12sc. If I need to check it, ask me to share the exact room, total and cancellation terms, then compare. If Expedia is already verified as a worse fit, leave this affiliate link out. Do not open it for me, scrape Expedia, or present the link as an exact room offer. Rank on price and fit, not commission.
 ```
 
+We may earn a commission if you book through our link. It helps keep Left To It free.
+
 How to ask Dots
 
 ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
 
-Copy for Dots
+Plain prompt for Dots
 
 ```
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying. Run this once. Ask me separately before scheduling a follow-up.
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
 ```
+
+We may earn a commission if you book through this link.
 
 [You do this](https://lefttoit.com/guides/hotel-shortlist/#do)
 
@@ -49,11 +53,13 @@ Find three hotels near [place] for [dates] for [number] adults, under £[total b
 
 [Key facts](https://lefttoit.com/guides/hotel-shortlist/#facts)
 
-On Expedia's 10-point scale, 8.2 shows as "Very good", 8.6 "Excellent" and 9.4 "Exceptional" ([Expedia, checked 13 Dec](https://www.expedia.co.uk/deals/free-cancellation)).
-
 Ad Expedia link **[expedia.com/affiliate/XVP12sc](https://expedia.com/affiliate/XVP12sc)** [or go to Expedia directly](https://www.expedia.co.uk/)
 
-Updated 15 Dec 2026
+Updated 16 Dec 2026
+
+Not tried at home yet · Checked 16 Dec
+
+On Expedia's 10-point scale, 8.2 shows as "Very good", 8.6 "Excellent" and 9.4 "Exceptional" ([Expedia, checked 13 Dec](https://www.expedia.co.uk/deals/free-cancellation)).
 
 -
 
@@ -79,7 +85,7 @@ You do this
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/hotel-shortlist/#prompt)
 
-### 2 You say go, it books
+### 2 Review and book it yourself
 
 Copy this
 
@@ -89,7 +95,7 @@ Show me the exact room link, final total and cancellation cutoff so I can review
 
 Ad: through my link, [Expedia (my link)](https://expedia.com/affiliate/XVP12sc), or direct at [expedia.co.uk](https://www.expedia.co.uk) or [hotels.com](https://uk.hotels.com).
 
-### 3 One price check before the deadline
+### 3 Set a cancellation reminder
 
 Needs your email connected, so it can read the confirmation (Muse can do this).
 
@@ -148,9 +154,11 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/hotel-shortlist/ and do this task for me: Get your assistant to shortlist a hotel. Show me what you find and check in with me before you buy, book or send anything.
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=hotel)
+
+We may earn a commission if you book through this link.
 
 ## Get next week's task.
 
@@ -167,6 +175,12 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 **8+** out of 10: "Very good" or better on Expedia. Three picks under budget
 
+**TL;DR:** Your assistant shortlists three hotels rated 8+ out of 10 under your budget.
+
+**More**
+
+You book. Ask it to remind you before the cancellation deadline. Cancel in Expedia's Trips, under "Change or cancel" (checked 13 Dec).
+
 Time 2 minutes to paste
 
 Needs Place, dates, guests, budget
@@ -181,13 +195,13 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 30**
+**Show all 35**
 
 [Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
 
 [Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
 
-[Guide compare car hire with your AI assistant before you book (UK, DiscoverCars)](https://lefttoit.com/guides/car-hire-compare/)
+[Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
@@ -212,6 +226,16 @@ More guides
 [Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+
+[Guide What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+
+[Guide Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/)
+
+[Guide What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
+
+[Guide Would you know if your under-sink leak sensor had gone offline?](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

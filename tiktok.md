@@ -107,7 +107,7 @@ Ad Nomad eSIM, code BHPARGIDOAMO: US$5 off your first eSIM; we get US$5 credit. 
 
 Free checkers, no sign-up
 
-[Cheapest SIM-only deal we check Answer two questions, see what you would save](https://lefttoit.com/phone/)
+[Compare SIM-only deals See verified prices, actual bills and total cost](https://lefttoit.com/phone/)
 
 [Free energy bill checker Your bill, worked out in your browser](https://lefttoit.com/energy/)
 
