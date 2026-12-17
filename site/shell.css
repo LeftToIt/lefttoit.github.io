@@ -1147,3 +1147,8 @@ html body main .lti-freetools a b{text-transform:none!important}
 
 /* Long fact labels share the same card as numeric highlights. */
 @media(max-width:480px){html body main .lti-facts .stat b{max-width:100%;font-size:clamp(24px,7vw,32px);white-space:normal;overflow-wrap:anywhere;box-sizing:border-box}}
+
+@media(max-width:900px){
+ .lti-h .lti-nav{flex-wrap:wrap;overflow:visible;mask-image:none;-webkit-mask-image:none}
+ .lti-h .lti-nav>a{min-height:44px}
+}
