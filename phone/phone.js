@@ -94,9 +94,9 @@
     return end > new Date(start.getFullYear(), start.getMonth(), 1) ? MON[+p[1] - 1] + ' ' + p[0] : null;
   }
 
-  function readHash() {
+  function readHash(hash) {
     var s = {};
-    location.hash.replace(/^#/, '').split('&').forEach(function (kv) {
+    (hash === undefined ? location.hash : hash).replace(/^#/, '').split('&').forEach(function (kv) {
       var i = kv.indexOf('='); if (i > 0) { try { s[decodeURIComponent(kv.slice(0, i))] = decodeURIComponent(kv.slice(i + 1)); } catch (_) {} }
     });
     return s;
@@ -318,8 +318,28 @@
   var checkers = Array.prototype.slice.call(document.querySelectorAll('.checker')).map(function (el) { return new Checker(el); });
   document.addEventListener('click', function (e) {
     var a=e.target.closest && e.target.closest('.qs a[href^="#"]');
-    if (!a || a.getAttribute('href').indexOf('=')===-1) return;
-    e.preventDefault(); location.hash=a.getAttribute('href');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var preset = readHash(a.getAttribute('href'));
+    var checker = checkers.find(function (c) { return c.root.hasAttribute('data-hash'); });
+    if (!checker || (!preset.term && !preset.need)) return;
+    e.preventDefault();
+    if (preset.term) {
+      checker.s.term = normalizeTerm(preset.term);
+      checker.s.norise = preset.term === 'norise';
+    }
+    if (preset.need) {
+      checker.s.need = preset.need;
+      var custom = checker.$('[name=need_custom]');
+      if (custom) custom.value = '';
+    }
+    if (checker.showMore) checker.showMore();
+    checker.update();
+    var results = checker.$('.results');
+    if (results) {
+      results.tabIndex = -1;
+      results.focus({ preventScroll: true });
+      results.scrollIntoView({ block: 'start' });
+    }
   });
   window.addEventListener('hashchange',function () {
     var h=readHash();
