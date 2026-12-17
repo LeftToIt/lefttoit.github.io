@@ -80,6 +80,7 @@ Ad: the end of this file lists my referral codes and links; each pays Left To It
 
 ## More free tools
 
+- [Tools](https://lefttoit.com/tools-directory/): Find Prompt maker, Sign-up bonuses, Easy wins and Flight delay money.
 - [Easy wins](https://lefttoit.com/easy/): Easy wins: codes and freebies that take 5 minutes (Airalo, Tapo, Myprotein, cashback sites, a free SIM, flight and train delay money). Paid links are marked Ad.
 - [Agile prices today](https://lefttoit.com/energy/agile-today/): Octopus Agile prices today: today's half-hourly prices for every region, the cheapest hours and the day's average. Plain data: [/energy/agile-today/today.json](https://lefttoit.com/energy/agile-today/today.json).
 - [Flight delay money](https://lefttoit.com/flight-delay/): Flight delay money: how much you are owed under UK and EU law for a late flight, by distance and hours late, with a claim letter to copy.
