@@ -3,9 +3,9 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/
 Updated: 2026-12-17
 
-# Let your AI assistant do the money admin.
+# Find refunds, cut bills and stay on top of renewals.
 
-For anyone with bills and no time: paste our words into the assistant on your phone. It digs, shows you, and waits for your yes.
+Pick a task and copy the prompt into your assistant. Check what it finds before you decide what to do.
 
 ```
 Search my connected email from the last three years for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for.
@@ -17,11 +17,11 @@ Search my connected email from the last three years for refunds promised but unp
 Search my connected email from the last three years for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. List each with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first.
 ```
 
-About 1 minute, in [Muse](https://muse.ai/) (Meta's free AI assistant), [Claude](https://claude.ai/) or [Gemini](https://gemini.google.com/). We never see your email.
-
-[See one example](https://lefttoit.com/#story)
+To search your inbox, your assistant needs email access you approve. If it cannot search email, find the booking and delay emails yourself and share only the relevant details.
 
 [Browse tasks](https://lefttoit.com/guides/)
+
+[See one example](https://lefttoit.com/#story)
 
 [Compare SIM-only deals](https://lefttoit.com/phone/)
 
@@ -43,9 +43,9 @@ Or a refund or cashback that never arrived. Checking means digging through years
 
 -
 
-You do two things
+Start with the prompt
 
-### 1. Connect your email.2. Paste one prompt.
+### Check what your assistant can access.
 
 [The prompt is at the top of the page.](https://lefttoit.com/#prompt) Paste it in, and the assistant does the rest.
 
