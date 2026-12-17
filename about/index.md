@@ -1,9 +1,13 @@
 Source: https://lefttoit.com/about/
-Updated: 2026-12-15
+Updated: 2026-12-17
 
 # Hi, I'm Dan.
 
-I live in London. I built Left To It to see how much AI assistants could take off my plate.
+Pick a task, copy the prompt and check the result before acting.
+
+[Choose a task](https://lefttoit.com/about/#choose-a-task)
+
+[Use the assistant you](https://lefttoit.com/about/#use-the-assistant-you-already-have)
 
 [The name](https://lefttoit.com/about/#the-name)
 
@@ -16,6 +20,16 @@ I live in London. I built Left To It to see how much AI assistants could take of
 [How it pays](https://lefttoit.com/about/#how-it-pays)
 
 [Why we're different](https://lefttoit.com/about/#h-diff)
+
+## Choose a task
+
+- [Find refunds in your email](https://lefttoit.com/guides/find-money-owed/)
+- [Compare your energy costs](https://lefttoit.com/energy/)
+- [Get ready for a renewal](https://lefttoit.com/guides/renewal-haggler/)
+
+## Use the assistant you already have
+
+Try a prompt in ChatGPT, Dots, Muse, Claude or Gemini. What it can do depends on the connections and permissions you have. If it cannot access your email or files, gather the relevant details yourself and share only what it needs. You can also use the [free tools](https://lefttoit.com/tools-directory/) directly.
 
 Then I got curious about how they work, and started building tools for the assistants too, not just the people using them. I'm a bit obsessed: AI lets me build things I never had time for before.
 
