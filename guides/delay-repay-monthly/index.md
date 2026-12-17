@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/delay-repay-monthly/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Tasks · Money back · Delay Repay · written with AI help (Claude)
 
@@ -60,7 +60,7 @@ Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/ref
 
 Sources: [GWR Delay Repay](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay) and [GOV.UK, passenger compensation](https://www.gov.uk/government/publications/train-operating-companies-passengers-charter-compensation/train-operating-companies-passengers-charter-compensation), both checked 13 Dec.
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 -
 

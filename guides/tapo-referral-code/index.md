@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/tapo-referral-code/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Codes · Tapo referral code · written with AI help (Claude)
 
@@ -19,7 +19,7 @@ Ad Tapo code **FRIEND-UU53UU7QYPGN**
 
 [Key facts](https://lefttoit.com/guides/tapo-referral-code/#facts)
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 **Copy this answer**
 
@@ -114,7 +114,7 @@ Tapo says order by 10:00 GMT on Friday 18 December 2026.
 
 No. Every step works by hand. I use Muse, Meta's AI assistant, free in the UK.
 
-**Checked today, 16 Dec:** My Tapo referral link works.
+**Checked today, 17 Dec:** My Tapo referral link works.
 
 Ad
 

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16",
+ "checked": "2026-12-17",
  "note": "Who people are with now: names, other spellings, host network, April rise rule and our checked plans. Used by /site/picker.js.",
  "top": [
   "ee",
@@ -26,18 +26,7 @@
    "rise": "EE",
    "acct": "https://ee.co.uk/app",
    "help": "Your plan: EE app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "ee-25-24",
-     "label": "25GB",
-     "sub": "£13 a month · 24 months, £15.50/mo from 31 Mar 2027, £18 from 31 Mar 2028",
-     "values": {
-      "need": 25,
-      "now": 13.0,
-      "months": 24
-     }
-    }
-   ]
+   "children": []
   },
   {
    "id": "o2",
@@ -68,18 +57,7 @@
    "rise": "Vodafone",
    "acct": "https://www.vodafone.co.uk/my-vodafone-account",
    "help": "Your plan: Vodafone app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "vodafone-unl-24",
-     "label": "Unlimited",
-     "sub": "£23 a month · 24 months, £25.50/mo from Apr 2027, £28 from Apr 2028",
-     "values": {
-      "need": 9999,
-      "now": 23.0,
-      "months": 24
-     }
-    }
-   ]
+   "children": []
   },
   {
    "id": "three",
@@ -576,18 +554,7 @@
    "rise": "none",
    "acct": "https://communityfibre.co.uk/",
    "help": "Your plan: Community Fibre Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "cf-unl",
-     "label": "Unlimited",
-     "sub": "£12 a month · 30-day",
-     "values": {
-      "need": 9999,
-      "now": 12.0,
-      "months": 1
-     }
-    }
-   ]
+   "children": []
   }
  ]
 }

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-insurance-renewal/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Tasks · Bills · Car insurance · written with AI help (Claude)
 
@@ -39,9 +39,9 @@ Make this an ongoing dot and run it now, then again every week. Find my car insu
 
 Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
-Not tried at home yet · Checked 16 Dec
+Not tried at home yet · Checked 17 Dec
 
 Source: [FCA](https://www.fca.org.uk/news/press-releases/fca-confirms-measures-protect-customers-loyalty-penalty-home-motor-insurance-markets), checked 13 Dec.
 

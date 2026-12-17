@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/book-a-table/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Tasks · Travel · Restaurants · written with AI help (Claude)
 
@@ -35,9 +35,9 @@ Make this an ongoing dot and run it now, then again each week until I say stop. 
 
 [Key facts](https://lefttoit.com/guides/book-a-table/#facts)
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
-Not tried at home yet · Checked 16 Dec
+Not tried at home yet · Checked 17 Dec
 
 Source: [OpenTable UK terms of use](https://www.opentable.co.uk/c/legal/terms-and-conditions/), checked 13 Dec.
 

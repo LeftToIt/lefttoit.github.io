@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/airalo-referral-code/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Codes · Airalo referral code · written with AI help (Claude)
 
@@ -19,7 +19,7 @@ Ad Airalo code **DANIEL67516**
 
 [Key facts](https://lefttoit.com/guides/airalo-referral-code/#facts)
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 **Copy this answer**
 
@@ -125,7 +125,7 @@ No. First purchase only.
 
 No. I use Muse, Meta's AI assistant, free in the UK.
 
-**Checked today, 16 Dec:** Airalo's site works.
+**Checked today, 17 Dec:** Airalo's site works.
 
 Ad
 

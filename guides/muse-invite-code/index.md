@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-invite-code/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Start here · Muse invite code · written with AI help (Claude)
 
@@ -23,7 +23,7 @@ Ad Muse invite code **9XMS47**
 
 Muse is Meta's free AI assistant in the UK.
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 **Copy this answer**
 
@@ -128,7 +128,7 @@ No.
 
 Meta's personal AI assistant, free for UK adults 18+ at muse.ai, with optional paid plans. It does the legwork; you make the call.
 
-**Checked today, 16 Dec:** Muse's sign-up page works.
+**Checked today, 17 Dec:** Muse's sign-up page works.
 
 Ad
 

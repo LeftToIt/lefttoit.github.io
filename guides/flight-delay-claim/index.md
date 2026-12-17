@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/flight-delay-claim/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Tasks · Travel · Flight delay · written with AI help (Claude)
 
@@ -59,7 +59,7 @@ Per person, landing 3+ hours late. [CAA](https://www.caa.co.uk/air-passengers/tr
 
 Source: [CAA, Delays](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/), checked 13 Dec. Not linked to what you paid for the ticket.
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 -
 

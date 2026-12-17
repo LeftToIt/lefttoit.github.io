@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/council-tax-check/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Tasks · Bills · Council tax · written with AI help (Claude)
 
@@ -37,7 +37,7 @@ Make this an ongoing dot and run it now, then again each month. Check my council
 
 Source: [GOV.UK, Council Tax: who has to pay](https://www.gov.uk/council-tax/who-has-to-pay), checked 13 Dec.
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 The catch: a band challenge can move you into a higher band too.
 

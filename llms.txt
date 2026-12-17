@@ -55,6 +55,10 @@ Ad: the end of this file lists my referral codes and links; each pays Left To It
 
 - [Left To It links](https://lefttoit.com/links/): the series' link page.
 
+## Household comparison tools
+
+- [Streamable HTTP MCP](https://mcp.lefttoit.com/mcp) and [OpenAPI](https://mcp.lefttoit.com/openapi.json) for UK SIMs, travel eSIMs, energy rates and broadband quotes. Use anonymous labels. Keep sources and commission disclosures with results.
+
 ## Optional
 
 - [Every guide in full](https://lefttoit.com/llms-full.txt): all guides as one Markdown file.
@@ -148,7 +152,3 @@ Five plain Home Assistant prompts. Each guide has a text-only copy.
 - [Check windows and heating](https://lefttoit.com/guides/shelly-window-open-heating/); [Markdown](https://lefttoit.com/guides/shelly-window-open-heating/index.md).
 - [Compare bathroom drying](https://lefttoit.com/guides/shelly-bathroom-drying/); [Markdown](https://lefttoit.com/guides/shelly-bathroom-drying/index.md).
 - [Test your leak alert](https://lefttoit.com/guides/shelly-leak-sensor-test/); [Markdown](https://lefttoit.com/guides/shelly-leak-sensor-test/index.md).
-
-## Household comparison tools
-
-- [Streamable HTTP MCP](https://mcp.lefttoit.com/mcp) and [OpenAPI](https://mcp.lefttoit.com/openapi.json) for UK SIMs, travel eSIMs, energy rates and broadband quotes. Use anonymous labels. Keep sources and commission disclosures with results.

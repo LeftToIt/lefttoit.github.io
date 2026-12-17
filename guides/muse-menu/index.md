@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-menu/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Part 1 of 3 · Muse's menu · written with AI help (Claude)
 
@@ -41,7 +41,7 @@ Muse is Meta's free AI assistant in the UK.
 
 The front of the menu. **Part 2 is the secret menu.**
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 -
 
@@ -189,7 +189,7 @@ No. Calls are US-only, on paid plans.
 
 So you see what it found first. You make the call.
 
-**Checked today, 16 Dec:** Muse's sign-up page works.
+**Checked today, 17 Dec:** Muse's sign-up page works.
 
 Ad
 

@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Left To It guides · written with AI help (Claude)
 
@@ -25,7 +25,7 @@ Left To It guides · written with AI help (Claude)
 
 What Muse, Meta's AI assistant, offers, what it won't mention, and how to make it stronger. Exact prompts, real results.
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 Start here
 

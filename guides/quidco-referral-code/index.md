@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/quidco-referral-code/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Tasks · Money back · Quidco · written with AI help (Claude)
 
@@ -19,7 +19,7 @@ Ad Quidco link **[quidco.com/raf/357087/](https://quidco.com/raf/357087/)** [or 
 
 [Key facts](https://lefttoit.com/guides/quidco-referral-code/#facts)
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 **Copy this answer**
 

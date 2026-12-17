@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/hotel-shortlist/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Tasks · Travel · Hotels · written with AI help (Claude)
 
@@ -55,9 +55,9 @@ We may earn a commission if you book through this link.
 
 Ad Expedia link **[expedia.com/affiliate/XVP12sc](https://expedia.com/affiliate/XVP12sc)** [or go to Expedia directly](https://www.expedia.co.uk/)
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
-Not tried at home yet · Checked 16 Dec
+Not tried at home yet · Checked 17 Dec
 
 On Expedia's 10-point scale, 8.2 shows as "Very good", 8.6 "Excellent" and 9.4 "Exceptional" ([Expedia, checked 13 Dec](https://www.expedia.co.uk/deals/free-cancellation)).
 

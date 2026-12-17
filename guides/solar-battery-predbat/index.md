@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/solar-battery-predbat/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Builds · Solar, battery and Predbat · written with AI help (Claude)
 
@@ -65,7 +65,7 @@ Days that ended in credit, 19 of 60 complete days. [My Octopus account](https://
 
 Ad Octopus link **[share.octopus.energy/clean-bison-919](https://share.octopus.energy/clean-bison-919)** [or go to Octopus Energy directly](https://octopus.energy/)
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 -
 
@@ -166,7 +166,7 @@ On Agile, 19 of 60 complete days, 14 August to 13 October 2026, most of them in 
 
 Solar, a battery, a smart meter and an inverter you can control locally. Home Assistant and Predbat are free software; the hardware is not.
 
-**Checked today, 16 Dec:** Octopus Energy's site works.
+**Checked today, 17 Dec:** Octopus Energy's site works.
 
 Ad
 

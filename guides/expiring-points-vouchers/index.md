@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/expiring-points-vouchers/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Tasks · Money back · Points · written with AI help (Claude)
 
@@ -37,7 +37,7 @@ Make this an ongoing dot and run it now, then again every month. Search my conne
 
 Source: [Nectar Collector Rules](https://www.nectar.com/about/privacy-and-legal/collector-rules), clauses 9 and 18, checked 13 Dec.
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 Every scheme has its own rule. Your assistant reads each one, so you don't have to.
 

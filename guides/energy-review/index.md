@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/energy-review/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Part 2 · Secret menu, entry 2 · written with AI help (Claude)
 
@@ -58,7 +58,7 @@ Price cap, typical home, a year. [Ofgem](https://www.ofgem.gov.uk/press-release/
 
 You get your options side by side, a pick and the sums behind it.
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 -
 
@@ -168,7 +168,7 @@ As good as your figures. Give it your real usage.
 
 No. Any assistant that reads your bills works. Muse is free in the UK.
 
-**Checked today, 16 Dec:** Octopus Energy's site and Muse's sign-up page work.
+**Checked today, 17 Dec:** Octopus Energy's site and Muse's sign-up page work.
 
 Ad
 

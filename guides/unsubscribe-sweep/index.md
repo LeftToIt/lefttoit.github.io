@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/unsubscribe-sweep/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Part 2 · Secret menu, entry 5 · written with AI help (Claude)
 
@@ -45,7 +45,7 @@ Muse is Meta's free AI assistant in the UK.
 
 The hard part is knowing what not to unsubscribe from.
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 -
 
@@ -128,7 +128,7 @@ No. It only unsubscribes.
 
 No. Any assistant that reads email and uses a browser can do it.
 
-**Checked today, 16 Dec:** Muse's sign-up page works.
+**Checked today, 17 Dec:** Muse's sign-up page works.
 
 Ad
 

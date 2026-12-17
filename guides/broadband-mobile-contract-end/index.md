@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/broadband-mobile-contract-end/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Tasks · Bills · Contract end · written with AI help (Claude)
 
@@ -43,7 +43,7 @@ Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or
 
 Ad Vodafone link **[aklam.io/ke1R4CuM](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 Broadband moves with One Touch Switch: your new provider does it. Mobile moves in one working day with a free text ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider), checked 13 Dec).
 

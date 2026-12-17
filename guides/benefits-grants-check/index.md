@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/benefits-grants-check/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Tasks · Bills · Benefits · written with AI help (Claude)
 
@@ -31,7 +31,7 @@ Make this an ongoing dot and run it now, then again each month. Help me check wh
 
 Source: [GOV.UK, Warm Home Discount Scheme](https://www.gov.uk/the-warm-home-discount-scheme), checked 13 Dec.
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 GOV.UK calls the calculators it lists free and anonymous. Your assistant sends nothing until you say go.
 
