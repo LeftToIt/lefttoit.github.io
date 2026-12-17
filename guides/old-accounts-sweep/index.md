@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/old-accounts-sweep/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Tasks · Privacy · written with AI help (Claude)
 
@@ -39,7 +39,7 @@ Make this an ongoing dot and run it now, then again each month. Search my email 
 
 Ad Proton link **[pr.tn/ref/BMQHJP2E](https://pr.tn/ref/BMQHJP2E)** [or go to Proton directly](https://proton.me/)
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 -
 

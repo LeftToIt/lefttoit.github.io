@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/prize-draw-finder/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Part 2 · Secret menu, entry 7 · written with AI help (Claude)
 
@@ -45,7 +45,7 @@ Muse is Meta's free AI assistant in the UK.
 
 "Enter me in free competitions" can void your entry. Here's the safe version.
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 -
 
@@ -147,7 +147,7 @@ Not to find draws. Watching for wins needs your email connected.
 
 No. Any assistant that browses and runs a daily task can do it.
 
-**Checked today, 16 Dec:** Muse's sign-up page works.
+**Checked today, 17 Dec:** Muse's sign-up page works.
 
 Ad
 

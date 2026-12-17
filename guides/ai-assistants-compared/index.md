@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/ai-assistants-compared/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Start here · Personal AI assistants compared · written with AI help (Claude)
 
@@ -73,7 +73,7 @@ Cost a month in the UK, cheapest first. [Meta, Amazon, Microsoft, OpenAI and xAI
 
 These are assistants that do tasks for you, not just chat: they check, book, buy and follow up, asking you first. Checked 13 December 2026.
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 -
 
@@ -129,7 +129,7 @@ Then give it a first task: **[find money you're owed →](https://lefttoit.com/g
 
 ## FAQ
 
-**Checked today, 16 Dec:** Muse's sign-up page works.
+**Checked today, 17 Dec:** Muse's sign-up page works.
 
 Ad
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/cancel-unused-subscriptions/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Tasks · Bills · Subscriptions · written with AI help (Claude)
 
@@ -39,9 +39,9 @@ Make this an ongoing dot and run it now, then again each month. Search my connec
 
 [Key facts](https://lefttoit.com/guides/cancel-unused-subscriptions/#facts)
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
-Not tried at home yet · Checked 16 Dec
+Not tried at home yet · Checked 17 Dec
 
 Source: [GOV.UK](https://www.gov.uk/government/consultations/consultation-on-the-implementation-of-the-new-subscription-contracts-regime/outcome/government-response-to-consultation-on-the-implementation-of-the-new-subscription-contracts-regime-web-accessible-version), checked 13 Dec.
 

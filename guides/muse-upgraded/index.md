@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-upgraded/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Part 3 of 3 · Muse, upgraded · written with AI help (Claude)
 
@@ -43,7 +43,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Stop on any rung. Each level has one prompt to try.
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 -
 
@@ -182,7 +182,7 @@ Meta says every purchase needs your approval. Add your own monthly limit too.
 
 No. Levels 0 and 1 cover most tasks.
 
-**Checked today, 16 Dec:** Muse's sign-up page works.
+**Checked today, 17 Dec:** Muse's sign-up page works.
 
 Ad
 

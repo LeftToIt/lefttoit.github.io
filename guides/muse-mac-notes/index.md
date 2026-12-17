@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-mac-notes/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Part 2 · Secret menu, entry 8 · written with AI help (Claude)
 
@@ -45,7 +45,7 @@ Muse is Meta's free AI assistant in the UK.
 
 No syncing, no copy and paste.
 
-Updated 16 Dec 2026
+Updated 17 Dec 2026
 
 -
 
@@ -144,7 +144,7 @@ A note needs no syncing, and you can read it too.
 
 No. You can write in the note yourself.
 
-**Checked today, 16 Dec:** Muse's sign-up page works.
+**Checked today, 17 Dec:** Muse's sign-up page works.
 
 Ad
 
