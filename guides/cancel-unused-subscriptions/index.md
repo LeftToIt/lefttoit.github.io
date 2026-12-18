@@ -41,7 +41,7 @@ Make this an ongoing dot and run it now, then again each month. Search my connec
 
 Updated 17 Dec 2026
 
-Not tried at home yet · Checked 17 Dec
+Not tried at home yet · Checked 18 Dec
 
 Source: [GOV.UK](https://www.gov.uk/government/consultations/consultation-on-the-implementation-of-the-new-subscription-contracts-regime/outcome/government-response-to-consultation-on-the-implementation-of-the-new-subscription-contracts-regime-web-accessible-version), checked 13 Dec.
 

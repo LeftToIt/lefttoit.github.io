@@ -125,7 +125,7 @@ No. First purchase only.
 
 No. I use Muse, Meta's AI assistant, free in the UK.
 
-**Checked today, 17 Dec:** Airalo's site works.
+**Checked today, 18 Dec:** Airalo's site works.
 
 Ad
 

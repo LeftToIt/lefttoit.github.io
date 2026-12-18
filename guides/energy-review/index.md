@@ -168,7 +168,7 @@ As good as your figures. Give it your real usage.
 
 No. Any assistant that reads your bills works. Muse is free in the UK.
 
-**Checked today, 17 Dec:** Octopus Energy's site and Muse's sign-up page work.
+**Checked today, 18 Dec:** Octopus Energy's site and Muse's sign-up page work.
 
 Ad
 

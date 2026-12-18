@@ -114,7 +114,7 @@ Tapo says order by 10:00 GMT on Friday 18 December 2026.
 
 No. Every step works by hand. I use Muse, Meta's AI assistant, free in the UK.
 
-**Checked today, 17 Dec:** My Tapo referral link works.
+**Checked today, 18 Dec:** My Tapo referral link works.
 
 Ad
 
