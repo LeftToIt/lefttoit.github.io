@@ -75,6 +75,14 @@ try{if(d.modelContext&&d.modelContext.registerTool){d.modelContext.registerTool(
  annotations:{readOnlyHint:true},
  execute:function(input){var q=norm(input&&input.query).trim(),w=q?q.split(/\s+/):[];var r=search(q).r.slice(0,8).map(function(it){return{title:it.p.t,kind:it.p.s,summary:it.p.d,url:location.origin+it.p.u}});
   return JSON.stringify(r.length?r:[{title:'Home',kind:'Page',summary:'Nothing matched; the home page lists every job and checker.',url:location.origin+'/'}])}})}}catch(e){}
+// Copy a visible referral code on the same click that opens its provider link.
+d.addEventListener('click', function(e) {
+  var a = e.target.closest && e.target.closest('a[data-lti-copy-open]');
+  if (!a || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+  var code = a.getAttribute('data-lti-copy-open');
+  if (!code || !navigator.clipboard || !window.isSecureContext) return;
+  navigator.clipboard.writeText(code).catch(function() {});
+});
 // copy buttons
 d.querySelectorAll('[data-lti-copy]').forEach(function(b){b.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();b.click()}});b.addEventListener('click',function(e){if(e){e.preventDefault();e.stopPropagation()}var t=b.getAttribute('data-lti-copy'),old=b.textContent;
  function done(){b.setAttribute('aria-live','polite');b.textContent='Copied';b.classList.remove('lti-copied');void b.offsetWidth;b.classList.add('lti-copied');setTimeout(function(){b.textContent=old},1600)}
@@ -181,12 +189,24 @@ cb.addEventListener('change',function(){note.hidden=!cb.checked});
 if(cb.checked){try{localStorage.setItem(KEY,JSON.stringify({pick:b===ours?'ours':'direct',until:Date.now()+182*864e5}))}catch(e){}}sh.classList.remove('open');showForget()})});
 sh.addEventListener('click',function(e){if(e.target===sh)close()})}
 function close(){sh.classList.remove('open');if(back)back.focus()}
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~="sponsored"][data-lti-plain]');if(!a||(sh&&sh.contains(a)))return;
-var pick=saved();if(pick){if(pick==='direct')a.href=a.getAttribute('data-lti-plain');return}
+var referralHref = new WeakMap();
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~="sponsored"][data-lti-plain]');if(!a||a.hasAttribute('data-lti-copy-open')||(sh&&sh.contains(a)))return;
+if (!referralHref.has(a)) referralHref.set(a, a.href);
+a.href = referralHref.get(a);
+var g=a.getAttribute('data-lti-gets'), benefit=/^you get\b/i.test(g||'');
+var pick=saved();
+if(pick==='ours')return;
+if(pick==='direct'&&!benefit){
+  a.href=a.getAttribute('data-lti-plain');
+  setTimeout(function(){a.href=referralHref.get(a)},0);
+  return;
+}
 e.preventDefault();mk();back=a;
 ours.href=a.href;plain.href=a.getAttribute('data-lti-plain');[ours,plain].forEach(function(x){if(a.target)x.target=a.target;else x.removeAttribute('target')});
 ttl.textContent='Use our link to '+(a.getAttribute('data-lti-name')||'them')+'?';
-var g=a.getAttribute('data-lti-gets');txt.textContent=(g?g.charAt(0).toUpperCase()+g.slice(1)+'. ':'We get a small fee or credit. ')+'It costs you nothing extra.';
+ours.textContent=benefit?'Use referral offer':'Yes, use ours';
+plain.textContent=benefit?'Go direct without the offer':'No, go direct';
+txt.textContent=(g?g.charAt(0).toUpperCase()+g.slice(1)+'. ':'We get a small fee or credit. ')+'It costs you nothing extra.';
 rem.hidden=asked<2;cb.checked=false;note.hidden=true;sh.classList.add('open');ours.focus()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&sh&&sh.classList.contains('open'))close()})})();
 /* Chat replay: plays once when it scrolls into view; any touch shows the end; Replay plays it again. */

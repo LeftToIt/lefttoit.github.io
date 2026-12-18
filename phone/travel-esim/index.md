@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/phone/travel-esim/
-Updated: 2026-12-15
+Updated: 2026-12-18
 
 Free · Prices checked 13 Dec 2026
 

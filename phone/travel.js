@@ -11,7 +11,7 @@
   var REDUCED = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function gbp(n) { return '£' + (Math.round(n * 100) % 100 ? n.toFixed(2) : String(Math.round(n))); }
-  function gbText(g) { return g >= UNL ? 'Unlimited' : (g % 1 ? g.toFixed(1) : g) + 'GB'; }
+  function gbText(g) { return g >= UNL ? 'Unlimited' : (g % 1 ? String(g) : g) + 'GB'; }
   var GBS = [1, 3, 5, 10, 15, 20, 30, 50, 9999];   // slider stops; the last is Unlimited
   function snap(gb) { for (var i = 0; i < GBS.length; i++) if (GBS[i] >= gb) return GBS[i]; return GBS[GBS.length - 1]; }
   function band(gb, days) { return gb >= UNL ? 'unlimited' : gb <= need('light', days) ? 'light' : gb <= need('normal', days) ? 'normal' : 'heavy'; }
@@ -24,7 +24,7 @@
     Object.keys(c.plans).forEach(function (prov) {
       var best = null;
       c.plans[prov].forEach(function (p) {
-        if (p.days < days) return;
+        if (p.days < days || !(p.price > 0)) return;
         if (use === 'unlimited' ? p.gb < UNL : p.gb < n) return;
         if (!best || p.price < best.price || (p.price === best.price && p.gb > best.gb)) best = p;
       });
@@ -96,7 +96,7 @@
     paintSlider();
     var pl = planFor(w), rows = pl ? rank(pl.c, s.days, s.gb) : [], n = s.gb;
     var nm = w.c ? w.n : w.n.replace(/ \(.*\)$/, '');
-    cur = { name: nm, key: keyOf(w), page: pl && !pl.wide ? pl.c.id : null };
+    cur = { rows: rows, name: nm, key: keyOf(w), page: pl && !pl.wide ? pl.c.id : null };
     var note = '<p class="twide">' + (pl && pl.wide ? (pl.c.id === 'europe' ? 'Europe' : 'Worldwide') + ' plan. Check ' + 'it covers ' + esc(nm) + '.' : esc(nm) + ' plans, from ' + Object.keys((pl && pl.c.plans) || {}).length + ' providers.') + '</p>';
     picked.innerHTML = '<span class="tflag" aria-hidden="true">' + flag(w.c) + '</span><b class="tname' + (w.n.length > 13 ? ' tlong' : '') + '">' + esc(w.n) + '</b><button type="button" class="tchange">Change</button>';
     if (!rows.length) {
@@ -393,8 +393,15 @@
   } else root.classList.add('noglobe');
 
   // ---------- start: from the address if it names a place, otherwise at step 1 ----------
-  function readHash() { var h = {}; location.hash.replace(/^#/, '').split('&').forEach(function (kv) { var p = kv.split('='); if (p[0]) h[p[0]] = decodeURIComponent(p[1] || ''); }); return h; }
-  function fromHash(how) { var h = readHash(); if (+h.days) s.days = Math.max(1, Math.min(90, Math.round(+h.days))); if (USE[h.use]) { s.use = h.use; s.manual = false; } if (h.gb) { var g = h.gb === 'unl' ? UNL : snap(+h.gb || 10); s.gb = g; s.manual = true; } if (h.to && place(h.to)) choose(place(h.to), how); }
+  function readHash() { var h = Object.create(null); location.hash.replace(/^#/, '').split('&').forEach(function (kv) { var p = kv.split('='); if (p[0]) try { h[p[0]] = decodeURIComponent(p[1] || ''); } catch (_) {} }); return h; }
+  function fromHash(how) { var h = readHash(); if (h.v === '1' && (!Number.isInteger(+h.days) || +h.days < 1 || +h.days > 90 || !(+h.gb > 0 && +h.gb <= UNL))) return; if (+h.days) s.days = Math.max(1, Math.min(90, Math.round(+h.days))); if (USE[h.use]) { s.use = h.use; s.manual = false; } if (h.gb) { var g = h.gb === 'unl' ? UNL : (+h.gb > 0 && +h.gb <= UNL ? +h.gb : 10); s.gb = g; s.manual = true; } if (h.to && /^[a-z0-9-]+$/i.test(h.to) && !Object.prototype.hasOwnProperty.call(Object.prototype,h.to.toLowerCase()) && place(h.to)) {
+      choose(place(h.to), how);
+      if (h.v === '1' && cur && (h.asof !== D.checked || (h.price && (!cur.rows || !cur.rows.length || +h.price !== Math.round(cur.rows[0].p.price*100))))) {
+        var notice = document.createElement('p');
+        notice.textContent = 'Check the latest price below. Offers may have changed since your comparison.';
+        out.prepend(notice);
+      }
+    } }
   if (custom && [3, 7, 10, 14, 30].indexOf(s.days) < 0) custom.value = '';
   fromHash('load');
   if (custom && s.to && [3, 7, 10, 14, 30].indexOf(s.days) < 0) custom.value = s.days;
