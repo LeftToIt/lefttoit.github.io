@@ -334,7 +334,7 @@ main .save .btn.next{display:flex}
 /* ---- fresh-eyes fixes (13 Dec 2026) ---- */
 /* answer line follows the chosen data and the visitor's own bill: room reserved for its longest form, so nothing below moves */
 .answer.live{min-height:2.6em;line-height:1.3}
-@media (max-width:520px){.answer.live{min-height:3.9em;font-size:18px}}
+@media (max-width:520px){.answer.live{min-height:5.2em;font-size:18px}}
 @media (max-width:359px){.answer.live{min-height:5.2em}}
 /* go button plus the line that says what opens or what to pick on the provider's page */
 .checker .gowrap{display:flex;flex-direction:column;gap:4px;min-width:0}

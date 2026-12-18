@@ -298,6 +298,14 @@
     });
     this.$$('[data-filter]').forEach(function (i) { i.checked=!!s[i.dataset.filter]; });
     if (best) best.innerHTML=resultCard(d,s);
+    if (best && this.root.hasAttribute('data-hash')) {
+      var incoming = readHash();
+      if (incoming.v === '1' && incoming.price && (!d || +incoming.price !== d.summary.total_pence)) {
+        var note = document.createElement('p');
+        note.textContent = 'Offers have changed. Check the latest comparison before switching.';
+        best.prepend(note);
+      }
+    }
     if (cash) cash.innerHTML=!s.cashback ? '' : s.term==='any' ? '<div class="card"><h3>Claimed cashback</h3><p>Pick one contract length to compare cashback on the same number of bills.</p></div>' : cashbackCard(shortlist(s,true)[0]);
     var hash=settingsHash(s), quote=this.$('.quoteline');
     if (this.root.hasAttribute('data-hash') && history.replaceState) history.replaceState(null,'',location.pathname+location.search+hash);

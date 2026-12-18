@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/easy/
-Updated: 2026-12-15
+Updated: 2026-12-18
 
 # Get money back, freebies and codes in 5 minutes
 
@@ -83,7 +83,7 @@ Extra free use for us both
 
 Type it in Muse, Settings, Redeem invite code, within 48 hours of joining. [How it works](https://lefttoit.com/guides/muse-invite-code/)
 
-9XMS47 [Open](https://muse.ai/join)
+9XMS47 [Copy code and open Muse, Meta's free AI assistant](https://muse.ai/join)
 
 Ad
 
@@ -93,7 +93,7 @@ About £2.50 off your first eSIM
 
 Enter it at checkout on your first Airalo purchase. [How it works](https://lefttoit.com/guides/airalo-referral-code/)
 
-DANIEL67516 [Open](https://www.airalo.com/)
+DANIEL67516 [Copy code and open Airalo travel eSIM](https://www.airalo.com/)
 
 Ad
 
@@ -103,7 +103,7 @@ Ad
 
 New customers; enter the code at checkout. [How it works](https://lefttoit.com/guides/tapo-referral-code/)
 
-FRIEND-UU53UU7QYPGN [Open](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
+FRIEND-UU53UU7QYPGN [Copy code and open Tapo smart home kit](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
 
 [or go to Tapo directly](https://www.tapo.com/uk/)
 
@@ -115,7 +115,7 @@ Ad
 
 New customers; not with another site discount. [How it works](https://lefttoit.com/guides/myprotein-referral-code/)
 
-DAN-R24G [Open](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G)
+DAN-R24G [Copy code and open Myprotein](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G)
 
 [or go to Myprotein directly](https://www.myprotein.com/)
 
