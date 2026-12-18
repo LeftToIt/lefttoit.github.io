@@ -45,7 +45,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Updated 17 Dec 2026
 
-[Tried at home: £13.52 back, £54.96 approved, on its way](https://lefttoit.com/about/#receipts) · Checked 17 Dec
+[Tried at home: £13.52 back, £54.96 approved, on its way](https://lefttoit.com/about/#receipts) · Checked 18 Dec
 
 Each line comes with the amount, the deadline and the email that proves it.
 
@@ -166,7 +166,7 @@ Then you know. The monthly task keeps watching.
 
 I used three years. Recent items matter most: claim windows are short.
 
-**Checked today, 17 Dec:** Muse's sign-up page works.
+**Checked today, 18 Dec:** Muse's sign-up page works.
 
 Ad
 

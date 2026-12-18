@@ -157,7 +157,7 @@ Once a day is plenty.
 
 No. Any assistant that browses and runs a daily task can do it.
 
-**Checked today, 17 Dec:** Muse's sign-up page works.
+**Checked today, 18 Dec:** Muse's sign-up page works.
 
 Ad
 

@@ -129,7 +129,7 @@ Then give it a first task: **[find money you're owed →](https://lefttoit.com/g
 
 ## FAQ
 
-**Checked today, 17 Dec:** Muse's sign-up page works.
+**Checked today, 18 Dec:** Muse's sign-up page works.
 
 Ad
 

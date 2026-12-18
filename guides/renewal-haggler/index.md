@@ -135,7 +135,7 @@ No. It reads your connected email.
 
 No. Any assistant that reads email and runs a weekly task can do it.
 
-**Checked today, 17 Dec:** Muse's sign-up page works.
+**Checked today, 18 Dec:** Muse's sign-up page works.
 
 Ad
 
