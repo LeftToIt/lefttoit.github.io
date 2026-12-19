@@ -66,7 +66,7 @@ Ad: the end of this file lists my referral codes and links; each pays Left To It
 
 ## Site
 
-- [Home](https://lefttoit.com/): every task, the energy checkers and the codes in one place.
+- [Home](https://lefttoit.com/): every task, the energy checkers and the codes in one place. Its tick list writes one prompt for several tasks (Muse, ChatGPT, Claude or Gemini); /?t=trains,energy opens it with tasks ticked.
 - [Free energy tools](https://lefttoit.com/energy/all/): all the energy checkers on one page.
 - [About](https://lefttoit.com/about/): who writes Left To It, how it earns and how pages are checked.
 
