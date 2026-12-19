@@ -7,22 +7,6 @@ I live in London. I built Left To It to see how much AI assistants could take of
 
 Then I got curious about how they work, and started building tools for the assistants too, not just the people using them. I'm a bit obsessed: AI lets me build things I never had time for before.
 
-[The name](https://lefttoit.com/about/#the-name)
-
-[Why](https://lefttoit.com/about/#why)
-
-[What happened next](https://lefttoit.com/about/#what-happened-next)
-
-[The bigger idea](https://lefttoit.com/about/#the-bigger-idea)
-
-[How it pays](https://lefttoit.com/about/#how-it-pays)
-
-[Choose a task](https://lefttoit.com/about/#choose-a-task)
-
-[Use the assistant you](https://lefttoit.com/about/#use-the-assistant-you-already-have)
-
-[Why we're different](https://lefttoit.com/about/#h-diff)
-
 ## The name
 
 It's about automation. I wanted things I could just leave to it.
