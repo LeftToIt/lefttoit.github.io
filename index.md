@@ -69,12 +69,86 @@ Paste it into your assistant. It can only search your email if you've connected 
 
 [Open Muse](https://muse.ai/)
 
+New to Muse? Our code gets you 1 billion extra tokens. We get the same.
+
+Ad 9XMS47
+
+Add it in Settings within 48 hours of joining.
+
 ### Your pages
 
 - **Find money I'm owed**[Money owed guide](https://lefttoit.com/guides/find-money-owed/)
 - **Late trains**[Delay Repay guide](https://lefttoit.com/guides/delay-repay-monthly/)
 
 [National Rail: delay refunds](https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/)
+- **Late flights**[Flight claim guide](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Check your flight](https://lefttoit.com/flight-delay/)
+- **Benefits and grants**[Benefits guide](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Official benefits calculators](https://www.gov.uk/benefits-calculators)
+- **Energy bills**[Energy guide](https://lefttoit.com/guides/energy-review/)
+
+[Free energy bill checker](https://lefttoit.com/energy/)
+- **Broadband and mobile**[Contract end guide](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[SIM-only checker](https://lefttoit.com/phone/)
+
+You get up to £50 cash, paid once Vodafone confirms your order.
+
+Ad [Vodafone with our link](https://aklam.io/ke1R4CuM)
+
+[or go to Vodafone directly](https://www.vodafone.co.uk/)
+
+You get about £20 on SIM only (we split up to £80, half each).
+
+Ad [Three with our link](https://aklam.io/qg8821fc)
+
+[or go to Three directly](https://www.three.co.uk/)
+
+- **Car insurance**[Car insurance guide](https://lefttoit.com/guides/car-insurance-renewal/)
+
+Eligibility, terms and exclusions apply. Any offer for you is on Admiral's page. We may get a reward if you buy a policy.
+
+Ad [Admiral with our link](https://r.admiral.com/danl-1165)
+
+- **Subscriptions**[Subscriptions guide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+- **Council tax**[Council tax guide](https://lefttoit.com/guides/council-tax-check/)
+
+[Check your council tax band](https://www.gov.uk/council-tax-bands)
+- **Renewals**[Renewal haggler guide](https://lefttoit.com/guides/renewal-haggler/)
+- **Sign-up bonuses**[Tick what you have, see what's left](https://lefttoit.com/bonuses/)
+- **Discount codes**[Our codes and what you get](https://lefttoit.com/links/)
+- **Quick freebies**[Easy wins: 5 minutes each](https://lefttoit.com/easy/)
+- **Octopus energy tariffs**[Find your cheapest Octopus tariff](https://lefttoit.com/energy/tariff/)
+- **SIM-only phone deals**[Compare SIM-only deals](https://lefttoit.com/phone/)
+- **Data for trips abroad**[Compare travel eSIMs](https://lefttoit.com/phone/travel-esim/)
+- **A hotel**[Hotel guide](https://lefttoit.com/guides/hotel-shortlist/)
+
+Same price either way.
+
+Ad [Expedia with our link](https://expedia.com/affiliate/XVP12sc)
+
+[or go to Expedia directly](https://www.expedia.co.uk/)
+
+- **Car hire**[Car hire guide](https://lefttoit.com/guides/car-hire-compare/)
+
+Same price either way.
+
+Ad [DiscoverCars with our link](https://www.discovercars.com/?a_aid=lefttoit)
+
+[or go to DiscoverCars directly](https://www.discovercars.com/)
+
+- **A restaurant table**[Table booking guide](https://lefttoit.com/guides/book-a-table/)
+- **Junk email**[Unsubscribe guide](https://lefttoit.com/guides/unsubscribe-sweep/)
+- **Old accounts**[Old accounts guide](https://lefttoit.com/guides/old-accounts-sweep/)
+- **Points and vouchers**[Points and vouchers guide](https://lefttoit.com/guides/expiring-points-vouchers/)
+- **Make it better at helping me**[Get Muse doing bigger tasks](https://lefttoit.com/guides/muse-upgraded/)
+- **Find tasks it can do for me**[Tasks it won't suggest](https://lefttoit.com/guides/secret-menu/)
+
+[The 12 tasks Muse offers](https://lefttoit.com/guides/muse-menu/)
+- **Check its own work**[Catch your assistant's mistakes](https://lefttoit.com/guides/muse-and-claude/)
+- **Which AI assistant to use**[AI assistants compared](https://lefttoit.com/guides/ai-assistants-compared/)
 
 We don't want your data: nothing you tick leaves this page.
 
