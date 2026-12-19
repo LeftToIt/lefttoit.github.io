@@ -73,7 +73,7 @@ Yes, if it can read your email. Muse searched three of my inboxes, three years b
 
 Example: £40 return. GWR Delay Repay
 
-Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay) (checked 12 Dec)
+Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay) (checked 19 Dec)
 
 **Figures**
 
