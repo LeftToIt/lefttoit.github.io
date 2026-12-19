@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/bonuses/
-Updated: 2026-12-14
+Updated: 2026-12-19
 
 Free from Left To It · Our referral links pay us and are marked · Nothing you tick leaves this page
 
@@ -174,7 +174,7 @@ You get about £2.50 off your first eSIM
 
 New Airalo customers; type the code at checkout on your first eSIM. We get about £2.50 of Airalo credit.
 
-DANIEL67516 Ad [Go direct](https://www.airalo.com/)
+DANIEL67516 [Copy code and open Airalo](https://www.airalo.com/) Ad [Go direct](https://www.airalo.com/)
 
 [Checked 9 Dec 2026 on Airalo's terms](https://www.airalo.com/)
 -
@@ -205,7 +205,7 @@ You get US$5 off your first eSIM
 
 New Nomad customers; type the code at checkout. We get US$5 of Nomad credit.
 
-BHPARGIDOAMO Ad [Go direct](https://www.nomadesim.com/)
+BHPARGIDOAMO [Copy code and open Nomad](https://www.nomadesim.com/) Ad [Go direct](https://www.nomadesim.com/)
 
 [Checked 14 Dec 2026 on Nomad's terms](https://www.nomadesim.com/)
 -
@@ -250,7 +250,7 @@ You get extra free use of Muse, Meta's AI assistant
 
 Free for UK adults 18+. Add the code in Settings within 48 hours of joining for 1 billion extra tokens (Meta's measure of how much you can ask it). We get the same.
 
-9XMS47 Ad [Go direct](https://muse.ai/join)
+9XMS47 [Copy code and open Muse](https://muse.ai/join) Ad [Go direct](https://muse.ai/join)
 
 [Checked 9 Dec 2026 on Muse's terms](https://muse.ai/join)
 

@@ -109,7 +109,7 @@ They use Muse's ordinary tools. The tasks and prompts are mine.
 
 No. The Notes entry needs a Mac; some Claude features may need a paid Claude plan.
 
-**Checked today, 18 Dec:** Muse's sign-up page works.
+**Checked today, 19 Dec:** Muse's sign-up page works.
 
 Ad
 

@@ -189,7 +189,7 @@ No. Calls are US-only, on paid plans.
 
 So you see what it found first. You make the call.
 
-**Checked today, 18 Dec:** Muse's sign-up page works.
+**Checked today, 19 Dec:** Muse's sign-up page works.
 
 Ad
 

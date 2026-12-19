@@ -334,7 +334,7 @@ main .save .btn.next{display:flex}
 /* ---- fresh-eyes fixes (13 Dec 2026) ---- */
 /* answer line follows the chosen data and the visitor's own bill: room reserved for its longest form, so nothing below moves */
 .answer.live{min-height:2.6em;line-height:1.3}
-@media (max-width:520px){.answer.live{min-height:5.2em;font-size:18px}}
+@media (max-width:520px){.answer.live{min-height:3.9em;font-size:18px}}
 @media (max-width:359px){.answer.live{min-height:5.2em}}
 /* go button plus the line that says what opens or what to pick on the provider's page */
 .checker .gowrap{display:flex;flex-direction:column;gap:4px;min-width:0}
@@ -432,3 +432,5 @@ main .travel details[open]>summary::after,main details.tmore[open]>summary::afte
 .two > section.checker { display:block; min-width:0; grid-row:auto; grid-column:auto }
 .two > section.checker .results { display:block; position:static; margin-top:16px!important }
 @media (max-width:860px) { .two > aside { grid-column:1; grid-row:auto } }
+
+@media(max-width:520px){.answer.live .comparison-headline{display:block;min-height:3.9em}}

@@ -166,7 +166,7 @@ On Agile, 19 of 60 complete days, 14 August to 13 October 2026, most of them in 
 
 Solar, a battery, a smart meter and an inverter you can control locally. Home Assistant and Predbat are free software; the hardware is not.
 
-**Checked today, 18 Dec:** Octopus Energy's site works.
+**Checked today, 19 Dec:** Octopus Energy's site works.
 
 Ad
 

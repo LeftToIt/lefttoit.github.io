@@ -76,7 +76,7 @@ Make this an ongoing dot and run it now, then again each week until I say stop. 
 - Basket **£40 or more**, first Tapo order. Be signed in to your account when you buy, or no points.
 - At checkout enter the code above. £5 comes off.
 
-Free delivery over £29.99 (not Northern Ireland). For Christmas, order by 10:00 GMT on Friday 18 December.
+Free delivery over £29.99 (not Northern Ireland).
 
 ### 3 Add the Secret Santa gift
 
@@ -106,15 +106,11 @@ You decide
 
 No. That's why Level 1 comes first.
 
-**Will it arrive for Christmas?**
-
-Tapo says order by 10:00 GMT on Friday 18 December 2026.
-
 **Do I need an AI assistant for this?**
 
 No. Every step works by hand. I use Muse, Meta's AI assistant, free in the UK.
 
-**Checked today, 18 Dec:** My Tapo referral link works.
+**Checked today, 19 Dec:** My Tapo referral link works.
 
 Ad
 

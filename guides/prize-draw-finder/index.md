@@ -147,7 +147,7 @@ Not to find draws. Watching for wins needs your email connected.
 
 No. Any assistant that browses and runs a daily task can do it.
 
-**Checked today, 18 Dec:** Muse's sign-up page works.
+**Checked today, 19 Dec:** Muse's sign-up page works.
 
 Ad
 
