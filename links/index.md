@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/links/
-Updated: 2026-12-18
+Updated: 2026-12-19
 
 # Codes and links
 
@@ -73,7 +73,7 @@ Ad [Expedia hotels and trips (we earn a commission)](https://expedia.com/affilia
 
 Ad [Airalo eSIM](https://lefttoit.com/guides/airalo-referral-code/), code DANIEL67516: about £2.50 off your first eSIM in the UK; we get £2.50 of Airalo credit (Airmoney), not cash. airalo.com
 
-**Apps, websites and privacy 5**
+**Apps, websites and privacy 6**
 
 Ad [Systeme.io, free plan for websites and email](https://systeme.io/?sa=sa0288501932a73ec2d923175ff07459e111a3949c)
 
@@ -94,6 +94,10 @@ Ad [Proton, US$20 credit each on a paid plan](https://pr.tn/ref/BMQHJP2E)
 Ad [Proton for Business, 10% off your first year](https://pr.tn/biz/BMQHJP2E)
 
 [or go to Proton directly](https://proton.me/) **You get 10% off your first year on an eligible yearly business plan** with our link. Direct: nothing extra. For a business or team new to Proton: sign up through our link on an eligible Proton for Business plan billed yearly and you get 10% off the first year. We get US$20 of Proton credit per seat. Monthly and Essentials plans don't count. https://pr.tn/biz/BMQHJP2E
+
+Ad [Lovable, 10 free credits](https://lovable.dev/invite/EJJ327N)
+
+[or go to Lovable directly](https://lovable.dev/) **You get 10 free Lovable credits when you sign up** with our link. Direct: nothing extra. Same price. Builds a working web app from a plain-English description. New users: sign up free through this link and you get 10 bonus credits for building and chatting, good for 12 months (checked 19 Dec 2026). We get Lovable credits only if you later pay for a plan with 100 or more credits a month. [Lovable's referral rules](https://docs.lovable.dev/introduction/referral-program) https://lovable.dev/invite/EJJ327N
 
 **Shopping and smart home 2**
 
