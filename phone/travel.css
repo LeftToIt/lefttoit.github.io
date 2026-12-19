@@ -207,3 +207,20 @@ html:not(.js) .tw .lti-step.st2{display:none}
 .ttip b{font:800 14px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;color:#FFD84A;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ttip span{font:600 12px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (prefers-reduced-motion:reduce){.tc{transition:none}}
+/* same for the network links on a country page, and the plain link under the plans stays clear of the buttons above it (D7, 19 Dec 2026) */
+html body main .roam a{padding:9px 4px;margin:0 -4px}
+html body main .tw p.tcode a:not(.btn){margin:-4px -4px}
+/* every place page (19 Dec 2026): the plan sits on its own line under the provider, so neither is ever cut short (B8) */
+.trow .tprov,.trow .tdata{display:block;line-height:1.25}
+.trow .tdata{margin-top:2px;white-space:nowrap}
+.tname{line-height:1.3!important}
+@media (max-width:560px){.tw{--rowh:122px}.trow{row-gap:8px}}
+/* the cheapest plan in the answer line stays in one piece whatever is picked (C6) */
+.tans b{display:inline-block;white-space:nowrap;max-width:100%}
+/* Show all is the same yellow pill as every other button, also while it only holds its place (C9) */
+.showall{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;background-color:#FFD84A}
+/* the two buttons in a row line up, and a row is tall enough for both lines of text */
+html body main .trow .tacts :is(.btn,.lti-share){margin:0!important}
+@media (min-width:561px){.tw{--rowh:80px}}
+/* a long place name ("Europe (several countries)") takes two lines beside Change, which is as tall */
+.tname.tlong{white-space:normal;line-height:1.15!important}

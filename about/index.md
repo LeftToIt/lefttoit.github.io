@@ -3,11 +3,9 @@ Updated: 2026-12-19
 
 # Hi, I'm Dan.
 
-Pick a task, copy the prompt and check the result before acting.
+I live in London. I built Left To It to see how much AI assistants could take off my plate.
 
-[Choose a task](https://lefttoit.com/about/#choose-a-task)
-
-[Use the assistant you](https://lefttoit.com/about/#use-the-assistant-you-already-have)
+Then I got curious about how they work, and started building tools for the assistants too, not just the people using them. I'm a bit obsessed: AI lets me build things I never had time for before.
 
 [The name](https://lefttoit.com/about/#the-name)
 
@@ -19,19 +17,11 @@ Pick a task, copy the prompt and check the result before acting.
 
 [How it pays](https://lefttoit.com/about/#how-it-pays)
 
+[Choose a task](https://lefttoit.com/about/#choose-a-task)
+
+[Use the assistant you](https://lefttoit.com/about/#use-the-assistant-you-already-have)
+
 [Why we're different](https://lefttoit.com/about/#h-diff)
-
-## Choose a task
-
-- [Find refunds in your email](https://lefttoit.com/guides/find-money-owed/)
-- [Compare your energy costs](https://lefttoit.com/energy/)
-- [Get ready for a renewal](https://lefttoit.com/guides/renewal-haggler/)
-
-## Use the assistant you already have
-
-Try a prompt in ChatGPT, Dots, Muse, Claude or Gemini. What it can do depends on the connections and permissions you have. If it cannot access your email or files, gather the relevant details yourself and share only what it needs. You can also use the [free tools](https://lefttoit.com/tools-directory/) directly.
-
-Then I got curious about how they work, and started building tools for the assistants too, not just the people using them. I'm a bit obsessed: AI lets me build things I never had time for before.
 
 ## The name
 
@@ -54,6 +44,16 @@ I think people will soon send AI assistants to do loads of everyday tasks for th
 Some links pay me a small fee. Each one is clearly marked, with a plain link to the company beside it.
 
 Each guide says if I've tried it on my own bills. So far: £13.52 back, £54.96 more approved, and £15.00 app credit from our links, not cash. Claude helps me write; I run each task myself before marking it tried.
+
+## Choose a task
+
+- [Find refunds in your email](https://lefttoit.com/guides/find-money-owed/)
+- [Compare your energy costs](https://lefttoit.com/energy/)
+- [Get ready for a renewal](https://lefttoit.com/guides/renewal-haggler/)
+
+## Use the assistant you already have
+
+Try a prompt in ChatGPT, Dots, Muse, Claude or Gemini. What it can do depends on the connections and permissions you have. If it cannot access your email or files, gather the relevant details yourself and share only what it needs. You can also use the [free tools](https://lefttoit.com/tools-directory/) directly.
 
 ## Why we're different
 

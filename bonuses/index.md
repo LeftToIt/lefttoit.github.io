@@ -5,19 +5,15 @@ Updated: 2026-12-19
 
 # You could claim about £83 in sign-up bonuses
 
-Tick what you already use. The rest is still yours.
+## 1. What do you already have?
 
-You could still get about £83
-
-and 5 more perks
-
-## 1. What do you already use?
+Already have one? Tap it and it goes. What's left is what you can still claim.
 
 -
 
 Vodafone
 
-Mobile and broadband
+Mobile, broadband
 
 -
 
@@ -29,7 +25,7 @@ Mobile
 
 Myprotein
 
-Sports nutrition
+Protein, vitamins
 
 -
 
@@ -65,7 +61,7 @@ Travel eSIM
 
 Proton
 
-Private email and VPN
+Email and VPN
 
 -
 
@@ -77,9 +73,19 @@ Cloud storage
 
 Muse
 
-Meta's free AI assistant
+Meta's assistant
 
-## 2. Still yours to claim
+11 bonuses for you, about £83
+
+Tap what you have: this changes
+
+[See them ↓](https://lefttoit.com/bonuses/#get-h)
+
+## 2. What you can get
+
+[Still worth it for you ↓](https://lefttoit.com/bonuses/#have-h)
+
+### 11 joining bonuses for you
 
 Mobile and eSIM deals count once in the total: the biggest one.
 
@@ -254,11 +260,201 @@ Free for UK adults 18+. Add the code in Settings within 48 hours of joining for 
 
 [Checked 9 Dec 2026 on Muse's terms](https://muse.ai/join)
 
-Nothing left: you already use the lot. [Find money you're owed instead](https://lefttoit.com/guides/find-money-owed/).
+Nothing left: you have the lot. [Find money you're owed instead](https://lefttoit.com/guides/find-money-owed/).
+
+### Still worth it for you
+
+You have these already. Here's what they can still give you.
+
+-
+
+#### Vodafone
+
+Too late to join with a bonus
+
+The joining bonus is for people new to Vodafone.
+
+Refer a friend and you get up to £50 in cash for each friend who joins.
+
+They buy an eligible plan through your link. They get the same. Use your own link, not ours.
+
+[Find your Vodafone link](https://www.vodafone.co.uk/help/account/refer-a-friend)
+
+Checked 19 Dec 2026 on Vodafone's page
+
+-
+
+#### Three
+
+Too late to join with a bonus
+
+Three says its offer can't be used on an order you've already placed.
+
+Refer a friend and you get £40 for each friend who takes a phone or broadband, £20 for a monthly SIM.
+
+They order through your link. They get the same. Use your own link, not ours.
+
+[Find your Three link](https://www.three.co.uk/terms-conditions/refer-a-friend/offer)
+
+Checked 19 Dec 2026 on Three's page
+
+-
+
+#### Myprotein
+
+Still time?
+
+Have an account but never ordered? Our link still takes £15 off a first order of £45 or more.
+
+We get £15 store credit.
+
+[Get it](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G)
+
+[or go to Myprotein directly](https://www.myprotein.com/) Ad
+
+Or refer a friend: you get £15 of store credit for each friend who orders.
+
+They need to spend £45 or more on a first order. They get £15 off. Use your own link, not ours.
+
+[Find your Myprotein link](https://www.myprotein.com/c/referrals/)
+
+Checked 19 Dec 2026 on Myprotein's page
+
+-
+
+#### Quidco
+
+Too late to join with a bonus
+
+The £10 is for people who joined through a link. Quidco says it can't add one afterwards.
+
+Refer a friend and you get £25 a friend as a Premium member, £20 as Basic.
+
+Paid once your friend has £5 of cashback confirmed, for up to 10 friends in 12 months. They get £10. Use your own link, not ours.
+
+[Find your Quidco link](https://www.quidco.com/article/refer-a-friend/)
+
+Checked 19 Dec 2026 on Quidco's page
+
+-
+
+#### Tapo
+
+Too late to join with a bonus
+
+The £5 off is for a first order at the Tapo store.
+
+Refer a friend and you get £5 for each friend who orders.
+
+They need to spend £40 or more on a first order. They get £5 off. Tap Refer A Friend at the foot of Tapo's shop. Use your own link, not ours.
+
+[Find your Tapo link](https://uk.store.tapo.com/)
+
+Checked 19 Dec 2026 on Tapo's page
+
+-
+
+#### Airalo
+
+Still time?
+
+Have the app but never bought an eSIM? Airalo's discount is for a first purchase, so our code should still take £2.50 off.
+
+We get about £2.50 of Airalo credit.
+
+DANIEL67516 [Copy code and open Airalo](https://www.airalo.com/) Ad
+
+Or refer a friend: you get £2.50 of Airalo credit for each friend who buys.
+
+They get £2.50 off their first eSIM. Your code is in your profile. Use your own link, not ours.
+
+[Find your Airalo link](https://www.airalo.com/refer-and-earn)
+
+Checked 19 Dec 2026 on Airalo's page
+
+-
+
+#### Sim Local
+
+Too late to join with a bonus
+
+The discount is for people new to Sim Local.
+
+Refer a friend and you get €5 for each friend who spends €20 or more.
+
+You can claim it once two friends have bought. They get 20% off. Use your own link, not ours.
+
+[Find your Sim Local link](https://www.simlocal.com/promotions/refer-a-friend)
+
+Checked 19 Dec 2026 on Sim Local's page
+
+-
+
+#### Nomad
+
+Still time?
+
+Have an account but never bought a plan? Nomad's discount is for a first purchase, so our code should still take US$5 off.
+
+We get US$5 of Nomad credit.
+
+BHPARGIDOAMO [Copy code and open Nomad](https://www.nomadesim.com/) Ad
+
+Or refer a friend: you get US$5 off your next plan for each friend, up to 5 friends.
+
+Your next plan must cost US$10 or more. They get US$5 off their first. Use your own link, not ours.
+
+[Find your Nomad link](https://www.nomadesim.com/help-center/en/articles/9886367-how-do-i-refer-my-friend)
+
+Checked 19 Dec 2026 on Nomad's page
+
+-
+
+#### Proton
+
+Too late to join with a bonus
+
+The credit is for people new to Proton who join through a link.
+
+Refer a friend and you get US$20 of credit for each friend who takes a paid plan.
+
+Added after they've paid for a full month, two if billed monthly. They get the same. Use your own link, not ours.
+
+[Find your Proton link](https://proton.me/support/referral-program)
+
+Checked 19 Dec 2026 on Proton's page
+
+-
+
+#### Dropbox
+
+Too late to join with a bonus
+
+The extra storage is for people new to Dropbox.
+
+Refer a friend and you get 500 MB of extra storage for each friend, up to 16 GB.
+
+1 GB each on a paid plan. They need to install the app and confirm their email. Use your own link, not ours.
+
+[Find your Dropbox link](https://help.dropbox.com/storage-space/earn-space-referring-friends)
+
+Checked 19 Dec 2026 on Dropbox's page
+
+-
+
+#### Muse
+
+Still time?
+
+Joined in the last 48 hours? Add our code in Settings for extra free use. After that it's too late for that account.
+
+We get the same.
+
+9XMS47 [Copy code and open Muse](https://muse.ai/join) Ad
 
 **Copy this answer**
 
-Sign-up bonuses you can still get, from Left To It: Vodafone: up to £50 cash; Three: about £20 on SIM only; Myprotein: £15 off a first order of £45 or more; Quidco: £10 bonus; Tapo: £5 off a first order of £40 or more; Airalo: about £2.50 off your first eSIM; Sim Local: 20% off your first eSIM; Nomad: US$5 off your first eSIM; Proton: US$20 of Proton credit; Dropbox: 500 MB extra free storage; Muse: extra free use of Muse, Meta's AI assistant. These are our referral links and codes: you get the bonus, and we get a reward too. Tick the ones you already use at https://lefttoit.com/bonuses/
+Sign-up bonuses you can still get, from Left To It: Vodafone: up to £50 cash; Three: about £20 on SIM only; Myprotein: £15 off a first order of £45 or more; Quidco: £10 bonus; Tapo: £5 off a first order of £40 or more; Airalo: about £2.50 off your first eSIM; Sim Local: 20% off your first eSIM; Nomad: US$5 off your first eSIM; Proton: US$20 of Proton credit; Dropbox: 500 MB extra free storage; Muse: extra free use of Muse, Meta's AI assistant. These are our referral links and codes: you get the bonus, and we get a reward too. Tick the ones you already have at https://lefttoit.com/bonuses/
 
 **How we pick and check these**
 
@@ -267,6 +463,8 @@ Only bonuses we have a referral link or code for, where you get something too. R
 Each figure was read on the firm's own page on the date shown, and we read them again every month. Firms change offers without notice, so check their page before you sign up.
 
 No bank, card, investing or insurance offers here.
+
+Already have one? We read each firm's own rules on late codes and on referring a friend. Referring is between you and the firm: we earn nothing from it.
 
 We don't want your data: nothing you tick leaves this page.
 
