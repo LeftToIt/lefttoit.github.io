@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/solar-battery-predbat/
-Updated: 2026-12-17
+Updated: 2026-12-19
 
 Builds · Solar, battery and Predbat · written with AI help (Claude)
 
@@ -65,7 +65,7 @@ Days that ended in credit, 19 of 60 complete days. [My Octopus account](https://
 
 Ad Octopus link **[share.octopus.energy/clean-bison-919](https://share.octopus.energy/clean-bison-919)** [or go to Octopus Energy directly](https://octopus.energy/)
 
-Updated 17 Dec 2026
+Updated 19 Dec 2026
 
 -
 
@@ -215,7 +215,19 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 35**
+**Show all 41**
+
+[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+
+[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+
+[Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
+
+[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+
+[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+
+[Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
 [Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
 

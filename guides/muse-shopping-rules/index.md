@@ -1,0 +1,209 @@
+Source: https://lefttoit.com/guides/muse-shopping-rules/
+Updated: 2026-12-19
+
+Which AI? · Muse shopping · written with AI help
+
+# Set Muse's spending rules before it pays for anything
+
+Muse can now buy things for you in WhatsApp. Set your limits before it pays.
+
+Copy this into your assistant
+
+Copy this
+
+Never spend more than £50 a month without asking me first. Before you pay for anything, show me the item, price and delivery date, and wait for my yes. Now repeat these …
+
+```
+Never spend more than £50 a month without asking me first. Before you pay for anything, show me the item, price and delivery date, and wait for my yes. Now repeat these rules back to me.
+```
+
+Meta's free AI assistant, Muse, arrived in the UK in November, and unlike most chatbots it doesn't stop at answering your question. It can book and buy. That's useful, and it's also exactly why you should set some ground rules before you let it near your card. This article covers what Muse is, where it can shop, and the rules we'd give it on day one.
+
+Updated 19 Dec 2026
+
+[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Facts checked on 19 December 2026.
+
+[What Muse is](https://lefttoit.com/guides/muse-shopping-rules/#what-muse-is)
+
+[You're not alone if](https://lefttoit.com/guides/muse-shopping-rules/#you-re-not-alone-if-this-makes-you-nervous)
+
+[Rules to give it](https://lefttoit.com/guides/muse-shopping-rules/#rules-to-give-it-before-it-pays-for-anything)
+
+[Where it's useful without](https://lefttoit.com/guides/muse-shopping-rules/#where-it-s-useful-without-spending-a-penny)
+
+[So, should you let](https://lefttoit.com/guides/muse-shopping-rules/#so-should-you-let-it-pay)
+
+[Next step](https://lefttoit.com/guides/muse-shopping-rules/#next-step)
+
+[Ask your own assistant](https://lefttoit.com/guides/muse-shopping-rules/#ask-your-own-assistant)
+
+[Get next week's task](https://lefttoit.com/guides/muse-shopping-rules/#get-next-week-s-task)
+
+[Sources](https://lefttoit.com/guides/muse-shopping-rules/#sources)
+
+-
+
+## What Muse is
+
+Meta's personal assistant that does tasks for you, rather than just chatting. It can send emails, book travel and shop with partner retailers, and it does the work on Meta's computers rather than on your phone, so it keeps going after you close the app. It's free, for adults, in the Meta AI app and inside WhatsApp.
+
+At UK launch Meta named Marks & Spencer, ASOS, Currys, Debenhams Group, easyJet and Jet2 among its partners. Payment goes through Link, Stripe's payment wallet, so your card details sit with Stripe rather than in the chat.
+
+-
+
+## You're not alone if this makes you nervous
+
+Ofcom found that 73% of UK adults wouldn't be comfortable letting an AI make purchases for them. That's a sensible starting point, not a reason to avoid Muse altogether.
+
+-
+
+## Rules to give it before it pays for anything
+
+**Tell it your monthly limit, in plain words.** "Never spend more than £50 a month without asking me first." Then ask it to repeat your rules back.
+
+**Make it check with you every time.** "Show me the item, price and delivery date, and wait for my yes before you pay."
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/muse-shopping-rules/#prompt)
+
+**Know what those rules are, and aren't.** A rule you type is a request, not a lock. The assistant will usually follow it, but it can get things wrong. The only hard limit is on the payment side, so use a card with a low limit, or check what spending controls your Link wallet and bank app offer.
+
+**Trust your bank app, not the assistant's summary.** Reuters reported that Meta staff had raised concerns about "undesired actions", including Muse giving false purchase information. Meta called these isolated incidents. Check anyway.
+
+-
+
+## Where it's useful without spending a penny
+
+Shopping gets the headlines, but the tasks we'd start with don't involve paying for anything. Checking whether something's cheaper elsewhere, or was last month. Pulling every booking reference for a trip into one place. And finding money you're owed: in one of our tests, we asked Muse to check our recent train journeys for delays long enough to claim Delay Repay, the scheme train companies use to refund late trains, and it found £54.96 we hadn't claimed.
+
+It does the legwork. You make the call.
+
+-
+
+## So, should you let it pay?
+
+For small, repeat buys from shops you already use, with your rules set and a low-limit card behind it, it's reasonable. For anything big, unusual or from a shop you don't know, no.
+
+The safest habit is the boring one. Let Muse find the thing and fill the basket, then pay yourself.
+
+## Next step
+
+The prompts we use, with the rules and checks written in, are in [our guides](https://lefttoit.com/guides/). Read them, change the limits to suit you, then paste.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/muse-shopping-rules/, then help me write the spending rules to give an assistant before it pays for anything, and repeat them back to me. Check in with me before you buy, switch or send anything.
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Sources
+
+Sources, checked 19 Dec 2026: [MacRumors on Muse's UK launch and the Reuters report, 24 Nov 2026](https://www.macrumors.com/2026/11/24/metas-muse-personal-ai-agent-launches-in-the-uk/), [PPC Land on UK partners](https://ppc.land/metas-muse-reaches-the-uk-with-15-partners-from-marks-spencer-to-easyjet/), [Ofcom, Dec 2026](https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/half-of-brits-wary-of-ai-as-chatbot-use-becomes-commonplace).
+
+More guides
+
+[Next in the story Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 41**
+
+[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+
+[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+
+[Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
+
+[Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+
+[Guide What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+
+[Guide Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/)
+
+[Guide What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
+
+[Guide Would you know if your under-sink leak sensor had gone offline?](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Open Muse](https://muse.ai/)
+
+[Find money you're owed](https://lefttoit.com/guides/find-money-owed/)

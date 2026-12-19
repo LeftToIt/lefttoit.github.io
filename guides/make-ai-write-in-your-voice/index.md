@@ -1,0 +1,261 @@
+Source: https://lefttoit.com/guides/make-ai-write-in-your-voice/
+Updated: 2026-12-19
+
+Which AI? · Writing in your voice · written with AI help
+
+# Make an AI assistant write like a person, not a chatbot
+
+Your AI can write in your voice instead of sounding like a chatbot. Here's the method, with the prompts.
+
+Copy this into your assistant
+
+Copy this
+
+Write the way people talk. Mix long sentences with short ones, use plain words and exact numbers, don't use bullet lists unless I ask, don't use long dashes, don't end …
+
+```
+Write the way people talk. Mix long sentences with short ones, use plain words and exact numbers, don't use bullet lists unless I ask, don't use long dashes, don't end with a summary, and never make up a story or a quote.
+```
+
+If you use an AI assistant to help you write (emails, posts, a newsletter, articles like this one), you've probably noticed it all comes out sounding the same, and readers notice too. We write our articles with Claude, Anthropic's AI assistant, so we had the same problem. This is the method we built to fix it, step by step, with the exact prompts and real before-and-after examples from our own drafts.
+
+Updated 19 Dec 2026
+
+Written with Claude, Anthropic's AI assistant, using the method it describes.
+
+[Why AI writing sounds](https://lefttoit.com/guides/make-ai-write-in-your-voice/#why-ai-writing-sounds-like-ai)
+
+[Step 1: get a](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-1-get-a-real-sample-of-the-voice-you-want)
+
+[Step 2: turn the](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-2-turn-the-sample-into-a-voice-sheet)
+
+[Step 3: list the](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-3-list-the-habits-to-strip-out)
+
+[Step 4: draft with](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-4-draft-with-both-lists-loaded)
+
+[Step 5: turn lists](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-5-turn-lists-back-into-sentences)
+
+[Step 6: check it,](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-6-check-it-then-read-it-aloud)
+
+[Step 7: say it](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-7-say-it-was-written-with-ai)
+
+[Ask your own assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/#ask-your-own-assistant)
+
+[Get next week's task](https://lefttoit.com/guides/make-ai-write-in-your-voice/#get-next-week-s-task)
+
+[Try a quick version now](https://lefttoit.com/guides/make-ai-write-in-your-voice/#try-a-quick-version-now)
+
+-
+
+The problem
+
+## Why AI writing sounds like AI
+
+A chatbot picks the most likely next word, over and over, and what comes out is smooth and safe, a bit like a company email that's been through three rounds of approval. It isn't wrong. Nobody talks like that, though.
+
+Luckily the giveaways are predictable once you know what to look for, and most of them come down to the shape of the writing rather than the words. Sentences of the same medium length, one after another, like a metronome. Bullet points that all start with a verb. Words like "seamless" and "unlock" that nobody says out loud. And the neat summary at the end, telling you what you've just read in case you'd somehow forgotten it in the last thirty seconds. Name these habits and you can remove them, which is most of the method.
+
+-
+
+## Step 1: get a real sample of the voice you want
+
+Written samples are less useful than you'd think, because people tidy themselves up when they write. Talking is better. Record five minutes of yourself explaining something you know well, like your work, a hobby or why you switched energy supplier, and get it transcribed. Most phones' voice recorder apps can do this, or you can give the recording to any assistant and ask for a transcript.
+
+Ours was a few minutes of recorded talking, transcribed and nothing else. That transcript is the raw material, because it holds the things a chatbot can't guess: how long you talk before you make your point, which words you reach for, how you explain something hard.
+
+-
+
+## Step 2: turn the sample into a voice sheet
+
+Give the transcript to your assistant with this prompt:
+
+"Read this transcript. Don't copy any of it. List the patterns in how this person speaks: how long their sentences are and how that varies, how they start sentences, whether they use asides or correct themselves, the words they use a lot, the words they never use, and how they explain technical things. Then turn those patterns into ten rules someone could follow to write like them."
+
+Edit the rules it gives you until they sound right. Ours came down to a handful. A long sentence with a clause or two in it, then a short one that lands the point. Plain words over jargon, so one product name per sentence and the rest in normal English. Exact numbers, never rounded. Contractions and British spelling. And one rule we added ourselves: the assistant never invents a story or a quote. A voice sheet makes it good enough at sounding human that it will happily describe things that never happened.
+
+-
+
+## Step 3: list the habits to strip out
+
+This is the part most guides skip. Alongside "write like this" you need "never do this", because a chatbot drifts back to its defaults within a few paragraphs.
+
+Our list has two halves. The first is words. These are some of the ones we ban: "delve", "unlock", "seamless", "elevate", "leverage", "robust", "cutting-edge", "game-changer", "holistic", "in today's world" and "it's worth noting". The second half is shapes, which matter more, because a draft can avoid every banned word and still read like a machine wrote it. We look for four sentences in a row of the same length, or three that start the same way, bullet lists where a sentence would do, telling you what something isn't before telling you what it is, long dashes, and a closing paragraph that repeats the article. They're harder to spot than words. That's why we check for them with a small program (Step 6).
+
+-
+
+## Step 4: draft with both lists loaded
+
+Paste the voice sheet and the strip-out list into the assistant before you ask for anything, then give it the facts it's allowed to use. Facts first matters, because if you only give it a topic it fills the gaps with plausible guesses.
+
+Here's a real example. We wrote an article about Google's cheapest paid AI plan, which costs £4.49 a month. Before we used the method, the first draft opened like this:
+
+It's a quarter of the £18 to £20 most AI plans cost. Here's what the gap actually buys you.
+
+Accurate and flat. A later draft, written with the voice sheet, opened like this:
+
+Most AI plans in the UK sit at £18 to £20 a month, which is a lot to pay for something you might use twice a week to rewrite an email or settle an argument about a recipe. Google's cheapest paid plan is about a quarter of that. So what's the catch?
+
+Same facts. One long sentence with a picture in it, then a short one, then a question that pulls you into the next paragraph.
+
+-
+
+## Step 5: turn lists back into sentences
+
+Chatbots love bullet points because they look organised. Read five in a row, though, and they blur. In that same article, the first draft listed what the plan includes like this:
+
+- **Twice the free plan's use** in the Gemini app.
+- **Video generation**, which free users don't get.
+- **200 Google Flow credits** for making short clips.
+- **Gemini in Gmail**, to draft and summarise mail where it sits.
+- **400 GB of storage** for Google Photos, Drive and Gmail.
+
+After the rewrite, the same five things became one paragraph:
+
+Double the free plan's use in the Gemini app, to start with. Then video generation, which free users can't do at all, and 200 credits for Google Flow, Google's tool for making short video clips. Gemini also works inside Gmail on this plan, so it can draft and summarise where your email already lives. And you get 400 GB of storage across Google Photos, Drive and Gmail.
+
+The storage then got a paragraph of its own, because it's the one that changes the maths for some readers:
+
+That storage matters if you already pay Google for space. Look at what your Google One plan costs now, because moving to AI Plus may cost you less extra than you'd think.
+
+A list tells you what's there. A sentence can tell you which bit matters to you. Keep bullets for steps and tables for prices, and write the rest.
+
+-
+
+Check it
+
+## Step 6: check it, then read it aloud
+
+We run every draft over 300 words through a small checker before it goes anywhere. It makes sure each article has at least one short sentence and at least one long one, then looks for four sentences of the same length in a row, three identical openings, banned words and a missing "written with AI" label. A draft that fails goes back to be rewritten.
+
+You don't need code to do this. Paste your draft into a different assistant from the one that wrote it, with your strip-out list, and ask: "Quote every sentence that breaks one of these rules, and say which rule." Then read it out loud. If you stumble, or you'd never say it, change it.
+
+-
+
+## Step 7: say it was written with AI
+
+Every article we publish says it was written with an AI assistant. Medium's rules ask for that, and it's only fair to readers. The method is there to make the writing worth reading, and labelling it costs nothing.
+
+-
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/make-ai-write-in-your-voice/, then help me build a voice sheet and a list of habits to strip out, from a sample of my own writing or talking. Check in with me before you buy, switch or send anything.
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Try a quick version now
+
+If you don't have time for Steps 1 and 2 yet, paste this before your next request:
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/make-ai-write-in-your-voice/#prompt)
+
+It won't sound like you yet. It won't sound like a chatbot either. We keep more ready-to-paste prompts for everyday tasks in [our guides](https://lefttoit.com/guides/).
+
+More guides
+
+[Next in the story Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 41**
+
+[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+
+[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+
+[Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
+
+[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+
+[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+
+[Guide What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+
+[Guide Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/)
+
+[Guide What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
+
+[Guide Would you know if your under-sink leak sensor had gone offline?](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Open Claude](https://claude.ai/)
+
+[Prompt maker](https://lefttoit.com/prompt-maker/)

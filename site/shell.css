@@ -1120,7 +1120,8 @@ html body main :is(a.btn,.lti-btn,.lti-next a:not(.lti-direct),button.lti-prompt
   button.chg,button.tchange,.treg,button.btn,.ltp-change),
 html body .lti-ask button{
   box-sizing:border-box!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;
-  min-height:48px!important;height:auto!important;padding-top:4px!important;padding-bottom:4px!important;line-height:1.15!important;vertical-align:middle;flex-shrink:0;max-width:100%}
+  min-height:48px!important;height:auto!important;padding-top:4px!important;padding-bottom:4px!important;line-height:1.15!important;vertical-align:middle;flex-shrink:0;max-width:100%;
+  text-align:center!important}   /* a label that wraps to two lines stays centred (19 Dec 2026, ui-sweep C7) */
 /* the Next row's second links were 36px: same 48px now, still smaller text */
 html body main nav.lti-next a+a:not(.lti-direct),html body main nav.lti-next a:not(.lti-direct){min-height:48px!important;padding-top:4px!important;padding-bottom:4px!important}
 html body main :is(.ez-act,.bar,.lti-next,.lr-row,.lti-codebar){align-items:center}

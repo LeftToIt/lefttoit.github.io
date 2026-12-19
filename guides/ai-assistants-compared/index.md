@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/ai-assistants-compared/
-Updated: 2026-12-17
+Updated: 2026-12-19
 
 Start here · Personal AI assistants compared · written with AI help (Claude)
 
@@ -73,7 +73,7 @@ Cost a month in the UK, cheapest first. [Meta, Amazon, Microsoft, OpenAI and xAI
 
 These are assistants that do tasks for you, not just chat: they check, book, buy and follow up, asking you first. Checked 13 December 2026.
 
-Updated 17 Dec 2026
+Updated 19 Dec 2026
 
 -
 
@@ -87,7 +87,7 @@ The problem
 | Alexa+ (Amazon) | Yes, since March 2026 | Free with Prime (£8.99), or £19.99 | Books tables, orders from Amazon, runs your smart home |
 | Copilot (Microsoft) | Yes. Tasks is a waitlist preview | Free with limits; tasks with 365 Premium, £18.99 | Books appointments and cancels unused subscriptions, asking first |
 | ChatGPT agent and dots (OpenAI) | Yes. dots since 2 Dec | With Plus, £20 | Does tasks in its own browser; dots chases goals like price-match refunds |
-| Claude Cowork (Anthropic) | Yes | With Claude Pro, from £16 + VAT | Works through files and apps on your computer |
+| Claude Cowork (Anthropic) | Yes | With Claude Pro, from £16 + VAT (billed yearly) | Works through files and apps on your computer |
 | Claude Duet (Anthropic) | Not yet ("next") | Paid Claude plans | Checks your email and diary, picks up tasks |
 | Grok Bot (xAI) | Yes | With SuperGrok, £30 | Runs scheduled tasks on its own cloud computer |
 | Gemini Task (Google) | No | Google AI Pro and up | Background tasks, shopping and booking |
@@ -170,13 +170,25 @@ Cost Muse is free; most others come with a paid plan
 
 More guides
 
-[Next in the story Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+[Next in the story You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
-**Show all 35**
+**Show all 41**
+
+[Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
+
+[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+
+[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+
+[Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
