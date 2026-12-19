@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/about/
-Updated: 2026-12-17
+Updated: 2026-12-19
 
 # Hi, I'm Dan.
 
@@ -53,7 +53,7 @@ I think people will soon send AI assistants to do loads of everyday tasks for th
 
 Some links pay me a small fee. Each one is clearly marked, with a plain link to the company beside it.
 
-Each guide says if I've tried it on my own bills. So far: £13.52 back, £54.96 more approved, and £7.50 app credit from our links, not cash. Claude helps me write; I run each task myself before marking it tried.
+Each guide says if I've tried it on my own bills. So far: £13.52 back, £54.96 more approved, and £15.00 app credit from our links, not cash. Claude helps me write; I run each task myself before marking it tried.
 
 ## Why we're different
 
@@ -83,7 +83,7 @@ A guide is marked "Tried at home" only when I have run the task myself and the r
 
 **Money: what our links have earned, and the costs.**
 
-**What our links have earned so far: £0.00 in cash, plus £7.50 of app credit, not cash (3 sign-ups through Airalo).** Costs so far: £17.24 (lefttoit.com domain). Read from our ledger at every update. Same price for you either way, and a go-direct link sits beside every paid link. The full list is on [Codes and links](https://lefttoit.com/links/).
+**What our links have earned so far: £0.00 in cash, plus £15.00 of app credit, not cash (6 sign-ups through Airalo).** Costs so far: £17.24 (lefttoit.com domain). Read from our ledger at every update. Same price for you either way, and a go-direct link sits beside every paid link. The full list is on [Codes and links](https://lefttoit.com/links/).
 
 **See the receipts.**
 

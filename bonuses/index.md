@@ -3,9 +3,7 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/bonuses/
 Updated: 2026-12-19
 
-Free from Left To It · Our referral links pay us and are marked · Nothing you tick leaves this page
-
-# Sign-up bonuses you haven't claimed
+# You could claim about £83 in sign-up bonuses
 
 Tick what you already use. The rest is still yours.
 
@@ -84,6 +82,8 @@ Meta's free AI assistant
 ## 2. Still yours to claim
 
 Mobile and eSIM deals count once in the total: the biggest one.
+
+Free from Left To It · Our referral links pay us and are marked · Nothing you tick leaves this page
 
 -
 

@@ -434,3 +434,5 @@ main .travel details[open]>summary::after,main details.tmore[open]>summary::afte
 @media (max-width:860px) { .two > aside { grid-column:1; grid-row:auto } }
 
 @media(max-width:520px){.answer.live .comparison-headline{display:block;min-height:3.9em}}
+/* a row of links that wraps: each line gets its own 44px, so no link covers the one below it (D7, 19 Dec 2026) */
+html body main .nextline a:not(.btn),html body main .roam a{padding:9px 4px;margin:0 -4px}

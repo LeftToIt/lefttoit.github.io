@@ -9,7 +9,7 @@
 .lv :focus-visible{outline:3px solid #B3261A;outline-offset:3px}
 html:not(.lvjs) .lv-js{display:none}
 
-.lv-masthead .stamp{font-size:14px;margin:0 0 4px}
+.lv .stamp{font-size:14px;margin:0 0 14px}
 .lv-masthead h1{margin:8px 0 0;font-size:clamp(30px,9vw,44px);line-height:1.05;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
 .lv-lede{margin-top:10px!important;font-size:17px;font-weight:600}
 .lv h2{font-size:22px;font-weight:800;letter-spacing:-.02em;margin:0 0 12px}
@@ -41,7 +41,7 @@ html:not(.lvjs) .lv-js{display:none}
 .lv-tmore[hidden]{display:none}
 
 /* Step 1: tick cards (the whole card taps) */
-.lv-picks,.lv-results{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.lv-picks,.lv-results{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
 .lv-pick{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;min-height:76px;padding:12px 12px 8px 16px;cursor:pointer;box-sizing:border-box}
 .lv-pick-on{background:var(--cream)}
 .lv-ptext{min-width:0}
@@ -57,8 +57,10 @@ html:not(.lvjs) .lv-js{display:none}
 .lv-get{margin-top:12px!important;font-size:20px;font-weight:800;line-height:1.2;letter-spacing:-.01em}
 .lv-cond{margin-top:6px!important;font-size:15px;line-height:1.4}
 .lv-actions{margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
-.lv-paid{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.lv-paid{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;min-width:0;max-width:100%}
 .lv-paid .lti-ad{margin-bottom:5px}
+.lv-adpair{display:inline-flex;align-items:center;gap:8px;max-width:100%;min-width:0}  /* the Ad never leaves its button */
+.lv-adpair .lv-pill{white-space:normal;min-width:0;line-height:1.15;padding:4px 16px}
 .lv-code{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;margin-bottom:5px;border:2px solid var(--ink);border-radius:999px;box-sizing:border-box;
   background:var(--cream);font:800 15px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.06em;user-select:all}
 .lv-copy{min-width:92px}
@@ -70,3 +72,11 @@ p.lv-checked{text-decoration:none}
 @media (max-width:379px){.lv-pickbtn{width:176px}}
 @media (prefers-reduced-motion:reduce){.lv-pill{transition:none}}
 .lv-share{min-width:92px}
+
+/* Step 1 is one box: its heading, the Reset top-right and the rows you tick (S13: the Reset lives on the tool's own box) */
+.lv-step{padding:14px 12px 6px}
+.lv-stephead{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;margin-bottom:10px}
+.lv-stephead h2{margin:0}
+.lv-step .lv-picks{gap:0}
+.lv-step .lv-pick{margin:0 -12px;padding:12px 12px 8px;border:0;border-top:2px solid var(--ink);border-radius:0;box-shadow:none}
+.lv-step .lv-pick:last-child{border-radius:0 0 20px 20px;margin-bottom:-6px}
