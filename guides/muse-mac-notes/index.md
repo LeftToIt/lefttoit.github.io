@@ -144,7 +144,7 @@ A note needs no syncing, and you can read it too.
 
 No. You can write in the note yourself.
 
-**Checked today, 18 Dec:** Muse's sign-up page works.
+**Checked today, 19 Dec:** Muse's sign-up page works.
 
 Ad
 

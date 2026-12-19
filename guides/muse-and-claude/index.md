@@ -136,7 +136,7 @@ They tend to get refused. Let Muse draft its own; you approve.
 
 You.
 
-**Checked today, 18 Dec:** Muse's sign-up page works.
+**Checked today, 19 Dec:** Muse's sign-up page works.
 
 Ad
 

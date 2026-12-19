@@ -313,7 +313,12 @@
     if (share) share.textContent='lefttoit.com'+location.pathname+hash;
     if (quote && d) quote.textContent=d.brand+' '+dataText(d.data_gb)+', '+displayPrice(d)+', '+amount(d.summary.total_pence)+' total '+scope(d)+'. '+bills(d)+'. '+DATA.scope+' https://lefttoit.com/phone/'+hash;
     var el=this.root.hasAttribute('data-hash') && document.querySelector('p.answer.live');
-    if (el) el.textContent=d ? 'Cheapest verified match: '+d.brand+' '+dataText(d.data_gb)+' · '+displayPrice(d)+' · '+termText(d)+'. '+DATA.scope : 'No verified match for these settings. '+DATA.scope;
+    if (el) {
+      var headline=document.createElement('span');
+      headline.className='comparison-headline';
+      headline.textContent=d ? 'Cheapest verified match: '+d.brand+' '+dataText(d.data_gb)+' · '+displayPrice(d)+' · '+termText(d)+'.' : 'No verified match for these settings.';
+      el.replaceChildren(headline,document.createTextNode(' '+DATA.scope));
+    }
     this.planFill();
     var sv=this.$('.p-save');
     if (sv) sv.textContent=!d ? 'No verified deal fits these settings.' : !this.own ? 'Add your current bill to compare first-year costs.' :

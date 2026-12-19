@@ -41,7 +41,7 @@ Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
 Updated 17 Dec 2026
 
-Not tried at home yet · Checked 18 Dec
+Not tried at home yet · Checked 19 Dec
 
 Source: [FCA](https://www.fca.org.uk/news/press-releases/fca-confirms-measures-protect-customers-loyalty-penalty-home-motor-insurance-markets), checked 13 Dec.
 
