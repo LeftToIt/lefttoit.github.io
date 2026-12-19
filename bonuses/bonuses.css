@@ -10,7 +10,7 @@
 html:not(.lvjs) .lv-js{display:none}
 
 .lv .stamp{font-size:14px;margin:0 0 14px}
-.lv-masthead h1{margin:8px 0 0;font-size:clamp(30px,9vw,44px);line-height:1.05;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
+.lv-masthead h1{font-variant-numeric:tabular-nums;margin:8px 0 0;font-size:clamp(30px,9vw,44px);line-height:1.05;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
 .lv-lede{margin-top:10px!important;font-size:17px;font-weight:600}
 .lv h2{font-size:22px;font-weight:800;letter-spacing:-.02em;margin:0 0 12px}
 .lv-hint{font-size:14px;font-weight:600;margin:-6px 0 14px!important}
@@ -34,11 +34,29 @@ html:not(.lvjs) .lv-js{display:none}
 .lv-round{width:52px;height:52px;min-height:52px;padding:0;flex:none}
 .lv-round::before{left:16%;right:16%}
 
-/* Live total: stays in view while you tick */
-.lv-total{position:sticky;top:8px;z-index:10;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;padding:14px 14px 12px 18px;min-height:76px;box-sizing:border-box}
-.lv-tmain{font-size:clamp(19px,5.6vw,26px);font-weight:800;line-height:1.15;min-height:2.3em;display:flex;align-items:center;letter-spacing:-.02em;text-wrap:balance}
-.lv-tmore{margin-top:2px!important;font-size:15px;font-weight:700}
-.lv-tmore[hidden]{display:none}
+/* One bar: sits under the tick list, and sticks to the bottom of the screen while the list is in view.
+   It says what the last tap did, what is left, and takes you there. Being in the page's flow, it never covers the last row. */
+.lv-pickwrap{display:flex;flex-direction:column;gap:14px}
+.lv-bar{position:sticky;bottom:10px;z-index:10;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;box-sizing:border-box;margin-right:6px;
+  min-height:78px;padding:10px 12px 8px 16px;background:#fff;border:2px solid var(--ink);border-radius:22px;box-shadow:0 0 0 4px var(--brand),0 8px 22px rgb(0 0 0 / .35)}
+.lv-tmain{font-size:clamp(16px,4.5vw,21px);font-weight:800;line-height:1.2;letter-spacing:-.01em;min-height:2.4em;display:flex;align-items:center}
+.lv-tmore{margin-top:2px!important;font-size:14px;font-weight:600;color:var(--grey);line-height:1.25;min-height:2.5em}
+.lv-see{padding:0 14px}
+@media (min-width:700px){.lv-tmain{min-height:1.2em}}
+.lv-pulse{animation:lvpulse .7s ease-out}
+@keyframes lvpulse{0%{background:var(--brand)}100%{background:#fff}}
+@media (prefers-reduced-motion:reduce){.lv-pulse{animation:none}}
+.lv #get-h{scroll-margin-top:52px}
+@media (min-width:900px){.lv #get-h{scroll-margin-top:8px}}
+@media (min-width:700px){.lv-tmore{min-height:1.25em}}
+.lv #left-h,.lv #have-h{font-size:19px;font-weight:800;letter-spacing:-.01em;line-height:1.25;margin:0 0 12px}
+.lv-have{margin-top:30px}.lv-have>.lv-cond{margin:-6px 0 14px!important}.lv #have-h{scroll-margin-top:52px}
+.lv-have[hidden]{display:none}
+.lv-pick[hidden],.lv-jump[hidden]{display:none}
+.lv-jump{margin:-6px 0 8px!important}
+.lv-havecard{background:var(--cream)}.lv-havecard h4{margin:0;font-size:18px;font-weight:800;line-height:1.2}
+.lv-state{margin-top:8px!important;font-size:15px;font-weight:800}
+.lv-how{font-size:16px;font-weight:600;line-height:1.35;margin:0 0 14px!important}
 
 /* Step 1: tick cards (the whole card taps) */
 .lv-picks,.lv-results{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
@@ -47,7 +65,7 @@ html:not(.lvjs) .lv-js{display:none}
 .lv-ptext{min-width:0}
 .lv-pname,.lv-result h3{font-size:18px;font-weight:800;line-height:1.2;letter-spacing:-.01em;margin:0}
 .lv-cat{font-size:14px;font-weight:600;color:var(--grey);line-height:1.25}
-.lv-pickbtn{width:184px;padding:0 10px;font-size:14px}  /* fixed width: the tick mark never resizes the card (C6) */
+.lv-pickbtn{width:140px;padding:0 10px;font-size:14px}  /* fixed width: the tick mark never resizes the card (C6) */
 
 /* Step 2: result cards */
 .lv-result{padding:16px}
@@ -69,7 +87,6 @@ html:not(.lvjs) .lv-js{display:none}
 p.lv-checked{text-decoration:none}
 .lv-foot{margin-top:8px;font-size:14px;font-weight:700;text-align:center;text-wrap:balance}
 
-@media (max-width:379px){.lv-pickbtn{width:176px}}
 @media (prefers-reduced-motion:reduce){.lv-pill{transition:none}}
 .lv-share{min-width:92px}
 
@@ -78,5 +95,6 @@ p.lv-checked{text-decoration:none}
 .lv-stephead{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;margin-bottom:10px}
 .lv-stephead h2{margin:0}
 .lv-step .lv-picks{gap:0}
+.lv-step{overflow:hidden}
 .lv-step .lv-pick{margin:0 -12px;padding:12px 12px 8px;border:0;border-top:2px solid var(--ink);border-radius:0;box-shadow:none}
 .lv-step .lv-pick:last-child{border-radius:0 0 20px 20px;margin-bottom:-6px}
