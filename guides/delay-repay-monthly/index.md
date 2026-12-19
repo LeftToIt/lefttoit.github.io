@@ -47,7 +47,7 @@ Make this an ongoing dot and run it now, then again every month. Search my email
 
 Example: £40 return. GWR Delay Repay
 
-Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay) (checked 12 Dec)
+Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay) (checked 19 Dec)
 
 **Figures**
 
