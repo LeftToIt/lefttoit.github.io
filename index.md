@@ -1,25 +1,13 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/
-Updated: 2026-12-17
+Updated: 2026-12-19
 
 # Find refunds, cut bills and stay on top of renewals.
 
 Pick a task and copy the prompt into your assistant. Check what it finds before you decide what to do.
 
-```
-Search my connected email from the last three years for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for.
-```
-
-**Read the whole prompt**
-
-```
-Search my connected email from the last three years for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. List each with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first.
-```
-
-To search your inbox, your assistant needs email access you approve. If it cannot search email, find the booking and delay emails yourself and share only the relevant details.
-
-[Browse tasks](https://lefttoit.com/guides/)
+[Pick your tasks](https://lefttoit.com/#quiz)
 
 [See one example](https://lefttoit.com/#story)
 
@@ -28,6 +16,67 @@ To search your inbox, your assistant needs email access you approve. If it canno
 Fair. Private. Free.
 
 Free to use No sign-up Nothing to install
+
+## How can we help?
+
+### 1 What do you want?
+
+Tap any. Their tasks open below.
+
+### 2 Which of these fit you?
+
+Tick any. You get one prompt, plus the pages you need.
+
+#### Money back
+
+#### Pay less
+
+#### Deals and bonuses
+
+#### Compare prices
+
+#### Book and plan
+
+#### Tidy up
+
+#### Learn to use AI
+
+Tap something above to see its tasks.
+
+[2 tasks picked as an example Your prompt is ready below↓](https://lefttoit.com/#hq-prompt)
+
+### 3 Your prompt
+
+```
+Hi. I'd like your help with 2 tasks.
+
+1. Get back the money I'm owed
+   - Search my email from the last 2 years for refunds, cashback, delay pay, deposits and credits I never claimed or that never arrived.
+   - Work out what each is worth and the deadline to claim it.
+   - Draft the claim or chase message for each one.
+   Show me: A list with the amount, who owes it and the deadline, biggest first.
+
+2. Get paid for every late train
+   - Find my train tickets and journeys in my email.
+   - Check each one against the train company's Delay Repay rules (15 or 30 minutes late, depending on the company).
+   - Draft a Delay Repay claim for each late one.
+   Show me: Each late journey with the amount I can claim and its deadline.
+
+Do them one at a time, starting with the one worth the most to me. Show me what you found before moving on. Ask me before you send, buy or sign up to anything.
+```
+
+Paste it into your assistant. It can only search your email if you've connected it.
+
+[Open Muse](https://muse.ai/)
+
+### Your pages
+
+- **Find money I'm owed**[Money owed guide](https://lefttoit.com/guides/find-money-owed/)
+- **Late trains**[Delay Repay guide](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[National Rail: delay refunds](https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/)
+
+We don't want your data: nothing you tick leaves this page.
 
 ## What does it actually do?
 
@@ -47,7 +96,17 @@ Start with the prompt
 
 ### Check what your assistant can access.
 
-[The prompt is at the top of the page.](https://lefttoit.com/#prompt) Paste it in, and the assistant does the rest.
+```
+Search my connected email from the last three years for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for.
+```
+
+**Read the whole prompt**
+
+```
+Search my connected email from the last three years for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. List each with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first.
+```
+
+To search your inbox, your assistant needs email access you approve. If it cannot search email, find the booking and delay emails yourself and share only the relevant details.
 
 -
 
@@ -161,7 +220,7 @@ Then you know. You can ask it to check again every month.
 
 Some links and codes pay us a small fee, and each one is clearly labelled. Every task works without them.
 
-Updated 17 Dec 2026
+Updated 19 Dec 2026
 
 ## Ask your own assistant
 
