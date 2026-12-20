@@ -3,7 +3,7 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/guides/car-insurance-renewal/
 Updated: 2026-12-20
 
-Tasks · Bills · Car insurance · written with AI help (Claude)
+Tasks · Bills · Car insurance · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
 # Pay less when your car insurance renews
 
@@ -251,7 +251,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Co-written with Claude.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
 
 **Done? Next:**[Admiral: refer a friend (Ad)](https://r.admiral.com/danl-1165)
 

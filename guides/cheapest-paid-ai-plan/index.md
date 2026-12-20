@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/guides/cheapest-paid-ai-plan/
 Updated: 2026-12-20
 
-Which AI? · The £4.49 plan · written with AI help
+Which AI? · The £4.49 plan
 
 # Decide whether £4.49 a month is all the AI you need
 
@@ -212,7 +212,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Co-written with Claude.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
 
 **Done? Next:**[Google's UK AI plans](https://gemini.google/gb/subscriptions/?hl=en-GB)
 

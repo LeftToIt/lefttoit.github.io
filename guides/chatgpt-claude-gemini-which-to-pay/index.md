@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/
 Updated: 2026-12-20
 
-Which AI? · The £20 plans · written with AI help
+Which AI? · The £20 plans
 
 # Pick the one £20 AI plan that fits your working day
 
@@ -214,7 +214,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Co-written with Claude.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
 
 **Done? Next:**[ChatGPT plans](https://chatgpt.com/pricing)
 

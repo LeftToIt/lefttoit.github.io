@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/guides/shelly-tv-standby-cost/
 Updated: 2026-12-20
 
-Left To It guide · written with AI help
+Left To It guide · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
 # What does your TV cost when it’s off?
 
@@ -164,6 +164,6 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Co-written with Claude.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
 
 **Done? Next:**[Compare windows with heating](https://lefttoit.com/guides/shelly-window-open-heating/)

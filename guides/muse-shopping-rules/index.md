@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/guides/muse-shopping-rules/
 Updated: 2026-12-20
 
-Which AI? · Muse shopping · written with AI help
+Which AI? · Muse shopping
 
 # Set Muse's spending rules before it pays for anything
 
@@ -206,7 +206,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Co-written with Claude.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
 
 **Done? Next:**[Open Muse](https://muse.ai/)
 

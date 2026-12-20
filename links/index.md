@@ -141,7 +141,7 @@ Free checkers, no sign-up
 
 [Which Octopus tariff costs you least? Compare every Octopus tariff on your usage](https://lefttoit.com/energy/tariff/)
 
-I use Muse because it's free in the UK. Muse is free for UK adults, with optional paid plans. Not run by or endorsed by Meta or any firm named here. Page built with AI help (Claude).
+I use Muse because it's free in the UK. Muse is free for UK adults, with optional paid plans. Not run by or endorsed by Meta or any firm named here. Co-written with Claude.
 
 ## Ask your own assistant
 

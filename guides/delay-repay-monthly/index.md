@@ -3,7 +3,7 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/guides/delay-repay-monthly/
 Updated: 2026-12-20
 
-Tasks · Money back · Delay Repay · written with AI help (Claude)
+Tasks · Money back · Delay Repay · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
 # Get paid for every late train
 
@@ -272,7 +272,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Co-written with Claude.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
 
 **Done? Next:**[Train delay refunds](https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/)
 

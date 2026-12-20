@@ -99,7 +99,7 @@ Paste this into your assistant, such as Muse (Meta’s free AI assistant):
 
 My phone contract has ended. Check my email for my end date and what I pay. Then use lefttoit.com/phone/contract-ended to find a SIM-only deal with enough data and tell me how to get my PAC code. Check in with me before you order or switch anything.
 
-Checked 20 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
+Checked 20 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/).
 
 ## Ask your own assistant
 

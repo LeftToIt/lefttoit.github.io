@@ -3,7 +3,7 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/guides/build-a-connector/
 Updated: 2026-12-20
 
-Part 2 · Secret menu, entry 9 · written with AI help (Claude)
+Part 2 · Secret menu, entry 9 · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
 # Connect Muse to your own tools, safely
 
@@ -285,6 +285,6 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Co-written with Claude.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
 
 **Done? Next:**[Open Muse](https://muse.ai/)

@@ -3,7 +3,7 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/guides/solar-battery-predbat/
 Updated: 2026-12-20
 
-Builds · Solar, battery and Predbat · written with AI help (Claude)
+Builds · Solar, battery and Predbat · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
 # Run solar and a home battery on the cheapest Octopus rates
 
@@ -301,7 +301,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Co-written with Claude.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
 
 **Done? Next:**[Octopus Flux](https://octopus.energy/smart/flux/)
 

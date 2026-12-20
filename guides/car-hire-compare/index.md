@@ -3,7 +3,7 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/guides/car-hire-compare/
 Updated: 2026-12-20
 
-Tasks · Compare car hire · written with AI help (Claude)
+Tasks · Compare car hire · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
 # Use your own AI assistant to find car hire
 
@@ -287,7 +287,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Co-written with Claude.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
 
 **Done? Next:**[DiscoverCars (Ad)](https://www.discovercars.com/?a_aid=lefttoit)
 

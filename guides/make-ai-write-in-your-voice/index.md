@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/guides/make-ai-write-in-your-voice/
 Updated: 2026-12-20
 
-Which AI? · Writing in your voice · written with AI help
+Which AI? · Writing in your voice
 
 # Make an AI assistant write like a person, not a chatbot
 
@@ -258,7 +258,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Co-written with Claude.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
 
 **Done? Next:**[Open Claude](https://claude.ai/)
 

@@ -103,7 +103,7 @@ Paste this into your assistant, such as Muse (Meta’s free AI assistant):
 
 Find my phone provider’s price change email or letter. Tell me what I’ll pay from April 2027. Then use lefttoit.com/phone/april-price-rise to check if a SIM-only deal with no rise would cost less. Check in with me before you order or switch anything.
 
-Checked 20 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
+Checked 20 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/).
 
 ## Ask your own assistant
 

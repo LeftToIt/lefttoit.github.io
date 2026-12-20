@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/guides/claude-free-design-slides/
 Updated: 2026-12-20
 
-Which AI? · Claude design · written with AI help
+Which AI? · Claude design
 
 # Get a finished flyer, slides or letter from Claude's free plan
 
@@ -220,7 +220,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Co-written with Claude.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
 
 **Done? Next:**[Open Claude](https://claude.ai/)
 

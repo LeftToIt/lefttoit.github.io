@@ -3,7 +3,7 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/guides/hotel-shortlist/
 Updated: 2026-12-20
 
-Tasks · Travel · Hotels · written with AI help (Claude)
+Tasks · Travel · Hotels · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
 # Get a hotel shortlist that fits your budget
 
@@ -281,7 +281,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Co-written with Claude.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
 
 **Done? Next:**[Expedia (Ad)](https://expedia.com/affiliate/XVP12sc)
 

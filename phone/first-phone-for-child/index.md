@@ -94,7 +94,7 @@ Paste this into your assistant, such as Muse (Meta’s free AI assistant):
 
 My child is getting their first phone. Use lefttoit.com/phone/first-phone-for-child to find a cheap 30-day SIM-only plan with about 15GB, and tell me how to turn on content blocks and a spend cap on that network. Check in with me before you order anything.
 
-Checked 20 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
+Checked 20 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/).
 
 ## Ask your own assistant
 

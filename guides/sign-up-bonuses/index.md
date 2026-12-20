@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/guides/sign-up-bonuses/
 Updated: 2026-12-20
 
-Tools · Sign-up bonuses · written with AI help (Claude)
+Tools · Sign-up bonuses · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
 # Claim the UK sign-up bonuses you haven't yet
 
@@ -248,7 +248,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Co-written with Claude.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
 
 **Done? Next:**[See what's left to claim](https://lefttoit.com/bonuses/)
 

@@ -61,7 +61,7 @@ No fees and no sign-up. Some links give us a small fee at no cost to you, each o
 
 A guide is marked "Tried at home" only when I have run the task myself and the result is in our ledger. The rest say "Not tried at home yet": they are checked against the company's own pages, not my bills.
 
-**How: written with Claude, Anthropic's AI. Run by me.**
+**How: co-written with Claude. Run by me.**
 
 "Tried" means I ran the task on my own accounts and the money showed up (or was approved, which the page says). Separately, a script re-checks the links and prices each morning, and each page shows the date it last really changed.
 
