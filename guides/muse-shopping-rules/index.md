@@ -126,7 +126,7 @@ More guides
 
 [Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
-[Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
+[Guide ChatGPT, Claude or Gemini: which £20 plan, and what each leaves out](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 

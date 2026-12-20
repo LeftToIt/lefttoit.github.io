@@ -50,7 +50,7 @@ Which AI?
 - [10 of 13 work in the UK. Only Muse is free with nothing else to pay ### Personal AI assistants in the UK compared 13 personal AI assistants compared for the UK: Muse, Alexa+, Copilot, ChatGPT, Claude, Grok Bot, Gemini, Perplexity, Manus, Poke, Lindy and OpenClaw.Compare](https://lefttoit.com/guides/ai-assistants-compared/)
 - [Which AI? ### Free AI Can Now Research, Make Slides and Even Shop via WhatsApp Claude, ChatGPT and Gemini free plans compared for UK users, December 2026: what each does free, and when paying is worth it.Which AI?](https://lefttoit.com/guides/ai-free-plans-enough/)
 - [Which AI? ### Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan Google AI Plus is £4.49 a month in the UK. What it adds over free, what it doesn't, and how it compares with ChatGPT Go at £7.Which AI?](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
-- [Which AI? ### ChatGPT vs Claude vs Gemini in December 2026 ChatGPT Plus, Claude Pro and Google AI Pro compared for UK users, December 2026: prices, what each adds, and which fits your day.Which AI?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
+- [Which AI? ### ChatGPT, Claude or Gemini ChatGPT Plus, Claude Pro and Google AI Pro compared for UK users, December 2026: prices, what each adds, and which fits your day.Which AI?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
 **Show all 7**
 

@@ -21,7 +21,7 @@ This is for people who already know the free plans won't do and want to choose o
 
 Updated 20 Dec 2026
 
-[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/), which is one of the three, so read the Claude section with that in mind. Prices and features checked on 19 December 2026. None of these companies pays us anything.
+[Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/), which is one of the three, so read the Claude section with that in mind. Prices and features checked on 19 December 2026. None of these companies pays us anything.
 
 [The short answer](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/#the-short-answer)
 

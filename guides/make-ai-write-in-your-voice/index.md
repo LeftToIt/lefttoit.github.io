@@ -21,7 +21,7 @@ If you use an AI assistant to help you write (emails, posts, a newsletter, artic
 
 Updated 20 Dec 2026
 
-Written with Claude, Anthropic's AI assistant, using the method it describes.
+Co-written with Claude, using the method it describes.
 
 [Why AI writing sounds](https://lefttoit.com/guides/make-ai-write-in-your-voice/#why-ai-writing-sounds-like-ai)
 
@@ -178,7 +178,7 @@ More guides
 
 [Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
-[Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
+[Guide ChatGPT, Claude or Gemini: which £20 plan, and what each leaves out](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
 [Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
