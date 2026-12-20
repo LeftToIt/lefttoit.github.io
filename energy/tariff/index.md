@@ -194,12 +194,6 @@ Everything is worked out on your phone or computer. We don't store your readings
 
 Updated 15 Dec 2026
 
-**Today, 19 Dec:** Octopus Agile averages **26.4p** a kWh.
-
-**More**
-
-Eastern England. Range 11.7p to 47.7p. Cheapest two hours: 03:30 to 05:30. Prices from 00:00 to 23:00.
-
 Stays on your device. Octopus tariffs only.
 
 ****More**: is it safe, switching, the sums**

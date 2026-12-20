@@ -17,7 +17,7 @@ Use the plain prompt unless the reader explicitly chooses the affiliate version.
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/ai-assistants-compared/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Start here · Personal AI assistants compared · written with AI help (Claude)
 
@@ -89,7 +89,7 @@ Cost a month in the UK, cheapest first. [Meta, Amazon, Microsoft, OpenAI and xAI
 
 These are assistants that do tasks for you, not just chat: they check, book, buy and follow up, asking you first. Checked 13 December 2026.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -145,8 +145,6 @@ Then give it a first task: **[find money you're owed →](https://lefttoit.com/g
 
 ## FAQ
 
-**Checked today, 19 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta, Amazon, Microsoft, OpenAI, Anthropic, xAI, Google, Perplexity or the other makers.
@@ -192,7 +190,7 @@ More guides
 
 [Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
@@ -211,6 +209,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -286,7 +288,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/ai-free-plans-enough/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Which AI? · Free plans · written with AI help
 
@@ -306,7 +308,7 @@ I use an AI assistant for [what you use it for], about [how often]. Tell me whet
 
 If you've been wondering whether to pay for ChatGPT, Claude or Gemini, this is the place to start, because the free plans now do much more than most people realise. Making a slide deck, getting a sourced research report, having an assistant remember you between chats: each of those is now free on at least one of them. What you pay for, mostly, is using them more.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 [Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Claude and Gemini details checked on their own pricing pages on 19 December 2026; ChatGPT prices from the UK App Store, via a price check by Kingy AI. Plans change often, so check before you pay.
 
@@ -399,7 +401,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
@@ -418,6 +420,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -495,7 +501,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/airalo-referral-code/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Codes · Airalo referral code · written with AI help (Claude)
 
@@ -513,7 +519,7 @@ Ad Airalo code **DANIEL67516**
 
 [Key facts](https://lefttoit.com/guides/airalo-referral-code/#facts)
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 **Copy this answer**
 
@@ -619,8 +625,6 @@ No. First purchase only.
 
 No. I use Muse, Meta's AI assistant, free in the UK.
 
-**Checked today, 19 Dec:** Airalo's site works.
-
 Ad
 
 My Airalo referral code is the one above: enter it on your first Airalo purchase for about £2.50 off, and I get Airalo credit. Not endorsed by Airalo. Every step above works without the code.
@@ -668,7 +672,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -687,6 +691,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -764,7 +772,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/benefits-grants-check/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Tasks · Bills · Benefits · written with AI help (Claude)
 
@@ -794,7 +802,7 @@ Make this an ongoing dot and run it now, then again each month. Help me check wh
 
 Source: [GOV.UK, Warm Home Discount Scheme](https://www.gov.uk/the-warm-home-discount-scheme), checked 13 Dec.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 GOV.UK calls the calculators it lists free and anonymous. Your assistant sends nothing until you say go.
 
@@ -921,7 +929,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -944,6 +952,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -1017,7 +1029,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/book-a-table/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Tasks · Travel · Restaurants · written with AI help (Claude)
 
@@ -1051,9 +1063,9 @@ Make this an ongoing dot and run it now, then again each week until I say stop. 
 
 [Key facts](https://lefttoit.com/guides/book-a-table/#facts)
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
-Not tried at home yet · Checked 19 Dec
+Not tried at home yet · Checked 20 Dec
 
 Source: [OpenTable UK terms of use](https://www.opentable.co.uk/c/legal/terms-and-conditions/), checked 13 Dec.
 
@@ -1172,7 +1184,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -1195,6 +1207,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -1268,7 +1284,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/broadband-mobile-contract-end/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Tasks · Bills · Contract end · written with AI help (Claude)
 
@@ -1310,7 +1326,7 @@ Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or
 
 Ad Vodafone link **[aklam.io/ke1R4CuM](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 Broadband moves with One Touch Switch: your new provider does it. Mobile moves in one working day with a free text ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider), checked 13 Dec).
 
@@ -1456,7 +1472,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -1479,6 +1495,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
 
@@ -1556,7 +1576,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/build-a-connector/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Part 2 · Secret menu, entry 9 · written with AI help (Claude)
 
@@ -1600,7 +1620,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Nobody at Meta checks custom connectors, so build them the safe way.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -1705,8 +1725,6 @@ Only if you allow it. Start read-only.
 
 For this feature, yes. Other assistants have their own ways.
 
-**Checked today, 19 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -1754,7 +1772,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -1777,6 +1795,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -1846,7 +1868,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/cancel-unused-subscriptions/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Tasks · Bills · Subscriptions · written with AI help (Claude)
 
@@ -1884,9 +1906,9 @@ Make this an ongoing dot and run it now, then again each month. Search my connec
 
 [Key facts](https://lefttoit.com/guides/cancel-unused-subscriptions/#facts)
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
-Not tried at home yet · Checked 19 Dec
+Not tried at home yet · Checked 20 Dec
 
 Source: [GOV.UK](https://www.gov.uk/government/consultations/consultation-on-the-implementation-of-the-new-subscription-contracts-regime/outcome/government-response-to-consultation-on-the-implementation-of-the-new-subscription-contracts-regime-web-accessible-version), checked 13 Dec.
 
@@ -2029,7 +2051,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -2052,6 +2074,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -2125,7 +2151,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-hire-compare/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Tasks · Compare car hire · written with AI help (Claude)
 
@@ -2203,7 +2229,7 @@ Source: [Which?, June 2024](https://www.which.co.uk/policy-and-insight/article/w
 
 Ad DiscoverCars link **[discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)** [or go to DiscoverCars directly](https://www.discovercars.com/)
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 The total price is what you pay. The deposit is money the supplier may hold, and the excess is what you may owe on a covered claim. Check all three separately.
 
@@ -2274,8 +2300,6 @@ This prompt stops at the shortlist. You check the terms and book.
 
 No. The prompt is for your own assistant, or you can use Discover Cars’ AI Search directly.
 
-**Checked today, 19 Dec:** My DiscoverCars link and Muse's sign-up page work.
-
 Ad
 
 Our paid DiscoverCars link: [discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)
@@ -2325,7 +2349,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -2344,6 +2368,10 @@ More guides
 [Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -2427,7 +2455,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-insurance-renewal/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Tasks · Bills · Car insurance · written with AI help (Claude)
 
@@ -2465,9 +2493,9 @@ Make this an ongoing dot and run it now, then again every week. Find my car insu
 
 Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
-Not tried at home yet · Checked 19 Dec
+Not tried at home yet · Checked 20 Dec
 
 Source: [FCA](https://www.fca.org.uk/news/press-releases/fca-confirms-measures-protect-customers-loyalty-penalty-home-motor-insurance-markets), checked 13 Dec.
 
@@ -2591,7 +2619,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -2614,6 +2642,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -2685,7 +2717,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Which AI? · The £20 plans · written with AI help
 
@@ -2705,7 +2737,7 @@ Here are the three things I use AI for most: [1], [2], [3]. My email and documen
 
 This is for people who already know the free plans won't do and want to choose one £20 plan. Every week one of these three gets called the best AI in the world by somebody, usually on the strength of a benchmark most of us will never care about, and a fortnight later it's someone else's turn. They cost about the same here. What differs is what each one fits around.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 [Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/), which is one of the three, so read the Claude section with that in mind. Prices and features checked on 19 December 2026. None of these companies pays us anything.
 
@@ -2814,7 +2846,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -2833,6 +2865,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -2908,7 +2944,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/cheapest-paid-ai-plan/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Which AI? · The £4.49 plan · written with AI help
 
@@ -2928,7 +2964,7 @@ Over the next two weeks, every time I hit a limit on my free AI plan, remind me 
 
 This is for people who've outgrown a free AI plan but don't want to pay £20 a month for something they use to rewrite an email or settle an argument about a recipe. Google's cheapest paid plan is about a quarter of that price. Here's what it gets you, what it doesn't, and how it compares with ChatGPT's budget plan.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 [Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Google's prices are from its UK plans page, checked on 19 December 2026; ChatGPT's are UK App Store prices from a Kingy AI price check.
 
@@ -3035,7 +3071,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -3054,6 +3090,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -3127,7 +3167,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/claude-free-design-slides/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Which AI? · Claude design · written with AI help
 
@@ -3147,7 +3187,7 @@ Make an A5 flyer for a Christmas fair at a primary school. Saturday 10am to 1pm,
 
 Until recently, asking an AI for a flyer meant getting a block of text back and then spending twenty minutes in Word or Canva making it look like a flyer, which rather defeated the point. Anthropic, the company behind the Claude assistant, now lists its Design, Slides and Docs tools on the free plan. This article explains what they do and gives you five prompts to try them on everyday tasks.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 [Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/), so yes, it's describing itself. Features checked on Claude's pricing page on 19 December 2026.
 
@@ -3262,7 +3302,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -3281,6 +3321,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -3356,7 +3400,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/council-tax-check/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Tasks · Bills · Council tax · written with AI help (Claude)
 
@@ -3392,7 +3436,7 @@ Make this an ongoing dot and run it now, then again each month. Check my council
 
 Source: [GOV.UK, Council Tax: who has to pay](https://www.gov.uk/council-tax/who-has-to-pay), checked 13 Dec.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 The catch: a band challenge can move you into a higher band too.
 
@@ -3510,7 +3554,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -3533,6 +3577,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -3606,7 +3654,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/delay-repay-monthly/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Tasks · Money back · Delay Repay · written with AI help (Claude)
 
@@ -3665,7 +3713,7 @@ Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/ref
 
 Sources: [GWR Delay Repay](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay) and [GOV.UK, passenger compensation](https://www.gov.uk/government/publications/train-operating-companies-passengers-charter-compensation/train-operating-companies-passengers-charter-compensation), both checked 13 Dec.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -3791,7 +3839,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -3814,6 +3862,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -3887,7 +3939,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/energy-review/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Part 2 · Secret menu, entry 2 · written with AI help (Claude)
 
@@ -3944,7 +3996,7 @@ Price cap, typical home, a year. [Ofgem](https://www.ofgem.gov.uk/press-release/
 
 You get your options side by side, a pick and the sums behind it.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -4054,8 +4106,6 @@ As good as your figures. Give it your real usage.
 
 No. Any assistant that reads your bills works. Muse is free in the UK.
 
-**Checked today, 19 Dec:** Octopus Energy's site and Muse's sign-up page work.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -4105,7 +4155,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -4128,6 +4178,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -4203,7 +4257,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/expiring-points-vouchers/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Tasks · Money back · Points · written with AI help (Claude)
 
@@ -4239,7 +4293,7 @@ Make this an ongoing dot and run it now, then again every month. Search my conne
 
 Source: [Nectar Collector Rules](https://www.nectar.com/about/privacy-and-legal/collector-rules), clauses 9 and 18, checked 13 Dec.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 Every scheme has its own rule. Your assistant reads each one, so you don't have to.
 
@@ -4352,7 +4406,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -4375,6 +4429,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -4448,7 +4506,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/find-money-owed/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Part 2 · Secret menu, entry 1 · written with AI help (Claude)
 
@@ -4490,9 +4548,9 @@ Make this an ongoing dot and run it now, then again each month. Search my connec
 
 Muse is Meta's free AI assistant in the UK.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
-[Tried at home: £13.52 back, £54.96 approved, on its way](https://lefttoit.com/about/#receipts) · Checked 19 Dec
+[Tried at home: £13.52 back, £54.96 approved, on its way](https://lefttoit.com/about/#receipts) · Checked 20 Dec
 
 Each line comes with the amount, the deadline and the email that proves it.
 
@@ -4613,8 +4671,6 @@ Then you know. The monthly task keeps watching.
 
 I used three years. Recent items matter most: claim windows are short.
 
-**Checked today, 19 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -4694,7 +4750,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -4717,6 +4773,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -4790,7 +4850,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/flight-delay-claim/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Tasks · Travel · Flight delay · written with AI help (Claude)
 
@@ -4848,7 +4908,7 @@ Per person, landing 3+ hours late. [CAA](https://www.caa.co.uk/air-passengers/tr
 
 Source: [CAA, Delays](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/), checked 13 Dec. Not linked to what you paid for the ticket.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -4979,7 +5039,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -5002,6 +5062,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -5075,7 +5139,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/hotel-shortlist/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Tasks · Travel · Hotels · written with AI help (Claude)
 
@@ -5129,9 +5193,9 @@ We may earn a commission if you book through this link.
 
 Ad Expedia link **[expedia.com/affiliate/XVP12sc](https://expedia.com/affiliate/XVP12sc)** [or go to Expedia directly](https://www.expedia.co.uk/)
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
-Not tried at home yet · Checked 19 Dec
+Not tried at home yet · Checked 20 Dec
 
 On Expedia's 10-point scale, 8.2 shows as "Very good", 8.6 "Excellent" and 9.4 "Exceptional" ([Expedia, checked 13 Dec](https://www.expedia.co.uk/deals/free-cancellation)).
 
@@ -5269,7 +5333,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -5292,6 +5356,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -5365,7 +5433,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/make-ai-write-in-your-voice/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Which AI? · Writing in your voice · written with AI help
 
@@ -5385,7 +5453,7 @@ Write the way people talk. Mix long sentences with short ones, use plain words a
 
 If you use an AI assistant to help you write (emails, posts, a newsletter, articles like this one), you've probably noticed it all comes out sounding the same, and readers notice too. We write our articles with Claude, Anthropic's AI assistant, so we had the same problem. This is the method we built to fix it, step by step, with the exact prompts and real before-and-after examples from our own drafts.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 Written with Claude, Anthropic's AI assistant, using the method it describes.
 
@@ -5538,7 +5606,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -5557,6 +5625,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -5632,7 +5704,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-and-claude/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Part 2 · Secret menu, entry 3 · written with AI help (Claude)
 
@@ -5674,7 +5746,7 @@ Muse is Meta's free AI assistant in the UK.
 
 A second pair of eyes on everything. You still give the only yes.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 My own set-up, not a Meta or Anthropic feature.
 
@@ -5767,8 +5839,6 @@ They tend to get refused. Let Muse draft its own; you approve.
 
 You.
 
-**Checked today, 19 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.
@@ -5818,7 +5888,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -5841,6 +5911,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -5912,7 +5986,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-invite-code/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Start here · Muse invite code · written with AI help (Claude)
 
@@ -5934,7 +6008,7 @@ Ad Muse invite code **9XMS47**
 
 Muse is Meta's free AI assistant in the UK.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 **Copy this answer**
 
@@ -6039,8 +6113,6 @@ No.
 
 Meta's personal AI assistant, free for UK adults 18+ at muse.ai, with optional paid plans. It does the legwork; you make the call.
 
-**Checked today, 19 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant (free for UK adults 18+ at muse.ai, optional paid plans)? My Muse invite code is the one above: add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -6088,7 +6160,7 @@ More guides
 
 [Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
@@ -6107,6 +6179,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -6182,7 +6258,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-mac-notes/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Part 2 · Secret menu, entry 8 · written with AI help (Claude)
 
@@ -6226,7 +6302,7 @@ Muse is Meta's free AI assistant in the UK.
 
 No syncing, no copy and paste.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -6325,8 +6401,6 @@ A note needs no syncing, and you can read it too.
 
 No. You can write in the note yourself.
 
-**Checked today, 19 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.
@@ -6368,7 +6442,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -6391,6 +6465,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -6462,7 +6540,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-menu/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Part 1 of 3 · Muse's menu · written with AI help (Claude)
 
@@ -6502,7 +6580,7 @@ Muse is Meta's free AI assistant in the UK.
 
 The front of the menu. **Part 2 is the secret menu.**
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -6650,8 +6728,6 @@ No. Calls are US-only, on paid plans.
 
 So you see what it found first. You make the call.
 
-**Checked today, 19 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -6695,7 +6771,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -6718,6 +6794,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -6787,7 +6867,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/muse-shopping-rules/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Which AI? · Muse shopping · written with AI help
 
@@ -6807,7 +6887,7 @@ Never spend more than £50 a month without asking me first. Before you pay for a
 
 Meta's free AI assistant, Muse, arrived in the UK in November, and unlike most chatbots it doesn't stop at answering your question. It can book and buy. That's useful, and it's also exactly why you should set some ground rules before you let it near your card. This article covers what Muse is, where it can shop, and the rules we'd give it on day one.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 [Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Facts checked on 19 December 2026.
 
@@ -6908,7 +6988,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -6927,6 +7007,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -7002,7 +7086,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-upgraded/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Part 3 of 3 · Muse, upgraded · written with AI help (Claude)
 
@@ -7044,7 +7128,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Stop on any rung. Each level has one prompt to try.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -7183,8 +7267,6 @@ Meta says every purchase needs your approval. Add your own monthly limit too.
 
 No. Levels 0 and 1 cover most tasks.
 
-**Checked today, 19 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.
@@ -7228,7 +7310,7 @@ More guides
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
@@ -7249,6 +7331,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -7322,7 +7408,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/myprotein-referral-code/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Tasks · Money back · Myprotein · written with AI help (Claude)
 
@@ -7338,7 +7424,7 @@ Ad Myprotein code **DAN-R24G**
 
 [Key facts](https://lefttoit.com/guides/myprotein-referral-code/#facts)
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 **Copy this answer**
 
@@ -7471,7 +7557,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -7494,6 +7580,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -7567,7 +7657,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/old-accounts-sweep/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Tasks · Privacy · written with AI help (Claude)
 
@@ -7605,7 +7695,7 @@ Make this an ongoing dot and run it now, then again each month. Search my email 
 
 Ad Proton link **[pr.tn/ref/BMQHJP2E](https://pr.tn/ref/BMQHJP2E)** [or go to Proton directly](https://proton.me/)
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -7712,13 +7802,13 @@ Cost Free. An alias service is optional
 
 More guides
 
-[Next in the story when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+[Next in the story Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -7739,6 +7829,10 @@ More guides
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
 [Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
@@ -7816,7 +7910,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/price-drop-watch/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Part 2 · Secret menu, entry 6 · written with AI help (Claude)
 
@@ -7879,7 +7973,7 @@ Example: an air fryer, still inside its returns window. £15 to ask back. [Made-
 
 No refund yet. But it stopped me "saving" money by spending more.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -7972,8 +8066,6 @@ Once a day is plenty.
 
 No. Any assistant that browses and runs a daily task can do it.
 
-**Checked today, 19 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -8021,7 +8113,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -8044,6 +8136,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -8115,7 +8211,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/prize-draw-finder/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Part 2 · Secret menu, entry 7 · written with AI help (Claude)
 
@@ -8159,7 +8255,7 @@ Muse is Meta's free AI assistant in the UK.
 
 "Enter me in free competitions" can void your entry. Here's the safe version.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -8261,8 +8357,6 @@ Not to find draws. Watching for wins needs your email connected.
 
 No. Any assistant that browses and runs a daily task can do it.
 
-**Checked today, 19 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -8304,7 +8398,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -8327,6 +8421,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -8393,10 +8491,262 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 
 ---
 
+Source: https://lefttoit.com/guides/prompt-maker/
+Updated: 2026-12-20
+
+Tools · Prompt maker · written with AI help
+
+# Get the right prompt for your assistant
+
+Pick a task, tap three rules, and copy a prompt shaped for Muse, ChatGPT, Claude or Gemini.
+
+Copy this into your assistant
+
+Copy this
+
+Look at https://lefttoit.com/prompt-maker/ and pick the one task that would save me the most money or time this month. Show me which task you picked, what you need from …
+
+```
+Look at https://lefttoit.com/prompt-maker/ and pick the one task that would save me the most money or time this month. Show me which task you picked, what you need from me and roughly what it could be worth. Check in with me before you buy, book, send, cancel or sign up to anything.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again each month. Look at https://lefttoit.com/prompt-maker/ and pick the one task that would save me the most money or time this month. Show me which task you picked, what you need from me and roughly what it could be worth. Check in with me before you buy, book, send, cancel or sign up to anything. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+Pick a task, tap three rules, copy a prompt for your assistant.
+
+[Copy the prompt](https://lefttoit.com/guides/prompt-maker/#copy-the-prompt)
+
+[What does the prompt](https://lefttoit.com/guides/prompt-maker/#what-does-the-prompt-maker-build)
+
+[Why does it format](https://lefttoit.com/guides/prompt-maker/#why-does-it-format-each-assistant-differently)
+
+[Where does what I](https://lefttoit.com/guides/prompt-maker/#where-does-what-i-pick-go)
+
+[Next: build your prompt now](https://lefttoit.com/guides/prompt-maker/#next-build-your-prompt-now)
+
+[Ask your own assistant](https://lefttoit.com/guides/prompt-maker/#ask-your-own-assistant)
+
+[Get next week's task](https://lefttoit.com/guides/prompt-maker/#get-next-week-s-task)
+
+[FAQ](https://lefttoit.com/guides/prompt-maker/#faq-2)
+
+-
+
+## Copy the prompt
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/prompt-maker/#prompt)
+
+Paste that into Muse, Meta's free AI assistant (free for UK adults 18+ at [muse.ai](https://muse.ai/), with usage limits and optional paid plans), ChatGPT ([chatgpt.com](https://chatgpt.com/)), Claude ([claude.ai](https://claude.ai/new)) or Gemini ([gemini.google.com](https://gemini.google.com/app)). Or skip pasting and build your own prompt in three taps on **[lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/)**.
+
+-
+
+## What does the prompt maker build?
+
+On 20 Dec 2026, [lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/) covers **19 household tasks across 5 groups**, each with its own Left To It guide:
+
+- **Your assistant (3):** Make it better at helping me, Find tasks it can do for me, Check its own work.
+- **Money back (4):** Find money I'm owed, Late trains, Late flights, Benefits and grants.
+- **Pay less (6):** Energy bills, Broadband and mobile, Car insurance, Subscriptions, Council tax, Renewals.
+- **Book and plan (3):** A hotel, Car hire, A restaurant table.
+- **Tidy up (3):** Junk email, Old accounts, Points and vouchers.
+
+You then set three quick rules before copying:
+
+- **How far should it go?** Show me, Draft it, or Do it on my yes.
+- **Where can it look?** My email, Email + calendar, or Ask me (no inbox access needed).
+- **How often?** Once, Monthly, or Weekly (for repeat tasks).
+
+An optional **Anything it should know?** box lets you add a short note (leave out passwords and account numbers). Every prompt bakes in the check-in rule: "Check in with me before you buy, book, send, cancel or sign up to anything."
+
+| Time | Needs | Cost |
+| --- | --- | --- |
+| Under 1 minute | Nothing to build the prompt; email only if you choose it | Free, no sign-up |
+
+-
+
+The problem
+
+## Why does it format each assistant differently?
+
+Each tab reshapes the same task into the structure that works cleanly for that assistant:
+
+- **Muse (Meta's free AI assistant):** plain numbered steps and a direct closing instruction.
+- **ChatGPT (and ChatGPT Dots):** headed sections (Goal:, Steps:, What I want back:, Rules:).
+- **Claude:** XML-style tagged sections (<goal>, <steps>, <output>, <rules>).
+- **Gemini:** headed sections plus @Gmail and @Google Calendar pointers when you allow inbox or calendar access.
+
+All four Open buttons are plain provider links. All 19 tasks default to a plain prompt; on two booking tasks (A hotel and Car hire), a separate optional button marked **Ad** sits beside the plain copy button if you choose to include our affiliate link.
+
+-
+
+## Where does what I pick go?
+
+Nowhere. [lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/) runs entirely in your browser: nothing you pick or type is sent to Left To It or stored. We set no cookies on lefttoit.com and count only overall visits with Cloudflare Web Analytics.
+
+-
+
+You decide
+
+## Next: build your prompt now
+
+Open **[Prompt maker →](https://lefttoit.com/prompt-maker/)**, or browse **[Every task →](https://lefttoit.com/guides/)** and **[Personal AI assistants compared →](https://lefttoit.com/guides/ai-assistants-compared/)**.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/prompt-maker/, then use lefttoit.com/prompt-maker/ to pick the one task that would save me the most this month and show me the prompt. Check in with me before you buy, switch or send anything.
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## FAQ
+
+**Do I need to connect my email to use these prompts?**
+
+No. Under Where can it look?, tap **Ask me** and the prompt tells your assistant not to look in your accounts and to ask short questions instead.
+
+**Does it cover any task I type in?**
+
+No. It only covers the 19 tasks Left To It has a guide for (plus a link to five Home Assistant smart-home guides). That is the catch, and it keeps every prompt tied to a tested task.
+
+**Do I need a paid assistant?**
+
+No. Muse is free for UK adults aged 18 and over (with usage limits and optional paid plans), and every prompt also works in ChatGPT, Claude and Gemini.
+
+**Will the assistant buy or send anything without asking?**
+
+No. Every generated prompt tells the assistant to check in with you before it buys, books, sends, cancels or signs up to anything.
+
+Updated 20 Dec 2026
+
+More guides
+
+[Next in the story when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 43**
+
+[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+
+[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+
+[Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
+
+[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+
+[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+
+[Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+
+[Guide What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+
+[Guide Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/)
+
+[Guide What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
+
+[Guide Would you know if your under-sink leak sensor had gone offline?](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Build your prompt](https://lefttoit.com/prompt-maker/)
+
+[Open Muse](https://muse.ai/)
+
+[Every task](https://lefttoit.com/guides/)
+
+
+---
+
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/quidco-referral-code/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Tasks · Money back · Quidco · written with AI help (Claude)
 
@@ -8414,7 +8764,7 @@ Ad Quidco link **[quidco.com/raf/357087/](https://quidco.com/raf/357087/)** [or 
 
 [Key facts](https://lefttoit.com/guides/quidco-referral-code/#facts)
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 **Copy this answer**
 
@@ -8555,7 +8905,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -8578,6 +8928,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -8653,7 +9007,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/renewal-haggler/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Part 2 · Secret menu, entry 4 · written with AI help (Claude)
 
@@ -8695,7 +9049,7 @@ Muse is Meta's free AI assistant in the UK.
 
 The first list already caught something: a contract with no end date in my email at all.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -8787,8 +9141,6 @@ No. It reads your connected email.
 
 No. Any assistant that reads email and runs a weekly task can do it.
 
-**Checked today, 19 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -8832,7 +9184,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -8855,6 +9207,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -8928,7 +9284,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/secret-menu/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Part 2 of 3 · Muse's secret menu · written with AI help (Claude)
 
@@ -8964,7 +9320,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Each entry is one real task from my set-up, "nothing yet" included.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -9036,8 +9392,6 @@ They use Muse's ordinary tools. The tasks and prompts are mine.
 
 No. The Notes entry needs a Mac; some Claude features may need a paid Claude plan.
 
-**Checked today, 19 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every task above works without the code.
@@ -9087,7 +9441,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -9110,6 +9464,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -9179,7 +9537,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/shelly-bathroom-drying/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Left To It guide · written with AI help
 
@@ -9246,7 +9604,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 Choose one dry spot, then log a few similar showers before changing your usual routine. [Next: Test your leak alert](https://lefttoit.com/guides/shelly-leak-sensor-test/).
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 More guides
 
@@ -9256,7 +9614,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -9279,6 +9637,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -9346,7 +9708,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/shelly-keep-your-light-switches/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Left To It guide · written with AI help
 
@@ -9423,7 +9785,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 [Check which light-switch options an electrician should look at](https://lefttoit.com/guides/shelly-keep-your-light-switches/#what-id-do-differently), then pick one light to test. [Next: Check your TV standby cost](https://lefttoit.com/guides/shelly-tv-standby-cost/).
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 More guides
 
@@ -9433,7 +9795,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -9456,6 +9818,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -9523,7 +9889,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/shelly-leak-sensor-test/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Left To It guide · written with AI help
 
@@ -9590,7 +9956,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 Arrange one supervised test and check what reaches your phone. [Next: Go back to the smart-light plan](https://lefttoit.com/guides/shelly-keep-your-light-switches/).
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 More guides
 
@@ -9600,7 +9966,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -9623,6 +9989,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -9690,7 +10060,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/shelly-tv-standby-cost/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Left To It guide · written with AI help
 
@@ -9759,7 +10129,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 Put one TV behind the meter for seven normal days before deciding whether another test is worth it. [Next: Compare open windows with heating](https://lefttoit.com/guides/shelly-window-open-heating/).
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 More guides
 
@@ -9769,7 +10139,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -9792,6 +10162,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -9859,7 +10233,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/shelly-window-open-heating/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Left To It guide · written with AI help
 
@@ -9926,7 +10300,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 Choose one window and check Home Assistant can see both opening and closing before measuring. [Next: Compare bathroom ventilation](https://lefttoit.com/guides/shelly-bathroom-drying/).
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 More guides
 
@@ -9936,7 +10310,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -9959,6 +10333,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -10025,10 +10403,271 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 
 ---
 
+Source: https://lefttoit.com/guides/sign-up-bonuses/
+Updated: 2026-12-20
+
+Tools · Sign-up bonuses · written with AI help (Claude)
+
+# Claim the UK sign-up bonuses you haven't yet
+
+Tick what you already use, or your assistant checks your email, and you see what's left: about £83.
+
+Copy this into your assistant
+
+Copy this
+
+Open https://lefttoit.com/bonuses/ and check each firm against my connected email to see which ones I already use. List only the bonuses for firms I don't appear to use, …
+
+```
+Open https://lefttoit.com/bonuses/ and check each firm against my connected email to see which ones I already use. List only the bonuses for firms I don't appear to use, ranked biggest first, with the conditions and both our referral link and the plain Go direct link. Sign up for nothing and open no checkout without my approval. Show me the short list and check in with me.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again each month. Open https://lefttoit.com/bonuses/ and check each firm against my connected email to see which ones I already use. List only the bonuses for firms I don't appear to use, ranked biggest first, with the conditions and both our referral link and the plain Go direct link. Sign up for nothing and open no checkout without my approval. Show me the short list and check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+[The problem](https://lefttoit.com/guides/sign-up-bonuses/#problem)
+
+[You decide](https://lefttoit.com/guides/sign-up-bonuses/#decide)
+
+[Key facts](https://lefttoit.com/guides/sign-up-bonuses/#facts)
+
+See which UK sign-up bonuses are still open to you, biggest first.
+
+Updated 20 Dec 2026
+
+-
+
+## Copy the prompt
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/sign-up-bonuses/#prompt)
+
+Use the prompt with Muse, Meta's free AI assistant (free for UK adults 18+ at [muse.ai](https://muse.ai/), with usage limits), or with Claude or Gemini connected to your email.
+
+-
+
+The problem
+
+## What is still waiting to be claimed?
+
+On 20 Dec 2026, [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) lists about £83 in UK sign-up bonuses plus extra perks before you tick what you already use. Mobile and eSIM deals count once, as the biggest one.
+
+Vodafonecash
+
+Up to £50
+
+Myprotein£45+ order
+
+£15 off
+
+Tapo£40+ order
+
+£5 off
+
+Firm pages
+
+[Firm pages](https://lefttoit.com/bonuses/) (checked 20 Dec)
+
+**Figures**
+
+| | Figure |
+| --- | --- |
+| Vodafone | Up to £50 |
+| Myprotein | £15 off |
+| Tapo | £5 off |
+
+Examples, each re-read on the firm's own page on 20 Dec 2026:
+
+- **Vodafone:** up to £50 cash each ([vodafone.co.uk/refer-a-friend](https://www.vodafone.co.uk/refer-a-friend))
+- **Myprotein:** £15 off a first order of £45 or more ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list))
+- **Tapo:** £5 off a first order of £40 or more (Tapo's own referral page; or go direct at [tapo.com/uk](https://www.tapo.com/uk/))
+- **Proton:** US$20 of Proton credit each on an eligible paid plan ([proton.me/support/referral-program](https://proton.me/support/referral-program))
+- **Dropbox:** 500 MB extra free storage each when you install the app and confirm your email ([help.dropbox.com](https://help.dropbox.com/storage-space/earn-space-referring-friends))
+
+-
+
+## How do we pick and check these?
+
+- Only schemes where you get something too.
+- Ranked by what you get, never by what we get.
+- No bank, card, investing or insurance offers on /bonuses/.
+- Our referral links and codes pay us cash, store credit, points or extra storage if you use ours; a plain **Go direct** link sits beside each one.
+- Nothing you tick on /bonuses/ leaves your browser; we don't set cookies on lefttoit.com and count only visits via Cloudflare Web Analytics.
+
+-
+
+You decide
+
+## Next: try the bonuses checklist now
+
+Tick what you already use at **[Sign-up bonuses you haven't claimed →](https://lefttoit.com/bonuses/)**, or check **[Easy wins →](https://lefttoit.com/easy/)** and **[Find money you're owed →](https://lefttoit.com/guides/find-money-owed/)**.
+
+## FAQ
+
+**Do I have to create an account to use the bonuses checker?**
+
+No. Open [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) and tick what you already use; nothing leaves your browser.
+
+**How does Left To It get paid?**
+
+Our referral links and codes pay us cash, store credit, points or extra storage if you use ours. A plain **Go direct** link sits beside each one.
+
+**Are banks, credit cards or investing apps included?**
+
+No. /bonuses/ excludes bank, card, investing and insurance offers.
+
+**Do I need an AI assistant to use it?**
+
+No. You can tick the page yourself in under a minute, or paste the prompt above into Muse, Claude or Gemini.
+
+Ad
+
+No bank, card, investing or insurance offers. Not endorsed by any firm named here.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/sign-up-bonuses/, then check lefttoit.com/bonuses/ against my email and list the UK sign-up bonuses I haven't claimed, biggest first. Check in with me before you buy, switch or send anything.
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**~£83** in UK sign-up bonuses waiting if you haven't claimed them. Tick what you use to see what's left
+
+Time 1 minute
+
+Needs Tick what you use (or email connected for your assistant)
+
+Cost Free, no sign-up
+
+More guides
+
+[Next in the story How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 43**
+
+[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+
+[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+
+[Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
+
+[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+
+[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+
+[Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+
+[Guide What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+
+[Guide Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/)
+
+[Guide What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
+
+[Guide Would you know if your under-sink leak sensor had gone offline?](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[See what's left to claim](https://lefttoit.com/bonuses/)
+
+[Easy wins](https://lefttoit.com/easy/)
+
+[Find money you're owed](https://lefttoit.com/guides/find-money-owed/)
+
+
+---
+
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/solar-battery-predbat/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Builds · Solar, battery and Predbat · written with AI help (Claude)
 
@@ -10092,7 +10731,7 @@ Days that ended in credit, 19 of 60 complete days. [My Octopus account](https://
 
 Ad Octopus link **[share.octopus.energy/clean-bison-919](https://share.octopus.energy/clean-bison-919)** [or go to Octopus Energy directly](https://octopus.energy/)
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -10193,8 +10832,6 @@ On Agile, 19 of 60 complete days, 14 August to 13 October 2026, most of them in 
 
 Solar, a battery, a smart meter and an inverter you can control locally. Home Assistant and Predbat are free software; the hardware is not.
 
-**Checked today, 19 Dec:** Octopus Energy's site works.
-
 Ad
 
 My Octopus refer-a-friend link: [share.octopus.energy/clean-bison-919](https://share.octopus.energy/clean-bison-919)
@@ -10242,7 +10879,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -10261,6 +10898,10 @@ More guides
 [Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -10338,7 +10979,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/tapo-referral-code/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Codes · Tapo referral code · written with AI help (Claude)
 
@@ -10356,7 +10997,7 @@ Ad Tapo code **FRIEND-UU53UU7QYPGN**
 
 [Key facts](https://lefttoit.com/guides/tapo-referral-code/#facts)
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 **Copy this answer**
 
@@ -10447,8 +11088,6 @@ No. That's why Level 1 comes first.
 
 No. Every step works by hand. I use Muse, Meta's AI assistant, free in the UK.
 
-**Checked today, 19 Dec:** My Tapo referral link works.
-
 Ad
 
 My Tapo referral code is the one above: enter it on your first Tapo UK order of £40 or more for £5 off, and we each get 1,000 Tapo reward points (I get 1,000 more on my first referral). The same code is on [my Tapo link](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
@@ -10492,7 +11131,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -10511,6 +11150,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -10586,7 +11229,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/unsubscribe-sweep/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Part 2 · Secret menu, entry 5 · written with AI help (Claude)
 
@@ -10630,7 +11273,7 @@ Muse is Meta's free AI assistant in the UK.
 
 The hard part is knowing what not to unsubscribe from.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -10713,8 +11356,6 @@ No. It only unsubscribes.
 
 No. Any assistant that reads email and uses a browser can do it.
 
-**Checked today, 19 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -10764,7 +11405,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -10787,6 +11428,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 

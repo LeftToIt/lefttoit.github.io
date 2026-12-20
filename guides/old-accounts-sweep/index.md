@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/old-accounts-sweep/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Tasks · Privacy · written with AI help (Claude)
 
@@ -39,7 +39,7 @@ Make this an ongoing dot and run it now, then again each month. Search my email 
 
 Ad Proton link **[pr.tn/ref/BMQHJP2E](https://pr.tn/ref/BMQHJP2E)** [or go to Proton directly](https://proton.me/)
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -146,13 +146,13 @@ Cost Free. An alias service is optional
 
 More guides
 
-[Next in the story when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+[Next in the story Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -173,6 +173,10 @@ More guides
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
 [Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 

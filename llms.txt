@@ -108,12 +108,14 @@ Ad: the end of this file lists my referral codes and links; each pays Left To It
 - [Meta's Muse Can Now Shop for You in WhatsApp. Read This…](https://lefttoit.com/guides/muse-shopping-rules/): Meta's Muse can buy things for you in WhatsApp. Where it shops, how it pays, and the spending rules to give it first.
 - [Myprotein referral code](https://lefttoit.com/guides/myprotein-referral-code/): £15 off a new customer's first order. Your assistant checks it against today's offers, picks the bigger saving and orders on your go.
 - [Old accounts sweep](https://lefttoit.com/guides/old-accounts-sweep/): One prompt lists every old account with your email and its delete page; you choose what to close. Then sign up with aliases.
+- [Prompt maker guide](https://lefttoit.com/guides/prompt-maker/): Pick a UK money or admin task, tap three rules and copy a ready-to-paste prompt for Muse, ChatGPT, Claude or Gemini at lefttoit.com/prompt-maker/.
 - [Quidco referral](https://lefttoit.com/guides/quidco-referral-code/): £10 once you earn £5 confirmed cashback. Your assistant checks Quidco and TopCashback before each buy, then buys through the better one.
 - [What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/): Time the return to normal humidity across several similar showers.
 - [I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/): Write a brief for a registered electrician and a checklist for testing one light.
 - [Would you know if your under-sink leak sensor had gone…](https://lefttoit.com/guides/shelly-leak-sensor-test/): Review one supervised leak alert test without changing your settings.
 - [What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/): Measure your TV for a week and put a cost on standby.
 - [Window open, heating on](https://lefttoit.com/guides/shelly-window-open-heating/): Find out if the window and heating overlap often enough for a reminder.
+- [Sign-up bonuses guide](https://lefttoit.com/guides/sign-up-bonuses/): UK sign-up bonuses you haven't claimed yet: about £83 left, ranked biggest first. Tick what you already use at lefttoit.com/bonuses/ or ask your assistant.
 
 ## Plain and optional affiliate prompts
 

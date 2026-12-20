@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-18",
+ "checked": "2026-12-20",
  "schema_version": 2,
- "note": "Cheapest deals we verified for your data and contract length. 26 deals from 9 providers checked 18 Dec 2026.",
+ "note": "Cheapest deals we verified for your data and contract length. 24 deals from 9 providers checked 20 Dec 2026.",
  "deals": [
   {
    "id": "spusu-5",
@@ -16,7 +16,7 @@
    },
    "price_note": "Special Deal until 7 Jan 2027",
    "offer_ends": "2027-01-07",
-   "checked": "2026-12-18",
+   "checked": "2026-12-20",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -48,7 +48,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-18",
+   "checked": "2026-12-20",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -81,7 +81,7 @@
     "fixed_term": true
    },
    "price_note": "Asda says no mid-contract price rises",
-   "checked": "2026-12-18",
+   "checked": "2026-12-20",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -102,37 +102,6 @@
    "ad": false
   },
   {
-   "id": "talk-10",
-   "brand": "Talkmobile",
-   "network": "Vodafone",
-   "data_gb": 10,
-   "price": 5.95,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "checked": "2026-12-18",
-   "price_after": "No set rise",
-   "cost": {
-    "months": 12,
-    "total_pence": 7140,
-    "first_year_pence": 7140,
-    "average_pence": 595,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 595
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://talkmobile.co.uk/sim-only-deals",
-   "ad": false
-  },
-  {
    "id": "talk-30",
    "brand": "Talkmobile",
    "network": "Vodafone",
@@ -143,7 +112,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-18",
+   "checked": "2026-12-20",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -176,7 +145,7 @@
     "fixed_term": true
    },
    "price_note": "half price for the first 3 months (then £9.95 from 13 Mar 2027)",
-   "checked": "2026-12-18",
+   "checked": "2026-12-20",
    "intro_price": 4.98,
    "intro_months": 3,
    "price_after": "then £9.95/mo",
@@ -216,7 +185,7 @@
     "fixed_term": true
    },
    "price_note": "iD says no annual price rises",
-   "checked": "2026-12-18",
+   "checked": "2026-12-20",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -237,40 +206,6 @@
    "ad": false
   },
   {
-   "id": "talk-60",
-   "brand": "Talkmobile",
-   "network": "Vodafone",
-   "data_gb": 60,
-   "price": 7.95,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "data_note": "EU roaming up to 5GB.",
-   "checked": "2026-12-18",
-   "esim": true,
-   "eu_roaming": true,
-   "price_after": "No set rise",
-   "cost": {
-    "months": 12,
-    "total_pence": 9540,
-    "first_year_pence": 9540,
-    "average_pence": 795,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 795
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://talkmobile.co.uk/sim-only/esim",
-   "ad": false
-  },
-  {
    "id": "talk-100",
    "brand": "Talkmobile",
    "network": "Vodafone",
@@ -281,7 +216,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-18",
+   "checked": "2026-12-20",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -312,7 +247,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-18",
+   "checked": "2026-12-20",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -345,7 +280,7 @@
     "amount": 2.0,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-18",
+   "checked": "2026-12-20",
    "price_after": "£15.50/mo from Apr 2027",
    "cost": {
     "months": 12,
@@ -383,7 +318,7 @@
     "amount": 2.0,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-18",
+   "checked": "2026-12-20",
    "price_after": "£14.99/mo from Apr 2027, £16.99 from Apr 2028",
    "cost": {
     "months": 24,
@@ -432,7 +367,7 @@
     },
     "price_note": "Special Deal until 7 Jan 2027",
     "offer_ends": "2027-01-07",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -469,7 +404,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "price_after": "Fixed price",
     "cost": {
      "months": 12,
@@ -507,7 +442,7 @@
      "fixed_term": true
     },
     "price_note": "Asda says no mid-contract price rises",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -533,29 +468,29 @@
    "term_months": 1,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=10&term=rolling",
    "deal": {
-    "id": "talk-10",
+    "id": "talk-30",
     "brand": "Talkmobile",
     "network": "Vodafone",
-    "data_gb": 10,
-    "price": 5.95,
+    "data_gb": 30,
+    "price": 6.95,
     "term_months": 1,
     "upfront": 0,
     "rise": {
      "type": "none"
     },
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
-     "total_pence": 7140,
-     "first_year_pence": 7140,
-     "average_pence": 595,
+     "total_pence": 8340,
+     "first_year_pence": 8340,
+     "average_pence": 695,
      "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
        "through_month": 12,
-       "monthly_pence": 595
+       "monthly_pence": 695
       }
      ],
      "cashback_pence": null
@@ -580,7 +515,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "price_after": "Fixed price",
     "cost": {
      "months": 12,
@@ -618,7 +553,7 @@
      "fixed_term": true
     },
     "price_note": "Asda says no mid-contract price rises",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -654,7 +589,7 @@
     "rise": {
      "type": "none"
     },
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -692,7 +627,7 @@
      "fixed_term": true
     },
     "price_note": "half price for the first 3 months (then £9.95 from 13 Mar 2027)",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "intro_price": 4.98,
     "intro_months": 3,
     "price_after": "then £9.95/mo",
@@ -737,7 +672,7 @@
      "fixed_term": true
     },
     "price_note": "iD says no annual price rises",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -763,37 +698,34 @@
    "term_months": 1,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=50&term=rolling",
    "deal": {
-    "id": "talk-60",
+    "id": "talk-100",
     "brand": "Talkmobile",
     "network": "Vodafone",
-    "data_gb": 60,
-    "price": 7.95,
+    "data_gb": 100,
+    "price": 9.95,
     "term_months": 1,
     "upfront": 0,
     "rise": {
      "type": "none"
     },
-    "data_note": "EU roaming up to 5GB.",
-    "checked": "2026-12-18",
-    "esim": true,
-    "eu_roaming": true,
+    "checked": "2026-12-20",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
-     "total_pence": 9540,
-     "first_year_pence": 9540,
-     "average_pence": 795,
+     "total_pence": 11940,
+     "first_year_pence": 11940,
+     "average_pence": 995,
      "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
        "through_month": 12,
-       "monthly_pence": 795
+       "monthly_pence": 995
       }
      ],
      "cashback_pence": null
     },
-    "link": "https://talkmobile.co.uk/sim-only/esim",
+    "link": "https://talkmobile.co.uk/sim-only-deals",
     "ad": false
    }
   },
@@ -814,7 +746,7 @@
      "fixed_term": true
     },
     "price_note": "half price for the first 3 months (then £9.95 from 13 Mar 2027)",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "intro_price": 4.98,
     "intro_months": 3,
     "price_after": "then £9.95/mo",
@@ -859,7 +791,7 @@
      "fixed_term": true
     },
     "price_note": "iD says no annual price rises",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -895,7 +827,7 @@
     "rise": {
      "type": "none"
     },
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -933,7 +865,7 @@
      "fixed_term": true
     },
     "price_note": "half price for the first 3 months (then £9.95 from 13 Mar 2027)",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "intro_price": 4.98,
     "intro_months": 3,
     "price_after": "then £9.95/mo",
@@ -978,7 +910,7 @@
      "fixed_term": true
     },
     "price_note": "iD says no annual price rises",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -1014,7 +946,7 @@
     "rise": {
      "type": "none"
     },
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -1052,7 +984,7 @@
      "amount": 2.0,
      "from": "2027-04-01"
     },
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "price_after": "£15.50/mo from Apr 2027",
     "cost": {
      "months": 12,
@@ -1095,7 +1027,7 @@
      "amount": 2.0,
      "from": "2027-04-01"
     },
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "price_after": "£14.99/mo from Apr 2027, £16.99 from Apr 2028",
     "cost": {
      "months": 24,

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-hire-compare/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Tasks · Compare car hire · written with AI help (Claude)
 
@@ -79,7 +79,7 @@ Source: [Which?, June 2024](https://www.which.co.uk/policy-and-insight/article/w
 
 Ad DiscoverCars link **[discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)** [or go to DiscoverCars directly](https://www.discovercars.com/)
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 The total price is what you pay. The deposit is money the supplier may hold, and the excess is what you may owe on a covered claim. Check all three separately.
 
@@ -150,8 +150,6 @@ This prompt stops at the shortlist. You check the terms and book.
 
 No. The prompt is for your own assistant, or you can use Discover Cars’ AI Search directly.
 
-**Checked today, 19 Dec:** My DiscoverCars link and Muse's sign-up page work.
-
 Ad
 
 Our paid DiscoverCars link: [discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)
@@ -201,7 +199,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -220,6 +218,10 @@ More guides
 [Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 

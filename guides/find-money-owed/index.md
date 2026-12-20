@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/find-money-owed/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Part 2 · Secret menu, entry 1 · written with AI help (Claude)
 
@@ -43,9 +43,9 @@ Make this an ongoing dot and run it now, then again each month. Search my connec
 
 Muse is Meta's free AI assistant in the UK.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
-[Tried at home: £13.52 back, £54.96 approved, on its way](https://lefttoit.com/about/#receipts) · Checked 19 Dec
+[Tried at home: £13.52 back, £54.96 approved, on its way](https://lefttoit.com/about/#receipts) · Checked 20 Dec
 
 Each line comes with the amount, the deadline and the email that proves it.
 
@@ -166,8 +166,6 @@ Then you know. The monthly task keeps watching.
 
 I used three years. Recent items matter most: claim windows are short.
 
-**Checked today, 19 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -247,7 +245,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -270,6 +268,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 

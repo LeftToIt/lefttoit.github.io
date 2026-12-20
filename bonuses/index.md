@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/bonuses/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 # You could claim about £83 in sign-up bonuses
 
@@ -477,6 +477,8 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 Look at lefttoit.com/bonuses/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
 
 **Next:**[Every code and link](https://lefttoit.com/links/)
+
+[Ask your assistant to check](https://lefttoit.com/guides/sign-up-bonuses/)
 
 [Find money you're owed](https://lefttoit.com/guides/find-money-owed/)
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/prompt-maker/
-Updated: 2026-12-17
+Updated: 2026-12-20
 
 Free · Works on your phone
 
@@ -70,6 +70,8 @@ Look at lefttoit.com/prompt-maker/ and pick the one task that would save me the 
 **Next:**[Tasks it won't suggest](https://lefttoit.com/guides/secret-menu/)
 
 [The 12 tasks Muse offers](https://lefttoit.com/guides/muse-menu/)
+
+[How the prompt maker works](https://lefttoit.com/guides/prompt-maker/)
 
 [Every task](https://lefttoit.com/guides/)
 

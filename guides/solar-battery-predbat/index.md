@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/solar-battery-predbat/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Builds · Solar, battery and Predbat · written with AI help (Claude)
 
@@ -65,7 +65,7 @@ Days that ended in credit, 19 of 60 complete days. [My Octopus account](https://
 
 Ad Octopus link **[share.octopus.energy/clean-bison-919](https://share.octopus.energy/clean-bison-919)** [or go to Octopus Energy directly](https://octopus.energy/)
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 -
 
@@ -166,8 +166,6 @@ On Agile, 19 of 60 complete days, 14 August to 13 October 2026, most of them in 
 
 Solar, a battery, a smart meter and an inverter you can control locally. Home Assistant and Predbat are free software; the hardware is not.
 
-**Checked today, 19 Dec:** Octopus Energy's site works.
-
 Ad
 
 My Octopus refer-a-friend link: [share.octopus.energy/clean-bison-919](https://share.octopus.energy/clean-bison-919)
@@ -215,7 +213,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -234,6 +232,10 @@ More guides
 [Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 

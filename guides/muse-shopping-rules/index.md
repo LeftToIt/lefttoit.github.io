@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/muse-shopping-rules/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Which AI? · Muse shopping · written with AI help
 
@@ -19,7 +19,7 @@ Never spend more than £50 a month without asking me first. Before you pay for a
 
 Meta's free AI assistant, Muse, arrived in the UK in November, and unlike most chatbots it doesn't stop at answering your question. It can book and buy. That's useful, and it's also exactly why you should set some ground rules before you let it near your card. This article covers what Muse is, where it can shop, and the rules we'd give it on day one.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 [Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Facts checked on 19 December 2026.
 
@@ -120,7 +120,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 41**
+**Show all 43**
 
 [Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -139,6 +139,10 @@ More guides
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 

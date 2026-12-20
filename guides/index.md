@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 Left To It guides · written with AI help (Claude)
 
@@ -21,13 +21,15 @@ Left To It guides · written with AI help (Claude)
 
 [Muse, upgraded](https://lefttoit.com/guides/#muse-upgraded)
 
+[More guides](https://lefttoit.com/guides/#more-guides)
+
 [Smart home](https://lefttoit.com/guides/#smart-home-series)
 
 [Ask your own assistant](https://lefttoit.com/guides/#ask-your-own-assistant)
 
 What Muse, Meta's AI assistant, offers, what it won't mention, and how to make it stronger. Exact prompts, real results.
 
-Updated 19 Dec 2026
+Updated 20 Dec 2026
 
 Start here
 
@@ -128,6 +130,13 @@ Part 3
 Make it more powerful, level by level: phone, connectors, Chrome, the Mac app and Claude as a checker. Plus the settings worth changing.
 
 - [5 levels from phone to Claude ### The five-level upgrade Make Muse, Meta's AI assistant, more powerful, level by level: phone, connectors, Chrome, Mac app, Claude. Plus the settings worth changing.Part 3](https://lefttoit.com/guides/muse-upgraded/)
+
+More
+
+## More guides
+
+- [Guide ### How do I get the right prompt for my AI assistant? Pick a UK money or admin task, tap three rules and copy a ready-to-paste prompt for Muse, ChatGPT.Guide](https://lefttoit.com/guides/prompt-maker/)
+- [Guide ### Which UK sign-up bonuses haven't I claimed yet? UK sign-up bonuses you haven't claimed yet: about £83 left, ranked biggest first.Guide](https://lefttoit.com/guides/sign-up-bonuses/)
 
 [Left To It links and codes](https://lefttoit.com/)
 
