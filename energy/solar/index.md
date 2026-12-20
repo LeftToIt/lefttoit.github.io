@@ -88,4 +88,6 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Use lefttoit.com/energy/solar/ to check my energy costs. Find my usage and tariff in my email or bills, run the numbers, and tell me in one line what it means for me. Check in with me before changing anything.
 
+**Done? Next:**[See the numbers from a home with solar and a 23 kWh battery](https://lefttoit.com/guides/solar-battery-predbat/)
+
 > This page is an interactive checker that works in the browser. Assistants can set it up by link: see https://lefttoit.com/energy/tools.json.

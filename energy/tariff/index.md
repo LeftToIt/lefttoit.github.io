@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/tariff/
-Updated: 2026-12-15
+Updated: 2026-12-20
 
 # Find the Octopus tariff that costs you least
 
@@ -192,7 +192,7 @@ Bring your usage the quickest way you can and tell us what you have at home. We 
 
 Everything is worked out on your phone or computer. We don't store your readings, we can't see them, and nothing is sent to us. An Octopus API key goes straight from your browser to Octopus and is never saved. We never ask for a password.
 
-Updated 15 Dec 2026
+Updated 20 Dec 2026
 
 **Today, 20 Dec:** Octopus Agile averages **31.1p** a kWh.
 
@@ -263,5 +263,7 @@ Use lefttoit.com/energy/tariff/ to check my energy costs. Find my usage and tari
 [Earn points: Octopus Saving Sessions](https://octopus.energy/saving-sessions/)
 
 [How to switch (Ofgem)](https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/switch-your-home-energy-supplier)
+
+[How one household used Octopus Agile and Flux with Predbat](https://lefttoit.com/guides/solar-battery-predbat/)
 
 > This page is an interactive checker that works in the browser. Assistants can set it up by link: see https://lefttoit.com/energy/tools.json.
