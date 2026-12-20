@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/guides/shelly-bathroom-drying/
 Updated: 2026-12-20
 
-Left To It guide · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+Left To It guide · written with AI help
 
 # What dries your bathroom fastest after a shower?
 
@@ -162,6 +162,6 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Test your leak alert](https://lefttoit.com/guides/shelly-leak-sensor-test/)

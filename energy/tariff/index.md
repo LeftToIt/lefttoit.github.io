@@ -248,7 +248,7 @@ Left To It: independent, not part of Octopus Energy.
 
 **More**
 
-Tariff names and prices come from Octopus Energy's public price feed. Check the tariff's own page before switching. Code: [engine.js](https://lefttoit.com/energy/tariff/engine.js). [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/).
+Tariff names and prices come from Octopus Energy's public price feed. Check the tariff's own page before switching. Code: [engine.js](https://lefttoit.com/energy/tariff/engine.js). Built with AI (Claude).
 
 ## Ask your own assistant
 

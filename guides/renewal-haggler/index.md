@@ -3,7 +3,7 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/guides/renewal-haggler/
 Updated: 2026-12-20
 
-Part 2 · Secret menu, entry 4 · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+Part 2 · Secret menu, entry 4 · written with AI help (Claude)
 
 # Never roll onto a worse renewal price
 
@@ -266,7 +266,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Open Muse](https://muse.ai/)
 

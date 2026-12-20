@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/guides/shelly-keep-your-light-switches/
 Updated: 2026-12-20
 
-Left To It guide · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+Left To It guide · written with AI help
 
 # I wish I’d known about Shelly before I bought smart bulbs
 
@@ -172,6 +172,6 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Check your TV standby cost](https://lefttoit.com/guides/shelly-tv-standby-cost/)

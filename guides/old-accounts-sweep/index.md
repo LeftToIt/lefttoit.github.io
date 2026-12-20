@@ -3,7 +3,7 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/guides/old-accounts-sweep/
 Updated: 2026-12-20
 
-Tasks · Privacy · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+Tasks · Privacy · written with AI help (Claude)
 
 # Close the old accounts that still hold your details
 
@@ -238,7 +238,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Check for breaches: Have I Been Pwned](https://haveibeenpwned.com/)
 

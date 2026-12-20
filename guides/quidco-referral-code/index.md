@@ -3,7 +3,7 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/guides/quidco-referral-code/
 Updated: 2026-12-20
 
-Tasks · Money back · Quidco · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+Tasks · Money back · Quidco · written with AI help (Claude)
 
 # Get £10 extra on Quidco cashback
 
@@ -246,7 +246,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Quidco: £10 for you (Ad)](https://quidco.com/raf/357087/)
 

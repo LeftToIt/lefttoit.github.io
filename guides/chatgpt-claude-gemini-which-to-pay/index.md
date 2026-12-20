@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/
 Updated: 2026-12-20
 
-Which AI? · The £20 plans
+Which AI? · The £20 plans · written with AI help
 
 # Pick the one £20 AI plan that fits your working day
 
@@ -21,7 +21,7 @@ This is for people who already know the free plans won't do and want to choose o
 
 Updated 20 Dec 2026
 
-[Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/), which is one of the three, so read the Claude section with that in mind. Prices and features checked on 19 December 2026. None of these companies pays us anything.
+[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/), which is one of the three, so read the Claude section with that in mind. Prices and features checked on 19 December 2026. None of these companies pays us anything.
 
 [The short answer](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/#the-short-answer)
 
@@ -214,7 +214,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[ChatGPT plans](https://chatgpt.com/pricing)
 

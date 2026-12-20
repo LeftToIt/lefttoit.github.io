@@ -3,7 +3,7 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/guides/tapo-referral-code/
 Updated: 2026-12-20
 
-Codes · Tapo referral code · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+Codes · Tapo referral code · written with AI help (Claude)
 
 # Pay £5 less on your first Tapo order
 
@@ -241,7 +241,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Tapo's UK store](https://www.tapo.com/uk/)
 

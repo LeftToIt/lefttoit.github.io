@@ -215,7 +215,7 @@ I’m going to Spain for 7 days. Use lefttoit.com/phone/travel-esim to find the 
 
 Free · Prices checked 13 Dec 2026 · Map: Natural Earth
 
-Checked 20 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/).
+Checked 20 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
 
 ## Ask your own assistant
 

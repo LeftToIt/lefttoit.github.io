@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/guides/cheapest-paid-ai-plan/
 Updated: 2026-12-20
 
-Which AI? · The £4.49 plan
+Which AI? · The £4.49 plan · written with AI help
 
 # Decide whether £4.49 a month is all the AI you need
 
@@ -21,7 +21,7 @@ If you've outgrown free AI but don't want to pay £20 a month, pick the plan tha
 
 Updated 20 Dec 2026
 
-[Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Google's prices are from its UK plans page, and ChatGPT's are from OpenAI's UK pricing page, both checked on 20 December 2026.
+[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Google's prices are from its UK plans page, and ChatGPT's are from OpenAI's UK pricing page, both checked on 20 December 2026.
 
 [The UK price ladder](https://lefttoit.com/guides/cheapest-paid-ai-plan/#the-uk-price-ladder-right-now)
 
@@ -212,7 +212,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Google's UK AI plans](https://gemini.google/gb/subscriptions/?hl=en-GB)
 

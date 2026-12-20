@@ -3,7 +3,7 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/guides/council-tax-check/
 Updated: 2026-12-20
 
-Tasks · Bills · Council tax · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+Tasks · Bills · Council tax · written with AI help (Claude)
 
 # Cut your council tax
 
@@ -241,7 +241,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[GOV.UK: check your band](https://www.tax.service.gov.uk/check-council-tax-band/search)
 

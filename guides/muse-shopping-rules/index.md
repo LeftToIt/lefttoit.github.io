@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/guides/muse-shopping-rules/
 Updated: 2026-12-20
 
-Which AI? · Muse shopping
+Which AI? · Muse shopping · written with AI help
 
 # Set Muse's spending rules before it pays for anything
 
@@ -21,7 +21,7 @@ Meta's free AI assistant, Muse, arrived in the UK in November, and unlike most c
 
 Updated 20 Dec 2026
 
-[Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Facts checked on 19 December 2026.
+[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Facts checked on 19 December 2026.
 
 [What Muse is](https://lefttoit.com/guides/muse-shopping-rules/#what-muse-is)
 
@@ -206,7 +206,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Open Muse](https://muse.ai/)
 

@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/guides/claude-free-design-slides/
 Updated: 2026-12-20
 
-Which AI? · Claude design
+Which AI? · Claude design · written with AI help
 
 # Get a finished flyer, slides or letter from Claude's free plan
 
@@ -21,7 +21,7 @@ Until recently, asking an AI for a flyer meant getting a block of text back and 
 
 Updated 20 Dec 2026
 
-[Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/), so yes, it's describing itself. Features checked on Claude's pricing page on 19 December 2026.
+[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/), so yes, it's describing itself. Features checked on Claude's pricing page on 19 December 2026.
 
 [What the three tools do](https://lefttoit.com/guides/claude-free-design-slides/#what-the-three-tools-do)
 
@@ -220,7 +220,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Open Claude](https://claude.ai/)
 

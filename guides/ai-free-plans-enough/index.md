@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/guides/ai-free-plans-enough/
 Updated: 2026-12-20
 
-Which AI? · Free plans
+Which AI? · Free plans · written with AI help
 
 # Find out if a free AI plan already does what you need
 
@@ -21,7 +21,7 @@ If you've been wondering whether to pay for ChatGPT, Claude or Gemini, this is t
 
 Updated 20 Dec 2026
 
-[Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Claude, Gemini and ChatGPT details checked on their own pricing pages on 19 and 20 December 2026. Plans change often, so check before you pay.
+[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Claude, Gemini and ChatGPT details checked on their own pricing pages on 19 and 20 December 2026. Plans change often, so check before you pay.
 
 [Claude's free plan was](https://lefttoit.com/guides/ai-free-plans-enough/#claude-s-free-plan-was-the-surprise)
 
@@ -198,7 +198,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Try Claude free](https://claude.ai/)
 

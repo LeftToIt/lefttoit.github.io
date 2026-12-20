@@ -3,7 +3,7 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/guides/book-a-table/
 Updated: 2026-12-20
 
-Tasks · Travel · Restaurants · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+Tasks · Travel · Restaurants · written with AI help (Claude)
 
 # Get a restaurant table booked for you
 
@@ -242,7 +242,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[OpenTable](https://www.opentable.co.uk/)
 

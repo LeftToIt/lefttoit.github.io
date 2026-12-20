@@ -3,7 +3,7 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/guides/cancel-unused-subscriptions/
 Updated: 2026-12-20
 
-Tasks · Bills · Subscriptions · [Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+Tasks · Bills · Subscriptions · written with AI help (Claude)
 
 # Stop paying for subscriptions you don't use
 
@@ -270,7 +270,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice.
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Open Muse](https://muse.ai/)
 
