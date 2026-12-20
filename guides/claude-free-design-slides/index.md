@@ -97,11 +97,11 @@ The free plan uses Claude's everyday models, called Sonnet and Haiku, with a dai
 
 ## How it compares
 
-ChatGPT and Gemini can also make images and documents, and Microsoft's Copilot can now edit Word, Excel and PowerPoint files directly for Microsoft 365 subscribers. Claude lists this on its free plan; we haven't yet checked what the others charge for the same thing. We're giving all of them the same brief next.
+ChatGPT and Gemini can also make images and documents, and Microsoft's Copilot can now edit Word, Excel and PowerPoint files directly for Microsoft 365 subscribers. Claude lists this on its free plan; we haven't yet checked what the others charge for the same thing. We're giving all of them the same brief next. For the £20 plans side by side, see [ChatGPT vs Claude vs Gemini](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/).
 
 ## Next step
 
-Try the flyer prompt first, because it's the quickest to judge by eye. More ready-to-paste prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/).
+Try the flyer prompt first, because it's the quickest to judge by eye. More ready-to-paste prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/), and the [free UK prompt maker](https://lefttoit.com/guides/prompt-maker/) writes them for Meta's free Muse assistant, ChatGPT, Claude and Gemini.
 
 ## Ask your own assistant
 
@@ -136,13 +136,13 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
 [Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
 

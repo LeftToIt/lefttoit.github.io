@@ -125,6 +125,8 @@ Prices in $ are billed in US dollars, so the pound figure moves with the exchang
 - **Happy to tinker:** OpenClaw is free and runs on your own computer.
 - **Want two:** one does the task, the other checks it. I use Muse and Claude.
 
+Choosing between the big three paid plans? [ChatGPT vs Claude vs Gemini: which £20 plan to pay for](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/) sets them side by side.
+
 -
 
 ## Where do these facts come from?
@@ -186,19 +188,19 @@ Cost Muse is free; most others come with a paid plan
 
 More guides
 
-[Next in the story You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Next in the story Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 **Show all 43**
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -334,7 +336,7 @@ Updated 20 Dec 2026
 
 ## Claude's free plan was the surprise
 
-Anthropic now lists Claude Design, Slides and Docs on its free plan, which means you can ask for a five-slide pitch, a letter or a poster for the school fair and get an actual file back, rather than a wall of text you then have to lay out yourself. Free users also get memory and up to 5 projects. A project is a folder of chats and files Claude keeps in mind, so you stop repeating yourself.
+Anthropic now lists Claude Design, Slides and Docs on its free plan, which means you can ask for a five-slide pitch, a letter or a poster for the school fair and get an actual file back, rather than a wall of text you then have to lay out yourself. Free users also get memory and up to 5 projects. A project is a folder of chats and files Claude keeps in mind, so you stop repeating yourself. For the step-by-step on Claude's free design tools, see [five things to try with them](https://lefttoit.com/guides/claude-free-design-slides/).
 
 The free plan runs on Claude's everyday models. Opus, its most capable one, is paid. So is Research mode (which searches the web and writes you a report), Claude Code for building software, and Claude in Chrome, which works inside your web browser for you. Claude Pro is $20 a month plus VAT, billed in dollars, which comes to roughly £19.50 to £21 depending on the exchange rate.
 
@@ -368,7 +370,7 @@ There's one big exception to that last point. Meta's Muse, the assistant inside 
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/ai-free-plans-enough/#prompt)
 
-Use the free plans of all three for two weeks on the things you actually do. If one keeps running out, the cheapest step up is Google AI Plus at £4.49 ([our guide to it](https://lefttoit.com/guides/cheapest-paid-ai-plan/) covers what it gets you). Only go to £20 when you know why you need it. Ready-to-paste prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/).
+Use the free plans of all three for two weeks on the things you actually do. If one keeps running out, the cheapest step up is Google AI Plus at £4.49 ([our guide to it](https://lefttoit.com/guides/cheapest-paid-ai-plan/) covers what it gets you). Only go to £20 when you know why you need it. The [£20 plans compared side by side](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/) show what each one adds. Ready-to-paste prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/).
 
 -
 
@@ -397,7 +399,7 @@ Sources, checked 19 Dec 2026: [Claude pricing](https://claude.com/pricing), [Cla
 
 More guides
 
-[Next in the story The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Next in the story Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
@@ -407,9 +409,9 @@ More guides
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -678,15 +680,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -935,15 +937,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -1190,15 +1192,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -1478,15 +1480,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -1780,15 +1782,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -2059,15 +2061,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -2221,7 +2223,7 @@ At the hire desk
 
 Excess cover for a week's car hire in Malaga. Which?, June 2024
 
-Excess cover for a week's car hire in Malaga. [Which?, June 2024](https://www.which.co.uk/policy-and-insight/article/which-warns-holidaymakers-to-avoid-rip-off-insurance-excess-waivers-offered-by-car-hire-firms-as-it-finds-them-charging-up-to-12-times-more-than-superior-alternatives-advIY9j0qYJ0) (checked 13 Dec)
+Excess cover for a week's car hire in Malaga. [Which?, June 2024](https://www.which.co.uk/policy-and-insight/article/which-warns-holidaymakers-to-avoid-rip-off-insurance-excess-waivers-offered-by-car-hire-firms-as-it-finds-them-charging-up-to-12-times-more-than-superior-alternatives-advIY9j0qYJ0) (checked 20 Dec)
 
 **Figures**
 
@@ -2359,15 +2361,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -2629,15 +2631,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -2789,7 +2791,7 @@ ChatGPT prices are from the UK App Store. Claude bills in dollars, so the pounds
 
 ## Claude: writing and documents
 
-Paying adds Opus, Claude's most capable model, and more use each day, plus Research mode, which searches the web and writes you a report, Claude Code for building software and Claude in Chrome, which can work inside your web browser for you. Its tools for making slides, documents and designs are free for everyone, so you don't need Pro for those.
+Paying adds Opus, Claude's most capable model, and more use each day, plus Research mode, which searches the web and writes you a report, Claude Code for building software and Claude in Chrome, which can work inside your web browser for you. Its tools for making slides, documents and designs are free for everyone, so you don't need Pro for those. [Five things to try with them on the free plan](https://lefttoit.com/guides/claude-free-design-slides/) are in our slides and designs guide.
 
 The browser tool needs care, as do all assistants that can click around for you, because a web page can hide instructions that trick an assistant into doing something you didn't ask for. In Anthropic's own testing at launch, 11.2% of these attacks (about 1 in 9) still worked after its defences were added. So keep it away from banking and anything you can't undo.
 
@@ -2848,7 +2850,7 @@ Sources, checked 19 Dec 2026: [Claude pricing](https://claude.com/pricing), [Cla
 
 More guides
 
-[Next in the story Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Next in the story Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
@@ -2856,11 +2858,11 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -2970,7 +2972,7 @@ Over the next two weeks, every time I hit a limit on my free AI plan, remind me 
 Over the next two weeks, every time I hit a limit on my free AI plan, remind me to note it here. At the end, count them and tell me whether Google AI Plus at £4.49 a month or ChatGPT Go at £6.99 fits how I use AI, or whether I should stay free.
 ```
 
-This is for people who've outgrown a free AI plan but don't want to pay £20 a month for something they use to rewrite an email or settle an argument about a recipe. Google's cheapest paid plan is about a quarter of that price. Here's what it gets you, what it doesn't, and how it compares with ChatGPT's budget plan.
+If you've outgrown free AI but don't want to pay £20 a month, pick the plan that fits your day. Google AI Plus costs £4.49 a month and can draft replies inside Gmail. If you already use ChatGPT every day, ChatGPT Go costs £6.99 a month and keeps your history and settings.
 
 Updated 20 Dec 2026
 
@@ -3081,11 +3083,11 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -3273,11 +3275,11 @@ The free plan uses Claude's everyday models, called Sonnet and Haiku, with a dai
 
 ## How it compares
 
-ChatGPT and Gemini can also make images and documents, and Microsoft's Copilot can now edit Word, Excel and PowerPoint files directly for Microsoft 365 subscribers. Claude lists this on its free plan; we haven't yet checked what the others charge for the same thing. We're giving all of them the same brief next.
+ChatGPT and Gemini can also make images and documents, and Microsoft's Copilot can now edit Word, Excel and PowerPoint files directly for Microsoft 365 subscribers. Claude lists this on its free plan; we haven't yet checked what the others charge for the same thing. We're giving all of them the same brief next. For the £20 plans side by side, see [ChatGPT vs Claude vs Gemini](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/).
 
 ## Next step
 
-Try the flyer prompt first, because it's the quickest to judge by eye. More ready-to-paste prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/).
+Try the flyer prompt first, because it's the quickest to judge by eye. More ready-to-paste prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/), and the [free UK prompt maker](https://lefttoit.com/guides/prompt-maker/) writes them for Meta's free Muse assistant, ChatGPT, Claude and Gemini.
 
 ## Ask your own assistant
 
@@ -3312,13 +3314,13 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
 [Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
 
@@ -3564,15 +3566,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -3849,15 +3851,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -4167,15 +4169,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -4418,15 +4420,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -4764,15 +4766,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -4908,7 +4910,7 @@ Flight UK law covers
 
 Per person, landing 3+ hours late. CAA
 
-Per person, landing 3+ hours late. [CAA](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/) (checked 13 Dec)
+Per person, landing 3+ hours late. [CAA](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/) (checked 20 Dec)
 
 **Figures**
 
@@ -5053,15 +5055,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -5347,15 +5349,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -5620,15 +5622,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
 
@@ -5904,15 +5906,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -6172,17 +6174,17 @@ More guides
 
 [Next in the story Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 **Show all 43**
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -6462,15 +6464,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -6793,15 +6795,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -7002,7 +7004,7 @@ Sources, checked 19 Dec 2026: [MacRumors on Muse's UK launch and the Reuters rep
 
 More guides
 
-[Next in the story Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Next in the story Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
@@ -7010,9 +7012,9 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
@@ -7330,17 +7332,17 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
 **Show all 43**
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -7581,15 +7583,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -7832,15 +7834,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -8139,15 +8141,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -8426,15 +8428,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -8674,15 +8676,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -8933,15 +8935,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -9214,15 +9216,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -9473,15 +9475,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -9646,15 +9648,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -9827,15 +9829,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -9998,15 +10000,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -10171,15 +10173,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -10342,15 +10344,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -10599,15 +10601,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -10913,15 +10915,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -11167,15 +11169,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
@@ -11443,15 +11445,15 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month. Here's What You Get, and What You Don't](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Guide Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide ChatGPT vs Claude vs Gemini in December 2026: Which £20 Plan Is Worth Paying For?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 

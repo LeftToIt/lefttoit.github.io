@@ -17,7 +17,7 @@ Over the next two weeks, every time I hit a limit on my free AI plan, remind me 
 Over the next two weeks, every time I hit a limit on my free AI plan, remind me to note it here. At the end, count them and tell me whether Google AI Plus at £4.49 a month or ChatGPT Go at £6.99 fits how I use AI, or whether I should stay free.
 ```
 
-This is for people who've outgrown a free AI plan but don't want to pay £20 a month for something they use to rewrite an email or settle an argument about a recipe. Google's cheapest paid plan is about a quarter of that price. Here's what it gets you, what it doesn't, and how it compares with ChatGPT's budget plan.
+If you've outgrown free AI but don't want to pay £20 a month, pick the plan that fits your day. Google AI Plus costs £4.49 a month and can draft replies inside Gmail. If you already use ChatGPT every day, ChatGPT Go costs £6.99 a month and keeps your history and settings.
 
 Updated 20 Dec 2026
 
@@ -128,11 +128,11 @@ More guides
 
 **Show all 43**
 
-[Guide You Probably Don't Need to Pay £20 a Month for AI. Here's What the Free Plans Do Now](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide Meta's Muse Can Now Shop for You in WhatsApp. Read This Before You Let It Pay](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Claude's Free Plan Now Makes Slides, Documents and Designs. Five Things to Try With It](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 

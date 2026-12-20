@@ -48,14 +48,14 @@ Which AI?
 13 assistants side by side, what the free plans do, the cheapest paid plan, which £20 plan fits you, and how to get good writing out of one.
 
 - [10 of 13 work in the UK. Only Muse is free with nothing else to pay ### Personal AI assistants in the UK compared 13 personal AI assistants compared for the UK: Muse, Alexa+, Copilot, ChatGPT, Claude, Grok Bot, Gemini, Perplexity, Manus, Poke, Lindy and OpenClaw.Compare](https://lefttoit.com/guides/ai-assistants-compared/)
-- [Which AI? ### You Probably Don't Need to Pay £20 a Month for AI. Here's… Claude, ChatGPT and Gemini free plans compared for UK users, December 2026: what each does free, and when paying is worth it.Which AI?](https://lefttoit.com/guides/ai-free-plans-enough/)
-- [Which AI? ### The Cheapest Paid AI Plan From the Big Three Costs £4.49 a Month Google AI Plus is £4.49 a month in the UK. What it adds over free, what it doesn't, and how it compares with ChatGPT Go at £6.99.Which AI?](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+- [Which AI? ### Free AI Can Now Research, Make Slides and Even Shop via WhatsApp Claude, ChatGPT and Gemini free plans compared for UK users, December 2026: what each does free, and when paying is worth it.Which AI?](https://lefttoit.com/guides/ai-free-plans-enough/)
+- [Which AI? ### Google's £4.49 AI plan or ChatGPT's £6.99 one Google AI Plus is £4.49 a month in the UK. What it adds over free, what it doesn't, and how it compares with ChatGPT Go at £6.99.Which AI?](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 - [Which AI? ### ChatGPT vs Claude vs Gemini in December 2026 ChatGPT Plus, Claude Pro and Google AI Pro compared for UK users, December 2026: prices, what each adds, and which fits your day.Which AI?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
 **Show all 7**
 
-- [Which AI? ### Meta's Muse Can Now Shop for You in WhatsApp Meta's Muse can buy things for you in WhatsApp. Where it shops, how it pays, and the spending rules to give it first.Which AI?](https://lefttoit.com/guides/muse-shopping-rules/)
-- [Which AI? ### Claude's Free Plan Now Makes Slides, Documents and Designs Claude's free plan now makes slides, documents and designs. What the tools do, five prompts to try, and what free doesn't cover.Which AI?](https://lefttoit.com/guides/claude-free-design-slides/)
+- [Which AI? ### Meta's Muse Can Shop in WhatsApp Meta's Muse can buy things for you in WhatsApp. Where it shops, how it pays, and the spending rules to give it first.Which AI?](https://lefttoit.com/guides/muse-shopping-rules/)
+- [Which AI? ### Skip the Canva fiddling Claude's free plan now makes slides, documents and designs. What the tools do, five prompts to try, and what free doesn't cover.Which AI?](https://lefttoit.com/guides/claude-free-design-slides/)
 - [Which AI? ### How to Make AI Write in Your Voice Stop AI writing sounding like a chatbot: a step-by-step method with the exact prompts and real before-and-after examples.Which AI?](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
 Everyday tasks
