@@ -17,11 +17,11 @@ I use an AI assistant for [what you use it for], about [how often]. Tell me whet
 I use an AI assistant for [what you use it for], about [how often]. Tell me whether the free plans of ChatGPT, Claude or Gemini in the UK would cover that, and which limit I'd hit first. Only suggest paying if the free plans clearly can't do it.
 ```
 
-If you've been wondering whether to pay for ChatGPT, Claude or Gemini, this is the place to start, because the free plans now do much more than most people realise. Making a slide deck, getting a sourced research report, having an assistant remember you between chats: each of those is now free on at least one of them. What you pay for, mostly, is using them more.
+If you've been wondering whether to pay for ChatGPT, Claude or Gemini, this is the place to start, because the free plans now do much more than most people realise. Making a slide deck, getting a sourced research report, having an assistant remember you between chats: each of those is now free on at least one of them. What you pay for, mostly, is using them more. One free assistant, Meta's Muse, will even book and shop for you inside WhatsApp (more below).
 
 Updated 20 Dec 2026
 
-[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Claude and Gemini details checked on their own pricing pages on 19 December 2026; ChatGPT prices from the UK App Store, via a price check by Kingy AI. Plans change often, so check before you pay.
+[Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Claude, Gemini and ChatGPT details checked on their own pricing pages on 19 and 20 December 2026. Plans change often, so check before you pay.
 
 [Claude's free plan was](https://lefttoit.com/guides/ai-free-plans-enough/#claude-s-free-plan-was-the-surprise)
 
@@ -102,11 +102,11 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## Sources
 
-Sources, checked 19 Dec 2026: [Claude pricing](https://claude.com/pricing), [Claude Pro UK pricing guide](https://aitoolsreview.co.uk/insights/claude-pro-pricing-2026-uk-guide), [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [Kingy AI UK price check](https://kingy.ai/blog/chatgpt-claude-gemini-prices-uk/), [MacRumors on Muse's UK launch](https://www.macrumors.com/2026/11/24/metas-muse-personal-ai-agent-launches-in-the-uk/).
+Sources, checked 19 and 20 Dec 2026: [Claude pricing](https://claude.com/pricing), [Claude Pro UK pricing guide](https://aitoolsreview.co.uk/insights/claude-pro-pricing-2026-uk-guide), [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [ChatGPT pricing (OpenAI, UK)](https://openai.com/chatgpt/pricing/), [MacRumors on Muse's UK launch](https://www.macrumors.com/2026/11/24/metas-muse-personal-ai-agent-launches-in-the-uk/).
 
 More guides
 
-[Next in the story Google's £4.49 AI plan or ChatGPT's £6.99 one: pick by your habits](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Next in the story Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
@@ -198,7 +198,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Co-written with Claude.
 
 **Done? Next:**[Try Claude free](https://claude.ai/)
 

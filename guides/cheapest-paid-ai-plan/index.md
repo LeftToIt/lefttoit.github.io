@@ -11,17 +11,17 @@ Copy this into your assistant
 
 Copy this
 
-Over the next two weeks, every time I hit a limit on my free AI plan, remind me to note it here. At the end, count them and tell me whether Google AI Plus at £4.49 a …
+Over the next two weeks I'll tell you each time I hit a limit on my free AI plan. Keep a tally, and at the end, count them and tell me whether Google AI Plus at £4.49 a …
 
 ```
-Over the next two weeks, every time I hit a limit on my free AI plan, remind me to note it here. At the end, count them and tell me whether Google AI Plus at £4.49 a month or ChatGPT Go at £6.99 fits how I use AI, or whether I should stay free.
+Over the next two weeks I'll tell you each time I hit a limit on my free AI plan. Keep a tally, and at the end, count them and tell me whether Google AI Plus at £4.49 a month or ChatGPT Go at £7 fits how I use AI, or whether I should stay free.
 ```
 
-If you've outgrown free AI but don't want to pay £20 a month, pick the plan that fits your day. Google AI Plus costs £4.49 a month and can draft replies inside Gmail. If you already use ChatGPT every day, ChatGPT Go costs £6.99 a month and keeps your history and settings.
+If you've outgrown free AI but don't want to pay £20 a month, pick the plan that fits your day. Google AI Plus costs £4.49 a month and can draft replies inside Gmail. If you already use ChatGPT every day, ChatGPT Go costs £7 a month and gives you more messages, uploads, images and voice chats than free, plus a longer memory (it may show ads).
 
 Updated 20 Dec 2026
 
-[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Google's prices are from its UK plans page, checked on 19 December 2026; ChatGPT's are UK App Store prices from a Kingy AI price check.
+[Co-written with Claude](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Google's prices are from its UK plans page, and ChatGPT's are from OpenAI's UK pricing page, both checked on 20 December 2026.
 
 [The UK price ladder](https://lefttoit.com/guides/cheapest-paid-ai-plan/#the-uk-price-ladder-right-now)
 
@@ -48,18 +48,18 @@ Updated 20 Dec 2026
 | Plan | A month |
 | --- | --- |
 | Google AI Plus | £4.49 |
-| ChatGPT Go | £6.99 |
+| ChatGPT Go | £7 |
+| Claude Pro | £18 (£15 if billed yearly) |
 | Google AI Pro | £18.99 |
-| ChatGPT Plus | £19.99 |
-| Claude Pro | $20 plus VAT (about £19.50 to £21) |
+| ChatGPT Plus | £20 |
 
-Claude bills in dollars, so the pounds figure moves with the exchange rate.
+Claude's £15 is the monthly price when you pay for a year up front.
 
 -
 
 ## What £4.49 buys
 
-Double the free plan's use in the Gemini app, to start with. Then video generation, which free users can't do at all, and 200 credits for Google Flow, Google's tool for making short video clips. Gemini also works inside Gmail on this plan, so it can draft and summarise where your email already lives. And you get 400 GB of storage across Google Photos, Drive and Gmail.
+Double the free plan's use in the Gemini app, to start with. Then video generation, which Google lists as one of the extras over free, and 200 credits for Google Flow, Google's tool for making short video clips. Gemini also works inside Gmail on this plan, so it can draft and summarise where your email already lives. And you get 400 GB of storage across Google Photos, Drive and Gmail.
 
 That storage matters if you already pay Google for space. Look at what your Google One plan costs now, because moving to AI Plus may cost you less extra than you'd think.
 
@@ -73,7 +73,7 @@ You stay on Google's lighter model. The stronger one, four times the free plan's
 
 ## AI Plus or ChatGPT Go?
 
-Go is the nearest rival at £6.99, and honestly the features matter less than your habits. If your life runs through Gmail, Google Docs and an Android phone, AI Plus fits around you. If you already use ChatGPT every day, Go keeps your chat history, memory and settings where they are.
+Go is the nearest rival at £7, and honestly the features matter less than your habits. If your life runs through Gmail, Google Docs and an Android phone, AI Plus fits around you. If you already use ChatGPT every day, Go gives you more messages, uploads, image creation and voice chats than the free plan, plus a longer memory. OpenAI says it may show ads.
 
 Both handle everyday requests well: emails, summaries, meal plans, homework help, trip ideas.
 
@@ -91,7 +91,7 @@ Pay when the free plan keeps running out. Not before.
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/cheapest-paid-ai-plan/#prompt)
 
-If you're on a free plan, notice how often you hit the limit over the next two weeks. Twice a week or more, try AI Plus for a month (you can cancel any time). If you find yourself wanting the stronger model or heavy daily use, [our next guide](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/) compares the £20 plans from ChatGPT, Claude and Gemini. Prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/).
+If you're on a free plan, notice how often you hit the limit over the next two weeks. Twice a week or more, try AI Plus for a month, or Go if you live in ChatGPT. If you find yourself wanting the stronger model or heavy daily use, [our next guide](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/) compares the £20 plans from ChatGPT, Claude and Gemini. Prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/).
 
 -
 
@@ -116,7 +116,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## Sources
 
-Sources, checked 19 Dec 2026: [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [Kingy AI UK price check](https://kingy.ai/blog/chatgpt-claude-gemini-prices-uk/), [Claude Pro UK pricing guide](https://aitoolsreview.co.uk/insights/claude-pro-pricing-2026-uk-guide).
+Sources, checked 20 Dec 2026: [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [ChatGPT pricing (OpenAI, UK)](https://openai.com/chatgpt/pricing/), [Claude pricing (UK)](https://claude.com/pricing).
 
 More guides
 
@@ -212,7 +212,7 @@ More guides
 
 [Left To It links and codes](https://lefttoit.com/)
 
-Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Co-written with Claude.
 
 **Done? Next:**[Google's UK AI plans](https://gemini.google/gb/subscriptions/?hl=en-GB)
 
