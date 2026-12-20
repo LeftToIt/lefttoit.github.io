@@ -5,7 +5,7 @@ Checked 20 Dec 2026
 
 # First phone for my child: which plan?
 
-A 30-day plan in your name, about 15GB, £6.95/month for the verified rolling pick. Check the provider’s adult-content block before handing over the phone.
+A 30-day plan in your name, about 15GB, £5.95/month for the verified rolling pick. Check the provider’s adult-content block before handing over the phone.
 
 [Deals](https://lefttoit.com/phone/first-phone-for-child/#compare)
 
@@ -29,13 +29,13 @@ How long do you want to commit?
 
 What kind of plan?
 
-Cheapest deals we verified for your data and contract length. 24 deals from 9 providers checked 20 Dec 2026.
+Cheapest deals we verified for your data and contract length. 24 deals from 8 providers checked 20 Dec 2026.
 
 **How we compare prices**
 
 We add upfront costs and actual bills, including introductory prices and known rises. Fixed plans use the full contract. Rolling plans compare 12 months at today’s terms, with no 12-month commitment. Cashback paid later and gift cards do not reduce the main price.
 
-Cheapest deals we verified for your data and contract length. 24 deals from 9 providers checked 20 Dec 2026.
+Cheapest deals we verified for your data and contract length. 24 deals from 8 providers checked 20 Dec 2026.
 
 Cheapest verified offers |
 
@@ -43,9 +43,9 @@ Cheapest verified offers |
 
 | 15GB | **Talkmobile 30GB**
 
-30-day plan | **£6.95/month**
+30-day plan | **£5.95/month**
 
-£6.95/mo; No set rise | £83.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals)
+£5.95/mo; No set rise | £71.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals)
 
 ## Your switch plan
 

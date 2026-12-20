@@ -1,7 +1,7 @@
 {
  "checked": "2026-12-20",
  "schema_version": 2,
- "note": "Cheapest deals we verified for your data and contract length. 24 deals from 9 providers checked 20 Dec 2026.",
+ "note": "Cheapest deals we verified for your data and contract length. 24 deals from 8 providers checked 20 Dec 2026.",
  "deals": [
   {
    "id": "spusu-5",
@@ -102,29 +102,30 @@
    "ad": false
   },
   {
-   "id": "talk-30",
+   "id": "talk-30w",
    "brand": "Talkmobile",
    "network": "Vodafone",
    "data_gb": 30,
-   "price": 6.95,
+   "price": 5.95,
    "term_months": 1,
    "upfront": 0,
    "rise": {
     "type": "none"
    },
+   "price_note": "Winter Sale price (no end date shown)",
    "checked": "2026-12-20",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
-    "total_pence": 8340,
-    "first_year_pence": 8340,
-    "average_pence": 695,
+    "total_pence": 7140,
+    "first_year_pence": 7140,
+    "average_pence": 595,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
       "through_month": 12,
-      "monthly_pence": 695
+      "monthly_pence": 595
      }
     ],
     "cashback_pence": null
@@ -144,7 +145,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "price_note": "half price for the first 3 months (then £9.95 from 13 Mar 2027)",
+   "price_note": "half price for the first 3 months (then £9.95 a month from 20 Mar 2027)",
    "checked": "2026-12-20",
    "intro_price": 4.98,
    "intro_months": 3,
@@ -206,29 +207,30 @@
    "ad": false
   },
   {
-   "id": "talk-100",
+   "id": "talk-60w",
    "brand": "Talkmobile",
    "network": "Vodafone",
-   "data_gb": 100,
-   "price": 9.95,
+   "data_gb": 60,
+   "price": 6.95,
    "term_months": 1,
    "upfront": 0,
    "rise": {
     "type": "none"
    },
+   "price_note": "Winter Sale price (no end date shown)",
    "checked": "2026-12-20",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
-    "total_pence": 11940,
-    "first_year_pence": 11940,
-    "average_pence": 995,
+    "total_pence": 8340,
+    "first_year_pence": 8340,
+    "average_pence": 695,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
       "through_month": 12,
-      "monthly_pence": 995
+      "monthly_pence": 695
      }
     ],
     "cashback_pence": null
@@ -237,29 +239,62 @@
    "ad": false
   },
   {
-   "id": "talk-unl",
+   "id": "talk-140w",
    "brand": "Talkmobile",
    "network": "Vodafone",
-   "data_gb": 9999,
-   "price": 16.95,
+   "data_gb": 140,
+   "price": 8.95,
    "term_months": 1,
    "upfront": 0,
    "rise": {
     "type": "none"
    },
+   "price_note": "Winter Sale price (no end date shown)",
    "checked": "2026-12-20",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
-    "total_pence": 20340,
-    "first_year_pence": 20340,
-    "average_pence": 1695,
+    "total_pence": 10740,
+    "first_year_pence": 10740,
+    "average_pence": 895,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
       "through_month": 12,
-      "monthly_pence": 1695
+      "monthly_pence": 895
+     }
+    ],
+    "cashback_pence": null
+   },
+   "link": "https://talkmobile.co.uk/sim-only-deals",
+   "ad": false
+  },
+  {
+   "id": "talk-unl-w",
+   "brand": "Talkmobile",
+   "network": "Vodafone",
+   "data_gb": 9999,
+   "price": 15.0,
+   "term_months": 1,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "price_note": "Winter Sale price (no end date shown)",
+   "checked": "2026-12-20",
+   "price_after": "No set rise",
+   "cost": {
+    "months": 12,
+    "total_pence": 18000,
+    "first_year_pence": 18000,
+    "average_pence": 1500,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 12,
+      "monthly_pence": 1500
      }
     ],
     "cashback_pence": null
@@ -468,29 +503,30 @@
    "term_months": 1,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=10&term=rolling",
    "deal": {
-    "id": "talk-30",
+    "id": "talk-30w",
     "brand": "Talkmobile",
     "network": "Vodafone",
     "data_gb": 30,
-    "price": 6.95,
+    "price": 5.95,
     "term_months": 1,
     "upfront": 0,
     "rise": {
      "type": "none"
     },
+    "price_note": "Winter Sale price (no end date shown)",
     "checked": "2026-12-20",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
-     "total_pence": 8340,
-     "first_year_pence": 8340,
-     "average_pence": 695,
+     "total_pence": 7140,
+     "first_year_pence": 7140,
+     "average_pence": 595,
      "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
        "through_month": 12,
-       "monthly_pence": 695
+       "monthly_pence": 595
       }
      ],
      "cashback_pence": null
@@ -579,29 +615,30 @@
    "term_months": 1,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=30&term=rolling",
    "deal": {
-    "id": "talk-30",
+    "id": "talk-30w",
     "brand": "Talkmobile",
     "network": "Vodafone",
     "data_gb": 30,
-    "price": 6.95,
+    "price": 5.95,
     "term_months": 1,
     "upfront": 0,
     "rise": {
      "type": "none"
     },
+    "price_note": "Winter Sale price (no end date shown)",
     "checked": "2026-12-20",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
-     "total_pence": 8340,
-     "first_year_pence": 8340,
-     "average_pence": 695,
+     "total_pence": 7140,
+     "first_year_pence": 7140,
+     "average_pence": 595,
      "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
        "through_month": 12,
-       "monthly_pence": 695
+       "monthly_pence": 595
       }
      ],
      "cashback_pence": null
@@ -626,7 +663,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "price_note": "half price for the first 3 months (then £9.95 from 13 Mar 2027)",
+    "price_note": "half price for the first 3 months (then £9.95 a month from 20 Mar 2027)",
     "checked": "2026-12-20",
     "intro_price": 4.98,
     "intro_months": 3,
@@ -698,29 +735,30 @@
    "term_months": 1,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=50&term=rolling",
    "deal": {
-    "id": "talk-100",
+    "id": "talk-60w",
     "brand": "Talkmobile",
     "network": "Vodafone",
-    "data_gb": 100,
-    "price": 9.95,
+    "data_gb": 60,
+    "price": 6.95,
     "term_months": 1,
     "upfront": 0,
     "rise": {
      "type": "none"
     },
+    "price_note": "Winter Sale price (no end date shown)",
     "checked": "2026-12-20",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
-     "total_pence": 11940,
-     "first_year_pence": 11940,
-     "average_pence": 995,
+     "total_pence": 8340,
+     "first_year_pence": 8340,
+     "average_pence": 695,
      "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
        "through_month": 12,
-       "monthly_pence": 995
+       "monthly_pence": 695
       }
      ],
      "cashback_pence": null
@@ -745,7 +783,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "price_note": "half price for the first 3 months (then £9.95 from 13 Mar 2027)",
+    "price_note": "half price for the first 3 months (then £9.95 a month from 20 Mar 2027)",
     "checked": "2026-12-20",
     "intro_price": 4.98,
     "intro_months": 3,
@@ -817,29 +855,30 @@
    "term_months": 1,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=100&term=rolling",
    "deal": {
-    "id": "talk-100",
+    "id": "talk-140w",
     "brand": "Talkmobile",
     "network": "Vodafone",
-    "data_gb": 100,
-    "price": 9.95,
+    "data_gb": 140,
+    "price": 8.95,
     "term_months": 1,
     "upfront": 0,
     "rise": {
      "type": "none"
     },
+    "price_note": "Winter Sale price (no end date shown)",
     "checked": "2026-12-20",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
-     "total_pence": 11940,
-     "first_year_pence": 11940,
-     "average_pence": 995,
+     "total_pence": 10740,
+     "first_year_pence": 10740,
+     "average_pence": 895,
      "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
        "through_month": 12,
-       "monthly_pence": 995
+       "monthly_pence": 895
       }
      ],
      "cashback_pence": null
@@ -864,7 +903,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "price_note": "half price for the first 3 months (then £9.95 from 13 Mar 2027)",
+    "price_note": "half price for the first 3 months (then £9.95 a month from 20 Mar 2027)",
     "checked": "2026-12-20",
     "intro_price": 4.98,
     "intro_months": 3,
@@ -936,29 +975,30 @@
    "term_months": 1,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=9999&term=rolling",
    "deal": {
-    "id": "talk-unl",
+    "id": "talk-unl-w",
     "brand": "Talkmobile",
     "network": "Vodafone",
     "data_gb": 9999,
-    "price": 16.95,
+    "price": 15.0,
     "term_months": 1,
     "upfront": 0,
     "rise": {
      "type": "none"
     },
+    "price_note": "Winter Sale price (no end date shown)",
     "checked": "2026-12-20",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
-     "total_pence": 20340,
-     "first_year_pence": 20340,
-     "average_pence": 1695,
+     "total_pence": 18000,
+     "first_year_pence": 18000,
+     "average_pence": 1500,
      "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
        "through_month": 12,
-       "monthly_pence": 1695
+       "monthly_pence": 1500
       }
      ],
      "cashback_pence": null

@@ -132,38 +132,7 @@
    "rise": "Tesco Mobile",
    "acct": "https://www.tescomobile.com/app",
    "help": "Your plan: Tesco Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "tesco-30-24",
-     "label": "30GB",
-     "sub": "£10 a month · 24 months",
-     "values": {
-      "need": 30,
-      "now": 10.0,
-      "months": 24
-     }
-    },
-    {
-     "id": "tesco-100-24",
-     "label": "100GB",
-     "sub": "£12.50 a month · 24 months",
-     "values": {
-      "need": 100,
-      "now": 12.5,
-      "months": 24
-     }
-    },
-    {
-     "id": "tesco-250-12",
-     "label": "250GB",
-     "sub": "£16 a month · 12 months",
-     "values": {
-      "need": 250,
-      "now": 16.0,
-      "months": 12
-     }
-    }
-   ]
+   "children": []
   },
   {
    "id": "sky",
@@ -287,6 +256,16 @@
      }
     },
     {
+     "id": "lyca-unl-24",
+     "label": "Unlimited",
+     "sub": "£9 then £18 a month · 24 months",
+     "values": {
+      "need": 9999,
+      "now": 18.0,
+      "months": 24
+     }
+    },
+    {
      "id": "lyca-unl",
      "label": "Unlimited",
      "sub": "£12.50 then £25 a month · 30-day",
@@ -311,11 +290,21 @@
    "help": "Your plan: Talkmobile app or latest bill. End date and exit fee: text INFO to 85075.",
    "children": [
     {
-     "id": "talk-30",
+     "id": "talk-30w",
      "label": "30GB",
-     "sub": "£6.95 a month · 30-day",
+     "sub": "£5.95 a month · 30-day",
      "values": {
       "need": 30,
+      "now": 5.95,
+      "months": 1
+     }
+    },
+    {
+     "id": "talk-60w",
+     "label": "60GB",
+     "sub": "£6.95 a month · 30-day",
+     "values": {
+      "need": 60,
       "now": 6.95,
       "months": 1
      }
@@ -331,21 +320,31 @@
      }
     },
     {
-     "id": "talk-100",
-     "label": "100GB",
-     "sub": "£9.95 a month · 30-day",
+     "id": "talk-140w",
+     "label": "140GB",
+     "sub": "£8.95 a month · 30-day",
      "values": {
-      "need": 100,
-      "now": 9.95,
+      "need": 140,
+      "now": 8.95,
       "months": 1
      }
     },
     {
-     "id": "talk-150",
+     "id": "talk-150-12",
      "label": "150GB",
-     "sub": "£11.95 a month · 30-day",
+     "sub": "£5.97 then £11.95 a month · 12 months",
      "values": {
       "need": 150,
+      "now": 11.95,
+      "months": 12
+     }
+    },
+    {
+     "id": "talk-200w",
+     "label": "200GB",
+     "sub": "£11.95 a month · 30-day",
+     "values": {
+      "need": 200,
       "now": 11.95,
       "months": 1
      }
@@ -361,12 +360,12 @@
      }
     },
     {
-     "id": "talk-unl",
+     "id": "talk-unl-w",
      "label": "Unlimited",
-     "sub": "£16.95 a month · 30-day",
+     "sub": "£15 a month · 30-day",
      "values": {
       "need": 9999,
-      "now": 16.95,
+      "now": 15.0,
       "months": 1
      }
     }

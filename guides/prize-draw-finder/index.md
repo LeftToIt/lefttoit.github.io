@@ -147,6 +147,8 @@ Not to find draws. Watching for wins needs your email connected.
 
 No. Any assistant that browses and runs a daily task can do it.
 
+**Checked today, 20 Dec:** Muse's sign-up page works.
+
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
