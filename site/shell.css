@@ -1154,3 +1154,70 @@ html body main .lti-freetools a b{text-transform:none!important}
 
 /* Keep the comparison results clear of the sticky header and section chips. */
 #compare .results{scroll-margin-top:calc(var(--lti-hdr,64px) + 80px)}
+
+/* ===== S16 room between boxes (20 Dec 2026): two cards 12px or more apart, small pills 6px, words clear of any box edge,
+   nothing but square bands touching the side of the screen. Checked by factory/spacing_check.mjs at 1280 and 1920px. ===== */
+/* "Read the whole prompt" is for phones, where the prompt is cut short; wider screens already show all of it */
+@media(min-width:561px){html body main button.lti-prompt-all.lti-prompt-all.lti-prompt-all.lti-prompt-all.lti-prompt-all.lti-prompt-all.lti-prompt-all{display:none!important}}
+html body main .copy+button.lti-prompt-all.lti-prompt-all{margin-top:14px!important;padding-left:16px!important;padding-right:16px!important}
+/* loose buttons in a row, and a button under a line of text */
+html body main>a.btn+a.btn{margin-left:10px!important}
+html body main .nextline{gap:10px 12px}
+html body main .nextline a.btn.btn{margin:0 0 8px!important}
+html body main .lti-step>.lti-btn{margin-top:14px!important}
+html body main .lvl .copy{margin-top:16px!important}
+html body main :is(.copy,.promptbox,.ag-prompt,pre)+:is(button.copy,button.ag-btn){margin-top:14px!important}
+/* guides: the tilted number card needs more room than a straight one */
+html body main .lti-facts>.stat{margin-bottom:24px!important}
+html body main .lti-facts>:is(.tldr,.strip){margin-bottom:16px!important}
+html body main .lti-chat-again+*{margin-top:14px!important}
+/* loose parts at the end of a page line up with the column instead of running across the screen */
+html body main.lti>p.lti-small{max-width:600px;width:calc(100% - 40px);margin-left:auto;margin-right:auto}
+html body main>section.lti-panel{max-width:760px;width:calc(100% - 32px);margin:24px auto;box-sizing:border-box}
+/* energy: Reset sits beside the note, not on it; a sentence with links in it stays a sentence */
+html body main .card>p.private{display:flow-root;margin-bottom:14px}
+html body main p.next.next{display:block!important;line-height:1.9}
+html body main p.next.next>a{display:inline-flex!important;width:auto!important;margin:2px 4px 10px!important;vertical-align:middle}
+html body main p.stamp+.answer{margin-top:14px}
+html body main .how:has(>button[role=tab]){gap:8px!important;border:0!important;border-radius:0!important;overflow:visible!important}
+html body main .row+button.mini{margin-top:14px!important}
+html body main p.next.next{margin-bottom:20px}
+/* a bold label and the words after it read as one line; only the plus sign goes to the far side */
+html body main details>summary:has(>b:first-child){justify-content:flex-start!important;gap:4px}
+html body main details>summary:has(>b:first-child)::after{margin-left:auto!important}
+/* a Copy button inside a sentence keeps its raised edge off the next line */
+html body main .lti-copycode.lti-cc-inline.lti-cc-inline{margin:4px 4px 10px!important}
+html body main :is(.copy,.lti-action)+p{margin-top:16px!important}
+/* journey chart: four stops side by side, so the figures need a smaller size to stay apart */
+html body main .ltc-jr .stop .n{font-size:calc(var(--u)*76)}
+html body main :is(.three3,.three){gap:12px!important}
+html body main :is(input,select)+p.private,html body main .row+p.private{margin-top:14px!important}
+html body main .basis .chg.chg{padding-left:10px!important;padding-right:10px!important}
+html body main :is(.size,.how,.checks) span.t,html body main span.tag{padding-left:7px!important;padding-right:7px!important}
+html body main .lti-today{margin-bottom:16px}
+html body main .lti-freetools{gap:12px!important}
+html body main .lti-copycode.lti-cc-inline.lti-cc-inline{margin-left:8px!important}
+html body main .js-only.card+.results{margin-top:16px}
+html body main table.static :is(td,th):first-child{padding-left:12px!important}
+html body main p.custom input{margin-right:8px}
+/* chart words stay readable where they cross a bar */
+html body main .ag-chart{overflow:visible}
+html body main .ag-chart .ag-cap{paint-order:stroke;stroke:#fff;stroke-width:7px;stroke-linejoin:round}
+@media(max-width:400px){html body main .pmbtn.pmwho{font-size:14px;padding-left:6px;padding-right:6px}}
+html body main :is(a.l,div.l){margin-bottom:12px}
+html body main p:has(+.card.faq){margin-bottom:18px!important}
+html body main p.hint:has(+.checks){margin-bottom:8px!important}
+html body main ol.rank{gap:12px!important}
+html body main .qh:has(+.checks),html body main .more-opts>.checks{margin-bottom:10px}
+html body main .tabs.routes button .t.t{padding-left:7px!important;padding-right:7px!important}
+html body main .yr .c .v{margin-bottom:3px}
+html body main .row+p.private.private,html body main form.card>p.private:not(:first-child){margin-top:14px!important}
+html body main .card+.lti-check{margin-top:14px!important}
+html body main .lti-facts>h2{margin-bottom:18px!important}
+html body main .lti-freetools>a{margin-bottom:12px!important}
+html body main .lti-chat .lti-chat-cap{margin-bottom:14px}
+html body main input[name=need_custom]{margin-right:8px}
+@media(max-width:400px){html body main .pmwhos .pmbtn.pmwho.pmwho{font-size:13px!important;padding-left:6px!important;padding-right:6px!important}}
+html body main .tag{margin-top:4px}
+@media(max-width:600px){html body main .basis li{row-gap:8px!important}html body main td .tag.tag{margin-top:14px}}
+html body main div.stat:has(>div+div){gap:12px!important}
