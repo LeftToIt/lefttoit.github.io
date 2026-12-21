@@ -154,7 +154,7 @@ Cost Muse is free for UK adults 18+
 
 More guides
 
-[Next in the story Your family will use the wall switch. Plan your smart lights around that](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Next in the story I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
