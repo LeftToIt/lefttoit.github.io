@@ -115,7 +115,7 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [Shelly: leak sensor test](https://lefttoit.com/guides/shelly-leak-sensor-test/): Review one supervised leak alert test without changing your settings.
 - [Shelly: TV standby cost](https://lefttoit.com/guides/shelly-tv-standby-cost/): Measure your TV for a week and put a cost on standby.
 - [Shelly: window open, heating on](https://lefttoit.com/guides/shelly-window-open-heating/): Find out if the window and heating overlap often enough for a reminder.
-- [Sign-up bonuses guide](https://lefttoit.com/guides/sign-up-bonuses/): UK sign-up bonuses you haven't claimed yet: about £83 left, ranked biggest first. Tick what you already use at lefttoit.com/bonuses/ or ask your assistant.
+- [Sign-up bonuses guide](https://lefttoit.com/guides/sign-up-bonuses/): UK sign-up bonuses you haven't claimed yet: up to about £83, ranked biggest first. Tick what you already use at lefttoit.com/bonuses/ or ask your assistant.
 
 ## Plain and optional affiliate prompts
 
@@ -142,6 +142,7 @@ Every one pays Left To It if used. Full list with notes: https://lefttoit.com/li
 - Ad: Make, free plan for connecting your apps: https://www.make.com/en/register?pc=lefttoit
 - Ad: Sim Local travel eSIM, 20% off your first eSIM: https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266
 - Ad: Skool, online communities and courses: https://www.skool.com/signup?ref=1232185c48fa42deb4d7f422a7b35b38
+- Ad: DiscoverCars AI car hire: https://www.discovercars.com/uk/ai-search?a_aid=lefttoit
 - Ad: Dropbox, 500 MB extra free storage: https://www.dropbox.com/referrals/AABxF5LBbgoevAKqdST12OCeOz0PIbhpeHo?src=global9
 - Ad: DiscoverCars car hire (we earn a commission): https://www.discovercars.com/?a_aid=lefttoit
 - Ad: American Express Platinum Cashback Everyday referral: https://americanexpress.com/en-gb/referral/platinum-cashback-everyday?ref=dANIELr50Y&XL=MNANS

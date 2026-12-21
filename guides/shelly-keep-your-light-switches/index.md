@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/shelly-keep-your-light-switches/
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Left To It guide · written with AI help
 
-# I wish I’d known about Shelly before I bought smart bulbs
+# Your family will use the wall switch. Plan your smart lights around that
 
 Plan a smart-light retrofit without changing how the switch works.
 
@@ -90,11 +90,11 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 [Check which light-switch options an electrician should look at](https://lefttoit.com/guides/shelly-keep-your-light-switches/#what-wed-do-differently), then pick one light to test. [Next: Check your TV standby cost](https://lefttoit.com/guides/shelly-tv-standby-cost/).
 
-Updated 20 Dec 2026
+Updated 21 Dec 2026
 
 More guides
 
-[Next in the story What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+[Next in the story Measure your TV's standby before you buy a gadget to cut it](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
@@ -124,7 +124,7 @@ More guides
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
-[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+[Guide Roughly £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
 
 [Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
@@ -156,7 +156,7 @@ More guides
 
 [Guide What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
 
-[Guide Would you know if your under-sink leak sensor had gone offline?](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+[Guide A beeping sensor isn't the same as an alert on your phone](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

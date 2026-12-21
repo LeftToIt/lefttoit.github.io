@@ -139,6 +139,10 @@ Ad [DiscoverCars with our link](https://www.discovercars.com/?a_aid=lefttoit)
 
 [or go to DiscoverCars directly](https://www.discovercars.com/)
 
+Same price either way.
+
+Ad [DiscoverCars AI Search with our link](https://www.discovercars.com/uk/ai-search?a_aid=lefttoit)
+
 - **A restaurant table**[Table booking guide](https://lefttoit.com/guides/book-a-table/)
 - **Junk email**[Unsubscribe guide](https://lefttoit.com/guides/unsubscribe-sweep/)
 - **Old accounts**[Old accounts guide](https://lefttoit.com/guides/old-accounts-sweep/)
@@ -238,7 +242,7 @@ The best option comes first, even when it pays us nothing, and we say plainly wh
 
 ****Private** +**
 
-We don't track you: no cookies from us, no account, and our tools forget everything when you close the page.
+Our tools run in your browser. On this homepage, optional Google Analytics is off until you allow it.
 
 We count visits as one total, like a door counter. Once you click through to a company, their rules apply.
 

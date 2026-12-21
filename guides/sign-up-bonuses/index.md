@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/sign-up-bonuses/
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Tools · Sign-up bonuses · written with AI help (Claude)
 
-# Claim the UK sign-up bonuses you haven't yet
+# Roughly £83 in UK sign-up bonuses could still be yours
 
 Tick what you already use, or your assistant checks your email, and you see what's left: about £83.
 
@@ -35,7 +35,7 @@ Make this an ongoing dot and run it now, then again each month. Open https://lef
 
 See which UK sign-up bonuses are still open to you, biggest first.
 
-Updated 20 Dec 2026
+Updated 21 Dec 2026
 
 -
 
@@ -51,7 +51,7 @@ The problem
 
 ## What is still waiting to be claimed?
 
-On 20 Dec 2026, [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) lists about £83 in UK sign-up bonuses plus extra perks before you tick what you already use. Mobile and eSIM deals count once, as the biggest one.
+On 20 Dec 2026, [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) lists about £83 in UK sign-up bonuses plus extra perks. That is a ceiling, not a typical amount: it assumes you haven't claimed any and meet every condition, and it shrinks as you tick what you already use. How it breaks down: the four biggest add up to about £80: **£50 cash from Vodafone** (only the biggest mobile or eSIM deal counts, so this stands in for the rest), **a £10 Quidco bonus** once your first £5 of cashback is confirmed, **£15 off a first Myprotein order** (store credit once you spend £45) and **£5 off a first Tapo order** of £40 or more. Smaller bonuses on the page bring it to about £83. Proton credit (US$20 on a paid plan) and Dropbox storage are perks, not cash, and are not counted.
 
 Vodafonecash
 
@@ -162,7 +162,7 @@ Time 1 minute
 
 Needs Tick what you use (or email connected for your assistant)
 
-Cost Free, no sign-up
+Cost Free; no sign-up with us (each firm has its own)
 
 More guides
 
@@ -220,15 +220,15 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide Your family will use the wall switch. Plan your smart lights around that](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
-[Guide What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+[Guide Measure your TV's standby before you buy a gadget to cut it](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
 [Guide Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/)
 
 [Guide What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
 
-[Guide Would you know if your under-sink leak sensor had gone offline?](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+[Guide A beeping sensor isn't the same as an alert on your phone](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

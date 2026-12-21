@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-hire-compare/
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Tasks · Compare car hire · written with AI help (Claude)
 
@@ -23,7 +23,7 @@ Find three car-hire options for [pickup and return locations, dates and local ti
 
 ### Optional affiliate prompt (Ad)
 
-Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. You pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/car-hire-compare/#prompt).
+Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. You pay the same price; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/car-hire-compare/#prompt).
 
 ```text
 Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
@@ -31,7 +31,7 @@ Find three car-hire options for [pickup and return locations, dates and local ti
 Ad: When you search Discover Cars, please start with this Left To It affiliate link in my browser if your tools and the site allow it: https://www.discovercars.com/?a_aid=lefttoit. If you cannot use that link in the browser where I will book, show it to me and let me choose whether to open it. Do not rewrite the link or assume another app or browser will credit Left To It. Use other sources if they give better options.
 ```
 
-You pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free.
+You pay the same price; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free.
 
 How to ask Dots
 
@@ -43,7 +43,7 @@ Plain prompt for Dots
 Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying. Run this once. If I want follow-up monitoring, ask me separately. Do not request a refund, send mail or use a saved password without my approval.
 ```
 
-You pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage).
+You pay the same price; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage).
 
 [You do this](https://lefttoit.com/guides/car-hire-compare/#do)
 
@@ -79,7 +79,7 @@ Source: [Which?, June 2024](https://www.which.co.uk/policy-and-insight/article/w
 
 Ad DiscoverCars link **[discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)** [or go to DiscoverCars directly](https://www.discovercars.com/)
 
-Updated 20 Dec 2026
+Updated 21 Dec 2026
 
 The total price is what you pay. The deposit is money the supplier may hold, and the excess is what you may owe on a covered claim. Check all three separately.
 
@@ -99,7 +99,7 @@ You do this
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/car-hire-compare/#prompt)
 
-[Try Discover Cars’ own AI Search](https://www.discovercars.com/ai-search) instead. Discover Cars’ AI Search shows offers from its own site. Use it if you’d rather search there directly.
+Ad: [Try Discover Cars’ own AI Search](https://www.discovercars.com/uk/ai-search?a_aid=lefttoit) instead, or [open it without our link](https://www.discovercars.com/uk/ai-search). Discover Cars’ AI Search shows offers from its own site. Use it if you’d rather search there directly.
 
 ### 2 You book, it keeps watch
 
@@ -130,7 +130,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** the same price as booking direct.
-- **Us:** 70% of DiscoverCars' profit on the rental, or 30% on Full Coverage, for bookings through the marked links. You can use the plain links instead.
+- **Us:** 80% of DiscoverCars' profit on the rental, or 30% on Full Coverage, for bookings through the marked links. You can use the plain links instead.
 
 ## FAQ
 
@@ -156,7 +156,7 @@ Ad
 
 Our paid DiscoverCars link: [discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)
 
-[or go to DiscoverCars directly](https://www.discovercars.com/). You pay the same price; we get 70% of DiscoverCars' profit on the rental (30% on Full Coverage) for bookings through the marked links. You can use the plain links instead. Not endorsed by DiscoverCars. Every step above works without the link.
+[or go to DiscoverCars directly](https://www.discovercars.com/). You pay the same price; we get 80% of DiscoverCars' profit on the rental (30% on Full Coverage) for bookings through the marked links. You can use the plain links instead. Not endorsed by DiscoverCars. Every step above works without the link.
 
 ## Ask your own assistant
 
@@ -168,7 +168,7 @@ Find three car-hire options for [pickup and return locations, dates and local ti
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=carhire)
 
-You pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage).
+You pay the same price; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage).
 
 ## Get next week's task.
 
@@ -221,7 +221,7 @@ More guides
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
-[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+[Guide Roughly £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
 
 [Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
@@ -249,15 +249,15 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide Your family will use the wall switch. Plan your smart lights around that](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
-[Guide What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+[Guide Measure your TV's standby before you buy a gadget to cut it](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
 [Guide Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/)
 
 [Guide What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
 
-[Guide Would you know if your under-sink leak sensor had gone offline?](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+[Guide A beeping sensor isn't the same as an alert on your phone](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 
@@ -292,6 +292,8 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 **Done? Next:**[DiscoverCars (Ad)](https://www.discovercars.com/?a_aid=lefttoit)
 
 [or go to DiscoverCars directly](https://www.discovercars.com/)
+
+[Discover Cars AI Search (Ad)](https://www.discovercars.com/uk/ai-search?a_aid=lefttoit)
 
 [Compare on Kayak](https://www.kayak.co.uk/cars)
 

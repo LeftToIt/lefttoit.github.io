@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Left To It guides · written with AI help (Claude)
 
@@ -29,7 +29,7 @@ Left To It guides · written with AI help (Claude)
 
 What Muse, Meta's AI assistant, offers, what it won't mention, and how to make it stronger. Exact prompts, real results.
 
-Updated 20 Dec 2026
+Updated 21 Dec 2026
 
 Start here
 
@@ -79,11 +79,11 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Money back ### Nectar points can go after 12 months with none earned or spent Nectar can close an account with no points earned or spent for 12 months, and the points go with it.Money back](https://lefttoit.com/guides/expiring-points-vouchers/)
 - [Money back ### Myprotein referral code Our Myprotein referral code: £15 off a new customer's first order.Money back](https://lefttoit.com/guides/myprotein-referral-code/)
 - [Money back ### Quidco referral Our Quidco referral link. £10 bonus once you earn £5 confirmed cashback.Money back](https://lefttoit.com/guides/quidco-referral-code/)
-- [Smart home ### I wish I’d known about Shelly before I bought smart bulbs Write a brief for a registered electrician and a checklist for testing one light.Smart home](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
-- [Smart home ### What does your TV cost when it’s off? Measure your TV for a week and put a cost on standby.Smart home](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+- [Smart home ### Your family will use the wall switch Write a brief for a registered electrician and a checklist for testing one light.Smart home](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+- [Smart home ### Measure your TV's standby before you buy a gadget to cut it Measure your TV for a week and put a cost on standby.Smart home](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 - [Smart home ### Window open, heating on Find out if the window and heating overlap often enough for a reminder.Smart home](https://lefttoit.com/guides/shelly-window-open-heating/)
 - [Smart home ### What dries your bathroom fastest after a shower? Time the return to normal humidity across several similar showers.Smart home](https://lefttoit.com/guides/shelly-bathroom-drying/)
-- [Smart home ### Would you know if your under-sink leak sensor had gone offline? Review one supervised leak alert test without changing your settings.Smart home](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+- [Smart home ### A beeping sensor isn't the same as an alert on your phone Review one supervised leak alert test without changing your settings.Smart home](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
 Codes
 
@@ -136,7 +136,7 @@ More
 ## More guides
 
 - [Guide ### How do I get the right prompt for my AI assistant? Pick a UK money or admin task, tap three rules and copy a ready-to-paste prompt for Muse, ChatGPT.Guide](https://lefttoit.com/guides/prompt-maker/)
-- [Guide ### Which UK sign-up bonuses haven't I claimed yet? UK sign-up bonuses you haven't claimed yet: about £83 left, ranked biggest first.Guide](https://lefttoit.com/guides/sign-up-bonuses/)
+- [Guide ### Roughly £83 in UK sign-up bonuses could still be yours UK sign-up bonuses you haven't claimed yet: up to about £83, ranked biggest first.Guide](https://lefttoit.com/guides/sign-up-bonuses/)
 
 [Left To It links and codes](https://lefttoit.com/links/)
 

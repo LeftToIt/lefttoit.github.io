@@ -1,14 +1,14 @@
 Source: https://lefttoit.com/guides/shelly-tv-standby-cost/
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Left To It guide · written with AI help
 
-# What does your TV cost when it’s off?
+# Measure your TV's standby before you buy a gadget to cut it
 
 Use a week of readings to estimate what your TV costs on standby.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data and don’t control anything. Show me what you found and check in with me before you act. Use lefttoit.com’s standby guide as the source.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data. Show me what you found and ask me before suggesting any next step.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-tv-standby-cost/#prompt)
@@ -45,6 +45,8 @@ Leave the plug on. Use the TV as normal and make a rough note of when it goes in
 
 For a flat tariff, multiply **standby kWh × your unit rate in £/kWh**. For a time-of-use tariff, match the readings to the right rates where the timestamps allow. Leave out the standing charge. You pay that whether the TV is plugged in or not.
 
+**Using the figure to decide about a gadget.** Multiply the week by 52 for a rough yearly cost. A standby-cutting gadget only makes sense if its price is small next to that yearly figure: if standby costs a few pounds a year, a gadget that costs more than that won’t pay for itself. The monitoring plug is a measuring tool you can keep and move to the next appliance, so you aren’t buying a gadget to find this out.
+
 ## FAQ
 
 **How much does a TV cost on standby?**
@@ -65,7 +67,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data and don’t control anything. Show me what you found and check in with me before you act. Use lefttoit.com’s standby guide as the source.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data. Show me what you found and ask me before suggesting any next step.
 
 ## Get next week's task.
 
@@ -82,7 +84,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 Put one TV behind the meter for seven normal days before deciding whether another test is worth it. [Next: Compare open windows with heating](https://lefttoit.com/guides/shelly-window-open-heating/).
 
-Updated 20 Dec 2026
+Updated 21 Dec 2026
 
 More guides
 
@@ -116,7 +118,7 @@ More guides
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
-[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+[Guide Roughly £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
 
 [Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
@@ -144,11 +146,11 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide Your family will use the wall switch. Plan your smart lights around that](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
 
-[Guide Would you know if your under-sink leak sensor had gone offline?](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+[Guide A beeping sensor isn't the same as an alert on your phone](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

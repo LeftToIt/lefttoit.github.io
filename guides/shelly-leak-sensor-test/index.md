@@ -1,14 +1,14 @@
 Source: https://lefttoit.com/guides/shelly-leak-sensor-test/
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Left To It guide · written with AI help
 
-# Would you know if your under-sink leak sensor had gone offline?
+# A beeping sensor isn't the same as an alert on your phone
 
 Check whether your leak sensor’s warning reaches you when you test it.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the redacted sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices. Show me what you found and check in with me before you act. Use lefttoit.com’s leak sensor guide as the source.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the redacted sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices. Show me what you found and check in with me before you act.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-leak-sensor-test/#prompt)
@@ -29,7 +29,7 @@ Use only what I paste. Don’t open links, sign in, or change or control any dev
 
 Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
 
-A leak sensor can go months without making a sound. That’s what we want from the plumbing. It doesn’t tell us whether the sensor can still reach us.
+A sensor that beeps under the sink has only told you about the sensor. It doesn’t tell you the message reached your phone. The test is one supervised alarm: someone is there, the sensor is set off as Shelly’s own test guidance describes, and you watch for the notification to arrive. If it doesn’t, you’ve found the gap before a leak does.
 
 The [Shelly Flood Gen4](https://www.shelly.com/blogs/documentation/shelly-flood-gen4) has a sensing cable and an onboard alarm. We want to check the whole route, from the sensor under the sink to the notification we’d actually notice. **We haven’t run this test at our house yet.**
 
@@ -63,7 +63,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the redacted sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices. Show me what you found and check in with me before you act. Use lefttoit.com’s leak sensor guide as the source.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the redacted sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices. Show me what you found and check in with me before you act.
 
 ## Get next week's task.
 
@@ -80,7 +80,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 Arrange one supervised test and check what reaches your phone. [Next: Go back to the smart-light plan](https://lefttoit.com/guides/shelly-keep-your-light-switches/).
 
-Updated 20 Dec 2026
+Updated 21 Dec 2026
 
 More guides
 
@@ -114,7 +114,7 @@ More guides
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
-[Guide Which UK sign-up bonuses haven't I claimed yet?](https://lefttoit.com/guides/sign-up-bonuses/)
+[Guide Roughly £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
 
 [Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
 
@@ -142,9 +142,9 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide Your family will use the wall switch. Plan your smart lights around that](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
-[Guide What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+[Guide Measure your TV's standby before you buy a gadget to cut it](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
 [Guide Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/)
 

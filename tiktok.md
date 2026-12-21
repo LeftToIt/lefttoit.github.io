@@ -51,11 +51,15 @@ Ad [Vodafone, up to £50 each](https://aklam.io/ke1R4CuM)
 
 [or go to Vodafone directly](https://www.vodafone.co.uk/) **You get up to £50 cash, paid once Vodafone confirms your order** with our link. Direct: nothing extra. Same price. Mobile and broadband. Vodafone's referral page (through Aklamio, read 9 Dec 2026): up to £50 cash each, order online through the link in one visit, paid once Vodafone confirms. https://aklam.io/ke1R4CuM
 
-**Travel 5**
+**Travel 6**
 
 Ad [Sim Local travel eSIM, 20% off your first eSIM](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266)
 
 [or go to Sim Local directly](https://www.simlocal.com/) **You get 20% off your first eSIM** with our link. Direct: nothing extra. Travel eSIM. You get 20% off your first eSIM through this link (Sim Local's page, read 14 Dec 2026; their usual friend discount is 10%). We get €5 credit per friend's first purchase over €20. https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266
+
+Ad [DiscoverCars AI car hire](https://www.discovercars.com/uk/ai-search?a_aid=lefttoit)
+
+[or go to Discover Cars AI Search directly](https://www.discovercars.com/uk/ai-search) **Same price either way.** Nothing extra for you; using ours keeps this site free. Describe your trip and it finds car hire on Discover Cars. No discount for you. We earn a commission on rentals. https://www.discovercars.com/uk/ai-search?a_aid=lefttoit
 
 Ad [DiscoverCars car hire (we earn a commission)](https://www.discovercars.com/?a_aid=lefttoit)
 
