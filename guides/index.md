@@ -38,6 +38,7 @@ Start here
 New to Muse? Start with the code and the tasks Muse offers itself.
 
 - [48 hrs to redeem the code ### Muse invite code Our code How to redeem a Muse invite code in the UK.Start here](https://lefttoit.com/guides/muse-invite-code/)
+- [Free download ### Train delays, late flights, unwanted subscriptions Five free, tested SKILL.md files for UK money tasks: Delay Repay, flight delay claims, subscriptions, renewals and energy.Free download](https://lefttoit.com/guides/skills/)
 - [1 prompt old accounts in your inbox, with delete pages ### Old accounts sweep My Proton referral link. A copy-and-paste prompt that has your AI assistant list every account that has your email.Privacy](https://lefttoit.com/guides/old-accounts-sweep/)
 - [12 tasks Muse offers you itself ### Muse's own menu of 12 tasks The 12 tasks Muse, Meta's AI assistant, offers you itself, on one page. One line each and a prompt that gets the most from it. UK.Part 1](https://lefttoit.com/guides/muse-menu/)
 

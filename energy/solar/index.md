@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/solar/
-Updated: 2026-12-15
+Updated: 2026-12-21
 
 # Find out when solar panels would pay for themselves
 
@@ -54,7 +54,7 @@ Next step
 
 **Next:** get quotes from [MCS-certified installers](https://mcscertified.com/find-an-installer/) or [Octopus](https://octopus.energy/order/solar/).
 
-Updated 15 Dec 2026
+Updated 21 Dec 2026
 
 ## How this works
 

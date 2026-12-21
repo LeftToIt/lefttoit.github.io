@@ -116,6 +116,7 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [Shelly: TV standby cost](https://lefttoit.com/guides/shelly-tv-standby-cost/): Measure your TV for a week and put a cost on standby.
 - [Shelly: window open, heating on](https://lefttoit.com/guides/shelly-window-open-heating/): Find out if the window and heating overlap often enough for a reminder.
 - [Sign-up bonuses guide](https://lefttoit.com/guides/sign-up-bonuses/): UK sign-up bonuses you haven't claimed yet: up to about £83, ranked biggest first. Tick what you already use at lefttoit.com/bonuses/ or ask your assistant.
+- [Train delays, late flights, unwanted subscriptions](https://lefttoit.com/guides/skills/): Five free SKILL.md files, each tested on made-up data: Delay Repay, flight delay claims, subscriptions, renewals, energy. Copy or download.
 
 ## Plain and optional affiliate prompts
 
