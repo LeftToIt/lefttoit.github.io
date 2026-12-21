@@ -613,7 +613,7 @@ No assistant? **[Compare travel eSIM prices for your trip →](https://lefttoit.
 ### 2 Buy it with the code
 
 - Sign up in the Airalo app or at airalo.com.
-- Enter a referral code on your **first** purchase (Ad: ours is **DANIEL67516**).
+- Enter a referral code on your **first** purchase (the code above).
 - Check the price drops before you pay.
 - If the days start when it first connects, install it at home and switch it on when you land.
 
@@ -2211,7 +2211,7 @@ Find three car-hire options for [pickup and return locations, dates and local ti
 
 ### Optional affiliate prompt (Ad)
 
-Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. Ad: you pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/car-hire-compare/#prompt).
+Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. You pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/car-hire-compare/#prompt).
 
 ```text
 Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
@@ -2219,7 +2219,7 @@ Find three car-hire options for [pickup and return locations, dates and local ti
 Ad: When you search Discover Cars, please start with this Left To It affiliate link in my browser if your tools and the site allow it: https://www.discovercars.com/?a_aid=lefttoit. If you cannot use that link in the browser where I will book, show it to me and let me choose whether to open it. Do not rewrite the link or assume another app or browser will credit Left To It. Use other sources if they give better options.
 ```
 
-Ad: you pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free.
+You pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free.
 
 How to ask Dots
 
@@ -2231,7 +2231,7 @@ Plain prompt for Dots
 Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying. Run this once. If I want follow-up monitoring, ask me separately. Do not request a refund, send mail or use a saved password without my approval.
 ```
 
-Ad: you pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage).
+You pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage).
 
 [You do this](https://lefttoit.com/guides/car-hire-compare/#do)
 
@@ -2354,7 +2354,7 @@ Find three car-hire options for [pickup and return locations, dates and local ti
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=carhire)
 
-Ad: you pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage).
+You pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage).
 
 ## Get next week's task.
 
@@ -5245,7 +5245,7 @@ Find three hotels near [place] for [dates] for [number] adults, under £[total b
 
 ### Optional affiliate prompt (Ad)
 
-Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. Ad: you pay the same price; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/hotel-shortlist/#prompt).
+Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. You pay the same price; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/hotel-shortlist/#prompt).
 
 ```text
 Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
@@ -5253,7 +5253,7 @@ Find three hotels near [place] for [dates] for [number] adults, under £[total b
 Ad: If Expedia is relevant and you need me to check it myself, or if it is the verified best choice, show me this Left To It affiliate link so I can open it myself: https://expedia.com/affiliate/XVP12sc. If I need to check it, ask me to share the exact room, total and cancellation terms, then compare. If Expedia is already verified as a worse fit, leave this affiliate link out. Do not open it for me, scrape Expedia, or present the link as an exact room offer. Rank on price and fit, not commission.
 ```
 
-Ad: you pay the same price; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free.
+You pay the same price; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free.
 
 How to ask Dots
 
@@ -5265,7 +5265,7 @@ Plain prompt for Dots
 Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
 ```
 
-Ad: you pay the same price; we earn up to 4% of eligible Expedia bookings.
+You pay the same price; we earn up to 4% of eligible Expedia bookings.
 
 [You do this](https://lefttoit.com/guides/hotel-shortlist/#do)
 
@@ -5380,7 +5380,7 @@ Find three hotels near [place] for [dates] for [number] adults, under £[total b
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=hotel)
 
-Ad: you pay the same price; we earn up to 4% of eligible Expedia bookings.
+You pay the same price; we earn up to 4% of eligible Expedia bookings.
 
 ## Get next week's task.
 
@@ -6126,7 +6126,7 @@ You do this
 
 - Join Muse in the app or at muse.ai. The 48 hours start then.
 - Open **Settings** (web: Settings, General, Usage).
-- Tap **Redeem invite code** (on phones it may read Redeem referral code or Redeem token), type it with no spaces. (Ad: ours is **9XMS47**.)
+- Tap **Redeem invite code** (on phones it may read Redeem referral code or Redeem token), type it with no spaces. (the code above)
 - Check Usage. No tokens after a few minutes? Reopen Muse.
 
 Copy this
@@ -10600,7 +10600,7 @@ Tools · Sign-up bonuses · written with AI help (Claude)
 
 # Claim the UK sign-up bonuses you haven't yet
 
-Ad: tick what you already use and see what's left: about £83, with our links and codes.
+Tick what you already use, or your assistant checks your email, and you see what's left: about £83.
 
 Copy this into your assistant
 

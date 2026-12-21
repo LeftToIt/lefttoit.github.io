@@ -85,7 +85,7 @@ What it finds
 ## What do I actually get?
 
 - **You:** 1 billion extra Muse tokens (usage, not cash).
-- **Me:** the same. That's why this is an ad.
+- **Us:** the same. That's why this is an ad.
 - Reported: one code per account; each code has limited uses.
 
 -
@@ -128,11 +128,9 @@ No.
 
 Meta's personal AI assistant, free for UK adults 18+ at muse.ai, with optional paid plans. It does the legwork; you make the call.
 
-**Checked today, 20 Dec:** Muse's sign-up page works.
-
 Ad
 
-New to Muse, Meta's AI assistant (free for UK adults 18+ at muse.ai, optional paid plans)? My Muse invite code is the one above: add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant (free for UK adults 18+ at muse.ai, optional paid plans)? Our Muse invite code is the one above: add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -261,7 +259,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

@@ -23,7 +23,7 @@ Find three hotels near [place] for [dates] for [number] adults, under £[total b
 
 ### Optional affiliate prompt (Ad)
 
-Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. We may earn a commission if you book through our link. It helps keep Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/hotel-shortlist/#prompt).
+Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. You pay the same price; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/hotel-shortlist/#prompt).
 
 ```text
 Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
@@ -31,7 +31,7 @@ Find three hotels near [place] for [dates] for [number] adults, under £[total b
 Ad: If Expedia is relevant and you need me to check it myself, or if it is the verified best choice, show me this Left To It affiliate link so I can open it myself: https://expedia.com/affiliate/XVP12sc. If I need to check it, ask me to share the exact room, total and cancellation terms, then compare. If Expedia is already verified as a worse fit, leave this affiliate link out. Do not open it for me, scrape Expedia, or present the link as an exact room offer. Rank on price and fit, not commission.
 ```
 
-We may earn a commission if you book through our link. It helps keep Left To It free.
+You pay the same price; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free.
 
 How to ask Dots
 
@@ -43,7 +43,7 @@ Plain prompt for Dots
 Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
 ```
 
-We may earn a commission if you book through this link.
+You pay the same price; we earn up to 4% of eligible Expedia bookings.
 
 [You do this](https://lefttoit.com/guides/hotel-shortlist/#do)
 
@@ -57,7 +57,7 @@ Ad Expedia link **[expedia.com/affiliate/XVP12sc](https://expedia.com/affiliate/
 
 Updated 20 Dec 2026
 
-Not tried at home yet · Checked 20 Dec
+Not tried at home yet · Checked 21 Dec
 
 On Expedia's 10-point scale, 8.2 shows as "Very good", 8.6 "Excellent" and 9.4 "Exceptional" ([Expedia, checked 13 Dec](https://www.expedia.co.uk/deals/free-cancellation)).
 
@@ -93,7 +93,7 @@ Copy this
 Show me the exact room link, final total and cancellation cutoff so I can review and book it myself. Do not book or pay for me.
 ```
 
-Ad: through my link, [Expedia (my link)](https://expedia.com/affiliate/XVP12sc), or direct at [expedia.co.uk](https://www.expedia.co.uk) or [hotels.com](https://uk.hotels.com).
+Ad: through our link, [Expedia (our link)](https://expedia.com/affiliate/XVP12sc), or direct at [expedia.co.uk](https://www.expedia.co.uk) or [hotels.com](https://uk.hotels.com).
 
 ### 3 Set a cancellation reminder
 
@@ -114,7 +114,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** the same price as booking direct.
-- **Me:** a commission if you book through my link. That's why this is an ad.
+- **Us:** up to 4% of eligible bookings made through our link. That's why this is an ad.
 
 -
 
@@ -140,11 +140,11 @@ On a free-cancellation rate, yes, before the deadline. Check the hotel's fee fir
 
 **Do I need Muse?**
 
-No. Any assistant that can search permitted sources works. I use Muse, Meta's AI assistant, free in the UK.
+No. Any assistant that can search permitted sources works. We use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 
-My Expedia link: [Expedia (my link)](https://expedia.com/affiliate/XVP12sc), or go to [expedia.co.uk](https://www.expedia.co.uk) directly. I earn a commission if you book through it; you pay the same. Not endorsed by Expedia. Every step above works without the link.
+Our Expedia link: [Expedia (our link)](https://expedia.com/affiliate/XVP12sc), or go to [expedia.co.uk](https://www.expedia.co.uk) directly. You pay the same; we get up to 4% of eligible bookings made through it. Not endorsed by Expedia. Every step above works without the link.
 
 **Ad.**
 
@@ -154,11 +154,11 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying. Use lefttoit.com/guides/hotel-shortlist/ as the checklist, and show me what you found and check in with me before you act.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=hotel)
 
-We may earn a commission if you book through this link.
+You pay the same price; we earn up to 4% of eligible Expedia bookings.
 
 ## Get next week's task.
 
@@ -279,7 +279,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

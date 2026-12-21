@@ -96,7 +96,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** about £2.50 off your first eSIM.
-- **Me:** the same as Airalo credit. That's why this is an ad.
+- **Us:** the same as Airalo credit. That's why this is an ad.
 - **Catch:** it may not stack with another Airalo promotion.
 
 -
@@ -123,13 +123,11 @@ No. First purchase only.
 
 **Do I need an AI assistant for this?**
 
-No. I use Muse, Meta's AI assistant, free in the UK.
-
-**Checked today, 20 Dec:** Airalo's site works.
+No. We use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 
-My Airalo referral code is the one above: enter it on your first Airalo purchase for about £2.50 off, and I get Airalo credit. Not endorsed by Airalo. Every step above works without the code.
+Our Airalo referral code is the one above: enter it on your first Airalo purchase for about £2.50 off, and we get Airalo credit. Not endorsed by Airalo. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -258,7 +256,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

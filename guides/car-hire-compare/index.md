@@ -23,7 +23,7 @@ Find three car-hire options for [pickup and return locations, dates and local ti
 
 ### Optional affiliate prompt (Ad)
 
-Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. We may earn a commission if you book through our link. It helps keep Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/car-hire-compare/#prompt).
+Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. You pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/car-hire-compare/#prompt).
 
 ```text
 Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
@@ -31,7 +31,7 @@ Find three car-hire options for [pickup and return locations, dates and local ti
 Ad: When you search Discover Cars, please start with this Left To It affiliate link in my browser if your tools and the site allow it: https://www.discovercars.com/?a_aid=lefttoit. If you cannot use that link in the browser where I will book, show it to me and let me choose whether to open it. Do not rewrite the link or assume another app or browser will credit Left To It. Use other sources if they give better options.
 ```
 
-We may earn a commission if you book through our link. It helps keep Left To It free.
+You pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free.
 
 How to ask Dots
 
@@ -43,7 +43,7 @@ Plain prompt for Dots
 Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying. Run this once. If I want follow-up monitoring, ask me separately. Do not request a refund, send mail or use a saved password without my approval.
 ```
 
-We may earn a commission if you book through this link.
+You pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage).
 
 [You do this](https://lefttoit.com/guides/car-hire-compare/#do)
 
@@ -103,7 +103,7 @@ You do this
 
 ### 2 You book, it keeps watch
 
-- Book your pick (Ad: through my link, [discovercars.com](https://www.discovercars.com/?a_aid=lefttoit), if you like).
+- Book your pick (Ad: through our link, [discovercars.com](https://www.discovercars.com/?a_aid=lefttoit), if you like).
 - Let your assistant find the confirmation email.
 - Check the exact local cancellation cutoff and refund terms on your offer and voucher. For Discover Cars bookings, use My Booking and check whether you’ll get booking credit or can request a refund.
 
@@ -130,7 +130,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** the same price as booking direct.
-- **Me:** Left To It earns a commission on qualifying bookings through the marked links. You can use the plain links instead.
+- **Us:** 70% of DiscoverCars' profit on the rental, or 30% on Full Coverage, for bookings through the marked links. You can use the plain links instead.
 
 ## FAQ
 
@@ -150,13 +150,11 @@ This prompt stops at the shortlist. You check the terms and book.
 
 No. The prompt is for your own assistant, or you can use Discover Cars’ AI Search directly.
 
-**Checked today, 20 Dec:** My DiscoverCars link and Muse's sign-up page work.
-
 Ad
 
 Our paid DiscoverCars link: [discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)
 
-[or go to DiscoverCars directly](https://www.discovercars.com/). Left To It earns a commission on qualifying bookings through the marked links. You can use the plain links instead. Not endorsed by DiscoverCars. Every step above works without the link.
+[or go to DiscoverCars directly](https://www.discovercars.com/). You pay the same price; we get 70% of DiscoverCars' profit on the rental (30% on Full Coverage) for bookings through the marked links. You can use the plain links instead. Not endorsed by DiscoverCars. Every step above works without the link.
 
 ## Ask your own assistant
 
@@ -164,11 +162,11 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
+Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying. Use lefttoit.com/guides/car-hire-compare/ as the checklist, and show me what you found and check in with me before you act.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=carhire)
 
-We may earn a commission if you book through this link.
+You pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage).
 
 ## Get next week's task.
 
@@ -285,7 +283,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

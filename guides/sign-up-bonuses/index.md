@@ -57,9 +57,17 @@ Vodafonecash
 
 Up to £50
 
-Myprotein£45+ order
+ThreeSIM only
+
+About £20
+
+Myproteinfirst order
 
 £15 off
+
+Quidcoafter £5 cashback
+
+£10
 
 Tapo£40+ order
 
@@ -74,13 +82,15 @@ Firm pages
 | | Figure |
 | --- | --- |
 | Vodafone | Up to £50 |
+| Three | About £20 |
 | Myprotein | £15 off |
+| Quidco | £10 |
 | Tapo | £5 off |
 
 Examples, each re-read on the firm's own page on 20 Dec 2026:
 
 - **Vodafone:** up to £50 cash each ([vodafone.co.uk/refer-a-friend](https://www.vodafone.co.uk/refer-a-friend))
-- **Myprotein:** £15 off a first order of £45 or more ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list))
+- **Myprotein:** £15 off a first order (our £15 credit comes once you spend £45) ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list))
 - **Tapo:** £5 off a first order of £40 or more (Tapo's own referral page; or go direct at [tapo.com/uk](https://www.tapo.com/uk/))
 - **Proton:** US$20 of Proton credit each on an eligible paid plan ([proton.me/support/referral-program](https://proton.me/support/referral-program))
 - **Dropbox:** 500 MB extra free storage each when you install the app and confirm your email ([help.dropbox.com](https://help.dropbox.com/storage-space/earn-space-referring-friends))
@@ -246,7 +256,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
