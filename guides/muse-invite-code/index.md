@@ -177,7 +177,7 @@ More guides
 
 [Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
-**Show all 44**
+**Show all 45**
 
 [Guide ChatGPT, Claude or Gemini: which £20 plan, and what each leaves out](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
@@ -202,6 +202,8 @@ More guides
 [Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide Train delays, late flights, unwanted subscriptions: five free AI files do the legwork](https://lefttoit.com/guides/skills/)
+
+[Guide Free files that turn a guessing assistant into a checking one](https://lefttoit.com/guides/skills-advanced/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 

@@ -189,7 +189,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 44**
+**Show all 45**
 
 [Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -218,6 +218,8 @@ More guides
 [Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide Train delays, late flights, unwanted subscriptions: five free AI files do the legwork](https://lefttoit.com/guides/skills/)
+
+[Guide Free files that turn a guessing assistant into a checking one](https://lefttoit.com/guides/skills-advanced/)
 
 [Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
 

@@ -1,13 +1,13 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/phone/travel-esim/
-Updated: 2026-12-20
+Updated: 2026-12-21
 
-Free · Prices checked 13 Dec 2026
+Free · Oldest price check 20 Dec 2026
 
 # Travel eSIM finder
 
-For example, Spain for 7 days: **Simbye 10GB £10**
+For example, Spain for 7 days: **Airalo 10GB £10.50**
 
 [Where](https://lefttoit.com/phone/travel-esim/#where)
 
@@ -44,21 +44,16 @@ Your cheapest eSIM
 
 -
 
-**Simbye** 10GB, 30 days
-
-£10 [Go to Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-spain) Ad
--
-
-**Airalo** 10GB, 7 days
+**Airalo** 10GB, 7 days · checked 2026-12-20
 
 £10.50 [Go to Airalo](https://www.airalo.com/spain-esim)
 -
 
-**Saily** 10GB, 30 days
+**Saily** 10GB, 30 days · checked 2026-12-20
 
 £12.99 [Go to Saily](https://saily.com/esim-spain/)
 
-Ad Simbye buttons pay us. [Or go to Simbye directly](https://simbye.com/products/esim-spain). Airalo code **DANIEL67516** takes £2.50 off your first eSIM; we get £2.50 of Airalo credit too.
+Ad Airalo code **DANIEL67516** takes £2.50 off your first eSIM; we get £2.50 of Airalo credit too.
 
 We don’t want your data: nothing you pick leaves this page. Visits are counted by Cloudflare, without cookies. The provider sees you once you tap through.
 
@@ -77,27 +72,17 @@ Outside Europe, roaming usually costs more than an eSIM.
 
 | Where | Cheapest (at least 6GB) | Price |
 
-| **Spain** | Simbye 10GB | £10 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-spain)
+| **Spain** | Airalo 10GB | £10.50 | [Go](https://www.airalo.com/spain-esim)
 
-[or go to Simbye directly](https://simbye.com/products/esim-spain) Ad
+| **France** | Airalo 10GB | £10.50 | [Go](https://www.airalo.com/france-esim)
 
-| **France** | Simbye 10GB | £9 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-france)
-
-[or go to Simbye directly](https://simbye.com/products/esim-france) Ad
-
-| **Italy** | Simbye 10GB | £10 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-italy)
-
-[or go to Simbye directly](https://simbye.com/products/esim-italy) Ad
+| **Italy** | Airalo 10GB | £10.50 | [Go](https://www.airalo.com/italy-esim)
 
 | **Portugal** | Airalo 10GB | £8 | [Go](https://www.airalo.com/portugal-esim)
 
-| **Greece** | Simbye 10GB | £10 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-greece)
+| **Greece** | Airalo 10GB | £13 | [Go](https://www.airalo.com/greece-esim)
 
-[or go to Simbye directly](https://simbye.com/products/esim-greece) Ad
-
-| **Turkey** | Simbye 10GB | £10 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-turkey)
-
-[or go to Simbye directly](https://simbye.com/products/esim-turkey) Ad
+| **Turkey** | Airalo 10GB | £11.50 | [Go](https://www.airalo.com/turkey-esim)
 
 | **USA** | Airalo 10GB | £14.50 | [Go](https://www.airalo.com/united-states-esim)
 
@@ -105,39 +90,27 @@ Outside Europe, roaming usually costs more than an eSIM.
 
 | **Thailand** | Airalo 10GB | £7.50 | [Go](https://www.airalo.com/thailand-esim)
 
-| **Japan** | Simbye 10GB | £10 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-japan)
+| **Japan** | Airalo 10GB | £10.50 | [Go](https://www.airalo.com/japan-esim)
 
-[or go to Simbye directly](https://simbye.com/products/esim-japan) Ad
+| **Germany** | Airalo 10GB | £10.50 | [Go](https://www.airalo.com/germany-esim)
 
-| **Germany** | Simbye 10GB | £9 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-germany)
+| **Netherlands** | Airalo 10GB | £10 | [Go](https://www.airalo.com/netherlands-esim)
 
-[or go to Simbye directly](https://simbye.com/products/esim-germany) Ad
-
-| **Netherlands** | Airalo 10GB | £9.50 | [Go](https://www.airalo.com/netherlands-esim)
-
-| **Ireland** | Simbye 10GB | £10 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-ireland)
-
-[or go to Simbye directly](https://simbye.com/products/esim-ireland) Ad
+| **Ireland** | Airalo 10GB | £10.50 | [Go](https://www.airalo.com/ireland-esim)
 
 | **Poland** | Simbye 10GB | £8 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-poland)
 
 [or go to Simbye directly](https://simbye.com/products/esim-poland) Ad
 
-| **Croatia** | Simbye 10GB | £10 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-croatia)
-
-[or go to Simbye directly](https://simbye.com/products/esim-croatia) Ad
+| **Croatia** | Airalo 10GB | £12.50 | [Go](https://www.airalo.com/croatia-esim)
 
 | **Cyprus** | Simbye 10GB | £9 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-cyprus)
 
 [or go to Simbye directly](https://simbye.com/products/esim-cyprus) Ad
 
-| **Malta** | Simbye 10GB | £10 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-malta)
+| **Malta** | Airalo 10GB | £15.50 | [Go](https://www.airalo.com/malta-esim)
 
-[or go to Simbye directly](https://simbye.com/products/esim-malta) Ad
-
-| **Egypt** | Simbye 10GB | £10 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-egypt)
-
-[or go to Simbye directly](https://simbye.com/products/esim-egypt) Ad
+| **Egypt** | Saily Unlimited | £20.99 | [Go](https://saily.com/esim-egypt/)
 
 | **Morocco** | Airalo 10GB | £12 | [Go](https://www.airalo.com/morocco-esim)
 
@@ -145,49 +118,37 @@ Outside Europe, roaming usually costs more than an eSIM.
 
 | **Canada** | Airalo 10GB | £14.50 | [Go](https://www.airalo.com/canada-esim)
 
-| **Australia** | Simbye 10GB | £10 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-australia)
+| **Australia** | Airalo 10GB | £12 | [Go](https://www.airalo.com/australia-esim)
 
-[or go to Simbye directly](https://simbye.com/products/esim-australia) Ad
+| **India** | Airalo 10GB | £14 | [Go](https://www.airalo.com/india-esim)
 
-| **India** | Airalo 10GB | £13.50 | [Go](https://www.airalo.com/india-esim)
+| **Vietnam** | Airalo 10GB | £13 | [Go](https://www.airalo.com/vietnam-esim)
 
-| **Vietnam** | Airalo 10GB | £11.50 | [Go](https://www.airalo.com/vietnam-esim)
+| **Indonesia (Bali)** | Airalo 10GB | £14 | [Go](https://www.airalo.com/indonesia-esim)
 
-| **Indonesia (Bali)** | Simbye 10GB | £10 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-indonesia)
-
-[or go to Simbye directly](https://simbye.com/products/esim-indonesia) Ad
-
-| **Switzerland** | Simbye 10GB | £10 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-switzerland)
-
-[or go to Simbye directly](https://simbye.com/products/esim-switzerland) Ad
+| **Switzerland** | Airalo 10GB | £11.50 | [Go](https://www.airalo.com/switzerland-esim)
 
 | **Austria** | Airalo 10GB | £8 | [Go](https://www.airalo.com/austria-esim)
 
 | **Belgium** | Airalo 10GB | £9 | [Go](https://www.airalo.com/belgium-esim)
 
-| **Czech Republic** | Simbye 10GB | £10 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-czech-republic)
+| **Czech Republic** | Airalo 10GB | £11.50 | [Go](https://www.airalo.com/czech-republic-esim)
 
-[or go to Simbye directly](https://simbye.com/products/esim-czech-republic) Ad
-
-| **Iceland** | Simbye 10GB | £10 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-iceland)
-
-[or go to Simbye directly](https://simbye.com/products/esim-iceland) Ad
+| **Iceland** | Airalo 10GB | £15 | [Go](https://www.airalo.com/iceland-esim)
 
 | **Europe (several countries)** | Airalo 10GB | £16 | [Go](https://www.airalo.com/europe-esim)
 
-| **Worldwide** | Simbye 20GB | £27 | [Go](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fworld-esim)
-
-[or go to Simbye directly](https://simbye.com/products/world-esim) Ad
+| **Worldwide** | Saily 10GB | £45.49 | [Go](https://saily.com/esim-global/)
 
 **How we rank**
 
-Simbye, Airalo and Saily sell travel eSIMs online: a data-only plan you add to your phone, no SIM card to post. We rank on price only, for a plan that lasts your trip with at least the data you picked (light 0.3GB a day, normal 0.75GB, heavy 1.5GB). Prices read on each provider’s own site, 13 Dec 2026, refreshed weekly. Places we don’t price on their own get the cheapest Europe or worldwide plan, marked as such: check your country is on its list. Simbye pays us when you buy through its link; Airalo gives us credit when you use the code. Saily pays us nothing. [Holafly](https://esim.holafly.com/) and [Ubigi](https://cellulardata.ubigi.com/) aren’t ranked yet: we couldn’t read their pounds prices. We don’t want your data: nothing you pick leaves this page.
+Simbye, Airalo and Saily sell travel eSIMs online: a data-only plan you add to your phone, no SIM card to post. We rank on price only, for a plan that lasts your trip with at least the data you picked (light 0.3GB a day, normal 0.75GB, heavy 1.5GB). Oldest price check 20 Dec 2026. Check the current price with the provider before buying. Places we don’t price on their own get the cheapest Europe or worldwide plan, marked as such: check your country is on its list. Simbye pays us when you buy through its link; Airalo gives us credit when you use the code. Saily pays us nothing. [Holafly](https://esim.holafly.com/) and [Ubigi](https://cellulardata.ubigi.com/) aren’t ranked yet: we couldn’t read their pounds prices. We don’t want your data: nothing you pick leaves this page.
 
 ## Questions
 
 **What is the cheapest eSIM for a week in Spain?**
 
-Simbye: 10GB for 30 days, £10, read on Simbye’s own site 13 Dec 2026.
+Airalo: 10GB for 7 days, £10.50, read on Airalo’s own site 20 Dec 2026.
 
 **Do I keep my UK number with a travel eSIM?**
 
@@ -211,9 +172,9 @@ Paste this into your assistant, such as Muse (Meta’s free AI assistant):
 
 I’m going to Spain for 7 days. Use lefttoit.com/phone/travel-esim to find the cheapest travel eSIM with enough data for maps and social media, and check my phone takes an eSIM. Check in with me before you buy anything.
 
-Free · Prices checked 13 Dec 2026 · Map: Natural Earth
+Free · Oldest price check 20 Dec 2026 · Map: Natural Earth
 
-Checked 13 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
+Checked 20 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
 
 ## Ask your own assistant
 

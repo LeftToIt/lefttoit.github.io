@@ -19,16 +19,25 @@
   function byId(id) { for (var i = 0; i < D.countries.length; i++) if (D.countries[i].id === id) return D.countries[i]; return null; }
   function link(c, prov) { var u = c.links[prov]; return prov === 'Simbye' ? AWIN + encodeURIComponent(u) : u; }
   function flag(cc) { return cc && cc.length === 2 ? String.fromCodePoint(0x1F1E6 + cc.charCodeAt(0) - 65, 0x1F1E6 + cc.charCodeAt(1) - 65) : ''; }
+  function current(c, prov) {
+    var stamp = c.provider_checked ? c.provider_checked[prov] : c.checked;
+    var day = Date.parse(stamp + 'T00:00:00Z');
+    if (!Number.isFinite(day) || new Date(day).toISOString().slice(0,10) !== stamp) return false;
+    var today = new Date().toLocaleDateString('en-GB', {timeZone:'Europe/London'}).split('/').reverse().join('-');
+    var age = (Date.parse(today) - day) / 86400000;
+    return age >= 0 && age <= 7;
+  }
   function rank(c, days, use) {          // cheapest plan per provider that lasts the trip and has enough data
     var n = need(use, days), out = [];
     Object.keys(c.plans).forEach(function (prov) {
+      if (!current(c, prov)) return;
       var best = null;
       c.plans[prov].forEach(function (p) {
         if (p.days < days || !(p.price > 0)) return;
         if (use === 'unlimited' ? p.gb < UNL : p.gb < n) return;
         if (!best || p.price < best.price || (p.price === best.price && p.gb > best.gb)) best = p;
       });
-      if (best) out.push({ prov: prov, p: best, url: link(c, prov), plain: c.links[prov], ad: prov === 'Simbye', code: prov === 'Airalo' ? D.codes.Airalo : null });
+      if (best) out.push({ checked: (c.provider_checked || {})[prov] || c.checked || D.checked, prov: prov, p: best, url: link(c, prov), plain: c.links[prov], ad: prov === 'Simbye', code: prov === 'Airalo' ? D.codes.Airalo : null });
     });
     return out.sort(function (a, b) { return a.p.price - b.p.price; });
   }
@@ -85,7 +94,7 @@
     return '<p class="tcode">' + (b ? '<span class="adq">Ad</span> ' + b : '') + '</p>';
   }
   function row(r, i) {
-    return '<li class="trow' + (i === 0 ? ' top1' : '') + '"><div><b class="tprov">' + esc(r.prov) + '</b> <span class="tdata">' + esc(gbText(r.p.gb)) + ', ' + r.p.days + ' days</span></div>' +
+    return '<li class="trow' + (i === 0 ? ' top1' : '') + '"><div><b class="tprov">' + esc(r.prov) + '</b> <span class="tdata">' + esc(gbText(r.p.gb)) + ', ' + r.p.days + ' days · checked ' + esc(r.checked) + '</span></div>' +
       '<span class="tp">' + gbp(r.p.price) + '</span>' + go(r) + '</li>';
   }
   function update() {
@@ -99,14 +108,19 @@
     cur = { rows: rows, name: nm, key: keyOf(w), page: pl && !pl.wide ? pl.c.id : null };
     var note = '<p class="twide">' + (pl && pl.wide ? (pl.c.id === 'europe' ? 'Europe' : 'Worldwide') + ' plan. Check ' + 'it covers ' + esc(nm) + '.' : esc(nm) + ' plans, from ' + Object.keys((pl && pl.c.plans) || {}).length + ' providers.') + '</p>';
     picked.innerHTML = '<span class="tflag" aria-hidden="true">' + flag(w.c) + '</span><b class="tname' + (w.n.length > 13 ? ' tlong' : '') + '">' + esc(w.n) + '</b><button type="button" class="tchange">Change</button>';
-    if (!rows.length) {
+    var partial = pl && (pl.c.withheld || Object.keys(pl.c.plans).some(function(p){ return !current(pl.c,p); }));
+    if (partial) note = '<p class="twide">Older prices are hidden. Only checks from the last seven days are shown.</p>';
+    if (!rows.length && partial) {
+      ans.textContent = 'No recent matching price for ' + nm + '.';
+      out.innerHTML = note + '<p>Check the provider directly before buying.</p>';
+    } else if (!rows.length) {
       ans.innerHTML = 'No plan we check fits ' + esc(nm) + ', ' + s.days + ' days.';
       var alt = s.use === 'unlimited' ? 'heavy' : s.use === 'heavy' ? 'normal' : s.use === 'normal' ? 'light' : null;   // step down, never up (Gemini 13 Dec 04#15)
       out.innerHTML = note + '<p class="hint">Nothing fits that much data for ' + s.days + ' days.</p><ol class="tlist"><li class="trow tnone"><div>' + (alt === 'heavy' ? 'Unlimited isn’t sold here' : alt ? 'Try less data' : 'Try a shorter trip') + '</div><span class="tp"></span>' + (alt ? '<a class="btn" href="#to=' + esc(keyOf(w)) + '&days=' + s.days + '&use=' + alt + '">Try ' + alt + '</a>' : '<a class="btn" href="#to=' + esc(keyOf(w)) + '&days=7&use=light">Try 7 days</a>') + '</li></ol>' +
         tcode([]) + '<button type="button" class="showall tghost" tabindex="-1" aria-hidden="true">Show all</button>';
     } else {
       var b = rows[0];
-      ans.innerHTML = 'Cheapest in ' + esc(nm) + ', ' + s.days + ' days: <b>' + esc(b.prov) + ' ' + esc(gbText(b.p.gb)) + ' ' + gbp(b.p.price) + '</b>';
+      ans.innerHTML = 'Lowest checked price for ' + esc(nm) + ', ' + s.days + ' days: <b>' + esc(b.prov) + ' ' + esc(gbText(b.p.gb)) + ' ' + gbp(b.p.price) + '</b>';
       var lim = all ? rows.length : 3;
       out.innerHTML = note +
         '<p class="hint">' + (s.gb >= UNL ? 'Unlimited data' : n + 'GB or more') + ', ' + s.days + '+ days. Cheapest first.</p>' +
@@ -424,9 +438,9 @@
           var it = match(a.destination || '', 1)[0], w = it ? it.w : null, pl = w ? planFor(w.c ? w : { p: w.p, r: w.r }) : null;
           var days = Math.max(1, Math.round(a.days || 7)), use = USE[a.data_use] ? a.data_use : 'normal';
           if (w && w.c === 'GB') return { content: [{ type: 'text', text: JSON.stringify({ checked: D.checked, destination: w.n, plans: [], note: 'Home for a UK visitor: no travel eSIM needed, your own UK plan works here.' }) }] };
-          var rows = pl ? rank(pl.c, days, use).map(function (r) { return { provider: r.prov, data: gbText(r.p.gb), days: r.p.days, price: gbp(r.p.price), link: r.url, plain_link: r.plain, ad: r.ad || !!r.code, code: r.code }; }) : [];
+          var rows = pl ? rank(pl.c, days, use).map(function (r) { return { provider: r.prov, checked: r.checked, data: gbText(r.p.gb), days: r.p.days, price: gbp(r.p.price), link: r.url, plain_link: r.plain, ad: r.ad || !!r.code, code: r.code }; }) : [];
           return { content: [{ type: 'text', text: JSON.stringify({ checked: D.checked, destination: w ? w.n : 'not matched', plan_type: pl ? (pl.wide ? (pl.c.id === 'europe' ? 'Europe plan: check the country is covered' : 'worldwide plan: check the country is covered') : 'country plan') : null,
-            days: days, data_use: use, plans: rows, page: 'https://lefttoit.com/phone/travel-esim/#to=' + (w ? keyOf(w) : '') + '&days=' + days + '&use=' + use }) }] };
+            days: days, data_use: use, plans: rows, note: rows.length ? 'Only prices checked within seven days.' : 'No recent match. Check the destination and verify prices directly.', page: 'https://lefttoit.com/phone/travel-esim/#to=' + (w ? keyOf(w) : '') + '&days=' + days + '&use=' + use }) }] };
         }
       });
     } catch (e) {}

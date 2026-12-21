@@ -11,6 +11,8 @@ Left To It guides · written with AI help (Claude)
 
 [Which AI should you](https://lefttoit.com/guides/#which-ai-should-you-use-and-is-it-worth-paying-f)
 
+[Skill files for your assistant](https://lefttoit.com/guides/#skill-files-for-your-assistant)
+
 [Hand these to your assistant](https://lefttoit.com/guides/#hand-these-to-your-assistant)
 
 [Referral codes, with the](https://lefttoit.com/guides/#referral-codes-with-the-task-that-goes-with-them)
@@ -38,7 +40,6 @@ Start here
 New to Muse? Start with the code and the tasks Muse offers itself.
 
 - [48 hrs to redeem the code ### Muse invite code Our code How to redeem a Muse invite code in the UK.Start here](https://lefttoit.com/guides/muse-invite-code/)
-- [Free download ### Train delays, late flights, unwanted subscriptions Five free, tested SKILL.md files for UK money tasks: Delay Repay, flight delay claims, subscriptions, renewals and energy.Free download](https://lefttoit.com/guides/skills/)
 - [1 prompt old accounts in your inbox, with delete pages ### Old accounts sweep My Proton referral link. A copy-and-paste prompt that has your AI assistant list every account that has your email.Privacy](https://lefttoit.com/guides/old-accounts-sweep/)
 - [12 tasks Muse offers you itself ### Muse's own menu of 12 tasks The 12 tasks Muse, Meta's AI assistant, offers you itself, on one page. One line each and a prompt that gets the most from it. UK.Part 1](https://lefttoit.com/guides/muse-menu/)
 
@@ -58,6 +59,15 @@ Which AI?
 - [Which AI? ### Meta's Muse Can Shop in WhatsApp Meta's Muse can buy things for you in WhatsApp. Where it shops, how it pays, and the spending rules to give it first.Which AI?](https://lefttoit.com/guides/muse-shopping-rules/)
 - [Which AI? ### Skip the Canva fiddling Claude's free plan now makes slides, documents and designs. What the tools do, five prompts to try, and what free doesn't cover.Which AI?](https://lefttoit.com/guides/claude-free-design-slides/)
 - [Which AI? ### How to Make AI Write in Your Voice Stop AI writing sounding like a chatbot: a step-by-step method with the exact prompts and real before-and-after examples.Which AI?](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+
+Free skills
+
+## Skill files for your assistant
+
+Five tested files that teach an assistant one money task properly. Download one or copy it into any chat.
+
+- [Free download ### Train delays, late flights, unwanted subscriptions Five free, tested SKILL.md files for UK money tasks: Delay Repay, flight delay claims, subscriptions, renewals and energy.Free download](https://lefttoit.com/guides/skills/)
+- [Free download ### Free files that turn a guessing assistant into a checking one Three free SKILL.md files for bigger tasks with any AI assistant, tested on Claude: an away queue, a second opinion and split-and-check.Free download](https://lefttoit.com/guides/skills-advanced/)
 
 Everyday tasks
 
