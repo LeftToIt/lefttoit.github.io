@@ -80,10 +80,10 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Money back ### Myprotein referral code Our Myprotein referral code: £15 off a new customer's first order.Money back](https://lefttoit.com/guides/myprotein-referral-code/)
 - [Money back ### Quidco referral Our Quidco referral link. £10 bonus once you earn £5 confirmed cashback.Money back](https://lefttoit.com/guides/quidco-referral-code/)
 - [Smart home ### Your family will use the wall switch Write a brief for a registered electrician and a checklist for testing one light.Smart home](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
-- [Smart home ### Measure your TV's standby before you buy a gadget to cut it Measure your TV for a week and put a cost on standby.Smart home](https://lefttoit.com/guides/shelly-tv-standby-cost/)
-- [Smart home ### Window open, heating on Find out if the window and heating overlap often enough for a reminder.Smart home](https://lefttoit.com/guides/shelly-window-open-heating/)
-- [Smart home ### What dries your bathroom fastest after a shower? Time the return to normal humidity across several similar showers.Smart home](https://lefttoit.com/guides/shelly-bathroom-drying/)
-- [Smart home ### A beeping sensor isn't the same as an alert on your phone Review one supervised leak alert test without changing your settings.Smart home](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+- [Smart home ### Shelly: TV standby cost Measure your TV for a week and put a cost on standby.Smart home](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+- [Smart home ### Shelly: window open, heating on Find out if the window and heating overlap often enough for a reminder.Smart home](https://lefttoit.com/guides/shelly-window-open-heating/)
+- [Smart home ### Shelly: bathroom drying Time the return to normal humidity across several similar showers.Smart home](https://lefttoit.com/guides/shelly-bathroom-drying/)
+- [Smart home ### Shelly: leak sensor test Review one supervised leak alert test without changing your settings.Smart home](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
 Codes
 

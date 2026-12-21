@@ -1,14 +1,14 @@
 Source: https://lefttoit.com/guides/shelly-bathroom-drying/
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Left To It guide · written with AI help
 
-# What dries your bathroom fastest after a shower?
+# Fan or window? A Shelly sensor and your AI assistant show which dries faster
 
 Compare how quickly your bathroom dries with different ventilation habits.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings. Show me what you found and check in with me before you act. Use lefttoit.com’s bathroom drying guide as the source.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings. Show me what you found and check in with me before you act.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-bathroom-drying/#prompt)
@@ -29,19 +29,19 @@ Use only what I paste. Don’t open links, sign in, or change or control any dev
 
 Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
 
-We’d like to know whether our bathroom clears quicker with the extractor running longer or the window open a crack. A steamy mirror tells me what’s happening now. It doesn’t tell me which option gets the room back to normal sooner.
+We’d like to know whether our bathroom clears quicker with the extractor running longer or the window open a crack. A steamy mirror tells us what’s happening now. It doesn’t tell us which option gets the room back to normal sooner.
 
-A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) can give you temperature and humidity readings to compare. **This is a test plan, not a result from our house.**
+A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) can give you temperature and humidity readings to compare. **This is a test plan, not a result from our house.** The sensor does the measuring. Your AI assistant does the comparing: you paste in the readings and your notes from each shower, and it works out which option got humidity back to normal sooner. It reads only what you paste. It doesn't control the fan, the window or anything else.
 
 -
 
 ## Try it over a few showers
 
 - **Pick one fixed, dry spot.** Keep the sensor away from splashes, condensation, the radiator and the direct draught from the window or fan. Don’t put it in the bathroom if there isn’t a suitable spot.
-- **Record humidity before each shower.** Note the shower’s approximate length, when it ends and what you did afterwards. Keep normal ventilation in place. For one set of trials, try running the extractor longer using its existing controls. For another, try opening the window as well, if safe.
-- **Repeat each option.** Compare showers of roughly the same length in similar conditions. Look for which option returned closer to its own starting humidity first. If there was no observed return during the trial, say so rather than guessing.
+- **Record humidity before each shower.** Note the shower’s approximate length, when it ends and what you did afterwards. For one set of trials, run the extractor for longer using its existing controls, with the window shut. For another, keep the extractor on its normal run and open the window a crack, if that’s safe. Keep everything else the same, so the only difference is the fan or the window.
+- **Repeat each option.** Compare showers of roughly the same length in similar conditions. Use the same rule as the prompt: the time until humidity is back within five percentage points of its pre-shower level. The option that gets there sooner on repeat showers wins. If there was no observed return during the trial, say so rather than guessing.
 
-On battery, the sensor reports by threshold, with a fallback report after two hours if there’s been no qualifying change. A flat line can be an old reading. If the room recovered between reports, give a time range instead of an exact minute. This is a comparison of ventilation habits, not a diagnosis of damp or mould. [Shelly reporting guide](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3)
+A battery sensor doesn’t report every second, so a flat line can be an old reading. If the room recovered between reports, give a time range instead of an exact minute. This is a comparison of ventilation habits, not a diagnosis of damp or mould.
 
 ## FAQ
 
@@ -63,7 +63,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings. Show me what you found and check in with me before you act. Use lefttoit.com’s bathroom drying guide as the source.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings. Show me what you found and check in with me before you act.
 
 ## Get next week's task.
 
@@ -80,11 +80,11 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 Choose one dry spot, then log a few similar showers before changing your usual routine. [Next: Test your leak alert](https://lefttoit.com/guides/shelly-leak-sensor-test/).
 
-Updated 20 Dec 2026
+Updated 21 Dec 2026
 
 More guides
 
-[Next in the story A beeping sensor isn't the same as an alert on your phone](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+[Next in the story Does your Shelly leak sensor reach your phone? Your AI assistant checks](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
@@ -144,9 +144,9 @@ More guides
 
 [Guide Your family will use the wall switch. Plan your smart lights around that](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
-[Guide Measure your TV's standby before you buy a gadget to cut it](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+[Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
-[Guide Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/)
+[Guide A Shelly window sensor and your AI assistant show if you heat the outdoors](https://lefttoit.com/guides/shelly-window-open-heating/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

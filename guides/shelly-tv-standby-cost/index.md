@@ -3,7 +3,7 @@ Updated: 2026-12-21
 
 Left To It guide · written with AI help
 
-# Measure your TV's standby before you buy a gadget to cut it
+# A Shelly smart plug and your AI assistant show what your TV costs on standby
 
 Use a week of readings to estimate what your TV costs on standby.
 
@@ -41,11 +41,13 @@ Start with the TV on its own. A soundbar, console or set-top box might be doing 
 
 Use a UK energy-monitoring plug, such as the [Shelly Plus Plug UK](https://kb.shelly.cloud/knowledge-base/shelly-plus-plug-uk), with a compatible TV. Add it using the [Shelly integration in Home Assistant](https://www.home-assistant.io/integrations/shelly/) and check that you can see power in watts and accumulated energy in kWh. The [Energy dashboard](https://www.home-assistant.io/dashboards/energy/) can show the TV as an individual device.
 
+The plug measures the TV's power and energy. Your AI assistant then works out the cost: you paste in the readings and your unit rate, and it calculates standby kWh and pounds. Copy the week’s readings out of Home Assistant’s history view to paste them. A plug may not read a very small load reliably, so if standby shows as 0 W, treat it as unmeasured, not free.
+
 Leave the plug on. Use the TV as normal and make a rough note of when it goes into standby and when you turn it back on. That gives your assistant something better than a chart to guess from. If you spot an overnight spike, keep it in the data and don’t assume it was an update.
 
 For a flat tariff, multiply **standby kWh × your unit rate in £/kWh**. For a time-of-use tariff, match the readings to the right rates where the timestamps allow. Leave out the standing charge. You pay that whether the TV is plugged in or not.
 
-**Using the figure to decide about a gadget.** Multiply the week by 52 for a rough yearly cost. A standby-cutting gadget only makes sense if its price is small next to that yearly figure: if standby costs a few pounds a year, a gadget that costs more than that won’t pay for itself. The monitoring plug is a measuring tool you can keep and move to the next appliance, so you aren’t buying a gadget to find this out.
+**Using the figure to decide about a gadget.** If the week looks typical and the standby readings cover enough of it, multiply by 52 for a rough yearly cost. Then set the gadget’s price against that yearly figure multiplied by the years you expect to keep the TV. If the gadget costs more than that total, it won’t pay for itself; if it costs far less, it might. The monitoring plug is a measuring tool you can keep and move to the next appliance, so you aren’t buying a gadget to find this out.
 
 ## FAQ
 
@@ -88,7 +90,7 @@ Updated 21 Dec 2026
 
 More guides
 
-[Next in the story Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/)
+[Next in the story A Shelly window sensor and your AI assistant show if you heat the outdoors](https://lefttoit.com/guides/shelly-window-open-heating/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
@@ -148,9 +150,9 @@ More guides
 
 [Guide Your family will use the wall switch. Plan your smart lights around that](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
-[Guide What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
+[Guide Fan or window? A Shelly sensor and your AI assistant show which dries faster](https://lefttoit.com/guides/shelly-bathroom-drying/)
 
-[Guide A beeping sensor isn't the same as an alert on your phone](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+[Guide Does your Shelly leak sensor reach your phone? Your AI assistant checks](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

@@ -3,7 +3,7 @@ Updated: 2026-12-21
 
 Left To It guide · written with AI help
 
-# A beeping sensor isn't the same as an alert on your phone
+# Does your Shelly leak sensor reach your phone? Your AI assistant checks
 
 Check whether your leak sensor’s warning reaches you when you test it.
 
@@ -40,6 +40,8 @@ The [Shelly Flood Gen4](https://www.shelly.com/blogs/documentation/shelly-flood-
 - **Use Shelly’s test guidance.** Have someone there to witness it and follow the device and sensing-cable instructions. Don’t pour water under the sink or wet the main unit. Verify what happens at the sensor and whether the expected message arrives on your phone.
 - **Keep the alarm rule simple.** If your chosen connection exposes a leak state in Home Assistant, use it for a fixed notification like “Water detected under the kitchen sink. Check it now.” If Home Assistant doesn’t see a leak state, use the manufacturer’s supported alert route and test that instead. The alert should work without a language model. A local rule doesn’t make a phone notification internet-independent. Verify both parts on your own setup.
 - **Read battery, last contact and last successful test together.** Check what your connection exposes and how often it normally reports. No leak events is normal. An old battery reading or a gap in the history is a reason to investigate or retest, not proof it’s offline. [Shelly device settings guide](https://www.shelly.com/blogs/documentation/shelly-flood-gen4-device-smart-control)
+
+After the test, paste the sensor and notification records and your notes into your AI assistant. It checks them step by step: did the sensor detect water, was a notification sent, did your phone receive it. It also reads the battery and last-contact records. It checks the evidence you give it; the alert itself doesn't depend on it.
 
 This is an extra warning, not a substitute for checking plumbing or responding to a leak. Don’t connect this test to automatic water shutoff.
 
@@ -144,11 +146,11 @@ More guides
 
 [Guide Your family will use the wall switch. Plan your smart lights around that](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
-[Guide Measure your TV's standby before you buy a gadget to cut it](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+[Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
-[Guide Window open, heating on: is it actually happening?](https://lefttoit.com/guides/shelly-window-open-heating/)
+[Guide A Shelly window sensor and your AI assistant show if you heat the outdoors](https://lefttoit.com/guides/shelly-window-open-heating/)
 
-[Guide What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
+[Guide Fan or window? A Shelly sensor and your AI assistant show which dries faster](https://lefttoit.com/guides/shelly-bathroom-drying/)
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 

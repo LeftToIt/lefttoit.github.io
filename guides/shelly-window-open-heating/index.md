@@ -1,14 +1,14 @@
 Source: https://lefttoit.com/guides/shelly-window-open-heating/
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Left To It guide · written with AI help
 
-# Window open, heating on: is it actually happening?
+# A Shelly window sensor and your AI assistant show if you heat the outdoors
 
 Compare one window’s opening times with the heating history you already have.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted opening and closing times for one window and the heating history for the same week. The heating signal measures [describe it]. Check both time zones, including any clock change; ask if either is missing. Calculate the overlap for each opening and label each heating signal separately. If the closing event is missing, mark the duration unknown. Separate repeat patterns and uncertain periods. If the heating data is only a setpoint or a whole-house signal, explain what it cannot prove. Suggest one reminder if the overlap keeps happening. Don’t estimate a cost, control the heating or change any settings. Show me what you found and check in with me before you act. Use lefttoit.com’s window and heating guide as the source.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted opening and closing times for one window and the heating history for the same week. The heating signal measures [describe it]. Check both time zones, including any clock change; ask if either is missing. Calculate the overlap for each opening and label each heating signal separately. If the closing event is missing, mark the duration unknown. Separate repeat patterns and uncertain periods. If the heating data is only a setpoint or a whole-house signal, explain what it cannot prove. Suggest one reminder if the overlap keeps happening. Don’t estimate a cost, control the heating or change any settings. Show me what you found and check in with me before you act.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-window-open-heating/#prompt)
@@ -37,9 +37,11 @@ We can remember the one time we opened a window while the heating was on. What w
 
 ## Give Home Assistant two things to compare
 
-Start with one room and one window. A [Shelly BLU Door/Window sensor](https://kb.shelly.cloud/knowledge-base/shellyblu-door-window) records when the window opens and closes. Home Assistant’s [BTHome integration](https://www.home-assistant.io/integrations/bthome/) handles compatible devices once Bluetooth is working. If the mini PC is on another floor, check it reliably sees both opening and closing before you start counting.
+Start with one room and one window. A [Shelly BLU Door/Window sensor](https://kb.shelly.cloud/knowledge-base/shellyblu-door-window) records when the window opens and closes. Home Assistant’s [BTHome integration](https://www.home-assistant.io/integrations/bthome/) is how Home Assistant reads Bluetooth devices of this kind. Check that Home Assistant reliably logs both opening and closing before you start counting.
 
 Look for heating history that actually tells you something. Your target temperature isn’t proof the heating ran. A room-level demand signal can help, but a valve calling for heat isn’t proof hot water reached its radiator. A whole-house boiler signal is a useful comparison, as long as you don’t pass it off as room-level data. If you only have the thermostat setpoint, leave the question open.
+
+Your AI assistant does the comparing, and what it can tell you depends on your heating data. With a room-level heating signal it can show that the window was open while that room was calling for heat. With only a whole-house signal it can show the window was open while the boiler was running. It can’t prove warm water reached that room’s radiator. Once you have a week of readings, paste the window's opening times and the heating history into your assistant, and it works out how often and for how long the two overlapped. It reads only what you paste. It doesn't control the heating or the window.
 
 Keep a week of normal readings. Separate quick airing from a window left open for a long time. A missed reading is a gap, not a closed window.
 
@@ -63,7 +65,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted opening and closing times for one window and the heating history for the same week. The heating signal measures [describe it]. Check both time zones, including any clock change; ask if either is missing. Calculate the overlap for each opening and label each heating signal separately. If the closing event is missing, mark the duration unknown. Separate repeat patterns and uncertain periods. If the heating data is only a setpoint or a whole-house signal, explain what it cannot prove. Suggest one reminder if the overlap keeps happening. Don’t estimate a cost, control the heating or change any settings. Show me what you found and check in with me before you act. Use lefttoit.com’s window and heating guide as the source.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted opening and closing times for one window and the heating history for the same week. The heating signal measures [describe it]. Check both time zones, including any clock change; ask if either is missing. Calculate the overlap for each opening and label each heating signal separately. If the closing event is missing, mark the duration unknown. Separate repeat patterns and uncertain periods. If the heating data is only a setpoint or a whole-house signal, explain what it cannot prove. Suggest one reminder if the overlap keeps happening. Don’t estimate a cost, control the heating or change any settings. Show me what you found and check in with me before you act.
 
 ## Get next week's task.
 
@@ -80,11 +82,11 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 Choose one window and check Home Assistant can see both opening and closing before measuring. [Next: Compare bathroom ventilation](https://lefttoit.com/guides/shelly-bathroom-drying/).
 
-Updated 20 Dec 2026
+Updated 21 Dec 2026
 
 More guides
 
-[Next in the story What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/)
+[Next in the story Fan or window? A Shelly sensor and your AI assistant show which dries faster](https://lefttoit.com/guides/shelly-bathroom-drying/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
@@ -144,9 +146,9 @@ More guides
 
 [Guide Your family will use the wall switch. Plan your smart lights around that](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
-[Guide Measure your TV's standby before you buy a gadget to cut it](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+[Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
-[Guide A beeping sensor isn't the same as an alert on your phone](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+[Guide Does your Shelly leak sensor reach your phone? Your AI assistant checks](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 
