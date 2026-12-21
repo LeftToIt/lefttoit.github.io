@@ -171,6 +171,8 @@ No. Google's help page lists the UK as excluded.
 
 Yes, with SuperGrok: £30 a month or £300 a year.
 
+**Checked today, 21 Dec:** Muse's sign-up page works.
+
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta, Amazon, Microsoft, OpenAI, Anthropic, xAI, Google, Perplexity or the other makers.
@@ -662,6 +664,8 @@ No. First purchase only.
 **Do I need an AI assistant for this?**
 
 No. We use Muse, Meta's AI assistant, free in the UK.
+
+**Checked today, 21 Dec:** Airalo's site works.
 
 Ad
 
@@ -1763,6 +1767,8 @@ Only if you allow it. Start read-only.
 
 For this feature, yes. Other assistants have their own ways.
 
+**Checked today, 21 Dec:** Muse's sign-up page works.
+
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -2337,6 +2343,8 @@ This prompt stops at the shortlist. You check the terms and book.
 **Do I need an AI assistant for this?**
 
 No. The prompt is for your own assistant, or you can use Discover Cars’ AI Search directly.
+
+**Checked today, 21 Dec:** My DiscoverCars link and Muse's sign-up page work.
 
 Ad
 
@@ -4190,6 +4198,8 @@ As good as your figures. Give it your real usage.
 
 No. Any assistant that reads your bills works. Muse is free in the UK.
 
+**Checked today, 21 Dec:** Octopus Energy's site and Muse's sign-up page work.
+
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -4754,6 +4764,8 @@ Then you know. The monthly task keeps watching.
 **How far back should it look?**
 
 I used three years. Recent items matter most: claim windows are short.
+
+**Checked today, 21 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -5939,6 +5951,8 @@ They tend to get refused. Let Muse draft its own; you approve.
 
 You.
 
+**Checked today, 21 Dec:** Muse's sign-up page works.
+
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.
@@ -6212,6 +6226,8 @@ No.
 **What is Muse?**
 
 Meta's personal AI assistant, free for UK adults 18+ at muse.ai, with optional paid plans. It does the legwork; you make the call.
+
+**Checked today, 21 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -6500,6 +6516,8 @@ A note needs no syncing, and you can read it too.
 **Do I need Claude?**
 
 No. You can write in the note yourself.
+
+**Checked today, 21 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -6827,6 +6845,8 @@ No. Calls are US-only, on paid plans.
 **Why end every prompt with a check-in?**
 
 So you see what it found first. You make the call.
+
+**Checked today, 21 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -7386,6 +7406,8 @@ Meta says every purchase needs your approval. Add your own monthly limit too.
 **Do I need to climb every level?**
 
 No. Levels 0 and 1 cover most tasks.
+
+**Checked today, 21 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -8186,6 +8208,8 @@ Once a day is plenty.
 
 No. Any assistant that browses and runs a daily task can do it.
 
+**Checked today, 21 Dec:** Muse's sign-up page works.
+
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -8476,6 +8500,8 @@ Not to find draws. Watching for wins needs your email connected.
 **Do I need Muse?**
 
 No. Any assistant that browses and runs a daily task can do it.
+
+**Checked today, 21 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -9261,6 +9287,8 @@ No. It reads your connected email.
 
 No. Any assistant that reads email and runs a weekly task can do it.
 
+**Checked today, 21 Dec:** Muse's sign-up page works.
+
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -9511,6 +9539,8 @@ They use Muse's ordinary tools. The tasks and prompts are mine.
 **Does every entry need a paid plan?**
 
 No. The Notes entry needs a Mac; some Claude features may need a paid Claude plan.
+
+**Checked today, 21 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -11032,6 +11062,8 @@ On Agile, 19 of 60 complete days, 14 August to 13 October 2026, most of them in 
 
 Solar, a battery, a smart meter and an inverter you can control locally. Home Assistant and Predbat are free software; the hardware is not.
 
+**Checked today, 21 Dec:** Octopus Energy's site works.
+
 Ad
 
 My Octopus refer-a-friend link: [share.octopus.energy/clean-bison-919](https://share.octopus.energy/clean-bison-919)
@@ -11283,6 +11315,8 @@ No. That's why Level 1 comes first.
 **Do I need an AI assistant for this?**
 
 No. Every step works by hand. We use Muse, Meta's AI assistant, free in the UK.
+
+**Checked today, 21 Dec:** My Tapo referral link works.
 
 Ad
 
@@ -11551,6 +11585,8 @@ No. It only unsubscribes.
 **Do I need Muse?**
 
 No. Any assistant that reads email and uses a browser can do it.
+
+**Checked today, 21 Dec:** Muse's sign-up page works.
 
 Ad
 

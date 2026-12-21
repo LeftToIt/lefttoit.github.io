@@ -33,7 +33,7 @@ By type
 
 **AI assistants 1**
 
-Ad [Join Muse, add code 9XMS47](https://muse.ai/join) Muse is Meta's AI assistant: you give it tasks in plain English. Free for UK adults 18+, with optional paid plans. Add the code in Settings within 48 hours of joining. **9XMS47**[Copy code and open site](https://muse.ai/join) https://muse.ai/join
+Ad [Join Muse, add code 9XMS47](https://muse.ai/join) Muse is Meta's AI assistant: you give it tasks in plain English. Free for UK adults 18+, with optional paid plans. Add the code in Settings within 48 hours of joining. **9XMS47**[Copy code and open site (Ad)](https://muse.ai/join) https://muse.ai/join
 
 **Cashback 2**
 
@@ -111,13 +111,13 @@ Ad [Lovable, 10 free credits](https://lovable.dev/invite/EJJ327N)
 
 Ad [Tapo, £5 off a first £40 order](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
 
-[or go to Tapo directly](https://www.tapo.com/uk/) **You get £5 off a first order of £40 or more, plus 1,000 Tapo points** with our link. Direct: nothing extra. Smart home kit (cameras, plugs, bulbs). New customers, first order of £40 or more: enter the code at checkout. We each get 1,000 Tapo points too. **FRIEND-UU53UU7QYPGN**[Copy code and open site](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
+[or go to Tapo directly](https://www.tapo.com/uk/) **You get £5 off a first order of £40 or more, plus 1,000 Tapo points** with our link. Direct: nothing extra. Smart home kit (cameras, plugs, bulbs). New customers, first order of £40 or more: enter the code at checkout. We each get 1,000 Tapo points too. **FRIEND-UU53UU7QYPGN**[Copy code and open site (Ad)](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
 
 [or go to Tapo directly](https://www.tapo.com/uk/) https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/
 
 Ad [Myprotein refer-a-friend, code DAN-R24G](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G)
 
-[or go to Myprotein directly](https://www.myprotein.com/) **You get £15 off a first order** with our link. Direct: nothing extra. Sports nutrition. New customers only; can't be combined with a site discount. You get £15 off a first order (MyProtein's referral page, read 14 Dec 2026). We get £15 store credit once you spend £45. **DAN-R24G**[Copy code and open site](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G)
+[or go to Myprotein directly](https://www.myprotein.com/) **You get £15 off a first order** with our link. Direct: nothing extra. Sports nutrition. New customers only; can't be combined with a site discount. You get £15 off a first order (MyProtein's referral page, read 14 Dec 2026). We get £15 store credit once you spend £45. **DAN-R24G**[Copy code and open site (Ad)](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G)
 
 [or go to Myprotein directly](https://www.myprotein.com/) https://www.myprotein.com/referrals.list?applyCode=DAN-R24G
 

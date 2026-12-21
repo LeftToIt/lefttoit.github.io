@@ -1,7 +1,7 @@
 {
  "version": 1,
- "built": "2026-12-12",
- "eonChecked": "2026-12-12",
+ "built": "2026-12-21",
+ "eonChecked": "2026-12-21",
  "checked": "12 Dec 2026",
  "notes": "Every GB domestic supplier trading on the check date. top>0 = one-tap tiles in order. price: cap | typed | monthly | unsure | rates (rates[region] = [elec p/kWh, elec p/day, gas p/kWh, gas p/day]) | octopus-code (priced exactly from Octopus's public API by tariff code).",
  "dropped": {
@@ -126,7 +126,7 @@
      "aliases": []
     },
     {
-     "id": "OE-FIX-12M-26-12-10",
+     "id": "OE-FIX-12M-26-12-16",
      "name": "Octopus 12M Fixed",
      "price": "octopus-code",
      "fixed": true,
@@ -137,21 +137,21 @@
      ]
     },
     {
-     "id": "SMART-PREPAY-FIX-12M-26-12-11",
+     "id": "SMART-PREPAY-FIX-12M-26-12-16",
      "name": "Octopus 12M Fixed Smart Pay as You Go",
      "price": "octopus-code",
      "fixed": true,
      "aliases": []
     },
     {
-     "id": "OE-FIX-18M-26-12-10",
+     "id": "OE-FIX-18M-26-12-16",
      "name": "Octopus 18M Fixed",
      "price": "octopus-code",
      "fixed": true,
      "aliases": []
     },
     {
-     "id": "SMART-PREPAY-FIX-18M-26-12-11",
+     "id": "SMART-PREPAY-FIX-18M-26-12-16",
      "name": "Octopus 18M Fixed Smart Pay as You Go",
      "price": "octopus-code",
      "fixed": true,
@@ -193,6 +193,15 @@
      "price": "octopus-code",
      "fixed": true,
      "aliases": []
+    },
+    {
+     "id": "SILVER-26-12-18",
+     "name": "Octopus Tracker",
+     "price": "octopus-code",
+     "fixed": false,
+     "aliases": [
+      "tracker"
+     ]
     },
     {
      "id": "PREPAY-TWIN2-VAR-25-07-01",
@@ -499,7 +508,7 @@
    "tariffSource": "eon-api",
    "tariffs": [
     {
-     "id": "SNC_NEXT_FLEX",
+     "id": "NEXT_FLEX",
      "name": "Next Flex",
      "price": "cap",
      "fixed": false,
@@ -1161,28 +1170,28 @@
    "tariffSource": "octopus-api",
    "tariffs": [
     {
-     "id": "COOP-FIX-12M-26-12-10",
+     "id": "COOP-FIX-12M-26-12-16",
      "name": "Co-op 12M Fixed",
      "price": "octopus-code",
      "fixed": true,
      "aliases": []
     },
     {
-     "id": "COOP-FIX-18M-26-12-10",
+     "id": "COOP-FIX-18M-26-12-16",
      "name": "Co-op 18M Fixed",
      "price": "octopus-code",
      "fixed": true,
      "aliases": []
     },
     {
-     "id": "CP-12M-26-12-10",
+     "id": "CP-12M-26-12-16",
      "name": "Co-op Community Power",
      "price": "octopus-code",
      "fixed": true,
      "aliases": []
     },
     {
-     "id": "CP-18M-26-12-10",
+     "id": "CP-18M-26-12-16",
      "name": "Co-op Community Power 18M",
      "price": "octopus-code",
      "fixed": true,

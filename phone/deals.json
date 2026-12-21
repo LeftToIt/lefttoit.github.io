@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-20",
+ "checked": "2026-12-21",
  "schema_version": 2,
- "note": "Cheapest deals we verified for your data and contract length. 24 deals from 8 providers checked 20 Dec 2026.",
+ "note": "Cheapest deals we verified for your data and contract length. 28 deals from 10 providers checked 21 Dec 2026.",
  "deals": [
   {
    "id": "spusu-5",
@@ -16,7 +16,7 @@
    },
    "price_note": "Special Deal until 7 Jan 2027",
    "offer_ends": "2027-01-07",
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -48,7 +48,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -81,7 +81,7 @@
     "fixed_term": true
    },
    "price_note": "Asda says no mid-contract price rises",
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -113,7 +113,7 @@
     "type": "none"
    },
    "price_note": "Winter Sale price (no end date shown)",
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -146,7 +146,7 @@
     "fixed_term": true
    },
    "price_note": "half price for the first 3 months (then £9.95 a month)",
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "intro_price": 4.98,
    "intro_months": 3,
    "price_after": "then £9.95/mo",
@@ -186,7 +186,7 @@
     "fixed_term": true
    },
    "price_note": "iD says no annual price rises",
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -218,7 +218,7 @@
     "type": "none"
    },
    "price_note": "Winter Sale price (no end date shown)",
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -250,7 +250,7 @@
     "type": "none"
    },
    "price_note": "Winter Sale price (no end date shown)",
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -282,7 +282,7 @@
     "type": "none"
    },
    "price_note": "Winter Sale price (no end date shown)",
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -315,7 +315,7 @@
     "amount": 2.0,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "price_after": "£15.50/mo from Apr 2027",
    "cost": {
     "months": 12,
@@ -353,7 +353,7 @@
     "amount": 2.0,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "price_after": "£14.99/mo from Apr 2027, £16.99 from Apr 2028",
    "cost": {
     "months": 24,
@@ -402,7 +402,7 @@
     },
     "price_note": "Special Deal until 7 Jan 2027",
     "offer_ends": "2027-01-07",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -439,7 +439,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "price_after": "Fixed price",
     "cost": {
      "months": 12,
@@ -477,7 +477,7 @@
      "fixed_term": true
     },
     "price_note": "Asda says no mid-contract price rises",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -514,7 +514,7 @@
      "type": "none"
     },
     "price_note": "Winter Sale price (no end date shown)",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -551,7 +551,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "price_after": "Fixed price",
     "cost": {
      "months": 12,
@@ -589,7 +589,7 @@
      "fixed_term": true
     },
     "price_note": "Asda says no mid-contract price rises",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -626,7 +626,7 @@
      "type": "none"
     },
     "price_note": "Winter Sale price (no end date shown)",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -664,7 +664,7 @@
      "fixed_term": true
     },
     "price_note": "half price for the first 3 months (then £9.95 a month)",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "intro_price": 4.98,
     "intro_months": 3,
     "price_after": "then £9.95/mo",
@@ -709,7 +709,7 @@
      "fixed_term": true
     },
     "price_note": "iD says no annual price rises",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -746,7 +746,7 @@
      "type": "none"
     },
     "price_note": "Winter Sale price (no end date shown)",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -784,7 +784,7 @@
      "fixed_term": true
     },
     "price_note": "half price for the first 3 months (then £9.95 a month)",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "intro_price": 4.98,
     "intro_months": 3,
     "price_after": "then £9.95/mo",
@@ -829,7 +829,7 @@
      "fixed_term": true
     },
     "price_note": "iD says no annual price rises",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -866,7 +866,7 @@
      "type": "none"
     },
     "price_note": "Winter Sale price (no end date shown)",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -904,7 +904,7 @@
      "fixed_term": true
     },
     "price_note": "half price for the first 3 months (then £9.95 a month)",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "intro_price": 4.98,
     "intro_months": 3,
     "price_after": "then £9.95/mo",
@@ -949,7 +949,7 @@
      "fixed_term": true
     },
     "price_note": "iD says no annual price rises",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -986,7 +986,7 @@
      "type": "none"
     },
     "price_note": "Winter Sale price (no end date shown)",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -1024,7 +1024,7 @@
      "amount": 2.0,
      "from": "2027-04-01"
     },
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "price_after": "£15.50/mo from Apr 2027",
     "cost": {
      "months": 12,
@@ -1067,7 +1067,7 @@
      "amount": 2.0,
      "from": "2027-04-01"
     },
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "price_after": "£14.99/mo from Apr 2027, £16.99 from Apr 2028",
     "cost": {
      "months": 24,
