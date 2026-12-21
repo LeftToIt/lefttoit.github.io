@@ -1,9 +1,11 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/bonuses/
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 # You could claim about £83 in sign-up bonuses
+
+Ad: our referral links and codes, each marked.
 
 ## 1. What do you already have?
 
@@ -129,13 +131,13 @@ New Three customers. Three gives up to £80 per referral, split half each; SIM o
 
 Sports nutrition
 
-You get £15 off a first order of £45 or more
+You get £15 off a first order
 
-New Myprotein customers only; can't be used with another site discount. We get £15 store credit.
+New Myprotein customers only; can't be used with another site discount. Our £15 store credit comes once you spend £45. We get £15 store credit.
 
 [Get it](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G) Ad [Go direct](https://www.myprotein.com/)
 
-[Checked 12 Dec 2026 on Myprotein's terms](https://www.myprotein.com/referrals.list)
+[Checked 21 Dec 2026 on Myprotein's terms](https://www.myprotein.com/referrals.list)
 -
 
 4
@@ -304,7 +306,7 @@ Checked 19 Dec 2026 on Three's page
 
 Still time?
 
-Have an account but never ordered? Our link still takes £15 off a first order of £45 or more.
+Have an account but never ordered? Our link still takes £15 off a first order.
 
 We get £15 store credit.
 
@@ -314,7 +316,7 @@ We get £15 store credit.
 
 Or refer a friend: you get £15 of store credit for each friend who orders.
 
-They need to spend £45 or more on a first order. They get £15 off. Use your own link, not ours.
+Your friend gets £15 off a first order and you get £15 credit once they spend £45. Use your own link, not ours.
 
 [Find your Myprotein link](https://www.myprotein.com/c/referrals/)
 
@@ -454,7 +456,7 @@ We get the same.
 
 **Copy this answer**
 
-Sign-up bonuses you can still get, from Left To It: Vodafone: up to £50 cash; Three: about £20 on SIM only; Myprotein: £15 off a first order of £45 or more; Quidco: £10 bonus; Tapo: £5 off a first order of £40 or more; Airalo: about £2.50 off your first eSIM; Sim Local: 20% off your first eSIM; Nomad: US$5 off your first eSIM; Proton: US$20 of Proton credit; Dropbox: 500 MB extra free storage; Muse: extra free use of Muse, Meta's AI assistant. These are our referral links and codes: you get the bonus, and we get a reward too. Tick the ones you already have at https://lefttoit.com/bonuses/
+Sign-up bonuses you can still get, from Left To It: Vodafone: up to £50 cash; Three: about £20 on SIM only; Myprotein: £15 off a first order; Quidco: £10 bonus; Tapo: £5 off a first order of £40 or more; Airalo: about £2.50 off your first eSIM; Sim Local: 20% off your first eSIM; Nomad: US$5 off your first eSIM; Proton: US$20 of Proton credit; Dropbox: 500 MB extra free storage; Muse: extra free use of Muse, Meta's AI assistant. These are our referral links and codes: you get the bonus, and we get a reward too. Tick the ones you already have at https://lefttoit.com/bonuses/
 
 **How we pick and check these**
 

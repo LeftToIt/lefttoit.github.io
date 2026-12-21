@@ -170,7 +170,7 @@ Cheapest verified offers |
 
 [Cheapest, low data](https://lefttoit.com/phone/#need=0&term=rolling)
 
-[Fixed price, no April rises](https://lefttoit.com/phone/#term=norise)
+[No set April price rise](https://lefttoit.com/phone/#term=norise)
 
 [Unlimited data](https://lefttoit.com/phone/#need=9999)
 

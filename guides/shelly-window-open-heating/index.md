@@ -8,12 +8,14 @@ Left To It guide · written with AI help
 Compare one window’s opening times with the heating history you already have.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted opening and closing times for one window and the heating history for the same week. The heating signal measures [describe it]. Check both time zones, including any clock change; ask if either is missing. Calculate the overlap for each opening and label each heating signal separately. If the closing event is missing, mark the duration unknown. Separate repeat patterns and uncertain periods. If the heating data is only a setpoint or a whole-house signal, explain what it cannot prove. Suggest one reminder if the overlap keeps happening. Don’t estimate a cost, control the heating or change any settings.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted opening and closing times for one window and the heating history for the same week. The heating signal measures [describe it]. Check both time zones, including any clock change; ask if either is missing. Calculate the overlap for each opening and label each heating signal separately. If the closing event is missing, mark the duration unknown. Separate repeat patterns and uncertain periods. If the heating data is only a setpoint or a whole-house signal, explain what it cannot prove. Suggest one reminder if the overlap keeps happening. Don’t estimate a cost, control the heating or change any settings. Show me what you found and check in with me before you act. Use lefttoit.com’s window and heating guide as the source.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-window-open-heating/#prompt)
 
 [Give Home Assistant two](https://lefttoit.com/guides/shelly-window-open-heating/#give-home-assistant-two-things-to-compare)
+
+[FAQ](https://lefttoit.com/guides/shelly-window-open-heating/#faq-2)
 
 [Ask your own assistant](https://lefttoit.com/guides/shelly-window-open-heating/#ask-your-own-assistant)
 
@@ -27,7 +29,7 @@ Use only what I paste. Don’t open links, sign in, or change or control any dev
 
 Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
 
-I can remember the one time I opened a window while the heating was on. What I don’t know is whether it keeps happening in the same room for long enough to bother with.
+We can remember the one time we opened a window while the heating was on. What we don’t know is whether it keeps happening in the same room for long enough to bother with.
 
 **This is a test plan. No cost or energy saving has been measured.**
 
@@ -41,7 +43,19 @@ Look for heating history that actually tells you something. Your target temperat
 
 Keep a week of normal readings. Separate quick airing from a window left open for a long time. A missed reading is a gap, not a closed window.
 
--
+## FAQ
+
+**How do I tell if I’m heating a room with the window open?**
+
+Compare one window’s opening and closing times with a week of heating history for the same room.
+
+**Does my thermostat setpoint show the heating was running?**
+
+No. A target temperature isn’t proof the heating ran, so if the setpoint is all you have, leave the question open.
+
+**Does a missed reading mean the window was closed?**
+
+No. A missed reading is a gap, not a closed window.
 
 ## Ask your own assistant
 
@@ -49,7 +63,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted opening and closing times for one window and the heating history for the same week. The heating signal measures [describe it]. Check both time zones, including any clock change; ask if either is missing. Calculate the overlap for each opening and label each heating signal separately. If the closing event is missing, mark the duration unknown. Separate repeat patterns and uncertain periods. If the heating data is only a setpoint or a whole-house signal, explain what it cannot prove. Suggest one reminder if the overlap keeps happening. Don’t estimate a cost, control the heating or change any settings.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted opening and closing times for one window and the heating history for the same week. The heating signal measures [describe it]. Check both time zones, including any clock change; ask if either is missing. Calculate the overlap for each opening and label each heating signal separately. If the closing event is missing, mark the duration unknown. Separate repeat patterns and uncertain periods. If the heating data is only a setpoint or a whole-house signal, explain what it cannot prove. Suggest one reminder if the overlap keeps happening. Don’t estimate a cost, control the heating or change any settings. Show me what you found and check in with me before you act. Use lefttoit.com’s window and heating guide as the source.
 
 ## Get next week's task.
 
@@ -160,7 +174,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

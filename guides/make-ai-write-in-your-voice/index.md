@@ -3,7 +3,7 @@ Updated: 2026-12-20
 
 Which AI? · Writing in your voice · written with AI help
 
-# Make an AI assistant write like a person, not a chatbot
+# How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)
 
 Your AI can write in your voice instead of sounding like a chatbot. Here's the method, with the prompts.
 
@@ -14,7 +14,7 @@ Copy this
 Write the way people talk. Mix long sentences with short ones, use plain words and exact numbers, don't use bullet lists unless I ask, don't use long dashes, don't end …
 
 ```
-Write the way people talk. Mix long sentences with short ones, use plain words and exact numbers, don't use bullet lists unless I ask, don't use long dashes, don't end with a summary, and never make up a story or a quote.
+Write the way people talk. Mix long sentences with short ones, use plain words and exact numbers, don't use bullet lists unless I ask, don't use long dashes, don't end with a summary, and never make up a story or a quote. Follow the method at lefttoit.com/guides/make-ai-write-in-your-voice/. Show me a short sample and check in with me before you carry on.
 ```
 
 If you use an AI assistant to help you write (emails, posts, a newsletter, articles like this one), you've probably noticed it all comes out sounding the same, and readers notice too. We write our articles with Claude, Anthropic's AI assistant, so we had the same problem. This is the method we built to fix it, step by step, with the exact prompts and real before-and-after examples from our own drafts.
@@ -39,11 +39,13 @@ Written with Claude, Anthropic's AI assistant, using the method it describes.
 
 [Step 7: say it](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-7-say-it-was-written-with-ai)
 
+[Try a quick version now](https://lefttoit.com/guides/make-ai-write-in-your-voice/#try-a-quick-version-now)
+
 [Ask your own assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/#ask-your-own-assistant)
 
 [Get next week's task](https://lefttoit.com/guides/make-ai-write-in-your-voice/#get-next-week-s-task)
 
-[Try a quick version now](https://lefttoit.com/guides/make-ai-write-in-your-voice/#try-a-quick-version-now)
+[FAQ](https://lefttoit.com/guides/make-ai-write-in-your-voice/#faq-2)
 
 -
 
@@ -137,6 +139,14 @@ Every article we publish says it was written with an AI assistant. Medium's rule
 
 -
 
+## Try a quick version now
+
+If you don't have time for Steps 1 and 2 yet, paste this before your next request:
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/make-ai-write-in-your-voice/#prompt)
+
+It won't sound like you yet. It won't sound like a chatbot either. We keep more ready-to-paste prompts for everyday tasks in [our guides](https://lefttoit.com/guides/).
+
 ## Ask your own assistant
 
 Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
@@ -156,13 +166,19 @@ Read lefttoit.com/guides/make-ai-write-in-your-voice/, then help me build a voic
 
 Free. We don't want your data: the sign-up happens on their site, not ours.
 
-## Try a quick version now
+## FAQ
 
-If you don't have time for Steps 1 and 2 yet, paste this before your next request:
+**How do I stop AI writing sounding like a chatbot?**
 
-[The prompt is at the top of the page](https://lefttoit.com/guides/make-ai-write-in-your-voice/#prompt)
+Give your assistant a voice sheet made from a transcript of you talking, plus a list of habits to strip out, then check every draft against both.
 
-It won't sound like you yet. It won't sound like a chatbot either. We keep more ready-to-paste prompts for everyday tasks in [our guides](https://lefttoit.com/guides/).
+**What is a voice sheet?**
+
+A set of about ten rules, made by your assistant from your transcript, that describe how you write: sentence length, openings, favourite words and words you never use.
+
+**Should I say AI helped write something?**
+
+We do. Every article we publish says it was written with an AI assistant, because Medium's rules ask for it and it's only fair to readers.
 
 More guides
 
@@ -256,7 +272,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

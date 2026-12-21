@@ -237,7 +237,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

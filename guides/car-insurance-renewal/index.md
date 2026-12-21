@@ -41,7 +41,7 @@ Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
 Updated 20 Dec 2026
 
-Not tried at home yet · Checked 20 Dec
+Not tried at home yet · Checked 21 Dec
 
 Source: [FCA](https://www.fca.org.uk/news/press-releases/fca-confirms-measures-protect-customers-loyalty-penalty-home-motor-insurance-markets), checked 13 Dec.
 
@@ -130,7 +130,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/car-insurance-renewal/ and do this task for me: Can my car insurance renewal cost more than a new customer…. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/car-insurance-renewal/ and do this task for me: Car insurance renewal. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=carins)
 
@@ -249,7 +249,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

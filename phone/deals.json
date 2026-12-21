@@ -145,7 +145,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "price_note": "half price for the first 3 months (then £9.95 a month from 20 Mar 2027)",
+   "price_note": "half price for the first 3 months (then £9.95 a month)",
    "checked": "2026-12-20",
    "intro_price": 4.98,
    "intro_months": 3,
@@ -663,7 +663,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "price_note": "half price for the first 3 months (then £9.95 a month from 20 Mar 2027)",
+    "price_note": "half price for the first 3 months (then £9.95 a month)",
     "checked": "2026-12-20",
     "intro_price": 4.98,
     "intro_months": 3,
@@ -783,7 +783,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "price_note": "half price for the first 3 months (then £9.95 a month from 20 Mar 2027)",
+    "price_note": "half price for the first 3 months (then £9.95 a month)",
     "checked": "2026-12-20",
     "intro_price": 4.98,
     "intro_months": 3,
@@ -903,7 +903,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "price_note": "half price for the first 3 months (then £9.95 a month from 20 Mar 2027)",
+    "price_note": "half price for the first 3 months (then £9.95 a month)",
     "checked": "2026-12-20",
     "intro_price": 4.98,
     "intro_months": 3,

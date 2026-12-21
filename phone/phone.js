@@ -118,7 +118,7 @@
     var nm = SHORT[d.brand] || d.brand, lbl = d.deal_page ? 'Go to ' + d.brand + ': opens this deal' : 'Go to ' + d.brand + ': pick ' + pickText(d);
     var a = '<a class="btn' + (cls ? ' ' + cls : '') + (d.paid ? ' ad' : '') + '" href="' + esc(d.link) + '" rel="' + (d.paid ? 'sponsored noopener' : 'noopener noreferrer') + '" target="_blank" aria-label="' + esc(lbl) + '"' +
       (d.paid ? ' data-lti-name="' + esc(d.brand) + '"' + (d.plain ? ' data-lti-plain="' + esc(d.plain) + '"' : '') : '') + '>Go to ' + esc(nm) + '</a>';
-    var sh = '<button type="button" class="lti-share" data-share-url="https://lefttoit.com/phone/" data-share-hash="need,net,term,sort,type" data-share-text="' +
+    var sh = '<button type="button" class="lti-share" data-share-url="https://lefttoit.com/phone/" data-share-hash="need,net,term,norise,intro,esim,roaming,cashback,type" data-share-text="' +
       esc(d.brand + ' SIM-only: ' + pickShort(d) + '. Found on Left To It:') + '" aria-label="Share this ' + esc(d.brand) + ' deal"><span>Share</span></button>';
     return '<span class="gowrap"><span class="pgo">' + a + sh + (d.paid ? '<span class="adq">Ad</span>' : '<span class="adslot" aria-hidden="true"></span>') + '</span><span class="pick l1" aria-hidden="true" data-ui-free>' +
       (d.deal_page ? 'Opens this deal’s own page' : 'Then pick: ' + esc(pickShort(d))) + '</span></span>';
@@ -336,10 +336,9 @@
     var checker = checkers.find(function (c) { return c.root.hasAttribute('data-hash'); });
     if (!checker || (!preset.term && !preset.need)) return;
     e.preventDefault();
-    if (preset.term) {
-      checker.s.term = normalizeTerm(preset.term);
-      checker.s.norise = preset.term === 'norise';
-    }
+    // every shortcut starts from the defaults, so one tap never inherits another's term or no-rise filter (Gemini 20 Dec 04#1)
+    checker.s.term = normalizeTerm(preset.term);
+    checker.s.norise = preset.term === 'norise';
     if (preset.need) {
       checker.s.need = preset.need;
       var custom = checker.$('[name=need_custom]');

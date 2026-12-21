@@ -1,6 +1,6 @@
 # Left To It guides
 
-Ad: the end of this file lists my referral codes and links; each pays Left To It if used.
+Ad: the end of this file lists our referral codes and links; each pays Left To It if used.
 
 > Free UK guides that hand money admin to the AI assistant on your phone (Muse, Meta's AI assistant; Claude; Gemini). Each guide gives the exact prompt and what really happened; the assistant waits for your yes before anything is claimed, bought or sent. Paid links are marked Ad and every task works without them.
 
@@ -16,7 +16,7 @@ Ad: the end of this file lists my referral codes and links; each pays Left To It
 - [Airalo referral code UK: about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/): Where to enter an Airalo referral code, what each side gets (about £2.50 off the first eSIM; checked 9 December 2026), when it may not apply, and a prompt that has an AI assistant compare eSIM with the traveller's own roaming first. Carries the author's own code, marked Ad.
 - [Tapo referral code UK: £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/): the code, its conditions, and a prompt that has an AI assistant check other shops first. Carries the author's own code, marked Ad.
 
-## Jobs and builds
+## Tasks and builds
 
 - [Compare car hire with your AI assistant](https://lefttoit.com/guides/car-hire-compare/): a prompt that compares car hire with deposit and excess beside each price, and a reminder before free cancellation ends. Carries the author's DiscoverCars affiliate link, marked Ad.
 - [Solar, a big battery and Octopus smart tariffs, run by Predbat](https://lefttoit.com/guides/solar-battery-predbat/): the author's real numbers, what went wrong and what to buy first. Carries the author's Octopus refer-a-friend link, marked Ad.
@@ -89,32 +89,32 @@ Ad: the end of this file lists my referral codes and links; each pays Left To It
 
 ## More guides
 
-- [Personal AI assistants compared](https://lefttoit.com/guides/ai-assistants-compared/): 13 personal AI assistants for UK users: Muse, Alexa+, Copilot, ChatGPT, Claude, Grok and more. Which work here, what they cost, what they do.
-- [Free AI Can Now Research, Make Slides and Even Shop via…](https://lefttoit.com/guides/ai-free-plans-enough/): Claude, ChatGPT and Gemini free plans compared for UK users, December 2026: what each does free, and when paying is worth it.
-- [Am I missing a benefit? Check it, plus the £150 Warm Home…](https://lefttoit.com/guides/benefits-grants-check/): Warm Home Discount: £150 off electricity (GOV.UK). Your assistant uses the calculators GOV.UK lists to check what you may get, then helps with the forms.
-- [Your assistant finds three tables, books one and reminds you](https://lefttoit.com/guides/book-a-table/): Your assistant finds 3 restaurants with menus, prices and free tables, books on your go and adds a reminder. Cancel 30+ min ahead on OpenTable.
-- [When does my broadband or mobile contract end?](https://lefttoit.com/guides/broadband-mobile-contract-end/): Providers must warn you 10 to 40 days before your contract ends (Ofcom). Compare total costs and get help switching.
-- [£1.6 billion a year goes on subscriptions people don't want](https://lefttoit.com/guides/cancel-unused-subscriptions/): The government estimates £1.6 billion a year goes on unwanted subscriptions. Your assistant lists yours from email, checks in, and cancels the ones you pick.
-- [Can my car insurance renewal cost more than a new customer…](https://lefttoit.com/guides/car-insurance-renewal/): Since 1 Jan 2022 your renewal can't cost more than a new customer pays (FCA). Your assistant gets three quotes and switches on your go.
-- [ChatGPT, Claude or Gemini](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/): ChatGPT Plus, Claude Pro and Google AI Pro compared for UK users, December 2026: prices, what each adds, and which fits your day.
-- [Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7…](https://lefttoit.com/guides/cheapest-paid-ai-plan/): Google AI Plus is £4.49 a month in the UK. What it adds over free, what it doesn't, and how it compares with ChatGPT Go at £7.
-- [Skip the Canva fiddling](https://lefttoit.com/guides/claude-free-design-slides/): Claude's free plan now makes slides, documents and designs. What the tools do, five prompts to try, and what free doesn't cover.
-- [Living alone? Get 25% off council tax, and check your band](https://lefttoit.com/guides/council-tax-check/): Live alone? GOV.UK: 25% off council tax. Your assistant checks your band against similar homes on your street and fills in the forms when you say go.
-- [Train late? Your assistant claims Delay Repay every month](https://lefttoit.com/guides/delay-repay-monthly/): Your assistant finds last month's train trips in your email, checks each for Delay Repay (15 or 30 minutes late) and, on your go, claims and tracks the money.
-- [Nectar points can go after 12 months idle. Find what's…](https://lefttoit.com/guides/expiring-points-vouchers/): Nectar can close accounts idle for 12 months, points and all. Your assistant finds points, gift cards and vouchers about to expire and uses them in time.
-- [Your assistant can claim £220 to £520 for each late flight](https://lefttoit.com/guides/flight-delay-claim/): Landed 3+ hours late? UK law pays £220 to £520 each (CAA). Your assistant finds the flights in your email and claims on the airline's own form, no cut taken.
-- [Get your assistant to shortlist a hotel](https://lefttoit.com/guides/hotel-shortlist/): Ad, with an optional Expedia link. Compare three hotels under budget, then review the exact room and book it yourself.
-- [How to Make AI Write in Your Voice (and Stop It Sounding…](https://lefttoit.com/guides/make-ai-write-in-your-voice/): Stop AI writing sounding like a chatbot: a step-by-step method with the exact prompts and real before-and-after examples.
-- [Meta's Muse Can Shop in WhatsApp](https://lefttoit.com/guides/muse-shopping-rules/): Meta's Muse can buy things for you in WhatsApp. Where it shops, how it pays, and the spending rules to give it first.
-- [Myprotein referral code](https://lefttoit.com/guides/myprotein-referral-code/): £15 off a new customer's first order. Your assistant checks it against today's offers, picks the bigger saving and orders on your go.
+- [AI assistants compared](https://lefttoit.com/guides/ai-assistants-compared/): 13 personal AI assistants for UK users: Muse, Alexa+, Copilot, ChatGPT, Claude, Grok and more. Which work here, what they cost, what they do.
+- [Are free AI plans enough?](https://lefttoit.com/guides/ai-free-plans-enough/): Claude, ChatGPT and Gemini free plans compared for UK users, December 2026: what each does free, and when paying is worth it.
+- [Benefits and grants check](https://lefttoit.com/guides/benefits-grants-check/): Warm Home Discount: £150 off electricity (GOV.UK). Your assistant uses the calculators GOV.UK lists to check what you may get, then helps with the forms.
+- [Book a table](https://lefttoit.com/guides/book-a-table/): Your assistant finds 3 restaurants with menus, prices and free tables, books on your go and adds a reminder. Cancel 30+ min ahead on OpenTable.
+- [Contract end date](https://lefttoit.com/guides/broadband-mobile-contract-end/): Providers must warn you 10 to 40 days before your contract ends (Ofcom). Compare total costs and get help switching.
+- [Cancel unused subscriptions](https://lefttoit.com/guides/cancel-unused-subscriptions/): The government estimates £1.6 billion a year goes on unwanted subscriptions. Your assistant lists yours from email, checks in, and cancels the ones you pick.
+- [Car insurance renewal](https://lefttoit.com/guides/car-insurance-renewal/): Since 1 Jan 2022 your renewal can't cost more than a new customer pays (FCA). Your assistant gets three quotes and switches on your go.
+- [ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/): ChatGPT Plus, Claude Pro and Google AI Pro compared for UK users, December 2026: prices, what each adds, and which fits your day.
+- [Cheapest paid AI plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/): Google AI Plus is £4.49 a month in the UK. What it adds over free, what it doesn't, and how it compares with ChatGPT Go at £7.
+- [Free Claude design and slides](https://lefttoit.com/guides/claude-free-design-slides/): Claude's free plan now makes slides, documents and designs. What the tools do, five prompts to try, and what free doesn't cover.
+- [Council tax check](https://lefttoit.com/guides/council-tax-check/): Live alone? GOV.UK: 25% off council tax. Your assistant checks your band against similar homes on your street and fills in the forms when you say go.
+- [Delay Repay every month](https://lefttoit.com/guides/delay-repay-monthly/): Your assistant finds last month's train trips in your email, checks each for Delay Repay (15 or 30 minutes late) and, on your go, claims and tracks the money.
+- [Expiring points and vouchers](https://lefttoit.com/guides/expiring-points-vouchers/): Nectar can close accounts idle for 12 months, points and all. Your assistant finds points, gift cards and vouchers about to expire and uses them in time.
+- [Flight delay claim](https://lefttoit.com/guides/flight-delay-claim/): Landed 3+ hours late? UK law pays £220 to £520 each (CAA). Your assistant finds the flights in your email and claims on the airline's own form, no cut taken.
+- [Hotel shortlist](https://lefttoit.com/guides/hotel-shortlist/): Ad, with an optional Expedia link. Compare three hotels under budget, then review the exact room and book it yourself.
+- [Make AI write in your voice](https://lefttoit.com/guides/make-ai-write-in-your-voice/): Stop AI writing sounding like a chatbot: a step-by-step method with the exact prompts and real before-and-after examples.
+- [Muse shopping rules](https://lefttoit.com/guides/muse-shopping-rules/): Meta's Muse can buy things for you in WhatsApp. Where it shops, how it pays, and the spending rules to give it first.
+- [Myprotein referral code](https://lefttoit.com/guides/myprotein-referral-code/): Ad, our Myprotein code: £15 off a new customer's first order. Your assistant checks it against today's offers, picks the bigger saving and orders on your go.
 - [Old accounts sweep](https://lefttoit.com/guides/old-accounts-sweep/): One prompt lists every old account with your email and its delete page; you choose what to close. Then sign up with aliases.
 - [Prompt maker guide](https://lefttoit.com/guides/prompt-maker/): Pick a UK money or admin task, tap three rules and copy a ready-to-paste prompt for Muse, ChatGPT, Claude or Gemini at lefttoit.com/prompt-maker/.
-- [Quidco referral](https://lefttoit.com/guides/quidco-referral-code/): £10 once you earn £5 confirmed cashback. Your assistant checks Quidco and TopCashback before each buy, then buys through the better one.
-- [What dries your bathroom fastest after a shower?](https://lefttoit.com/guides/shelly-bathroom-drying/): Time the return to normal humidity across several similar showers.
-- [I wish I’d known about Shelly before I bought smart bulbs](https://lefttoit.com/guides/shelly-keep-your-light-switches/): Write a brief for a registered electrician and a checklist for testing one light.
-- [Would you know if your under-sink leak sensor had gone…](https://lefttoit.com/guides/shelly-leak-sensor-test/): Review one supervised leak alert test without changing your settings.
-- [What does your TV cost when it’s off?](https://lefttoit.com/guides/shelly-tv-standby-cost/): Measure your TV for a week and put a cost on standby.
-- [Window open, heating on](https://lefttoit.com/guides/shelly-window-open-heating/): Find out if the window and heating overlap often enough for a reminder.
+- [Quidco referral code](https://lefttoit.com/guides/quidco-referral-code/): Ad, our Quidco link: £10 once you earn £5 confirmed cashback. Your assistant checks Quidco and TopCashback before each buy, then buys through the better one.
+- [Shelly: bathroom drying](https://lefttoit.com/guides/shelly-bathroom-drying/): Time the return to normal humidity across several similar showers.
+- [Shelly: keep your light switches](https://lefttoit.com/guides/shelly-keep-your-light-switches/): Write a brief for a registered electrician and a checklist for testing one light.
+- [Shelly: leak sensor test](https://lefttoit.com/guides/shelly-leak-sensor-test/): Review one supervised leak alert test without changing your settings.
+- [Shelly: TV standby cost](https://lefttoit.com/guides/shelly-tv-standby-cost/): Measure your TV for a week and put a cost on standby.
+- [Shelly: window open, heating on](https://lefttoit.com/guides/shelly-window-open-heating/): Find out if the window and heating overlap often enough for a reminder.
 - [Sign-up bonuses guide](https://lefttoit.com/guides/sign-up-bonuses/): UK sign-up bonuses you haven't claimed yet: about £83 left, ranked biggest first. Tick what you already use at lefttoit.com/bonuses/ or ask your assistant.
 
 ## Plain and optional affiliate prompts
@@ -130,7 +130,7 @@ Every one pays Left To It if used. Full list with notes: https://lefttoit.com/li
 
 - Muse invite code: 9XMS47 (Ad: we both get extra free use of Muse; add it in Settings within 48 hours of joining)
 - Ad: Airalo eSIM, code DANIEL67516: about £2.50 off your first eSIM in the UK; we get £2.50 of Airalo credit (Airmoney), not cash. airalo.com
-- Ad: Nomad eSIM, code BHPARGIDOAMO: US$5 off your first eSIM; I get US$5 credit. nomadesim.com
+- Ad: Nomad eSIM, code BHPARGIDOAMO: US$5 off your first eSIM; we get US$5 credit. nomadesim.com
 - Ad: Join Muse, add code 9XMS47: https://muse.ai/join
 - Ad: Tapo, £5 off a first £40 order: https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/
 - Ad: Three mobile referral: https://aklam.io/qg8821fc
@@ -143,12 +143,12 @@ Every one pays Left To It if used. Full list with notes: https://lefttoit.com/li
 - Ad: Sim Local travel eSIM, 20% off your first eSIM: https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266
 - Ad: Skool, online communities and courses: https://www.skool.com/signup?ref=1232185c48fa42deb4d7f422a7b35b38
 - Ad: Dropbox, 500 MB extra free storage: https://www.dropbox.com/referrals/AABxF5LBbgoevAKqdST12OCeOz0PIbhpeHo?src=global9
-- Ad: DiscoverCars car hire (I earn a commission): https://www.discovercars.com/?a_aid=lefttoit
+- Ad: DiscoverCars car hire (we earn a commission): https://www.discovercars.com/?a_aid=lefttoit
 - Ad: American Express Platinum Cashback Everyday referral: https://americanexpress.com/en-gb/referral/platinum-cashback-everyday?ref=dANIELr50Y&XL=MNANS
 - Ad: interactive investor referral. Capital at risk: https://www.ii.co.uk/recommend-ii?ii_referrer=1nr9xmi20wv9s-udd9mmky6shn
 - Ad: Admiral insurance referral: https://r.admiral.com/danl-1165
 - Ad: Myprotein refer-a-friend, code DAN-R24G: https://www.myprotein.com/referrals.list?applyCode=DAN-R24G
-- Ad: Expedia hotels and trips (I earn a commission): https://expedia.com/affiliate/XVP12sc
+- Ad: Expedia hotels and trips (we earn a commission): https://expedia.com/affiliate/XVP12sc
 - Ad: Proton, US$20 credit each on a paid plan: https://pr.tn/ref/BMQHJP2E
 - Ad: Proton for Business, 10% off your first year: https://pr.tn/biz/BMQHJP2E
 - Ad: Lovable, 10 free credits: https://lovable.dev/invite/EJJ327N

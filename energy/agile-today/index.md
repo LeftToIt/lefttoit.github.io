@@ -5,8 +5,6 @@ Updated: 2026-12-14
 
 On Octopus Agile? Pick your region to see today's cheapest two hours.
 
-[Use it](https://lefttoit.com/energy/agile-today/#use-it)
-
 [See the figures: every](https://lefttoit.com/energy/agile-today/#see-the-figures-every-region-today)
 
 [What is Agile](https://lefttoit.com/energy/agile-today/#what-is-agile)

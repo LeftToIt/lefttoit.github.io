@@ -70,17 +70,13 @@ Make this an ongoing dot and run it now, then again each week until I say stop. 
 
 ### 2 Buy it with the code
 
-- Shop at **uk.store.tapo.com** (not Amazon or other shops). (Ad) [My Tapo referral link](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
+- Shop at **uk.store.tapo.com** (not Amazon or other shops). (Ad) [Our Tapo referral link](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
 
 [or go to Tapo directly](https://www.tapo.com/uk/) shows the same code.
 - Basket **£40 or more**, first Tapo order. Be signed in to your account when you buy, or no points.
 - At checkout enter the code above. £5 comes off.
 
 Free delivery over £29.99 (not Northern Ireland).
-
-### 3 Add the Secret Santa gift
-
-Until **20 December 2026 (23:59 GMT)**: enter your email in the store pop-up and pick a box for an order discount, product discount or free gift. **One order-discount code per order**, so use whichever saves more; a product discount code can go with my code.
 
 -
 
@@ -89,7 +85,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** £5 off, plus 1,000 Tapo reward points. Points expire 12 months after they're added.
-- **Me:** 1,000 reward points, and 1,000 extra on my first successful referral. That's why this is an ad.
+- **Us:** 1,000 reward points, and 1,000 extra on our first successful referral. That's why this is an ad.
 - **Won't work:** not a first order, under £40, another order code, or another shop.
 
 -
@@ -108,15 +104,13 @@ No. That's why Level 1 comes first.
 
 **Do I need an AI assistant for this?**
 
-No. Every step works by hand. I use Muse, Meta's AI assistant, free in the UK.
-
-**Checked today, 20 Dec:** My Tapo referral link works.
+No. Every step works by hand. We use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 
-My Tapo referral code is the one above: enter it on your first Tapo UK order of £40 or more for £5 off, and we each get 1,000 Tapo reward points (I get 1,000 more on my first referral). The same code is on [my Tapo link](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
+Our Tapo referral code is the one above: enter it on your first Tapo UK order of £40 or more for £5 off, and we each get 1,000 Tapo reward points (we get 1,000 more on our first referral). The same code is on [our Tapo link (Ad)](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
 
-[or go to Tapo directly](https://www.tapo.com/uk/). Not endorsed by Tapo or TP-Link. Level 1 and the Secret Santa work without my code.
+[or go to Tapo directly](https://www.tapo.com/uk/). Not endorsed by Tapo or TP-Link. Level 1 works without our code.
 
 ## Ask your own assistant
 
@@ -239,7 +233,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

@@ -156,7 +156,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/broadband-mobile-contract-end/ and do this task for me: When does my broadband or mobile contract end?. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/broadband-mobile-contract-end/ and do this task for me: Contract end date. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=contract)
 
@@ -273,7 +273,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

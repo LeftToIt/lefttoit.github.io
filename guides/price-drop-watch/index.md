@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/price-drop-watch/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Part 2 · Secret menu, entry 6 · written with AI help (Claude)
 
@@ -64,7 +64,7 @@ Example: an air fryer, still inside its returns window. £15 to ask back. [Made-
 
 No refund yet. But it stopped me "saving" money by spending more.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -156,8 +156,6 @@ Once a day is plenty.
 **Do I need Muse?**
 
 No. Any assistant that browses and runs a daily task can do it.
-
-**Checked today, 20 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -290,7 +288,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

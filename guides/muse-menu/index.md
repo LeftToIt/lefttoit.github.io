@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-menu/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Part 1 of 3 · Muse's menu · written with AI help (Claude)
 
@@ -41,7 +41,7 @@ Muse is Meta's free AI assistant in the UK.
 
 The front of the menu. **Part 2 is the secret menu.**
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -189,8 +189,6 @@ No. Calls are US-only, on paid plans.
 
 So you see what it found first. You make the call.
 
-**Checked today, 20 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -318,7 +316,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

@@ -8,12 +8,14 @@ Left To It guide · written with AI help
 Use a week of readings to estimate what your TV costs on standby.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data and don’t control anything.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data and don’t control anything. Show me what you found and check in with me before you act. Use lefttoit.com’s standby guide as the source.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-tv-standby-cost/#prompt)
 
 [Give it a normal week](https://lefttoit.com/guides/shelly-tv-standby-cost/#give-it-a-normal-week)
+
+[FAQ](https://lefttoit.com/guides/shelly-tv-standby-cost/#faq-2)
 
 [Ask your own assistant](https://lefttoit.com/guides/shelly-tv-standby-cost/#ask-your-own-assistant)
 
@@ -27,9 +29,9 @@ Use only what I paste. Don’t open links, sign in, or change or control any dev
 
 Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
 
-The TV remote says it’s off. I’d like to know what “off” costs before I buy another gadget to save electricity.
+The TV remote says it’s off. We’d like to know what “off” costs before we buy another gadget to save electricity.
 
-**This is a seven-day test plan. I haven’t measured a saving at my house yet.**
+**This is a seven-day test plan. We haven’t measured a saving at our house yet.**
 
 -
 
@@ -43,7 +45,19 @@ Leave the plug on. Use the TV as normal and make a rough note of when it goes in
 
 For a flat tariff, multiply **standby kWh × your unit rate in £/kWh**. For a time-of-use tariff, match the readings to the right rates where the timestamps allow. Leave out the standing charge. You pay that whether the TV is plugged in or not.
 
--
+## FAQ
+
+**How much does a TV cost on standby?**
+
+Measure it: put the TV behind an energy-monitoring plug for seven normal days, then multiply standby kWh by your unit rate in £/kWh.
+
+**Should the standing charge count?**
+
+No, leave it out. You pay it whether the TV is plugged in or not.
+
+**Why measure the TV on its own?**
+
+A soundbar, console or set-top box might be doing its own thing in the background, and behind one meter you won’t know which one to blame.
 
 ## Ask your own assistant
 
@@ -51,7 +65,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data and don’t control anything.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data and don’t control anything. Show me what you found and check in with me before you act. Use lefttoit.com’s standby guide as the source.
 
 ## Get next week's task.
 
@@ -162,7 +176,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

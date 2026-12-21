@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/book-a-table/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Tasks · Travel · Restaurants · written with AI help (Claude)
 
@@ -35,9 +35,9 @@ Make this an ongoing dot and run it now, then again each week until I say stop. 
 
 [Key facts](https://lefttoit.com/guides/book-a-table/#facts)
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
-Not tried at home yet · Checked 20 Dec
+Not tried at home yet · Checked 21 Dec
 
 Source: [OpenTable UK terms of use](https://www.opentable.co.uk/c/legal/terms-and-conditions/), checked 13 Dec.
 
@@ -117,7 +117,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/book-a-table/ and do this task for me: Your assistant finds three tables, books one and reminds you. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/book-a-table/ and do this task for me: Book a table. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=table)
 
@@ -240,7 +240,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

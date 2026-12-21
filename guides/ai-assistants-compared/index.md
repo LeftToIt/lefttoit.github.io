@@ -49,7 +49,7 @@ CopilotMicrosoft 365 Premium
 
 £18.99
 
-ChatGPTagent and dots, Plus
+ChatGPTDots, Plus
 
 £20
 
@@ -86,8 +86,8 @@ The problem
 | Muse (Meta) | Yes | Free | Keeps working after you close it: browses, emails, books and buys, asking first |
 | Alexa+ (Amazon) | Yes, since March 2026 | Free with Prime (£8.99), or £19.99 | Books tables, orders from Amazon, runs your smart home |
 | Copilot (Microsoft) | Yes. Tasks is a waitlist preview | Free with limits; tasks with 365 Premium, £18.99 | Books appointments and cancels unused subscriptions, asking first |
-| ChatGPT agent and dots (OpenAI) | Yes. dots since 2 Dec | With Plus, £20 | Does tasks in its own browser; dots chases goals like price-match refunds |
-| Claude Cowork (Anthropic) | Yes | With Claude Pro, from £16 + VAT (billed yearly) | Works through files and apps on your computer |
+| ChatGPT Dots (OpenAI) | Yes, since 2 Dec | With Plus, £20 | Always-on assistant that carries tasks on in the background and chases goals like price-match refunds |
+| Claude Cowork (Anthropic) | Yes | With Claude Pro, $20 ($17 billed yearly), plus tax | Works through files and apps on your computer |
 | Claude Duet (Anthropic) | Not yet ("next") | Paid Claude plans | Checks your email and diary, picks up tasks |
 | Grok Bot (xAI) | Yes | With SuperGrok, £30 | Runs scheduled tasks on its own cloud computer |
 | Gemini Task (Google) | No | Google AI Pro and up | Background tasks, shopping and booking |
@@ -131,7 +131,29 @@ Then give it a first task: **[find money you're owed →](https://lefttoit.com/g
 
 ## FAQ
 
-**Checked today, 20 Dec:** Muse's sign-up page works.
+**Which personal AI assistant is free in the UK?**
+
+Muse, from Meta: no fee for UK adults, just a Meta account. Manus has a free plan with daily credits. OpenClaw is free too, but you run it yourself and pay for the AI model.
+
+**Is Alexa+ free in the UK?**
+
+With Amazon Prime, yes. Without Prime it is £19.99 a month.
+
+**Is Claude Duet available in the UK?**
+
+Not yet. Anthropic opened it in more than 150 countries on 10 December 2026 and says the UK is next. Claude Cowork works here with Claude Pro.
+
+**Can I use ChatGPT Dots in the UK?**
+
+Yes. OpenAI added the UK on 2 December 2026, on Plus and higher plans. It is rolling out, so some accounts don't have it yet.
+
+**Is Gemini Task (was Spark) in the UK?**
+
+No. Google's help page lists the UK as excluded.
+
+**Is Grok Bot in the UK?**
+
+Yes, with SuperGrok: £30 a month or £300 a year.
 
 Ad
 
@@ -143,7 +165,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/ai-assistants-compared/ and do this task for me: Personal AI assistants compared. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/ai-assistants-compared/ and do this task for me: AI assistants compared. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -162,7 +184,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 **More**
 
-Alexa+ comes with Prime (£8.99 a month), ChatGPT's agent with Plus (£20) and Grok Bot with SuperGrok (£30). Claude Duet and Gemini Task aren't here yet.
+Alexa+ comes with Prime (£8.99 a month), ChatGPT Dots with Plus (£20) and Grok Bot with SuperGrok (£30). Claude Duet and Gemini Task aren't here yet.
 
 Time 4 minutes to read
 
@@ -262,7 +284,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

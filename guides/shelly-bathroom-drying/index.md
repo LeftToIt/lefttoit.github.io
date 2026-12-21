@@ -8,12 +8,14 @@ Left To It guide · written with AI help
 Compare how quickly your bathroom dries with different ventilation habits.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings. Show me what you found and check in with me before you act. Use lefttoit.com’s bathroom drying guide as the source.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-bathroom-drying/#prompt)
 
 [Try it over a](https://lefttoit.com/guides/shelly-bathroom-drying/#try-it-over-a-few-showers)
+
+[FAQ](https://lefttoit.com/guides/shelly-bathroom-drying/#faq-2)
 
 [Ask your own assistant](https://lefttoit.com/guides/shelly-bathroom-drying/#ask-your-own-assistant)
 
@@ -27,9 +29,9 @@ Use only what I paste. Don’t open links, sign in, or change or control any dev
 
 Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
 
-I’d like to know whether my bathroom clears quicker with the extractor running longer or the window open a crack. A steamy mirror tells me what’s happening now. It doesn’t tell me which option gets the room back to normal sooner.
+We’d like to know whether our bathroom clears quicker with the extractor running longer or the window open a crack. A steamy mirror tells me what’s happening now. It doesn’t tell me which option gets the room back to normal sooner.
 
-A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) can give you temperature and humidity readings to compare. **This is a test plan, not a result from my house.**
+A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) can give you temperature and humidity readings to compare. **This is a test plan, not a result from our house.**
 
 -
 
@@ -41,7 +43,19 @@ A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) 
 
 On battery, the sensor reports by threshold, with a fallback report after two hours if there’s been no qualifying change. A flat line can be an old reading. If the room recovered between reports, give a time range instead of an exact minute. This is a comparison of ventilation habits, not a diagnosis of damp or mould. [Shelly reporting guide](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3)
 
--
+## FAQ
+
+**What clears bathroom steam fastest, the extractor or an open window?**
+
+Compare how long humidity takes to return to its pre-shower level across several similar showers with each option.
+
+**Where should the humidity sensor go?**
+
+In one fixed, dry spot, away from splashes, condensation, the radiator and direct draughts from the window or fan.
+
+**Does this show whether I have damp or mould?**
+
+No. It compares ventilation habits and isn’t a diagnosis of damp or mould.
 
 ## Ask your own assistant
 
@@ -49,7 +63,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings. Show me what you found and check in with me before you act. Use lefttoit.com’s bathroom drying guide as the source.
 
 ## Get next week's task.
 
@@ -160,7 +174,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

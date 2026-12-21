@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/flight-delay-claim/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Tasks · Travel · Flight delay · written with AI help (Claude)
 
@@ -59,7 +59,7 @@ Per person, landing 3+ hours late. [CAA](https://www.caa.co.uk/air-passengers/tr
 
 Source: [CAA, Delays](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/), checked 13 Dec. Not linked to what you paid for the ticket.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -157,7 +157,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/flight-delay-claim/ and do this task for me: Your assistant can claim £220 to £520 for each late flight. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/flight-delay-claim/ and do this task for me: Flight delay claim. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=flights)
 
@@ -274,7 +274,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

@@ -3,7 +3,7 @@ Updated: 2026-12-20
 
 Which AI? · The £20 plans · written with AI help
 
-# Pick the one £20 AI plan that fits your working day
+# ChatGPT, Claude or Gemini: which £20 plan, and what each leaves out
 
 All three £20 AI plans handle the basics. The one worth paying for is the one that's best at what you do all day.
 
@@ -14,7 +14,7 @@ Copy this
 Here are the three things I use AI for most: [1], [2], [3]. My email and documents live in [Gmail and Google Docs / Outlook and Word / other]. Based only on that, tell …
 
 ```
-Here are the three things I use AI for most: [1], [2], [3]. My email and documents live in [Gmail and Google Docs / Outlook and Word / other]. Based only on that, tell me whether ChatGPT Plus, Claude Pro or Google AI Pro fits me best, and why, in three sentences.
+Here are the three things I use AI for most: [1], [2], [3]. My email and documents live in [Gmail and Google Docs / Outlook and Word / other]. Based only on that, tell me whether ChatGPT Plus, Claude Pro or Google AI Pro fits me best, and why, in three sentences. Use lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/ as the source for what each plan adds. Show me your pick and check in with me before I pay for anything.
 ```
 
 This is for people who already know the free plans won't do and want to choose one £20 plan. Every week one of these three gets called the best AI in the world by somebody, usually on the strength of a benchmark most of us will never care about, and a fortnight later it's someone else's turn. They cost about the same here. What differs is what each one fits around.
@@ -35,6 +35,8 @@ Updated 20 Dec 2026
 
 [So which one](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/#so-which-one)
 
+[FAQ](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/#faq-2)
+
 [Ask your own assistant](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/#ask-your-own-assistant)
 
 [Get next week's task](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/#get-next-week-s-task)
@@ -53,17 +55,17 @@ Claude, if you write and make documents. Gemini, if your day runs on Gmail and G
 
 | Plan | A month, UK | What's above it |
 | --- | --- | --- |
-| ChatGPT Plus | £19.99 | ChatGPT Pro, from £88.90 |
+| ChatGPT Plus | £20 | ChatGPT Pro, from £89 |
 | Google AI Pro (Gemini) | £18.99 | Google AI Ultra, from £79.99 |
-| Claude Pro | $20 plus VAT (about £19.50 to £21) | Claude Max, from $100 plus VAT |
+| Claude Pro | $20 ($17 billed yearly), plus tax | Claude Max, from $100, plus tax |
 
-ChatGPT prices are from the UK App Store. Claude bills in dollars, so the pounds figure moves with the exchange rate.
+ChatGPT prices are from OpenAI's UK pricing page. Claude bills in dollars, and its $17 is the monthly price when you pay $200 up front for the year.
 
 -
 
 ## Claude: writing and documents
 
-Paying adds Opus, Claude's most capable model, and more use each day, plus Research mode, which searches the web and writes you a report, Claude Code for building software and Claude in Chrome, which can work inside your web browser for you. Its tools for making slides, documents and designs are free for everyone, so you don't need Pro for those. [Five things to try with them on the free plan](https://lefttoit.com/guides/claude-free-design-slides/) are in our slides and designs guide.
+Paying adds Opus, Claude's most capable model, and more use each day, plus Research mode, which searches the web and writes you a report, Claude Code for building software and Claude in Chrome, which can work inside your web browser for you. Its tools for making slides, documents and designs are free for everyone, so you don't need Pro for those. What Pro leaves out: it still has usage limits, and the heavier-use Max tiers, from $100 plus tax, cost far more than £20, per [Claude's pricing page](https://claude.com/pricing). [Five things to try with them on the free plan](https://lefttoit.com/guides/claude-free-design-slides/) are in our slides and designs guide.
 
 The browser tool needs care, as do all assistants that can click around for you, because a web page can hide instructions that trick an assistant into doing something you didn't ask for. In Anthropic's own testing at launch, 11.2% of these attacks (about 1 in 9) still worked after its defences were added. So keep it away from banking and anything you can't undo.
 
@@ -71,9 +73,9 @@ The browser tool needs care, as do all assistants that can click around for you,
 
 ## Gemini: everything Google
 
-It sits inside Gmail, Docs, Drive and Android, which is either the whole point or no use to you at all. AI Pro adds Google's stronger model, four times the free plan's use, 5 TB of storage and YouTube Premium Lite. Deep Research is excellent. It reads dozens of pages and writes you a sourced report, and you get it on the free plan as well.
+It sits inside Gmail, Docs, Drive and Android, which is either the whole point or no use to you at all. AI Pro adds Google's stronger model, four times the free plan's use, 5 TB of storage and YouTube Premium Lite. Deep Research reads dozens of pages and writes you a sourced report, and you get it on the free plan as well.
 
-The catch for UK users: some Gemini features, such as an AI summary of your Gmail inbox, are US-only for now.
+The catch for UK users: some Gemini features, such as a Gemini summary of your Gmail inbox, are US-only for now.
 
 -
 
@@ -81,7 +83,7 @@ The catch for UK users: some Gemini features, such as an AI summary of your Gmai
 
 The widest range of the three: chat, images, voice, web search and Codex for writing code. Its newest feature is Dots, ChatGPT's always-on assistant that carries tasks on in the background with your connected apps.
 
-Several new tools reach the UK later. A feature that lets ChatGPT control your Mac's screen isn't out in the UK yet, even on the £88.90 ChatGPT Pro plan, though Dots did reach UK paid plans on 2 December.
+Several new tools reach the UK later. A feature that lets ChatGPT control your Mac's screen isn't out in the UK yet, even on the £89 ChatGPT Pro plan, though Dots did reach UK paid plans on 2 December.
 
 -
 
@@ -95,7 +97,19 @@ Still torn? Use the free plans of all three for two weeks on the same three thin
 
 We'll update this comparison every month, and we're running the three plans side by side on the same everyday tasks next.
 
--
+## FAQ
+
+**Which £20 AI plan is best: ChatGPT, Claude or Gemini?**
+
+Claude if you write and make documents, Gemini if your day runs on Gmail and Google Docs, ChatGPT if you want one app that does a bit of everything.
+
+**How much is Claude Pro in the UK?**
+
+Claude bills in dollars: $20 a month, or $17 a month billed yearly, plus tax.
+
+**Do I need Claude Pro to make slides and documents?**
+
+No. Claude's tools for making slides, documents and designs are free for everyone.
 
 ## Ask your own assistant
 
@@ -118,7 +132,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## Sources
 
-Sources, checked 19 Dec 2026: [Claude pricing](https://claude.com/pricing), [Claude Pro UK pricing guide](https://aitoolsreview.co.uk/insights/claude-pro-pricing-2026-uk-guide), [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [Kingy AI UK price check](https://kingy.ai/blog/chatgpt-claude-gemini-prices-uk/), [OpenAI release notes via Releasebot](https://releasebot.io/updates/openai/chatgpt), [Claude on Wikipedia, citing Anthropic's browser attack testing](https://en.wikipedia.org/wiki/Claude_%28language_model%29).
+Sources, checked 19 Dec 2026: [ChatGPT pricing (OpenAI, UK)](https://chatgpt.com/pricing/), [Claude pricing](https://claude.com/pricing), [Claude Pro UK pricing guide](https://aitoolsreview.co.uk/insights/claude-pro-pricing-2026-uk-guide), [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [Kingy AI UK price check](https://kingy.ai/blog/chatgpt-claude-gemini-prices-uk/), [OpenAI release notes via Releasebot](https://releasebot.io/updates/openai/chatgpt), [Claude on Wikipedia, citing Anthropic's browser attack testing](https://en.wikipedia.org/wiki/Claude_%28language_model%29).
 
 More guides
 
@@ -212,7 +226,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

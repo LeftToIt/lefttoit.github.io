@@ -8,12 +8,14 @@ Left To It guide · written with AI help
 Check whether your leak sensor’s warning reaches you when you test it.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the redacted sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the redacted sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices. Show me what you found and check in with me before you act. Use lefttoit.com’s leak sensor guide as the source.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-leak-sensor-test/#prompt)
 
 [Check that the message arrives](https://lefttoit.com/guides/shelly-leak-sensor-test/#check-that-the-message-arrives)
+
+[FAQ](https://lefttoit.com/guides/shelly-leak-sensor-test/#faq-2)
 
 [Ask your own assistant](https://lefttoit.com/guides/shelly-leak-sensor-test/#ask-your-own-assistant)
 
@@ -27,9 +29,9 @@ Use only what I paste. Don’t open links, sign in, or change or control any dev
 
 Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
 
-A leak sensor can go months without making a sound. That’s what I want from the plumbing. It doesn’t tell me whether the sensor can still reach me.
+A leak sensor can go months without making a sound. That’s what we want from the plumbing. It doesn’t tell us whether the sensor can still reach us.
 
-The [Shelly Flood Gen4](https://www.shelly.com/blogs/documentation/shelly-flood-gen4) has a sensing cable and an onboard alarm. I want to check the whole route, from the sensor under the sink to the notification I’d actually notice. **I haven’t run this test at my house yet.**
+The [Shelly Flood Gen4](https://www.shelly.com/blogs/documentation/shelly-flood-gen4) has a sensing cable and an onboard alarm. We want to check the whole route, from the sensor under the sink to the notification we’d actually notice. **We haven’t run this test at our house yet.**
 
 -
 
@@ -41,7 +43,19 @@ The [Shelly Flood Gen4](https://www.shelly.com/blogs/documentation/shelly-flood-
 
 This is an extra warning, not a substitute for checking plumbing or responding to a leak. Don’t connect this test to automatic water shutoff.
 
--
+## FAQ
+
+**How do I know my leak sensor would actually alert me?**
+
+Run one supervised test with someone watching, and check what happens at the sensor and whether the expected message reaches your phone.
+
+**Does no leak events mean the sensor is offline?**
+
+No, no leak events is normal. An old battery reading or a gap in the history is a reason to investigate or retest, not proof it’s offline.
+
+**Should I connect this test to automatic water shutoff?**
+
+No. This is an extra warning, not a substitute for checking plumbing or responding to a leak.
 
 ## Ask your own assistant
 
@@ -49,7 +63,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the redacted sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the redacted sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices. Show me what you found and check in with me before you act. Use lefttoit.com’s leak sensor guide as the source.
 
 ## Get next week's task.
 
@@ -160,7 +174,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

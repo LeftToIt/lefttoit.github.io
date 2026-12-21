@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/council-tax-check/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Tasks · Bills · Council tax · written with AI help (Claude)
 
@@ -37,7 +37,7 @@ Make this an ongoing dot and run it now, then again each month. Check my council
 
 Source: [GOV.UK, Council Tax: who has to pay](https://www.gov.uk/council-tax/who-has-to-pay), checked 13 Dec.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 The catch: a band challenge can move you into a higher band too.
 
@@ -122,7 +122,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/council-tax-check/ and do this task for me: Living alone? Get 25% off council tax, and check your band. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/council-tax-check/ and do this task for me: Council tax check. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=counciltax)
 
@@ -239,7 +239,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

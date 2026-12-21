@@ -3,7 +3,7 @@ Updated: 2026-12-20
 
 Which AI? · Claude design · written with AI help
 
-# Get a finished flyer, slides or letter from Claude's free plan
+# Skip the Canva fiddling: Claude's free AI plan designs flyers for you
 
 Free Claude now makes you a finished deck, document or design, not just a block of text.
 
@@ -11,13 +11,13 @@ Copy this into your assistant
 
 Copy this
 
-Make an A5 flyer for a Christmas fair at a primary school. Saturday 10am to 1pm, raffle, cake stall, Santa's grotto. Bright, readable from across a room.
+Make an A5 flyer for a Christmas fair at a primary school. Saturday 10am to 1pm, raffle, cake stall, Santa's grotto. Bright, readable from across a room. Show me a draft …
 
 ```
-Make an A5 flyer for a Christmas fair at a primary school. Saturday 10am to 1pm, raffle, cake stall, Santa's grotto. Bright, readable from across a room.
+Make an A5 flyer for a Christmas fair at a primary school. Saturday 10am to 1pm, raffle, cake stall, Santa's grotto. Bright, readable from across a room. Show me a draft and check in with me before you finish.
 ```
 
-Until recently, asking an AI for a flyer meant getting a block of text back and then spending twenty minutes in Word or Canva making it look like a flyer, which rather defeated the point. Anthropic, the company behind the Claude assistant, now lists its Design, Slides and Docs tools on the free plan. This article explains what they do and gives you five prompts to try them on everyday tasks.
+Until recently, asking an AI assistant for a flyer meant getting a block of text back and then spending twenty minutes in Word or Canva making it look like a flyer, which rather defeated the point. Anthropic, the company behind the Claude assistant, now lists its Design, Slides and Docs tools on the free plan. This article explains what they do and gives you five prompts to try them on everyday tasks.
 
 Updated 20 Dec 2026
 
@@ -32,6 +32,8 @@ Updated 20 Dec 2026
 [How it compares](https://lefttoit.com/guides/claude-free-design-slides/#how-it-compares)
 
 [Next step](https://lefttoit.com/guides/claude-free-design-slides/#next-step)
+
+[FAQ](https://lefttoit.com/guides/claude-free-design-slides/#faq-2)
 
 [Ask your own assistant](https://lefttoit.com/guides/claude-free-design-slides/#ask-your-own-assistant)
 
@@ -58,7 +60,7 @@ Design makes posters, flyers, social media images and simple web pages. Slides m
 Copy this
 
 ```
-Five slides pitching my dog-walking service to my street: what I offer, prices, when I'm free, why trust me, how to book.
+Five slides pitching my dog-walking service to my street: what I offer, prices, when I'm free, why trust me, how to book. Show me the slides and check in with me before you finish.
 ```
 
 **A letter about a broadband outage.**
@@ -66,7 +68,7 @@ Five slides pitching my dog-walking service to my street: what I offer, prices, 
 Copy this
 
 ```
-My broadband was off completely from 3 to 7 November. I reported it on 3 November. Write a polite, firm letter asking what compensation I'm owed, and whether my provider is in Ofcom's automatic compensation scheme.
+My broadband was off completely from 3 to 7 November. I reported it on 3 November. Write a polite, firm letter asking what compensation I'm owed, and whether my provider is in Ofcom's automatic compensation scheme. Show me the letter and check in with me before I send it.
 ```
 
 (Under that scheme, providers that have signed up pay £10.34 a day once a total loss of service goes unfixed for two full working days after you report it.)
@@ -76,7 +78,7 @@ My broadband was off completely from 3 to 7 November. I reported it on 3 Novembe
 Copy this
 
 ```
-Turn these notes into a one-page UK CV. Plain layout, no photo, no date of birth.
+Turn these notes into a one-page UK CV. Plain layout, no photo, no date of birth. Show me what you made and check in with me before you finish.
 ```
 
 **A family budget.**
@@ -84,14 +86,14 @@ Turn these notes into a one-page UK CV. Plain layout, no photo, no date of birth
 Copy this
 
 ```
-A simple monthly budget document with income, bills, food, kids and savings, and space to fill in.
+A simple monthly budget document with income, bills, food, kids and savings, and space to fill in. Show me a draft and check in with me before you finish.
 ```
 
 -
 
 ## What free doesn't cover
 
-The free plan uses Claude's everyday models, called Sonnet and Haiku, with a daily message limit. Claude Pro ($20 a month plus VAT, about £19.50 to £21) adds Opus, its most capable model, plus Research mode and the tools that work in your browser. For a flyer a month, free is plenty.
+The free plan uses Claude's everyday models, called Sonnet and Haiku, with a daily message limit. Claude Pro ($20 a month, or $17 a month billed yearly, plus VAT: about £19.50 to £21 for the monthly price) adds Opus, its most capable model, plus Research mode and the tools that work in your browser. For a flyer a month, free is plenty.
 
 -
 
@@ -99,9 +101,27 @@ The free plan uses Claude's everyday models, called Sonnet and Haiku, with a dai
 
 ChatGPT and Gemini can also make images and documents, and Microsoft's Copilot can now edit Word, Excel and PowerPoint files directly for Microsoft 365 subscribers. Claude lists this on its free plan; we haven't yet checked what the others charge for the same thing. We're giving all of them the same brief next. For the £20 plans side by side, see [ChatGPT vs Claude vs Gemini](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/).
 
+-
+
+You decide
+
 ## Next step
 
 Try the flyer prompt first, because it's the quickest to judge by eye. More ready-to-paste prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/), and the [free UK prompt maker](https://lefttoit.com/guides/prompt-maker/) writes them for Meta's free Muse assistant, ChatGPT, Claude and Gemini.
+
+## FAQ
+
+**Can Claude make a flyer for free?**
+
+Yes. Anthropic lists its Design tool, which makes posters, flyers and social media images, on the free plan.
+
+**What doesn't Claude's free plan cover?**
+
+It uses Claude's everyday models, with a daily message limit. Opus, Research mode and the tools that work in your browser need Claude Pro.
+
+**Can Claude write a broadband compensation letter?**
+
+Yes. Docs covers letters, and the prompt above asks for a polite, firm one that checks whether your provider is in Ofcom's automatic compensation scheme.
 
 ## Ask your own assistant
 
@@ -218,7 +238,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

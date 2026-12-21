@@ -56,7 +56,7 @@ You do this
 
 ### 1 One buy, right now
 
-I use Muse, Meta's AI assistant, free in the UK. Claude or Gemini work too.
+We use Muse, Meta's AI assistant, free in the UK. Claude or Gemini work too.
 
 Copy this
 
@@ -99,7 +99,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** £10 from Quidco once you've earned £5 confirmed cashback.
-- **Me:** a referral bonus from Quidco when you do. That's why this is an ad.
+- **Us:** £25 from Quidco if we're Premium, £20 if Basic, when you do. That's why this is an ad.
 
 ## FAQ
 
@@ -121,7 +121,7 @@ Yes, when you say go. It shows you the rate and conditions first.
 
 Ad
 
-My Quidco referral link: [quidco.com/raf/357087](https://quidco.com/raf/357087/), or go direct at [quidco.com](https://www.quidco.com/). You get £10 once you earn £5 confirmed cashback; I get a referral bonus. Not endorsed by Quidco. Every step above works without the link.
+Our Quidco referral link: [quidco.com/raf/357087](https://quidco.com/raf/357087/), or go direct at [quidco.com](https://www.quidco.com/). You get £10 once you earn £5 confirmed cashback; we get £25 (Premium) or £20 (Basic). Not endorsed by Quidco. Every step above works without the link.
 
 ## Ask your own assistant
 
@@ -129,7 +129,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/quidco-referral-code/ and do this task for me: Quidco referral. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/quidco-referral-code/ and do this task for me: Quidco referral code. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -244,7 +244,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

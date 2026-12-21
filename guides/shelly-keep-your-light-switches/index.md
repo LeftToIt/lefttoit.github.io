@@ -8,14 +8,16 @@ Left To It guide · written with AI help
 Plan a smart-light retrofit without changing how the switch works.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. I want one ordinary light to keep its existing wall switch and work with Home Assistant. Ask which room it’s in, what lamp it uses, whether a second switch controls it, whether I need dimming, and what already triggers it. Treat the wiring, neutral, load and box depth as unknown until an electrician checks them. Write a short brief for the electrician, then a checklist to test the wall switch, the original automation and what works without internet. If I share a redacted Home Assistant device list, flag which lights might extend Zigbee coverage. A device list alone cannot prove what relies on one bulb. Say what a redacted mesh map or report might confirm; never suggest removing anything to find out. Don’t tell me how to wire it, buy anything or change my setup.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. I want one ordinary light to keep its existing wall switch and work with Home Assistant. Ask which room it’s in, what lamp it uses, whether a second switch controls it, whether I need dimming, and what already triggers it. Treat the wiring, neutral, load and box depth as unknown until an electrician checks them. Write a short brief for the electrician, then a checklist to test the wall switch, the original automation and what works without internet. If I share a redacted Home Assistant device list, flag which lights might extend Zigbee coverage. A device list alone cannot prove what relies on one bulb. Say what a redacted mesh map or report might confirm; never suggest removing anything to find out. Don’t tell me how to wire it, buy anything or change my setup. Show me what you found and check in with me before you act. Use lefttoit.com’s smart-light guide as the source.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-keep-your-light-switches/#prompt)
 
-[I thought I had](https://lefttoit.com/guides/shelly-keep-your-light-switches/#i-thought-i-had-a-motion-sensor-problem)
+[We thought we had](https://lefttoit.com/guides/shelly-keep-your-light-switches/#we-thought-we-had-a-motion-sensor-problem)
 
-[What I’d do differently](https://lefttoit.com/guides/shelly-keep-your-light-switches/#what-i-d-do-differently)
+[What we’d do differently](https://lefttoit.com/guides/shelly-keep-your-light-switches/#what-we-d-do-differently)
+
+[FAQ](https://lefttoit.com/guides/shelly-keep-your-light-switches/#faq-2)
 
 [Ask your own assistant](https://lefttoit.com/guides/shelly-keep-your-light-switches/#ask-your-own-assistant)
 
@@ -29,29 +31,41 @@ Use only what I paste. Don’t open links, sign in, or change or control any dev
 
 Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
 
-My family kept turning the lights off at the wall. Fair enough. That’s how you turn off a light. But as soon as someone flicked the switch, Home Assistant couldn’t reach the smart bulb any more. And in parts of my house, the light going offline was the start of the problem.
+Our family kept turning the lights off at the wall. Fair enough. That’s how you turn off a light. But as soon as someone flicked the switch, Home Assistant couldn’t reach the smart bulb any more. And in parts of our house, the light going offline was the start of the problem.
 
-Some of my Zigbee bulbs were also passing signals between devices. Take away a bulb that’s passing those signals and anything relying on it can lose its route too. I ended up taking bulbs downstairs to pair them again near the Zigbee hub. Then someone would use the wall switch the next day, because of course they would.
-
--
-
-## I thought I had a motion sensor problem
-
-I had already bought motion sensors and a couple of presence sensors. I’d stopped expecting the automations to work. When I finally looked at what Home Assistant could see, the top-floor motion sensor was reachable and its lighting rule showed a recent run. All three bulbs that rule controlled were unavailable when I checked. I kept looking at the sensor, when the lights were part of the problem.
-
-There are two things going on here. Any smart bulb loses its connection when you cut its power. If you also rely on a Zigbee bulb to pass signals, you can lose part of the mesh. The three bulbs in that hall rule are Tapo Wi-Fi bulbs, so they weren’t carrying Zigbee traffic. I have both kinds of bulb, and the two failures can look the same from the app. An unavailable bulb isn’t necessarily faulty, either. [Home Assistant’s Zigbee guide](https://www.home-assistant.io/connectivity/zigbee/) explains why it’s worth keeping mesh routers powered.
+Some of our Zigbee bulbs were also passing signals between devices. Take away a bulb that’s passing those signals and anything relying on it can lose its route too. We ended up taking bulbs downstairs to pair them again near the Zigbee hub. Then someone would use the wall switch the next day, because of course they would.
 
 -
 
-## What I’d do differently
+## We thought we had a motion sensor problem
 
-For an ordinary light I just want to turn on and off, I’d keep the normal bulb and the normal wall switch. Then I’d get an electrician to see if a small Shelly relay could go behind the switch. The idea is that we can still use the switch like we always did, and Home Assistant can control the light too.
+We had already bought motion sensors and a couple of presence sensors. We’d stopped expecting the automations to work. When I finally looked at what Home Assistant could see, the top-floor motion sensor was reachable and its lighting rule showed a recent run. All three bulbs that rule controlled were unavailable when we checked. We kept looking at the sensor, when the lights were part of the problem.
 
-The [Shelly 1 Mini Gen4](https://www.shelly.com/blogs/documentation/shelly-1-mini-gen4) needs a neutral at the module. The [Shelly 1L Gen4](https://www.shelly.com/blogs/documentation/shelly-1l-gen4) is a no-neutral option for one lighting circuit, and Shelly specifies the matching 1L/2L Gen4 bypass. Ask the electrician to confirm it suits the circuit. If you want to change the brightness, that’s a [dimmer](https://www.shelly.com/blogs/documentation/shelly-dimmer-gen4), and the lamps need to be compatible. I’d have a [registered electrician](https://www.electricalsafetyfirst.org.uk/find-a-registered-electrician/) check those details, including room in the box, the LED load and whether two switches operate the same light, before buying anything. If you want a bulb that changes colour, I can still see the point of a smart bulb. I wouldn’t rely on one that people turn off for essential Zigbee coverage.
-
-I’m starting with one hall, not changing all the switches. I’d test it three ways: can I still use the wall switch, does the original motion sensor turn the light on, and what still works when the internet isn’t available? I’ll show what passes and what doesn’t. I haven’t fitted the relay or run that comparison yet.
+There are two things going on here. Any smart bulb loses its connection when you cut its power. If you also rely on a Zigbee bulb to pass signals, you can lose part of the mesh. The three bulbs in that hall rule are Tapo Wi-Fi bulbs, so they weren’t carrying Zigbee traffic. We have both kinds of bulb, and the two failures can look the same from the app. An unavailable bulb isn’t necessarily faulty, either. [Home Assistant’s Zigbee guide](https://www.home-assistant.io/connectivity/zigbee/) explains why it’s worth keeping mesh routers powered.
 
 -
+
+## What we’d do differently
+
+For an ordinary light we just want to turn on and off, we’d keep the normal bulb and the normal wall switch. Then we’d get an electrician to see if a small Shelly relay could go behind the switch. The idea is that we can still use the switch like we always did, and Home Assistant can control the light too.
+
+The [Shelly 1 Mini Gen4](https://www.shelly.com/blogs/documentation/shelly-1-mini-gen4) needs a neutral at the module. The [Shelly 1L Gen4](https://www.shelly.com/blogs/documentation/shelly-1l-gen4) is a no-neutral option for one lighting circuit, and Shelly specifies the matching 1L/2L Gen4 bypass. Ask the electrician to confirm it suits the circuit. If you want to change the brightness, that’s a [dimmer](https://www.shelly.com/blogs/documentation/shelly-dimmer-gen4), and the lamps need to be compatible. we’d have a [registered electrician](https://www.electricalsafetyfirst.org.uk/find-a-registered-electrician/) check those details, including room in the box, the LED load and whether two switches operate the same light, before buying anything. If you want a bulb that changes colour, we can still see the point of a smart bulb. We wouldn’t rely on one that people turn off for essential Zigbee coverage.
+
+We’re starting with one hall, not changing all the switches. We’d test it three ways: can we still use the wall switch, does the original motion sensor turn the light on, and what still works when the internet isn’t available? We’ll show what passes and what doesn’t. We haven’t fitted the relay or run that comparison yet.
+
+## FAQ
+
+**Can I make a light smart and keep my wall switch?**
+
+Yes, that’s the idea: a small Shelly relay behind the switch, fitted by a registered electrician, so the switch works as before and Home Assistant can control the light too.
+
+**Why do smart bulbs go offline when someone flicks the wall switch?**
+
+Cutting a bulb’s power drops its connection. If a Zigbee bulb was also passing signals between devices, anything relying on it can lose its route too.
+
+**What should I test after fitting a smart switch module?**
+
+Test three things: the wall switch still works, the original automation still turns the light on, and what still works when the internet isn’t available.
 
 ## Ask your own assistant
 
@@ -59,7 +73,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. I want one ordinary light to keep its existing wall switch and work with Home Assistant. Ask which room it’s in, what lamp it uses, whether a second switch controls it, whether I need dimming, and what already triggers it. Treat the wiring, neutral, load and box depth as unknown until an electrician checks them. Write a short brief for the electrician, then a checklist to test the wall switch, the original automation and what works without internet. If I share a redacted Home Assistant device list, flag which lights might extend Zigbee coverage. A device list alone cannot prove what relies on one bulb. Say what a redacted mesh map or report might confirm; never suggest removing anything to find out. Don’t tell me how to wire it, buy anything or change my setup.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. I want one ordinary light to keep its existing wall switch and work with Home Assistant. Ask which room it’s in, what lamp it uses, whether a second switch controls it, whether I need dimming, and what already triggers it. Treat the wiring, neutral, load and box depth as unknown until an electrician checks them. Write a short brief for the electrician, then a checklist to test the wall switch, the original automation and what works without internet. If I share a redacted Home Assistant device list, flag which lights might extend Zigbee coverage. A device list alone cannot prove what relies on one bulb. Say what a redacted mesh map or report might confirm; never suggest removing anything to find out. Don’t tell me how to wire it, buy anything or change my setup. Show me what you found and check in with me before you act. Use lefttoit.com’s smart-light guide as the source.
 
 ## Get next week's task.
 
@@ -74,7 +88,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## What to do next
 
-[Check which light-switch options an electrician should look at](https://lefttoit.com/guides/shelly-keep-your-light-switches/#what-id-do-differently), then pick one light to test. [Next: Check your TV standby cost](https://lefttoit.com/guides/shelly-tv-standby-cost/).
+[Check which light-switch options an electrician should look at](https://lefttoit.com/guides/shelly-keep-your-light-switches/#what-wed-do-differently), then pick one light to test. [Next: Check your TV standby cost](https://lefttoit.com/guides/shelly-tv-standby-cost/).
 
 Updated 20 Dec 2026
 
@@ -170,7 +184,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/expiring-points-vouchers/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Tasks · Money back · Points · written with AI help (Claude)
 
@@ -37,7 +37,7 @@ Make this an ongoing dot and run it now, then again every month. Search my conne
 
 Source: [Nectar Collector Rules](https://www.nectar.com/about/privacy-and-legal/collector-rules), clauses 9 and 18, checked 13 Dec.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 Every scheme has its own rule. Your assistant reads each one, so you don't have to.
 
@@ -117,7 +117,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/expiring-points-vouchers/ and do this task for me: Nectar points can go after 12 months idle. Find what's…. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/expiring-points-vouchers/ and do this task for me: Expiring points and vouchers. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=points)
 
@@ -234,7 +234,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

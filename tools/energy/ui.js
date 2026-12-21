@@ -28,6 +28,7 @@
       .then(function (d) { var g = d && d.results && d.results[0] && d.results[0].group_id; return g ? g.replace(/^_/, '') : null; })
       .catch(function () { return 'offline'; });
   }
+  var NIST = { on: false };   // true while the postcode is Northern Ireland: no Great Britain bill is shown (Gemini 20 Dec 04#8)
   var NI_MSG = 'Northern Ireland has its own regulator and isn\u2019t covered by Ofgem\u2019s price cap, so these Great Britain figures don\u2019t apply to you.';
   function wirePostcode(form, after) {
     var pc = form.elements.postcode, st = $('status');
@@ -36,6 +37,7 @@
       if (!pc.value.trim()) return;
       st.className = ''; st.textContent = 'Finding your region…';
       regionFromPostcode(pc.value).then(function (r) {
+        NIST.on = r === 'NI'; if (NIST.on) form.elements.region.value = '';
         if (r && C.REGIONS[r]) { form.elements.region.value = r; st.textContent = 'Region: ' + C.REGIONS[r] + '.'; }
         else if (r === 'NI') { st.className = 'err'; st.textContent = NI_MSG; }
         else if (r === 'offline') { st.className = 'err'; st.textContent = 'The region lookup couldn\u2019t be reached. Pick your region from the list instead.'; }
@@ -85,6 +87,12 @@
     var last = null, showPeek = peek(out), pcErr = '';
     function run() {
       var p = read(form);
+      if (NIST.on) {
+        status.className = 'err'; status.textContent = NI_MSG;
+        out.innerHTML = '<p class="warnbox"><b>Not covered:</b> ' + esc(NI_MSG) + '</p>';
+        var rj = $('results-json'); if (rj) rj.textContent = JSON.stringify({ region: 'Northern Ireland', error: NI_MSG }, null, 1);
+        out.hidden = false; showPeek(); return;
+      }
       if (page.shape) p = page.shape(p);
       try { last = C[page.tool](p); } catch (err) { status.className = 'err'; status.textContent = 'That didn’t work: ' + err.message; return; }
       last.example = !touched; if (pcErr && !form.elements.region.value) (last.warnings = last.warnings || []).push(pcErr);
@@ -118,13 +126,13 @@
           touched = true; run(); return JSON.stringify(last); } }); } } catch (e) { console.warn('webmcp', e); }
     var later = debounce(run, 200);
     form.addEventListener('input', function (e) { if (e.target.name !== 'postcode') { touched = true; later(); } });
-    form.addEventListener('change', function (e) { if (e.target.name !== 'postcode') { touched = true; run(); } });
+    form.addEventListener('change', function (e) { if (e.target.name !== 'postcode') { if (e.target.name === 'region' && e.target.value) NIST.on = false; touched = true; run(); } });
     form.addEventListener('submit', function (e) { e.preventDefault(); touched = true; run(); });
     wirePostcode(form, function () { touched = true; run(); });
     if (QS.postcode && form.elements.postcode && !QS.region) {
       form.elements.postcode.value = QS.postcode;
-      regionFromPostcode(QS.postcode).then(function (r) { if (r && C.REGIONS[r]) form.elements.region.value = r; else { status.className = 'err'; status.textContent = r === 'NI' ? NI_MSG : 'We couldn\u2019t find the postcode "' + QS.postcode + '", so this uses typical Great Britain prices. Pick your region from the list.'; pcErr = status.textContent; } run(); });
+      regionFromPostcode(QS.postcode).then(function (r) { NIST.on = r === 'NI'; if (NIST.on) form.elements.region.value = ''; if (r && C.REGIONS[r]) form.elements.region.value = r; else { status.className = 'err'; status.textContent = r === 'NI' ? NI_MSG : 'We couldn\u2019t find the postcode "' + QS.postcode + '", so this uses typical Great Britain prices. Pick your region from the list.'; pcErr = status.textContent; } run(); });
     } else run();
   };
-  window.EnergyUI = { NI_MSG: NI_MSG, $: $, QS: QS, gbp: gbp, esc: esc, kwh: kwh, regionFromPostcode: regionFromPostcode, fillRegions: fillRegions, peek: peek, wirePostcode: wirePostcode, debounce: debounce };
+  window.EnergyUI = { NI_MSG: NI_MSG, NI: NIST, $: $, QS: QS, gbp: gbp, esc: esc, kwh: kwh, regionFromPostcode: regionFromPostcode, fillRegions: fillRegions, peek: peek, wirePostcode: wirePostcode, debounce: debounce };
 })();

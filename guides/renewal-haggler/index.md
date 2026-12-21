@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/renewal-haggler/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Part 2 · Secret menu, entry 4 · written with AI help (Claude)
 
@@ -43,7 +43,7 @@ Muse is Meta's free AI assistant in the UK.
 
 The first list already caught something: a contract with no end date in my email at all.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -134,8 +134,6 @@ No. It reads your connected email.
 **Do I need Muse?**
 
 No. Any assistant that reads email and runs a weekly task can do it.
-
-**Checked today, 20 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -264,7 +262,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

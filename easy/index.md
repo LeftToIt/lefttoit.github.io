@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/easy/
-Updated: 2026-12-18
+Updated: 2026-12-21
 
 # Get money back, freebies and codes in 5 minutes
 
@@ -111,7 +111,7 @@ Ad
 
 ### Myprotein
 
-£15 off a first order of £45+
+£15 off a first order
 
 New customers; not with another site discount. [How it works](https://lefttoit.com/guides/myprotein-referral-code/)
 

@@ -3,7 +3,7 @@ Updated: 2026-12-20
 
 Which AI? · Muse shopping · written with AI help
 
-# Set Muse's spending rules before it pays for anything
+# Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste
 
 Muse can now buy things for you in WhatsApp. Set your limits before it pays.
 
@@ -35,6 +35,8 @@ Updated 20 Dec 2026
 
 [Next step](https://lefttoit.com/guides/muse-shopping-rules/#next-step)
 
+[FAQ](https://lefttoit.com/guides/muse-shopping-rules/#faq-2)
+
 [Ask your own assistant](https://lefttoit.com/guides/muse-shopping-rules/#ask-your-own-assistant)
 
 [Get next week's task](https://lefttoit.com/guides/muse-shopping-rules/#get-next-week-s-task)
@@ -53,7 +55,7 @@ At UK launch Meta named Marks & Spencer, ASOS, Currys, Debenhams Group, easyJet 
 
 ## You're not alone if this makes you nervous
 
-Ofcom found that 73% of UK adults wouldn't be comfortable letting an AI make purchases for them. That's a sensible starting point, not a reason to avoid Muse altogether.
+Ofcom found that 73% of UK adults wouldn't be comfortable letting an AI assistant make purchases for them. That's a sensible starting point, not a reason to avoid Muse altogether.
 
 -
 
@@ -85,9 +87,27 @@ For small, repeat buys from shops you already use, with your rules set and a low
 
 The safest habit is the boring one. Let Muse find the thing and fill the basket, then pay yourself.
 
+-
+
+You decide
+
 ## Next step
 
 The prompts we use, with the rules and checks written in, are in [our guides](https://lefttoit.com/guides/). Read them, change the limits to suit you, then paste.
+
+## FAQ
+
+**Can Meta's Muse buy things for me in WhatsApp?**
+
+Yes. It can book and shop with partner retailers, and payment goes through Link, Stripe's payment wallet.
+
+**Is it safe to let Muse pay?**
+
+A rule you type is a request, not a lock, so use a low-limit card and check your bank app. The safest habit is to let Muse fill the basket and pay yourself.
+
+**Is Muse free in the UK?**
+
+Yes. It's free for adults in the Meta AI app and inside WhatsApp.
 
 ## Ask your own assistant
 
@@ -204,7 +224,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

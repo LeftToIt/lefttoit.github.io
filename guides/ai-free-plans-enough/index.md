@@ -3,7 +3,7 @@ Updated: 2026-12-20
 
 Which AI? · Free plans · written with AI help
 
-# Find out if a free AI plan already does what you need
+# Free AI Can Now Research, Make Slides and Even Shop via WhatsApp
 
 The free AI plans now make slides, write sourced reports and remember you between chats, so most people can stay free.
 
@@ -14,7 +14,7 @@ Copy this
 I use an AI assistant for [what you use it for], about [how often]. Tell me whether the free plans of ChatGPT, Claude or Gemini in the UK would cover that, and which …
 
 ```
-I use an AI assistant for [what you use it for], about [how often]. Tell me whether the free plans of ChatGPT, Claude or Gemini in the UK would cover that, and which limit I'd hit first. Only suggest paying if the free plans clearly can't do it.
+I use an AI assistant for [what you use it for], about [how often]. Tell me whether the free plans of ChatGPT, Claude or Gemini in the UK would cover that, and which limit I'd hit first. Only suggest paying if the free plans clearly can't do it. Use lefttoit.com/guides/ai-free-plans-enough/ as the source for what each free plan includes, then show me what you found and check in with me before you act.
 ```
 
 If you've been wondering whether to pay for ChatGPT, Claude or Gemini, this is the place to start, because the free plans now do much more than most people realise. Making a slide deck, getting a sourced research report, having an assistant remember you between chats: each of those is now free on at least one of them. What you pay for, mostly, is using them more. One free assistant, Meta's Muse, will even book and shop for you inside WhatsApp (more below).
@@ -31,6 +31,8 @@ Updated 20 Dec 2026
 
 [When paying is worth it](https://lefttoit.com/guides/ai-free-plans-enough/#when-paying-is-worth-it)
 
+[FAQ](https://lefttoit.com/guides/ai-free-plans-enough/#faq-2)
+
 [What to do next](https://lefttoit.com/guides/ai-free-plans-enough/#what-to-do-next)
 
 [Ask your own assistant](https://lefttoit.com/guides/ai-free-plans-enough/#ask-your-own-assistant)
@@ -45,7 +47,7 @@ Updated 20 Dec 2026
 
 Anthropic now lists Claude Design, Slides and Docs on its free plan, which means you can ask for a five-slide pitch, a letter or a poster for the school fair and get an actual file back, rather than a wall of text you then have to lay out yourself. Free users also get memory and up to 5 projects. A project is a folder of chats and files Claude keeps in mind, so you stop repeating yourself. For the step-by-step on Claude's free design tools, see [five things to try with them](https://lefttoit.com/guides/claude-free-design-slides/).
 
-The free plan runs on Claude's everyday models. Opus, its most capable one, is paid. So is Research mode (which searches the web and writes you a report), Claude Code for building software, and Claude in Chrome, which works inside your web browser for you. Claude Pro is $20 a month plus VAT, billed in dollars, which comes to roughly £19.50 to £21 depending on the exchange rate.
+The free plan runs on Claude's everyday models. Opus, its most capable one, is paid. So is Research mode (which searches the web and writes you a report), Claude Code for building software, and Claude in Chrome, which works inside your web browser for you. Claude Pro is $20 a month ($17 a month billed yearly) plus VAT, billed in dollars, which comes to roughly £19.50 to £21 depending on the exchange rate.
 
 -
 
@@ -59,7 +61,7 @@ The limits bite sooner than on the paid plans, though. Google AI Plus is £4.49 
 
 ## ChatGPT free is fine for everyday stuff
 
-Questions, emails, web search and pictures all work on the free plan. It's the newer tools that need paying for, like Codex for writing code, and Dots, ChatGPT's always-on assistant that carries tasks on in the background (it reached UK paid plans on 2 December). ChatGPT Go costs £6.99 a month on the UK App Store and ChatGPT Plus costs £19.99.
+Questions, emails, web search and pictures all work on the free plan, and so do limited Codex (for writing code, on desktop) and limited deep research. Full Codex and the newer tools, like Dots, ChatGPT's always-on assistant that carries tasks on in the background (it reached UK paid plans on 2 December), are paid. ChatGPT Go costs £7 a month on OpenAI's UK site and Plus £20 (£6.99 and £19.99 on the UK App Store).
 
 -
 
@@ -71,15 +73,25 @@ A few other reasons hold up. You build software, or you use an assistant for wor
 
 There's one big exception to that last point. Meta's Muse, the assistant inside WhatsApp and the Meta AI app, is free in the UK and can book and shop with partner retailers. We've written separately about [the rules to give it before you let it pay](https://lefttoit.com/guides/muse-shopping-rules/).
 
--
+## FAQ
+
+**Is the free version of ChatGPT, Claude or Gemini enough?**
+
+For most people, yes. Pay when you keep hitting the daily limit.
+
+**Does Claude's free plan make slides?**
+
+Yes. Anthropic lists Claude Design, Slides and Docs on the free plan, along with memory and up to 5 projects.
+
+**Which free AI assistant can shop for me in the UK?**
+
+Meta's Muse. It's free in the UK and can book and shop with partner retailers.
 
 ## What to do next
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/ai-free-plans-enough/#prompt)
 
 Use the free plans of all three for two weeks on the things you actually do. If one keeps running out, the cheapest step up is Google AI Plus at £4.49 ([our guide to it](https://lefttoit.com/guides/cheapest-paid-ai-plan/) covers what it gets you). Only go to £20 when you know why you need it. The [£20 plans compared side by side](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/) show what each one adds. Ready-to-paste prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/).
-
--
 
 ## Ask your own assistant
 
@@ -196,7 +208,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/delay-repay-monthly/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Tasks · Money back · Delay Repay · written with AI help (Claude)
 
@@ -60,7 +60,7 @@ Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/ref
 
 Sources: [GWR Delay Repay](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay) and [GOV.UK, passenger compensation](https://www.gov.uk/government/publications/train-operating-companies-passengers-charter-compensation/train-operating-companies-passengers-charter-compensation), both checked 13 Dec.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -153,7 +153,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/delay-repay-monthly/ and do this task for me: Train late? Your assistant claims Delay Repay every month. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/delay-repay-monthly/ and do this task for me: Delay Repay every month. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=trains)
 
@@ -270,7 +270,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

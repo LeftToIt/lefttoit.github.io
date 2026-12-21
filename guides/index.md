@@ -37,7 +37,7 @@ Start here
 
 New to Muse? Start with the code and the tasks Muse offers itself.
 
-- [48 hrs to redeem the code ### Muse invite code How to redeem a Muse invite code in the UK: where to type it (Settings, Redeem invite code), the 48-hour window.Start here](https://lefttoit.com/guides/muse-invite-code/)
+- [48 hrs to redeem the code ### Muse invite code Our code How to redeem a Muse invite code in the UK.Start here](https://lefttoit.com/guides/muse-invite-code/)
 - [1 prompt old accounts in your inbox, with delete pages ### Old accounts sweep My Proton referral link. A copy-and-paste prompt that has your AI assistant list every account that has your email.Privacy](https://lefttoit.com/guides/old-accounts-sweep/)
 - [12 tasks Muse offers you itself ### Muse's own menu of 12 tasks The 12 tasks Muse, Meta's AI assistant, offers you itself, on one page. One line each and a prompt that gets the most from it. UK.Part 1](https://lefttoit.com/guides/muse-menu/)
 
@@ -47,7 +47,7 @@ Which AI?
 
 13 assistants side by side, what the free plans do, the cheapest paid plan, which £20 plan fits you, and how to get good writing out of one.
 
-- [10 of 13 work in the UK. Only Muse is free with nothing else to pay ### Personal AI assistants in the UK compared 13 personal AI assistants compared for the UK: Muse, Alexa+, Copilot, ChatGPT, Claude, Grok Bot, Gemini, Perplexity, Manus, Poke, Lindy and OpenClaw.Compare](https://lefttoit.com/guides/ai-assistants-compared/)
+- [10 of 13 work in the UK. Muse and Manus have free plans ### Personal AI assistants in the UK compared 13 personal AI assistants compared for the UK: Muse, Alexa+, Copilot, ChatGPT, Claude, Grok Bot, Gemini, Perplexity, Manus, Poke, Lindy and OpenClaw.Compare](https://lefttoit.com/guides/ai-assistants-compared/)
 - [Which AI? ### Free AI Can Now Research, Make Slides and Even Shop via WhatsApp Claude, ChatGPT and Gemini free plans compared for UK users, December 2026: what each does free, and when paying is worth it.Which AI?](https://lefttoit.com/guides/ai-free-plans-enough/)
 - [Which AI? ### Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan Google AI Plus is £4.49 a month in the UK. What it adds over free, what it doesn't, and how it compares with ChatGPT Go at £7.Which AI?](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 - [Which AI? ### ChatGPT, Claude or Gemini ChatGPT Plus, Claude Pro and Google AI Pro compared for UK users, December 2026: prices, what each adds, and which fits your day.Which AI?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
@@ -64,21 +64,21 @@ Everyday tasks
 
 Each one: it finds, shows you, checks in, then does it on your go. Bills, travel and money back.
 
-- [Bills ### When does my broadband or mobile contract end? My Vodafone link. Check when your broadband or mobile contract ends, what you will pay next and how to switch.Bills](https://lefttoit.com/guides/broadband-mobile-contract-end/)
-- [Bills ### £1.6 billion a year goes on subscriptions people don't want The government estimates £1.6 billion a year goes on unwanted subscriptions.Bills](https://lefttoit.com/guides/cancel-unused-subscriptions/)
-- [Bills ### Living alone? Get 25% off council tax, and check your band Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
-- [Bills ### Can my car insurance renewal cost more than a new customer… My Admiral link. Since 1 Jan 2022 your renewal can't cost more than a new customer pays (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
+- [Bills ### Contract end date My Vodafone link. Check when your broadband or mobile contract ends, what you will pay next and how to switch.Bills](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+- [Bills ### Cancel unused subscriptions The government estimates £1.6 billion a year goes on unwanted subscriptions.Bills](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+- [Bills ### Council tax check Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
+- [Bills ### Car insurance renewal My Admiral link. Since 1 Jan 2022 your renewal can't cost more than a new customer pays (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
 
 **Show all 17**
 
 - [Bills ### Am I missing a benefit? Check, plus the £150 Warm Home Discount The Warm Home Discount is £150 off your electricity bill this winter (GOV.UK).Bills](https://lefttoit.com/guides/benefits-grants-check/)
-- [Travel ### can my AI assistant shortlist hotels rated 8+ under budget? My Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
-- [Travel ### Your assistant can claim £220 to £520 for each late flight Landed 3+ hours late? UK law pays £220 to £520 each.Travel](https://lefttoit.com/guides/flight-delay-claim/)
+- [Travel ### can my AI assistant shortlist hotels rated 8+ under budget? Our Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
+- [Travel ### Flight delay claim Landed 3+ hours late? UK law pays £220 to £520 each.Travel](https://lefttoit.com/guides/flight-delay-claim/)
 - [Travel ### Can my AI assistant book a restaurant table for me? Yes Copy one prompt: your assistant finds three restaurants with menus, prices and free tables, books your pick.Travel](https://lefttoit.com/guides/book-a-table/)
 - [Money back ### Train 15 minutes late? Delay Repay can pay 25% of your single A monthly task for your AI assistant. It finds last month's train journeys in your email.Money back](https://lefttoit.com/guides/delay-repay-monthly/)
 - [Money back ### Nectar points can go after 12 months with none earned or spent Nectar can close an account with no points earned or spent for 12 months, and the points go with it.Money back](https://lefttoit.com/guides/expiring-points-vouchers/)
-- [Money back ### Myprotein referral code My Myprotein referral code: £15 off a new customer's first order.Money back](https://lefttoit.com/guides/myprotein-referral-code/)
-- [Money back ### Quidco referral My Quidco referral link. £10 bonus once you earn £5 confirmed cashback.Money back](https://lefttoit.com/guides/quidco-referral-code/)
+- [Money back ### Myprotein referral code Our Myprotein referral code: £15 off a new customer's first order.Money back](https://lefttoit.com/guides/myprotein-referral-code/)
+- [Money back ### Quidco referral Our Quidco referral link. £10 bonus once you earn £5 confirmed cashback.Money back](https://lefttoit.com/guides/quidco-referral-code/)
 - [Smart home ### I wish I’d known about Shelly before I bought smart bulbs Write a brief for a registered electrician and a checklist for testing one light.Smart home](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 - [Smart home ### What does your TV cost when it’s off? Measure your TV for a week and put a cost on standby.Smart home](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 - [Smart home ### Window open, heating on Find out if the window and heating overlap often enough for a reminder.Smart home](https://lefttoit.com/guides/shelly-window-open-heating/)
@@ -91,8 +91,8 @@ Codes
 
 Each code page says what you get, what I get, and the task to give your assistant before you buy.
 
-- [£2.50 off your first eSIM ### Airalo referral code Airalo referral code for UK travellers: about £2.50 off your first eSIM.Airalo](https://lefttoit.com/guides/airalo-referral-code/)
-- [£5 off a first Tapo order ### Tapo referral code Tapo referral code UK: £5 off a first order of £40+ at uk.store.tapo.com.Tapo](https://lefttoit.com/guides/tapo-referral-code/)
+- [£2.50 off your first eSIM ### Airalo referral code Our code Airalo referral code for UK travellers: about £2.50 off your first eSIM.Airalo](https://lefttoit.com/guides/airalo-referral-code/)
+- [£5 off a first Tapo order ### Tapo referral code Our code Tapo referral code UK: £5 off a first order of £40+ at uk.store.tapo.com.Tapo](https://lefttoit.com/guides/tapo-referral-code/)
 
 Tasks and builds
 
@@ -138,7 +138,7 @@ More
 - [Guide ### How do I get the right prompt for my AI assistant? Pick a UK money or admin task, tap three rules and copy a ready-to-paste prompt for Muse, ChatGPT.Guide](https://lefttoit.com/guides/prompt-maker/)
 - [Guide ### Which UK sign-up bonuses haven't I claimed yet? UK sign-up bonuses you haven't claimed yet: about £83 left, ranked biggest first.Guide](https://lefttoit.com/guides/sign-up-bonuses/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

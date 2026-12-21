@@ -5,9 +5,7 @@ Updated: 2026-12-19
 
 # Codes and links
 
-Ad: our codes and links. Each card says what you get with ours or going direct. Same price either way.
-
-Came to save money? Start with the free [SIM checker](https://lefttoit.com/phone/) or [energy bill checker](https://lefttoit.com/energy/).
+Ad: our codes and links. Each card shows your bonus. Same price either way.
 
 **How these pay us**
 

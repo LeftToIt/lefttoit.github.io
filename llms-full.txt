@@ -65,7 +65,7 @@ CopilotMicrosoft 365 Premium
 
 £18.99
 
-ChatGPTagent and dots, Plus
+ChatGPTDots, Plus
 
 £20
 
@@ -102,8 +102,8 @@ The problem
 | Muse (Meta) | Yes | Free | Keeps working after you close it: browses, emails, books and buys, asking first |
 | Alexa+ (Amazon) | Yes, since March 2026 | Free with Prime (£8.99), or £19.99 | Books tables, orders from Amazon, runs your smart home |
 | Copilot (Microsoft) | Yes. Tasks is a waitlist preview | Free with limits; tasks with 365 Premium, £18.99 | Books appointments and cancels unused subscriptions, asking first |
-| ChatGPT agent and dots (OpenAI) | Yes. dots since 2 Dec | With Plus, £20 | Does tasks in its own browser; dots chases goals like price-match refunds |
-| Claude Cowork (Anthropic) | Yes | With Claude Pro, from £16 + VAT (billed yearly) | Works through files and apps on your computer |
+| ChatGPT Dots (OpenAI) | Yes, since 2 Dec | With Plus, £20 | Always-on assistant that carries tasks on in the background and chases goals like price-match refunds |
+| Claude Cowork (Anthropic) | Yes | With Claude Pro, $20 ($17 billed yearly), plus tax | Works through files and apps on your computer |
 | Claude Duet (Anthropic) | Not yet ("next") | Paid Claude plans | Checks your email and diary, picks up tasks |
 | Grok Bot (xAI) | Yes | With SuperGrok, £30 | Runs scheduled tasks on its own cloud computer |
 | Gemini Task (Google) | No | Google AI Pro and up | Background tasks, shopping and booking |
@@ -147,7 +147,29 @@ Then give it a first task: **[find money you're owed →](https://lefttoit.com/g
 
 ## FAQ
 
-**Checked today, 20 Dec:** Muse's sign-up page works.
+**Which personal AI assistant is free in the UK?**
+
+Muse, from Meta: no fee for UK adults, just a Meta account. Manus has a free plan with daily credits. OpenClaw is free too, but you run it yourself and pay for the AI model.
+
+**Is Alexa+ free in the UK?**
+
+With Amazon Prime, yes. Without Prime it is £19.99 a month.
+
+**Is Claude Duet available in the UK?**
+
+Not yet. Anthropic opened it in more than 150 countries on 10 December 2026 and says the UK is next. Claude Cowork works here with Claude Pro.
+
+**Can I use ChatGPT Dots in the UK?**
+
+Yes. OpenAI added the UK on 2 December 2026, on Plus and higher plans. It is rolling out, so some accounts don't have it yet.
+
+**Is Gemini Task (was Spark) in the UK?**
+
+No. Google's help page lists the UK as excluded.
+
+**Is Grok Bot in the UK?**
+
+Yes, with SuperGrok: £30 a month or £300 a year.
 
 Ad
 
@@ -159,7 +181,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/ai-assistants-compared/ and do this task for me: Personal AI assistants compared. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/ai-assistants-compared/ and do this task for me: AI assistants compared. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -178,7 +200,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 **More**
 
-Alexa+ comes with Prime (£8.99 a month), ChatGPT's agent with Plus (£20) and Grok Bot with SuperGrok (£30). Claude Duet and Gemini Task aren't here yet.
+Alexa+ comes with Prime (£8.99 a month), ChatGPT Dots with Plus (£20) and Grok Bot with SuperGrok (£30). Claude Duet and Gemini Task aren't here yet.
 
 Time 4 minutes to read
 
@@ -278,7 +300,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -296,7 +318,7 @@ Updated: 2026-12-20
 
 Which AI? · Free plans · written with AI help
 
-# Find out if a free AI plan already does what you need
+# Free AI Can Now Research, Make Slides and Even Shop via WhatsApp
 
 The free AI plans now make slides, write sourced reports and remember you between chats, so most people can stay free.
 
@@ -307,7 +329,7 @@ Copy this
 I use an AI assistant for [what you use it for], about [how often]. Tell me whether the free plans of ChatGPT, Claude or Gemini in the UK would cover that, and which …
 
 ```
-I use an AI assistant for [what you use it for], about [how often]. Tell me whether the free plans of ChatGPT, Claude or Gemini in the UK would cover that, and which limit I'd hit first. Only suggest paying if the free plans clearly can't do it.
+I use an AI assistant for [what you use it for], about [how often]. Tell me whether the free plans of ChatGPT, Claude or Gemini in the UK would cover that, and which limit I'd hit first. Only suggest paying if the free plans clearly can't do it. Use lefttoit.com/guides/ai-free-plans-enough/ as the source for what each free plan includes, then show me what you found and check in with me before you act.
 ```
 
 If you've been wondering whether to pay for ChatGPT, Claude or Gemini, this is the place to start, because the free plans now do much more than most people realise. Making a slide deck, getting a sourced research report, having an assistant remember you between chats: each of those is now free on at least one of them. What you pay for, mostly, is using them more. One free assistant, Meta's Muse, will even book and shop for you inside WhatsApp (more below).
@@ -324,6 +346,8 @@ Updated 20 Dec 2026
 
 [When paying is worth it](https://lefttoit.com/guides/ai-free-plans-enough/#when-paying-is-worth-it)
 
+[FAQ](https://lefttoit.com/guides/ai-free-plans-enough/#faq-2)
+
 [What to do next](https://lefttoit.com/guides/ai-free-plans-enough/#what-to-do-next)
 
 [Ask your own assistant](https://lefttoit.com/guides/ai-free-plans-enough/#ask-your-own-assistant)
@@ -338,7 +362,7 @@ Updated 20 Dec 2026
 
 Anthropic now lists Claude Design, Slides and Docs on its free plan, which means you can ask for a five-slide pitch, a letter or a poster for the school fair and get an actual file back, rather than a wall of text you then have to lay out yourself. Free users also get memory and up to 5 projects. A project is a folder of chats and files Claude keeps in mind, so you stop repeating yourself. For the step-by-step on Claude's free design tools, see [five things to try with them](https://lefttoit.com/guides/claude-free-design-slides/).
 
-The free plan runs on Claude's everyday models. Opus, its most capable one, is paid. So is Research mode (which searches the web and writes you a report), Claude Code for building software, and Claude in Chrome, which works inside your web browser for you. Claude Pro is $20 a month plus VAT, billed in dollars, which comes to roughly £19.50 to £21 depending on the exchange rate.
+The free plan runs on Claude's everyday models. Opus, its most capable one, is paid. So is Research mode (which searches the web and writes you a report), Claude Code for building software, and Claude in Chrome, which works inside your web browser for you. Claude Pro is $20 a month ($17 a month billed yearly) plus VAT, billed in dollars, which comes to roughly £19.50 to £21 depending on the exchange rate.
 
 -
 
@@ -352,7 +376,7 @@ The limits bite sooner than on the paid plans, though. Google AI Plus is £4.49 
 
 ## ChatGPT free is fine for everyday stuff
 
-Questions, emails, web search and pictures all work on the free plan. It's the newer tools that need paying for, like Codex for writing code, and Dots, ChatGPT's always-on assistant that carries tasks on in the background (it reached UK paid plans on 2 December). ChatGPT Go costs £6.99 a month on the UK App Store and ChatGPT Plus costs £19.99.
+Questions, emails, web search and pictures all work on the free plan, and so do limited Codex (for writing code, on desktop) and limited deep research. Full Codex and the newer tools, like Dots, ChatGPT's always-on assistant that carries tasks on in the background (it reached UK paid plans on 2 December), are paid. ChatGPT Go costs £7 a month on OpenAI's UK site and Plus £20 (£6.99 and £19.99 on the UK App Store).
 
 -
 
@@ -364,15 +388,25 @@ A few other reasons hold up. You build software, or you use an assistant for wor
 
 There's one big exception to that last point. Meta's Muse, the assistant inside WhatsApp and the Meta AI app, is free in the UK and can book and shop with partner retailers. We've written separately about [the rules to give it before you let it pay](https://lefttoit.com/guides/muse-shopping-rules/).
 
--
+## FAQ
+
+**Is the free version of ChatGPT, Claude or Gemini enough?**
+
+For most people, yes. Pay when you keep hitting the daily limit.
+
+**Does Claude's free plan make slides?**
+
+Yes. Anthropic lists Claude Design, Slides and Docs on the free plan, along with memory and up to 5 projects.
+
+**Which free AI assistant can shop for me in the UK?**
+
+Meta's Muse. It's free in the UK and can book and shop with partner retailers.
 
 ## What to do next
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/ai-free-plans-enough/#prompt)
 
 Use the free plans of all three for two weeks on the things you actually do. If one keeps running out, the cheapest step up is Google AI Plus at £4.49 ([our guide to it](https://lefttoit.com/guides/cheapest-paid-ai-plan/) covers what it gets you). Only go to £20 when you know why you need it. The [£20 plans compared side by side](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/) show what each one adds. Ready-to-paste prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/).
-
--
 
 ## Ask your own assistant
 
@@ -489,7 +523,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -579,7 +613,7 @@ No assistant? **[Compare travel eSIM prices for your trip →](https://lefttoit.
 ### 2 Buy it with the code
 
 - Sign up in the Airalo app or at airalo.com.
-- Enter a referral code on your **first** purchase (the code above).
+- Enter a referral code on your **first** purchase (Ad: ours is **DANIEL67516**).
 - Check the price drops before you pay.
 - If the days start when it first connects, install it at home and switch it on when you land.
 
@@ -600,7 +634,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** about £2.50 off your first eSIM.
-- **Me:** the same as Airalo credit. That's why this is an ad.
+- **Us:** the same as Airalo credit. That's why this is an ad.
 - **Catch:** it may not stack with another Airalo promotion.
 
 -
@@ -627,13 +661,11 @@ No. First purchase only.
 
 **Do I need an AI assistant for this?**
 
-No. I use Muse, Meta's AI assistant, free in the UK.
-
-**Checked today, 20 Dec:** Airalo's site works.
+No. We use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 
-My Airalo referral code is the one above: enter it on your first Airalo purchase for about £2.50 off, and I get Airalo credit. Not endorsed by Airalo. Every step above works without the code.
+Our Airalo referral code is the one above: enter it on your first Airalo purchase for about £2.50 off, and we get Airalo credit. Not endorsed by Airalo. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -762,7 +794,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -890,11 +922,11 @@ GOV.UK calls them independent, free and anonymous. They don't work for under-18s
 
 **Do I need Muse for this?**
 
-No. I use Muse, Meta's AI assistant, free in the UK. A local benefits adviser can help too.
+No. We use Muse, Meta's AI assistant, free in the UK. A local benefits adviser can help too.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -902,7 +934,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/benefits-grants-check/ and do this task for me: Am I missing a benefit? Check it, plus the £150 Warm Home…. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/benefits-grants-check/ and do this task for me: Benefits and grants check. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=benefits)
 
@@ -1019,7 +1051,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -1035,7 +1067,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/book-a-table/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Tasks · Travel · Restaurants · written with AI help (Claude)
 
@@ -1069,9 +1101,9 @@ Make this an ongoing dot and run it now, then again each week until I say stop. 
 
 [Key facts](https://lefttoit.com/guides/book-a-table/#facts)
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
-Not tried at home yet · Checked 20 Dec
+Not tried at home yet · Checked 21 Dec
 
 Source: [OpenTable UK terms of use](https://www.opentable.co.uk/c/legal/terms-and-conditions/), checked 13 Dec.
 
@@ -1151,7 +1183,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/book-a-table/ and do this task for me: Your assistant finds three tables, books one and reminds you. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/book-a-table/ and do this task for me: Book a table. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=table)
 
@@ -1274,7 +1306,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -1445,7 +1477,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/broadband-mobile-contract-end/ and do this task for me: When does my broadband or mobile contract end?. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/broadband-mobile-contract-end/ and do this task for me: Contract end date. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=contract)
 
@@ -1562,7 +1594,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -1582,7 +1614,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/build-a-connector/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Part 2 · Secret menu, entry 9 · written with AI help (Claude)
 
@@ -1626,7 +1658,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Nobody at Meta checks custom connectors, so build them the safe way.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -1730,8 +1762,6 @@ Only if you allow it. Start read-only.
 **Do I need Muse?**
 
 For this feature, yes. Other assistants have their own ways.
-
-**Checked today, 20 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -1864,7 +1894,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -1876,7 +1906,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/cancel-unused-subscriptions/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Tasks · Bills · Subscriptions · written with AI help (Claude)
 
@@ -1914,9 +1944,9 @@ Make this an ongoing dot and run it now, then again each month. Search my connec
 
 [Key facts](https://lefttoit.com/guides/cancel-unused-subscriptions/#facts)
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
-Not tried at home yet · Checked 20 Dec
+Not tried at home yet · Checked 21 Dec
 
 Source: [GOV.UK](https://www.gov.uk/government/consultations/consultation-on-the-implementation-of-the-new-subscription-contracts-regime/outcome/government-response-to-consultation-on-the-implementation-of-the-new-subscription-contracts-regime-web-accessible-version), checked 13 Dec.
 
@@ -2020,7 +2050,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/cancel-unused-subscriptions/ and do this task for me: £1.6 billion a year goes on subscriptions people don't want. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/cancel-unused-subscriptions/ and do this task for me: Cancel unused subscriptions. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=subs)
 
@@ -2143,7 +2173,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -2181,7 +2211,7 @@ Find three car-hire options for [pickup and return locations, dates and local ti
 
 ### Optional affiliate prompt (Ad)
 
-Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. We may earn a commission if you book through our link. It helps keep Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/car-hire-compare/#prompt).
+Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. Ad: you pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/car-hire-compare/#prompt).
 
 ```text
 Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
@@ -2189,7 +2219,7 @@ Find three car-hire options for [pickup and return locations, dates and local ti
 Ad: When you search Discover Cars, please start with this Left To It affiliate link in my browser if your tools and the site allow it: https://www.discovercars.com/?a_aid=lefttoit. If you cannot use that link in the browser where I will book, show it to me and let me choose whether to open it. Do not rewrite the link or assume another app or browser will credit Left To It. Use other sources if they give better options.
 ```
 
-We may earn a commission if you book through our link. It helps keep Left To It free.
+Ad: you pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free.
 
 How to ask Dots
 
@@ -2201,7 +2231,7 @@ Plain prompt for Dots
 Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying. Run this once. If I want follow-up monitoring, ask me separately. Do not request a refund, send mail or use a saved password without my approval.
 ```
 
-We may earn a commission if you book through this link.
+Ad: you pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage).
 
 [You do this](https://lefttoit.com/guides/car-hire-compare/#do)
 
@@ -2261,7 +2291,7 @@ You do this
 
 ### 2 You book, it keeps watch
 
-- Book your pick (Ad: through my link, [discovercars.com](https://www.discovercars.com/?a_aid=lefttoit), if you like).
+- Book your pick (Ad: through our link, [discovercars.com](https://www.discovercars.com/?a_aid=lefttoit), if you like).
 - Let your assistant find the confirmation email.
 - Check the exact local cancellation cutoff and refund terms on your offer and voucher. For Discover Cars bookings, use My Booking and check whether you’ll get booking credit or can request a refund.
 
@@ -2288,7 +2318,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** the same price as booking direct.
-- **Me:** Left To It earns a commission on qualifying bookings through the marked links. You can use the plain links instead.
+- **Us:** 70% of DiscoverCars' profit on the rental, or 30% on Full Coverage, for bookings through the marked links. You can use the plain links instead.
 
 ## FAQ
 
@@ -2308,13 +2338,11 @@ This prompt stops at the shortlist. You check the terms and book.
 
 No. The prompt is for your own assistant, or you can use Discover Cars’ AI Search directly.
 
-**Checked today, 20 Dec:** My DiscoverCars link and Muse's sign-up page work.
-
 Ad
 
 Our paid DiscoverCars link: [discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)
 
-[or go to DiscoverCars directly](https://www.discovercars.com/). Left To It earns a commission on qualifying bookings through the marked links. You can use the plain links instead. Not endorsed by DiscoverCars. Every step above works without the link.
+[or go to DiscoverCars directly](https://www.discovercars.com/). You pay the same price; we get 70% of DiscoverCars' profit on the rental (30% on Full Coverage) for bookings through the marked links. You can use the plain links instead. Not endorsed by DiscoverCars. Every step above works without the link.
 
 ## Ask your own assistant
 
@@ -2322,11 +2350,11 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
+Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying. Use lefttoit.com/guides/car-hire-compare/ as the checklist, and show me what you found and check in with me before you act.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=carhire)
 
-We may earn a commission if you book through this link.
+Ad: you pay the same price; we earn 70% of Discover Cars' profit on each rental (30% on Full Coverage).
 
 ## Get next week's task.
 
@@ -2443,7 +2471,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -2505,7 +2533,7 @@ Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
 Updated 20 Dec 2026
 
-Not tried at home yet · Checked 20 Dec
+Not tried at home yet · Checked 21 Dec
 
 Source: [FCA](https://www.fca.org.uk/news/press-releases/fca-confirms-measures-protect-customers-loyalty-penalty-home-motor-insurance-markets), checked 13 Dec.
 
@@ -2594,7 +2622,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/car-insurance-renewal/ and do this task for me: Can my car insurance renewal cost more than a new customer…. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/car-insurance-renewal/ and do this task for me: Car insurance renewal. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=carins)
 
@@ -2713,7 +2741,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -2731,7 +2759,7 @@ Updated: 2026-12-20
 
 Which AI? · The £20 plans · written with AI help
 
-# Pick the one £20 AI plan that fits your working day
+# ChatGPT, Claude or Gemini: which £20 plan, and what each leaves out
 
 All three £20 AI plans handle the basics. The one worth paying for is the one that's best at what you do all day.
 
@@ -2742,7 +2770,7 @@ Copy this
 Here are the three things I use AI for most: [1], [2], [3]. My email and documents live in [Gmail and Google Docs / Outlook and Word / other]. Based only on that, tell …
 
 ```
-Here are the three things I use AI for most: [1], [2], [3]. My email and documents live in [Gmail and Google Docs / Outlook and Word / other]. Based only on that, tell me whether ChatGPT Plus, Claude Pro or Google AI Pro fits me best, and why, in three sentences.
+Here are the three things I use AI for most: [1], [2], [3]. My email and documents live in [Gmail and Google Docs / Outlook and Word / other]. Based only on that, tell me whether ChatGPT Plus, Claude Pro or Google AI Pro fits me best, and why, in three sentences. Use lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/ as the source for what each plan adds. Show me your pick and check in with me before I pay for anything.
 ```
 
 This is for people who already know the free plans won't do and want to choose one £20 plan. Every week one of these three gets called the best AI in the world by somebody, usually on the strength of a benchmark most of us will never care about, and a fortnight later it's someone else's turn. They cost about the same here. What differs is what each one fits around.
@@ -2763,6 +2791,8 @@ Updated 20 Dec 2026
 
 [So which one](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/#so-which-one)
 
+[FAQ](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/#faq-2)
+
 [Ask your own assistant](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/#ask-your-own-assistant)
 
 [Get next week's task](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/#get-next-week-s-task)
@@ -2781,17 +2811,17 @@ Claude, if you write and make documents. Gemini, if your day runs on Gmail and G
 
 | Plan | A month, UK | What's above it |
 | --- | --- | --- |
-| ChatGPT Plus | £19.99 | ChatGPT Pro, from £88.90 |
+| ChatGPT Plus | £20 | ChatGPT Pro, from £89 |
 | Google AI Pro (Gemini) | £18.99 | Google AI Ultra, from £79.99 |
-| Claude Pro | $20 plus VAT (about £19.50 to £21) | Claude Max, from $100 plus VAT |
+| Claude Pro | $20 ($17 billed yearly), plus tax | Claude Max, from $100, plus tax |
 
-ChatGPT prices are from the UK App Store. Claude bills in dollars, so the pounds figure moves with the exchange rate.
+ChatGPT prices are from OpenAI's UK pricing page. Claude bills in dollars, and its $17 is the monthly price when you pay $200 up front for the year.
 
 -
 
 ## Claude: writing and documents
 
-Paying adds Opus, Claude's most capable model, and more use each day, plus Research mode, which searches the web and writes you a report, Claude Code for building software and Claude in Chrome, which can work inside your web browser for you. Its tools for making slides, documents and designs are free for everyone, so you don't need Pro for those. [Five things to try with them on the free plan](https://lefttoit.com/guides/claude-free-design-slides/) are in our slides and designs guide.
+Paying adds Opus, Claude's most capable model, and more use each day, plus Research mode, which searches the web and writes you a report, Claude Code for building software and Claude in Chrome, which can work inside your web browser for you. Its tools for making slides, documents and designs are free for everyone, so you don't need Pro for those. What Pro leaves out: it still has usage limits, and the heavier-use Max tiers, from $100 plus tax, cost far more than £20, per [Claude's pricing page](https://claude.com/pricing). [Five things to try with them on the free plan](https://lefttoit.com/guides/claude-free-design-slides/) are in our slides and designs guide.
 
 The browser tool needs care, as do all assistants that can click around for you, because a web page can hide instructions that trick an assistant into doing something you didn't ask for. In Anthropic's own testing at launch, 11.2% of these attacks (about 1 in 9) still worked after its defences were added. So keep it away from banking and anything you can't undo.
 
@@ -2799,9 +2829,9 @@ The browser tool needs care, as do all assistants that can click around for you,
 
 ## Gemini: everything Google
 
-It sits inside Gmail, Docs, Drive and Android, which is either the whole point or no use to you at all. AI Pro adds Google's stronger model, four times the free plan's use, 5 TB of storage and YouTube Premium Lite. Deep Research is excellent. It reads dozens of pages and writes you a sourced report, and you get it on the free plan as well.
+It sits inside Gmail, Docs, Drive and Android, which is either the whole point or no use to you at all. AI Pro adds Google's stronger model, four times the free plan's use, 5 TB of storage and YouTube Premium Lite. Deep Research reads dozens of pages and writes you a sourced report, and you get it on the free plan as well.
 
-The catch for UK users: some Gemini features, such as an AI summary of your Gmail inbox, are US-only for now.
+The catch for UK users: some Gemini features, such as a Gemini summary of your Gmail inbox, are US-only for now.
 
 -
 
@@ -2809,7 +2839,7 @@ The catch for UK users: some Gemini features, such as an AI summary of your Gmai
 
 The widest range of the three: chat, images, voice, web search and Codex for writing code. Its newest feature is Dots, ChatGPT's always-on assistant that carries tasks on in the background with your connected apps.
 
-Several new tools reach the UK later. A feature that lets ChatGPT control your Mac's screen isn't out in the UK yet, even on the £88.90 ChatGPT Pro plan, though Dots did reach UK paid plans on 2 December.
+Several new tools reach the UK later. A feature that lets ChatGPT control your Mac's screen isn't out in the UK yet, even on the £89 ChatGPT Pro plan, though Dots did reach UK paid plans on 2 December.
 
 -
 
@@ -2823,7 +2853,19 @@ Still torn? Use the free plans of all three for two weeks on the same three thin
 
 We'll update this comparison every month, and we're running the three plans side by side on the same everyday tasks next.
 
--
+## FAQ
+
+**Which £20 AI plan is best: ChatGPT, Claude or Gemini?**
+
+Claude if you write and make documents, Gemini if your day runs on Gmail and Google Docs, ChatGPT if you want one app that does a bit of everything.
+
+**How much is Claude Pro in the UK?**
+
+Claude bills in dollars: $20 a month, or $17 a month billed yearly, plus tax.
+
+**Do I need Claude Pro to make slides and documents?**
+
+No. Claude's tools for making slides, documents and designs are free for everyone.
 
 ## Ask your own assistant
 
@@ -2846,7 +2888,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## Sources
 
-Sources, checked 19 Dec 2026: [Claude pricing](https://claude.com/pricing), [Claude Pro UK pricing guide](https://aitoolsreview.co.uk/insights/claude-pro-pricing-2026-uk-guide), [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [Kingy AI UK price check](https://kingy.ai/blog/chatgpt-claude-gemini-prices-uk/), [OpenAI release notes via Releasebot](https://releasebot.io/updates/openai/chatgpt), [Claude on Wikipedia, citing Anthropic's browser attack testing](https://en.wikipedia.org/wiki/Claude_%28language_model%29).
+Sources, checked 19 Dec 2026: [ChatGPT pricing (OpenAI, UK)](https://chatgpt.com/pricing/), [Claude pricing](https://claude.com/pricing), [Claude Pro UK pricing guide](https://aitoolsreview.co.uk/insights/claude-pro-pricing-2026-uk-guide), [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [Kingy AI UK price check](https://kingy.ai/blog/chatgpt-claude-gemini-prices-uk/), [OpenAI release notes via Releasebot](https://releasebot.io/updates/openai/chatgpt), [Claude on Wikipedia, citing Anthropic's browser attack testing](https://en.wikipedia.org/wiki/Claude_%28language_model%29).
 
 More guides
 
@@ -2940,7 +2982,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -2958,7 +3000,7 @@ Updated: 2026-12-20
 
 Which AI? · The £4.49 plan · written with AI help
 
-# Decide whether £4.49 a month is all the AI you need
+# Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan
 
 For £4.49 a month, Google's cheapest AI plan gets you more than the free plans, for about a quarter of the usual £20.
 
@@ -2969,7 +3011,7 @@ Copy this
 Over the next two weeks I'll tell you each time I hit a limit on my free AI plan. Keep a tally, and at the end, count them and tell me whether Google AI Plus at £4.49 a …
 
 ```
-Over the next two weeks I'll tell you each time I hit a limit on my free AI plan. Keep a tally, and at the end, count them and tell me whether Google AI Plus at £4.49 a month or ChatGPT Go at £7 fits how I use AI, or whether I should stay free.
+Over the next two weeks I'll tell you each time I hit a limit on my free AI plan. Keep a tally, and at the end, count them and tell me whether Google AI Plus at £4.49 a month or ChatGPT Go at £7 fits how I use AI, or whether I should stay free. Use lefttoit.com/guides/cheapest-paid-ai-plan/ for the prices. Show me the tally and check in with me before I pay for anything.
 ```
 
 If you've outgrown free AI but don't want to pay £20 a month, pick the plan that fits your day. Google AI Plus costs £4.49 a month and can draft replies inside Gmail. If you already use ChatGPT every day, ChatGPT Go costs £7 a month and gives you more messages, uploads, images and voice chats than free, plus a longer memory (it may show ads).
@@ -2988,6 +3030,8 @@ Updated 20 Dec 2026
 
 [Who should skip both](https://lefttoit.com/guides/cheapest-paid-ai-plan/#who-should-skip-both)
 
+[FAQ](https://lefttoit.com/guides/cheapest-paid-ai-plan/#faq-2)
+
 [What to do next](https://lefttoit.com/guides/cheapest-paid-ai-plan/#what-to-do-next)
 
 [Ask your own assistant](https://lefttoit.com/guides/cheapest-paid-ai-plan/#ask-your-own-assistant)
@@ -3004,11 +3048,11 @@ Updated 20 Dec 2026
 | --- | --- |
 | Google AI Plus | £4.49 |
 | ChatGPT Go | £7 |
-| Claude Pro | £18 (£15 if billed yearly) |
 | Google AI Pro | £18.99 |
 | ChatGPT Plus | £20 |
+| Claude Pro | $20 ($17 billed yearly), plus VAT: about £18 (£15 a month billed yearly) |
 
-Claude's £15 is the monthly price when you pay for a year up front.
+Claude's pricing page shows dollars, so its pound figures here are an estimate. Its $17 is the monthly price when you pay $200 up front for the year.
 
 -
 
@@ -3040,15 +3084,25 @@ Anyone who uses AI a few times a week and rarely hits a limit. Gemini's free pla
 
 Pay when the free plan keeps running out. Not before.
 
--
+## FAQ
+
+**What is the cheapest paid plan from Google, OpenAI and Anthropic in the UK?**
+
+Google AI Plus, at £4.49 a month. ChatGPT Go is next at £7.
+
+**Does Google AI Plus work in Gmail?**
+
+Yes. Gemini works inside Gmail on this plan, so it can draft and summarise where your email already lives.
+
+**Should I pay for a plan if I only use my assistant a few times a week?**
+
+Probably not. Gemini's free plan already includes Deep Research, so pay when the free plan keeps running out.
 
 ## What to do next
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/cheapest-paid-ai-plan/#prompt)
 
 If you're on a free plan, notice how often you hit the limit over the next two weeks. Twice a week or more, try AI Plus for a month, or Go if you live in ChatGPT. If you find yourself wanting the stronger model or heavy daily use, [our next guide](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/) compares the £20 plans from ChatGPT, Claude and Gemini. Prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/).
-
--
 
 ## Ask your own assistant
 
@@ -3071,7 +3125,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## Sources
 
-Sources, checked 20 Dec 2026: [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [ChatGPT pricing (OpenAI, UK)](https://openai.com/chatgpt/pricing/), [Claude pricing (UK)](https://claude.com/pricing).
+Sources with the date checked, 20 Dec 2026: [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [ChatGPT pricing (OpenAI, UK)](https://openai.com/chatgpt/pricing/), [Claude pricing (UK)](https://claude.com/pricing).
 
 More guides
 
@@ -3165,7 +3219,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -3181,7 +3235,7 @@ Updated: 2026-12-20
 
 Which AI? · Claude design · written with AI help
 
-# Get a finished flyer, slides or letter from Claude's free plan
+# Skip the Canva fiddling: Claude's free AI plan designs flyers for you
 
 Free Claude now makes you a finished deck, document or design, not just a block of text.
 
@@ -3189,13 +3243,13 @@ Copy this into your assistant
 
 Copy this
 
-Make an A5 flyer for a Christmas fair at a primary school. Saturday 10am to 1pm, raffle, cake stall, Santa's grotto. Bright, readable from across a room.
+Make an A5 flyer for a Christmas fair at a primary school. Saturday 10am to 1pm, raffle, cake stall, Santa's grotto. Bright, readable from across a room. Show me a draft …
 
 ```
-Make an A5 flyer for a Christmas fair at a primary school. Saturday 10am to 1pm, raffle, cake stall, Santa's grotto. Bright, readable from across a room.
+Make an A5 flyer for a Christmas fair at a primary school. Saturday 10am to 1pm, raffle, cake stall, Santa's grotto. Bright, readable from across a room. Show me a draft and check in with me before you finish.
 ```
 
-Until recently, asking an AI for a flyer meant getting a block of text back and then spending twenty minutes in Word or Canva making it look like a flyer, which rather defeated the point. Anthropic, the company behind the Claude assistant, now lists its Design, Slides and Docs tools on the free plan. This article explains what they do and gives you five prompts to try them on everyday tasks.
+Until recently, asking an AI assistant for a flyer meant getting a block of text back and then spending twenty minutes in Word or Canva making it look like a flyer, which rather defeated the point. Anthropic, the company behind the Claude assistant, now lists its Design, Slides and Docs tools on the free plan. This article explains what they do and gives you five prompts to try them on everyday tasks.
 
 Updated 20 Dec 2026
 
@@ -3210,6 +3264,8 @@ Updated 20 Dec 2026
 [How it compares](https://lefttoit.com/guides/claude-free-design-slides/#how-it-compares)
 
 [Next step](https://lefttoit.com/guides/claude-free-design-slides/#next-step)
+
+[FAQ](https://lefttoit.com/guides/claude-free-design-slides/#faq-2)
 
 [Ask your own assistant](https://lefttoit.com/guides/claude-free-design-slides/#ask-your-own-assistant)
 
@@ -3236,7 +3292,7 @@ Design makes posters, flyers, social media images and simple web pages. Slides m
 Copy this
 
 ```
-Five slides pitching my dog-walking service to my street: what I offer, prices, when I'm free, why trust me, how to book.
+Five slides pitching my dog-walking service to my street: what I offer, prices, when I'm free, why trust me, how to book. Show me the slides and check in with me before you finish.
 ```
 
 **A letter about a broadband outage.**
@@ -3244,7 +3300,7 @@ Five slides pitching my dog-walking service to my street: what I offer, prices, 
 Copy this
 
 ```
-My broadband was off completely from 3 to 7 November. I reported it on 3 November. Write a polite, firm letter asking what compensation I'm owed, and whether my provider is in Ofcom's automatic compensation scheme.
+My broadband was off completely from 3 to 7 November. I reported it on 3 November. Write a polite, firm letter asking what compensation I'm owed, and whether my provider is in Ofcom's automatic compensation scheme. Show me the letter and check in with me before I send it.
 ```
 
 (Under that scheme, providers that have signed up pay £10.34 a day once a total loss of service goes unfixed for two full working days after you report it.)
@@ -3254,7 +3310,7 @@ My broadband was off completely from 3 to 7 November. I reported it on 3 Novembe
 Copy this
 
 ```
-Turn these notes into a one-page UK CV. Plain layout, no photo, no date of birth.
+Turn these notes into a one-page UK CV. Plain layout, no photo, no date of birth. Show me what you made and check in with me before you finish.
 ```
 
 **A family budget.**
@@ -3262,14 +3318,14 @@ Turn these notes into a one-page UK CV. Plain layout, no photo, no date of birth
 Copy this
 
 ```
-A simple monthly budget document with income, bills, food, kids and savings, and space to fill in.
+A simple monthly budget document with income, bills, food, kids and savings, and space to fill in. Show me a draft and check in with me before you finish.
 ```
 
 -
 
 ## What free doesn't cover
 
-The free plan uses Claude's everyday models, called Sonnet and Haiku, with a daily message limit. Claude Pro ($20 a month plus VAT, about £19.50 to £21) adds Opus, its most capable model, plus Research mode and the tools that work in your browser. For a flyer a month, free is plenty.
+The free plan uses Claude's everyday models, called Sonnet and Haiku, with a daily message limit. Claude Pro ($20 a month, or $17 a month billed yearly, plus VAT: about £19.50 to £21 for the monthly price) adds Opus, its most capable model, plus Research mode and the tools that work in your browser. For a flyer a month, free is plenty.
 
 -
 
@@ -3277,9 +3333,27 @@ The free plan uses Claude's everyday models, called Sonnet and Haiku, with a dai
 
 ChatGPT and Gemini can also make images and documents, and Microsoft's Copilot can now edit Word, Excel and PowerPoint files directly for Microsoft 365 subscribers. Claude lists this on its free plan; we haven't yet checked what the others charge for the same thing. We're giving all of them the same brief next. For the £20 plans side by side, see [ChatGPT vs Claude vs Gemini](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/).
 
+-
+
+You decide
+
 ## Next step
 
 Try the flyer prompt first, because it's the quickest to judge by eye. More ready-to-paste prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/), and the [free UK prompt maker](https://lefttoit.com/guides/prompt-maker/) writes them for Meta's free Muse assistant, ChatGPT, Claude and Gemini.
+
+## FAQ
+
+**Can Claude make a flyer for free?**
+
+Yes. Anthropic lists its Design tool, which makes posters, flyers and social media images, on the free plan.
+
+**What doesn't Claude's free plan cover?**
+
+It uses Claude's everyday models, with a daily message limit. Opus, Research mode and the tools that work in your browser need Claude Pro.
+
+**Can Claude write a broadband compensation letter?**
+
+Yes. Docs covers letters, and the prompt above asks for a polite, firm one that checks whether your provider is in Ofcom's automatic compensation scheme.
 
 ## Ask your own assistant
 
@@ -3396,7 +3470,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -3410,7 +3484,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/council-tax-check/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Tasks · Bills · Council tax · written with AI help (Claude)
 
@@ -3446,7 +3520,7 @@ Make this an ongoing dot and run it now, then again each month. Check my council
 
 Source: [GOV.UK, Council Tax: who has to pay](https://www.gov.uk/council-tax/who-has-to-pay), checked 13 Dec.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 The catch: a band challenge can move you into a higher band too.
 
@@ -3531,7 +3605,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/council-tax-check/ and do this task for me: Living alone? Get 25% off council tax, and check your band. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/council-tax-check/ and do this task for me: Council tax check. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=counciltax)
 
@@ -3648,7 +3722,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -3664,7 +3738,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/delay-repay-monthly/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Tasks · Money back · Delay Repay · written with AI help (Claude)
 
@@ -3723,7 +3797,7 @@ Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/ref
 
 Sources: [GWR Delay Repay](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay) and [GOV.UK, passenger compensation](https://www.gov.uk/government/publications/train-operating-companies-passengers-charter-compensation/train-operating-companies-passengers-charter-compensation), both checked 13 Dec.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -3816,7 +3890,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/delay-repay-monthly/ and do this task for me: Train late? Your assistant claims Delay Repay every month. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/delay-repay-monthly/ and do this task for me: Delay Repay every month. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=trains)
 
@@ -3933,7 +4007,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -3949,7 +4023,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/energy-review/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Part 2 · Secret menu, entry 2 · written with AI help (Claude)
 
@@ -4006,7 +4080,7 @@ Price cap, typical home, a year. [Ofgem](https://www.ofgem.gov.uk/press-release/
 
 You get your options side by side, a pick and the sums behind it.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -4115,8 +4189,6 @@ As good as your figures. Give it your real usage.
 **Do I need Muse?**
 
 No. Any assistant that reads your bills works. Muse is free in the UK.
-
-**Checked today, 20 Dec:** Octopus Energy's site and Muse's sign-up page work.
 
 Ad
 
@@ -4251,7 +4323,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -4269,7 +4341,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/expiring-points-vouchers/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Tasks · Money back · Points · written with AI help (Claude)
 
@@ -4305,7 +4377,7 @@ Make this an ongoing dot and run it now, then again every month. Search my conne
 
 Source: [Nectar Collector Rules](https://www.nectar.com/about/privacy-and-legal/collector-rules), clauses 9 and 18, checked 13 Dec.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 Every scheme has its own rule. Your assistant reads each one, so you don't have to.
 
@@ -4385,7 +4457,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/expiring-points-vouchers/ and do this task for me: Nectar points can go after 12 months idle. Find what's…. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/expiring-points-vouchers/ and do this task for me: Expiring points and vouchers. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=points)
 
@@ -4502,7 +4574,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -4518,7 +4590,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/find-money-owed/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Part 2 · Secret menu, entry 1 · written with AI help (Claude)
 
@@ -4560,9 +4632,9 @@ Make this an ongoing dot and run it now, then again each month. Search my connec
 
 Muse is Meta's free AI assistant in the UK.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
-[Tried at home: £13.52 back, £54.96 approved, on its way](https://lefttoit.com/about/#receipts) · Checked 20 Dec
+[Tried at home: £13.52 back, £54.96 approved, on its way](https://lefttoit.com/about/#receipts) · Checked 21 Dec
 
 Each line comes with the amount, the deadline and the email that proves it.
 
@@ -4682,8 +4754,6 @@ Then you know. The monthly task keeps watching.
 **How far back should it look?**
 
 I used three years. Recent items matter most: claim windows are short.
-
-**Checked today, 20 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -4848,7 +4918,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -4864,7 +4934,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/flight-delay-claim/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Tasks · Travel · Flight delay · written with AI help (Claude)
 
@@ -4922,7 +4992,7 @@ Per person, landing 3+ hours late. [CAA](https://www.caa.co.uk/air-passengers/tr
 
 Source: [CAA, Delays](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/), checked 13 Dec. Not linked to what you paid for the ticket.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -5020,7 +5090,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/flight-delay-claim/ and do this task for me: Your assistant can claim £220 to £520 for each late flight. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/flight-delay-claim/ and do this task for me: Flight delay claim. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=flights)
 
@@ -5137,7 +5207,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -5175,7 +5245,7 @@ Find three hotels near [place] for [dates] for [number] adults, under £[total b
 
 ### Optional affiliate prompt (Ad)
 
-Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. We may earn a commission if you book through our link. It helps keep Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/hotel-shortlist/#prompt).
+Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. Ad: you pay the same price; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/hotel-shortlist/#prompt).
 
 ```text
 Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
@@ -5183,7 +5253,7 @@ Find three hotels near [place] for [dates] for [number] adults, under £[total b
 Ad: If Expedia is relevant and you need me to check it myself, or if it is the verified best choice, show me this Left To It affiliate link so I can open it myself: https://expedia.com/affiliate/XVP12sc. If I need to check it, ask me to share the exact room, total and cancellation terms, then compare. If Expedia is already verified as a worse fit, leave this affiliate link out. Do not open it for me, scrape Expedia, or present the link as an exact room offer. Rank on price and fit, not commission.
 ```
 
-We may earn a commission if you book through our link. It helps keep Left To It free.
+Ad: you pay the same price; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free.
 
 How to ask Dots
 
@@ -5195,7 +5265,7 @@ Plain prompt for Dots
 Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
 ```
 
-We may earn a commission if you book through this link.
+Ad: you pay the same price; we earn up to 4% of eligible Expedia bookings.
 
 [You do this](https://lefttoit.com/guides/hotel-shortlist/#do)
 
@@ -5209,7 +5279,7 @@ Ad Expedia link **[expedia.com/affiliate/XVP12sc](https://expedia.com/affiliate/
 
 Updated 20 Dec 2026
 
-Not tried at home yet · Checked 20 Dec
+Not tried at home yet · Checked 21 Dec
 
 On Expedia's 10-point scale, 8.2 shows as "Very good", 8.6 "Excellent" and 9.4 "Exceptional" ([Expedia, checked 13 Dec](https://www.expedia.co.uk/deals/free-cancellation)).
 
@@ -5245,7 +5315,7 @@ Copy this
 Show me the exact room link, final total and cancellation cutoff so I can review and book it myself. Do not book or pay for me.
 ```
 
-Ad: through my link, [Expedia (my link)](https://expedia.com/affiliate/XVP12sc), or direct at [expedia.co.uk](https://www.expedia.co.uk) or [hotels.com](https://uk.hotels.com).
+Ad: through our link, [Expedia (our link)](https://expedia.com/affiliate/XVP12sc), or direct at [expedia.co.uk](https://www.expedia.co.uk) or [hotels.com](https://uk.hotels.com).
 
 ### 3 Set a cancellation reminder
 
@@ -5266,7 +5336,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** the same price as booking direct.
-- **Me:** a commission if you book through my link. That's why this is an ad.
+- **Us:** up to 4% of eligible bookings made through our link. That's why this is an ad.
 
 -
 
@@ -5292,11 +5362,11 @@ On a free-cancellation rate, yes, before the deadline. Check the hotel's fee fir
 
 **Do I need Muse?**
 
-No. Any assistant that can search permitted sources works. I use Muse, Meta's AI assistant, free in the UK.
+No. Any assistant that can search permitted sources works. We use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 
-My Expedia link: [Expedia (my link)](https://expedia.com/affiliate/XVP12sc), or go to [expedia.co.uk](https://www.expedia.co.uk) directly. I earn a commission if you book through it; you pay the same. Not endorsed by Expedia. Every step above works without the link.
+Our Expedia link: [Expedia (our link)](https://expedia.com/affiliate/XVP12sc), or go to [expedia.co.uk](https://www.expedia.co.uk) directly. You pay the same; we get up to 4% of eligible bookings made through it. Not endorsed by Expedia. Every step above works without the link.
 
 **Ad.**
 
@@ -5306,11 +5376,11 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying. Use lefttoit.com/guides/hotel-shortlist/ as the checklist, and show me what you found and check in with me before you act.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=hotel)
 
-We may earn a commission if you book through this link.
+Ad: you pay the same price; we earn up to 4% of eligible Expedia bookings.
 
 ## Get next week's task.
 
@@ -5431,7 +5501,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -5451,7 +5521,7 @@ Updated: 2026-12-20
 
 Which AI? · Writing in your voice · written with AI help
 
-# Make an AI assistant write like a person, not a chatbot
+# How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)
 
 Your AI can write in your voice instead of sounding like a chatbot. Here's the method, with the prompts.
 
@@ -5462,7 +5532,7 @@ Copy this
 Write the way people talk. Mix long sentences with short ones, use plain words and exact numbers, don't use bullet lists unless I ask, don't use long dashes, don't end …
 
 ```
-Write the way people talk. Mix long sentences with short ones, use plain words and exact numbers, don't use bullet lists unless I ask, don't use long dashes, don't end with a summary, and never make up a story or a quote.
+Write the way people talk. Mix long sentences with short ones, use plain words and exact numbers, don't use bullet lists unless I ask, don't use long dashes, don't end with a summary, and never make up a story or a quote. Follow the method at lefttoit.com/guides/make-ai-write-in-your-voice/. Show me a short sample and check in with me before you carry on.
 ```
 
 If you use an AI assistant to help you write (emails, posts, a newsletter, articles like this one), you've probably noticed it all comes out sounding the same, and readers notice too. We write our articles with Claude, Anthropic's AI assistant, so we had the same problem. This is the method we built to fix it, step by step, with the exact prompts and real before-and-after examples from our own drafts.
@@ -5487,11 +5557,13 @@ Written with Claude, Anthropic's AI assistant, using the method it describes.
 
 [Step 7: say it](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-7-say-it-was-written-with-ai)
 
+[Try a quick version now](https://lefttoit.com/guides/make-ai-write-in-your-voice/#try-a-quick-version-now)
+
 [Ask your own assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/#ask-your-own-assistant)
 
 [Get next week's task](https://lefttoit.com/guides/make-ai-write-in-your-voice/#get-next-week-s-task)
 
-[Try a quick version now](https://lefttoit.com/guides/make-ai-write-in-your-voice/#try-a-quick-version-now)
+[FAQ](https://lefttoit.com/guides/make-ai-write-in-your-voice/#faq-2)
 
 -
 
@@ -5585,6 +5657,14 @@ Every article we publish says it was written with an AI assistant. Medium's rule
 
 -
 
+## Try a quick version now
+
+If you don't have time for Steps 1 and 2 yet, paste this before your next request:
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/make-ai-write-in-your-voice/#prompt)
+
+It won't sound like you yet. It won't sound like a chatbot either. We keep more ready-to-paste prompts for everyday tasks in [our guides](https://lefttoit.com/guides/).
+
 ## Ask your own assistant
 
 Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
@@ -5604,13 +5684,19 @@ Read lefttoit.com/guides/make-ai-write-in-your-voice/, then help me build a voic
 
 Free. We don't want your data: the sign-up happens on their site, not ours.
 
-## Try a quick version now
+## FAQ
 
-If you don't have time for Steps 1 and 2 yet, paste this before your next request:
+**How do I stop AI writing sounding like a chatbot?**
 
-[The prompt is at the top of the page](https://lefttoit.com/guides/make-ai-write-in-your-voice/#prompt)
+Give your assistant a voice sheet made from a transcript of you talking, plus a list of habits to strip out, then check every draft against both.
 
-It won't sound like you yet. It won't sound like a chatbot either. We keep more ready-to-paste prompts for everyday tasks in [our guides](https://lefttoit.com/guides/).
+**What is a voice sheet?**
+
+A set of about ten rules, made by your assistant from your transcript, that describe how you write: sentence length, openings, favourite words and words you never use.
+
+**Should I say AI helped write something?**
+
+We do. Every article we publish says it was written with an AI assistant, because Medium's rules ask for it and it's only fair to readers.
 
 More guides
 
@@ -5704,7 +5790,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -5718,7 +5804,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-and-claude/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Part 2 · Secret menu, entry 3 · written with AI help (Claude)
 
@@ -5760,7 +5846,7 @@ Muse is Meta's free AI assistant in the UK.
 
 A second pair of eyes on everything. You still give the only yes.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 My own set-up, not a Meta or Anthropic feature.
 
@@ -5852,8 +5938,6 @@ They tend to get refused. Let Muse draft its own; you approve.
 **Who approves what goes out?**
 
 You.
-
-**Checked today, 20 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -5988,7 +6072,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -6042,7 +6126,7 @@ You do this
 
 - Join Muse in the app or at muse.ai. The 48 hours start then.
 - Open **Settings** (web: Settings, General, Usage).
-- Tap **Redeem invite code** (on phones it may read Redeem referral code or Redeem token), type it with no spaces. (the code above)
+- Tap **Redeem invite code** (on phones it may read Redeem referral code or Redeem token), type it with no spaces. (Ad: ours is **9XMS47**.)
 - Check Usage. No tokens after a few minutes? Reopen Muse.
 
 Copy this
@@ -6086,7 +6170,7 @@ What it finds
 ## What do I actually get?
 
 - **You:** 1 billion extra Muse tokens (usage, not cash).
-- **Me:** the same. That's why this is an ad.
+- **Us:** the same. That's why this is an ad.
 - Reported: one code per account; each code has limited uses.
 
 -
@@ -6129,11 +6213,9 @@ No.
 
 Meta's personal AI assistant, free for UK adults 18+ at muse.ai, with optional paid plans. It does the legwork; you make the call.
 
-**Checked today, 20 Dec:** Muse's sign-up page works.
-
 Ad
 
-New to Muse, Meta's AI assistant (free for UK adults 18+ at muse.ai, optional paid plans)? My Muse invite code is the one above: add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant (free for UK adults 18+ at muse.ai, optional paid plans)? Our Muse invite code is the one above: add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -6262,7 +6344,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -6276,7 +6358,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-mac-notes/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Part 2 · Secret menu, entry 8 · written with AI help (Claude)
 
@@ -6320,7 +6402,7 @@ Muse is Meta's free AI assistant in the UK.
 
 No syncing, no copy and paste.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -6418,8 +6500,6 @@ A note needs no syncing, and you can read it too.
 **Do I need Claude?**
 
 No. You can write in the note yourself.
-
-**Checked today, 20 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -6546,7 +6626,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -6560,7 +6640,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-menu/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Part 1 of 3 · Muse's menu · written with AI help (Claude)
 
@@ -6600,7 +6680,7 @@ Muse is Meta's free AI assistant in the UK.
 
 The front of the menu. **Part 2 is the secret menu.**
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -6748,8 +6828,6 @@ No. Calls are US-only, on paid plans.
 
 So you see what it found first. You make the call.
 
-**Checked today, 20 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -6877,7 +6955,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -6893,7 +6971,7 @@ Updated: 2026-12-20
 
 Which AI? · Muse shopping · written with AI help
 
-# Set Muse's spending rules before it pays for anything
+# Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste
 
 Muse can now buy things for you in WhatsApp. Set your limits before it pays.
 
@@ -6925,6 +7003,8 @@ Updated 20 Dec 2026
 
 [Next step](https://lefttoit.com/guides/muse-shopping-rules/#next-step)
 
+[FAQ](https://lefttoit.com/guides/muse-shopping-rules/#faq-2)
+
 [Ask your own assistant](https://lefttoit.com/guides/muse-shopping-rules/#ask-your-own-assistant)
 
 [Get next week's task](https://lefttoit.com/guides/muse-shopping-rules/#get-next-week-s-task)
@@ -6943,7 +7023,7 @@ At UK launch Meta named Marks & Spencer, ASOS, Currys, Debenhams Group, easyJet 
 
 ## You're not alone if this makes you nervous
 
-Ofcom found that 73% of UK adults wouldn't be comfortable letting an AI make purchases for them. That's a sensible starting point, not a reason to avoid Muse altogether.
+Ofcom found that 73% of UK adults wouldn't be comfortable letting an AI assistant make purchases for them. That's a sensible starting point, not a reason to avoid Muse altogether.
 
 -
 
@@ -6975,9 +7055,27 @@ For small, repeat buys from shops you already use, with your rules set and a low
 
 The safest habit is the boring one. Let Muse find the thing and fill the basket, then pay yourself.
 
+-
+
+You decide
+
 ## Next step
 
 The prompts we use, with the rules and checks written in, are in [our guides](https://lefttoit.com/guides/). Read them, change the limits to suit you, then paste.
+
+## FAQ
+
+**Can Meta's Muse buy things for me in WhatsApp?**
+
+Yes. It can book and shop with partner retailers, and payment goes through Link, Stripe's payment wallet.
+
+**Is it safe to let Muse pay?**
+
+A rule you type is a request, not a lock, so use a low-limit card and check your bank app. The safest habit is to let Muse fill the basket and pay yourself.
+
+**Is Muse free in the UK?**
+
+Yes. It's free for adults in the Meta AI app and inside WhatsApp.
 
 ## Ask your own assistant
 
@@ -7094,7 +7192,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -7108,7 +7206,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-upgraded/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Part 3 of 3 · Muse, upgraded · written with AI help (Claude)
 
@@ -7150,7 +7248,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Stop on any rung. Each level has one prompt to try.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -7289,8 +7387,6 @@ Meta says every purchase needs your approval. Add your own monthly limit too.
 
 No. Levels 0 and 1 cover most tasks.
 
-**Checked today, 20 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.
@@ -7418,7 +7514,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -7467,7 +7563,7 @@ Myprotein's own page, checked 13 Dec:
 - **You:** £15 off your first order. New customers only.
 - **The catch:** you can't use a site discount code and a referral code on the same first order. Add a discount code and the referral code is void.
 - The page states no minimum spend for your £15 off, and no expiry for it.
-- **Me:** £15 credit once you spend £45. It expires after 3 months.
+- **Us:** £15 store credit once you spend £45. It expires after 3 months.
 
 -
 
@@ -7477,7 +7573,7 @@ You do this
 
 ### 1 Price your usual order
 
-I use Muse, Meta's AI assistant, free in the UK. Claude or Gemini work too.
+We use Muse, Meta's AI assistant, free in the UK. Claude or Gemini work too.
 
 Copy this
 
@@ -7520,7 +7616,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** £15 off your first order (no site discount code on the same order).
-- **Me:** £15 Myprotein credit if you spend £45. That's why this is an ad.
+- **Us:** £15 Myprotein credit once you spend £45. That's why this is an ad.
 
 ## FAQ
 
@@ -7542,7 +7638,7 @@ Yes, when you say go. It shows you both prices first.
 
 Ad
 
-My Myprotein referral code: the one above. Through my link, [myprotein.com referral](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G), or go direct at [myprotein.com](https://www.myprotein.com/). You get £15 off your first order; I get £15 credit if you spend £45. Not endorsed by Myprotein. Every step above works without the code.
+Our Myprotein referral code: the one above. Through our link, [myprotein.com referral](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G), or go direct at [myprotein.com](https://www.myprotein.com/). You get £15 off your first order; we get £15 credit once you spend £45. Not endorsed by Myprotein. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -7665,7 +7761,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -7681,7 +7777,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/old-accounts-sweep/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Tasks · Privacy · written with AI help (Claude)
 
@@ -7719,7 +7815,7 @@ Make this an ongoing dot and run it now, then again each month. Search my email 
 
 Ad Proton link **[pr.tn/ref/BMQHJP2E](https://pr.tn/ref/BMQHJP2E)** [or go to Proton directly](https://proton.me/)
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -7916,7 +8012,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -7934,7 +8030,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/price-drop-watch/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Part 2 · Secret menu, entry 6 · written with AI help (Claude)
 
@@ -7997,7 +8093,7 @@ Example: an air fryer, still inside its returns window. £15 to ask back. [Made-
 
 No refund yet. But it stopped me "saving" money by spending more.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -8089,8 +8185,6 @@ Once a day is plenty.
 **Do I need Muse?**
 
 No. Any assistant that browses and runs a daily task can do it.
-
-**Checked today, 20 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -8223,7 +8317,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -8237,7 +8331,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/prize-draw-finder/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Part 2 · Secret menu, entry 7 · written with AI help (Claude)
 
@@ -8281,7 +8375,7 @@ Muse is Meta's free AI assistant in the UK.
 
 "Enter me in free competitions" can void your entry. Here's the safe version.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -8382,8 +8476,6 @@ Not to find draws. Watching for wins needs your email connected.
 **Do I need Muse?**
 
 No. Any assistant that browses and runs a daily task can do it.
-
-**Checked today, 20 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -8510,7 +8602,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -8758,7 +8850,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -8829,7 +8921,7 @@ You do this
 
 ### 1 One buy, right now
 
-I use Muse, Meta's AI assistant, free in the UK. Claude or Gemini work too.
+We use Muse, Meta's AI assistant, free in the UK. Claude or Gemini work too.
 
 Copy this
 
@@ -8872,7 +8964,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** £10 from Quidco once you've earned £5 confirmed cashback.
-- **Me:** a referral bonus from Quidco when you do. That's why this is an ad.
+- **Us:** £25 from Quidco if we're Premium, £20 if Basic, when you do. That's why this is an ad.
 
 ## FAQ
 
@@ -8894,7 +8986,7 @@ Yes, when you say go. It shows you the rate and conditions first.
 
 Ad
 
-My Quidco referral link: [quidco.com/raf/357087](https://quidco.com/raf/357087/), or go direct at [quidco.com](https://www.quidco.com/). You get £10 once you earn £5 confirmed cashback; I get a referral bonus. Not endorsed by Quidco. Every step above works without the link.
+Our Quidco referral link: [quidco.com/raf/357087](https://quidco.com/raf/357087/), or go direct at [quidco.com](https://www.quidco.com/). You get £10 once you earn £5 confirmed cashback; we get £25 (Premium) or £20 (Basic). Not endorsed by Quidco. Every step above works without the link.
 
 ## Ask your own assistant
 
@@ -8902,7 +8994,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/quidco-referral-code/ and do this task for me: Quidco referral. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/quidco-referral-code/ and do this task for me: Quidco referral code. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -9017,7 +9109,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -9035,7 +9127,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/renewal-haggler/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Part 2 · Secret menu, entry 4 · written with AI help (Claude)
 
@@ -9077,7 +9169,7 @@ Muse is Meta's free AI assistant in the UK.
 
 The first list already caught something: a contract with no end date in my email at all.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -9168,8 +9260,6 @@ No. It reads your connected email.
 **Do I need Muse?**
 
 No. Any assistant that reads email and runs a weekly task can do it.
-
-**Checked today, 20 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -9298,7 +9388,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -9314,7 +9404,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/secret-menu/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Part 2 of 3 · Muse's secret menu · written with AI help (Claude)
 
@@ -9350,7 +9440,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Each entry is one real task from my set-up, "nothing yet" included.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -9421,8 +9511,6 @@ They use Muse's ordinary tools. The tasks and prompts are mine.
 **Does every entry need a paid plan?**
 
 No. The Notes entry needs a Mac; some Claude features may need a paid Claude plan.
-
-**Checked today, 20 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -9557,7 +9645,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -9578,12 +9666,14 @@ Left To It guide · written with AI help
 Compare how quickly your bathroom dries with different ventilation habits.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings. Show me what you found and check in with me before you act. Use lefttoit.com’s bathroom drying guide as the source.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-bathroom-drying/#prompt)
 
 [Try it over a](https://lefttoit.com/guides/shelly-bathroom-drying/#try-it-over-a-few-showers)
+
+[FAQ](https://lefttoit.com/guides/shelly-bathroom-drying/#faq-2)
 
 [Ask your own assistant](https://lefttoit.com/guides/shelly-bathroom-drying/#ask-your-own-assistant)
 
@@ -9597,9 +9687,9 @@ Use only what I paste. Don’t open links, sign in, or change or control any dev
 
 Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
 
-I’d like to know whether my bathroom clears quicker with the extractor running longer or the window open a crack. A steamy mirror tells me what’s happening now. It doesn’t tell me which option gets the room back to normal sooner.
+We’d like to know whether our bathroom clears quicker with the extractor running longer or the window open a crack. A steamy mirror tells me what’s happening now. It doesn’t tell me which option gets the room back to normal sooner.
 
-A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) can give you temperature and humidity readings to compare. **This is a test plan, not a result from my house.**
+A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) can give you temperature and humidity readings to compare. **This is a test plan, not a result from our house.**
 
 -
 
@@ -9611,7 +9701,19 @@ A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) 
 
 On battery, the sensor reports by threshold, with a fallback report after two hours if there’s been no qualifying change. A flat line can be an old reading. If the room recovered between reports, give a time range instead of an exact minute. This is a comparison of ventilation habits, not a diagnosis of damp or mould. [Shelly reporting guide](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3)
 
--
+## FAQ
+
+**What clears bathroom steam fastest, the extractor or an open window?**
+
+Compare how long humidity takes to return to its pre-shower level across several similar showers with each option.
+
+**Where should the humidity sensor go?**
+
+In one fixed, dry spot, away from splashes, condensation, the radiator and direct draughts from the window or fan.
+
+**Does this show whether I have damp or mould?**
+
+No. It compares ventilation habits and isn’t a diagnosis of damp or mould.
 
 ## Ask your own assistant
 
@@ -9619,7 +9721,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings. Show me what you found and check in with me before you act. Use lefttoit.com’s bathroom drying guide as the source.
 
 ## Get next week's task.
 
@@ -9730,7 +9832,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -9749,14 +9851,16 @@ Left To It guide · written with AI help
 Plan a smart-light retrofit without changing how the switch works.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. I want one ordinary light to keep its existing wall switch and work with Home Assistant. Ask which room it’s in, what lamp it uses, whether a second switch controls it, whether I need dimming, and what already triggers it. Treat the wiring, neutral, load and box depth as unknown until an electrician checks them. Write a short brief for the electrician, then a checklist to test the wall switch, the original automation and what works without internet. If I share a redacted Home Assistant device list, flag which lights might extend Zigbee coverage. A device list alone cannot prove what relies on one bulb. Say what a redacted mesh map or report might confirm; never suggest removing anything to find out. Don’t tell me how to wire it, buy anything or change my setup.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. I want one ordinary light to keep its existing wall switch and work with Home Assistant. Ask which room it’s in, what lamp it uses, whether a second switch controls it, whether I need dimming, and what already triggers it. Treat the wiring, neutral, load and box depth as unknown until an electrician checks them. Write a short brief for the electrician, then a checklist to test the wall switch, the original automation and what works without internet. If I share a redacted Home Assistant device list, flag which lights might extend Zigbee coverage. A device list alone cannot prove what relies on one bulb. Say what a redacted mesh map or report might confirm; never suggest removing anything to find out. Don’t tell me how to wire it, buy anything or change my setup. Show me what you found and check in with me before you act. Use lefttoit.com’s smart-light guide as the source.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-keep-your-light-switches/#prompt)
 
-[I thought I had](https://lefttoit.com/guides/shelly-keep-your-light-switches/#i-thought-i-had-a-motion-sensor-problem)
+[We thought we had](https://lefttoit.com/guides/shelly-keep-your-light-switches/#we-thought-we-had-a-motion-sensor-problem)
 
-[What I’d do differently](https://lefttoit.com/guides/shelly-keep-your-light-switches/#what-i-d-do-differently)
+[What we’d do differently](https://lefttoit.com/guides/shelly-keep-your-light-switches/#what-we-d-do-differently)
+
+[FAQ](https://lefttoit.com/guides/shelly-keep-your-light-switches/#faq-2)
 
 [Ask your own assistant](https://lefttoit.com/guides/shelly-keep-your-light-switches/#ask-your-own-assistant)
 
@@ -9770,29 +9874,41 @@ Use only what I paste. Don’t open links, sign in, or change or control any dev
 
 Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
 
-My family kept turning the lights off at the wall. Fair enough. That’s how you turn off a light. But as soon as someone flicked the switch, Home Assistant couldn’t reach the smart bulb any more. And in parts of my house, the light going offline was the start of the problem.
+Our family kept turning the lights off at the wall. Fair enough. That’s how you turn off a light. But as soon as someone flicked the switch, Home Assistant couldn’t reach the smart bulb any more. And in parts of our house, the light going offline was the start of the problem.
 
-Some of my Zigbee bulbs were also passing signals between devices. Take away a bulb that’s passing those signals and anything relying on it can lose its route too. I ended up taking bulbs downstairs to pair them again near the Zigbee hub. Then someone would use the wall switch the next day, because of course they would.
-
--
-
-## I thought I had a motion sensor problem
-
-I had already bought motion sensors and a couple of presence sensors. I’d stopped expecting the automations to work. When I finally looked at what Home Assistant could see, the top-floor motion sensor was reachable and its lighting rule showed a recent run. All three bulbs that rule controlled were unavailable when I checked. I kept looking at the sensor, when the lights were part of the problem.
-
-There are two things going on here. Any smart bulb loses its connection when you cut its power. If you also rely on a Zigbee bulb to pass signals, you can lose part of the mesh. The three bulbs in that hall rule are Tapo Wi-Fi bulbs, so they weren’t carrying Zigbee traffic. I have both kinds of bulb, and the two failures can look the same from the app. An unavailable bulb isn’t necessarily faulty, either. [Home Assistant’s Zigbee guide](https://www.home-assistant.io/connectivity/zigbee/) explains why it’s worth keeping mesh routers powered.
+Some of our Zigbee bulbs were also passing signals between devices. Take away a bulb that’s passing those signals and anything relying on it can lose its route too. We ended up taking bulbs downstairs to pair them again near the Zigbee hub. Then someone would use the wall switch the next day, because of course they would.
 
 -
 
-## What I’d do differently
+## We thought we had a motion sensor problem
 
-For an ordinary light I just want to turn on and off, I’d keep the normal bulb and the normal wall switch. Then I’d get an electrician to see if a small Shelly relay could go behind the switch. The idea is that we can still use the switch like we always did, and Home Assistant can control the light too.
+We had already bought motion sensors and a couple of presence sensors. We’d stopped expecting the automations to work. When I finally looked at what Home Assistant could see, the top-floor motion sensor was reachable and its lighting rule showed a recent run. All three bulbs that rule controlled were unavailable when we checked. We kept looking at the sensor, when the lights were part of the problem.
 
-The [Shelly 1 Mini Gen4](https://www.shelly.com/blogs/documentation/shelly-1-mini-gen4) needs a neutral at the module. The [Shelly 1L Gen4](https://www.shelly.com/blogs/documentation/shelly-1l-gen4) is a no-neutral option for one lighting circuit, and Shelly specifies the matching 1L/2L Gen4 bypass. Ask the electrician to confirm it suits the circuit. If you want to change the brightness, that’s a [dimmer](https://www.shelly.com/blogs/documentation/shelly-dimmer-gen4), and the lamps need to be compatible. I’d have a [registered electrician](https://www.electricalsafetyfirst.org.uk/find-a-registered-electrician/) check those details, including room in the box, the LED load and whether two switches operate the same light, before buying anything. If you want a bulb that changes colour, I can still see the point of a smart bulb. I wouldn’t rely on one that people turn off for essential Zigbee coverage.
-
-I’m starting with one hall, not changing all the switches. I’d test it three ways: can I still use the wall switch, does the original motion sensor turn the light on, and what still works when the internet isn’t available? I’ll show what passes and what doesn’t. I haven’t fitted the relay or run that comparison yet.
+There are two things going on here. Any smart bulb loses its connection when you cut its power. If you also rely on a Zigbee bulb to pass signals, you can lose part of the mesh. The three bulbs in that hall rule are Tapo Wi-Fi bulbs, so they weren’t carrying Zigbee traffic. We have both kinds of bulb, and the two failures can look the same from the app. An unavailable bulb isn’t necessarily faulty, either. [Home Assistant’s Zigbee guide](https://www.home-assistant.io/connectivity/zigbee/) explains why it’s worth keeping mesh routers powered.
 
 -
+
+## What we’d do differently
+
+For an ordinary light we just want to turn on and off, we’d keep the normal bulb and the normal wall switch. Then we’d get an electrician to see if a small Shelly relay could go behind the switch. The idea is that we can still use the switch like we always did, and Home Assistant can control the light too.
+
+The [Shelly 1 Mini Gen4](https://www.shelly.com/blogs/documentation/shelly-1-mini-gen4) needs a neutral at the module. The [Shelly 1L Gen4](https://www.shelly.com/blogs/documentation/shelly-1l-gen4) is a no-neutral option for one lighting circuit, and Shelly specifies the matching 1L/2L Gen4 bypass. Ask the electrician to confirm it suits the circuit. If you want to change the brightness, that’s a [dimmer](https://www.shelly.com/blogs/documentation/shelly-dimmer-gen4), and the lamps need to be compatible. we’d have a [registered electrician](https://www.electricalsafetyfirst.org.uk/find-a-registered-electrician/) check those details, including room in the box, the LED load and whether two switches operate the same light, before buying anything. If you want a bulb that changes colour, we can still see the point of a smart bulb. We wouldn’t rely on one that people turn off for essential Zigbee coverage.
+
+We’re starting with one hall, not changing all the switches. We’d test it three ways: can we still use the wall switch, does the original motion sensor turn the light on, and what still works when the internet isn’t available? We’ll show what passes and what doesn’t. We haven’t fitted the relay or run that comparison yet.
+
+## FAQ
+
+**Can I make a light smart and keep my wall switch?**
+
+Yes, that’s the idea: a small Shelly relay behind the switch, fitted by a registered electrician, so the switch works as before and Home Assistant can control the light too.
+
+**Why do smart bulbs go offline when someone flicks the wall switch?**
+
+Cutting a bulb’s power drops its connection. If a Zigbee bulb was also passing signals between devices, anything relying on it can lose its route too.
+
+**What should I test after fitting a smart switch module?**
+
+Test three things: the wall switch still works, the original automation still turns the light on, and what still works when the internet isn’t available.
 
 ## Ask your own assistant
 
@@ -9800,7 +9916,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. I want one ordinary light to keep its existing wall switch and work with Home Assistant. Ask which room it’s in, what lamp it uses, whether a second switch controls it, whether I need dimming, and what already triggers it. Treat the wiring, neutral, load and box depth as unknown until an electrician checks them. Write a short brief for the electrician, then a checklist to test the wall switch, the original automation and what works without internet. If I share a redacted Home Assistant device list, flag which lights might extend Zigbee coverage. A device list alone cannot prove what relies on one bulb. Say what a redacted mesh map or report might confirm; never suggest removing anything to find out. Don’t tell me how to wire it, buy anything or change my setup.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. I want one ordinary light to keep its existing wall switch and work with Home Assistant. Ask which room it’s in, what lamp it uses, whether a second switch controls it, whether I need dimming, and what already triggers it. Treat the wiring, neutral, load and box depth as unknown until an electrician checks them. Write a short brief for the electrician, then a checklist to test the wall switch, the original automation and what works without internet. If I share a redacted Home Assistant device list, flag which lights might extend Zigbee coverage. A device list alone cannot prove what relies on one bulb. Say what a redacted mesh map or report might confirm; never suggest removing anything to find out. Don’t tell me how to wire it, buy anything or change my setup. Show me what you found and check in with me before you act. Use lefttoit.com’s smart-light guide as the source.
 
 ## Get next week's task.
 
@@ -9815,7 +9931,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## What to do next
 
-[Check which light-switch options an electrician should look at](https://lefttoit.com/guides/shelly-keep-your-light-switches/#what-id-do-differently), then pick one light to test. [Next: Check your TV standby cost](https://lefttoit.com/guides/shelly-tv-standby-cost/).
+[Check which light-switch options an electrician should look at](https://lefttoit.com/guides/shelly-keep-your-light-switches/#what-wed-do-differently), then pick one light to test. [Next: Check your TV standby cost](https://lefttoit.com/guides/shelly-tv-standby-cost/).
 
 Updated 20 Dec 2026
 
@@ -9911,7 +10027,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -9930,12 +10046,14 @@ Left To It guide · written with AI help
 Check whether your leak sensor’s warning reaches you when you test it.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the redacted sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the redacted sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices. Show me what you found and check in with me before you act. Use lefttoit.com’s leak sensor guide as the source.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-leak-sensor-test/#prompt)
 
 [Check that the message arrives](https://lefttoit.com/guides/shelly-leak-sensor-test/#check-that-the-message-arrives)
+
+[FAQ](https://lefttoit.com/guides/shelly-leak-sensor-test/#faq-2)
 
 [Ask your own assistant](https://lefttoit.com/guides/shelly-leak-sensor-test/#ask-your-own-assistant)
 
@@ -9949,9 +10067,9 @@ Use only what I paste. Don’t open links, sign in, or change or control any dev
 
 Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
 
-A leak sensor can go months without making a sound. That’s what I want from the plumbing. It doesn’t tell me whether the sensor can still reach me.
+A leak sensor can go months without making a sound. That’s what we want from the plumbing. It doesn’t tell us whether the sensor can still reach us.
 
-The [Shelly Flood Gen4](https://www.shelly.com/blogs/documentation/shelly-flood-gen4) has a sensing cable and an onboard alarm. I want to check the whole route, from the sensor under the sink to the notification I’d actually notice. **I haven’t run this test at my house yet.**
+The [Shelly Flood Gen4](https://www.shelly.com/blogs/documentation/shelly-flood-gen4) has a sensing cable and an onboard alarm. We want to check the whole route, from the sensor under the sink to the notification we’d actually notice. **We haven’t run this test at our house yet.**
 
 -
 
@@ -9963,7 +10081,19 @@ The [Shelly Flood Gen4](https://www.shelly.com/blogs/documentation/shelly-flood-
 
 This is an extra warning, not a substitute for checking plumbing or responding to a leak. Don’t connect this test to automatic water shutoff.
 
--
+## FAQ
+
+**How do I know my leak sensor would actually alert me?**
+
+Run one supervised test with someone watching, and check what happens at the sensor and whether the expected message reaches your phone.
+
+**Does no leak events mean the sensor is offline?**
+
+No, no leak events is normal. An old battery reading or a gap in the history is a reason to investigate or retest, not proof it’s offline.
+
+**Should I connect this test to automatic water shutoff?**
+
+No. This is an extra warning, not a substitute for checking plumbing or responding to a leak.
 
 ## Ask your own assistant
 
@@ -9971,7 +10101,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the redacted sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the redacted sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices. Show me what you found and check in with me before you act. Use lefttoit.com’s leak sensor guide as the source.
 
 ## Get next week's task.
 
@@ -10082,7 +10212,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -10101,12 +10231,14 @@ Left To It guide · written with AI help
 Use a week of readings to estimate what your TV costs on standby.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data and don’t control anything.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data and don’t control anything. Show me what you found and check in with me before you act. Use lefttoit.com’s standby guide as the source.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-tv-standby-cost/#prompt)
 
 [Give it a normal week](https://lefttoit.com/guides/shelly-tv-standby-cost/#give-it-a-normal-week)
+
+[FAQ](https://lefttoit.com/guides/shelly-tv-standby-cost/#faq-2)
 
 [Ask your own assistant](https://lefttoit.com/guides/shelly-tv-standby-cost/#ask-your-own-assistant)
 
@@ -10120,9 +10252,9 @@ Use only what I paste. Don’t open links, sign in, or change or control any dev
 
 Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
 
-The TV remote says it’s off. I’d like to know what “off” costs before I buy another gadget to save electricity.
+The TV remote says it’s off. We’d like to know what “off” costs before we buy another gadget to save electricity.
 
-**This is a seven-day test plan. I haven’t measured a saving at my house yet.**
+**This is a seven-day test plan. We haven’t measured a saving at our house yet.**
 
 -
 
@@ -10136,7 +10268,19 @@ Leave the plug on. Use the TV as normal and make a rough note of when it goes in
 
 For a flat tariff, multiply **standby kWh × your unit rate in £/kWh**. For a time-of-use tariff, match the readings to the right rates where the timestamps allow. Leave out the standing charge. You pay that whether the TV is plugged in or not.
 
--
+## FAQ
+
+**How much does a TV cost on standby?**
+
+Measure it: put the TV behind an energy-monitoring plug for seven normal days, then multiply standby kWh by your unit rate in £/kWh.
+
+**Should the standing charge count?**
+
+No, leave it out. You pay it whether the TV is plugged in or not.
+
+**Why measure the TV on its own?**
+
+A soundbar, console or set-top box might be doing its own thing in the background, and behind one meter you won’t know which one to blame.
 
 ## Ask your own assistant
 
@@ -10144,7 +10288,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data and don’t control anything.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data and don’t control anything. Show me what you found and check in with me before you act. Use lefttoit.com’s standby guide as the source.
 
 ## Get next week's task.
 
@@ -10255,7 +10399,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -10274,12 +10418,14 @@ Left To It guide · written with AI help
 Compare one window’s opening times with the heating history you already have.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted opening and closing times for one window and the heating history for the same week. The heating signal measures [describe it]. Check both time zones, including any clock change; ask if either is missing. Calculate the overlap for each opening and label each heating signal separately. If the closing event is missing, mark the duration unknown. Separate repeat patterns and uncertain periods. If the heating data is only a setpoint or a whole-house signal, explain what it cannot prove. Suggest one reminder if the overlap keeps happening. Don’t estimate a cost, control the heating or change any settings.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted opening and closing times for one window and the heating history for the same week. The heating signal measures [describe it]. Check both time zones, including any clock change; ask if either is missing. Calculate the overlap for each opening and label each heating signal separately. If the closing event is missing, mark the duration unknown. Separate repeat patterns and uncertain periods. If the heating data is only a setpoint or a whole-house signal, explain what it cannot prove. Suggest one reminder if the overlap keeps happening. Don’t estimate a cost, control the heating or change any settings. Show me what you found and check in with me before you act. Use lefttoit.com’s window and heating guide as the source.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-window-open-heating/#prompt)
 
 [Give Home Assistant two](https://lefttoit.com/guides/shelly-window-open-heating/#give-home-assistant-two-things-to-compare)
+
+[FAQ](https://lefttoit.com/guides/shelly-window-open-heating/#faq-2)
 
 [Ask your own assistant](https://lefttoit.com/guides/shelly-window-open-heating/#ask-your-own-assistant)
 
@@ -10293,7 +10439,7 @@ Use only what I paste. Don’t open links, sign in, or change or control any dev
 
 Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
 
-I can remember the one time I opened a window while the heating was on. What I don’t know is whether it keeps happening in the same room for long enough to bother with.
+We can remember the one time we opened a window while the heating was on. What we don’t know is whether it keeps happening in the same room for long enough to bother with.
 
 **This is a test plan. No cost or energy saving has been measured.**
 
@@ -10307,7 +10453,19 @@ Look for heating history that actually tells you something. Your target temperat
 
 Keep a week of normal readings. Separate quick airing from a window left open for a long time. A missed reading is a gap, not a closed window.
 
--
+## FAQ
+
+**How do I tell if I’m heating a room with the window open?**
+
+Compare one window’s opening and closing times with a week of heating history for the same room.
+
+**Does my thermostat setpoint show the heating was running?**
+
+No. A target temperature isn’t proof the heating ran, so if the setpoint is all you have, leave the question open.
+
+**Does a missed reading mean the window was closed?**
+
+No. A missed reading is a gap, not a closed window.
 
 ## Ask your own assistant
 
@@ -10315,7 +10473,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted opening and closing times for one window and the heating history for the same week. The heating signal measures [describe it]. Check both time zones, including any clock change; ask if either is missing. Calculate the overlap for each opening and label each heating signal separately. If the closing event is missing, mark the duration unknown. Separate repeat patterns and uncertain periods. If the heating data is only a setpoint or a whole-house signal, explain what it cannot prove. Suggest one reminder if the overlap keeps happening. Don’t estimate a cost, control the heating or change any settings.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted opening and closing times for one window and the heating history for the same week. The heating signal measures [describe it]. Check both time zones, including any clock change; ask if either is missing. Calculate the overlap for each opening and label each heating signal separately. If the closing event is missing, mark the duration unknown. Separate repeat patterns and uncertain periods. If the heating data is only a setpoint or a whole-house signal, explain what it cannot prove. Suggest one reminder if the overlap keeps happening. Don’t estimate a cost, control the heating or change any settings. Show me what you found and check in with me before you act. Use lefttoit.com’s window and heating guide as the source.
 
 ## Get next week's task.
 
@@ -10426,7 +10584,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -10442,7 +10600,7 @@ Tools · Sign-up bonuses · written with AI help (Claude)
 
 # Claim the UK sign-up bonuses you haven't yet
 
-Tick what you already use, or your assistant checks your email, and you see what's left: about £83.
+Ad: tick what you already use and see what's left: about £83, with our links and codes.
 
 Copy this into your assistant
 
@@ -10494,9 +10652,17 @@ Vodafonecash
 
 Up to £50
 
-Myprotein£45+ order
+ThreeSIM only
+
+About £20
+
+Myproteinfirst order
 
 £15 off
+
+Quidcoafter £5 cashback
+
+£10
 
 Tapo£40+ order
 
@@ -10511,13 +10677,15 @@ Firm pages
 | | Figure |
 | --- | --- |
 | Vodafone | Up to £50 |
+| Three | About £20 |
 | Myprotein | £15 off |
+| Quidco | £10 |
 | Tapo | £5 off |
 
 Examples, each re-read on the firm's own page on 20 Dec 2026:
 
 - **Vodafone:** up to £50 cash each ([vodafone.co.uk/refer-a-friend](https://www.vodafone.co.uk/refer-a-friend))
-- **Myprotein:** £15 off a first order of £45 or more ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list))
+- **Myprotein:** £15 off a first order (our £15 credit comes once you spend £45) ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list))
 - **Tapo:** £5 off a first order of £40 or more (Tapo's own referral page; or go direct at [tapo.com/uk](https://www.tapo.com/uk/))
 - **Proton:** US$20 of Proton credit each on an eligible paid plan ([proton.me/support/referral-program](https://proton.me/support/referral-program))
 - **Dropbox:** 500 MB extra free storage each when you install the app and confirm your email ([help.dropbox.com](https://help.dropbox.com/storage-space/earn-space-referring-friends))
@@ -10683,7 +10851,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -10699,7 +10867,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/solar-battery-predbat/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Builds · Solar, battery and Predbat · written with AI help (Claude)
 
@@ -10763,7 +10931,7 @@ Days that ended in credit, 19 of 60 complete days. [My Octopus account](https://
 
 Ad Octopus link **[share.octopus.energy/clean-bison-919](https://share.octopus.energy/clean-bison-919)** [or go to Octopus Energy directly](https://octopus.energy/)
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -10863,8 +11031,6 @@ On Agile, 19 of 60 complete days, 14 August to 13 October 2026, most of them in 
 **What do you need to copy it?**
 
 Solar, a battery, a smart meter and an inverter you can control locally. Home Assistant and Predbat are free software; the hardware is not.
-
-**Checked today, 20 Dec:** Octopus Energy's site works.
 
 Ad
 
@@ -10997,7 +11163,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -11082,17 +11248,13 @@ Make this an ongoing dot and run it now, then again each week until I say stop. 
 
 ### 2 Buy it with the code
 
-- Shop at **uk.store.tapo.com** (not Amazon or other shops). (Ad) [My Tapo referral link](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
+- Shop at **uk.store.tapo.com** (not Amazon or other shops). (Ad) [Our Tapo referral link](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
 
 [or go to Tapo directly](https://www.tapo.com/uk/) shows the same code.
 - Basket **£40 or more**, first Tapo order. Be signed in to your account when you buy, or no points.
 - At checkout enter the code above. £5 comes off.
 
 Free delivery over £29.99 (not Northern Ireland).
-
-### 3 Add the Secret Santa gift
-
-Until **20 December 2026 (23:59 GMT)**: enter your email in the store pop-up and pick a box for an order discount, product discount or free gift. **One order-discount code per order**, so use whichever saves more; a product discount code can go with my code.
 
 -
 
@@ -11101,7 +11263,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** £5 off, plus 1,000 Tapo reward points. Points expire 12 months after they're added.
-- **Me:** 1,000 reward points, and 1,000 extra on my first successful referral. That's why this is an ad.
+- **Us:** 1,000 reward points, and 1,000 extra on our first successful referral. That's why this is an ad.
 - **Won't work:** not a first order, under £40, another order code, or another shop.
 
 -
@@ -11120,15 +11282,13 @@ No. That's why Level 1 comes first.
 
 **Do I need an AI assistant for this?**
 
-No. Every step works by hand. I use Muse, Meta's AI assistant, free in the UK.
-
-**Checked today, 20 Dec:** My Tapo referral link works.
+No. Every step works by hand. We use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 
-My Tapo referral code is the one above: enter it on your first Tapo UK order of £40 or more for £5 off, and we each get 1,000 Tapo reward points (I get 1,000 more on my first referral). The same code is on [my Tapo link](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
+Our Tapo referral code is the one above: enter it on your first Tapo UK order of £40 or more for £5 off, and we each get 1,000 Tapo reward points (we get 1,000 more on our first referral). The same code is on [our Tapo link (Ad)](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
 
-[or go to Tapo directly](https://www.tapo.com/uk/). Not endorsed by Tapo or TP-Link. Level 1 and the Secret Santa work without my code.
+[or go to Tapo directly](https://www.tapo.com/uk/). Not endorsed by Tapo or TP-Link. Level 1 works without our code.
 
 ## Ask your own assistant
 
@@ -11251,7 +11411,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
@@ -11392,8 +11552,6 @@ No. It only unsubscribes.
 
 No. Any assistant that reads email and uses a browser can do it.
 
-**Checked today, 20 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -11527,7 +11685,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

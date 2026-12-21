@@ -36,7 +36,7 @@ Myprotein's own page, checked 13 Dec:
 - **You:** £15 off your first order. New customers only.
 - **The catch:** you can't use a site discount code and a referral code on the same first order. Add a discount code and the referral code is void.
 - The page states no minimum spend for your £15 off, and no expiry for it.
-- **Me:** £15 credit once you spend £45. It expires after 3 months.
+- **Us:** £15 store credit once you spend £45. It expires after 3 months.
 
 -
 
@@ -46,7 +46,7 @@ You do this
 
 ### 1 Price your usual order
 
-I use Muse, Meta's AI assistant, free in the UK. Claude or Gemini work too.
+We use Muse, Meta's AI assistant, free in the UK. Claude or Gemini work too.
 
 Copy this
 
@@ -89,7 +89,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** £15 off your first order (no site discount code on the same order).
-- **Me:** £15 Myprotein credit if you spend £45. That's why this is an ad.
+- **Us:** £15 Myprotein credit once you spend £45. That's why this is an ad.
 
 ## FAQ
 
@@ -111,7 +111,7 @@ Yes, when you say go. It shows you both prices first.
 
 Ad
 
-My Myprotein referral code: the one above. Through my link, [myprotein.com referral](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G), or go direct at [myprotein.com](https://www.myprotein.com/). You get £15 off your first order; I get £15 credit if you spend £45. Not endorsed by Myprotein. Every step above works without the code.
+Our Myprotein referral code: the one above. Through our link, [myprotein.com referral](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G), or go direct at [myprotein.com](https://www.myprotein.com/). You get £15 off your first order; we get £15 credit once you spend £45. Not endorsed by Myprotein. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -234,7 +234,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 

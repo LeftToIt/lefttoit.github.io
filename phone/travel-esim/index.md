@@ -46,9 +46,7 @@ Your cheapest eSIM
 
 **Simbye** 10GB, 30 days
 
-£10 [Go to Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-spain)
-
-[or go to Simbye directly](https://simbye.com/products/esim-spain) Ad
+£10 [Go to Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-spain) Ad
 -
 
 **Airalo** 10GB, 7 days
@@ -215,7 +213,7 @@ I’m going to Spain for 7 days. Use lefttoit.com/phone/travel-esim to find the 
 
 Free · Prices checked 13 Dec 2026 · Map: Natural Earth
 
-Checked 20 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
+Checked 13 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
 
 ## Ask your own assistant
 

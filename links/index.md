@@ -5,11 +5,9 @@ Updated: 2026-12-19
 
 # Codes and links
 
+Ad: our codes and links. Each card shows your bonus. Same price either way.
+
 Looking for a phone plan? [Compare SIM-only deals](https://lefttoit.com/phone/) (free checker)
-
-Ad: our codes and links. Each card says what you get with ours or going direct. Same price either way.
-
-Came to save money? Start with the free [SIM checker](https://lefttoit.com/phone/) or [energy bill checker](https://lefttoit.com/energy/).
 
 [Which sign-up bonuses can you still get? Tick what you already use](https://lefttoit.com/bonuses/)
 

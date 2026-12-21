@@ -108,7 +108,7 @@ Ad [Three with our link](https://aklam.io/qg8821fc)
 
 - **Car insurance**[Car insurance guide](https://lefttoit.com/guides/car-insurance-renewal/)
 
-Eligibility, terms and exclusions apply. Any offer for you is on Admiral's page. We may get a reward if you buy a policy.
+Eligibility, terms and exclusions apply. Any offer for you is on Admiral's page. we may get a reward if you buy a policy.
 
 Ad [Admiral with our link](https://r.admiral.com/danl-1165)
 

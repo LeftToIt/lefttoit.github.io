@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/secret-menu/
-Updated: 2026-12-20
+Updated: 2026-12-13
 
 Part 2 of 3 · Muse's secret menu · written with AI help (Claude)
 
@@ -37,7 +37,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Each entry is one real task from my set-up, "nothing yet" included.
 
-Updated 20 Dec 2026
+Updated 13 Dec 2026
 
 -
 
@@ -108,8 +108,6 @@ They use Muse's ordinary tools. The tasks and prompts are mine.
 **Does every entry need a paid plan?**
 
 No. The Notes entry needs a Mac; some Claude features may need a paid Claude plan.
-
-**Checked today, 20 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -244,7 +242,7 @@ More guides
 
 [All guides](https://lefttoit.com/guides/)
 
-[Left To It links and codes](https://lefttoit.com/)
+[Left To It links and codes](https://lefttoit.com/links/)
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
