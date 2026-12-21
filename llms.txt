@@ -108,7 +108,7 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [Muse shopping rules](https://lefttoit.com/guides/muse-shopping-rules/): Meta's Muse can buy things for you in WhatsApp. Where it shops, how it pays, and the spending rules to give it first.
 - [Myprotein referral code](https://lefttoit.com/guides/myprotein-referral-code/): Ad, our Myprotein code: £15 off a new customer's first order. Your assistant checks it against today's offers, picks the bigger saving and orders on your go.
 - [Old accounts sweep](https://lefttoit.com/guides/old-accounts-sweep/): One prompt lists every old account with your email and its delete page; you choose what to close. Then sign up with aliases.
-- [Prompt maker guide](https://lefttoit.com/guides/prompt-maker/): Pick a UK money or admin task, tap three rules and copy a ready-to-paste prompt for Muse, ChatGPT, Claude or Gemini at lefttoit.com/prompt-maker/.
+- [Prompt maker guide](https://lefttoit.com/guides/prompt-maker/): Pick a UK money or admin task, set three rules and copy a ready-to-paste prompt for Muse, ChatGPT, Claude or Gemini at lefttoit.com/prompt-maker/.
 - [Quidco referral code](https://lefttoit.com/guides/quidco-referral-code/): Ad, our Quidco link: £10 once you earn £5 confirmed cashback. Your assistant checks Quidco and TopCashback before each buy, then buys through the better one.
 - [Shelly: bathroom drying](https://lefttoit.com/guides/shelly-bathroom-drying/): Time the return to normal humidity across several similar showers.
 - [Shelly: keep your light switches](https://lefttoit.com/guides/shelly-keep-your-light-switches/): Write a brief for a registered electrician and a checklist for testing one light.

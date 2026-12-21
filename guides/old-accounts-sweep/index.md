@@ -174,7 +174,7 @@ More guides
 
 [Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
-[Guide How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/prompt-maker/)
+[Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 

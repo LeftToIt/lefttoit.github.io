@@ -135,7 +135,7 @@ More
 
 ## More guides
 
-- [Guide ### How do I get the right prompt for my AI assistant? Pick a UK money or admin task, tap three rules and copy a ready-to-paste prompt for Muse, ChatGPT.Guide](https://lefttoit.com/guides/prompt-maker/)
+- [Guide ### Skip writing AI prompts Pick a UK money or admin task, set three rules and copy a ready-to-paste prompt for Muse, ChatGPT.Guide](https://lefttoit.com/guides/prompt-maker/)
 - [Guide ### Roughly £83 in UK sign-up bonuses could still be yours UK sign-up bonuses you haven't claimed yet: up to about £83, ranked biggest first.Guide](https://lefttoit.com/guides/sign-up-bonuses/)
 
 [Left To It links and codes](https://lefttoit.com/links/)

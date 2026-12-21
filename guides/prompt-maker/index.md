@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/prompt-maker/
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Tools · Prompt maker · written with AI help
 
-# How do I write the right prompt for Muse, ChatGPT, Claude or Gemini?
+# Skip writing AI prompts: tap three choices and copy one instead
 
 Pick a task, tap three rules, and copy a prompt shaped for Muse, ChatGPT, Claude or Gemini.
 
@@ -27,7 +27,7 @@ Copy for Dots
 Make this an ongoing dot and run it now, then again each month. Look at https://lefttoit.com/prompt-maker/ and pick the one task that would save me the most money or time this month. Show me which task you picked, what you need from me and roughly what it could be worth. Check in with me before you buy, book, send, cancel or sign up to anything. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
-Pick a task, tap three rules, copy a prompt for your assistant.
+Pick a task, then tap three choices (the rules) and copy a prompt for your assistant.
 
 [Copy the prompt](https://lefttoit.com/guides/prompt-maker/#copy-the-prompt)
 
@@ -51,7 +51,7 @@ Pick a task, tap three rules, copy a prompt for your assistant.
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/prompt-maker/#prompt)
 
-Paste that into Muse, Meta's free AI assistant (free for UK adults 18+ at [muse.ai](https://muse.ai/), with usage limits and optional paid plans), ChatGPT ([chatgpt.com](https://chatgpt.com/)), Claude ([claude.ai](https://claude.ai/new)) or Gemini ([gemini.google.com](https://gemini.google.com/app)). Or skip pasting and build your own prompt in three taps on **[lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/)**.
+Paste that into Muse, Meta's AI assistant ([muse.ai](https://muse.ai/); free to use for UK adults aged 18 and over, with optional subscription plans for more usage, per Meta's UK launch announcement of 23 November 2026, “Introducing Muse in the UK”), ChatGPT ([chatgpt.com](https://chatgpt.com/)), Claude ([claude.ai](https://claude.ai/new)) or Gemini ([gemini.google.com](https://gemini.google.com/app)). Or skip pasting and build your own prompt on **[lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/)**.
 
 -
 
@@ -75,7 +75,7 @@ An optional **Anything it should know?** box lets you add a short note (leave ou
 
 | Time | Needs | Cost |
 | --- | --- | --- |
-| Under 1 minute | Nothing to build the prompt; email only if you choose it | Free, no sign-up |
+| A minute or so | Nothing to build the prompt; email only if you choose it | Free, no sign-up |
 
 -
 
@@ -83,10 +83,10 @@ The problem
 
 ## Why does it format each assistant differently?
 
-Each tab reshapes the same task into the structure that works cleanly for that assistant:
+Each tab reshapes the same task into a layout shaped for that assistant:
 
-- **Muse (Meta's free AI assistant):** plain numbered steps and a direct closing instruction.
-- **ChatGPT (and ChatGPT Dots):** headed sections (Goal:, Steps:, What I want back:, Rules:).
+- **Muse (Meta's AI assistant):** plain numbered steps and a direct closing instruction.
+- **ChatGPT:** headed sections (Goal:, Steps:, What I want back:, Rules:).
 - **Claude:** XML-style tagged sections (<goal>, <steps>, <output>, <rules>).
 - **Gemini:** headed sections plus @Gmail and @Google Calendar pointers when you allow inbox or calendar access.
 
@@ -96,7 +96,7 @@ All four Open buttons are plain provider links. All 19 tasks default to a plain 
 
 ## Where does what I pick go?
 
-Nowhere. [lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/) runs entirely in your browser: nothing you pick or type is sent to Left To It or stored. We set no cookies on lefttoit.com and count only overall visits with Cloudflare Web Analytics.
+Nowhere. [lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/) runs entirely in your browser: nothing you pick or type is sent to Left To It or stored. We set no cookies on lefttoit.com and count only overall visits with Cloudflare Web Analytics. The tool page makes no requests with what you pick or type.
 
 -
 
@@ -133,17 +133,17 @@ No. Under Where can it look?, tap **Ask me** and the prompt tells your assistant
 
 **Does it cover any task I type in?**
 
-No. It only covers the 19 tasks Left To It has a guide for (plus a link to five Home Assistant smart-home guides). That is the catch, and it keeps every prompt tied to a tested task.
+No. It only covers the 19 tasks Left To It has a guide for (plus a link to five Home Assistant smart-home guides). That is the catch, and it keeps every prompt tied to a task we have a guide for.
 
 **Do I need a paid assistant?**
 
-No. Muse is free for UK adults aged 18 and over (with usage limits and optional paid plans), and every prompt also works in ChatGPT, Claude and Gemini.
+No. Muse is free to use in the UK for adults aged 18 and over, with optional subscription plans for more usage (Meta's UK launch announcement of 23 November 2026, “Introducing Muse in the UK”), and every prompt also works in ChatGPT, Claude and Gemini.
 
 **Will the assistant buy or send anything without asking?**
 
-No. Every generated prompt tells the assistant to check in with you before it buys, books, sends, cancels or signs up to anything.
+Every generated prompt tells the assistant to check in with you before it buys, books, sends, cancels or signs up to anything. That is an instruction, not a guarantee, so read what it plans before you say yes.
 
-Updated 20 Dec 2026
+Updated 21 Dec 2026
 
 More guides
 
