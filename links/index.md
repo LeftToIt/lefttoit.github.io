@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/links/
-Updated: 2026-12-19
+Updated: 2026-12-21
 
 # Codes and links
 
@@ -13,7 +13,7 @@ Looking for a phone plan? [Compare SIM-only deals](https://lefttoit.com/phone/) 
 
 **How these pay us**
 
-Every link and code on this page may pay me a reward if you join or buy through it. Not financial advice or a recommendation. Independent: not endorsed by any company I name. Every task in the series works without them. Check each offer's own terms before you join.
+Every link and code on this page may pay us a reward if you join or buy through it. Not financial advice or a recommendation. Independent: not endorsed by any company we name. Every task in the series works without them. Check each offer's own terms before you join.
 
 Ad
 
@@ -59,7 +59,11 @@ Ad [Fastr full fibre, York city centre only](https://tidd.ly/49Rdh7l)
 
 [or go to Fastr directly](https://fastrbroadband.co.uk/) **Same price either way.** Nothing extra for you; using ours keeps this site free. Full fibre broadband only for homes and businesses inside York's city walls. From £35.99 a month (150 Mbps), 24-month contract with no price rises during it; first 3 months free if you sign up by 31 December 2026 (Fastr's page, read 12 Dec 2026). We earn a commission; you pay the same. https://tidd.ly/49Rdh7l
 
-**Travel 3**
+**Travel 5**
+
+Ad [Sim Local travel eSIM, 20% off your first eSIM](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266)
+
+[or go to Sim Local directly](https://www.simlocal.com/) **You get 20% off your first eSIM** with our link. Direct: nothing extra. Travel eSIM. You get 20% off your first eSIM through this link (Sim Local's page, read 14 Dec 2026; their usual friend discount is 10%). We get €5 credit per friend's first purchase over €20. https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266
 
 Ad [DiscoverCars car hire (we earn a commission)](https://www.discovercars.com/?a_aid=lefttoit)
 
@@ -71,7 +75,9 @@ Ad [Expedia hotels and trips (we earn a commission)](https://expedia.com/affilia
 
 Ad [Airalo eSIM](https://lefttoit.com/guides/airalo-referral-code/), code DANIEL67516: about £2.50 off your first eSIM in the UK; we get £2.50 of Airalo credit (Airmoney), not cash. airalo.com
 
-**Apps, websites and privacy 6**
+Ad Nomad eSIM, code BHPARGIDOAMO: US$5 off your first eSIM; we get US$5 credit. nomadesim.com
+
+**Apps, websites and privacy 7**
 
 Ad [Systeme.io, free plan for websites and email](https://systeme.io/?sa=sa0288501932a73ec2d923175ff07459e111a3949c)
 
@@ -84,6 +90,10 @@ Ad [Make, free plan for connecting your apps](https://www.make.com/en/register?p
 Ad [Skool, online communities and courses](https://www.skool.com/signup?ref=1232185c48fa42deb4d7f422a7b35b38)
 
 [or go to Skool directly](https://www.skool.com/) **Same price either way.** Nothing extra for you; using ours keeps this site free. Paid plans. No discount for you; we earn a share of what you pay. https://www.skool.com/signup?ref=1232185c48fa42deb4d7f422a7b35b38
+
+Ad [Dropbox, 500 MB extra free storage](https://www.dropbox.com/referrals/AABxF5LBbgoevAKqdST12OCeOz0PIbhpeHo?src=global9)
+
+[or go to Dropbox directly](https://www.dropbox.com/) **You get 500 MB extra free storage** with our link. Direct: nothing extra. Same price. Cloud storage. Sign up free through this link and you get 500 MB extra storage (Dropbox's help page, read 14 Dec 2026); we get 500 MB too. https://www.dropbox.com/referrals/AABxF5LBbgoevAKqdST12OCeOz0PIbhpeHo?src=global9
 
 Ad [Proton, US$20 credit each on a paid plan](https://pr.tn/ref/BMQHJP2E)
 
@@ -119,18 +129,6 @@ Ad [interactive investor referral. Capital at risk](https://www.ii.co.uk/recomme
 
 Ad [Admiral insurance referral](https://r.admiral.com/danl-1165) Insurance. Eligibility, terms and exclusions apply. Any offer for you is on Admiral's page. We may get a reward if you buy a policy. https://r.admiral.com/danl-1165
 
-**Other 3**
-
-Ad [Sim Local travel eSIM, 20% off your first eSIM](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266)
-
-[or go to Sim Local directly](https://www.simlocal.com/) **You get 20% off your first eSIM** with our link. Direct: nothing extra. Travel eSIM. You get 20% off your first eSIM through this link (Sim Local's page, read 14 Dec 2026; their usual friend discount is 10%). We get €5 credit per friend's first purchase over €20. https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266
-
-Ad [Dropbox, 500 MB extra free storage](https://www.dropbox.com/referrals/AABxF5LBbgoevAKqdST12OCeOz0PIbhpeHo?src=global9)
-
-[or go to Dropbox directly](https://www.dropbox.com/) **You get 500 MB extra free storage** with our link. Direct: nothing extra. Same price. Cloud storage. Sign up free through this link and you get 500 MB extra storage (Dropbox's help page, read 14 Dec 2026); we get 500 MB too. https://www.dropbox.com/referrals/AABxF5LBbgoevAKqdST12OCeOz0PIbhpeHo?src=global9
-
-Ad Nomad eSIM, code BHPARGIDOAMO: US$5 off your first eSIM; we get US$5 credit. nomadesim.com
-
 Free checkers, no sign-up
 
 [Compare SIM-only deals See verified prices, actual bills and total cost](https://lefttoit.com/phone/)
@@ -139,7 +137,7 @@ Free checkers, no sign-up
 
 [Which Octopus tariff costs you least? Compare every Octopus tariff on your usage](https://lefttoit.com/energy/tariff/)
 
-I use Muse because it's free in the UK. Muse is free for UK adults, with optional paid plans. Not run by or endorsed by Meta or any firm named here. Page built with AI help (Claude).
+We use Muse because it's free in the UK. Muse is free for UK adults, with optional paid plans. Not run by or endorsed by Meta or any firm named here. Page built with AI help (Claude).
 
 ## Ask your own assistant
 

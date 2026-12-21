@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/
-Updated: 2026-12-19
+Updated: 2026-12-21
 
 # Find refunds, cut bills and stay on top of renewals.
 
@@ -108,7 +108,7 @@ Ad [Three with our link](https://aklam.io/qg8821fc)
 
 - **Car insurance**[Car insurance guide](https://lefttoit.com/guides/car-insurance-renewal/)
 
-Eligibility, terms and exclusions apply. Any offer for you is on Admiral's page. we may get a reward if you buy a policy.
+Eligibility, terms and exclusions apply. Any offer for you is on Admiral's page. We may get a reward if you buy a policy.
 
 Ad [Admiral with our link](https://r.admiral.com/danl-1165)
 
@@ -294,7 +294,7 @@ Then you know. You can ask it to check again every month.
 
 Some links and codes pay us a small fee, and each one is clearly labelled. Every task works without them.
 
-Updated 19 Dec 2026
+Updated 21 Dec 2026
 
 ## Ask your own assistant
 
