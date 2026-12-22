@@ -110,6 +110,16 @@
      }
     },
     {
+     "id": "giffgaff-50",
+     "label": "50GB",
+     "sub": "£15 a month · 30-day",
+     "values": {
+      "need": 50,
+      "now": 15.0,
+      "months": 1
+     }
+    },
+    {
      "id": "giffgaff-60",
      "label": "60GB",
      "sub": "£10 a month · 30-day",
@@ -214,12 +224,52 @@
    "help": "Your plan: SMARTY app or latest bill. End date and exit fee: text INFO to 85075.",
    "children": [
     {
+     "id": "smarty-10",
+     "label": "10GB",
+     "sub": "£6 a month · 30-day",
+     "values": {
+      "need": 10,
+      "now": 6.0,
+      "months": 1
+     }
+    },
+    {
+     "id": "smarty-60",
+     "label": "60GB",
+     "sub": "£8 a month · 30-day",
+     "values": {
+      "need": 60,
+      "now": 8.0,
+      "months": 1
+     }
+    },
+    {
      "id": "smarty-80",
      "label": "80GB",
      "sub": "£10 a month · 30-day",
      "values": {
       "need": 80,
       "now": 10.0,
+      "months": 1
+     }
+    },
+    {
+     "id": "smarty-100",
+     "label": "100GB",
+     "sub": "£12 a month · 30-day",
+     "values": {
+      "need": 100,
+      "now": 12.0,
+      "months": 1
+     }
+    },
+    {
+     "id": "smarty-unl",
+     "label": "Unlimited",
+     "sub": "£17 then £20 a month · 30-day",
+     "values": {
+      "need": 9999,
+      "now": 20.0,
       "months": 1
      }
     }
@@ -358,6 +408,16 @@
      "values": {
       "need": 100,
       "now": 9.95,
+      "months": 12
+     }
+    },
+    {
+     "id": "talk-120-12",
+     "label": "120GB",
+     "sub": "£2.25 then £8.95 a month · 12 months",
+     "values": {
+      "need": 120,
+      "now": 8.95,
       "months": 12
      }
     },
@@ -509,12 +569,32 @@
      }
     },
     {
+     "id": "spusu-10",
+     "label": "10GB",
+     "sub": "£6.90 a month · 30-day",
+     "values": {
+      "need": 10,
+      "now": 6.9,
+      "months": 1
+     }
+    },
+    {
      "id": "spusu-20",
      "label": "20GB",
      "sub": "£7.90 a month · 30-day",
      "values": {
       "need": 20,
       "now": 7.9,
+      "months": 1
+     }
+    },
+    {
+     "id": "spusu-30",
+     "label": "30GB",
+     "sub": "£9.90 a month · 30-day",
+     "values": {
+      "need": 30,
+      "now": 9.9,
       "months": 1
      }
     },
@@ -537,7 +617,7 @@
     "rewild",
     "re wild"
    ],
-   "group": "Three",
+   "group": "Not stated",
    "rise": "Rewild Mobile",
    "acct": "https://rewildmobile.com/",
    "help": "Your plan: Rewild Mobile app or latest bill. End date and exit fee: text INFO to 85075.",

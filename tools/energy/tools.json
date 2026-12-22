@@ -7,7 +7,7 @@
   {
    "id": "bill",
    "url": "https://lefttoit.com/energy/",
-   "question": "Could you pay less for your energy? (bill from 1 January 2027 and ways to cut it)",
+   "question": "Could you pay less for your energy? (bill for 1 January to 31 March 2027 and ways to cut it)",
    "options": {
     "postcode": "text",
     "region": "A-P",

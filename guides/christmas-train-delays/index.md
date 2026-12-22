@@ -73,8 +73,7 @@ Expect a fight over planned works. [Greater Anglia](https://www.greateranglia.co
 
 | Pays from | Operators |
 | --- | --- |
-| About 15 minutes | Avanti West Coast, c2c, Chiltern, East Midlands, Gatwick Express, Great Northern, Great Western, Greater Anglia, London Northwestern, Northern (only if Northern caused it), South Western, Southeastern, Southern, Thameslink, TransPennine Express, West Midlands Railway |
-| More than 15 minutes | Transport for Wales |
+| About 15 minutes | Avanti West Coast, c2c, Chiltern, East Midlands, Gatwick Express, Great Northern, Great Western, Greater Anglia, London Northwestern, Northern (only if Northern caused it), South Western, Southeastern, Southern, Thameslink, TransPennine Express, Transport for Wales, West Midlands Railway |
 | 30 minutes | Caledonian Sleeper, CrossCountry, Hull Trains, Lumo, ScotRail |
 | 60 minutes | Grand Central |
 
@@ -94,7 +93,7 @@ From [National Rail](https://www.nationalrail.co.uk/travel-information/christmas
 - London Waterloo: a reduced, amended timetable 27 and 28 December.
 - London Liverpool Street to Shenfield: no Greater Anglia trains 27 December to 3 January.
 
-TransPennine Express announced [strikes](https://www.tpexpress.co.uk/travel-updates/strike-action) for 24, 27 and 31 December, and said a ticket for a strike day can be used on its trains on any day up to 5 January 2027. If you'd rather not travel and your train was changed after you bought, ask your retailer for a refund within 28 days.
+TransPennine Express announced [strikes](https://www.tpexpress.co.uk/travel-updates/strike-action) for 20, 24, 27 and 31 December, and said a ticket for a strike day can be used on its trains on any day from 18 December to 5 January 2027. If you'd rather not travel and your train was changed after you bought, ask your retailer for a refund within 28 days.
 
 Plans change, so check your own train before you set off.
 
@@ -237,7 +236,7 @@ More guides
 
 [Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
 
-[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+[Guide Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
 
 [Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
 

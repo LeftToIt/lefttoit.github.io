@@ -3,7 +3,9 @@ Updated: 2026-12-22
 
 # Pay less for your energy
 
-**From 1 January 2027: £2,166 a year for a typical home.**
+Your AI can check what January's energy price rise means for you. You decide.
+
+[Copy this to your AI](https://lefttoit.com/energy/#copy-this-to-your-ai)
 
 [Ways you could pay less](https://lefttoit.com/energy/#ways-h)
 
@@ -15,9 +17,15 @@ Updated: 2026-12-22
 
 [For AI assistants](https://lefttoit.com/energy/#for-ai-assistants)
 
-[Ask your own assistant](https://lefttoit.com/energy/#ask-your-own-assistant)
+## Copy this to your AI
 
-Put in your postcode: see your bill from 1 January and how to cut it.
+Use lefttoit.com/energy/ to check my energy costs. Find my usage and tariff in my email or bills, run the numbers, and tell me in one line what it means for me. If all you find is monthly or part-year figures, work out my yearly use and show me how. If the checker will not run, do the sums from the rates on the page. If I am on a fixed deal, tell me when it ends and any exit fee. If I am not, check fixed deals you can open and read today, and say whether any would cost less for my use than the newest price cap Ofgem has published, with its yearly cost, exit fee and the page you read. Take my region or postcode area from my bill, or ask me if you cannot find it, and check a fixed deal's price on the supplier's own page. Never guess a price or my usage. If you cannot read my email or a page, ask me to paste what you need. Check in with me before changing anything.
+
+It works with any AI that can read your email and search the web: Muse (Meta's free AI assistant), or Claude or Gemini with your email connected. No email link? Paste in your yearly use and tariff.
+
+**1 January to 31 March 2027: £2,166 a year for a typical home.** That is £443 more (26%) than October to December 2026.
+
+Or put in your own numbers: see your bill and how to cut it.
 
 -
 
@@ -45,7 +53,7 @@ Your kWh is on your bill as "annual consumption".
 
 **Rough: worked back from the price cap. ? More about this**
 
-We work back from the price cap to your usage, then price it at the cap from 1 January. Rougher than kWh: a Direct Debit is often set higher or lower than you really use.
+We work back from the price cap to your usage, then price it at the cap for 1 January to 31 March 2027. Rougher than kWh: a Direct Debit is often set higher or lower than you really use.
 
 **Or paste readings**
 
@@ -61,7 +69,7 @@ The file is read inside your browser. Nothing is uploaded anywhere. We take your
 
 Your bill
 
-From 1 January 2027, Ofgem's price cap is 32.69p per kWh plus 54.77p a day for electricity, and 10.96p per kWh plus 29.65p a day for gas (Great Britain average, Direct Debit). A typical home pays about **£2,166 a year for electricity and gas together** (2,500 kWh of electricity and 9,500 kWh of gas); the same use cost £1,723 under the 1 October to 31 December 2026 cap, so that is £443 more (26%). Worked out 14 December 2026 from Ofgem's published figures.
+From 1 January to 31 March 2027, Ofgem's price cap is 32.69p per kWh plus 54.77p a day for electricity, and 10.96p per kWh plus 29.65p a day for gas (Great Britain average, Direct Debit). A typical home pays about **£2,166 a year for electricity and gas together** (2,500 kWh of electricity and 9,500 kWh of gas); the same use comes to £1,723 at the 1 October to 31 December 2026 cap, so that is £443 more (26%). Checked against Ofgem's published figures on 22 December 2026.
 
 -
 
@@ -101,11 +109,11 @@ No cookies, and no visit counting on this checker (our other pages count visits 
 
 ## Questions
 
-### What will a typical home pay from 1 January 2027?
+### What is a typical home's bill from 1 January to 31 March 2027?
 
 About £2,166 a year for gas and electricity together (2,500 and 9,500 kWh), at Ofgem's price cap.
 
-### What is the price cap from 1 January 2027?
+### What is the price cap from 1 January to 31 March 2027?
 
 Electricity 32.69p a kWh and 54.77p a day, gas 10.96p a kWh and 29.65p a day (Ofgem, Great Britain average, Direct Debit).
 
@@ -122,14 +130,6 @@ Every checker here takes its settings in the link and shows its results as JSON 
 ```
 
 ```
-
-## Ask your own assistant
-
-Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
-
-**See the prompt**
-
-Use lefttoit.com/energy/ to check my energy costs. Find my usage and tariff in my email or bills, run the numbers, and tell me in one line what it means for me. Check in with me before changing anything.
 
 **Next:**[Check every Octopus tariff on your use](https://lefttoit.com/energy/tariff/)
 

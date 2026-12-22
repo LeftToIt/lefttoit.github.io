@@ -28,7 +28,7 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 
 ## Bills
 
-- [£100 Household Energy Payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/): England's one-off payment for council tax bands A to D, who is paid automatically, who must give bank details by 1 March 2027, and a prompt that searches email for the council's letters.
+- [£100 Household Energy Payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/): England's one-off payment for council tax bands A to D and some in band E, who is paid automatically, who needs to send bank details by 1 March 2027 to get cash, and a prompt that searches email for the council's letters.
 
 ## New to AI
 

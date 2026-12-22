@@ -5,18 +5,18 @@ Updated: 2026-12-22
 
 Tasks · Money back · Points · written with AI help (Claude)
 
-# Use your points and vouchers before they expire
+# Turn a messy inbox into a list of vouchers left to spend
 
-Your assistant finds what's about to go, and when.
+Your assistant lists what you have left to spend and when it expires.
 
 Copy this into your assistant
 
 Copy this
 
-Search my connected email for loyalty points, gift cards, e-vouchers and store credit: balances, codes and expiry dates. For each scheme, read its own terms page today …
+Search my email for gift cards, e-vouchers and credit notes. List each one with its value, where I can spend it and when it expires. Remind me a month before each one …
 
 ```
-Search my connected email for loyalty points, gift cards, e-vouchers and store credit: balances, codes and expiry dates. For each scheme, read its own terms page today and tell me its expiry or inactivity rule, with the link. List everything with the balance, the expiry date and the email that proves it, soonest first. Say what you'd do with each: spend, convert or keep it active with a small purchase. Then check in with me.
+Search my email for gift cards, e-vouchers and credit notes. List each one with its value, where I can spend it and when it expires. Remind me a month before each one runs out.
 ```
 
 How to ask Dots
@@ -26,8 +26,10 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again every month. Search my connected email for loyalty points, gift cards, e-vouchers and store credit: balances, codes and expiry dates. For each scheme, read its own terms page today and tell me its expiry or inactivity rule, with the link. List everything with the balance, the expiry date and the email that proves it, soonest first. Say what you'd do with each: spend, convert or keep it active with a small purchase. Then check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Make this an ongoing dot and run it now, then again every month. Search my email for gift cards, e-vouchers and credit notes. List each one with its value, where I can spend it and when it expires. Remind me a month before each one runs out. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
+
+[The problem](https://lefttoit.com/guides/expiring-points-vouchers/#problem)
 
 [You do this](https://lefttoit.com/guides/expiring-points-vouchers/#do)
 
@@ -35,52 +37,73 @@ Make this an ongoing dot and run it now, then again every month. Search my conne
 
 [Key facts](https://lefttoit.com/guides/expiring-points-vouchers/#facts)
 
-Do Nectar points expire? Not on a set date. But Nectar may close an account with no points earned or redeemed for 12 months in a row, and the points are lost (Nectar rules, checked 13 Dec).
+Got gift cards for Christmas? Your assistant can find the emailed ones, list when each expires and remind you a month before. You spend them.
 
 Updated 22 Dec 2026
 
-Source: [Nectar Collector Rules](https://www.nectar.com/about/privacy-and-legal/collector-rules), clauses 9 and 18, checked 13 Dec.
+[The prompt is at the top of the page](https://lefttoit.com/guides/expiring-points-vouchers/#prompt)
 
-Every scheme has its own rule. Your assistant reads each one, so you don't have to.
+Before you rely on the list, send this as a follow-up: "Say which email shows each one. If there is no expiry date, say so and don't guess. Mark any an email shows I've used, ask which others I've spent, and only remind me about unspent ones."
 
 -
 
-## Will my assistant see every points balance?
+The problem
 
-Some schemes only show balances in their app, not in email. Your assistant tells you which ones to check, and what it couldn't see.
+## Which assistant can do this?
+
+- **Muse,** Meta's assistant, is in the UK for people aged 18 and over, free for most everyday use (Meta's UK launch announcement, checked 22 Dec). You can connect your email, and [ask for reminders in the chat](https://www.meta.com/help/superintelligence/1484325780075655/).
+- **ChatGPT:** it can search your email if you connect Gmail, but [whether you can depends on your plan and region](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt) (checked 22 Dec), so look in Settings, then Plugins. On the free plan, [scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) work, but only 3 can be active (checked 22 Dec). Use the monthly check in Level 3 instead of one reminder per card.
+- **Claude:** the free plan can [search Gmail](https://claude.com/docs/connectors/google/gmail), but [scheduled tasks](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) need a paid plan (checked 22 Dec). On free, put the dates in your phone's calendar yourself.
+- **Gemini:** on a personal account it can [search Gmail](https://support.google.com/gemini/answer/15229592?hl=en-GB) once Google Workspace is connected, with Keep Activity and Gmail's smart features on. Google is adding [schedules](https://support.google.com/gemini/answer/16316416?hl=en-GB) gradually, so yours may not have them yet. Neither page says whether you need a paid plan (checked 22 Dec).
+
+An assistant that can't see your email can't find the cards. Type the list in yourself.
+
+-
+
+## What are my rights if a gift card expires?
+
+An expiry date is allowed if the buyer was told about it when they bought the card. You may be able to extend an expired one for a fee. If a shop goes into administration, its gift cards can stop being accepted at any time, so spend those first ([Which?](https://www.which.co.uk/consumer-rights/advice/what-are-my-rights-with-gift-vouchers-and-cards-aCgOF7w7505Z), checked 22 Dec).
+
+-
+
+## Do Nectar points expire?
+
+Not on a set date. But Nectar may close an account with no points earned or redeemed for at least 12 months in a row, and the points go with it ([Nectar Collector Rules](https://www.nectar.com/about/privacy-and-legal/collector-rules), clause 18, checked 22 Dec). Every scheme has its own rule, so have your assistant read it.
 
 -
 
 You do this
 
-## How do I find points and vouchers about to expire?
+## How do I find my gift cards and get reminded?
 
-### 1 The list
+### 1 The list and the reminders
 
-**Connect your email** (Muse: ask "Connect my Gmail", or Settings, Connectors). Claude with Gmail works too.
-
-[The prompt is at the top of the page](https://lefttoit.com/guides/expiring-points-vouchers/#prompt)
+**Connect your email** to your assistant first, then copy the words above and send.
 
 Made-up example of a good result:
 
-- **Gift card, 3 Feb:** £15.00 left. Proof: the email with the code.
-- **Points scheme, no activity since last winter:** 2,140 points. Rule: account can close after 12 months idle. Proof: last statement.
-- **Store voucher, 31 Jan:** £5.00. Proof: voucher email.
+- **Cinema e-voucher, 6 February:** £20. Proof: the email with the code. Reminder: 6 January.
+- **Shop gift card, 1 March:** £15. Proof: the order email. Reminder: 1 February.
+- **Restaurant voucher:** no expiry date in the email. Check with the restaurant.
 
-### 2 Use them before they lapse
+Check that the reminders are really set: ask "Show me the reminders you made."
 
-Copy this
+### 2 Plastic cards, short dates and points
 
-```
-Go ahead with the plan we agreed. Use or convert each one before its date: add vouchers to my next order, spend points on what I'd buy anyway, or convert them where the scheme allows. Show me each step before it's final, then do it and send me the confirmation. Put a calendar reminder a week before each date still to come, and check in with me when it's done.
-```
-
-### 3 Always on
+A plastic card may not be in your email. Tell your assistant the shop, value and expiry date. **Never send it the card number or PIN.**
 
 Copy this
 
 ```
-From now on, when an email shows new points, a gift card or a voucher, note the balance and the expiry date. A month before anything expires, or before any account reaches its inactivity limit, tell me and offer to use it. Check in with me now to confirm this is set up.
+Add these cards to the list: [shop, value, expiry date]. Remind me a month before each one expires. If anything has less than a month left, tell me now. Also look in my email for gift tickets and loyalty points. Where an expiry date is missing, say so and don't guess it. For each points scheme, read its own terms page today and tell me its expiry or inactivity rule, with the link.
+```
+
+### 3 Keep watching
+
+Copy this
+
+```
+Once a month, search my email for new gift cards, e-vouchers, credit notes and points. Add them to my list and tell me anything that expires in the next six weeks. Check in with me now to confirm this is set up.
 ```
 
 -
@@ -89,29 +112,37 @@ You decide
 
 ## Next step
 
-Check your balances on each scheme's own site: [Nectar](https://www.nectar.com/), [Tesco Clubcard](https://www.tesco.com/clubcard/), [British Airways Avios](https://www.britishairways.com/en-gb/executive-club/avios). Then find refunds you never collected: [find money owed](https://lefttoit.com/guides/find-money-owed/).
+Check balances on the shop's or scheme's own site, such as [Nectar](https://www.nectar.com/) or [Tesco Clubcard](https://www.tesco.com/clubcard/). Then look for refunds you never collected: [find money owed](https://lefttoit.com/guides/find-money-owed/).
 
 ## FAQ
 
+**How do I stop gift cards expiring unused?**
+
+Have your assistant list each one with its date and remind you a month before. For plastic cards, tell it the shop, value and date.
+
+**Will it find every gift card?**
+
+No. It sees only what is in the email you connect, or what you tell it. Some balances show only in a shop's app.
+
 **Do Nectar points expire?**
 
-Not on a date. But Nectar may close an account with no points earned or redeemed for 12 months in a row, and the points are lost (Nectar rules, checked 13 Dec).
+Not on a date. But Nectar may close an account with no points earned or redeemed for 12 months in a row, and the points are lost (Nectar rules, checked 22 Dec).
 
 **What about Clubcard vouchers and Avios?**
 
-Each has its own rule. Have your assistant read the scheme's own terms today. We couldn't read them on 13 Dec, so we don't quote them here.
+Each has its own rule. Have your assistant read the scheme's own terms today.
 
-**Does it spend my points for me?**
+**Does it spend them for me?**
 
-Only when you say go. It shows you each step first.
+No. It finds, lists and reminds. You spend them.
 
 **Do I need Muse for this?**
 
-No. We use Muse, Meta's AI assistant, free in the UK.
+No. Any assistant that can read your email and set reminders will do. We use Muse.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for most everyday use for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse. Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -140,9 +171,9 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 Time 2 minutes to paste
 
-Needs Your email connected, your loyalty apps to hand
+Needs An assistant that can read your email and set reminders
 
-Cost Your time
+Cost Free with Muse for most everyday use
 
 More guides
 

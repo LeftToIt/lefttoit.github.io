@@ -98,7 +98,7 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Travel ### Flight delay claim Landed 3+ hours late? UK law pays £220 to £520 each.Travel](https://lefttoit.com/guides/flight-delay-claim/)
 - [Travel ### Can my AI assistant book a restaurant table for me? Yes Copy one prompt: your assistant finds three restaurants with menus, prices and free tables, books your pick.Travel](https://lefttoit.com/guides/book-a-table/)
 - [Money back ### Find missed Delay Repay claims hiding in your email Check train tickets in your email against operator rules and draft eligible Delay Repay claims.Money back](https://lefttoit.com/guides/delay-repay-monthly/)
-- [Money back ### Nectar points can go after 12 months with none earned or spent Nectar can close an account with no points earned or spent for 12 months, and the points go with it.Money back](https://lefttoit.com/guides/expiring-points-vouchers/)
+- [Money back ### Turn a messy inbox into a list of vouchers left to spend Got gift cards for Christmas? Your assistant can find the emailed ones, list the expiry dates shown and remind you a month before.Money back](https://lefttoit.com/guides/expiring-points-vouchers/)
 - [Money back ### Myprotein referral code Our Myprotein referral code: £15 off a new customer's first order.Money back](https://lefttoit.com/guides/myprotein-referral-code/)
 - [Money back ### Quidco referral Our Quidco referral link. £10 bonus once you earn £5 confirmed cashback.Money back](https://lefttoit.com/guides/quidco-referral-code/)
 - [Smart home ### For an ordinary light, you may not need a smart bulb Write a brief for a registered electrician and a checklist for testing one light.Smart home](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
@@ -112,7 +112,7 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Money back ### Turn your Christmas train tickets into a list of claims and… Christmas 2026 train late or cancelled? What you can claim during engineering works and strikes, when each operator starts paying.Money back](https://lefttoit.com/guides/christmas-train-delays/)
 - [Bills ### Let your AI assistant add up your sales before the tax deadline Side income from selling or gigs over £1,000 in a tax year? The 31 January deadline, what counts.Bills](https://lefttoit.com/guides/side-income-tax-return/)
 - [Bills ### April 2027 price rise Mobile and broadband early exit fees, provider by provider, with April 2027 price rises and when leaving is free.Bills](https://lefttoit.com/guides/leaving-contract-fees/)
-- [Bills ### £100 energy payment England's £100 Household Energy Payment: bands A to D, who is paid automatically, who must give bank details by 1 March 2027.Bills](https://lefttoit.com/guides/household-energy-payment/)
+- [Bills ### £100 energy payment England's £100 Household Energy Payment: who gets it, who is paid automatically.Bills](https://lefttoit.com/guides/household-energy-payment/)
 
 Codes
 

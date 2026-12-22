@@ -29,13 +29,15 @@ How long do you want to commit?
 
 What kind of plan?
 
-Cheapest deals we verified for your data and contract length. 28 deals from 10 providers checked 22 Dec 2026.
+When did you join or last upgrade with Three?
+
+Cheapest deals we verified for your data and contract length. 36 deals from 10 providers checked 22 Dec 2026.
 
 **How we compare prices**
 
 We add upfront costs and actual bills, including introductory prices and known rises. Fixed plans use the full contract. Rolling plans compare 12 months at today’s terms, with no 12-month commitment. Cashback paid later and gift cards do not reduce the main price.
 
-Cheapest deals we verified for your data and contract length. 28 deals from 10 providers checked 22 Dec 2026.
+Cheapest deals we verified for your data and contract length. 36 deals from 10 providers checked 22 Dec 2026.
 
 Cheapest verified offers |
 

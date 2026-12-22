@@ -37,7 +37,7 @@ Make this an ongoing dot and run it now, then again every week. Search my email 
 
 Updated 22 Dec 2026
 
-[Tried at home: £59.96 back](https://lefttoit.com/about/#receipts) · Checked 22 Dec
+[Tried at home: £59.96 back in train refunds](https://lefttoit.com/about/#receipts) · Checked 22 Dec
 
 £5
 
@@ -192,7 +192,7 @@ Cost Muse is free for UK adults 18+
 
 More guides
 
-[Next in the story Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+[Next in the story Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 

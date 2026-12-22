@@ -77,13 +77,13 @@ These are for people who asked for the meter themselves. If your company fitted 
 
 | [Northumbrian](https://www.nwl.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-nw.pdf) | Yes: about 24 months
 
-| [Portsmouth](https://www.portsmouthwater.co.uk/wp-content/uploads/2025/02/COP-DOMESTIC-CUSTOMERS.pdf) | Ask first and get it in writing: this 2024 code says 24 months, but the [2025-26 charges scheme](https://www.portsmouthwater.co.uk/wp-content/uploads/2025/01/SCHEME-OF-CHARGES_HOUSEHOLD_2025-2026.pdf) says 12
+| [Portsmouth](https://www.portsmouthwater.co.uk/wp-content/uploads/2026/03/Scheme-of-charges-Household-2026-27-Final.pdf) | Ask first and get it in writing: its [2026-27 charges scheme](https://www.portsmouthwater.co.uk/wp-content/uploads/2026/03/Scheme-of-charges-Household-2026-27-Final.pdf) mentions a right to switch back but gives no time limit, and it is metering its whole area. Its [2024 code](https://www.portsmouthwater.co.uk/wp-content/uploads/2025/02/COP-DOMESTIC-CUSTOMERS.pdf) said 24 months
 
-| [SES](https://www.seswater.co.uk/siteassets/documents/your-account/our-charges-explained/ses-hh-retail-2026-27.pdf) | Yes: 24 months, not where metering is compulsory
+| [SES](https://seswater.co.uk/-/media/files/2026/ses-hh-retail-2026-27.pdf) | Yes: 24 months, not where metering is compulsory
 
 | [Severn Trent](https://www.stwater.co.uk/content/dam/stw/my-account/our-charges/2026/st-end-user-charges-scheme-2026-27-hh.pdf) | Yes: 12 months, or 30 days after your second bill if later
 
-| [South East](https://cdn.southeastwater.co.uk/Publications/Our+charges/SEW_HH_Charges_Scheme_26_27.pdf) | Sometimes: 12 months, but not for meters from its metering programme
+| [South East](https://www.southeastwater.co.uk/help/how-to/price-increase/) | No, says the company's own page. Its [charges scheme](https://cdn.southeastwater.co.uk/Publications/Our+charges/SEW_HH_Charges_Scheme_26_27.pdf) describes a narrow 12-month route, so ask first and get it in writing
 
 | [South Staffs](https://www.south-staffs-water.co.uk/household/my-water-meter/meters-faqs) | No, including if you asked for the meter
 
@@ -102,6 +102,18 @@ These are for people who asked for the meter themselves. If your company fitted 
 | [Yorkshire](https://www.yorkshirewater.com/bill-account/water-meters/request-a-meter/) | Yes: two years
 
 Thames's own [questions page](https://www.thameswater.co.uk/help/account-and-billing/understand-your-bill/value/frequently-asked-charges-questions) says you can't go back. Its 2026-27 charges scheme, section 7.2, says you can. Quote the scheme if you ask.
+
+-
+
+## Other round-ups may show something different
+
+We read these on the companies' own pages on 22 Dec 2026:
+
+- **SES:** you can switch back [within two years of the meter being fitted](https://seswater.co.uk/-/media/files/2026/ses-hh-retail-2026-27.pdf), unless metering is compulsory for you.
+- **Cambridge:** [no switching back](https://www.cambridge-water.co.uk/household/my-water-meter/meters-faqs), even if you asked for the meter.
+- **South Staffs:** [no switching back](https://www.south-staffs-water.co.uk/household/my-water-meter/meters-faqs), even if you asked for the meter.
+
+[MoneySavingExpert's company table](https://www.moneysavingexpert.com/utilities/cut-water-bills/), marked updated 22 Dec 2026, shows something different: no switching back for SES, and two years for Cambridge and South Staffs outside compulsory metering. If you're with one of these three, check the company's page before you ask for a meter.
 
 -
 
@@ -243,7 +255,7 @@ More guides
 
 [Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
 
-[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+[Guide Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
 
 [Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
 
