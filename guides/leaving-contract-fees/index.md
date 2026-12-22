@@ -21,7 +21,7 @@ Work out what it would cost me to leave my mobile or broadband contract early. F
 
 How to ask Dots
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
 
 Copy for Dots
 
@@ -114,9 +114,9 @@ The date you signed up, or took a new contract, usually decides it. Amounts are 
 
 | [O2](https://www.o2.co.uk/prices) (April) | Airtime £2.50; data-only and watch 75p; device plan unchanged. The page gives no sign-up dates
 
-| [Three mobile](https://www.three.co.uk/content/dam/threedigital/terms-and-conditions/price-guides/latest-price-guides/threeyourwayplans-priceguide-post19apr2026-12102026.pdf) (April) | Joined or upgraded from 18 Apr 2026: £1.80 (4GB or less), £1.90 (5 to 99GB), £2.30 (100GB or more)
+| [Three mobile](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25) (1 April) | Joined or upgraded from 9 Nov 2025: £1.80 (up to 4GB), £1.90 (over 4GB, under 100GB), £2.30 (100GB or more). [From 8 Sep 2024 to 8 Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase): £1.00, £1.25, £1.50. Joined before that? [Three has separate rules](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/changes-to-your-monthly-charge-annual-price-change)
 
-| [Three broadband](https://www.three.co.uk/content/dam/threedigital/terms-and-conditions/price-guides/latest-price-guides/homebroadbandplans-priceguide-post9nov2025-09112025.pdf) (April) | Joined or upgraded from 9 Nov 2025: £3.50
+| [Three broadband](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25) (1 April) | Joined or upgraded from 9 Nov 2025: £3.50. [From 8 Sep 2024 to 8 Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase): £2.00
 
 | [Vodafone](https://www.vodafone.co.uk/pricechanges) (1 April) | Mobile airtime £2.50; home broadband £3.50. The page gives no sign-up dates, so check older contracts
 
@@ -215,7 +215,7 @@ More guides
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 54**
+**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -251,9 +251,9 @@ More guides
 
 [Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
-[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+[Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
-[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+[Guide Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
 
 [Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
@@ -315,7 +315,11 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
+[Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 

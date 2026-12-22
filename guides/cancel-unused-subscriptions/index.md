@@ -13,41 +13,63 @@ Copy this into your assistant
 
 Copy this
 
-Search my connected email for every subscription I pay for: receipts, renewal notices, trial-ending emails, price-change emails and payment alert emails. For each one, …
+Search my email for every subscription, membership and free trial I'm paying for. List each one with its price, how often it charges, when it renews and how to cancel …
 
 ```
-Search my connected email for every subscription I pay for: receipts, renewal notices, trial-ending emails, price-change emails and payment alert emails. For each one, show the firm, the price and how often I pay, the next renewal date, the last sign I used it, and a link to the email that proves it. Put the ones I seem not to use at the top. Find each firm's own cancel page and link it. Cancel nothing yet. Show me the list and check in with me.
+Search my email for every subscription, membership and free trial I'm paying for. List each one with its price, how often it charges, when it renews and how to cancel it. Don't cancel anything: show me the list first.
 ```
 
 How to ask Dots
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
 
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again each month. Search my connected email for every subscription I pay for: receipts, renewal notices, trial-ending emails, price-change emails and payment alert emails. For each one, show the firm, the price and how often I pay, the next renewal date, the last sign I used it, and a link to the email that proves it. Put the ones I seem not to use at the top. Find each firm's own cancel page and link it. Cancel nothing yet. Show me the list and check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Make this an ongoing dot and run it now, then again each month. Search my email for every subscription, membership and free trial I'm paying for. List each one with its price, how often it charges, when it renews and how to cancel it. Don't cancel anything: show me the list first. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
-[You do this](https://lefttoit.com/guides/cancel-unused-subscriptions/#do)
+[The problem](https://lefttoit.com/guides/cancel-unused-subscriptions/#problem)
 
 [What it finds](https://lefttoit.com/guides/cancel-unused-subscriptions/#finds)
+
+[The problem](https://lefttoit.com/guides/cancel-unused-subscriptions/#problem)
 
 [Check it](https://lefttoit.com/guides/cancel-unused-subscriptions/#check)
 
 [You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/#decide)
 
-[Key facts](https://lefttoit.com/guides/cancel-unused-subscriptions/#facts)
+Your AI assistant can find the subscriptions in your email, show what each costs and how to cancel, then stop so you pick.
 
 Updated 22 Dec 2026
 
-Not tried at home yet · Checked 22 Dec
+[The prompt is at the top of the page](https://lefttoit.com/guides/cancel-unused-subscriptions/#prompt)
 
-To find subscriptions you have forgotten, have your assistant search your email for them, with price and renewal date, then tick the ones to cancel. It can cancel through each firm's own cancel page. The government estimates £1.6 billion a year goes on unwanted subscriptions.
+Then send this as a follow-up: "Include free trials I haven't been charged for yet, and add any sign I've used each one."
+
+**How to use it:** copy the words above, paste them into your AI assistant and send. It needs to be able to read your email. Then you pick what goes.
+
+Emails don't show everything. Check your bank statement too, and tell your assistant about any you've already cancelled.
+
+-
+
+The problem
+
+## Which assistant can do this?
+
+| Your assistant | What happens |
+| --- | --- |
+| Always-on: Muse, or ChatGPT Dots on a paid ChatGPT plan | It can find them and, if you ask, keep watching for new ones and renewals |
+| A chat with your email connected: ChatGPT, Claude or Gemini | It finds them when you ask. Whether you can connect email depends on the app, your plan and where you live |
+| A chat without your email | It can't see your receipts. Paste them in instead |
+
+-
+
+## Why check now?
+
+The government estimates £1.6 billion a year goes on unwanted subscriptions, about 5.8% of active ones.
 
 Source: [GOV.UK](https://www.gov.uk/government/consultations/consultation-on-the-implementation-of-the-new-subscription-contracts-regime/outcome/government-response-to-consultation-on-the-implementation-of-the-new-subscription-contracts-regime-web-accessible-version), checked 13 Dec.
-
-That's about 5.8% of active subscriptions, the same estimate says. It reads email only: no logins, no passwords.
 
 -
 
@@ -59,33 +81,7 @@ New subscription rules apply from 1 January 2027 ([legislation.gov.uk](https://w
 - make leaving straightforward, and online if you joined online;
 - give you 14 days to change your mind after a trial or a 12-month-plus renewal.
 
-**They only cover subscriptions you sign up to on or after 1 January 2027.** Ones you already have aren't covered, even if they renew after that date ([GOV.UK guidance](https://assets.publishing.service.gov.uk/media/6acf97da2de3184ccf8b814e/subscription-contracts-rules-guidance.pdf), checked 22 Dec). For those, your assistant does the reminding.
-
--
-
-You do this
-
-## How do I get my assistant to find and cancel subscriptions?
-
-### 1 The list
-
-[The prompt is at the top of the page](https://lefttoit.com/guides/cancel-unused-subscriptions/#prompt)
-
-### 2 You pick, it cancels
-
-Copy this
-
-```
-Cancel the ones I've ticked. Use each firm's own cancel page or account settings, not a third-party service. Before each one, tell me the last day I'll have access and any fee. After each one, show me the cancellation confirmation, then check my email for the confirmation message. If one won't cancel online, draft the message to the firm for me. When all are done, show me what I'll save each month and check in.
-```
-
-### 3 Before every renewal
-
-Copy this
-
-```
-From now on, watch my email for new subscriptions, free trials and price changes. Seven days before any trial ends or any subscription renews, tell me the price and the last sign I used it, and ask if I want it cancelled. Tell me now that this is set up.
-```
+**They only cover subscriptions you sign up to on or after 1 January 2027.** Ones you already have aren't covered, even if they renew after that date ([GOV.UK guidance](https://assets.publishing.service.gov.uk/media/6acf97da2de3184ccf8b814e/subscription-contracts-rules-guidance.pdf), checked 22 Dec). For those, set your own reminders, or ask an always-on assistant to watch them.
 
 -
 
@@ -95,9 +91,35 @@ What it finds
 
 Made-up example of the format:
 
-- **Streaming:** £10.99 a month. Last sign of use: a "new episode" email you opened in July. Renews 3 Jan.
-- **App:** £4.99 a month. Free trial turned paid in October. No sign of use since.
-- **Couldn't find a price:** a gym. Needs you: check the app once.
+- **Streaming:** £10.99 a month. Last sign of use: a "new episode" email you opened in July. Renews 3 Jan. Cancel: in account settings.
+- **App:** £4.99 a month. Free trial turned paid in October. No sign of use since. Cancel: in your phone's app store subscriptions.
+- **Couldn't find a price:** a gym. No sign of use found. Cancel: the email doesn't say. Needs you: check the app once.
+
+-
+
+The problem
+
+## What can you ask next?
+
+Once you have the list, pick the ones to go. Cancel them yourself from the list, or ask an assistant that can use websites to do it.
+
+### You pick, it cancels
+
+Copy this
+
+```
+Cancel only these: [names from the list]. Use each firm's own cancel page or account settings, not a third-party service. Before each one, tell me the last day I'll have access and any fee, then wait for my yes. After each one, show me the cancellation confirmation, then check my email for the confirmation message. If one won't cancel online, draft the message to the firm for me. When all are done, show me what I'll save each month.
+```
+
+### Before every renewal
+
+This needs an assistant that can keep watching your email. Otherwise, put the renewal dates in your calendar.
+
+Copy this
+
+```
+From now on, watch my email for new subscriptions, free trials and price changes. Seven days before any trial ends or any subscription renews, tell me the price and the last sign I used it, and ask if I want it cancelled. Tell me now that this is set up.
+```
 
 -
 
@@ -105,7 +127,7 @@ Check it
 
 ## Is it safe to let an assistant cancel subscriptions?
 
-It cancels only what you tick, through the firm's own page. It sends nothing else.
+The first prompt cancels nothing. If you ask it to cancel, name the ones to go and check each confirmation. You may need to sign in on the firm's site yourself; don't paste passwords into the chat.
 
 -
 
@@ -113,7 +135,7 @@ You decide
 
 ## Next: clear the marketing mail too
 
-Once the subscriptions are gone, the [unsubscribe sweep](https://lefttoit.com/guides/unsubscribe-sweep/) clears the emails you never open.
+Once the subscriptions are gone, the [unsubscribe sweep](https://lefttoit.com/guides/unsubscribe-sweep/) unsubscribes you from the senders you never open.
 
 ## FAQ
 
@@ -123,11 +145,11 @@ The government estimates £1.6 billion a year in the UK.
 
 **Can my assistant cancel a subscription for me?**
 
-Yes, through the firm's own cancel page, once you say which ones.
+Some can, if they can use websites, through the firm's own cancel page, once you say which ones. Otherwise it gives you the way to do it yourself.
 
 **Does it need my passwords?**
 
-No. It reads your connected email and uses the firm's own page.
+Not to make the list: it reads your connected email. Cancelling may need you to sign in to the firm's site yourself.
 
 **From what date do the new subscription rules apply?**
 
@@ -139,11 +161,7 @@ No. They only cover ones you sign up to on or after 1 January 2027.
 
 **Do I need Muse for this?**
 
-No. We use Muse, Meta's AI assistant, free in the UK. Claude works too.
-
-Ad
-
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+No. We use Muse, Meta's AI assistant, free in the UK. A chat with your email connected, such as Claude, can find them too.
 
 ## Ask your own assistant
 
@@ -166,31 +184,19 @@ Read lefttoit.com/guides/cancel-unused-subscriptions/ and do this task for me: C
 
 Free. We don't want your data: the sign-up happens on their site, not ours.
 
-## Key facts
+Ad
 
-**£1.6bn** a year spent on subscriptions people don't want (UK government)
-
-**TL;DR:** The government estimates £1.6 billion a year goes on unwanted subscriptions (GOV.UK, checked 13 Dec).
-
-**More**
-
-Your assistant lists yours from your email, checks in, and cancels the ones you pick.
-
-Time 2 minutes to paste
-
-Needs Your email connected
-
-Cost Your time
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 More guides
 
-[Next in the story Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+[Next in the story Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 54**
+**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -290,7 +296,11 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
+[Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 

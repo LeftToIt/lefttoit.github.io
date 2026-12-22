@@ -101,7 +101,7 @@ Also: [EV charging cost](https://lefttoit.com/energy/ev/) · [your rates vs the 
 
 | An Octopus account | The [tariff checker](https://lefttoit.com/energy/tariff/) can fetch your readings itself with your API key
 
-**Not in the UK yet:** Smart Data, due in 2027, should let you share your readings in one tap.
+**Not in the UK yet:** Smart Data, a [government plan](https://www.gov.uk/government/consultations/energy-smart-data-legislative-framework) that could let you share your readings in one tap.
 
 ## How this works
 

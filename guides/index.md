@@ -42,7 +42,9 @@ Right now
 ## For this time of year
 
 - [This month ### Turn your Christmas train tickets into a list of claims and… Christmas 2026 train late or cancelled? What you can claim during engineering works and strikes, when each operator starts paying.This month](https://lefttoit.com/guides/christmas-train-delays/)
+- [This month ### Your energy bill, HMRC letter or parking notice, in plain… Photograph a confusing letter or bill and get it in plain English.This month](https://lefttoit.com/guides/confusing-letter-or-bill/)
 - [This month ### Let your AI assistant check your payslips for three tax issues Three checks for money HMRC may owe you: Marriage Allowance, your tax code and uniform or work clothing relief.This month](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+- [This month ### Your Christmas return window may close before Christmas Christmas present to return? Online orders give 14 days to cancel, faulty goods 30 days for a refund.This month](https://lefttoit.com/guides/return-refund-deadlines/)
 - [This month ### Let your AI assistant add up your sales before the tax deadline Side income from selling or gigs over £1,000 in a tax year? The 31 January deadline, what counts.This month](https://lefttoit.com/guides/side-income-tax-return/)
 
 Start here
@@ -87,8 +89,8 @@ Everyday tasks
 Each one: it finds, shows you, checks in, then does it on your go. Bills, travel and money back.
 
 - [Bills ### Contract end date Our Vodafone link. Check when your broadband or mobile contract ends, what you will pay next and how to switch.Bills](https://lefttoit.com/guides/broadband-mobile-contract-end/)
-- [Bills ### Cancel unused subscriptions The government estimates £1.6 billion a year goes on unwanted subscriptions.Bills](https://lefttoit.com/guides/cancel-unused-subscriptions/)
-- [Bills ### Council tax check Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
+- [Bills ### Let your AI assistant do the subscription hunt Copy a prompt that finds the subscriptions in your email, lists what each costs and how to cancel it, then stops so you pick what goes.Bills](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+- [Bills ### Let an AI assistant fill in your council tax discount form Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
 - [Bills ### Car insurance renewal Our Admiral link. Since 1 Jan 2022 your renewal can't cost more than a new customer pays (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
 
 **Show all 24**

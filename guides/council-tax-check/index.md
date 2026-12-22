@@ -5,84 +5,105 @@ Updated: 2026-12-22
 
 Tasks · Bills · Council tax · written with AI help (Claude)
 
-# Cut your council tax
+# Let an AI assistant fill in your council tax discount form
 
-25% off if you live alone, and your assistant checks you're in the right band.
+Your assistant fills in your council's discount form. You check it and send it.
 
 Copy this into your assistant
 
 Copy this
 
-Check my council tax. My address is [address], England or Wales. 1) Look up my band and the bands of similar homes on my street with the GOV.UK "Check your Council Tax …
+I'm the only adult living at my home. My address is [your address]. Check whether I can get the 25% single person council tax discount, find my council's own form for it …
 
 ```
-Check my council tax. My address is [address], England or Wales. 1) Look up my band and the bands of similar homes on my street with the GOV.UK "Check your Council Tax band" service. Similar means same type, size, age and style. 2) Tell me if similar homes sit in a lower band, with their addresses and links. 3) Check the discounts GOV.UK lists against my household: [who lives with you, and any students, carers or disabled people]. 4) Show me what you found, what each step could save on my bill, and the risk of each. Then check in with me.
+I'm the only adult living at my home. My address is [your address]. Check whether I can get the 25% single person council tax discount, find my council's own form for it on its website, and fill it in with my details. My council tax account number is [the number on your bill]. I have lived alone since [date]. Show me the form before you send anything.
 ```
 
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each month. Check my council tax. My address is [address], England or Wales. 1) Look up my band and the bands of similar homes on my street with the GOV.UK "Check your Council Tax band" service. Similar means same type, size, age and style. 2) Tell me if similar homes sit in a lower band, with their addresses and links. 3) Check the discounts GOV.UK lists against my household: [who lives with you, and any students, carers or disabled people]. 4) Show me what you found, what each step could save on my bill, and the risk of each. Then check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
-
-[You do this](https://lefttoit.com/guides/council-tax-check/#do)
+[The problem](https://lefttoit.com/guides/council-tax-check/#problem)
 
 [You decide](https://lefttoit.com/guides/council-tax-check/#decide)
 
 [Key facts](https://lefttoit.com/guides/council-tax-check/#facts)
 
-Do you get 25% off council tax if you live alone? Yes, if you pay council tax and live on your own, but you have to apply through your council (GOV.UK, checked 13 Dec).
+**Copy this:**
 
 Updated 22 Dec 2026
 
-Source: [GOV.UK, Council Tax: who has to pay](https://www.gov.uk/council-tax/who-has-to-pay), checked 13 Dec.
-
-The catch: a band challenge can move you into a higher band too.
-
--
-
-## Could a band challenge make my bill go up?
-
-Yes. "Challenges have three outcomes; your band can go up, down, or stay the same" ([GOV.UK news, updated 16 Jan 2026](https://www.gov.uk/government/news/how-to-challenge-your-council-tax-band-a-step-by-step-guide), checked 13 Dec). If your band changes, the VOA may review nearby homes too ([VOA blog, 3 Mar 2026](https://valuationoffice.blog.gov.uk/2026/03/03/why-your-propertys-council-tax-band-could-increase), checked 13 Dec). Your assistant should say how strong the evidence is before you go ahead.
-
--
-
-You do this
-
-## How do I get my assistant to check my council tax?
-
-### 1 The check
-
 [The prompt is at the top of the page](https://lefttoit.com/guides/council-tax-check/#prompt)
 
-What counts as similar (GOV.UK, checked 13 Dec): up to 5 homes in a lower band, same type, size, age and style, on your street or estate.
+Source: [GOV.UK, Council Tax: who has to pay](https://www.gov.uk/council-tax/who-has-to-pay), checked 22 Dec.
 
-### 2 It applies for you
+On England's average Band D bill for 2026-27 (£2,392), 25% off is £598 a year: £1,794 instead ([GOV.UK, council tax levels](https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027), checked 22 Dec). Your own saving depends on your band and council. A lower band saves less.
+
+-
+
+The problem
+
+## Which AI can do this?
+
+One that can open your council's website and fill in a form:
+
+- **An always-on assistant:** Muse, Meta's AI assistant, free for most everyday needs (Meta's UK launch announcement, checked 22 Dec), or ChatGPT Dots, ChatGPT's always-on assistant, on paid plans ([Tech.eu, 2 Dec](https://tech.eu/2026/12/02/openai-rolls-out-ai-assistant-dots-in-uk/)).
+- **An AI that uses your browser:** Claude in Chrome, on paid Claude plans ([Anthropic](https://claude.com/blog/claude-in-chrome-generally-available)).
+
+An AI that only chats or searches can explain the form, but you fill it in. Some council forms need you to sign in yourself first. You are giving an AI your home address and account number, so use one you trust.
+
+-
+
+## What do I do when the form is ready?
+
+- Check every answer, especially your name, address, account number and date.
+- Send it yourself. You are the one declaring it is true.
+- Keep paying your bill as it stands until your council sends a new one.
+- Tell your council if anyone moves in. In England and Wales, do it within 21 days ([the regulations](https://www.legislation.gov.uk/uksi/1992/613/regulation/16)).
+
+No assistant? Use [GOV.UK: Apply for a Council Tax discount](https://www.gov.uk/apply-for-council-tax-discount) (England and Wales). In Scotland the single person discount is also 25% ([Citizens Advice Scotland](https://www.citizensadvice.org.uk/scotland/housing/council-tax/check-if-you-can-pay-less-council-tax/)): apply to your own council. Northern Ireland has rates, not council tax.
+
+-
+
+## Is my council tax band too high?
+
+This part is for England and Wales.
+
+### 1 The band check
 
 Copy this
 
 ```
-Go ahead with what we agreed. For the discount: find my council's own discount form, fill it in with my details, show me before you send it, then send it and save the reference. For a band challenge: start it on the GOV.UK challenge service with the similar homes you found, show me before you submit, then submit. Keep my bill payments going. Put a reminder in my calendar to chase each one, and check in with me when you hear back.
+Check my council tax band. My address is [address]. 1) Look up my band and the bands of similar homes on my street with the GOV.UK "Check your Council Tax band" service. Similar means same type, size, age and location. 2) Tell me if similar homes sit in a lower band, with their addresses and links. 3) Tell me the risk: a challenge can move my band up as well as down. Do not start a challenge. Show me what you found and check in with me.
 ```
 
-What to expect (GOV.UK, checked 13 Dec):
+What counts as similar (GOV.UK, checked 22 Dec): usually up to five properties like yours, judged on location, type, age and size.
 
-- You must keep paying while the VOA reviews your band.
-- The VOA confirms it got your challenge in a few days, sometimes up to 28.
+### 2 The challenge
+
+Copy this
+
+```
+Start a council tax band challenge on the GOV.UK service using the similar homes you found. Show me the whole thing before I submit it myself. Then put a reminder in my calendar to chase it.
+```
+
+What to expect ([GOV.UK, challenge your band](https://www.gov.uk/challenge-council-tax-band/print), checked 22 Dec):
+
+- You must keep paying while your challenge is reviewed.
+- The Valuation Office usually confirms it got it within a few days, sometimes up to 28.
 - A band review can take up to 12 months.
 - If your band changes, your council revises the bill and pays any refund due.
+- You can only appeal the decision if you had a legal right to challenge, for example you've paid council tax on the home for less than 6 months. Appealing to the tribunal is free, but you pay your own costs. You cannot appeal a band review.
 
 ### 3 When life changes
 
 Copy this
 
 ```
-Watch my email and calendar for changes in who lives with me: someone moving out, turning 18, starting or finishing full-time study. When one happens, tell me if a council tax discount starts or stops, fill in the council's form, and check in with me before sending.
+Watch my email and calendar for changes in who lives with me: someone moving in or out, turning 18, starting or finishing full-time study. When one happens, tell me if a council tax discount starts or stops, fill in the council's form, and show it to me before anything is sent.
 ```
+
+-
+
+## Could a band challenge make my bill go up?
+
+Yes. "Challenges have three outcomes; your band can go up, down, or stay the same" ([GOV.UK news](https://www.gov.uk/government/news/how-to-challenge-your-council-tax-band-a-step-by-step-guide), checked 22 Dec). If your band changes, nearby homes may be reviewed too ([Valuation Office blog, 3 Mar 2026](https://valuationoffice.blog.gov.uk/2026/03/03/why-your-propertys-council-tax-band-could-increase), checked 22 Dec). Your assistant should say how strong the evidence is before you go ahead.
 
 -
 
@@ -90,29 +111,29 @@ You decide
 
 ## Next step
 
-Check your band now on [GOV.UK: Check your Council Tax band](https://www.tax.service.gov.uk/check-council-tax-band/search), or find your council's form at [GOV.UK: Apply for a Council Tax discount](https://www.gov.uk/apply-for-council-tax-discount). Then see what else you're owed: [find money owed](https://lefttoit.com/guides/find-money-owed/).
+Find your council's form at [GOV.UK: Apply for a Council Tax discount](https://www.gov.uk/apply-for-council-tax-discount), or check your band on [GOV.UK: Check your Council Tax band](https://www.tax.service.gov.uk/check-council-tax-band/search). Then see what else you're owed: [find money owed](https://lefttoit.com/guides/find-money-owed/).
 
 ## FAQ
 
 **Who gets 25% off council tax?**
 
-You pay council tax and you live on your own, or everyone else in your home is "disregarded", for example a full-time student (GOV.UK, checked 13 Dec).
+You pay council tax and you live on your own, or everyone else in your home is "disregarded", for example a full-time student (GOV.UK, checked 22 Dec). If others live with you but are disregarded, change the first line of the prompt to say who they are, and replace "I have lived alone since [date]" with the date this became true.
 
 **Is the discount automatic?**
 
-No. GOV.UK says you need to apply, through your council.
+Do not count on it. GOV.UK says you need to apply, through your council.
 
 **Can I challenge my band after 6 months in my home?**
 
-Yes, as a "band review". You need evidence, such as similar homes in a lower band.
+Yes, you can ask for a "band review". You need evidence, such as similar homes in a lower band.
 
 **Do neighbours' bands count as evidence?**
 
-Yes, if the homes are like yours and on your street or estate. The VOA says average prices from house price websites are not strong evidence.
+Yes, if the homes are like yours. Average prices from property websites carry little weight.
 
 **Do I need Muse for this?**
 
-No, every step works by hand. We use Muse, Meta's AI assistant, free in the UK. Claude works too.
+No, every step works by hand. We use Muse, Meta's AI assistant, free in the UK. Claude in Chrome works too.
 
 Ad
 
@@ -143,11 +164,11 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 **25%** off council tax if you live alone. You have to apply (GOV.UK)
 
-Time 5 minutes
+Time A few minutes
 
-Needs Your address, your latest bill, who lives with you
+Needs Your address, your council tax account number, the date you started living alone
 
-Cost Your time. Appealing to the tribunal is free ([GOV.UK](https://www.gov.uk/challenge-council-tax-band))
+Cost Free to apply
 
 More guides
 
@@ -157,7 +178,7 @@ More guides
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 54**
+**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -193,7 +214,7 @@ More guides
 
 [Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
-[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+[Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
 [Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
 
@@ -257,7 +278,11 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
+[Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 

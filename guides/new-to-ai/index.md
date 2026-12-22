@@ -5,150 +5,75 @@ Start here · New to AI · written with AI help
 
 # Think AI is just for coders? Here's what the rest of us get out of it.
 
-Ten everyday tasks to ask for in plain English, free to start and with no coding. Begin with the sentence below.
+Get help with refunds, bills and letters by typing ordinary English. No coding. Start with this message.
 
 Copy this into your assistant
 
 Copy this
 
-I'm new to this and I don't code. Ask me three questions about my week and wait for my answers. Then suggest three tasks you could do for me, and do nothing until I say …
+I'm new to this and I don't code. Ask me three questions about my week, wait for my answers, then suggest three tasks you could do. Do nothing until I say yes.
 
 ```
-I'm new to this and I don't code. Ask me three questions about my week and wait for my answers. Then suggest three tasks you could do for me, and do nothing until I say yes.
+I'm new to this and I don't code. Ask me three questions about my week, wait for my answers, then suggest three tasks you could do. Do nothing until I say yes.
 ```
 
-[The problem](https://lefttoit.com/guides/new-to-ai/#problem)
+[Ours found £54.96](https://lefttoit.com/guides/new-to-ai/#ours-found-54-96)
 
-[The problem](https://lefttoit.com/guides/new-to-ai/#problem)
+[Our family week app](https://lefttoit.com/guides/new-to-ai/#our-family-week-app)
 
-[You decide](https://lefttoit.com/guides/new-to-ai/#decide)
+[Check before you trust it](https://lefttoit.com/guides/new-to-ai/#check-before-you-trust-it)
 
-You can ask an assistant to search your email for money you're owed, list your subscriptions and check for train delay refunds. Levels 1 to 3 below give you a sentence for each.
+[Nothing to connect first](https://lefttoit.com/guides/new-to-ai/#nothing-to-connect-first)
+
+[Money: needs your email](https://lefttoit.com/guides/new-to-ai/#money-needs-your-email)
+
+[Email, diary and recipes](https://lefttoit.com/guides/new-to-ai/#email-diary-and-recipes)
+
+[Could it plan our week](https://lefttoit.com/guides/new-to-ai/#could-it-plan-our-week)
+
+[Is it free](https://lefttoit.com/guides/new-to-ai/#is-it-free)
+
+[FAQ](https://lefttoit.com/guides/new-to-ai/#faq-2)
+
+[Ask your own assistant](https://lefttoit.com/guides/new-to-ai/#ask-your-own-assistant)
+
+[Get next week's task](https://lefttoit.com/guides/new-to-ai/#get-next-week-s-task)
+
+[Next step](https://lefttoit.com/guides/new-to-ai/#next-step)
 
 Updated 22 Dec 2026
 
-Never used an assistant such as Meta's Muse, ChatGPT, Claude or Gemini? Start by telling it you're new, and let it ask you the questions.
+**New to this? Three steps**
 
-**Copy this to your assistant:**
+- Open an assistant, an app you type to that types back: [Muse](https://muse.ai/) (from Meta, also in WhatsApp), [ChatGPT](https://chatgpt.com/), [Claude](https://claude.ai/) or [Gemini](https://gemini.google.com/). Each has a free plan with limits.
+- Tap Copy above. Hold your finger in the message box, tap Paste, then send.
+- Answer its three questions. Say yes only to what you want done.
 
-[The prompt is at the top of the page](https://lefttoit.com/guides/new-to-ai/#prompt)
+You don't need to connect your email to start.
 
--
+## Ours found £54.96
 
-The problem
+Muse, Meta's AI assistant, offered to look for money we were owed. It searched our email and found two late trains we had never claimed for. It drafted both claims, we pressed send, and £54.96 was paid. Muse offered this itself. It was not one of the sentences below. See [finding money you're owed](https://lefttoit.com/guides/find-money-owed/).
 
-## What can it actually do for a family?
+## Our family week app
 
-One thing we made: an app that puts a family's week on one screen. The family in these pictures is made up.
+One screen for a busy family's week: what to pack, forms due and dates. The family shown is made up.
 
-- Today: a card for each person with what to pack, what is on and what to remember.
-- To do: forms, orders and deadlines, ticked off when done.
-- Calendar: the week and month, with events added to the family calendar.
-- Ask a question: an answer drawn from the messages a family has been sent.
+You can't download it. We built it with Claude, Anthropic's assistant, over many sessions, in plain English. You can start much smaller, with one message.
 
-It was not a one-tap thing. We built it with Claude, Anthropic's assistant, over many sessions, asking in plain English. Start smaller: each task below starts with one message.
+## Check before you trust it
 
--
+It can be wrong. Check names, amounts and dates against the original email or the firm's own page before you act. Read any letter before it goes.
 
-## Where should I start?
+Never type a password or bank details into the chat. Meta says Muse checks with you before important actions like sending an email or making a purchase ([Meta](https://muse.ai/)). If any assistant does something you didn't ask for, disconnect your email.
 
-Home admin is a good place to begin: emails, bills, refunds, letters, the family diary and homework revision. We can't tell you how many people do each one. What we can give you is ten things to try, each with a sentence to copy.
+"Done" isn't proof. Ask it to show you what it did. If you asked for something every week, ask to see it in the list of scheduled tasks.
 
-If you feel behind, you don't need to catch up on anything first. Pick the one task that has been nagging you.
+## Nothing to connect first
 
--
+Ten tasks, one sentence each. We tried the task wording on Claude, Gemini and models from OpenAI (the company behind ChatGPT), with no email or calendar connected. We have since reworded the train one and re-tried it on Claude only. We have not tried these sentences in Muse or with real accounts.
 
-## Do I need to know how to code?
-
-No. You type what you want in ordinary English, much as you would text a friend. If the first answer misses, say what was wrong and ask again.
-
-Plenty of talk about these assistants is about writing software. None of the ten tasks here needs it.
-
--
-
-## Is it free, and is paying worth it?
-
-You can start for nothing. Meta launched Muse in the UK for over-18s (Meta's UK launch announcement, November 2026). Meta says its Muse assistant is free with a usage limit, and that if you reach it you can wait for it to refresh or pay for more. To subscribe you need to be 18 or over ([Meta's help page](https://www.meta.com/help/subscriptions/1021145227643680/)). You can use it in its own app, on [muse.ai](https://muse.ai/) or in WhatsApp ([Meta](https://ai.meta.com/muse/)).
-
-ChatGPT, Claude and Gemini each have a free plan too, with limits. Our advice is to try free first and pay only when you keep hitting a limit. Paid plans also add features, so read [what the free plans do](https://lefttoit.com/guides/ai-free-plans-enough/) before you decide.
-
--
-
-## Ten things to ask it, with a sentence for each
-
-We tried the wording on Claude, Gemini and OpenAI models with no email or calendar connected, and improved the lines that left a beginner stuck. We have not tried them in Muse or with real accounts. Some tasks need your email or calendar connected, so only connect what you're happy for it to read. Meta says Muse can connect to your email and calendar ([Meta](https://muse.ai/)), so start there if a step doesn't name an assistant. Claude's free plan also lists app connections ([Anthropic](https://claude.com/pricing)).
-
-### 1 Find money you're owed
-
-Needs your email connected. More help in [finding money you're owed](https://lefttoit.com/guides/find-money-owed/).
-
-Copy this
-
-```
-Search my email for refunds, cashback and delay money I haven't received, show me the proof for each, and file nothing until I say yes; if you can't see my email, tell me how to connect it or what to paste.
-```
-
-### 2 List your subscriptions
-
-Needs your email connected. See [cancelling unused subscriptions](https://lefttoit.com/guides/cancel-unused-subscriptions/).
-
-Copy this
-
-```
-Search my email for every subscription I pay for, show me the price and next renewal date of each, and cancel nothing yet; if you can't see my email, tell me how to connect it or what to paste.
-```
-
-### 3 Check for train delay refunds
-
-Needs your email, and tickets bought by email or app. Our [Delay Repay guide](https://lefttoit.com/guides/delay-repay-monthly/) covers the claim deadlines (Delay Repay is money back from a train company for a late train).
-
-Copy this
-
-```
-Find my train tickets from the last 28 days, ask which journeys I took, check each delay against the train company's rules, and draft claims for me to submit.
-```
-
-### 4 Check for a lower price
-
-No email connection needed. Read [watching for a price drop](https://lefttoit.com/guides/price-drop-watch/) to have Muse check daily.
-
-Copy this
-
-```
-I want to buy [item] for no more than £[price] delivered, so check UK shops, show me the total cost and source of each, and buy nothing; if you can't check shops live, tell me what to search for and what to send you back.
-```
-
-### 5 Sort your email
-
-Needs your email connected. It comes from [Muse's menu of tasks](https://lefttoit.com/guides/muse-menu/).
-
-Copy this
-
-```
-Read my unread email from the last seven days and list what needs a reply, what has a date and what I can ignore, without sending or deleting anything.
-```
-
-### 6 Catch dates for the family diary
-
-Needs your email and calendar connected. Also on [Muse's menu](https://lefttoit.com/guides/muse-menu/).
-
-Copy this
-
-```
-Find dates in last month's email that aren't in my calendar, show me where each came from, and add nothing until I choose; if you can't see my email or calendar, tell me how to connect them or what to paste.
-```
-
-### 7 Turn recipe videos into a shopping list
-
-Needs Instagram connected to Muse, which Meta says it can do ([Meta](https://muse.ai/)). Again, from [Muse's menu](https://lefttoit.com/guides/muse-menu/).
-
-Copy this
-
-```
-Pick the three quickest recipe Reels I've saved on Instagram, make one shopping list grouped by aisle, and order nothing; if you can't see my saved Reels, tell me what to send you.
-```
-
-### 8 Write a letter for a dispute
+### 1 Write a letter for a dispute
 
 Claude's free plan includes Docs, its tool for writing documents ([Anthropic](https://claude.com/pricing)). Our guide to [Claude's free design tools](https://lefttoit.com/guides/claude-free-design-slides/) has a broadband outage letter to copy.
 
@@ -158,17 +83,17 @@ Copy this
 Write a polite, firm letter to [company] about [what happened and when], ask me for anything you're missing, and let me read it before I send it.
 ```
 
-### 9 Make revision flashcards
+### 2 Check for a lower price
 
-Google says you can make flashcards and quizzes in Gemini once you're signed in ([Google help](https://support.google.com/gemini/answer/16275879)). Our [free plans guide](https://lefttoit.com/guides/ai-free-plans-enough/) shows what else Gemini gives for nothing.
+No email connection needed. Read [watching for a price drop](https://lefttoit.com/guides/price-drop-watch/) to have Muse check daily.
 
 Copy this
 
 ```
-Turn these revision notes into flashcards, then quiz me one question at a time and explain anything I get wrong: [paste notes].
+I want to buy [item] for no more than £[price] delivered, so check UK shops, show me the total cost and source of each, and buy nothing; if you can't check shops live, tell me what to search for and what to send you back.
 ```
 
-### 10 Research something before you buy
+### 3 Research something before you buy
 
 Gemini's free plan includes Deep Research, which reads web pages and writes a report with links ([Google](https://gemini.google/gb/subscriptions/?hl=en-GB)). More in [our free plans guide](https://lefttoit.com/guides/ai-free-plans-enough/).
 
@@ -178,21 +103,87 @@ Copy this
 Research which [washing machine] would suit a household of [number] with a budget of £[amount], and give me a link for every claim; if you can't browse the web, tell me how to turn that on or what to paste.
 ```
 
--
+### 4 Make revision flashcards
 
-The problem
+Google says you can make flashcards and quizzes in Gemini once you're signed in ([Google help](https://support.google.com/gemini/answer/16275879)). Our [free plans guide](https://lefttoit.com/guides/ai-free-plans-enough/) shows what else Gemini gives for nothing.
 
-## What can't it do, and what should I check?
+Copy this
 
-It can't promise to be right. Check names, amounts and dates against the original email or the firm's own page before you act. Read any letter before it goes.
+```
+Turn these revision notes into flashcards, then quiz me one question at a time and explain anything I get wrong: [paste notes].
+```
 
-"Done" isn't proof, either. If you ask for a repeating task, ask to see it in the list of scheduled tasks. Meta says Muse checks with you before important actions like sending an email or making a purchase ([Meta](https://muse.ai/)). With any assistant, type passwords and bank details yourself.
+## Money: needs your email
 
--
+Only connect what you're happy for it to read. Meta says Muse can connect to your email and calendar ([Meta](https://muse.ai/)), so start there if a step doesn't name an assistant. Claude's free plan also lists app connections ([Anthropic](https://claude.com/pricing)).
 
-## Can it make me a home dashboard?
+### 5 Find money you're owed
 
-Possibly. Meta says Muse builds a tool when a task needs one and names family calendars among the things it makes ([Meta](https://ai.meta.com/muse/)). It also has a phone app. We have not tried it, so check what it builds.
+Needs your email connected. More help in [finding money you're owed](https://lefttoit.com/guides/find-money-owed/).
+
+Copy this
+
+```
+Search my email for refunds, cashback and delay money I haven't received, show me the proof for each, and file nothing until I say yes; if you can't see my email, tell me how to connect it or what to paste.
+```
+
+### 6 List your subscriptions
+
+Needs your email connected. See [cancelling unused subscriptions](https://lefttoit.com/guides/cancel-unused-subscriptions/).
+
+Copy this
+
+```
+Search my email for every subscription I pay for, show me the price and next renewal date of each, and cancel nothing yet; if you can't see my email, tell me how to connect it or what to paste.
+```
+
+### 7 Check for train delay refunds
+
+Money back for a late train is called Delay Repay. This needs your email, and tickets bought by email or app. Our [Delay Repay guide](https://lefttoit.com/guides/delay-repay-monthly/) covers the claim deadlines.
+
+Copy this
+
+```
+Find my train tickets from the last 28 days, ask which journeys I took, check each delay against the train company's rules, and draft claims for me to submit; if you can't see my email, tell me how to connect it or what to paste.
+```
+
+## Email, diary and recipes
+
+These need your email or another app connected.
+
+### 8 Sort your email
+
+Needs your email connected. It comes from [Muse's menu of tasks](https://lefttoit.com/guides/muse-menu/).
+
+Copy this
+
+```
+Read my unread email from the last seven days and list what needs a reply, what has a date and what I can ignore, without sending or deleting anything.
+```
+
+### 9 Catch dates for the family diary
+
+Needs your email and calendar connected. Also on [Muse's menu](https://lefttoit.com/guides/muse-menu/).
+
+Copy this
+
+```
+Find dates in last month's email that aren't in my calendar, show me where each came from, and add nothing until I choose; if you can't see my email or calendar, tell me how to connect them or what to paste.
+```
+
+### 10 Turn recipe videos into a shopping list
+
+Reels are Instagram's short videos. This needs Instagram connected to Muse. Meta's UK launch announcement (November 2026) says it can turn a recipe Reel you've saved into a shopping list. Again, from [Muse's menu](https://lefttoit.com/guides/muse-menu/).
+
+Copy this
+
+```
+Pick the three quickest recipe Reels I've saved on Instagram, make one shopping list grouped by aisle, and order nothing; if you can't see my saved Reels, tell me what to send you.
+```
+
+## Could it plan our week?
+
+Possibly. Meta says Muse builds a tool when a task needs one and names family calendars among the things it makes ([Meta](https://ai.meta.com/muse/)). We have not tried it, so check what it builds.
 
 Copy this
 
@@ -200,60 +191,33 @@ Copy this
 Make me a family planner showing this week's school dates, bin day, dinners and bills due, and ask me for anything you're missing.
 ```
 
-A wall screen that controls lights or heating is a bigger, separate project.
+## Is it free?
 
--
+All four are free to start. Use one a lot and it may tell you to wait before asking more. You can wait, or pay. Don't pay on day one.
 
-## What does it cost?
+Meta launched Muse in the UK for over-18s (Meta's UK launch announcement, November 2026). Meta says its Muse assistant is free with a usage limit, and that if you reach it you can wait for it to refresh or pay for more. To subscribe you need to be 18 or over ([Meta's help page](https://www.meta.com/help/subscriptions/1021145227643680/)). You can use it in its own app, on [muse.ai](https://muse.ai/) or in WhatsApp ([Meta](https://ai.meta.com/muse/)).
 
-Monthly prices, read on each firm's page on 22 December 2026.
+Paid plans also add features, so read [what the free plans do](https://lefttoit.com/guides/ai-free-plans-enough/) before you decide. Monthly prices, read on each firm's page on 22 December 2026. Muse and Claude list theirs in US dollars, so the pounds on your card may differ.
 
 |
 
-| Assistant | Free plan | Paid, a month
+| Assistant | Free plan | If you choose to pay, a month
 
 | Muse | Yes, with a usage limit | $20 or $100 ([Meta](https://www.meta.com/help/subscriptions/1021145227643680/))
 
-| ChatGPT | £0 | Go £7, Plus £20 ([OpenAI](https://chatgpt.com/pricing/))
+| ChatGPT | Yes, with limits | Go £7, Plus £20 ([OpenAI](https://chatgpt.com/pricing/))
 
-| Claude | $0 | Pro $20 plus tax, and you may be shown a pound price instead ([Anthropic](https://claude.com/pricing))
+| Claude | Yes, with limits | Pro $20 plus tax, and you may be shown a pound price instead ([Anthropic](https://claude.com/pricing))
 
-| Gemini | £0 | AI Plus £4.49, AI Pro £18.99 ([Google](https://gemini.google/gb/subscriptions/?hl=en-GB))
+| Gemini | Yes, with limits | AI Plus £4.49, AI Pro £18.99 ([Google](https://gemini.google/gb/subscriptions/?hl=en-GB))
 
 [Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/).
-
--
-
-You decide
-
-## Next step
-
-Copy the message at the top, or start with [the money you might be owed](https://lefttoit.com/guides/find-money-owed/).
-
-## Ask your own assistant
-
-Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
-
-**See the prompt**
-
-Read lefttoit.com/guides/new-to-ai/ and do this task for me: New to AI?. Show me what you find and check in with me before you buy, book or send anything.
-
-## Get next week's task.
-
-- [By email](https://lefttoit.beehiiv.com/subscribe)
-- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
-- [Threads @left.to.it](https://www.threads.com/@left.to.it)
-- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
-- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
-- [Medium @lefttoit](https://medium.com/@lefttoit)
-
-Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## FAQ
 
 **Is this only for coders?**
 
-No. You ask in plain English, and none of these tasks involves writing code.
+No. You type what you want in ordinary English. If the answer misses, say what was wrong and ask again.
 
 **What do I get free?**
 
@@ -267,6 +231,29 @@ Not on day one. Wait. If a limit keeps stopping you, or you need something the f
 
 Meta says Muse checks with you before important actions. You can add "do nothing until I say yes", but still check what it did.
 
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/new-to-ai/, ask me three questions about my week, then tell me which of its ten tasks would help most. Do nothing until I say yes.
+
+## Get next week's task.
+
+- [By email](https://lefttoit.beehiiv.com/subscribe)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Next step
+
+Copy the message at the top, or start with [the money you might be owed](https://lefttoit.com/guides/find-money-owed/).
+
 More guides
 
 [Next in the story Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
@@ -275,7 +262,7 @@ More guides
 
 [Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-**Show all 54**
+**Show all 56**
 
 [Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
@@ -307,9 +294,9 @@ More guides
 
 [Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
-[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+[Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
-[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+[Guide Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
 
 [Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
@@ -375,7 +362,11 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
+[Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 

@@ -21,7 +21,7 @@ Search my email for flight bookings, then for any delay or cancellation emails a
 
 How to ask Dots
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
 
 Copy for Dots
 
@@ -81,7 +81,7 @@ The CAA says UK law covers ([checked 13 Dec](https://www.caa.co.uk/air-passenger
 
 ## Why not use a claims company?
 
-They usually charge "a significant proportion of the compensation", says the [CAA (checked 13 Dec)](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-to-make-a-complaint/). The airline's form is free. Some airlines won't deal with a claims company at all.
+They typically charge a fee, which can often be a large share of your compensation, says the [CAA (checked 22 Dec)](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-to-make-a-complaint/). The airline's form is free. Some airlines won't deal with a claims company at all.
 
 -
 
@@ -106,7 +106,7 @@ You do this
 Copy this
 
 ```
-Go: claim [flight] on [airline]'s own claim form, for [names]. Use the booking reference and details from my email. Don't use a claims company. Show me the form before you submit, then submit it, save the reference and the confirmation, and remind me in 8 weeks if there's no answer. Check in with me after each step.
+Go: claim [flight] on [airline]'s own claim form, for [names]. Use the booking reference and details from my email. Don't use a claims company. Show me the filled-in form and wait for my yes. Then submit it, save the reference and the confirmation, and remind me in 8 weeks if there's no answer. Check in with me after each step.
 ```
 
 ### 3 It chases until it's paid
@@ -133,7 +133,7 @@ Put in your flight and see what you're owed: **[lefttoit.com/flight-delay/ →](
 
 **How far back can I claim?**
 
-Six years in England and Wales, five in Scotland. Don't leave it: some routes close sooner.
+Six years in England and Wales, five in Scotland. Don't leave it: the free complaint schemes need your complaint within 12 months of the airline's final reply.
 
 **Does the assistant send the claim for me?**
 
@@ -190,7 +190,7 @@ More guides
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 54**
+**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -226,9 +226,9 @@ More guides
 
 [Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
-[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+[Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
-[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+[Guide Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
 
 [Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
@@ -290,7 +290,11 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
+[Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 

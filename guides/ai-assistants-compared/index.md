@@ -21,7 +21,7 @@ Tell me exactly what you can do for me in the UK today, in five bullet points: w
 
 How to ask Dots
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
 
 Copy for Dots
 
@@ -91,9 +91,9 @@ The problem
 | Claude Duet (Anthropic) | Not yet ("next") | Paid Claude plans | Checks your email and diary, picks up tasks |
 | Grok Bot (xAI) | Yes | With Grok Premium, $30 plus tax | Runs scheduled tasks on its own cloud computer |
 | Gemini Task (Google) | No | Google AI Pro and up | Background tasks, shopping and booking |
-| Personal Computer (Perplexity) | Yes, Mac app | Free app; tasks use Pro credits ($20) | Works in the background on a Mac across files, apps and the web |
+| Personal Computer (Perplexity) | Yes, Mac app | Free app; Pro ($20) includes some use each week, then you buy credits | Works in the background on a Mac across files, apps and the web |
 | Manus | Yes | Free plan; Pro from $20 | Long research and booking tasks on its own cloud computer |
-| Poke | Not stated | Free to start, then by use | You text it: plans your day, diary and reminders |
+| Poke | Not stated | Free plan; Pro $19, Ultra $199 | You text it: plans your day, diary and reminders |
 | Lindy | Yes, online | 7 days free, then $49.99 | Email and diary help in iMessage or Slack |
 | OpenClaw | Yes, you run it | Free; you pay for the AI model | Runs on your computer; message it on WhatsApp or Telegram |
 
@@ -115,7 +115,7 @@ Choosing between the big three paid plans? [ChatGPT vs Claude vs Gemini: which �
 
 ## Where do these facts come from?
 
-Read 22 December 2026: [Muse plans (Meta help)](https://www.meta.com/help/subscriptions/1021145227643680/), [Alexa+ in the UK (TechRadar, 19 Mar)](https://www.techradar.com/home/smart-home/tough-night-for-chelsea-mate-amazon-alexa-has-arrived-in-the-uk-and-its-got-more-than-just-a-british-accent), [Alexa+ price and Prime (GB News)](https://www.gbnews.com/tech/amazon-alexa-plus-uk-release-date-price), [Copilot UK prices (Microsoft)](https://www.microsoft.com/en-gb/copilot/pricing/individuals), [Copilot Cowork for personal accounts (Microsoft)](https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-cowork), [dots reaches the UK (9to5Google, 2 Dec)](https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/), [Claude Pro and Cowork UK prices](https://aitoolsreview.co.uk/insights/claude-cowork-pricing), [Duet opens in 150 countries, UK "next" (9to5Mac, 10 Dec)](https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries), [Grok plans and pricing](https://grok.com/pricing), [Gemini Task countries (Google help)](https://support.google.com/gemini/answer/17094507?hl=en-GB), [Personal Computer for all Macs (Perplexity)](https://perplexity.ai/hub/blog/personal-computer-is-available-to-all-mac-users), [Manus prices (Manus help)](https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus), [Poke review (Unite.AI)](https://www.unite.ai/poke-review/), [Lindy prices](https://lindy.ai/pricing), [OpenClaw](https://openclaw.ai/).
+Read 22 December 2026: [Muse plans (Meta help)](https://www.meta.com/help/subscriptions/1021145227643680/), [Alexa+ in the UK (TechRadar, 19 Mar)](https://www.techradar.com/home/smart-home/tough-night-for-chelsea-mate-amazon-alexa-has-arrived-in-the-uk-and-its-got-more-than-just-a-british-accent), [Alexa+ price and Prime (GB News)](https://www.gbnews.com/tech/amazon-alexa-plus-uk-release-date-price), [Copilot UK prices (Microsoft)](https://www.microsoft.com/en-gb/copilot/pricing/individuals), [Copilot Cowork for personal accounts (Microsoft)](https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-cowork), [dots reaches the UK (9to5Google, 2 Dec)](https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/), [Claude Pro and Cowork UK prices](https://aitoolsreview.co.uk/insights/claude-cowork-pricing), [Duet opens in 150 countries, UK "next" (9to5Mac, 10 Dec)](https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries), [Grok plans and pricing](https://grok.com/pricing), [Gemini Task countries (Google help)](https://support.google.com/gemini/answer/17094507?hl=en-GB), [Personal Computer for all Macs (Perplexity)](https://perplexity.ai/hub/blog/personal-computer-is-available-to-all-mac-users), [Perplexity credits](https://www.perplexity.ai/help-center/en/articles/13838041-how-credits-work-on-perplexity), [Manus prices (Manus help)](https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus), [Poke review (Unite.AI)](https://www.unite.ai/poke-review/), [Poke prices](https://poke.com/pricing), [Lindy prices](https://lindy.ai/pricing), [OpenClaw](https://openclaw.ai/).
 
 -
 
@@ -202,7 +202,7 @@ More guides
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 54**
+**Show all 56**
 
 [Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
@@ -234,9 +234,9 @@ More guides
 
 [Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
-[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+[Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
-[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+[Guide Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
 
 [Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
@@ -302,7 +302,11 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
+[Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
