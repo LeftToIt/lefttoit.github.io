@@ -1,0 +1,292 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/do-i-need-an-esim-abroad/
+Updated: 2026-12-22
+
+Left To It guide · written with AI help
+
+# Up to £56 to roam for a week: Japan, Australia and Thailand compared
+
+You don't need an eSIM for Japan, Australia or Thailand, but a week's roaming cost £30 to £56, against £7.50 to £12.50 on a 10GB Airalo eSIM.
+
+Updated 22 Dec 2026
+
+**Copy this and fill in the blanks:**
+
+Copy this
+
+```
+I'm going to [Japan / Australia / Thailand] for [number] days. My UK network is [network], my plan is [plan name], I joined or last upgraded in [month and year], and my phone is a [model]. I use about [number]GB of data in a week away. Using the networks' and eSIM sellers' own pages, tell me: does my plan already include roaming there, what would the whole trip cost on my network, what would an eSIM cost for the same days, and can my phone use one? Give me the page and the date for every price, say what you couldn't check, and don't buy anything.
+```
+
+We haven't tried this prompt yet, so check its prices on the pages it names.
+
+[What does a week](https://lefttoit.com/guides/do-i-need-an-esim-abroad/#what-does-a-week-cost-on-your-network)
+
+[What do you give](https://lefttoit.com/guides/do-i-need-an-esim-abroad/#what-do-you-give-up-with-an-esim)
+
+[When is roaming the](https://lefttoit.com/guides/do-i-need-an-esim-abroad/#when-is-roaming-the-better-choice)
+
+[What should you check](https://lefttoit.com/guides/do-i-need-an-esim-abroad/#what-should-you-check-before-buying-an-esim)
+
+[Is there money off](https://lefttoit.com/guides/do-i-need-an-esim-abroad/#is-there-money-off-an-esim)
+
+[Next step](https://lefttoit.com/guides/do-i-need-an-esim-abroad/#next-step)
+
+[Ask your own assistant](https://lefttoit.com/guides/do-i-need-an-esim-abroad/#ask-your-own-assistant)
+
+[Get next week's task](https://lefttoit.com/guides/do-i-need-an-esim-abroad/#get-next-week-s-task)
+
+[FAQ](https://lefttoit.com/guides/do-i-need-an-esim-abroad/#faq-2)
+
+-
+
+## What does a week cost on your network?
+
+Pay monthly prices for seven days of use, without any roaming your plan already includes.
+
+| Network or eSIM | Japan | Australia | Thailand |
+| --- | --- | --- | --- |
+| EE | £56 | £30 | £30 |
+| O2 | £49 | £49 | £49 |
+| Three | £42 | £30 | £42 |
+| Vodafone | £56 | £56 | £56 |
+| Airalo eSIM, 10GB | £10.50 | £12.50 | £7.50 |
+| Airalo eSIM, unlimited | £16.50 | £16.50 | £16.50 |
+
+- **EE:** Japan is £8 a day with 500MB of data a day ([EE, Japan](https://ee.co.uk/help/mobile/roaming/roaming-costs/countries/japan)). Australia and Thailand have a £30 weekly pass that uses your UK allowance, or £6 a day ([EE price guide, 4 November 2026](https://ee.co.uk/content/dam/help/terms-and-conditions/price-plans/mobile/_ee-pay-monthly-standard-and-non-standard-price-guide-4th_November_2026.pdf)).
+- **O2:** £7 for each day you use it, with unlimited minutes, texts and data ([O2 Travel](https://www.o2.co.uk/international/o2-travel)).
+- **Three:** these are the 7-day passes in the [current price guide](https://www.three.co.uk/content/dam/threedigital/terms-and-conditions/price-guides/latest-price-guides/threeyourwayplans-priceguide-post19apr2026-12102026.pdf). Without a pass the daily charge depends on when you joined, up to £8 ([Three](https://www.three.co.uk/support/roaming-and-calling-abroad/roaming-abroad/go-roam)). Data from your allowance is capped at 12GB a month abroad.
+- **Vodafone:** £8 a day in all three. In Japan it covers up to 25GB of data, and it's £6 a day if you bought your plan before 11 August 2021 ([Vodafone's roaming checker](https://www.vodafone.co.uk/mobile/global-roaming) and [price page](https://www.vodafone.co.uk/pricechanges/out-of-bundle)).
+- **Airalo:** 7-day plans for [Japan](https://www.airalo.com/japan-esim), [Australia](https://www.airalo.com/australia-esim) and [Thailand](https://www.airalo.com/thailand-esim).
+
+We read these pages but haven't bought or used any of these passes or eSIMs for this guide. On another network, or pay as you go? Its own roaming page is the one to read: Ofcom says mobile companies [must publish their roaming charges](https://www.ofcom.org.uk/phones-telecoms-and-internet/advice-for-consumers/costs-and-billing/using-your-mobile-abroad).
+
+-
+
+## What do you give up with an eSIM?
+
+Treat these Airalo eSIMs as data only: their pages sell them by data and days, and don't say the plans come with calls or texts. The allowance and terms can differ from roaming too. O2 Travel, for example, includes unlimited data, calls and texts, while the 10GB plan in our table stops at 10GB.
+
+-
+
+## When is roaming the better choice?
+
+When your plan already includes the country, since some do. It's also simpler if you only need data for a day, or want your usual number to make and take calls without setting anything up. Check your plan in your network's app before buying anything.
+
+-
+
+## What should you check before buying an eSIM?
+
+- **Your phone can use one.** On an iPhone, open Settings, General, About. Airalo explains how to [check the model for eSIM support](https://www.airalo.com/help/getting-started-with-airalo/E8DFWD88SHUX/how-do-i-check-if-my-ios-device-supports-esim/0RJHOLKBBPZR). On other phones, ask the maker or your network.
+- **Your phone is unlocked**, meaning it isn't tied to one network. On an iPhone, the same About screen should say "No SIM restrictions" beside Carrier Lock.
+- **Your UK SIM won't run up charges.** Turn off data roaming for it. Calls or texts on your UK number may still start a daily charge, so check your network's rules.
+
+Install the eSIM at home while you have a good connection, then switch it on when you arrive.
+
+-
+
+## Is there money off an eSIM?
+
+Our code **DANIEL67516** <span class="lti-adl">Ad</span> takes £2.50 off your first Airalo purchase, and we get £2.50 of Airalo credit ([Airalo's referral page](https://www.airalo.com/refer-and-earn)). It may not work alongside another Airalo offer, so compare the totals. Or go [straight to Airalo](https://www.airalo.com/) without a code.
+
+Also worth pricing: Sim Local. Ad: [a discount on your first eSIM through our link](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266) (20% when checked 22 Dec, usually 10%), or [go to Sim Local directly](https://www.simlocal.com/). We earn €5 when a new customer spends €20 or more. Compare the final totals, not the discounts.
+
+-
+
+You decide
+
+## Next step
+
+Look up your plan's roaming in your network's app. If it isn't included, [compare eSIM prices for your trip](https://lefttoit.com/phone/travel-esim/) before you fly.
+
+[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Sources checked on 22 December 2026.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/do-i-need-an-esim-abroad/ and do this task for me: Up to £56 to roam for a week. Show me what you find and check in with me before you buy, book or send anything.
+
+## Get next week's task.
+
+- [By email](https://lefttoit.beehiiv.com/subscribe)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## FAQ
+
+**Do I need an eSIM for Japan?**
+
+No. Roaming works, but on the prices above a week is £42 to £56 on EE, O2, Three or Vodafone, and £10.50 for Airalo's 10GB eSIM.
+
+**Do I need an eSIM for Australia?**
+
+No. A week's roaming is £30 to £56 on the EE, O2, Three and Vodafone prices we found, and Airalo's 10GB eSIM is £12.50.
+
+**Do I need an eSIM for Thailand?**
+
+No. A week's roaming is £30 to £56 on the EE, O2, Three and Vodafone prices we found, and Airalo's 10GB eSIM is £7.50.
+
+**What if my trip is longer than a week?**
+
+The sums change, especially with daily charges. Price every day you'll be away, including travel days.
+
+More guides
+
+[Related Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
+
+[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+**Show all 70**
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+
+[Guide Meta's free Muse assistant: three limits to know before signing up](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
+
+[Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+
+[Guide ChatGPT, Claude or Gemini: which £20 plan, and what each leaves out](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
+
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
+
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
+
+[Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide We have a big solar battery and were still paying in October](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Up to about £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
+
+[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+
+[Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
+
+[Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+
+[Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+
+[Guide A Shelly window sensor and your AI assistant show if you heat the outdoors](https://lefttoit.com/guides/shelly-window-open-heating/)
+
+[Guide Fan or window? A Shelly sensor and your AI assistant show which dries faster](https://lefttoit.com/guides/shelly-bathroom-drying/)
+
+[Guide Does your Shelly leak sensor reach your phone? Your AI assistant checks](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+
+[Guide Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
+
+[Guide Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
+
+[Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
+
+[Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
+
+[Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
+
+[Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+
+[Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
+
+[Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
+[Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+
+[Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+
+[Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
+[Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
+
+[Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
+[Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
+
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
+[Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/links/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Check your passport dates for Europe](https://lefttoit.com/guides/europe-travel-checks-2027/)

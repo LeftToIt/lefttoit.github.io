@@ -106,6 +106,8 @@ Copy this
 For the item that just crossed my price, show me the seller, the total cost, the warranty and the page again, checked now. If it's something I already bought, draft the price-match or return request using the shop's own policy page. If I say yes, go ahead: buy it, or send the request, and keep going until it's confirmed. Ask me before paying anything. Check in with me after each step.
 ```
 
+Ready to buy? Check cashback first. Ad: [Quidco through our link](https://quidco.com/raf/357087/) pays new members £10 once their first £5 of cashback is confirmed, and we get £20 to £25; or [go to Quidco directly](https://www.quidco.com/). Ad: [TopCashback through our link](https://www.topcashback.co.uk/ref/quantic), or [go to TopCashback directly](https://www.topcashback.co.uk/): same price either way, and we get a bonus once you earn £10 cashback.
+
 -
 
 What it finds
@@ -210,13 +212,15 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 62**
+**Show all 70**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
 [Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+
+[Guide Meta's free Muse assistant: three limits to know before signing up](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
 
 [Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
@@ -282,6 +286,14 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
+[Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
+
+[Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
+
+[Guide Up to £56 to roam for a week: Japan, Australia and Thailand compared](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
+
+[Guide Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
+
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
@@ -312,7 +324,13 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
+[Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
+[Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
+
+[Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 

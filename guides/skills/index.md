@@ -360,11 +360,15 @@ Build one list of the person's points, gift cards, vouchers and credit, soonest 
 
 ## What else can I download?
 
-Five newer files, one task each. Every one asks before it sends anything.
+Eight newer files, one task each. Every one asks before it sends anything.
 
 |
 
 | What it does | Get it
+
+| Gathers what your Self Assessment tax return needs by 31 January | [Download self-assessment-january-pack](https://lefttoit.com/guides/skills/self-assessment-january-pack/self-assessment-january-pack.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/self-assessment-january-pack/SKILL.md)
+
+| Checks a redundancy offer against the legal minimum | [Download redundancy-pay-check](https://lefttoit.com/guides/skills/redundancy-pay-check/redundancy-pay-check.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/redundancy-pay-check/SKILL.md)
 
 | Lists what you can still return after Christmas, and by when | [Download returns-window-check](https://lefttoit.com/guides/skills/returns-window-check/returns-window-check.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/returns-window-check/SKILL.md)
 
@@ -374,9 +378,11 @@ Five newer files, one task each. Every one asks before it sends anything.
 
 | Checks a rent increase notice and finds the last day to challenge it | [Download rent-increase-check](https://lefttoit.com/guides/skills/rent-increase-check/rent-increase-check.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/rent-increase-check/SKILL.md)
 
+| Writes a repair letter to your landlord and sets the date to chase | [Download rented-home-repairs-letter](https://lefttoit.com/guides/skills/rented-home-repairs-letter/rented-home-repairs-letter.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/rented-home-repairs-letter/SKILL.md)
+
 | Lists what to do after a death, in order, with dates | [Download after-a-death-admin](https://lefttoit.com/guides/skills/after-a-death-admin/after-a-death-admin.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/after-a-death-admin/SKILL.md)
 
-We ran these five on made-up cases in two Claude models, Opus and Haiku, on 22 December 2026. We have not run them in OpenAI Codex. They give general information, not legal or tax advice.
+We ran these eight newer files on made-up cases in two Claude models, Opus and Haiku, on 22 December 2026. We have not run them in OpenAI Codex. They give general information, not legal or tax advice.
 
 -
 
@@ -490,7 +496,7 @@ More guides
 
 [Related Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
-**Show all 62**
+**Show all 70**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -499,6 +505,8 @@ More guides
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
 [Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+
+[Guide Meta's free Muse assistant: three limits to know before signing up](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
 
 [Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
@@ -562,6 +570,14 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
+[Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
+
+[Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
+
+[Guide Up to £56 to roam for a week: Japan, Australia and Thailand compared](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
+
+[Guide Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
+
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
@@ -592,7 +608,13 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
+[Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
+[Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
+
+[Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 

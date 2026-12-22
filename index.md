@@ -11,6 +11,8 @@ Check a bill or a delayed flight yourself, or build a prompt for your AI assista
 
 [See one example](https://lefttoit.com/#story)
 
+[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+
 **No AI needed** [Check my energy bill](https://lefttoit.com/energy/)
 
 [Compare SIM-only deals](https://lefttoit.com/phone/)

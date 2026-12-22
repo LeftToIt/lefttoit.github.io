@@ -48,6 +48,8 @@ The problem
 
 It changes by shop and by day. Check both: [quidco.com](https://www.quidco.com/) and [topcashback.co.uk](https://www.topcashback.co.uk/). Use whichever pays more for that buy. Your assistant can do the checking.
 
+Ad: [join TopCashback through our link](https://www.topcashback.co.uk/ref/quantic), or [go direct](https://www.topcashback.co.uk/). Our link gives you nothing extra; we get a bonus once you earn £10 cashback.
+
 -
 
 You do this
@@ -56,7 +58,7 @@ You do this
 
 ### 1 One buy, right now
 
-**Join first.** To get the £10, open our Quidco link (Ad) at the top of this page and make your account before you buy. Quidco can't add the £10 later. Then stay signed in to Quidco and paste this into your assistant. We use Muse, Meta's AI assistant, free in the UK. Claude or Gemini work too.
+**Join first.** To get the £10, open [our Quidco link](https://quidco.com/raf/357087/) (Ad) and make your account before you buy, or [go to Quidco directly](https://www.quidco.com/) without the £10. Quidco can't add the £10 later. Then stay signed in to Quidco and paste this into your assistant. We use Muse, Meta's AI assistant. Any assistant that can search the web can compare the rates. To buy for you, it must use the same browser you're signed in to, or the cashback won't reach your account. If yours can't, click through from the cashback site and buy it yourself.
 
 Copy this
 
@@ -117,11 +119,11 @@ Depends on the shop. Check both for each buy and take the higher rate.
 
 **Does the assistant buy for me?**
 
-Yes, when you say go. It shows you the rate and conditions first.
+If it can use your signed-in browser and check out, yes, when you say go. It shows you the rate and conditions first. If it can't, you click through and buy.
 
 Ad
 
-Our Quidco referral link: [quidco.com/raf/357087](https://quidco.com/raf/357087/), or go direct at [quidco.com](https://www.quidco.com/). You get £10 once you earn £5 confirmed cashback; we get £25 (Premium) or £20 (Basic). Not endorsed by Quidco. Every step above works without the link.
+Our Quidco referral link: [quidco.com/raf/357087](https://quidco.com/raf/357087/), or go direct at [quidco.com](https://www.quidco.com/). You get £10 once you earn £5 confirmed cashback; we get £25 (Premium) or £20 (Basic). Not endorsed by Quidco. The cashback checks work without the link; the £10 doesn't.
 
 ## Ask your own assistant
 
@@ -162,13 +164,15 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 62**
+**Show all 70**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
 [Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+
+[Guide Meta's free Muse assistant: three limits to know before signing up](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
 
 [Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
@@ -232,6 +236,14 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
+[Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
+
+[Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
+
+[Guide Up to £56 to roam for a week: Japan, Australia and Thailand compared](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
+
+[Guide Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
+
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
@@ -262,7 +274,13 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
+[Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
+[Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
+
+[Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 

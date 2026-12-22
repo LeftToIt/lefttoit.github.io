@@ -63,17 +63,19 @@ Out of contract already? Your provider must remind you every year, with its best
 
 -
 
-The problem
+## Is there a local broadband firm at my address?
 
-## Can I get Lightning Fibre at my address?
-
-Lightning Fibre serves parts of the South East, including Eastbourne and Hastings. [Check your postcode with Lightning Fibre](https://www.lightningfibre.co.uk/) before comparing it with your renewal. Compare the total contract cost, including any setup fees. Lightning Fibre says it won't raise your package price during the agreed term unless you change your package.
+Some broadband firms only serve one area, so ask your assistant to look for local ones too. In parts of the South East, including Eastbourne and Hastings, that could be [Lightning Fibre](https://www.lightningfibre.co.uk/). Check your postcode on the firm's own site, then compare the total contract cost with your renewal, including any setup fees.
 
 -
+
+The problem
 
 ## Can I keep my phone and just change the SIM?
 
 Yes. If your phone is paid off, [compare SIMs for an ended contract](https://lefttoit.com/phone/contract-ended/). Ask your assistant for the actual bills, average monthly cost and minimum term. Sign in or place the order yourself if your provider needs you to.
+
+Ad: looking at Three for the SIM? [£20 each on a monthly SIM through our link](https://aklam.io/qg8821fc), or [go to Three directly](https://www.three.co.uk/). New customers; you need a PayPal or bank account for the cash, and it can't be added to an order you've already placed ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 22 Dec).
 
 -
 
@@ -99,14 +101,14 @@ Copy this
 Go with the deal I approved. First check whether I'm still in my minimum term. If leaving now would cost a fee, show me the amount and wait for my yes. For broadband, use One Touch Switch where available and show me the proposed switch date. For mobile, tell me where to enter my PAC or STAC with the new provider. If you can complete the order, show me the confirmation. If I need to sign in, verify my identity or pay, take me to the right page and tell me what to do. Do not say the switch is booked until the provider confirms it. Once I have confirmation, help me check the old provider’s final bill.
 ```
 
-Switching to Vodafone? Ad: through our link, [vodafone.co.uk/refer-a-friend](https://aklam.io/ke1R4CuM), or direct at [vodafone.co.uk](https://www.vodafone.co.uk).
+Switching to Vodafone? Ad: [Vodafone through our link](https://aklam.io/ke1R4CuM), or [go to Vodafone directly](https://www.vodafone.co.uk).
 
 ### 3 Every contract, every year
 
 Copy this
 
 ```
-From now on, whenever a broadband or mobile end-of-contract email or annual best-deal notice arrives, tell me the end date and both prices, find three cheaper deals as above, and check in with me before switching anything. Tell me now that this is set up.
+From now on, whenever a broadband or mobile end-of-contract email or annual best-deal notice arrives, tell me the end date and both prices, find three cheaper deals as above, and check in with me before switching anything. Tell me now whether you can do this, and when you will next check.
 ```
 
 -
@@ -115,8 +117,8 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** up to £50 when you order through our link (Vodafone's page, checked 13 Dec).
-- **Us:** up to £50 too. That's why this is an ad.
+- **You:** up to £50 when you order through our Vodafone link (Vodafone's page, checked 22 Dec), or £20 on a monthly SIM through our Three link (Three's terms, checked 22 Dec).
+- **Us:** the same amount. That's why this is an ad.
 
 -
 
@@ -195,13 +197,15 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 62**
+**Show all 70**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
 [Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+
+[Guide Meta's free Muse assistant: three limits to know before signing up](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
 
 [Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
@@ -267,6 +271,14 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
+[Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
+
+[Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
+
+[Guide Up to £56 to roam for a week: Japan, Australia and Thailand compared](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
+
+[Guide Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
+
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
@@ -295,7 +307,13 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
+[Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
+[Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
+
+[Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 

@@ -43,11 +43,14 @@ Right now
 
 - [This month ### Phone, energy, council tax Copy one prompt to list April 2027 price rises from your own emails.This month](https://lefttoit.com/guides/april-bill-rises/)
 - [This month ### Turn your Christmas train tickets into a list of claims and… Christmas 2026 train late or cancelled? What you can claim, and when each operator starts paying.This month](https://lefttoit.com/guides/christmas-train-delays/)
+- [This month ### You may not need court to challenge a refused refund Refund or complaint refused? Copy a prompt and your assistant finds the right ombudsman, the date you can take your case there and the deadline.This month](https://lefttoit.com/guides/claim-refused-ombudsman/)
 - [This month ### Your energy bill, HMRC letter or parking notice, in plain… Photograph a confusing letter or bill and get it in plain English.This month](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
+**Show all 14**
+
+- [This month ### Stuck for half-term? Your assistant plans a day out and… Stuck for something to do at half-term? Copy a prompt and your assistant suggests days out that fit your budget, with sources.This month](https://lefttoit.com/guides/half-term-day-out/)
+- [This month ### Missed MOT, lapsed tax, school fine One prompt builds a list of your MOT, car tax, bin and school dates, with a warning date for each.This month](https://lefttoit.com/guides/household-dates-in-one-list/)
 - [This month ### Let your AI assistant check your payslips for three tax issues Three checks for money HMRC may owe you: Marriage Allowance, your tax code and uniform or work clothing relief.This month](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
-
-**Show all 11**
-
 - [This month ### Seven dinners, one shopping list Stuck on what's for dinner? Copy a prompt and your AI assistant drafts seven dinners and one shopping list around your household.This month](https://lefttoit.com/guides/meal-plan-shopping-list/)
 - [This month ### Signed up before 1 January? The new subscription rules… UK subscription rules apply from 1 January 2027, to new sign-ups only.This month](https://lefttoit.com/guides/new-subscription-rules/)
 - [This month ### Parcel never turned up? Your assistant finds the order and… Parcel not arrived? Copy a prompt and your assistant finds the order, checks when it was due and drafts the message to the shop.This month](https://lefttoit.com/guides/parcel-not-arrived/)
@@ -73,11 +76,12 @@ Which AI?
 
 - [10 of 13 work in the UK. Muse and Manus have free plans ### Personal AI assistants in the UK compared 13 personal AI assistants compared for the UK: Muse, Alexa+, Copilot, ChatGPT, Claude, Grok Bot, Gemini, Perplexity, Manus, Poke, Lindy and OpenClaw.Compare](https://lefttoit.com/guides/ai-assistants-compared/)
 - [Which AI? ### Free AI Can Now Research, Make Slides and Even Shop via WhatsApp Claude, ChatGPT and Gemini free plans compared for UK users, December 2026: what each does free, and when paying is worth it.Which AI?](https://lefttoit.com/guides/ai-free-plans-enough/)
+- [Which AI? ### Meta's free Muse assistant Muse is free for UK adults up to a usage limit and can't phone UK numbers.Which AI?](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
 - [Which AI? ### Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan Google AI Plus is £4.49 a month in the UK. What it adds over free, what it doesn't, and how it compares with ChatGPT Go at £7.Which AI?](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+
+**Show all 8**
+
 - [Which AI? ### ChatGPT, Claude or Gemini ChatGPT Plus, Claude Pro and Google AI Pro compared for UK users, December 2026: prices, what each adds, and which fits your day.Which AI?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
-
-**Show all 7**
-
 - [Which AI? ### Meta's Muse Can Shop in WhatsApp Meta's Muse can buy things for you in WhatsApp. Where it shops, how it pays, and the spending rules to give it first.Which AI?](https://lefttoit.com/guides/muse-shopping-rules/)
 - [Which AI? ### Skip the Canva fiddling Claude's free plan now makes slides, documents and designs. What the tools do, five prompts to try, and what free doesn't cover.Which AI?](https://lefttoit.com/guides/claude-free-design-slides/)
 - [Which AI? ### How to Make AI Write in Your Voice Stop AI writing sounding like a chatbot: a step-by-step method with the exact prompts and real before-and-after examples.Which AI?](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
@@ -97,12 +101,12 @@ Everyday tasks
 
 Each one: it finds, shows you, checks in, then does it on your go. Bills, travel and money back.
 
-- [Bills ### Contract end date Our Vodafone link. Check when your broadband or mobile contract ends, what you will pay next and how to switch.Bills](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+- [Bills ### Contract end date Our Vodafone and Three links. Check when your broadband or mobile contract ends, what you will pay next and how to switch.Bills](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 - [Bills ### Let your AI assistant do the subscription hunt Copy a prompt that finds the subscriptions in your email, lists what each costs and how to cancel it, then stops so you pick what goes.Bills](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 - [Bills ### Let an AI assistant fill in your council tax discount form Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
 - [Bills ### Car insurance renewal Our Admiral link. Since 1 Jan 2022 your renewal can't cost more than a new customer pays (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
 
-**Show all 25**
+**Show all 29**
 
 - [Bills ### Am I missing a benefit? Check, plus the £150 Warm Home Discount The Warm Home Discount is £150 off your electricity bill this winter (GOV.UK).Bills](https://lefttoit.com/guides/benefits-grants-check/)
 - [Travel ### Can my AI assistant shortlist hotels rated 8+ under budget? Our Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
@@ -120,6 +124,10 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Money back ### Check what your broadband provider owes you, in a minute Broadband down, engineer no-show or late start? Ofcom's scheme pays £10.34 a day, £32.31 a missed visit or £6.46 a day.Money back](https://lefttoit.com/guides/broadband-compensation/)
 - [Money back ### Energy supplier compensation Energy suppliers in England, Wales and Scotland owe £40 for each set deadline they miss, and £40 more if they pay late.Money back](https://lefttoit.com/guides/energy-supplier-compensation/)
 - [Bills ### Some water companies won't let you switch back from a meter Water meter switch-back rules, company by company for England and Wales, checked at source 22 Dec 2026.Bills](https://lefttoit.com/guides/water-meter-switch-back/)
+- [Bills ### Don't pay that private parking charge yet if you want to appeal You have 28 days to appeal a private parking charge to the firm. Copy a prompt to check your deadline and draft the appeal before you pay.Bills](https://lefttoit.com/guides/private-parking-charge-appeal/)
+- [Travel ### Going to Europe in 2027? Your assistant checks your… Going to Europe in 2027? Check your passport dates, the EES border checks and whether ETIAS has a start date.Travel](https://lefttoit.com/guides/europe-travel-checks-2027/)
+- [Travel ### Up to £56 to roam for a week Do you need an eSIM for Japan, Australia or Thailand? A week of roaming can cost up to £56, an Airalo 10GB eSIM £7.50 to £12.50.Travel](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
+- [Travel ### Hotel got cheaper after you booked? Book the new rate… Hotel price dropped after booking? Check your booking cancels free, book the lower rate, check the confirmation, then cancel the old one.Travel](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
 - [Money back ### Turn your Christmas train tickets into a list of claims and… Christmas 2026 train late or cancelled? What you can claim, and when each operator starts paying.Money back](https://lefttoit.com/guides/christmas-train-delays/)
 - [Bills ### Signed up before 1 January? The new subscription rules… UK subscription rules apply from 1 January 2027, to new sign-ups only.Bills](https://lefttoit.com/guides/new-subscription-rules/)
 - [Bills ### Let your AI assistant add up your sales before the tax deadline Sold things or did gigs for over £1,000 in a tax year? What counts, and the 31 January deadline.Bills](https://lefttoit.com/guides/side-income-tax-return/)

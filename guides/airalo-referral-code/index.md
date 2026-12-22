@@ -50,6 +50,12 @@ The wrong plan costs more than the code saves.
 
 -
 
+## Is there an Airalo discount code or promo code?
+
+Yes, for a first order. A referral code works as one: enter ours, shown above, for £2.50 off your first eSIM ([Airalo](https://www.airalo.com/refer-and-earn), checked 22 Dec). At checkout choose "Use Airmoney or code", then "Code". Searching for an Airalo voucher or coupon? This is the one we have. You can't use a code and Airmoney on the same order.
+
+-
+
 You do this
 
 ## How do I use an Airalo referral code?
@@ -101,6 +107,8 @@ What it finds
 - **Us:** the same as Airalo credit. That's why this is an ad.
 - **Catch:** it may not stack with another Airalo promotion.
 
+Also worth pricing: Sim Local. Ad: [a discount on your first eSIM through our link](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266) (20% when checked 22 Dec, usually 10%), or [go to Sim Local directly](https://www.simlocal.com/). We earn €5 when a new customer spends €20 or more.
+
 -
 
 You decide
@@ -129,7 +137,7 @@ No. We use Muse, Meta's AI assistant, free in the UK.
 
 **Checked today, 22 Dec:** Airalo's site works.
 
-Our Airalo referral code is the one above: enter it on your first Airalo purchase for about £2.50 off, and we get Airalo credit. Not endorsed by Airalo. Every step above works without the code.
+Our Airalo referral code is the one above: enter it on your first Airalo purchase for about £2.50 off, and we get Airalo credit. Not endorsed by Airalo. You can buy an eSIM without the code.
 
 ## Ask your own assistant
 
@@ -176,13 +184,15 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 62**
+**Show all 70**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
 [Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+
+[Guide Meta's free Muse assistant: three limits to know before signing up](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
 
 [Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
@@ -244,6 +254,14 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
+[Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
+
+[Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
+
+[Guide Up to £56 to roam for a week: Japan, Australia and Thailand compared](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
+
+[Guide Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
+
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
@@ -276,7 +294,13 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
+[Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
+[Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
+
+[Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
