@@ -22,6 +22,17 @@
  *   that may go in the link; everything else in the hash (what you pay, who you are with) stays out. No tracking added.
  */
 (function () {
+  // A shared link never carries the sharer's own channel tag. Only "Send to a friend" buttons (.lti-send) add ch=friend:
+  // deal rows keep no tracking in the link (13 Dec 2026).
+  // "from" is dropped only when it names a channel: the flight page uses it for the airport.
+  function clean(u, send) {
+    var h = '', i = u.indexOf('#'); if (i >= 0) { h = u.slice(i); u = u.slice(0, i); }
+    var j = u.indexOf('?'), q = j < 0 ? '' : u.slice(j + 1);
+    if (j >= 0) u = u.slice(0, j);
+    var keep = q.split('&').filter(function (kv) { return kv && !/^ch=/i.test(kv) && !/^from=(tiktok|instagram|threads|youtube|medium|reddit|pinterest|x|bluesky|linkedin|hukd|email|muse|linkinbio|friend)$/i.test(kv); });
+    if (send) keep.push('ch=friend');
+    return u + (keep.length ? '?' + keep.join('&') : '') + h;
+  }
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('.lti-share'); if (!b) return;
     e.preventDefault();
@@ -30,10 +41,11 @@
       var parts = location.hash.replace(/^#/, '').split('&').filter(function (kv) { return kv && keys.indexOf(kv.split('=')[0]) >= 0; });
       if (parts.length) url += '#' + parts.join('&');
     }
+    url = clean(url, b.classList.contains('lti-send'));
     var text = b.getAttribute('data-share-text') || document.title;
     function done(t) {
-      var lbl = b.querySelector('span') || b; lbl.textContent = t; b.classList.add('done');
-      clearTimeout(b._t); b._t = setTimeout(function () { lbl.textContent = 'Share'; b.classList.remove('done'); }, 1800);
+      var lbl = b.querySelector('span') || b; if (!b._lbl) b._lbl = lbl.textContent; lbl.textContent = t; b.classList.add('done');
+      clearTimeout(b._t); b._t = setTimeout(function () { lbl.textContent = b._lbl; b.classList.remove('done'); }, 1800);
     }
     if (navigator.share && window.matchMedia && matchMedia('(pointer:coarse)').matches) {
       navigator.share({ title: 'Left To It', text: text, url: url }).catch(function () {}); return;

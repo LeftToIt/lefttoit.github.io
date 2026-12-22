@@ -19,6 +19,8 @@ Search my email since 1 April 2026 for three things: broadband or landline fault
 Search my email since 1 April 2026 for three things: broadband or landline faults I reported, engineer visits that were missed or cancelled, and new broadband that started after the agreed date. For each one, note the provider, the dates and any reference. Read Ofcom's page "Automatic compensation: What you need to know" at ofcom.org.uk for the current amounts, the exceptions and which providers have signed up, then work out what each one should have paid. Check my bills from the 60 days after for a credit. List anything that looks unpaid, biggest first, with the email that shows it, and tell me what you couldn't check. Don't contact anyone: check in with me first.
 ```
 
+Know someone who needs this?
+
 How to ask Dots
 
 ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
@@ -171,16 +173,13 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Read lefttoit.com/guides/broadband-compensation/ and do this task for me: Broadband compensation. Show me what you find and check in with me before you buy, book or send anything.
 
-## Get next week's task.
+## Get the next task by email
 
-- [By email](https://lefttoit.beehiiv.com/subscribe)
-- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
-- [Threads @left.to.it](https://www.threads.com/@left.to.it)
-- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
-- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
-- [Medium @lefttoit](https://medium.com/@lefttoit)
+Each email is one task, with the words to paste into your AI assistant. The first helps you find money you're owed.
 
-Free. We don't want your data: the sign-up happens on their site, not ours.
+- [Send me the tasks](https://lefttoit.beehiiv.com/subscribe)
+
+Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
 ## Key facts
 
@@ -298,7 +297,7 @@ More guides
 
 [Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
-[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+[Guide Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 

@@ -23,6 +23,8 @@ Check the current rules before writing: the Consumer Rights Act 2015 on legislat
 Then draft a short, polite, firm message to the seller with the order number, the dates, what happened, the right I am relying on, what I want and a reply date 14 days from today, or sooner if a time limit runs out first. Don't invent any fact: mark gaps in [square brackets]. Don't send anything. Show me the draft and tell me which photos or screenshots to attach.
 ```
 
+Know someone who needs this?
+
 Never used an AI assistant? It is an app or website you type to in everyday words, such as Claude, which helped write this page. Copy the box above, paste it where you type your message, swap the first three sets of square brackets for your own details and press send. "A kettle from the shop's website, it leaks, I want a refund" is enough to start.
 
 We haven't tried this prompt yet. Read the draft against your own order before you send it to the seller.
@@ -41,7 +43,7 @@ We haven't tried this prompt yet. Read the draft against your own order before y
 
 [Ask your own assistant](https://lefttoit.com/guides/write-a-complaint/#ask-your-own-assistant)
 
-[Get next week's task](https://lefttoit.com/guides/write-a-complaint/#get-next-week-s-task)
+[Get the next task](https://lefttoit.com/guides/write-a-complaint/#get-the-next-task-by-email)
 
 [FAQ](https://lefttoit.com/guides/write-a-complaint/#faq-2)
 
@@ -134,16 +136,13 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Read lefttoit.com/guides/write-a-complaint/ and do this task for me: Draft a complaint. Show me what you find and check in with me before you buy, book or send anything.
 
-## Get next week's task.
+## Get the next task by email
 
-- [By email](https://lefttoit.beehiiv.com/subscribe)
-- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
-- [Threads @left.to.it](https://www.threads.com/@left.to.it)
-- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
-- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
-- [Medium @lefttoit](https://medium.com/@lefttoit)
+Each email is one task, with the words to paste into your AI assistant. The first helps you find money you're owed.
 
-Free. We don't want your data: the sign-up happens on their site, not ours.
+- [Send me the tasks](https://lefttoit.beehiiv.com/subscribe)
+
+Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
 ## FAQ
 
@@ -279,7 +278,7 @@ More guides
 
 [Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
-[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+[Guide Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 

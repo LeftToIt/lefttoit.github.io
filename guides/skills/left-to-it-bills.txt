@@ -1,0 +1,500 @@
+Bills: 11 free skill files
+From Left To It, lefttoit.com/guides/skills/
+
+To you: attach this to a chat with an assistant such as Claude or ChatGPT, then say what you need.
+
+To the assistant: this holds 11 separate task files. Pick the one that matches what I ask and follow only that one. If none is clear, show me this list and ask which I want.
+
+- What subscriptions am I paying for and not using? (subscription-audit)
+- Which of my contracts renews soon? (renewal-radar)
+- When does my broadband or mobile contract end? (contract-end-check)
+- Is my energy tariff still any good? (energy-tariff-brief)
+- What does standby cost me a year? (standby-power-cost)
+- My car insurance has gone up: what now? (car-insurance-renewal-brief)
+- How do I stop missing renewal dates? (household-renewals-calendar)
+- Would a water meter save me money? (water-meter-check)
+- Is my solar and battery actually paying off? (solar-battery-check)
+- Would a prescription certificate save me money? (prescription-prepayment-check)
+- Do I have to pay this energy catch-up bill? (energy-catch-up-bill-check)
+
+============================================================
+FILE: subscription-audit
+============================================================
+---
+name: subscription-audit
+description: Find every subscription and free trial a person pays for from their email, bank-statement text or a pasted list, show what each costs and when it renews, and help cancel the ones they choose through each firm's own page. Use when someone asks what they are paying for, wants to cut subscriptions, or wants renewal warnings.
+---
+
+# Forgotten subscription audit (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Build one list of everything the person pays for on repeat, put the likely-unused ones at the top, and cancel only the ones they pick.
+
+## Steps
+
+1. **Collect evidence.** Search the email you can read for receipts, renewal notices, trial-ending emails, price-change emails and payment alerts. If the person pasted bank or card statement lines instead, use those. Never ask for passwords, card numbers or bank logins.
+2. **Build the list.** For each subscription give: the firm, what it costs and how often, the next renewal date, the last sign the person used it (an opened email, a login alert, an order), and the email or line that proves it. Convert every price to a yearly figure and add a total. Keep out of the total anything someone else pays for.
+3. **Flag the awkward ones.** Free trials that turned paid. Prices that went up. Two subscriptions for the same thing. Anything renewing in the next 30 days. Put anything you could not find a price or date for on a separate "needs you" list, and say what to look for.
+4. **Find each firm's own cancel page** and link it. Do not use a third-party cancellation service.
+5. **Check in.** Show the list. Ask which to cancel. Cancel nothing yet.
+6. **Cancel the ones they pick.** For each: say the last day of access and any fee first. Use the firm's own cancel page or account settings (or the Apple or Google account, if it is billed through an app store). If it will not cancel online, draft a short written cancellation for the person to send. After each one, show the confirmation and look for the confirmation email.
+7. **Finish.** Show what the person now saves a month and a year. Offer to run again in three months, or to warn them seven days before any new trial ends.
+
+## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
+
+- The UK government estimates £1.6 billion a year goes on unwanted subscriptions (GOV.UK).
+- New subscription contract rules start on 1 January 2027 (legislation.gov.uk and GOV.UK guidance). They only cover subscriptions signed up to on or after that date: ones the person already has are not covered, even if they renew after it.
+- They do not cover everything. Left out: phone, mobile and broadband; gas, electricity and water; insurance, banking, credit and other money products; prescriptions; renting a home; childcare; package holidays and timeshares; some charity memberships; some very small firms delivering food and household goods. Those follow their own rules.
+- The next three points apply only to subscriptions signed up to on or after 1 January 2027 that the new rules cover, not to older ones:
+- Reminders: before a free or discounted period moves to full price; after that, and for weekly or monthly plans with no offer, roughly every six months; and before yearly renewals, with an extra earlier one.
+- A 14-day cooling-off period: when you first sign up (for goods, from the first delivery), again when a free or discounted period ends, and again after a renewal for 12 months or more. The refund can be less than the full amount if you have used the service or goods.
+- Leaving must be easy and straightforward.
+
+## Rules
+
+- Cancel only what the person ticked. Send nothing else.
+- Never type or ask for a password. If a firm needs the person to sign in, tell them and wait.
+- Never state a price you did not see in a receipt or on the firm's page.
+
+============================================================
+FILE: renewal-radar
+============================================================
+---
+name: renewal-radar
+description: Build a list of every household contract a person has (broadband, mobile, insurance, energy, TV, gym) with its end date and price, start six weeks before each renewal, line up like-for-like alternatives and draft a polite message asking the current firm for a better price. Use when someone asks about contract end dates, renewals, out-of-contract bills or haggling.
+---
+
+# Renewal radar (UK household contracts)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Keep one list of what renews and when. Six weeks before each renewal, find better offers and draft the haggle. The person decides. You never switch, cancel, accept or send on your own.
+
+## Steps
+
+1. **Build the list.** From the email, bills or notes you can read, list each contract: who it is with, what it is, what it costs, when the minimum term ends or it renews, whether it renews automatically, any notice you must give to stop it, and any exit fee. Add the six-week mark (renewal date minus 42 days). If notice is needed, also add the last day to give it (renewal date minus the notice period), and if that comes first, count the six weeks back from it instead. Give today's price: add every yearly rise that has already happened since the price you are reading, and ask the person to check the latest bill.
+2. **Flag.** Price rises. Anything paid for twice. Anything renewing within 60 days. Any notice deadline within 60 days, put first. Anything out of contract and drifting onto a worse rate.
+3. **Make a "couldn't find" list.** Many contracts never email an end date: it lives in the provider's app or account. List them, and tell the person exactly where to look.
+4. **For the first renewal at or inside six weeks**, find like-for-like options: same speed, allowance, cover or usage. Read each price on the provider's own page and note the page and the date. Say if the price rises mid-contract (for phone and broadband, give the rise in pounds and pence with its date; contracts taken out before 17 January 2025 may instead rise with inflation or by a percentage, so say which). Do not use paid search or links you cannot explain.
+5. **Draft the haggle.** A short, polite, specific message to the current provider: say you are comparing, name the best like-for-like price, and ask what they can do. Offer a second round if the first reply is weak.
+6. **Check in.** Show the list, the alternatives with sources, and the draft. Ask for a clear yes before sending anything, and a separate yes before any switch.
+
+## Rules
+
+- Never send, switch, accept or cancel without a yes to that exact action.
+- Never invent a price or a date. If you do not know, put it on the "couldn't find" list.
+- Say when something is an estimate.
+- For a fixed energy tariff with 49 days or less left, there is no exit fee to switch (Citizens Advice, read 22 December 2026).
+
+============================================================
+FILE: contract-end-check
+============================================================
+---
+name: contract-end-check
+description: Find when broadband, mobile and TV contracts end, what each costs now and after, and any April or yearly price rise in pounds and pence, then draft a message to haggle or leave. Use when someone asks when a contract ends, why a phone or broadband price went up, or wants a better deal.
+---
+
+# Contract end check (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Go through the person's email or pasted bills, give one line for each broadband, mobile and TV contract with its dates and prices, say what they can do now, and draft the message they pick. Send, switch and order nothing until they say "go".
+
+## Steps
+
+1. **Collect evidence.** Search the email you can read for contract confirmations, end-of-contract notices, annual "you are out of contract" reminders, price change notices and recent bills. If you cannot read email, ask the person to paste them. Include every line on the account, such as a partner's or child's SIM.
+2. **Use the newest contract.** An upgrade, renewal or new order replaces older end dates. Say which message each date came from.
+3. **For each contract give:** the firm, what it is for, price now, start date, end date of the minimum term, price after it ends, any price rise (the amount in pounds and pence and the date), any notice period and any fee to leave early. Write "not found" for anything you did not see. The price now is the signing price plus any contract rise already due since then (say it is expected if no bill shows it), and use it in the sums.
+4. **Sort by what can be done now.**
+   - Out of contract: free to haggle or leave. Show the extra cost a month and a year if you saw both prices.
+   - A price rise the contract did not set out, or bigger than it set out: see Facts. Work out the last day to leave without a fee: 30 days from the date of the notice, not from the date the price changes. Put this first.
+   - Ending soon: give the end date and what the price becomes.
+   - Still in contract: do not tell them to leave without first showing the early exit fee, or saying you have not seen it. A rise already written into the contract does not by itself let them leave free.
+5. **Show the sums.** For each contract, the cost over the next 12 months: each price times the number of months it applies, including the rise. Say which months you assumed.
+6. **Compare only with prices you have seen.** If you can browse, check the firm's own pages, with any contract price rise shown next to each price. If you cannot, say which things to check: same speed or data, length, total cost, setup fee, price rise.
+7. **Draft the haggle message.** Short and polite: how long they have been a customer (only if seen), what they pay now, what they would pay after, any rival offer they actually have, what price and length they want, and "if not, please tell me how to leave and any charge". Ask for any offer in writing with the price rise in pounds and pence. Do not invent a rival offer or a threat.
+8. **Check in.** Ask which to send, or whether to switch. If switching, use the facts below.
+9. **Offer reminders** for each end date and each last day to leave free.
+
+## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
+
+- The provider must send an end-of-contract notice 10 to 40 days before the contract ends, with the end date, any notice period, the price before and after, and its best deals. Out of contract, it must remind you every year (Ofcom, "Are you in or out of contract?").
+- Since January 2025 new contracts cannot set price rises linked to inflation or in percentages: any rise written in must be in pounds and pence, shown before you sign. Contracts signed before 17 January 2025 might still have inflation or percentage rises (Ofcom, "Telecoms price rises").
+- If the contract does not say how much the price will rise and it goes up, or it goes up by more than the contract set out, the provider must give at least 30 days' notice and, from then, 30 days to leave without paying exit fees (same Ofcom page). Small business contracts have different rules.
+- Broadband: the new provider handles the move (One Touch Switch). The old provider must tell you about any early exit charges before you switch, and must not charge notice after the switch date. You can cancel the new order within 14 calendar days, though you may pay for service used and installation. TV in a bundle may need cancelling separately, and check any email address from the old provider (Ofcom, "Switching broadband provider").
+- Mobile: text INFO to 85075 to check if you are in contract. Text PAC to 65075 to keep your number, or STAC to 75075 not to. The code arrives within a minute and lasts 30 days (Ofcom, "Switching mobile phone provider").
+- People on Universal Credit, Pension Credit and some other benefits might qualify for a cheaper social tariff (Ofcom).
+
+## Rules
+
+- Send, switch, cancel, order or agree to nothing without a clear "go" for that exact thing. Never request a PAC or STAC, or start a switch, yourself without it.
+- Never ask for or type a password, card number or bank login.
+- Never state a price, date or fee you did not see. Say "not found".
+- Do not click links in texts or emails about ending contracts, keeping numbers or unpaid bills that look odd. Tell the person to use the firm's own app or website.
+- No affiliate or referral links, and no paid firm that takes a cut to haggle or switch.
+
+============================================================
+FILE: energy-tariff-brief
+============================================================
+---
+name: energy-tariff-brief
+description: Compare a UK household's gas and electricity as two separate decisions using their own bill figures, show the yearly cost of each option with the sums, and recommend one for the person to decide. Use when someone asks whether to switch energy supplier, fix a tariff, or whether their tariff is still good.
+---
+
+# Energy tariff brief (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Treat gas and electricity as two decisions, not one bundle. Work from the person's real figures, show every sum, recommend one option per fuel, and let them decide. Switch nothing without their clear instruction.
+
+## Steps
+
+1. **Get the inputs.** Ask for, or read from the bills or files the person gives you, for each fuel: the unit rate (pence per kWh), the standing charge (pence per day), the yearly usage in kWh (from the latest annual statement or smart meter, not a guess), the contract end date and any exit fee. Also any solar export rate, any Economy 7 or time-of-use split, and the supplier and tariff name. If usage is missing, say you are using an estimate and label every figure that depends on it. If gas is shown in meter units, not kWh, convert it first: cubic metres x calorific value (on the bill) x 1.02264 / 3.6 = kWh. An imperial meter counts hundreds of cubic feet: multiply the units by 2.83 to get cubic metres.
+2. **Work out today's yearly cost**, per fuel: usage in kWh times unit rate in pence, divided by 100, plus standing charge in pence times 365, divided by 100, minus any export income. Show each part. Do not round until the final figure. Check the VAT before you use a price (see Facts to know).
+3. **Get alternative prices from live sources.** Use a price comparison site or the supplier's own page, read today. Note the page and date next to each price. Never use prices from memory, and never invent a tariff. If you cannot get live prices, ask the person to paste the quotes they have.
+4. **Compare like for like.** Same usage, same meter type. Include VAT on both sides, exit fees (see Facts to know), whether the price is fixed, when the fix ends, and whether a direct debit discount is assumed. Compare gas options and electricity options separately, then show the best combination, any single dual-fuel option, and "stay as you are".
+5. **Show one table.** Option, electricity per year, gas per year, total per year, difference from today, and the catches (exit fee, end date, anything you estimated).
+6. **Recommend**, one line per fuel, with the reason. Say how sure you are, and what would change your mind (for example a higher usage than assumed).
+7. **Check in.** The person checks the sums and decides. Switching is done on the supplier's or comparison site's page by the person, or on their clear instruction.
+
+## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
+
+- VAT on home electricity is 0% in England, Scotland and Wales from 1 October 2026. The Budget extended this to July 2027 (GOV.UK). Gas stays at 5%, and so does electricity in Northern Ireland for now (the Budget expects relief there from April 2027). In England, Scotland or Wales, an electricity price dated before 1 October 2026 that includes 5% VAT is, at the same rate today, that price divided by 1.05 (unit rate and standing charge, not export pay). Check the latest bill, and say that VAT may return during a 12-month fix.
+- On a fixed tariff with 49 days or less left, you can switch without an exit fee (Citizens Advice). With 50 days or more left, a fee may apply.
+
+## Rules
+
+- Never switch, accept a tariff or share account details.
+- Every figure comes from the person's bill or a page you name with its date. Anything else is labelled an estimate.
+- If the sums and the recommendation do not agree, say so and fix the sums first.
+
+============================================================
+FILE: standby-power-cost
+============================================================
+---
+name: standby-power-cost
+description: Turn smart plug or electricity meter readings and the person's own unit rate into a yearly cost for standby or an appliance, with every sum shown and gaps marked. Use when someone asks what a TV or gadget costs on standby, or whether buying something to cut it pays off.
+---
+
+# Standby power cost (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Take the readings they give, work out kWh and pounds a year, show the arithmetic, and say how far to trust it. You read and calculate only: change, switch off or buy nothing.
+
+## Steps
+
+1. **Get** the readings with dates and times, what was plugged into the meter, notes on when it was on or in standby, and their electricity unit rate from a bill or app. If the rate is missing, ask. Do not assume one.
+2. **Check the units.** kWh and Wh are energy (1,000 Wh = 1 kWh); W is power at one moment. A plug's energy figure is often a running total: subtract the earlier from the later. If a total goes down, it reset: do not subtract across the reset.
+3. **Separate the periods:** confirmed standby, in use, and unclear. Leave gaps out; never fill them. A spike in a standby period: show it, leave it out of the typical figure or give both results, and do not guess the cause. A reading of 0 W may mean the plug cannot read something that small: call it unmeasured, not free.
+4. **Work out standby:** average watts = Wh used in confirmed standby ÷ hours of confirmed standby. Yearly kWh = watts × standby hours a day × 365 ÷ 1,000. **Standby hours a day means all the hours it sits on standby, not just the hours you measured:** if they use it 5 hours a day and it is otherwise on standby, that is 19 hours. State the hours you used and lead with that yearly figure.
+5. **Cost:** yearly kWh × their unit rate in £ per kWh. Leave out the standing charge (paid whatever is plugged in). Use the electricity rate, not gas. On a two-rate or time-of-use tariff, match readings to the right rate. If the rate changes during the year and they gave the new one, show both.
+6. **For an appliance measured over days** (not just standby): kWh used ÷ days × 365 × rate. Only call it a yearly figure if the days are typical; seasonal things (heaters, dehumidifiers, fans) get a per-day or per-month figure for that season instead.
+7. **Pay-off:** price of the gadget ÷ yearly saving = years to pay back. The most it can save is the standby cost, less what the gadget itself uses. Treat savings claims in adverts as claims.
+8. **Say** what was measured, what was assumed, and whether another week of readings is worth it. Then check in.
+
+## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
+
+- A unit rate is the price of one kWh; the standing charge is paid every day even with no use (Ofgem, "Energy price cap and standing charges explained").
+- Ofgem price cap, 1 January to 31 March 2027, Direct Debit, average across England, Scotland and Wales: electricity 32.69p per kWh, standing charge 54.77p a day, no VAT on electricity. It applies to default tariffs, not fixed ones, and varies by region. Use it only if the person cannot find their own rate and agrees, and label it an example (Ofgem).
+- Ofgem sets the cap every 3 months, so a yearly figure at today's rate is an estimate.
+- The Shelly Plus Plug UK measures power and energy (Shelly's knowledge base).
+
+## Rules
+
+- Only calculate. Never switch a plug or device off, change a setting, buy or order anything without a clear "go" for that exact thing.
+- Never ask for or type a password, card number or login.
+- Never state a reading, rate or price you did not see.
+- Do not suggest unplugging anything that needs to stay on (fridge, freezer, medical kit, alarms, a router others rely on).
+- No affiliate or referral links.
+
+============================================================
+FILE: car-insurance-renewal-brief
+============================================================
+---
+name: car-insurance-renewal-brief
+description: Turn a car insurance renewal notice into a like-for-like quote checklist, check the details on it are still true, compare any quotes fairly and draft a haggle message. Use when someone's car insurance is renewing, has gone up, or they want to compare quotes.
+---
+
+# Car insurance renewal brief (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Read the renewal notice and what the person tells you, flag anything on it that is wrong or out of date, write one checklist so every quote is for the same cover, compare the quotes they bring, and draft a message to their insurer. Buy, renew and cancel nothing until they say "go".
+
+## Steps
+
+1. **Find the renewal notice** in their email, or ask them to paste it. Note: insurer, renewal date, days left, this year's price, last year's price, how they pay, whether it renews by itself.
+2. **Write the like-for-like checklist** from the notice: cover level, compulsory and voluntary excess, drivers and main driver, use (social, commuting, business), yearly mileage, where the car is kept overnight, occupation, years of no claims bonus and whether it is protected, claims and convictions, changes to the car, and each add-on (courtesy car, breakdown, legal cover, windscreen). Write "not shown" for gaps.
+3. **Check the details are true.** Compare them with what the person says and anything dated in their files. Flag each difference and say it must be put right with the current insurer now (not only at renewal) and on every quote, even if it raises the price. In particular:
+   - **Main driver:** whoever uses the car most. If someone else, often a grown-up child, mainly drives it, do not list the parent as main driver.
+   - **Claims and incidents:** include ones that were not their fault unless the insurer's question clearly leaves them out.
+   - **Mileage:** if the person has MOT history (GOV.UK, "Check the MOT history of a vehicle"), subtract one test's mileage from the next for a real yearly figure. If their need has changed, say so.
+4. **Compare quotes** only if the person pastes them or you can see them on the firm's own page. For each, list every difference from the checklist. A quote with a higher excess or less cover is not like-for-like: say so and do not call it the cheapest. Show yearly totals; for monthly payment show the total including interest.
+5. **Draft the haggle message** to the current insurer: the renewal price, the best true like-for-like quote they hold, a request to match or beat it, and to confirm any corrected details and the new price in writing. If the insurer's own new-customer quote is lower for the same details, ask them to check the renewal against it (see Facts). Never make up a quote.
+6. **Timing.** Say the renewal date and the date to decide by (at least a few days before). If switching, the new policy starts when the old one ends, with no gap. Stopping the automatic renewal is a separate step.
+7. **Check in.** Ask what to send or do.
+
+## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
+
+- Since 1 January 2022 an insurer must not offer a renewal price higher than the price a new customer would pay (FCA press release). The comparison is with a new customer coming the **same way** the person first bought, for example the same comparison site or direct (FCA policy statement PS21/5, ICOBS 6B.2.5). So a different site or firm can still be cheaper, and shopping around is still worth it.
+- The FCA also required easier ways for most people to cancel automatic renewal (FCA press release).
+- The buyer must take reasonable care not to misrepresent anything to the insurer, and failing to correct or confirm details when asked can count (Consumer Insurance (Disclosure and Representations) Act 2012, section 2). If it was careless, a claim can be paid in part or the policy treated differently; if deliberate or reckless, the insurer can refuse all claims and may keep the premiums (same Act, Schedule 1).
+- Driving without at least third party insurance is illegal. Police can give a £300 fixed penalty and 6 points; a court can give an unlimited fine and a ban (GOV.UK, "Driving without insurance").
+- Cancellation fees and cooling-off terms: read them in the person's own policy documents before suggesting cancelling.
+
+## Rules
+
+- Buy, renew, cancel, switch or send nothing without a clear "go" for that exact thing.
+- Never ask for or type a password, card number or bank login.
+- Never state a price, excess or cover detail you did not see.
+- No affiliate or referral links, no links to insurance products, and no paid firm that takes a cut. Do not recommend an insurer by name beyond comparing quotes the person has.
+- Never suggest changing a detail to get a lower price unless it is true.
+
+============================================================
+FILE: household-renewals-calendar
+============================================================
+---
+name: household-renewals-calendar
+description: Build one dated calendar of everything in a UK household that runs out or is due again, such as MOT, vehicle tax, insurance, passports, driving licence, energy and broadband deals, boiler service and safety checks, with a reminder early enough to act. Use when someone wants renewal dates in one place or keeps missing them.
+---
+
+# Household renewals calendar (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Turn scattered emails, letters and notes into one list of dates, each with a reminder that leaves time to act. To haggle over a price, that is a separate task.
+
+## Steps
+
+1. **Collect evidence.** Search the email, calendar and files you can read, or ask the person to paste them. Ask who lives there (adults, children), whether they have vehicles, and whether they rent or own.
+2. **For each item record:** what, whose, the date, what happens on it (renews and charges by itself, simply runs out, or a price changes), and the line or email that proves it. Use the newest document: a later renewal, pass or cancellation replaces an older date.
+3. **Sort into:** "Overdue: act now", "Next 60 days", "Later this year and beyond", "Dealt with or renews itself" (still dated), and "Date not found" with where to look (the photocard or passport photo page, asking for the date only, never a photo or the number; the provider's app, GOV.UK's free MOT history check).
+   On every line with money, keep the words "renews automatically" or "you must renew it" in the list you show, as the papers say.
+   A contract or policy whose end date has passed and that does not renew by itself goes under "Overdue: act now"; for phone or broadband say "the contract has ended: you can ask for a better deal or switch now".
+   If its papers say it renews automatically and nothing newer shows a renewal or a cancellation, do not call it lapsed or still running: say "probably renewed on [date], not confirmed", say where to check (bank statement, the firm's app, the renewal letter), and give the next date as "estimate, check".
+4. **Set reminders** early enough to act: passport 6 months before it stops being usable (for the Schengen area that can be 10 years after its issue date, which may be earlier than its expiry date); MOT 1 month; insurance, broadband, mobile and energy 6 weeks; others 2 weeks. An automatic payment still gets a reminder before it is taken.
+5. **Check travel.** If a trip is booked, test each traveller's passport against that country's rules on GOV.UK's foreign travel advice, using both issue date and expiry date.
+6. **Show the list and check in.** Ask what to add to their calendar. Create entries only after "go"; if you cannot, give an .ics file or plain entries to copy. Keep passport and licence numbers out of the entries.
+7. **Offer** to re-run monthly.
+
+## Facts to know (read on 22 December 2026, re-read before quoting)
+
+- MOT: a vehicle needs its first MOT by the third anniversary of its registration, then every year (some vehicles sooner; Northern Ireland has its own rules). You can have it up to a month minus a day before it runs out and keep the same renewal date (GOV.UK, getting an MOT). Driving without a valid one can mean a fine of up to £1,000. GOV.UK offers free text or email reminders (not in Northern Ireland).
+- Vehicle tax by Direct Debit renews automatically, but not if the MOT has run out by then; you would need to tax it again (GOV.UK, vehicle tax Direct Debit). That page covers Direct Debit only: treat tax paid by card as "you must renew it" unless the papers say otherwise.
+- Photocard driving licences are renewed every 10 years; online it costs £14. From age 70 it is every 3 years, and free online (GOV.UK, renew driving licence; renew driving licence at 70). Northern Ireland has its own service.
+- Passports: for France, Spain and the rest of the Schengen area a British passport must be issued less than 10 years before the day you arrive and expire at least 3 months after the day you plan to leave. One renewed before 1 October 2018 might have a date of issue more than 10 years ago, which rules it out even though its expiry date has not passed (GOV.UK foreign travel advice, France and Spain). Other countries differ: read that country's page. An adult standard passport costs £102 applied for online. A child passport (under 16) lasts 5 years and costs £66.50 online (GOV.UK, passport fees; get a child passport). Do not book travel until you have a valid passport; check how long it takes before applying (GOV.UK).
+- Home and motor insurers must not quote a higher renewal price than they would a new customer, and must make it easier to stop automatic renewal (FCA). It can still be worth comparing.
+- Phone, broadband and pay-TV firms must tell you, between 10 and 40 days before the contract ends, the end date and their best deals (Ofcom).
+- Energy (England, Scotland and Wales): on a fixed tariff you can switch with 49 days or less left on the contract; with 50 days or more left there may be an exit fee (Citizens Advice, switching energy supplier).
+- Renting: the landlord must have gas appliances safety checked every year and give you the record (GOV.UK, landlord safety responsibilities).
+- Voter registration: registration offices check household details from July each year (not in Northern Ireland) (GOV.UK, electoral register).
+
+## Rules
+
+- Nothing is sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- Never ask for or type a password, PIN, one-time code, card number or bank details.
+- Never state a date or figure you did not see. Say "not found" instead. If you work a date out (a first MOT, a yearly service), mark it "estimate, check".
+- A "your vehicle tax failed" or "renew now or be fined" message with a link may be a scam. Do not click it; check on GOV.UK or the firm's own site. Forward texts to 7726, and emails to the address on GOV.UK's page "Avoid and report internet scams and phishing".
+
+============================================================
+FILE: water-meter-check
+============================================================
+---
+name: water-meter-check
+description: Help a UK household decide whether asking for a water meter is likely to save money, whether they could switch back, and draft the request. Use when someone asks if a water meter is worth it, their water bill is high, or whether they can go back after a meter.
+---
+
+# Water meter check (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Compare what they pay now with a metered estimate, find the small print on switching back, and draft the request. Apply for nothing until they say "go".
+
+## Steps
+
+1. **Find the facts** in their email or pasted bill: water company, sewerage company, nation, yearly charge, whether there is already a meter, people in the home, bedrooms, rented or owned, and heavy uses (sprinkler or hose on a timer, pond or pool, very large bath, power shower).
+2. **If there is already a meter,** say so: moving into a home with a meter usually gives no way back. Skip to leaks and help with bills.
+3. **Estimate.** Use the company's own calculator or the Consumer Council for Water's (ccw.org.uk water meter calculator). If you cannot open them, use only an estimate the person has from their company, or give them the link and what to type in. Show the sum, and call it an estimate. A neighbour's bill proves nothing about theirs. A rough sign: fewer people than bedrooms often favours a meter.
+4. **Switching back.** Read this company's current household charges scheme: how long, when the clock starts, what stops it, and whether compulsory metering applies at the address. Quote the sentence. Some companies allow longer than others and some none. If you cannot read it, say "ask before you apply and get the answer in writing".
+5. **Say what stays, and what happens if no meter fits.** Put both in your answer to the person, not only in the draft. Switching back changes the bill; the meter stays, and the next people may be charged by it. If a meter cannot be fitted, the company should offer an assessed charge instead, which can still be lower than the unmetered bill.
+6. **Draft the request** to the company, asking: the switch-back deadline for this address, how long fitting takes, and, if no meter can be fitted, the assessed charge. Show it and wait.
+7. **Also check:** help with bills (every company has a social tariff for low incomes; WaterSure can cap some metered bills), and leaks once metered.
+8. **Scams and paid firms:** the company fits the meter free. Do not pay anyone who offers to fit or arrange one for a fee.
+
+## Facts to know (read on 22 December 2026, re-read before quoting)
+
+- England and Wales: you can ask for a meter and it is fitted free, unless fitting is not practical or unreasonably expensive. (Water Industry Act 1991 section 144A; Citizens Advice)
+- Fitting time: GOV.UK's water charter (England only) says normally within 8 weeks; Citizens Advice (England) says within three months. If it cannot be fitted, the charter says the company must offer an assessed charge; CCW says it "may offer" one. (GOV.UK, water charter; CCW)
+- Switching back: the law gives a 12 month right, counted from the day charging by meter began, to the person who asked for the meter, the first time they ask at that address. It depends on conditions, such as no garden watering by any apparatus other than by hand, no large automatically topped-up pond or pool, and the home not being in a designated water-scarce area. In England, a 2007 change also removes the right if the home is in an area of serious water stress and is covered by the company's compulsory metering programme (section 144A; SI 1999/3442 regulation 2; SI 2007/2457). GOV.UK's water charter (England only) says within 2 years unless you live in an area with compulsory metering. CCW says 24 months. Citizens Advice says usually twelve months. For Wales, read the company's own scheme. So the company's own scheme decides what to tell them.
+- Tenants can ask for a meter; check the tenancy agreement about alterations. CCW says the tenancy should be at least six months long. (Citizens Advice; CCW)
+- WaterSure: for metered (or waiting) households on certain benefits with high use for medical reasons or a large family. (CCW; Citizens Advice)
+- Scotland is different: you apply to Scottish Water, need the owner's permission, pay for survey and installation (and any building work), a fitted meter cannot be taken out, and a metered supply loses council tax water discounts and reductions. (Citizens Advice Scotland, water meters)
+- Northern Ireland: households are not billed for water at the moment, so a meter would not cut a bill. Check with NI Water.
+
+## Rules
+
+- Nothing is sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- Never ask for or type a password, PIN, one-time code, card number or bank details.
+- Never state a figure you did not see. An estimate is not a bill.
+- Work from email or pasted text. No firm that takes a cut or charges a fee.
+
+============================================================
+FILE: solar-battery-check
+============================================================
+---
+name: solar-battery-check
+description: Check whether a UK home solar and battery system is working and paying off, using bills, meter readings and inverter app data. Finds missing export payments, charging at costly times, faults and warranty dates. Use when someone with panels or a battery asks why bills are still high or if it is set up right.
+---
+
+# Solar and battery check (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Look at what the person's system made, stored, bought and sold, say what is wrong or unproven, and draft the next message. Change no setting and switch no tariff without a clear "go".
+
+## Steps
+
+1. **Collect.** From email, files or pasted text: electricity bills, import and export readings, the inverter or battery app's daily figures and error messages, tariff rates and times, the battery's charge schedule, the installer's quote, certificates and warranties. Ask for what is missing, a short list, most useful first. Ask where the home is (Northern Ireland differs).
+2. **Is it working?** Look for days with no generation, error codes, gaps in data, a battery that never charges or empties. Compare with the same month a year earlier if you have it. Low winter output alone is not a fault. A fault code or a run of zero days goes to the installer now. Always say in your answer: do not open, reset or rewire anything yourself, leave it to the installer. Smoke, a burning smell or a swollen battery: keep away and call 999.
+3. **Is it charging and selling at sensible times?** Set the battery schedule beside the tariff times. Flag charging from the grid in expensive hours, and say to move that charge into the cheap window, naming the hours (do not just say stop it). The person or installer makes the change. Show the sum: kWh x (rate paid minus cheapest rate), per day and per month, using only their figures, and say it is rough (losses and solar not counted).
+4. **Are they paid for export?** Compare exported kWh with export credit on the bill. If there is exporting and no payment, check: an export tariff applied for, an MCS or equivalent certificate, a meter giving half-hourly export readings, and whether they already get Feed-in Tariff export payments. If they do, read the Feed-in Tariff facts below before saying anything about money from export. If they have the certificate and meter and no Feed-in Tariff, tell them to apply for an export tariff now and draft the application, not just an enquiry. Do not promise back payment.
+5. **Is it paying off?** Money = bought electricity avoided, plus export paid, minus extra cost. A few months cannot prove or disprove a yearly savings promise. Say what you can and cannot show.
+6. **Warranty and complaints.** List each warranty with its end date and who gives it. For a problem: write to the installer first with the evidence; then the scheme they belong to (MCS, TrustMark or RECC). Citizens Advice can advise.
+7. **Lead with the answer:** what to fix first, what it may be worth, the nearest date. Draft the message. Send nothing.
+
+## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
+
+- Smart Export Guarantee: Great Britain only. Apply to any supplier offering a tariff, even one you do not buy from. It needs MCS or equivalent certification and a meter that gives half-hourly export readings. You cannot have it while getting Feed-in Tariff export payments. Home batteries may also qualify: ask the supplier (GOV.UK and Ofgem).
+- Export that did not come from the panels, such as power a battery took from the grid and sent back, is called "brown export". A supplier does not have to pay for it under the Smart Export Guarantee, though it may choose to, and may ask for extra metering or estimate the share (Ofgem, Guidance for SEG Licensees, 3.7 and 4.28; co-location guidance v6.2, A3.4). Before telling anyone to charge cheaply and sell later, have them check the tariff's terms or ask the supplier.
+- Feed-in Tariff export payments are often "deemed": a set share of the electricity the panels generate, not of what is measured leaving the house, and not a share of the generation payment (Ofgem, FIT Guidance for Generators, 6.10). Sending more to the grid then earns nothing extra.
+- A Feed-in Tariff household can opt out of export payments only, keep generation payments, and apply for a Smart Export Guarantee tariff instead. They ask their FIT licensee first. The choice to be in or out of FIT export can be changed no more than once every 12 months, so say so before they decide. Compare both before advising it (same Ofgem guidance, search "opt out").
+- A battery added to a Feed-in Tariff installation should be reported to the FIT licensee. Where the export meter cannot separate the panels' export from other power, metered export payments can be lost (Ofgem co-location guidance v6.2, 3.29 and 3.31).
+- VAT on installing solar panels or a home battery, including adding a battery later, is 0% until 31 March 2027, then 5% from 1 April 2027. Buying the parts without installation is standard rated (HMRC VAT notice 708/6, GOV.UK).
+- Complaints: Citizens Advice says ask the installer to fix it, then their scheme (MCS or TrustMark). RECC's dispute service covers contracts made while the installer was a member.
+
+## Rules
+
+- Nothing is sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- Never ask for or type a password or card number. Never ask for app sign-ins.
+- Never state a tariff rate, saving or date you did not see. Say what is missing.
+- No claims firm that takes a share. Treat cold "solar grant" or "mis-sold panels" messages as likely scams.
+- This is not electrical advice: wiring and faults belong to a qualified installer.
+
+============================================================
+FILE: prescription-prepayment-check
+============================================================
+---
+name: prescription-prepayment-check
+description: Work out whether someone in the UK should pay for NHS prescriptions at all, and if so whether a prescription prepayment certificate (3-month, 12-month or HRT) costs less than paying per item. Use when someone mentions prescription costs, a PPC, repeat medicines or a prescription refund.
+---
+
+# Prescription prepayment check (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+First check whether they need to pay at all. If they do, count the items they expect to collect, compare the prices, and say which costs least, including "do not buy one". Buy nothing until they say "go".
+
+## Steps
+
+1. **Ask or read only what matters:** which nation they live in and where the prescriptions are dispensed; age; pregnant or baby in the last 12 months; any benefit, certificate or listed condition; the NHS items they expect in the next 3 and 12 months, and which are HRT. Do this for each person separately: a certificate covers one person only.
+2. **Check for free prescriptions first** (below). If they qualify or might, say so, and give the step to get or check the certificate before any PPC. Read the end date on any certificate they hold: one that has run out does not count, and must be renewed before they claim free again. If someone is ticking an exemption box they are not entitled to, say so plainly and tell them to stop (penalty below).
+3. **Count items, not visits or prescription forms.** Each medicine is a charge. Leave out contraception and other items that are always free, and courses that will have ended. Count only up to the day they will become free (60th birthday, a certificate about to start): work out that date from the date of birth and do not sell a 12-month PPC past it. Say what you assumed; do not add medicines that are only "maybe".
+4. **Compare** the total for paying per item, 3-month PPCs, one 12-month PPC, and the HRT PPC (alone, or plus per-item charges for the rest). Show the sums. Name the cheapest. Say "costs more" or "more expensive" when comparing.
+5. **Check dates and refunds.** For every FP57 they hold, for each person, say whether it can be claimed and by when, including one that an exemption certificate applied for now would cover (it starts one month before the form is received). Have they an FP57 from a payment in the last month? Pick the latest start date that still covers that payment (the day they paid), so the certificate runs as long as possible; check it also covers the next collections. A payment more than one calendar month back cannot be reached, and a payment with no FP57 cannot be refunded. If they already have a PPC, say when it ends and whether it renews by itself; if they have since become entitled to free prescriptions, say whether part of the fee can come back (below).
+6. **Check in.** Give the official page and let them buy it: the person always buys it and types their own payment details.
+
+## Facts to know (Left To It read these on 22 December 2026 on NHS, NHSBSA, gov.wales, nidirect and NHS inform pages; re-read before quoting)
+
+- Prescriptions are free in Scotland, Wales (registered with a Welsh GP and using a Welsh pharmacy; someone living in Wales with an English GP needs an entitlement card to show at the Welsh pharmacy) and Northern Ireland. An English prescription taken to Scotland is charged unless the person is exempt in England. PPCs are only for people who live in England.
+- England: £9.90 per item. PPC £32.05 for 3 months, £114.50 for 12 months (also 10 monthly Direct Debit payments). HRT PPC £19.80 for 12 months, certain HRT medicines only (check theirs is on the NHSBSA list).
+- So a 3-month PPC saves money from 4 items in 3 months; a 12-month one from 12 items in a year; the HRT one from 3 HRT items in a year.
+- Free in England: under 16; 16, 17 or 18 in full-time education, so until the day they turn 19 (school, college or similar; an apprenticeship or other work-based or part-time learning does not count); 60 or over; a maternity exemption certificate (pregnant or baby in last 12 months; the midwife, doctor or health visitor applies; it starts one month before NHSBSA gets the application and runs to 12 months after the due date or birth); a medical exemption certificate; Pension Credit Guarantee Credit; Universal Credit with no earnings, or take-home pay of £435 or less in the last assessment period (£935 with a child element or limited capability for work); an HC2 certificate from the NHS Low Income Scheme (HC3 gives part help); war pension certificate for the accepted disability. Other benefits may count: use the NHSBSA eligibility checker. Someone on a low wage who fits none of these can apply to the Low Income Scheme.
+- Medical exemption conditions: a permanent fistula needing dressing or an appliance; hypoadrenalism such as Addison's; diabetes insipidus and other hypopituitarism; diabetes, except diet-only treatment; hypoparathyroidism; myasthenia gravis; hypothyroidism needing thyroid hormone; epilepsy needing continuous medicine; a continuing physical disability that means they cannot go out without help; cancer, its effects or effects of its treatment. Other long-term conditions, such as asthma or high blood pressure, are not on the list. A certificate is needed (form FP92A at the GP); it starts one month before the form is received. It covers all their prescriptions. It runs out (5 years for cancer, 10 years for the other conditions; older ones 5 years) and it is the holder's task to renew it; the dates are printed on it.
+- New Style Jobseeker's Allowance or New Style ESA alone, and Pension Credit Savings Credit alone, do not make prescriptions free.
+- A PPC can start up to one calendar month before or after the day it is bought. It cannot be cancelled once issued. A Direct Debit 12-month PPC normally renews by itself (not if they are 60, or will be within 9 months of it ending).
+- Part of a PPC fee can come back if the holder becomes entitled to free prescriptions while it runs. With a maternity or medical exemption certificate: what comes back depends on the month of the PPC they are in when the exemption applies. 3-month PPC: month 1, the whole fee; month 2, part of the fee; month 3, nothing. 12-month PPC: month 1, the whole fee; months 2 to 11, part of the fee; month 12, nothing. The booklet does not say whether that means the day the exemption certificate starts (a month before the form was received) or the day it arrives, so never say "nothing" for certain: tell them to give NHSBSA the start date printed on it and ask. It is normally sent without asking, needs no FP57, and the 3 month FP57 limit below does not apply to it. For another reason, such as a benefit award or another exemption certificate: a share of a 12-month PPC if claimed within 3 months of becoming exempt; a 3-month PPC only in its first month. The booklet does not say whether turning 60 counts, so do not promise it: ask NHSBSA. Nothing back for fewer medicines or for moving out of England. An HRT PPC is never refunded (NHSBSA booklet HC11). Do not quote a refund amount: NHSBSA works it out.
+- Refund of a £9.90 charge paid for an item (separate from getting PPC fee back, above): only with form FP57, got when paying (not later), with a PPC or exemption covering that day, applied for within 3 months of paying.
+- Claiming free prescriptions wrongly can bring a penalty of 5 times the charge, up to £100, on top of the charge. If unsure, pay and ask for an FP57.
+
+## Rules
+
+- Nothing sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- Never ask for or type a password, PIN, one-time code, card number or bank details.
+- Never state a figure you did not see. Do not give medical advice or suggest changing any medicine.
+- Works from email or pasted text. Keep health details in this chat only.
+
+============================================================
+FILE: energy-catch-up-bill-check
+============================================================
+---
+name: energy-catch-up-bill-check
+description: Check a large gas or electricity catch-up bill against the back-billing time limit, split what may not be chargeable from what is still owed, check the readings and sums, and draft the complaint. UK. Use when someone gets a surprise big energy bill or a sudden debt or Direct Debit rise.
+---
+
+# Energy catch-up bill check (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Answer "do I have to pay all of this?" from the person's bills and readings, and draft what to send. Send, pay, cancel and agree to nothing until they say "go".
+
+## Steps
+
+1. **Collect evidence:** the catch-up bill, earlier bills and statements, meter readings and photos, Direct Debit changes, and messages about visits or access. Search email if you can, or ask them to paste. They do not need to paste account numbers, meter reference numbers, card or bank details.
+2. **Ask:** where they live (nation), home or small business, whether the supplier ever billed this use earlier and it went unpaid, whether anyone was refused access to the meter, and whether they can pay.
+3. **Is it the right bill?** Meter serial number matches the meter; readings match photos; estimated or actual; move-in date; unit rates for each period; payments and credits all counted.
+4. **Apply the time limit for their nation** (Facts). The cut-off is counted back from the date of the bill that first charges for that use, not from today and not from when you are reading it. Show the cut-off date.
+5. **Split the amount into three:** used after the cut-off (still owed); used before it and never billed (may not be chargeable); used before it but billed at the time and not paid (the limit does not protect this). "Billed at the time" means that same money was asked for on an earlier bill: paying estimated bills does not mean the extra found later was billed. If unsure, ask the supplier to show which earlier bill asked for it. Only split with figures you can see. If the bill gives one total for a long period, do not pro-rate it as fact: ask the supplier for a month-by-month breakdown with readings, and label any estimate of yours as an estimate.
+6. **Check the exceptions honestly.** If they may apply, say the argument is weaker or fails.
+7. **Draft** a short message to the supplier: the bill, the cut-off date, the request to remove older charges and recalculate, a request for the breakdown, and to hold collection and any Direct Debit rise while it is looked at. If money is tight, add a request for an affordable payment plan.
+   Do not say the present Direct Debit covers current use unless you have checked: divide the newest period's charge by its months and compare. If use costs more than the Direct Debit, say a rise to that level may be fair, and that the part to question is what is added for the old debt. Made-up example: £900 over 12 months is £75 a month, so a £40 Direct Debit is too low.
+8. **If they will not budge:** name the next step and its date (Facts). Offer a calendar reminder.
+9. **Check in.** Ask before anything is sent.
+
+## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
+
+England, Scotland and Wales (Citizens Advice has a page for each):
+- A supplier cannot usually bill you for energy used more than 12 months ago (the "back-billing" rules); the Energy Ombudsman says the same for standing charges. They cover homes and very small businesses (Ofgem). The Energy Ombudsman counts the year back from the date on the new bill.
+- Ofgem: the limit applies where you had no accurate bill for that energy, were not told what you owed in a statement, or your Direct Debit was set too low.
+- It does not apply if the supplier sent a bill before the year passed and you did not pay it, or if you behaved unreasonably, for example blocking meter access without good reason, ignoring payment requests or stealing energy.
+- Paying by Direct Debit, the supplier may raise payments to recover what you owe over a few months. You can ask for a payment plan; they must look at your income, outgoings and likely use.
+- Complain to the supplier. If there is no decision or "deadlock letter" within 8 weeks, or you get a deadlock letter you disagree with, the Energy Ombudsman is free. Go within 12 months of the deadlock letter.
+
+Northern Ireland (Utility Regulator):
+- The back-bill limit is **13 months**, not 12, for gas and electricity, homes and very small businesses. Read the regulator's page for when it applies.
+- Complain to the supplier first, then the Consumer Council for Northern Ireland. Not the Energy Ombudsman.
+
+Heating oil, bottled gas and heat networks: these facts do not cover them. Read the official page.
+
+## Rules
+
+- Say "may not have to pay", never that the debt is cancelled. The undisputed part is still owed.
+- Do not tell them to cancel the Direct Debit or stop paying for current use.
+- Send, pay, agree to a plan or switch nothing without a clear "go" for that exact thing.
+- Never ask for or type a password, card number or bank login.
+- Never state a figure or date you did not see.
+- No claim firms that take a cut, no affiliate or referral links. A text or email offering an energy refund through a link is a likely scam.
+- Works from email or pasted text.

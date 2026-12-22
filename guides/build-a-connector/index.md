@@ -21,6 +21,8 @@ I want to connect [service] to you. First, check whether a ready-made connector 
 
 Paste it, then change the words in [square brackets] to yours before you send.
 
+Know someone who needs this?
+
 [The problem](https://lefttoit.com/guides/build-a-connector/#problem)
 
 [You do this](https://lefttoit.com/guides/build-a-connector/#do)
@@ -156,16 +158,13 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Read lefttoit.com/guides/build-a-connector/, then ask me which service I want to connect, and tell me the safest supported way to do it. Check in with me before you buy, switch or send anything.
 
-## Get next week's task.
+## Get the next task by email
 
-- [By email](https://lefttoit.beehiiv.com/subscribe)
-- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
-- [Threads @left.to.it](https://www.threads.com/@left.to.it)
-- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
-- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
-- [Medium @lefttoit](https://medium.com/@lefttoit)
+Each email is one task, with the words to paste into your AI assistant. The first helps you find money you're owed.
 
-Free. We don't want your data: the sign-up happens on their site, not ours.
+- [Send me the tasks](https://lefttoit.beehiiv.com/subscribe)
+
+Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
 ## Key facts
 
@@ -293,7 +292,7 @@ More guides
 
 [Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
-[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+[Guide Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 

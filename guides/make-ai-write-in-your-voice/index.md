@@ -17,6 +17,8 @@ Write the way people talk. Mix long sentences with short ones, use plain words a
 Write the way people talk. Mix long sentences with short ones, use plain words and exact numbers, don't use bullet lists unless I ask, don't use long dashes, don't end with a summary, and never make up a story or a quote. Follow the method at lefttoit.com/guides/make-ai-write-in-your-voice/. Show me a short sample and check in with me before you carry on.
 ```
 
+Know someone who needs this?
+
 If you use an AI assistant to help you write (emails, posts, a newsletter, articles like this one), you've probably noticed it all comes out sounding the same, and readers notice too. We write our articles with Claude, Anthropic's AI assistant, so we had the same problem. This is the method we built to fix it, step by step, with the exact prompts and real before-and-after examples from our own drafts.
 
 Updated 22 Dec 2026
@@ -43,7 +45,7 @@ Written with Claude, Anthropic's AI assistant, using the method it describes.
 
 [Ask your own assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/#ask-your-own-assistant)
 
-[Get next week's task](https://lefttoit.com/guides/make-ai-write-in-your-voice/#get-next-week-s-task)
+[Get the next task](https://lefttoit.com/guides/make-ai-write-in-your-voice/#get-the-next-task-by-email)
 
 [FAQ](https://lefttoit.com/guides/make-ai-write-in-your-voice/#faq-2)
 
@@ -155,16 +157,13 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Read lefttoit.com/guides/make-ai-write-in-your-voice/, then help me build a voice sheet and a list of habits to strip out, from a sample of my own writing or talking. Check in with me before you buy, switch or send anything.
 
-## Get next week's task.
+## Get the next task by email
 
-- [By email](https://lefttoit.beehiiv.com/subscribe)
-- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
-- [Threads @left.to.it](https://www.threads.com/@left.to.it)
-- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
-- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
-- [Medium @lefttoit](https://medium.com/@lefttoit)
+Each email is one task, with the words to paste into your AI assistant. The first helps you find money you're owed.
 
-Free. We don't want your data: the sign-up happens on their site, not ours.
+- [Send me the tasks](https://lefttoit.beehiiv.com/subscribe)
+
+Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
 ## FAQ
 
@@ -288,7 +287,7 @@ More guides
 
 [Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
-[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+[Guide Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 

@@ -11,6 +11,8 @@ Looking for a phone plan? [Compare SIM-only deals](https://lefttoit.com/phone/) 
 
 [Which sign-up bonuses can you still get? Tick what you already use](https://lefttoit.com/bonuses/)
 
+[New tasks by email, each with the words to paste](https://lefttoit.beehiiv.com/subscribe)
+
 **How these pay us**
 
 Every link and code on this page may pay us a reward if you join or buy through it. Not financial advice or a recommendation. Independent: not endorsed by any company we name. Every task in the series works without them. Check each offer's own terms before you join.

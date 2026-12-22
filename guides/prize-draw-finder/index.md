@@ -19,6 +19,8 @@ Find free UK prize draws closing in the next 14 days. Read each one's rules and 
 Find free UK prize draws closing in the next 14 days. Read each one's rules and keep only the ones I can enter: free, no purchase, open to UK adults. Don't enter any for me: many draws ban entries made by someone else, by bots or by AI. Give me a short list with the link, the prize, the closing date and what the form asks. Check in with me when the list is ready.
 ```
 
+Know someone who needs this?
+
 How to ask Dots
 
 ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
@@ -161,16 +163,13 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Read lefttoit.com/guides/prize-draw-finder/ and do this task for me: Prize-draw finder. Show me what you find and check in with me before you buy, book or send anything.
 
-## Get next week's task.
+## Get the next task by email
 
-- [By email](https://lefttoit.beehiiv.com/subscribe)
-- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
-- [Threads @left.to.it](https://www.threads.com/@left.to.it)
-- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
-- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
-- [Medium @lefttoit](https://medium.com/@lefttoit)
+Each email is one task, with the words to paste into your AI assistant. The first helps you find money you're owed.
 
-Free. We don't want your data: the sign-up happens on their site, not ours.
+- [Send me the tasks](https://lefttoit.beehiiv.com/subscribe)
+
+Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
 ## Key facts
 
@@ -290,7 +289,7 @@ More guides
 
 [Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
-[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+[Guide Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 

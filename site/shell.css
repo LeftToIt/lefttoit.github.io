@@ -514,6 +514,8 @@ main:not(:has(.lti-goal)):has(>p.lead+.lti-mf+.copy,>p.lead+.lti-mf+p+.copy)>p.l
 .lti-follow-box li:first-child a[aria-label^="Get it"]{background:var(--lti-ink);color:var(--lti-y)}
 .lti-follow-box a:focus-visible{outline:3px solid var(--lti-ink);outline-offset:2px}
 .lti-follow-box p{margin:0;font-size:14px;line-height:1.45}
+.lti-follow-box .lti-mailbox-what{margin:0 0 14px;font-size:16px}
+.lti-linemail{margin:12px 0}.lti-linemail a{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:700;color:inherit;line-height:1.35}
 .lti-f-follow a{display:inline-flex;align-items:center;gap:8px;min-height:44px}
 .lti-f-mail{margin:28px 0 0}.lti-f-mail a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700}
 .lti-f-follow ul{gap:0 20px}.lti-f-follow li{margin:0}

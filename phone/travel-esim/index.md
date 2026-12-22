@@ -7,7 +7,7 @@ Free · Oldest price check 22 Dec 2026
 
 # Travel eSIM finder
 
-For example, Spain for 7 days: **Simbye 10GB £10**
+For example, Spain for 7 days: **Simbye 10GB £10**. First Airalo order? £8 with our code.
 
 [Where](https://lefttoit.com/phone/travel-esim/#where)
 
@@ -49,7 +49,7 @@ Your cheapest eSIM
 £10 [Go to Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-spain) Ad
 -
 
-**Airalo** 10GB, 7 days · checked 22 Dec 2026
+**Airalo** 10GB, 7 days · checked 22 Dec 2026 **£8 with our code**, first order
 
 £10.50 [Go to Airalo](https://www.airalo.com/spain-esim)
 -
@@ -71,7 +71,7 @@ We don’t want your data: nothing you pick leaves this page. Visits are counted
 
 Outside Europe, roaming usually costs more than an eSIM.
 
-**Every place we price: cheapest for 7 days**
+**Every place we price: cheapest for 7 days, before any code**
 
 |
 
@@ -187,15 +187,27 @@ Outside Europe, roaming usually costs more than an eSIM.
 
 [or go to Simbye directly](https://simbye.com/products/world-esim) Ad
 
+**First-order discounts elsewhere**
+
+We don’t rank these two, so compare the final price, not the discount.
+
+**Sim Local**: 20% off when you’re new. [Get 20% off](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266) Ad [Or go to Sim Local directly](https://www.simlocal.com/). We get €5 when you spend over €20.
+
+**Nomad**: US$5 off your first eSIM with our code. We get US$5 off a later order. [Go to Nomad directly](https://www.nomadesim.com/).
+
+Ad **BHPARGIDOAMO**
+
+Checked 22 Dec 2026.
+
 **How we rank**
 
-Simbye, Airalo and Saily sell travel eSIMs online: a data-only plan you add to your phone, no SIM card to post. We rank on price only, for a plan that lasts your trip with at least the data you picked (light 0.3GB a day, normal 0.75GB, heavy 1.5GB). Oldest price check 22 Dec 2026. Check the current price with the provider before buying. Places we don’t price on their own get the cheapest Europe or worldwide plan, marked as such: check your country is on its list. Simbye pays us when you buy through its link; Airalo gives us credit when you use the code. Saily pays us nothing. [Holafly](https://esim.holafly.com/) and [Ubigi](https://cellulardata.ubigi.com/) aren’t ranked yet: we couldn’t read their pounds prices. We don’t want your data: nothing you pick leaves this page.
+Simbye, Airalo and Saily sell travel eSIMs online: a data-only plan you add to your phone, no SIM card to post. We rank on the price anyone pays, for a plan that lasts your trip with at least the data you picked (light 0.3GB a day, normal 0.75GB, heavy 1.5GB). Oldest price check 22 Dec 2026. Check the current price with the provider before buying. Places we don’t price on their own get the cheapest Europe or worldwide plan, marked as such: check your country is on its list. A first-order code shows beside the price but never moves a firm up the list, and neither does who pays us. Simbye pays us when you buy through its link; Airalo gives us credit when you use the code. Saily pays us nothing. [Holafly](https://esim.holafly.com/) and [Ubigi](https://cellulardata.ubigi.com/) aren’t ranked yet: we couldn’t read their pounds prices. We don’t want your data: nothing you pick leaves this page.
 
 ## Questions
 
 **What is the cheapest eSIM for a week in Spain?**
 
-Simbye: 10GB for 30 days, £10, read on Simbye’s own site 22 Dec 2026.
+Simbye: 10GB for 30 days, £10, read on Simbye’s own site 22 Dec 2026. First Airalo order? £8 with our code.
 
 **Do I keep my UK number with a travel eSIM?**
 

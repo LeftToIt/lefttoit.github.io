@@ -1,0 +1,42 @@
+/* £100 energy payment check. The travel eSIM finder's look: white card, ink border, glossy chips. */
+html{-webkit-tap-highlight-color:transparent}
+body{background:#FFD84A;color:#111;font:500 17px/1.45 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:0}
+main.ep{max-width:620px;margin:0 auto;padding:8px 16px 56px;box-sizing:border-box}
+.ep h1{font:800 30px/1.08 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:4px 0 12px}
+.ep h2{font:800 24px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:24px 0 8px}
+.ep h3{font-size:19px;margin:0 0 4px}
+.ep p{margin:0 0 8px}
+.ep a{color:inherit}
+.ep-card{background:#fff;border:2px solid #111;border-radius:22px;box-shadow:6px 6px 0 #111;padding:10px 12px 14px;margin:0 0 14px}
+.ep-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+#ep-next{padding-bottom:8px}
+.ep-top .ep-ex{flex:1;min-width:0;margin:0;font-size:14px;line-height:1.3;font-weight:700}
+.ep .ep-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:#1d1d1d linear-gradient(155deg,#5c5c5c,#1d1d1d 60%,#000);color:#FFD84A;font-size:22px;line-height:1;cursor:pointer}
+.ep-row{border:0;margin:6px 0 0;padding:0;min-width:0}
+.ep-row legend{font-weight:800;font-size:15px;padding:0;margin:0 0 6px}
+.ep-opts{display:flex;gap:8px;padding-bottom:5px}
+html body main .ep-chip,html body main .ep-btn{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;padding:6px 12px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#111;text-decoration:none;cursor:pointer;background:#FFD84A linear-gradient(155deg,var(--c2),var(--c) 38%,var(--c) 70%,var(--c3));box-shadow:inset 0 2px 1px rgba(255,255,255,.35),0 4px 0 var(--c3)}
+html body main .ep-chip{flex:1 1 0;min-width:0;padding-left:4px;padding-right:4px;white-space:nowrap}
+html body main .ep-p .ep-chip[data-v=none]{flex-grow:2}
+/* small phones: the longest band label needs more than a third of the row */
+@media(max-width:379px){html body main .ep-b .ep-chip[data-v=dk]{flex-grow:1.5}}
+html body main .ep-chip[aria-pressed=true],html body main .ep-btn.dk{--c:#1d1d1d;--c2:#555;--c3:#000;background-color:#1d1d1d;color:#FFD84A}
+html body main :is(.ep-chip,.ep-btn,.lti-reset):active{transform:translateY(3px)}
+.ep :is(button,a,summary):focus-visible{outline:3px solid #B3261A;outline-offset:3px}
+.ep-res{background:#171717 linear-gradient(155deg,#3a3a3a,#171717 55%,#000);color:#fff;border-radius:18px;padding:14px 16px 16px;margin:0 0 10px}
+.ep-res .ep-big{font:900 27px/1.1 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#FFD84A;margin:0 0 6px}
+#ep-text{min-height:5.8em}
+.ep-res .ep-acts{display:flex;flex-wrap:wrap;gap:12px 8px;margin:10px 0 0;padding-bottom:4px}
+html body main .ep-btn[hidden]{display:none}
+html body main .ep-acts .ep-btn{flex:1 1 0;min-width:0;padding-left:6px;padding-right:6px}
+/* two links share the first line; the Northern Ireland link and Share each take a line */
+html body main .ep-acts #ep-go3{flex-basis:100%}
+html body main .ep-acts #ep-go2:not([hidden])~#ep-share{flex-basis:100%}
+.ep-said{font-size:14px;margin:6px 0 0!important;overflow-wrap:anywhere}
+.ep-said:empty{display:none}
+.ep-priv,.ep-small{font-size:14px}
+.ep-scam h3{margin-top:2px}
+.ep-fold{border-top:2px solid #111;padding:4px 0}
+.ep-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
+.ep-fold li{margin:0 0 8px}
+@media(prefers-reduced-motion:reduce){.ep *{transition:none!important}}

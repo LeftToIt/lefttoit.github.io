@@ -83,6 +83,8 @@ Ad 9XMS47
 
 Add it in Settings within 48 hours of joining.
 
+Want more tasks like these? [Get new ones by email](https://lefttoit.beehiiv.com/subscribe)
+
 ### Your pages
 
 - **Find money I'm owed**[Money owed guide](https://lefttoit.com/guides/find-money-owed/)

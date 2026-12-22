@@ -19,13 +19,15 @@ Use only what I paste. A file I attach counts too. Don’t open links, sign in, 
 
 [Ask your own assistant](https://lefttoit.com/guides/shelly-bathroom-drying/#ask-your-own-assistant)
 
-[Get next week's task](https://lefttoit.com/guides/shelly-bathroom-drying/#get-next-week-s-task)
+[Get the next task](https://lefttoit.com/guides/shelly-bathroom-drying/#get-the-next-task-by-email)
 
 [What to do next](https://lefttoit.com/guides/shelly-bathroom-drying/#what-to-do-next)
 
 -
 
 ## Before you start
+
+Know someone who needs this?
 
 Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs. First take out names, addresses, phone numbers, network names and device ID numbers.
 
@@ -65,16 +67,13 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Use only what I paste. A file I attach counts too. Don’t open links, sign in, or change or control any devices. Here are humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings. Show me what you found and check in with me before you act.
 
-## Get next week's task.
+## Get the next task by email
 
-- [By email](https://lefttoit.beehiiv.com/subscribe)
-- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
-- [Threads @left.to.it](https://www.threads.com/@left.to.it)
-- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
-- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
-- [Medium @lefttoit](https://medium.com/@lefttoit)
+Each email is one task, with the words to paste into your AI assistant. The first helps you find money you're owed.
 
-Free. We don't want your data: the sign-up happens on their site, not ours.
+- [Send me the tasks](https://lefttoit.beehiiv.com/subscribe)
+
+Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
 ## What to do next
 
@@ -188,7 +187,7 @@ More guides
 
 [Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
-[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+[Guide Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 

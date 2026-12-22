@@ -64,7 +64,7 @@ Cheapest verified offers |
 
 - Take the plan in your name: contracts are for over-18s.
 - Pick 10 to 30GB on a 30-day plan, so you can change it once you see what they use.
-- Check the adult-content block is on. Check how to turn it on with that provider.
+- Check the provider’s adult-content block is on. It may not work on wi-fi: [EE says its controls don’t](https://ee.co.uk/help/mobile/kids-phones-and-online-safety/parental-controls). Set controls on your home broadband too.
 - Turn on a spend cap or pick a plan you pay for up front, so extras can’t be charged to you.
 - Set up screen time on the phone too: Screen Time on iPhone, Family Link on Android.
 
@@ -72,7 +72,7 @@ Cheapest verified offers |
 
 **What is the best phone plan for a child in the UK?**
 
-A 30-day SIM-only plan in a parent’s name with 10 to 30GB of data. Adult content is blocked by default and you can stop it any month.
+A 30-day SIM-only plan in a parent’s name with 10 to 30GB of data. You can stop it any month. O2 and Three say they block adult content by default; with any other network, check. The block may not work on wi-fi.
 
 **Can a child have a phone contract?**
 

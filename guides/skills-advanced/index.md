@@ -47,6 +47,8 @@ Take one answer that matters, have a different AI service check it without seein
 - Two assistants agreeing is not confirmation.
 ```
 
+Know someone who needs this?
+
 Two assistants agreeing is not proof, because they can make the same mistake, so check the fact on the official page. These three free files ask an AI assistant to check its work and say what it could not verify. Two of them tell it to get your approval first. If you have already left, away-queue has it start anyway, only read and draft, and say so. Copy one into any chat, or download it for Claude or Codex.
 
 Updated 22 Dec 2026
@@ -69,7 +71,7 @@ Between them they teach four habits that are meant to stop an assistant guessing
 
 [Ask your own assistant](https://lefttoit.com/guides/skills-advanced/#ask-your-own-assistant)
 
-[Get next week's task](https://lefttoit.com/guides/skills-advanced/#get-next-week-s-task)
+[Get the next task](https://lefttoit.com/guides/skills-advanced/#get-the-next-task-by-email)
 
 [FAQ](https://lefttoit.com/guides/skills-advanced/#faq-2)
 
@@ -225,16 +227,13 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Read lefttoit.com/guides/skills-advanced/, then ask me for one answer I want checked, and check it using the page's second-opinion steps. Check in with me before you buy, switch or send anything.
 
-## Get next week's task.
+## Get the next task by email
 
-- [By email](https://lefttoit.beehiiv.com/subscribe)
-- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
-- [Threads @left.to.it](https://www.threads.com/@left.to.it)
-- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
-- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
-- [Medium @lefttoit](https://medium.com/@lefttoit)
+Each email is one task, with the words to paste into your AI assistant. The first helps you find money you're owed.
 
-Free. We don't want your data: the sign-up happens on their site, not ours.
+- [Send me the tasks](https://lefttoit.beehiiv.com/subscribe)
+
+Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
 ## FAQ
 
@@ -358,7 +357,7 @@ More guides
 
 [Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
-[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+[Guide Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 

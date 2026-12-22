@@ -48,6 +48,7 @@
 .hq-who[aria-pressed=true]{background:linear-gradient(180deg,#FFF0A8 0%,#FFD84A 52%,#E9BC2B 100%);border-color:var(--brand);color:var(--ink)}
 .hq-pre{max-height:320px;overflow:auto;margin:12px 0 0;padding:14px;border:2px solid #4D4D4D;border-radius:16px;background:#111;color:#fff;font:500 15px/1.55 "IBM Plex Mono",ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
 .lti-v2 .hq .hq-note{margin:12px 0 0;color:#fff;font-size:15px;line-height:1.4}
+.lti-v2 .hq .hq-mail a{display:inline-flex;align-items:center;min-height:44px;color:#FFD84A;font-weight:800;text-decoration:underline;text-underline-offset:3px}
 .hq-acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
 html body main .lti-v2 .hq .hq-copy,.lti-v2 .hq a.hq-open{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;margin:0;padding:8px 12px;border-radius:999px;font-size:16px;font-weight:800;line-height:1.15;text-align:center}
 .hq-copy:disabled{opacity:.5}

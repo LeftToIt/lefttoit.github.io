@@ -19,13 +19,15 @@ Use only what I paste. A file I attach counts too. Don’t open links, sign in, 
 
 [Ask your own assistant](https://lefttoit.com/guides/shelly-tv-standby-cost/#ask-your-own-assistant)
 
-[Get next week's task](https://lefttoit.com/guides/shelly-tv-standby-cost/#get-next-week-s-task)
+[Get the next task](https://lefttoit.com/guides/shelly-tv-standby-cost/#get-the-next-task-by-email)
 
 [What to do next](https://lefttoit.com/guides/shelly-tv-standby-cost/#what-to-do-next)
 
 -
 
 ## Before you start
+
+Know someone who needs this?
 
 Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
 
@@ -71,16 +73,13 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Use only what I paste. A file I attach counts too. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data. Show me what you found and ask me before suggesting any next step.
 
-## Get next week's task.
+## Get the next task by email
 
-- [By email](https://lefttoit.beehiiv.com/subscribe)
-- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
-- [Threads @left.to.it](https://www.threads.com/@left.to.it)
-- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
-- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
-- [Medium @lefttoit](https://medium.com/@lefttoit)
+Each email is one task, with the words to paste into your AI assistant. The first helps you find money you're owed.
 
-Free. We don't want your data: the sign-up happens on their site, not ours.
+- [Send me the tasks](https://lefttoit.beehiiv.com/subscribe)
+
+Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
 ## What to do next
 
@@ -194,7 +193,7 @@ More guides
 
 [Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
-[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+[Guide Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 

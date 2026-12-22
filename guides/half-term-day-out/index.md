@@ -21,6 +21,8 @@ Suggest up to three days out that fit the budget. For each, open the venue's own
 Then pick one and write a rough plan with leaving time, travel, food and coming home, plus a wet-weather backup. End with a list headed "Check before you go": the things I still need to confirm myself. Don't book or pay for anything.
 ```
 
+Know someone who needs this?
+
 An AI assistant is an app you type requests to in everyday words. Fill in the words in square brackets, then send it. We haven't tried this prompt yet.
 
 [What should I check](https://lefttoit.com/guides/half-term-day-out/#what-should-i-check-before-we-set-off)
@@ -31,7 +33,7 @@ An AI assistant is an app you type requests to in everyday words. Fill in the wo
 
 [Ask your own assistant](https://lefttoit.com/guides/half-term-day-out/#ask-your-own-assistant)
 
-[Get next week's task](https://lefttoit.com/guides/half-term-day-out/#get-next-week-s-task)
+[Get the next task](https://lefttoit.com/guides/half-term-day-out/#get-the-next-task-by-email)
 
 [FAQ](https://lefttoit.com/guides/half-term-day-out/#faq-2)
 
@@ -74,16 +76,13 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Read lefttoit.com/guides/half-term-day-out/ and do this task for me: Half-term day out. Show me what you find and check in with me before you buy, book or send anything.
 
-## Get next week's task.
+## Get the next task by email
 
-- [By email](https://lefttoit.beehiiv.com/subscribe)
-- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
-- [Threads @left.to.it](https://www.threads.com/@left.to.it)
-- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
-- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
-- [Medium @lefttoit](https://medium.com/@lefttoit)
+Each email is one task, with the words to paste into your AI assistant. The first helps you find money you're owed.
 
-Free. We don't want your data: the sign-up happens on their site, not ours.
+- [Send me the tasks](https://lefttoit.beehiiv.com/subscribe)
+
+Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
 ## FAQ
 
@@ -209,7 +208,7 @@ More guides
 
 [Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
-[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+[Guide Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Left To It//lefttoit.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:energy-payment-1-march-2027@lefttoit.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Last day to give your council bank details (£100 energy payment)
+DESCRIPTION:England\, council tax bands A to D. Paying by direct debit? It
+  can reach your bank by itself. If not\, give your council your bank deta
+ ils by today\, or it should normally credit the £100 to your council tax
+  account. Type your council's web address yourself. https://lefttoit.com/
+ guides/household-energy-payment/
+URL:https://lefttoit.com/guides/household-energy-payment/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last day to give your council bank details (£100 energy payme
+ nt)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

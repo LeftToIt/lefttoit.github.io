@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/muse-shopping-rules/
-Updated: 2026-12-20
+Updated: 2026-12-22
 
 Which AI? · Muse shopping · written with AI help
 
@@ -17,11 +17,13 @@ Never spend more than £50 a month without asking me first. Before you pay for a
 Never spend more than £50 a month without asking me first. Before you pay for anything, show me the item, price and delivery date, and wait for my yes. Now repeat these rules back to me.
 ```
 
-Meta's free AI assistant, Muse, arrived in the UK in November, and unlike most chatbots it doesn't stop at answering your question. It can book and buy. That's useful, and it's also exactly why you should set some ground rules before you let it near your card. This article covers what Muse is, where it can shop, and the rules we'd give it on day one.
+Know someone who needs this?
 
-Updated 20 Dec 2026
+Meta's free AI assistant, Muse, arrived in the UK in November, in its own app and in WhatsApp, and unlike most chatbots it doesn't stop at answering your question. It can book and buy. That's useful, and it's also exactly why you should set some ground rules before you let it near your card. This article covers what Muse is, where it can shop, and the rules we'd give it on day one.
 
-[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Facts checked on 19 December 2026.
+Updated 22 Dec 2026
+
+[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Facts checked on 22 December 2026.
 
 [What Muse is](https://lefttoit.com/guides/muse-shopping-rules/#what-muse-is)
 
@@ -39,7 +41,7 @@ Updated 20 Dec 2026
 
 [Ask your own assistant](https://lefttoit.com/guides/muse-shopping-rules/#ask-your-own-assistant)
 
-[Get next week's task](https://lefttoit.com/guides/muse-shopping-rules/#get-next-week-s-task)
+[Get the next task](https://lefttoit.com/guides/muse-shopping-rules/#get-the-next-task-by-email)
 
 [Sources](https://lefttoit.com/guides/muse-shopping-rules/#sources)
 
@@ -47,19 +49,21 @@ Updated 20 Dec 2026
 
 ## What Muse is
 
-Meta's personal assistant that does tasks for you, rather than just chatting. It can send emails, book travel and shop with partner retailers, and it does the work on Meta's computers rather than on your phone, so it keeps going after you close the app. It's free, for adults, in the Meta AI app and inside WhatsApp.
+Muse is Meta's personal assistant that does tasks for you, rather than just chatting. It can send emails, book travel and shop with partner retailers, and it does the work on Meta's computers rather than on your phone, so it keeps going after you close the app. It's for anyone aged 18 and over in the UK, says Meta's launch announcement, and it's [free up to a usage limit](https://www.meta.com/en-gb/help/subscriptions/1021145227643680/), with paid plans if you want more. You get it in the Muse app (separate from the Meta AI app), at muse.ai or inside WhatsApp.
 
-At UK launch Meta named Marks & Spencer, ASOS, Currys, Debenhams Group, easyJet and Jet2 among its partners. Payment goes through Link, Stripe's payment wallet, so your card details sit with Stripe rather than in the chat.
+At UK launch Meta named Marks & Spencer, ASOS, Currys, Debenhams Group, easyJet and Jet2 among its partners. Meta says Muse can pay with Onelink, a wallet built by Stripe, which makes a digital version of your card for the assistant to use. You may also see it called Link: Stripe changed the name to Onelink in the UK on 30 May 2026, and says only the name changed. Muse can also pay with Shop Pay at shops that support it.
 
 -
 
 ## You're not alone if this makes you nervous
 
-Ofcom found that 73% of UK adults wouldn't be comfortable letting an AI assistant make purchases for them. That's a sensible starting point, not a reason to avoid Muse altogether.
+Ofcom found that 73% of UK online adults wouldn't be comfortable letting an AI tool make purchases for them. That's a sensible starting point, not a reason to avoid Muse altogether.
 
 -
 
 ## Rules to give it before it pays for anything
+
+Meta says Muse asks for your go-ahead before it buys. Set your own rules as well, so it knows your limit and what to show you.
 
 **Tell it your monthly limit, in plain words.** "Never spend more than £50 a month without asking me first." Then ask it to repeat your rules back.
 
@@ -67,7 +71,7 @@ Ofcom found that 73% of UK adults wouldn't be comfortable letting an AI assistan
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/muse-shopping-rules/#prompt)
 
-**Know what those rules are, and aren't.** A rule you type is a request, not a lock. The assistant will usually follow it, but it can get things wrong. The only hard limit is on the payment side, so use a card with a low limit, or check what spending controls your Link wallet and bank app offer.
+**Know what those rules are, and aren't.** A rule you type is a request, not a lock. The assistant may follow it, but it can get things wrong. The only hard limit is on the payment side, so use a card with a low limit, or check the controls in your wallet and bank app. Onelink says you can approve the amount of each purchase, or approve a budget.
 
 **Trust your bank app, not the assistant's summary.** Reuters reported that Meta staff had raised concerns about "undesired actions", including Muse giving false purchase information. Meta called these isolated incidents. Check anyway.
 
@@ -75,7 +79,7 @@ Ofcom found that 73% of UK adults wouldn't be comfortable letting an AI assistan
 
 ## Where it's useful without spending a penny
 
-Shopping gets the headlines, but the tasks we'd start with don't involve paying for anything. Checking whether something's cheaper elsewhere, or was last month. Pulling every booking reference for a trip into one place. And finding money you're owed: in one of our tests, we asked Muse to check our recent train journeys for delays long enough to claim Delay Repay, the scheme train companies use to refund late trains, and it found £54.96 we hadn't claimed.
+Shopping gets the headlines, but the tasks we'd start with don't involve paying for anything. Checking whether something's cheaper elsewhere, or was last month. Pulling every booking reference for a trip into one place. And finding money you're owed: in December, Muse offered to search our emails for money we were owed, and we said yes. It found two late GWR trains we'd never claimed for under Delay Repay, the scheme train companies use to refund late trains. It drafted the claims, we sent them, and GWR paid £54.96.
 
 It does the legwork. You make the call.
 
@@ -99,7 +103,7 @@ The prompts we use, with the rules and checks written in, are in [our guides](ht
 
 **Can Meta's Muse buy things for me in WhatsApp?**
 
-Yes. It can book and shop with partner retailers, and payment goes through Link, Stripe's payment wallet.
+Yes. It can book and shop with partner retailers, and Meta says it can pay with Onelink, Stripe's wallet (also known as Link), or Shop Pay at supported shops.
 
 **Is it safe to let Muse pay?**
 
@@ -107,7 +111,7 @@ A rule you type is a request, not a lock, so use a low-limit card and check your
 
 **Is Muse free in the UK?**
 
-Yes. It's free for adults in the Meta AI app and inside WhatsApp.
+Yes, up to a usage limit, with [paid plans for more use](https://www.meta.com/en-gb/help/subscriptions/1021145227643680/). It's for anyone aged 18 and over, in the Muse app, at muse.ai and inside WhatsApp.
 
 ## Ask your own assistant
 
@@ -117,24 +121,21 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Read lefttoit.com/guides/muse-shopping-rules/, then help me write the spending rules to give an assistant before it pays for anything, and repeat them back to me. Check in with me before you buy, switch or send anything.
 
-## Get next week's task.
+## Get the next task by email
 
-- [By email](https://lefttoit.beehiiv.com/subscribe)
-- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
-- [Threads @left.to.it](https://www.threads.com/@left.to.it)
-- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
-- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
-- [Medium @lefttoit](https://medium.com/@lefttoit)
+Each email is one task, with the words to paste into your AI assistant. The first helps you find money you're owed.
 
-Free. We don't want your data: the sign-up happens on their site, not ours.
+- [Send me the tasks](https://lefttoit.beehiiv.com/subscribe)
+
+Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
 ## Sources
 
-Sources, checked 19 Dec 2026: [MacRumors on Muse's UK launch and the Reuters report, 24 Nov 2026](https://www.macrumors.com/2026/11/24/metas-muse-personal-ai-agent-launches-in-the-uk/), [PPC Land on UK partners](https://ppc.land/metas-muse-reaches-the-uk-with-15-partners-from-marks-spencer-to-easyjet/), [Ofcom, Dec 2026](https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/half-of-brits-wary-of-ai-as-chatbot-use-becomes-commonplace).
+Sources, checked 22 Dec 2026: Meta's UK launch announcement, "Introducing Muse in the UK", 23 November 2026 (age limit, where to get it, partners, Onelink, Shop Pay, asking before it buys), [Meta's help page on Muse plans](https://www.meta.com/en-gb/help/subscriptions/1021145227643680/) (free use and paid plans), [Stripe: Link is now Onelink in the UK](https://support.stripe.com/questions/what-is-onelink?locale=en-GB), [Onelink for AI assistants](https://onelink.com/gb/agents) (spending controls), [MacRumors on Muse's UK launch and the Reuters report, 24 Nov 2026](https://www.macrumors.com/2026/11/24/metas-muse-personal-ai-agent-launches-in-the-uk/), [PPC Land on UK partners](https://ppc.land/metas-muse-reaches-the-uk-with-15-partners-from-marks-spencer-to-easyjet/), [Ofcom, Dec 2026](https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/half-of-brits-wary-of-ai-as-chatbot-use-becomes-commonplace). The train refund is our own result: [the full story](https://lefttoit.com/guides/find-money-owed/).
 
 More guides
 
-[Related The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+[Related Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
 [Related Meta's free Muse assistant: three limits to know before signing up](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
 

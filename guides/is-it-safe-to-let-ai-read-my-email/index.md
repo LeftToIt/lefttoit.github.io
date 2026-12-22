@@ -17,6 +17,8 @@ Copy this
 Before I connect my email, tell me in plain English: what you will be able to read and do, whether you can send or delete without asking me, what you keep, whether it is used to train AI, and how I disconnect you. Link the firm's own help page for each answer, and say "I don't know" where you can't find one. Connect nothing yet.
 ```
 
+Know someone who needs this?
+
 We have not tried this prompt. An assistant can get its own rules wrong, so open the links it gives you and compare them with what's below, which we read on each firm's pages on 22 December 2026.
 
 [How do I check](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/#how-do-i-check-what-i-ve-already-connected)
@@ -37,7 +39,7 @@ We have not tried this prompt. An assistant can get its own rules wrong, so open
 
 [Ask your own assistant](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/#ask-your-own-assistant)
 
-[Get next week's task](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/#get-next-week-s-task)
+[Get the next task](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/#get-the-next-task-by-email)
 
 [FAQ](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/#faq-2)
 
@@ -137,16 +139,13 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Read lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/ and use the prompt at the top of it for me. Show me what you find and check in with me before you buy, book or send anything.
 
-## Get next week's task.
+## Get the next task by email
 
-- [By email](https://lefttoit.beehiiv.com/subscribe)
-- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
-- [Threads @left.to.it](https://www.threads.com/@left.to.it)
-- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
-- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
-- [Medium @lefttoit](https://medium.com/@lefttoit)
+Each email is one task, with the words to paste into your AI assistant. The first helps you find money you're owed.
 
-Free. We don't want your data: the sign-up happens on their site, not ours.
+- [Send me the tasks](https://lefttoit.beehiiv.com/subscribe)
+
+Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
 ## FAQ
 
@@ -272,7 +271,7 @@ More guides
 
 [Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
-[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+[Guide Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 

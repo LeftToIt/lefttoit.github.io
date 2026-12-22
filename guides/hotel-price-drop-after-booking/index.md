@@ -19,6 +19,8 @@ Copy this
 I've already booked a hotel and want to know if I can safely move to a lower price. I'll paste my confirmation below, with the booking reference, PIN and card details already removed. Tell me: can I cancel free, until what date and time (and in which time zone), and what would it cost after that? Then help me compare the same hotel, dates, guests, room, meals and cancellation terms. Show each total with taxes and fees, a link and when you checked it. Say what you couldn't check. If the new one is cheaper on the same terms, give me the steps in this order: book the new one, check its confirmation, then cancel the old one. Don't book, cancel or pay for anything. Check in with me first.
 ```
 
+Know someone who needs this?
+
 If your booking still cancels free, book the lower rate, check it, then cancel the old one. The HotelMonitor price watch costs £0 (checked 22 Dec 2026). We haven't tried this prompt or the watcher, so we have no saving of our own to report.
 
 [Can you still cancel free](https://lefttoit.com/guides/hotel-price-drop-after-booking/#can-you-still-cancel-free)
@@ -33,7 +35,7 @@ If your booking still cancels free, book the lower rate, check it, then cancel t
 
 [Ask your own assistant](https://lefttoit.com/guides/hotel-price-drop-after-booking/#ask-your-own-assistant)
 
-[Get next week's task](https://lefttoit.com/guides/hotel-price-drop-after-booking/#get-next-week-s-task)
+[Get the next task](https://lefttoit.com/guides/hotel-price-drop-after-booking/#get-the-next-task-by-email)
 
 [FAQ](https://lefttoit.com/guides/hotel-price-drop-after-booking/#faq-2)
 
@@ -93,16 +95,13 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Read lefttoit.com/guides/hotel-price-drop-after-booking/ and do this task for me: Hotel price drop. Show me what you find and check in with me before you buy, book or send anything.
 
-## Get next week's task.
+## Get the next task by email
 
-- [By email](https://lefttoit.beehiiv.com/subscribe)
-- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
-- [Threads @left.to.it](https://www.threads.com/@left.to.it)
-- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
-- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
-- [Medium @lefttoit](https://medium.com/@lefttoit)
+Each email is one task, with the words to paste into your AI assistant. The first helps you find money you're owed.
 
-Free. We don't want your data: the sign-up happens on their site, not ours.
+- [Send me the tasks](https://lefttoit.beehiiv.com/subscribe)
+
+Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
 ## FAQ
 
@@ -124,7 +123,7 @@ More guides
 
 [Related Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
 
-[Related The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+[Related Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
 **Show all 71**
 

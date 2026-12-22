@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/bonuses/
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 # You could claim about £83 in sign-up bonuses
 
@@ -73,11 +73,17 @@ Cloud storage
 
 -
 
+Lovable
+
+Apps
+
+-
+
 Muse
 
 Meta's assistant
 
-11 bonuses for you, about £83
+12 bonuses for you, about £83
 
 Tap what you have: this changes
 
@@ -87,7 +93,7 @@ Tap what you have: this changes
 
 [Still worth it for you ↓](https://lefttoit.com/bonuses/#have-h)
 
-### 11 joining bonuses for you
+### 12 joining bonuses for you
 
 Mobile and eSIM deals count once in the total: the biggest one.
 
@@ -251,6 +257,21 @@ New to Dropbox: make a free account through the link, install the Dropbox app an
 -
 
 11
+
+### Lovable
+
+Apps
+
+You get 10 free Lovable credits
+
+New to Lovable: sign up through the link. We get Lovable credits if you later pay for a plan.
+
+[Get it](https://lovable.dev/invite/EJJ327N) Ad [Go direct](https://lovable.dev/)
+
+[Checked 22 Dec 2026 on Lovable's terms](https://docs.lovable.dev/introduction/referral-program)
+-
+
+12
 
 ### Muse
 
@@ -446,6 +467,22 @@ Checked 19 Dec 2026 on Dropbox's page
 
 -
 
+#### Lovable
+
+Too late to join with a bonus
+
+The extra credits are for people new to Lovable.
+
+Refer a friend and you get up to 400 Lovable credits for each friend who pays for a plan.
+
+They sign up through your invite link and get 10 credits. Use your own link, not ours.
+
+[Find your Lovable link](https://docs.lovable.dev/introduction/referral-program)
+
+Checked 22 Dec 2026 on Lovable's page
+
+-
+
 #### Muse
 
 Still time?
@@ -458,7 +495,7 @@ We get the same.
 
 **Copy this answer**
 
-Sign-up bonuses you can still get, from Left To It: Vodafone: up to £50 cash; Three: about £20 on SIM only; Myprotein: £15 off a first order; Quidco: £10 bonus; Tapo: £5 off a first order of £40 or more; Airalo: about £2.50 off your first eSIM; Sim Local: 20% off your first eSIM; Nomad: US$5 off your first eSIM; Proton: US$20 of Proton credit; Dropbox: 500 MB extra free storage; Muse: extra free use of Muse, Meta's AI assistant. These are our referral links and codes: you get the bonus, and we get a reward too. Tick the ones you already have at https://lefttoit.com/bonuses/
+Sign-up bonuses you can still get, from Left To It: Vodafone: up to £50 cash; Three: about £20 on SIM only; Myprotein: £15 off a first order; Quidco: £10 bonus; Tapo: £5 off a first order of £40 or more; Airalo: about £2.50 off your first eSIM; Sim Local: 20% off your first eSIM; Nomad: US$5 off your first eSIM; Proton: US$20 of Proton credit; Dropbox: 500 MB extra free storage; Lovable: 10 free Lovable credits; Muse: extra free use of Muse, Meta's AI assistant. These are our referral links and codes: you get the bonus, and we get a reward too. Tick the ones you already have at https://lefttoit.com/bonuses/
 
 **How we pick and check these**
 

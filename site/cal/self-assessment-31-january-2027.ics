@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Left To It//lefttoit.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:self-assessment-31-january-2027@lefttoit.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Self Assessment: online return and payment due by 11:59pm
+DESCRIPTION:For the 2025 to 2026 tax year. Check on GOV.UK whether you nee
+ d to send a return. https://lefttoit.com/guides/side-income-tax-return/
+URL:https://lefttoit.com/guides/side-income-tax-return/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Self Assessment: online return and payment due by 11:59pm
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

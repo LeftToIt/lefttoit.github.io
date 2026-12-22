@@ -9,6 +9,8 @@ Ad: pick what happened to you; each card says what you get. Marked links pay us.
 
 [Money back](https://lefttoit.com/easy/#money-back)
 
+[Cash when you switch](https://lefttoit.com/easy/#cash-when-you-switch)
+
 [Free stuff](https://lefttoit.com/easy/#free-stuff)
 
 [Money off with a code](https://lefttoit.com/easy/#money-off-with-a-code)
@@ -52,6 +54,32 @@ Nothing extra for you; we get a bonus once you earn £10.
 [Get it](https://www.topcashback.co.uk/ref/quantic)
 
 [or go to TopCashback directly](https://www.topcashback.co.uk/)
+
+## Cash when you switch
+
+Ad
+
+### Vodafone
+
+Up to £50 cash each
+
+New customers. You give your email, then order through the link.
+
+[Get it](https://aklam.io/ke1R4CuM)
+
+[or go to Vodafone directly](https://www.vodafone.co.uk/)
+
+Ad
+
+### Three
+
+£20 cash each on a monthly SIM
+
+New customers. Order through the link; paid to PayPal or your bank.
+
+[Get it](https://aklam.io/qg8821fc)
+
+[or go to Three directly](https://www.three.co.uk/)
 
 ## Free stuff
 
@@ -118,6 +146,8 @@ New customers; not with another site discount. [How it works](https://lefttoit.c
 DAN-R24G [Copy code and open Myprotein](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G)
 
 [or go to Myprotein directly](https://www.myprotein.com/)
+
+Ad: the cashback sites, switching links and codes pay Left To It if you use it; terms are on each firm's page. Not financial advice. Updated as offers change.
 
 ## Ask your own assistant
 

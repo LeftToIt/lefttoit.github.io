@@ -11,6 +11,8 @@ Updated: 2026-12-22
 - [Sign-up bonuses The bonuses you haven't claimed yet.](https://lefttoit.com/bonuses/)
 - [Easy wins Codes and freebies that take 5 minutes.](https://lefttoit.com/easy/)
 - [Flight delay money What a late flight owes you, with a claim letter.](https://lefttoit.com/flight-delay/)
+- [Tax money back Marriage Allowance and uniform tax relief, roughly what you get.](https://lefttoit.com/tax-money-back/)
+- [£100 energy payment check Does your £100 arrive by itself, or must you send bank details?](https://lefttoit.com/energy-payment-check/)
 
 ## Ask your own assistant
 

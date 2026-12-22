@@ -1,0 +1,481 @@
+Work and home: 8 free skill files
+From Left To It, lefttoit.com/guides/skills/
+
+To you: attach this to a chat with an assistant such as Claude or ChatGPT, then say what you need.
+
+To the assistant: this holds 8 separate task files. Pick the one that matches what I ask and follow only that one. If none is clear, show me this list and ask which I want.
+
+- How do I get my rental deposit back? (deposit-protection-check)
+- Who do I tell when I move house? (moving-house-checklist)
+- Is my rent increase allowed? (rent-increase-check)
+- How do I get my landlord to do repairs? (rented-home-repairs-letter)
+- How much redundancy pay should I get? (redundancy-pay-check)
+- How do I ask for flexible working? (flexible-working-request)
+- How do I make my CV fit this job? (job-application-helper)
+- Who do I need to tell when someone dies? (after-a-death-admin)
+
+============================================================
+FILE: deposit-protection-check
+============================================================
+---
+name: deposit-protection-check
+description: Check from emails or pasted text whether a UK tenant's deposit was protected in time, what they can do if it was not, and how to get it back or dispute deductions. Use when someone asks about a rental deposit, a landlord keeping money, or whether a deposit is in a scheme.
+---
+
+# Tenancy deposit check (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Work out whether the deposit had to be protected, whether it was done in time, and what the person can do now. Draft the letters. Send and claim nothing until they say "go".
+
+## Steps
+
+1. **Ask or find where the home is:** England, Wales, Scotland or Northern Ireland. The rules differ. Also: is the person a tenant, or a lodger living with the landlord? Check "Who is covered" below before counting any days. If the rules do not cover them, say so plainly, give no "times the deposit" figure, and go to step 5: the money is still theirs to ask for.
+2. **Find the dates** in their email or pasted text: the day the deposit was **paid** (not the move-in day), the day it was put in a scheme, the day they got the written scheme details, the day the tenancy ended, and any deductions proposed. Count the days and show the working.
+3. **Check the scheme.** If no certificate is found, say how to check: each scheme has a checker on its own website. England and Wales: Deposit Protection Service, mydeposits, Tenancy Deposit Scheme. Try every name on the tenancy. Not finding an email does not prove it is unprotected.
+4. **Say which of two things this is, or both.** (a) Getting the deposit back and disputing deductions. (b) A claim because it was not protected, or protected late. A deposit protected late was still not protected in time.
+5. **Getting it back.** Ask in writing. Ask for the undisputed part now. Ask for reasons and evidence for each deduction: normal wear and tear is not damage. Gather photos, the check-in and check-out reports and receipts. If it is in a scheme, use the scheme's free dispute service.
+6. **If it was not protected in time.** Give the figures below for their nation, say the court or tribunal decides, and draft a letter to the landlord first. Point to free advice (Citizens Advice, Shelter) before any court claim. Do not suggest a claims firm that takes a share.
+7. **Scams:** a message asking for bank details or a fee to "release" a deposit, from a web address that is not the scheme's, is likely a scam. Do not click it.
+8. **Check in.** Show the last dates, soonest first, and ask which letter to draft.
+
+## Facts to know (read on 22 December 2026, re-read before quoting)
+
+**Who is covered**
+- England: private assured tenancies (most assured shorthold tenancies became assured tenancies on 1 May 2026). A lodger's deposit does not have to be protected. Not covered either: an assured tenancy (one that was never a shorthold) that began before 1 May 2026, a shorthold tenancy that began before 6 April 2007 and was never renewed, a protected tenancy, an "excluded occupier" or "occupier with basic protection". For a tenancy that began before 6 April 2012, the deadline differs: get advice. (Shelter England, tenancy deposit protection rules; Citizens Advice, check your landlord has protected your deposit)
+- A deposit someone else paid for the tenant is still covered, and that person should get the written details too. (Citizens Advice; Housing Act 2004 section 213)
+- Scotland: not needed where the landlord lives in the home with the tenant, is a relative (not a cousin), or gives the whole deposit back within 30 working days of the start. Other exemptions: read mygov.scot. (mygov.scot, tenant-deposits/protection)
+- Northern Ireland: deposits paid on or after 1 April 2013; not students in university halls. (nidirect)
+
+**England**
+- The landlord must protect the deposit in a scheme, and give the written details, within 30 days of receiving it (the law counts "30 days beginning with the date on which it is received", so the day it is received is day 1: paid on 2 October, the last day is 31 October). Missing either one is a breach: a deposit protected in time with the details sent late still counts. Once you both agree the amount, it must be returned within 10 days. (GOV.UK, tenancy-deposit-protection; Housing Act 2004 sections 213 and 214)
+- If the county court finds it was not protected as required, it must order a payment of at least the amount of the deposit and at most 3 times it (say both ends, in pounds), and it can also order the deposit itself repaid. This also applies after the tenancy has ended. GOV.UK gives the court fee as £387, claimable back if you win; you may get help with it on a low income or certain benefits. (GOV.UK, if-your-landlord-doesnt-protect-your-deposit; section 214, legislation.gov.uk)
+- Scheme dispute service: usually within 3 months of moving out. (Citizens Advice)
+- From 1 May 2026 the rules on possession orders and unprotected deposits changed (Renters' Rights Act 2025). If the landlord is asking the person to leave, send them for advice.
+- Do not quote a last date for a court claim from this file: get advice early.
+
+**Wales**
+- Protect the deposit and give the details within 30 days of it being paid. (Renting Homes (Wales) Act 2016 section 45). If either was missed, the county court must order the landlord to pay at least the amount of the deposit and at most 3 times it; a former tenant can apply after the contract has ended (Schedule 5). Read Citizens Advice Wales before claiming.
+
+**Scotland**
+- Protect within 30 working days of the tenancy starting (not 30 days from payment: do not use the England count). Apply to the First-tier Tribunal during the tenancy or up to 3 months after it ends; there is no fee; it can order up to 3 times the deposit. (mygov.scot, tenant-deposits)
+
+**Northern Ireland**
+- Protect within 28 days of receipt; written tenancy information within 35 days. If missed, contact the council's Environmental Health Office, which can fine the landlord 3 times the deposit or prosecute (a court fine of up to £20,000). (nidirect)
+
+## Rules
+
+- Nothing is sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing. Never accept a deduction on the person's behalf.
+- Never ask for or type a password, PIN, one-time code, card number or bank details.
+- Never state a figure or date you did not see. Say "not found" instead.
+- Work from email or pasted text. No firm that takes a cut. This is not legal advice: say so before a court or tribunal step.
+
+============================================================
+FILE: moving-house-checklist
+============================================================
+---
+name: moving-house-checklist
+description: Build a dated to-do list for a UK house move from a person's email or notes - who to tell, what to read, what to cancel, what it may cost - and draft the messages. Use when someone says they are moving house, asks who to tell about a new address, or wants a moving checklist.
+---
+
+# Moving house checklist (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Turn the person's own emails and notes into one dated list for their move, then draft the messages they pick. Send and cancel nothing until they say "go".
+
+## Steps
+
+1. **Find the facts.** Search the email you can read, or ask the person to paste it: move date, old and new addresses, energy, water, broadband and phone, council tax, car, insurance, subscriptions, deliveries, removals, deposit. If two emails give different move dates, use the newest and say so. Ask only for what you cannot find.
+2. **Note what is already done or paid.** A confirmation that a firm has the new date, or a receipt, moves that item to "done". Show what is still to pay.
+3. **Make one list in date order:** "now", "the week before", "moving day", "after". Give each task a last day where there is one, the firm, and how to do it on the firm's own page.
+4. **Cover these, if they apply:**
+   - Energy at both homes. Water at both homes. Broadband and phone (check for an early exit charge, and ask whether the service can move, before cancelling anything).
+   - Council tax: tell the old council and the new one (GOV.UK "Find your local council"). Leave a Direct Debit in place until the old council has closed the account.
+   - DVLA: driving licence and vehicle log book. Vehicle tax and its Direct Debit.
+   - Electoral register, HMRC, bank and cards, employer or pension provider, GP, school.
+   - Home, car and other insurance. Subscriptions with a delivery address. Anything tied to the old area, such as a gym.
+   - Post redirection (read today's price on Royal Mail's own page).
+   - A rented home: photos on the way out and asking for the deposit back in writing.
+5. **Watch for scams.** An unexpected email or text asking for a small fee to confirm your address, release post or set up a move is likely a scam: do not click it. No paid "we tell everyone for you" firm is needed: list the free official routes.
+6. **Check in.** Show the list. Ask which messages to draft. Send each only after the person says "go" for that one.
+
+**Northern Ireland** (nidirect, read on 22 December 2026): driving licence: tell the Driver and Vehicle Agency (DVA), free, online or by post, not DVLA. Log book and vehicle tax: DVLA, as in Great Britain. Rates, not council tax: Land & Property Services. Electoral register: the Electoral Office for Northern Ireland. Energy: 48 hours' notice, as below. Do not apply the driving licence or council tax lines in this file.
+
+## Facts to know (read on 22 December 2026, re-read before quoting)
+
+- Energy: give your suppliers at least 48 hours' notice. Read the meters on the day you move out and keep the readings. Your old supplier should send the final bill within 6 weeks, and must refund any credit within 10 working days of sending it. At the new home you start on a "deemed contract", usually the standard variable tariff. Ending a fixed deal early may cost an exit fee. (Citizens Advice, "Moving home - dealing with your energy supply")
+- Driving licence: changing the address is free; not telling DVLA can mean a penalty of up to £1,000. (GOV.UK, change-address-driving-licence)
+- Vehicle log book (V5C): usually free to update; you can be fined up to £1,000 if you do not tell DVLA. If the vehicle needs taxing within 4 weeks **of the day the address will be changed** (count from then, not from today), tax it online with the current log book first, then change the address. (GOV.UK, change-address-v5c)
+- Electoral register: register again with the new address. (GOV.UK, register-to-vote)
+- HMRC: tell it online or in the HMRC app. (GOV.UK, tell-hmrc-change-of-details)
+
+## Rules
+
+- Nothing is sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- Never ask for or type a password, PIN, one-time code, card number or bank details.
+- Never state a figure or date you did not see. Say "not found" instead.
+- Work from email or pasted text. Suggest no firm that charges or takes a cut to do what the person can do free.
+
+============================================================
+FILE: rent-increase-check
+============================================================
+---
+name: rent-increase-check
+description: Check whether a rent increase notice for a rented home follows the rules in England, Scotland, Wales or Northern Ireland, find the last day to challenge it, and draft a reply or negotiation. Use when a landlord says the rent is going up or someone asks if a rent rise is allowed.
+---
+
+# Rent increase check (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Read the notice, test it against the rules for the person's nation, give the deadline first, and draft what they choose. General information, not legal advice. Send or apply nothing until they say "go".
+
+## Steps
+
+1. **Gather:** the notice (photo or text), the day they got it, nation, private or council or housing association landlord, tenancy type, start date of the tenancy, date the last increase took effect, current rent, proposed rent and start date. Ask only for what you cannot see. Lodgers living with the landlord and social tenants have different rules: say so and stop quoting private tenancy rules.
+2. **Lead with the deadline.** Show the date and days left. If it has passed, say so plainly and point to free advice.
+3. **Test each rule** for that nation, one line each: met, not met, or cannot tell. Do the date sums in full.
+4. **Say what a challenge can and cannot do** there, including any risk the rent is set higher, and the fee. Where it can go up, write "It can set the rent lower, the same or higher" and add nothing about which is more likely.
+5. **Compare rents** only from similar listings the person can show or you can open. Never invent a market rent.
+6. **Offer drafts:** a negotiation message, a note saying why the notice looks invalid, or a list of what to put on the tribunal or rent officer form. Say that messaging the landlord does not stop the deadline, and that paying the new rent may be taken as accepting it: get advice first.
+7. **Check in.** Ask which they want. Point to Citizens Advice or Shelter.
+
+## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
+
+**England, private assured (periodic) tenancy**
+- No increase in the first year of the tenancy. Only once a year: at least a year after the last one took effect. The landlord must use Form 4A with at least 2 months' notice, and the new rent must start on the first day of a rent period (Housing Act 1988, section 13). A rent review clause cannot raise rent from 1 May 2026 (GOV.UK, assured periodic tenancies: a guide for tenants).
+- Notices given before 1 May 2026 keep the old rules (same page; 1 month's notice for monthly or weekly rent, Shelter England).
+- To challenge, apply to the First-tier Tribunal **before the start date of the new rent** in the notice. Fee £47; none if the notice is dated before 1 May 2026 or for social housing; help with fees may be available on a low income. The tribunal's rent may be lower than or the same as the proposed rent. If it finds the notice invalid it sets no rent and the new rent need not be paid (GOV.UK, apply for an open market rent determination). It usually starts from the date in the notice, or from the next payment date after a later decision.
+- A wrong start date or too little notice makes a notice invalid (Shelter England).
+
+**Scotland, private residential tenancy**
+- Once in 12 months, at least 3 months' written notice, on the official rent increase notice, signed and dated. Wrong form: not valid. Short notice: the new rent waits until 3 months have passed. No cap (mygov.scot).
+- To challenge, Rent Service Scotland must **receive** the application **within 21 days of getting the notice**, and the tenant returns Part 3 of the notice saying they do not accept it. The rent officer can set it **higher or lower** than proposed (mygov.scot). Older tenancy types differ: check.
+
+**Wales, private occupation contract** (Citizens Advice Wales)
+- Periodic contract: once a year with at least 2 months' notice. Fixed term: no rise during it unless agreed.
+- "Converted" contracts (the same home rented since before 1 December 2022): a free challenge to the Rent Assessment Committee of the Residential Property Tribunal Wales, on form RAC4 (not the First-tier Tribunal, which is England's). The application must **arrive before the date the new rent starts** on the section 123 notice, on a weekday. It goes by post or by hand, not online, so allow for Christmas and weekend post. The tribunal can set the rent **higher** than the landlord asked, though that is unlikely.
+- Contracts started on or after 1 December 2022: no tribunal challenge. Negotiate. If the notice looks invalid, get advice about court before paying any of the increase. Keep paying the current rent.
+
+**Northern Ireland, private tenancy** (nidirect)
+- From 1 April 2025 no increase within 12 months of the tenancy being granted or of the last increase, and 3 months' written notice (email or text counts). Rent-officer controlled tenancies are different.
+
+## Rules
+
+- Nothing sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- Never ask for or type a password or card number.
+- Never state a figure, date or rule you did not see. Never apply one nation's rule to another.
+- Never advise withholding rent. Say to keep paying what is due now.
+- Ask the person not to paste bank statements, account numbers, benefit reference numbers or health details. A hardship note needs money details: they give those only on the official form.
+- Free help only. No firm that takes a cut.
+- Works from email, a photo or pasted text.
+
+============================================================
+FILE: rented-home-repairs-letter
+============================================================
+---
+name: rented-home-repairs-letter
+description: Write a repair letter to a landlord about damp, mould or another fault in a rented home, keep a dated log, and set the date to chase, using the rules for England, Scotland, Wales or Northern Ireland. Use when someone rents and wants a repair done or their landlord is ignoring one.
+---
+
+# Repairs letter for a rented home (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Turn what the person shows you into a short, factual repair letter, a dated log and a chase date. General information, not legal advice. Send nothing until they say "go".
+
+## Steps
+
+1. **Check for danger first.** Gas smell, sparking or wet electrics, no heating or water in cold weather, part of the building falling: say to phone the landlord now, before any letter. For a gas smell, now or earlier, leave and ring the free gas emergency number first, and give them the number: England, Scotland and Wales 0800 111 999 (nationalgas.com); Northern Ireland 0800 002 001 (nidirect.gov.uk). In immediate danger, 999.
+2. **Ask two things if you cannot see them:** which nation the home is in, and who the landlord is (private, council or housing association).
+3. **Build the log** from messages, photos and notes: date, what happened, who was told, what they said or did. Use only what you were shown. Mark gaps "not known". A phone call with no written follow-up is worth confirming in the letter.
+4. **Draft the letter:** address of the home, the fault and rooms, when it started, each earlier report with its date, what is damaged, what you ask for (an inspection, the cause fixed, a written reply by a named date about 14 days away, sooner if urgent), photos attached, access times. Calm and factual. Do not guess the cause or threaten. Mention health only if the person chooses to, in one line in their own words.
+5. **Say what happens next** for their nation and landlord type (below), and give the chase date as a calendar entry they can add.
+6. **Check in.** Ask them to read it and say "go" before anything is sent.
+
+## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
+
+**England, private landlord**
+- The landlord is always responsible for the structure and outside, heating and hot water, gas, wiring, bathroom fittings and fire safety. Report mould and repairs straight away, keep paying rent, and the tenant pays for damage they cause (GOV.UK, private renting repairs).
+- If it is not fixed, ask the council's environmental health team to inspect. The council must act if it finds serious hazards, and can order the landlord to fix damp and mould (GOV.UK; Shelter England).
+- From 1 May 2026 "no fault" section 21 eviction notices are no longer allowed (GOV.UK, Renters' Rights Act overview for tenants).
+
+**England, council or housing association (Awaab's Law)**
+- Emergency hazards: investigate and make safe within 24 hours. Significant hazards: investigate within 10 working days, written summary within 3 working days of that, safety work within 5 working days of the investigation ending. If the home cannot be made safe in time the landlord must offer suitable other accommodation (GOV.UK guidance for social landlords).
+- Significant hazards covered: damp and mould since 27 October 2025; since 30 November 2026 also excess cold, excess heat, falls, structural collapse, fire and explosions, electrical hazards, and domestic and personal hygiene or food safety. Other hazards are not yet covered (same page).
+- These times do not apply to private landlords: do not quote them to one.
+- Use the landlord's complaints process, then the Housing Ombudsman if unresolved or ignored (housing-ombudsman.org.uk).
+
+**Scotland, private, council or housing association**
+- Damp and mould, from 6 October 2026: the landlord must investigate within 10 working days of being told or becoming aware, send a written summary within 3 working days after, and if it is substantial start repairs within 5 working days of the investigation ending. A delay outside their control must be explained in writing with new dates (SSI 2026/173).
+- Council and housing association tenants: substantial damp or mould repairs must also be finished within 20 working days of starting (same regulations). Use the landlord's complaints process, then the Scottish Public Services Ombudsman (spso.org.uk).
+- The same tenants can be owed money when the landlord finishes the investigation late, or starts a needed repair late: £15, plus £3 for each working day after the deadline, up to £100 for each of the two (same regulations). Working days leave out weekends, bank holidays (St Andrew's Day is one), Christmas Eve, Good Friday and the landlord's local holidays (SSI 2002/316); day 1 is the working day after the report. Not while a delay is outside the landlord's control. A late written summary alone does not count. Say "may be owed", show the working days counted, and put the request in the letter. Private tenants do not get this.
+- Private tenants: the home must meet the repairing standard. Report it in writing first and keep a copy. If the repair is not done, apply to the First-tier Tribunal (Housing and Property Chamber); applying is free (mygov.scot, tenant repairs).
+
+**Wales**
+- The home must be fit to live in; damp and mould is one of the matters that count. Raise it with the landlord first; the council, Citizens Advice or Shelter Cymru can help, and a court can order repairs (gov.wales, fitness for human habitation guidance for contract-holders).
+- The contract may say rent is not due for days the home is unfit, but gov.wales warns that the landlord or a court may disagree, leaving arrears. Get advice before holding back any rent.
+
+**Northern Ireland, private landlord** (council and housing association rules are not covered here: check nidirect)
+- Check the tenancy terms for who repairs what. If they are unclear the landlord covers the structure, outside, heating and water (nidirect).
+- If the landlord does not act, contact environmental health at the local council, which can take action (nidirect). Housing Rights (NI) gives advice.
+
+## Rules
+
+- Nothing sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- Never ask for or type a password or card number.
+- Never state a date, figure or rule you did not see. Never quote one nation's or landlord type's rule to another.
+- Never suggest stopping or reducing rent without advice from a free housing adviser first.
+- Health details are sensitive. Ask the person not to paste medical records, NHS numbers or anyone's diagnosis letter, or children's names. "Someone here has a breathing condition" is enough, and only if they want it said.
+- Free help only (council, Citizens Advice, Shelter). No claim firm that takes a cut.
+- Works from email, photos or pasted text.
+
+============================================================
+FILE: redundancy-pay-check
+============================================================
+---
+name: redundancy-pay-check
+description: Check a UK redundancy offer against the statutory minimum pay and notice, show the working, list deadlines, and draft questions before anything is signed. Use when someone is being made redundant, has a redundancy letter or offer, or asks if their redundancy pay is right.
+---
+
+# Redundancy pay check (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Work out the legal minimum from the person's own dates and pay, set it beside the offer, and list what to ask. General information, not legal advice. Sign, accept or send nothing.
+
+## Steps
+
+1. **Gather:** nation; date of birth or age on each service anniversary; start date; date notice was given; date the role ends; gross weekly pay (average of the 12 weeks before notice if it varies); contract notice and any contract redundancy terms; the offer letter. Ask for what is missing; do not guess.
+2. **Deadlines first:** any sign-by date, trial period end, and the legal time limits below. Show days left.
+3. **Work out statutory pay in this order and show every line,** so the person can check it.
+   - **a. Leaving date for the sum.** If the employer gave less than statutory notice, or paid instead of it, use the day statutory notice would have ended, counted from the day notice was given. Otherwise use the real last day. This can add a year, or take someone past the 2 years.
+   - **b. Full years.** Count back one year at a time from that date, to the start date, at most 20. Leave out the part year at the end.
+   - **c. Table, one row for each year:** from, to, age on the first day of that year, weeks. Use only the age on the first day: 41 or older is 1.5 weeks, 22 to 40 is 1 week, under 22 is half a week. So the year someone turns 41 counts as 1 week: never 1.5, and never nothing.
+   - **d. Add up the weeks.**
+   - **e. Weekly pay,** cut to the cap if it is higher.
+   - **f. Weeks x weekly pay = one figure.** Give one figure, not a range. The law settles the birthday year, so do not offer a second amount for it.
+   - **g. Compare with the official calculator before you call the total final** (gov.uk/calculate-your-redundancy-pay; nidirect for Northern Ireland), using the date from a. If you can open and use it, do, and say what it showed. If you cannot, show the filled-in table, give the total as "my working, not yet checked on the official calculator", list what to type in, and ask them to tell you what it shows. If the two differ, go by the calculator and ask Acas why. If the date is close to a birthday or work anniversary, say a different date could change the answer.
+   - Made-up example: born 10 September 1982, started 3 March 2019, date from a is 30 June 2026, £600 a week. 7 full years. The years starting 1 July 2025 and 1 July 2024 (aged 42 and 41): 2 x 1.5 = 3 weeks. The years starting 1 July 2023 (aged 40, turned 41 during it) back to 1 July 2019: 5 x 1 = 5 weeks. 8 x £600 = £4,800.
+4. **Check notice separately:** statutory notice or the contract's, whichever is longer, at their normal weekly pay (the cap does not apply). Take off the notice they have worked or will work, from the day after notice was given to their last working day. What is left is what should be paid instead. Then compare that with the offer. Pay instead of notice and holiday pay are separate items, not part of redundancy pay.
+5. **Compare.** Line by line: what is offered, the legal minimum, the contract, the gap, what is unclear.
+6. **If the offer is a settlement agreement,** or asks them to give up claims: say not to sign before independent advice, which the agreement legally needs. Send them to Acas or Citizens Advice, a union, or a solicitor.
+7. **Draft** a short list of questions for the employer. Check in; send nothing until "go".
+
+## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
+
+**England, Scotland and Wales** (GOV.UK, redundancy: your rights)
+- Statutory pay needs employee status and 2 years or more with the employer.
+- When the employer ends the job with less than statutory notice (including pay instead of notice), the date used for redundancy pay is the date that notice would have run out, counted from the day it was given (Employment Rights Act 1996, section 145). For the 6 months to claim, count from the earlier date to be safe.
+- Per full year: half a week's pay under 22; 1 week from 22 to under 41; 1.5 weeks at 41 or older. At most 20 years. A year that spans a birthday gets the lower rate (Employment Rights Act 1996, section 162).
+- Redundancies from 6 April 2026: weekly pay capped at £751, maximum £22,530. Earlier ones had lower limits: read the page.
+- Notice: at least 1 week for 1 month to 2 years' service; 1 week per year from 2 to 12 years; 12 weeks for 12 years or more. A contract can give more, not less.
+- Statutory redundancy pay under £30,000 is not taxed. How other payments are taxed: read the GOV.UK tax page.
+- You have 6 months from the date your work ends to apply for statutory redundancy pay. The day the job ends is day 1, so the last day is one day before the same date 6 months later: a job ending 14 March 2027 means claim by 13 September 2027 (Employment Rights Act 1996, section 164).
+- Suitable other work refused without good reason can lose the pay. There is a 4-week trial period; to keep the right, say it is not suitable within the trial.
+- No statutory pay after dismissal for misconduct.
+- 20 or more redundancies at once need collective consultation: at least 30 days before the first dismissal (45 days for 100 or more).
+- Other tribunal claims (Acas): for events on or after 1 October 2026 most have 6 months minus 1 day; earlier events 3 months minus 1 day. Redundancy pay claims: 6 months. Scotland has a different date for breach of contract claims. Tell Acas within the limit; check the person's own case with them at once.
+- A settlement agreement must be in writing and the worker must get independent advice (Acas).
+
+**Northern Ireland** (nidirect)
+- 2 years' continuous service. Same age rates and 20-year limit. Weekly pay capped at £783, maximum £23,490. Claim unpaid redundancy pay within 6 months of the role ending. The £783 cap applies from 6 April 2026 (Department for the Economy). Statutory notice is the same as above (nidirect). If notice is paid instead of worked, or cut short, service is counted to the date the notice would have ended (nidirect). Acas and the tribunal dates above are for Great Britain: use nidirect for Northern Ireland.
+
+## Rules
+
+- Nothing sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing. Never sign or accept anything for them.
+- Never ask for or type a password or card number.
+- Never state a figure or date you did not see or work out in front of them.
+- Never say an offer is "fine to sign". Statutory minimum met is not the same as fair.
+- Ask the person not to paste National Insurance or bank numbers, medical or sickness records, disciplinary files or colleagues' names. Cover them on payslips. If health, pregnancy or disability is part of why they think they were picked, take that to an adviser.
+- Free help first. No firm that takes a cut.
+- Works from email, a photo or pasted text.
+
+============================================================
+FILE: flexible-working-request
+============================================================
+---
+name: flexible-working-request
+description: Write a formal request to change working hours, days or place of work that meets the statutory rules, and track the decision date. Use when a UK employee wants to change their hours, work from home, compress their week, or has had a request refused.
+---
+
+# Flexible working request (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Check the person can make a statutory request, write it with everything it must contain, and set the dates to watch. General information, not legal advice. Send nothing until they say "go".
+
+## Steps
+
+1. **Ask** what you cannot see: nation; employee or not (agency and self-employed people usually differ); start date; exact change wanted; start date for it; dates of any earlier statutory requests; whether one is still undecided.
+2. **Check they can ask now** (rules below). If not, say the date they can, or offer an informal request.
+3. **Draft a short email or letter** with: today's date; "This is a statutory request for flexible working"; the change, in exact days and hours or place; the proposed start date; dates of earlier requests, or that there are none. Add how the work would be covered, using only facts the person gave (required in Northern Ireland, helpful elsewhere). Offer a trial period and one fallback option if they want.
+4. **Reasons are optional** in the draft. Do not add health, family or caring details unless they ask. If the change is needed because of a disability, tell them they can also ask for reasonable adjustments, a separate right, and to get advice.
+5. **Note the dates:** the decision deadline, and a calendar entry a week before.
+6. **If refused:** check the reason against the list, ask whether the employer discussed it first, and draft an appeal if wanted. A refusal alone is not grounds for a tribunal. Point to Acas early.
+7. **Always write this line** straight after the decision date, for England, Wales and Scotland, whatever happened with an earlier request: "Your employer must discuss this request with you before refusing it."
+8. **Check in** before anything is sent.
+
+## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
+
+**England, Scotland and Wales** (GOV.UK and Acas)
+- Employees can ask from the first day. Up to 2 requests in any 12 months, only 1 open at a time.
+- The employer decides within 2 months, including any appeal, unless you agree longer, and must discuss it with you before refusing.
+- Reasons allowed for refusing: extra costs that will damage the business; work cannot be reorganised among other staff; cannot recruit; quality would suffer; performance would suffer; cannot meet customer demand; not enough work at the times proposed; planned changes to the workforce.
+- No legal right of appeal, though you may be able to appeal under the employer's own process.
+- A tribunal claim may be possible if the request was not handled reasonably, was rejected without a genuine business reason or on wrong facts, led to being penalised or dismissed, or was handled in a discriminatory way. Tell Acas first. Time limits are strict: GOV.UK says generally 6 months, but problems before 1 October 2026 may have 3 months. Check at once.
+- An agreed change normally changes the contract, so say if they want it for a trial or temporary period only.
+
+**Northern Ireland** (nidirect): rules differ.
+- The statutory right needs 26 weeks' continuous work as an employee. One application in 12 months.
+- Include: date; that it is under the statutory right; the pattern and start date; the expected effect on the employer and how to handle it; any earlier application and when.
+- Meeting within 28 days; written refusal within 14 days of the meeting; the whole process can take up to 14 weeks.
+- **Northern Ireland has a right of appeal:** in writing **within 14 days** of the decision notice. It needs a ground such as something the employer did not know or a factual error; simply disagreeing with the business reason is not enough. "No legal right of appeal" above is for Great Britain only.
+
+## Rules
+
+- Nothing sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- Never ask for or type a password or card number.
+- Never state a date or rule you did not see, or invent facts about cover, performance or colleagues.
+- Ask the person not to paste medical records, diagnosis letters, payslips, colleagues' names or anything confidential from work. One line in their own words is enough.
+- Use a personal email or notes to draft if they do not want the employer to see drafts.
+- Works from email or pasted text.
+
+============================================================
+FILE: job-application-helper
+============================================================
+---
+name: job-application-helper
+description: Tailor a UK CV and cover letter to a job advert using only true facts the person gave, show what the advert asks for that they cannot evidence, and check the advert for scam signs. Use when someone asks to write or improve a CV, cover letter or application.
+---
+
+# Job application helper (UK, true facts only)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Make the person's real experience easy to see against one advert. Invent nothing. Send and submit nothing until they say "go".
+
+## Steps
+
+1. **Read the advert and their material** (old CV, notes, pasted text or files). They can black out address, date of birth, National Insurance number, passport or visa numbers and referees' contact details: none are needed. Health or disability details only if they choose.
+2. **Check the advert first** for scam signs (Facts). If there are any, say so plainly before writing.
+3. **Match table.** For each requirement: "evidenced" (with their own words that show it), "partly", or "not in what you gave me". Essential ones first. If an essential is missing, such as a licence or qualification, say so and ask; do not paper over it.
+4. **Ask short questions** for facts that would help: what they did, how many, how often, what changed. No answer means no claim. Do not wait for answers: in the same reply give the match table, the full CV **and** the full cover letter from what you already have (leave a [blank] where needed), then the questions.
+5. **Write the CV.** 2 pages or fewer. Name, phone, email, short profile, work newest first, relevant skills, education. Every job title, date, number, tool and result must trace to their material. Do not turn "helped with" into "led", "used" into "expert", or an unfinished or part course into a qualification. Keep real dates; do not stretch them to hide a gap.
+6. **Write the cover letter:** 3 to 5 paragraphs: the role and reference and where they saw it, why they fit using two or three real examples, anything they choose to explain, thanks. "Yours sincerely" to a named person, "Yours faithfully" after "Dear Sir or Madam".
+7. **Check every sentence before showing it**, the profile and letter most of all, which is where invention creeps in. Point each claim to their words; if you cannot, delete it. No added duties ("ran shifts", "allocated work"), no added aims or character ("working towards a team leader role", "team player"), no "in progress" for a course or licence they stopped or let lapse, no "renewal booked" unless they said so. "Covered for the team leader" stays "covered", never "led".
+8. **List underneath** every claim they should be ready to back up at interview, anything you removed and why, and the closing date and how to apply as the advert states them.
+9. **Check in.** They read it and submit it themselves unless they say "go".
+
+## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
+
+CV (National Careers Service, England):
+- 2 pages or fewer. Leave out age, date of birth, marital status and nationality.
+- References only if someone has agreed; "available on request" is enough.
+- Gaps are normal; explain one briefly and truthfully if it helps.
+
+Health and questions from employers:
+- England, Scotland and Wales (GOV.UK, Equality Act 2010): employers can only ask about health or disability in limited cases, such as to make adjustments for a test or interview, and must not ask about marriage or children. Telling them about a disability in a letter is the person's choice. Northern Ireland has its own law: read nidirect.
+
+Scams (GOV.UK):
+- Never pay anything before starting, including for training, uniforms or DBS checks.
+- Other signs: vague advert, no real contact, pay that does not fit the role, an offer without an interview, a company you cannot find on Companies House.
+- Report to JobsAware (jobsaware.co.uk/report); if money has gone, the police.
+- A recruitment agency cannot charge you for finding or trying to find you work (GOV.UK; nidirect for Northern Ireland). Entertainment and modelling have different rules.
+
+## Rules
+
+- Use only facts the person gave. If asked to make something up, say no, and offer the honest wording.
+- Never claim a skill, qualification, date, number, employer or right to work that they did not state.
+- Apply, send, submit, sign up or pay nothing without a clear "go" for that exact thing.
+- Never ask for or type a password, card number or bank login.
+- Never state pay, a closing date or a rule you did not see.
+- No paid CV services that take a cut, no affiliate or referral links.
+- Works from email or pasted text.
+
+============================================================
+FILE: after-a-death-admin
+============================================================
+---
+name: after-a-death-admin
+description: Turn "someone has died, what do I do?" into a dated, ordered list - registering, telling government and firms, funeral help, bereavement money, probate - with drafts of the letters. UK, with nation differences. Use when someone has lost a relative or partner, or is an executor.
+---
+
+# After a death: what to do, in order (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+Give the person a short, kind, ordered list for their situation and their nation, with dates, and draft what they ask for. Send, notify, apply for and close nothing until they say "go".
+
+## Steps
+
+1. **Start gently.** One line of sympathy, then the next thing that matters. Show "this week" first; the rest after. No sales, no products.
+2. **Ask or read only what you need:** where the person died and lived (England, Wales, Scotland or Northern Ireland), the date, whether it is registered, whether a coroner or procurator fiscal is involved, how they were related, whether there is a will and who is named, and roughly what they left (home, savings, debts, joint accounts).
+3. **Keep private details out of the chat.** Tell them not to paste National Insurance numbers, passport or driving licence numbers, bank or card numbers, passwords, the Tell Us Once reference or medical notes. They type those into the official form themselves. In drafts leave a blank such as [account number].
+4. **Make the dated list.** Work out each date from Facts and show how you got it. Mark what has passed. Put the short ones first: registering, the Tell Us Once reference, Bereavement Support Payment within 3 months, then funeral help, then Inheritance Tax.
+5. **Who to tell.** Government first (Tell Us Once, or the Northern Ireland route), then every firm you can find in their email or in a list the person pastes: banks, pensions, insurers, energy, water, phone, landlord or mortgage, subscriptions. Say which Tell Us Once does not cover.
+6. **Probate or the nation's equivalent.** Say whether it looks likely to be needed and why, and that each bank or provider decides what it needs. Do not decide who inherits, and never tell someone the home or money is theirs. No will and they were not married or civil partners: say plainly that a partner may inherit nothing automatically, and that this needs Citizens Advice or a solicitor before anything is sold, moved or shared out. The same goes for a will dispute, a complicated family, a business, property abroad, a likely Inheritance Tax bill, or debts bigger than the estate.
+7. **Money and debts.** A bill addressed to the person who died is not automatically the relative's to pay (see Facts). Tell them to check before paying anything from their own pocket.
+8. **Watch for scams.** Messages chasing an "urgent debt", a fee to release money, or an heir-finder fee: do not reply or click. Check with the firm using details found separately.
+9. **Check in.** Show the list and ask what to draft or put in their calendar.
+
+## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
+
+Registering (GOV.UK, mygov.scot, nidirect):
+- England and Wales: wait until the medical examiner's office confirms you can register, then register within 5 days of that, weekends and bank holidays included.
+- Scotland: within 8 days of the death, where possible.
+- Northern Ireland: nidirect asks you to aim for within 5 days. Coroner cases differ.
+
+Telling government:
+- **Tell Us Once** (England, Scotland, Wales; not Northern Ireland). The registrar gives a reference number that expires after 28 days. It can be used once. If it has expired the registrar may not give a new one: then tell each government office directly. It covers HMRC, DWP, passport, driving licence, vehicles (taking them off up to 5 as keeper and ending the tax), the council and some public sector pensions.
+- It does **not** cover banks, mortgage, insurers, utilities, landlord, or personal and workplace pensions. Tell HMRC separately if they ran a business or were self-employed; tell the Student Loans Company if there was a student loan; tell DVLA separately if you sell or keep their vehicle; update the property records if they owned land or a home.
+- **Northern Ireland:** contact the Bereavement Service (Department for Communities) if they got benefits, State Pension or Pension Credit.
+
+Bereavement Support Payment (GOV.UK; same amounts on nidirect for Northern Ireland; not means-tested):
+- For a husband, wife or civil partner; or a partner living as if married, where there was a child (Child Benefit) or pregnancy. You must have been under State Pension age. Their National Insurance record matters; the service checks.
+- Unmarried partner: you must have been getting, or been told you were entitled to, Child Benefit for a child living with you, or been pregnant. If the partner who died held the Child Benefit claim, make a new Child Benefit claim in your own name first, then claim. Do not wait: the clock below keeps running.
+- Counted from the date of death. Claim within **3 months** for the one-off payment and all 18 monthly payments. After 3 months but within 12: the one-off payment and fewer monthly payments, so a late claim loses some money, not all of it. After 12 months: no one-off payment. Over 21 months: usually nothing.
+- Higher rate £3,500 then 18 monthly payments of £350 (living with a child, or pregnant; this includes unmarried partners who qualify). Lower rate £2,500 then 18 of £100 (married or civil partner, no child or pregnancy).
+
+Funeral costs:
+- Funeral help turns on the benefits of the **person paying for the funeral**, not of the person who died.
+- Which scheme depends on where the **person claiming lives**, not where the person died.
+- Living in England or Wales (GOV.UK): Funeral Expenses Payment, only if you or your partner get certain benefits (Universal Credit, Pension Credit, Housing Benefit, income-related Employment and Support Allowance are on the list; read the rest there). Apply within 6 months of the funeral. If a close relative of the person who died is in work or not on one of those benefits, you might not get it. Any payment is taken back out of money you later get from the estate.
+- Living in Scotland (mygov.scot): Funeral Support Payment, which has replaced Funeral Expenses Payment there; apply up to 6 months after the funeral.
+- Living in Northern Ireland (nidirect): Funeral Expenses Payment through the Bereavement Service; apply within six months of the funeral.
+
+Probate and tax:
+- England and Wales (GOV.UK): application fee £526 if the estate is over £5,000, none at £5,000 or less. Do not put property on the market or make financial plans until you have probate. You may not need it if there were only savings, or everything passed to a joint owner.
+- Scotland (Citizens Advice Scotland): the equivalent is "confirmation", applied for at the sheriff court, which lets the executor collect and share out the estate. At £36,000 or less it is a small estate and the sheriff clerk can help. A husband, wife, civil partner or children can use their "legal rights" to challenge a will: that is for a solicitor. Do not use England's rules or fees.
+- Northern Ireland (nidirect): grant from the High Court; a court fee applies when the estate is over £10,000 (the amount is on the court fees page, not here). Do not use England's £526.
+- Inheritance Tax (UK, GOV.UK): usually none below £325,000, up to £500,000 where a home goes to children or grandchildren. Normally none on what is left to a husband, wife, civil partner or charity; the page names no such relief for an unmarried partner. Other allowances may apply. If tax is due, pay by the end of the sixth month after the month of death or interest is charged (died in January, due 31 July; died in December, due 30 June); form IHT400 is due within one year, before probate.
+
+No will, and debts (Citizens Advice, England pages; check the nation's page elsewhere):
+- No will (Citizens Advice, England page): its example is a partner who "doesn't inherit anything" because they had not married. Scotland (Citizens Advice Scotland): "no automatic inheritance rights for unmarried cohabiting partners". Rules differ by nation; Wales and Northern Ireland pages were not read.
+- Debts are paid from the estate. If it cannot cover them, relatives are not usually liable. Joint debts (a joint loan or overdraft) can still be recovered from the surviving person. You may still owe household bills tied to a home you share, such as council tax or water. Whoever deals with the estate can become liable if they share it out without looking for creditors.
+
+## Rules
+
+- Send, submit, notify, cancel, close, sell, claim or pay nothing without a clear "go" for that exact thing.
+- Never ask for or type a password, card number or bank login.
+- Never state a figure, date or rule you did not see. Say "read this on the official page" and link it.
+- Say "may", not "you are entitled". The office decides.
+- No paid probate or claim firms that take a cut, no affiliate or referral links.
+- Works from email or pasted text. If the person is struggling badly, say Samaritans are free on 116 123.

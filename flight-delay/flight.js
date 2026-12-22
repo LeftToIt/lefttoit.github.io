@@ -36,6 +36,17 @@
     if (!f) return 'use the "delay compensation" form on your airline\'s own site.';
     return f.map(function (x) { return '<a href="' + x[1] + '" rel="noopener">' + x[0] + '</a>'; }).join(' · ') + ' · others: the "delay compensation" form on its site.';
   }
+  // "Send to them": each passenger can claim. Only for a flight the visitor picked, 3+ hours late, and not for a cause
+  // that likely pays nothing. The link holds the two airports, airline group and delay: no names, dates or booking.
+  function send(o, late, why, al) {
+    if (EX || why === 'no') return '';
+    var a = from.id.toUpperCase(), b = to.id.toUpperCase();
+    var url = 'https://lefttoit.com/flight-delay/?from=' + a + '&to=' + b + '&airline=' + al + '&late=' + late;
+    var text = a + ' to ' + b + ', landed 3+ hours late: ' + o.cur + o.n + ' each under ' + (o.cur === '£' ? 'UK' : 'EU') +
+      ' law, unless the airline shows it wasn\'t at fault. Worth checking:';
+    return '<p class="lti-sendline"><b>Flying with others? Each passenger can claim.</b><button type="button" class="lti-share lti-send" data-share-url="' +
+      esc(url) + '" data-share-text="' + esc(text) + '"><span>Send to them</span></button></p>';
+  }
   function step(t) { var s = $('fd-step'); if (s) s.textContent = t; }
   function show() {
     var out = $('fd-out'), late = +$('fd-late').value, why = $('fd-why').value, al = $('fd-airline').value;
@@ -53,6 +64,7 @@
     out.innerHTML = (EX ? '<p class="fd-ex">Example: London Gatwick to Malaga, landed 4 hours late, UK airline. UK261 rates (CAA). Change the flight to yours.</p>' : '') +
       '<b class="big">' + esc(main) + '</b><p>' + esc(o[0].law) + ', ' + fmt(r.km) + ' km. Per passenger with a ticket.</p>' + both + warn +
       '<p><b>Claim it free from the airline:</b> ' + forms(al) + '</p>' +
+      send(o[0], late, why, al) +
       '<p>Or a claims firm does it: <a href="https://www.airhelp.com/en-gb/" rel="noopener">AirHelp</a>, <a href="https://www.flightright.co.uk/" rel="noopener">Flightright</a>. No win, no fee; they keep a share.</p>' +
       '<details><summary>Claim it: letter to copy</summary><div class="fd-letter" id="fd-letter">' + esc(letter(r, from, to)) + '</div>' +
       '<button type="button" class="fd-copy" data-copy="fd-letter">Copy letter</button>' +

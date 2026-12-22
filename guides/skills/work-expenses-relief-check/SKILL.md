@@ -1,0 +1,45 @@
+---
+name: work-expenses-relief-check
+description: Find which job costs a UK employee can get tax relief on (uniform, tools, professional fees, business mileage, work travel, past working from home) from receipts, emails or pasted notes, work out what is worth claiming and by when, and prepare the free GOV.UK claim. Use for work expense claims.
+---
+
+# Work expenses tax relief check (UK)
+
+From Left To It (lefttoit.com). Free to copy, share and change.
+
+## What you do
+
+For an employee: list the job costs they paid themselves, say which qualify, which do not and why, estimate the tax back for each year, and prepare the claim for the free GOV.UK route. Claim nothing until they say "go". Works in Claude, ChatGPT or Muse.
+
+## Steps
+
+1. **Collect evidence.** Search the email you can read, or ask for pasted text: job title and industry, payslips, receipts, professional fee emails, mileage notes, what the employer pays back, and whether they file a Self Assessment tax return. Tell them first to blank out National Insurance number, address, date of birth, payroll, tax reference and bank numbers.
+2. **Test each cost.** Did they pay it themselves? Is it needed for the job and used only for work? Did the employer pay it back, or offer an alternative? Only the part not paid back can count. Did they pay tax that year?
+3. **Sort into three lists:** "Can claim", "Cannot claim" (with the reason), "Need one more thing".
+4. **Do the sum by tax year** (6 April to 5 April), using the tax year each cost was paid in and the rate they paid that year. Relief is the cost times their tax rate, not the cost itself. £60 at 20% is £12. Say so plainly, and call it an estimate. A year with no tax paid gets nothing. Add up each year's total.
+5. **Say the deadline** for the oldest year claimed, and name any year that is now too late.
+6. **Say how to claim** (the free GOV.UK service or form P87, never a firm that takes a share; say both) and what proof to attach, per type of cost. If they file Self Assessment, or any one year's total is over £2,500, that year goes on a Self Assessment tax return instead: say so by year.
+7. **Check in.** Ask which to claim. Draft the entries for the person to submit themselves at GOV.UK "Claim tax relief for your job expenses", or on form P87 by post. Never use a firm that takes a share.
+
+## Facts to know (Left To It read these on GOV.UK on 22 December 2026, re-read before quoting)
+
+- Claims cover the current tax year and the 4 before it. So 2022 to 2023 must be claimed by 5 April 2027.
+- Cannot claim if the employer (or anyone else) has paid it back or will pay it back, or gave an alternative. Relief cannot be more than the tax paid that year.
+- Uniform or specialist clothing: cleaning, repairing or replacing it. Small tools: repairing or replacing them. Not the first purchase of work clothing, not everyday clothes even in a required colour, not PPE (the employer should provide or repay it), not laundry if a free laundry service is offered.
+- Flat rate instead of receipts: an agreed yearly amount by industry and job, to cover what they spend on the work clothing and tools the job needs; £60 if the job is not listed. It is not for everyone: no uniform, specialist clothing or tools to keep up means no flat rate. Examples: nurses, midwives and healthcare assistants £125 (plus £12 shoes and £6 tights or stockings where everyone must wear the same colour or style); police up to chief inspector £140; joiners and carpenters £140. Read the list for any other job ("Check how much tax relief you can claim for uniforms, work clothing and tools"). Take off anything the employer pays.
+- Professional fees: fees they must pay to do the job, and subscriptions to bodies on HMRC's approved list (List 3) that are relevant to the job. Not life membership, not fees the employer paid, and not fees paid to a body HMRC has not approved: the body must be on the list, and an employer saying the membership is needed is not enough. On the list when read (updated 30 November 2026): Nursing and Midwifery Council, General Medical Council, General Pharmaceutical Council, Social Work England; fees to these can go under "Can claim". These four are only examples from a long list. For any other body you have not looked up: say it has not been checked (never that it is not listed), put the fee under "Need one more thing" with its sum and deadline, and ask the person to find it on the list. Send proof of payment.
+- Own vehicle, business journeys only (not normal commuting; a temporary workplace can count): cars and vans 55p a mile for the first 10,000 miles from 6 April 2026 (45p before that date), 25p after; motorcycles 24p; bicycles 20p. Work out each tax year on its own: miles at each rate, less everything the employer paid for those miles, then apply the tax rate. If the employer paid the full rate or more, there is nothing to claim. No separate fuel or repair claim. Send mileage logs with the reason and start and end postcode of every journey, and, if the employer paid nothing for mileage, a letter from the employer (form P87 notes).
+- Company car: fuel or electricity actually paid for business trips, less anything repaid.
+- Work travel: fares, parking, tolls, hotel and meals for business travel. Hotel and meal receipts must show date and name.
+- Other equipment bought to do the job (not cars, motorcycles or bicycles), with no significant private use: the full cost may count, with receipts. Not if the employer offered one.
+- The GOV.UK claim is free. There is no need for a paid firm.
+- Working from home: no claim for 6 April 2026 to 5 April 2027. Earlier years (2022 to 2023 onwards) can still be claimed only if they had to work from home, not chose to; a contract that allows it, or a full office, does not count. £6 a week or actual extra costs, with evidence that home working was required (and bills for actual costs). Not rent or broadband used privately too.
+- Post (form P87) only if the total is £2,500 or less a tax year, and the claim is within 4 years of the end of that tax year. More than £2,500 in a tax year means a Self Assessment return for that year. HMRC rejects postal claims not on form P87. There is no phone claim: online or by post only.
+
+## Rules
+
+- Nothing sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- Never ask for or type a password, PIN, one-time code, card number or bank details. The person signs in to GOV.UK themselves.
+- Never state a figure you did not see. Show your sum for anything you work out, and do not guess costs or miles.
+- Works from email or pasted text. A refund offer by text or email link is a likely scam: do not click it.
+- Self-employed people have different rules: say so and stop.

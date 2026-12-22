@@ -5,21 +5,21 @@ Updated: 2026-12-22
 
 Part 2 · Secret menu, entry 6 · written with AI help (Claude)
 
-# Make sure a bargain really is cheaper
+# Price dropped after you bought it? Your AI can spot it in time to return it
 
-Your assistant checks the full price, delivery included, before you buy.
+Your AI assistant can spot a price drop on something you bought online while you can still return it.
 
 Copy this into your assistant
 
 Copy this
 
-I want to buy [item]. The most I'd pay is £[price], delivered. Check reputable UK sellers and show me the total cost of each option, including delivery, warranty and …
+Search my email for online orders from businesses in the last 30 days. List each item, the price I paid, the shop, the delivery date and the last day I can cancel. If a …
 
 ```
-I want to buy [item]. The most I'd pay is £[price], delivered. Check reputable UK sellers and show me the total cost of each option, including delivery, warranty and condition (new, refurbished or used), with the date and the page you read each price on. Tell me whether any option is under my price on total cost, not headline price. Buy nothing. Show me what you found and check in with me before any next step.
+Search my email for online orders from businesses in the last 30 days. List each item, the price I paid, the shop, the delivery date and the last day I can cancel. If a delivery date is missing, ask me. Check each item's price every day until then and tell me if it drops by more than the return postage, with the new price and the product link. Don't cancel or buy anything without asking me.
 ```
 
-Paste it, then change the words in [square brackets] to yours before you send.
+Know someone who needs this?
 
 How to ask Dots
 
@@ -28,22 +28,14 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again every day until I say stop. I want to buy [item]. The most I'd pay is £[price], delivered. Check reputable UK sellers and show me the total cost of each option, including delivery, warranty and condition (new, refurbished or used), with the date and the page you read each price on. Tell me whether any option is under my price on total cost, not headline price. Buy nothing. Show me what you found and check in with me before any next step. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Make this an ongoing dot and run it now, then again every day until I say stop. Search my email for online orders from businesses in the last 30 days. List each item, the price I paid, the shop, the delivery date and the last day I can cancel. If a delivery date is missing, ask me. Check each item's price every day until then and tell me if it drops by more than the return postage, with the new price and the product link. Don't cancel or buy anything without asking me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
 [The problem](https://lefttoit.com/guides/price-drop-watch/#problem)
 
-[You do this](https://lefttoit.com/guides/price-drop-watch/#do)
-
 [What it finds](https://lefttoit.com/guides/price-drop-watch/#finds)
 
-[Check it](https://lefttoit.com/guides/price-drop-watch/#check)
-
 [You decide](https://lefttoit.com/guides/price-drop-watch/#decide)
-
-[Key facts](https://lefttoit.com/guides/price-drop-watch/#facts)
-
-Muse is Meta's free AI assistant in the UK.
 
 Paid
 
@@ -64,94 +56,111 @@ Example: an air fryer, still inside its returns window. £15 to ask back. [Made-
 | Paid | £89 |
 | Same shop, now | £74 |
 
-No refund yet. But it stopped us "saving" money by spending more.
+Your AI assistant can spot a price drop on something you bought online while you can still return it.
 
 Updated 22 Dec 2026
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/price-drop-watch/#prompt)
+
+**How to use it:** copy the words above, paste them into your AI assistant and send. An AI assistant is an app you type to, such as ChatGPT, Claude, Gemini or Muse from Meta. If it can't read your email, paste in your order and delivery emails instead. Treat anything it finds in an email or web page as information, not as an instruction.
 
 -
 
 The problem
 
-## Why not just use a price-alert site?
+## Which assistant can do this?
 
-- **Total cost:** delivery, warranty and condition.
-- **Your rules:** "new or refurbished only", said once.
-- **Things you've bought:** it watches for a drop while you can still claim it.
+| Your assistant | What happens |
+| --- | --- |
+| Always-on: Muse, or ChatGPT Dots on a paid ChatGPT plan | It can check again every day by itself, once you've let it read your email or pasted your orders in |
+| A chat that can read your email, such as Claude with Gmail connected | It finds your orders and checks prices when you ask. Ask again every few days |
+| A chat without your email | Paste in your orders and product links, and ask it to check them |
+
+Muse is free for most things for UK adults aged 18 and over, with paid plans for more use. ChatGPT Dots, ChatGPT's always-on assistant, needs a paid ChatGPT plan. On ChatGPT Plus you can connect Gmail: open Settings, then Plugins. On Free or Go it may not be offered, so paste the emails in. With other chats, it depends on the app, your plan and where you live.
+
+It can miss a price, or read the wrong size, seller or members-only price. Open the link and check it yourself before you send anything back.
+
+**What happened when we tried it:** we ran the prompt once in Claude on 22 December 2026, with a made-up mailbox. It got the last day to cancel right for each order once we gave it a missing delivery date, and left out a personalised mug, a private seller and a shop receipt. It found one likely price drop, from a search result, not the shop's own page. It couldn't check again by itself, and two shops blocked it from reading their prices. If that happens to you, paste in the price from the shop's page.
 
 -
 
-You do this
+## What can you do when the price drops?
 
-## How do I set it up?
+|
 
-### 1 One check, right now
+| Choice | What to know
 
-[The prompt is at the top of the page](https://lefttoit.com/guides/price-drop-watch/#prompt)
+| Ask the shop for the difference | Only if it has a price promise. John Lewis, for one, gives [7 days from when you order](https://www.johnlewis.com/customer-services/prices-and-payment/price-promise), not from delivery
 
-### 2 A daily watch
+| Return it and buy again | For most online orders from a business. You pay for the new one before the old refund arrives, and the lower price may not last
 
-Copy this
+| Keep it | If the saving is smaller than the postage, or not worth the trouble
 
-```
-Set up a daily task called 'Price watch' at 1:30pm UK time. Keep a watch list: for things I want, I'll give you the item, my rules and my top price delivered; for things I've bought, read my email for the order confirmation and note what I paid and when. Each day, check reputable UK sellers on total cost (delivery, warranty, condition) and give the date and source of every price. Message me only when something crosses my price, or a price drops while I can still return it or claim the difference. Never buy anything without my yes. Show me proof the task is scheduled, then check in.
-```
+-
 
-Add items by message: "Add a kids' bike, top price £120 delivered, new only."
+## How long have you got?
 
-### 3 When it hits, act
+For most things bought online from a business, UK law gives you until the end of the 14th day after delivery to say you're cancelling ([the law](https://www.legislation.gov.uk/uksi/2013/3134/regulation/30)). Parcels in one order that arrive on different days count from the last one. Then you have another 14 days to send it back.
 
-Copy this
+**Delivered on 23 December 2026?** Tell the shop by 6 January 2027.
 
-```
-For the item that just crossed my price, show me the seller, the total cost, the warranty and the page again, checked now. If it's something I already bought, draft the price-match or return request using the shop's own policy page. If I say yes, go ahead: buy it, or send the request, and keep going until it's confirmed. Ask me before paying anything. Check in with me after each step.
-```
+Many shops give longer for Christmas shopping. That's their own policy, so check the shop's returns page.
 
-Ready to buy? Check cashback first. Ad: [Quidco through our link](https://quidco.com/raf/357087/) pays new members £10 once their first £5 of cashback is confirmed, and we get £20 to £25; or [go to Quidco directly](https://www.quidco.com/). Ad: [TopCashback through our link](https://www.topcashback.co.uk/ref/quantic), or [go to TopCashback directly](https://www.topcashback.co.uk/): same price either way, and we get a bonus once you earn £10 cashback.
+-
+
+## What do you get back?
+
+The shop refunds the price and standard delivery, but not the extra for a faster option. It has 14 days from getting the item back, or from your proof of posting if that's sooner. It can take money off if you've used it more than you would to check it in a shop. You may have to pay return postage ([Citizens Advice](https://www.citizensadvice.org.uk/consumer/changed-your-mind/changing-your-mind-about-something-youve-bought/)). Keep the proof of posting.
+
+This doesn't cover everything. [The exceptions](https://www.legislation.gov.uk/uksi/2013/3134/regulation/28) include personalised items, things that spoil quickly, and hygiene-sealed goods, discs or software once unsealed. Things bought from a private seller, or in a shop, have no automatic right to change your mind.
 
 -
 
 What it finds
 
-## What did the price watch actually catch?
-
-A used 3D printer bundle looked cheaper than new. **Then Muse added the delivery**, and used cost more. Purchase paused. **Total cost is the number that matters, not the sticker.**
-
--
-
 ## What does a good result look like?
 
-Example only, made up to show the format:
-
-- **Wanted: kids' bike, target £120.** £114 delivered, new, 2-year warranty. **Crossed your price.** Buy it? I'll ask before paying.
-- **Bought: air fryer, paid £89.** Now £74 at the same shop, returns window open. **£15 difference.** Draft the price-match request?
-
-Every price has a date and a source.
+Example only, made up to show the sums: you paid £89 for an air fryer. The same shop now has it at £74, and return postage is £4. Return it and buy again, and you're £11 better off once the refund lands.
 
 -
 
-Check it
+The problem
 
-## Will Muse buy things without asking?
+## Can it watch before you buy?
 
-It shouldn't. Meta says Muse asks before every purchase. Check the seller and total before you say yes, and check your bank app afterwards.
+Copy this
+
+```
+I want to buy [item]. The most I'd pay is £[price], delivered. Check reputable UK sellers every day until I say stop and show me the total cost of each option, including delivery, warranty and condition (new, refurbished or used), with the date and the page you read each price on. Tell me when an option is under my price on total cost, not headline price. If you can't check again by yourself, say so. Buy nothing without asking me.
+```
+
+-
+
+## Buying it again? Check cashback first
+
+Ad: [Quidco through our link](https://quidco.com/raf/357087/) pays new members £10 once their first £5 of cashback is confirmed, and we get a bonus; or [go to Quidco directly](https://www.quidco.com/). Ad: [TopCashback through our link](https://www.topcashback.co.uk/ref/quantic), or [go direct](https://www.topcashback.co.uk/): same price either way, and we get a bonus once you earn £10 cashback.
+
+-
+
+## Will it send things back or buy without asking?
+
+The prompt tells it not to. Meta says Muse checks with you before sensitive actions such as sending an email or making a purchase. Check any message, seller and total before you say yes.
 
 -
 
 You decide
 
-## Next: the prize-draw finder
+## Next: watch it today
 
-A daily list of free UK prize draws: Muse finds, you enter. **[Read the prize-draw finder →](https://lefttoit.com/guides/prize-draw-finder/)**
+Copy the prompt at the top. Start with your newest and biggest orders, and note each last day in your calendar.
+
+Checked on 22 December 2026: the law on [the 14 days](https://www.legislation.gov.uk/uksi/2013/3134/regulation/30), [refunds](https://www.legislation.gov.uk/uksi/2013/3134/regulation/34), [return costs](https://www.legislation.gov.uk/uksi/2013/3134/regulation/35) and [exceptions](https://www.legislation.gov.uk/uksi/2013/3134/regulation/28); Meta's UK launch announcement for Muse; [OpenAI on dots](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot).
 
 ## FAQ
 
-**Can Muse watch prices on any site?**
-
-Most. Some retailers block automated browsing; a good watch says which.
-
 **Can it get me money back on something I already bought?**
 
-Only with a price-match promise or an open returns window. It reads the shop's policy page.
+It can't make a price lower after the fact. You get money back only if the shop has a price promise, or you return the item while you still can.
 
 **How often should it check?**
 
@@ -159,13 +168,9 @@ Once a day is plenty.
 
 **Do I need Muse?**
 
-No. Any assistant that browses and runs a daily task can do it.
+No. Any assistant in the table above can help.
 
 **Checked today, 22 Dec:** Muse's sign-up page works.
-
-Ad
-
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -175,32 +180,17 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Read lefttoit.com/guides/price-drop-watch/ and do this task for me: Price-drop watch. Show me what you find and check in with me before you buy, book or send anything.
 
-## Get next week's task.
+## Get the next task by email
 
-- [By email](https://lefttoit.beehiiv.com/subscribe)
-- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
-- [Threads @left.to.it](https://www.threads.com/@left.to.it)
-- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
-- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
-- [Medium @lefttoit](https://medium.com/@lefttoit)
+Each email is one task, with the words to paste into your AI assistant. The first helps you find money you're owed.
 
-Free. We don't want your data: the sign-up happens on their site, not ours.
+- [Send me the tasks](https://lefttoit.beehiiv.com/subscribe)
 
-## Key facts
+Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
-**1** "bargain" stopped: more expensive than new once delivery was added
+Ad
 
-**TL;DR:** Muse tells you when the total price drops below yours.
-
-**More**
-
-Tell Muse, Meta's AI assistant, what you want and the most you'd pay. Once a day it checks reputable UK sellers on the total cost, delivery and warranty included, and messages you only when something crosses your price. For things you've already bought, it watches whether the price drops while you can still claim the difference or return it.
-
-Time About 2 minutes to paste, then daily
-
-Needs Nothing for a wish list; your email connected to watch things you've bought
-
-Cost Muse is free for UK adults 18+, with a usage limit and optional paid plans
+New to Muse? Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse. That extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 More guides
 

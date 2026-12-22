@@ -17,6 +17,8 @@ Copy this
 Plan my dinners for the next 7 days and write one shopping list. First ask me, all in one message: how many people are eating and roughly their ages; any allergies, intolerances or foods we won't eat; how long I have to cook on busy nights and quiet nights; my budget for the week; what kit I cook with; and what's already in my fridge, freezer and cupboards, with any use-by dates. Stick to my answers, including my budget as far as you can estimate it. Then show the plan as a short table: day, dinner, minutes to cook. Use what I already have first, soonest use-by date first, and never use anything past its use-by date. Then give one shopping list grouped by supermarket aisle, with rough amounts, leaving out what I have. Don't quote prices as fact; if you estimate the total, say it's a guess. Ask which dinners I want swapped, and after each swap show the whole updated list. Don't order or buy anything.
 ```
 
+Know someone who needs this?
+
 An AI assistant is an app or website you type to in ordinary English. ChatGPT, Gemini and Claude each have a free version ([OpenAI](https://help.openai.com/en/articles/8400551-chatgpt-image-inputs-faq), [Google](https://gemini.google/subscriptions/), [Anthropic](https://claude.com/pricing)). Open one, paste the words into the message box and send. You may need to sign in.
 
 We haven't tried this prompt yet. Read the plan before you shop: it's a draft, and you know your household better than any assistant.
@@ -31,7 +33,7 @@ We haven't tried this prompt yet. Read the plan before you shop: it's a draft, a
 
 [Ask your own assistant](https://lefttoit.com/guides/meal-plan-shopping-list/#ask-your-own-assistant)
 
-[Get next week's task](https://lefttoit.com/guides/meal-plan-shopping-list/#get-next-week-s-task)
+[Get the next task](https://lefttoit.com/guides/meal-plan-shopping-list/#get-the-next-task-by-email)
 
 [FAQ](https://lefttoit.com/guides/meal-plan-shopping-list/#faq-2)
 
@@ -83,16 +85,13 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Read lefttoit.com/guides/meal-plan-shopping-list/ and do this task for me: Meal plan and shopping list. Show me what you find and check in with me before you buy, book or send anything.
 
-## Get next week's task.
+## Get the next task by email
 
-- [By email](https://lefttoit.beehiiv.com/subscribe)
-- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
-- [Threads @left.to.it](https://www.threads.com/@left.to.it)
-- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
-- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
-- [Medium @lefttoit](https://medium.com/@lefttoit)
+Each email is one task, with the words to paste into your AI assistant. The first helps you find money you're owed.
 
-Free. We don't want your data: the sign-up happens on their site, not ours.
+- [Send me the tasks](https://lefttoit.beehiiv.com/subscribe)
+
+Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
 ## FAQ
 
@@ -218,7 +217,7 @@ More guides
 
 [Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
-[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+[Guide Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 

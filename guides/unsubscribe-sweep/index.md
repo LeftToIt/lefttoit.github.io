@@ -19,6 +19,8 @@ Search my email for marketing emails from the last 30 days. List the senders who
 Search my email for marketing emails from the last 30 days. List the senders whose emails I leave unread, with roughly how many each sends a week. Leave out banks, bills, deliveries, security alerts and anyone I've emailed. Show me the list first. When I tick the ones to go, use the unsubscribe link only for brands I recognise. Don't click anything from unknown senders, and don't delete anything.
 ```
 
+Know someone who needs this?
+
 How to ask Dots
 
 ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
@@ -40,8 +42,6 @@ Make this an ongoing dot and run it now, then again every week. Search my email 
 [Key facts](https://lefttoit.com/guides/unsubscribe-sweep/#facts)
 
 Updated 22 Dec 2026
-
-Not tried at home yet · Checked 22 Dec
 
 -
 
@@ -107,7 +107,7 @@ Copy this
 Set up a weekly task called 'Unsubscribe sweep'. Once a week, find new marketing senders in my email whose emails I leave unread. Leave out banks, bills, deliveries, security alerts and anyone I've emailed. Show me the new ones and wait for my ticks. Unsubscribe only from the ones I tick, and only for brands I recognise. Don't click anything from unknown senders, and don't delete or archive anything. Tell me what was removed, and what is stuck and why. Show me proof the task is scheduled and how often it runs.
 ```
 
-**Check how often it really runs.** Our "weekly" sweep ran 19 times in seven days after its timing changed. If yours runs more often than you asked, pause the task and use the prompt at the top of the page when you want a sweep.
+**Check how often it really runs.** Our "weekly" sweep ran 19 times in seven days after it was changed to run every three hours. If yours runs more often than you asked, pause the task and use the prompt at the top of the page when you want a sweep.
 
 -
 
@@ -169,16 +169,13 @@ Read lefttoit.com/guides/unsubscribe-sweep/ and do this task for me: Unsubscribe
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=unsub)
 
-## Get next week's task.
+## Get the next task by email
 
-- [By email](https://lefttoit.beehiiv.com/subscribe)
-- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
-- [Threads @left.to.it](https://www.threads.com/@left.to.it)
-- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
-- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
-- [Medium @lefttoit](https://medium.com/@lefttoit)
+Each email is one task, with the words to paste into your AI assistant. The first helps you find money you're owed.
 
-Free. We don't want your data: the sign-up happens on their site, not ours.
+- [Send me the tasks](https://lefttoit.beehiiv.com/subscribe)
+
+Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
 ## Key facts
 
@@ -302,7 +299,7 @@ More guides
 
 [Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
-[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+[Guide Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Left To It//lefttoit.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:warm-home-discount-february-2027@lefttoit.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Warm Home Discount: last day to call if you had no letter
+DESCRIPTION:If you had no letter by early January 2027 and think you quali
+ fy\, GOV.UK says to contact the helpline before 26 February 2027. The num
+ ber is on gov.uk/the-warm-home-discount-scheme. https://lefttoit.com/guid
+ es/benefits-grants-check/
+URL:https://lefttoit.com/guides/benefits-grants-check/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Warm Home Discount: last day to call if you had no letter
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

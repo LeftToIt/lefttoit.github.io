@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Left To It//Energy payment//EN
+BEGIN:VEVENT
+UID:energy-payment-20270301@lefttoit.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:£100 energy payment: last day for bank details
+DESCRIPTION:Not on direct debit in your own name? Send bank details
+  as your council says. Type your council’s web address yourself,
+  or find it on GOV.UK.
+URL:https://www.gov.uk/find-local-council
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:One week left: £100 energy payment bank details
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
