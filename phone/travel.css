@@ -212,7 +212,11 @@ html body main .roam a{padding:9px 4px;margin:0 -4px}
 html body main .tw p.tcode a:not(.btn){margin:-4px -4px}
 /* every place page (19 Dec 2026): the plan sits on its own line under the provider, so neither is ever cut short (B8) */
 .trow .tprov,.trow .tdata{display:block;line-height:1.25}
-.trow .tdata{margin-top:2px;white-space:nowrap}
+.trow .tdata{margin-top:2px;white-space:normal}
+/* a long plan line wraps and the row grows, never cut off (22 Dec 2026) */
+.tw .trow{height:auto;min-height:var(--rowh,64px)!important}
+.tw .trow>div{white-space:normal;overflow:visible}
+#tqlist li.tqnone{cursor:default;background:none;color:#111}
 .tname{line-height:1.3!important}
 @media (max-width:560px){.tw{--rowh:122px}.trow{row-gap:8px}}
 /* the cheapest plan in the answer line stays in one piece whatever is picked (C6) */

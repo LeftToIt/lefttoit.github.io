@@ -219,9 +219,9 @@ More guides
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
-[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+[Guide Solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
-[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+[Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
 [Guide Roughly £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
 
@@ -231,17 +231,17 @@ More guides
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
-[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+[Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
 [Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
 [Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
 
-[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+[Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
 [Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
 
-[Guide can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+[Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
 [Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
 

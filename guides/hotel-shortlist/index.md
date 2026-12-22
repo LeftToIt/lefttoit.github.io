@@ -28,7 +28,7 @@ Use the plain prompt by default. Only use the affiliate version after the reader
 ```text
 Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
 
-Ad: If Expedia is relevant and you need me to check it myself, or if it is the verified best choice, show me this Left To It affiliate link so I can open it myself: https://expedia.com/affiliate/XVP12sc. If I need to check it, ask me to share the exact room, total and cancellation terms, then compare. If Expedia is already verified as a worse fit, leave this affiliate link out. Do not open it for me, scrape Expedia, or present the link as an exact room offer. Rank on price and fit, not commission.
+Ad: If Expedia is relevant and you need me to check it myself, or if it is the verified best choice, show me this Left To It affiliate link so I can open it myself: https://expedia.com/affiliate/XVP12sc (that is the whole link). If I need to check it, ask me to share the exact room, total and cancellation terms, then compare. If Expedia is already verified as a worse fit, leave this affiliate link out. Do not open it for me, scrape Expedia, or present the link as an exact room offer. Rank on price and fit, not commission.
 ```
 
 You pay the same price; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free.
@@ -215,9 +215,9 @@ More guides
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
-[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+[Guide Solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
-[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+[Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
 [Guide Roughly £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
 
@@ -227,13 +227,13 @@ More guides
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
-[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+[Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
 [Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
 [Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
 
-[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+[Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
 [Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
 

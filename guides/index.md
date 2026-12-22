@@ -64,7 +64,7 @@ Free skills
 
 ## Skill files for your assistant
 
-Five tested files that teach an assistant one money task properly. Download one or copy it into any chat.
+Seven free files that teach an assistant one money task properly. Download one or copy it into any chat.
 
 - [Free download ### Train delays, forgotten refunds, expiring vouchers Seven free, tested SKILL.md files for UK money tasks: Delay Repay, flights, subscriptions, renewals, energy, refunds and expiring vouchers.Free download](https://lefttoit.com/guides/skills/)
 - [Free download ### Two AIs agreeing isn't proof Three free SKILL.md files for bigger tasks with any AI assistant, tested with and without: an away queue, a second opinion and split-and-check.Free download](https://lefttoit.com/guides/skills-advanced/)
@@ -83,7 +83,7 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 **Show all 19**
 
 - [Bills ### Am I missing a benefit? Check, plus the £150 Warm Home Discount The Warm Home Discount is £150 off your electricity bill this winter (GOV.UK).Bills](https://lefttoit.com/guides/benefits-grants-check/)
-- [Travel ### can my AI assistant shortlist hotels rated 8+ under budget? Our Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
+- [Travel ### Can my AI assistant shortlist hotels rated 8+ under budget? Our Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
 - [Travel ### Flight delay claim Landed 3+ hours late? UK law pays £220 to £520 each.Travel](https://lefttoit.com/guides/flight-delay-claim/)
 - [Travel ### Can my AI assistant book a restaurant table for me? Yes Copy one prompt: your assistant finds three restaurants with menus, prices and free tables, books your pick.Travel](https://lefttoit.com/guides/book-a-table/)
 - [Money back ### Find missed Delay Repay claims hiding in your email Check train tickets in your email against operator rules and draft eligible Delay Repay claims.Money back](https://lefttoit.com/guides/delay-repay-monthly/)
@@ -114,7 +114,7 @@ Tasks and builds
 A task before you book, and the real numbers from a house with solar.
 
 - [Deposit and excess beside each price ### Use your own AI assistant to find car hire Use your personal AI assistant to compare car hire for your dates, then check the payment and cancellation terms before you book.Car hire](https://lefttoit.com/guides/car-hire-compare/)
-- [23 kWh battery, planned by Predbat ### solar, a big battery and Octopus smart tariffs run by Predbat My Octopus refer-a-friend link. Solar, a 23 kWh battery and Octopus Agile then Flux, run by Predbat.Solar](https://lefttoit.com/guides/solar-battery-predbat/)
+- [23 kWh battery, planned by Predbat ### Solar, a big battery and Octopus smart tariffs run by Predbat My Octopus refer-a-friend link. Solar, a 23 kWh battery and Octopus Agile then Flux, run by Predbat.Solar](https://lefttoit.com/guides/solar-battery-predbat/)
 
 Part 2
 

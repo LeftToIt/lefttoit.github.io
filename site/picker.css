@@ -13,6 +13,7 @@
 .ltp-list{list-style:none;margin:6px 0 0;padding:4px;border:2px solid var(--lti-ink,#111);border-radius:14px;background:var(--lti-card,#fff)}
 .ltp-list li{padding:9px 10px;border-radius:10px;cursor:pointer;font-weight:700;color:var(--lti-ink,#111)}
 .ltp-list li[aria-selected="true"],.ltp-list li:hover{background:var(--lti-ink,#111);color:var(--lti-y,#FFD84A)}
+.ltp-list li.ltp-none,.ltp-list li.ltp-none:hover{cursor:default;font-weight:600;background:none;color:var(--lti-ink,#111)}
 .ltp-list li.ltp-soft{font-weight:600;border-top:1px dashed var(--lti-ink,#111);border-radius:0 0 10px 10px}
 .ltp-chosen{display:flex;align-items:center;gap:10px;font-size:18px;color:var(--lti-ink,#111)}
 .ltp-change{font:600 13px var(--lti-mono,"Plus Jakarta Sans",system-ui,sans-serif);background:none;border:0;border-bottom:2px solid var(--lti-ink,#111);padding:0;cursor:pointer;color:var(--lti-ink,#111)}

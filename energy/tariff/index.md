@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/tariff/
-Updated: 2026-12-20
+Updated: 2026-12-22
 
 # Find the Octopus tariff that costs you least
 
@@ -192,7 +192,7 @@ Bring your usage the quickest way you can and tell us what you have at home. We 
 
 Everything is worked out on your phone or computer. We don't store your readings, we can't see them, and nothing is sent to us. An Octopus API key goes straight from your browser to Octopus and is never saved. We never ask for a password.
 
-Updated 20 Dec 2026
+Updated 22 Dec 2026
 
 **Today, 22 Dec:** Octopus Agile averages **28.8p** a kWh.
 

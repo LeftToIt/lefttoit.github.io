@@ -18,6 +18,7 @@
        label: 'Who are you with now?',    // question shown above the tiles
        topTiles: ['ee', 'o2', 'vodafone', 'three'],  // ids shown as tiles (default: first 8 items)
        notSure: 'Not sure',               // label for the not-sure tile/option; false to hide it
+       notFound: 'Not found. ...',          // line shown when nothing matches and notSure is false
        childLabel: 'Which plan?',         // question above the child tiles
        childOther: 'Something else: I’ll type it',
        initial: { id: 'o2', child: 'o2-unl' },        // optional, e.g. read from the address after #
@@ -137,11 +138,12 @@
         opts = match(items, input.value, 5);
         var rows = opts.map(function (it, i) { return '<li role="option" id="ltp-o-' + n + '-' + i + '" data-i="' + i + '" aria-selected="false">' + esc(it.name) + '</li>'; });
         if (notSure) rows.push('<li role="option" id="ltp-o-' + n + '-x" data-i="-1" aria-selected="false" class="ltp-soft">' + esc(notSure + ' / not listed') + '</li>');
+        if (!rows.length && o.notFound) rows.push('<li role="presentation" class="ltp-none">' + esc(o.notFound) + '</li>');
         list.innerHTML = input.value ? rows.join('') : ''; list.hidden = !input.value; input.setAttribute('aria-expanded', String(!!input.value)); active = -1; input.removeAttribute('aria-activedescendant');
-        Array.prototype.forEach.call(list.children, function (li) { li.addEventListener('mousedown', function (e) { e.preventDefault(); choose(+li.getAttribute('data-i')); }); });
+        Array.prototype.forEach.call(list.querySelectorAll('[data-i]'), function (li) { li.addEventListener('mousedown', function (e) { e.preventDefault(); choose(+li.getAttribute('data-i')); }); });
       }
       function move(d) {
-        var lis = list.children; if (!lis.length) return;
+        var lis = list.querySelectorAll('[role=option]'); if (!lis.length) return;
         active = (active + d + lis.length) % lis.length;
         Array.prototype.forEach.call(lis, function (li, i) { li.setAttribute('aria-selected', String(i === active)); });
         input.setAttribute('aria-activedescendant', lis[active].id);

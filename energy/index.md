@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/
-Updated: 2026-12-15
+Updated: 2026-12-22
 
 # Pay less for your energy
 
@@ -67,7 +67,7 @@ From 1 January 2027, Ofgem's price cap is 32.69p per kWh plus 54.77p a day for e
 
 Pay less
 
-Updated 15 Dec 2026
+Updated 22 Dec 2026
 
 **Today, 22 Dec:** Octopus Agile averages **28.8p** a kWh.
 

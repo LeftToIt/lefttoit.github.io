@@ -53,6 +53,7 @@
     if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { b.textContent = 'Copied'; });
   });
   function q(k) { var m = location.search.match(new RegExp('[?&]' + k + '=([^&]+)')); return m ? decodeURIComponent(m[1]) : ''; }
+  var NONE = 'Airport not found. Try the city name or 3-letter code. Still missing? Claim on the airline\u2019s own delay form: it works out what you\u2019re owed.';
   function start(items) {
     items.forEach(function (i) { A[i.id] = i; });
     var lt = parseFloat(q('late')); if (lt) $('fd-late').value = lt >= 4 ? '4' : lt >= 3 ? '3' : '2';
@@ -60,9 +61,9 @@
     var f0 = q('from').toLowerCase(), t0 = q('to').toLowerCase();
     // B10: no flight in the link, so open on an example: London Gatwick to Malaga, 4 hours late, UK airline (13 Dec 2026)
     if (!f0 && !t0) { EX = true; f0 = 'lgw'; t0 = 'agp'; if (!q('late')) $('fd-late').value = '4'; }
-    LTIPicker.mount($('fd-from'), { items: items, label: 'Flying from', topTiles: ['lhr', 'lgw', 'man', 'stn', 'bhx', 'edi'], notSure: false,
+    LTIPicker.mount($('fd-from'), { items: items, label: 'Flying from', notFound: NONE, topTiles: ['lhr', 'lgw', 'man', 'stn', 'bhx', 'edi'], notSure: false,
       initial: A[f0] ? { id: f0 } : undefined, onPick: function (it, c, how) { from = it || null; if (how !== 'initial') EX = false; show(); } });
-    LTIPicker.mount($('fd-to'), { items: items, label: 'Flying to', topTiles: ['agp', 'pmi', 'tfs', 'alc', 'fao', 'dub'], notSure: false,
+    LTIPicker.mount($('fd-to'), { items: items, label: 'Flying to', notFound: NONE, topTiles: ['agp', 'pmi', 'tfs', 'alc', 'fao', 'dub'], notSure: false,
       initial: A[t0] ? { id: t0 } : undefined, onPick: function (it, c, how) { to = it || null; if (how !== 'initial') EX = false; show(); } });
     if (A[f0]) from = A[f0]; if (A[t0]) to = A[t0];
     ['fd-late', 'fd-why', 'fd-airline'].forEach(function (id) { $(id).addEventListener('change', function () { EX = false; show(); }); });

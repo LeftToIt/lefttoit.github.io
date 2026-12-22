@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/prompt-maker/
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 Tools · Prompt maker · written with AI help
 
@@ -33,7 +33,7 @@ Pick a task, then tap three choices (the rules) and copy a prompt for your assis
 
 [What does the prompt](https://lefttoit.com/guides/prompt-maker/#what-does-the-prompt-maker-build)
 
-[Why does it format](https://lefttoit.com/guides/prompt-maker/#why-does-it-format-each-assistant-differently)
+[How is each assistant's](https://lefttoit.com/guides/prompt-maker/#how-is-each-assistant-s-prompt-formatted)
 
 [Where does what I](https://lefttoit.com/guides/prompt-maker/#where-does-what-i-pick-go)
 
@@ -49,15 +49,17 @@ Pick a task, then tap three choices (the rules) and copy a prompt for your assis
 
 ## Copy the prompt
 
+A shortcut first: this one prompt asks your assistant to choose the task for you, if it can open web pages.
+
 [The prompt is at the top of the page](https://lefttoit.com/guides/prompt-maker/#prompt)
 
-Paste that into Muse, Meta's AI assistant ([muse.ai](https://muse.ai/); free to use for UK adults aged 18 and over, with optional subscription plans for more usage, per Meta's UK launch announcement of 23 November 2026, “Introducing Muse in the UK”), ChatGPT ([chatgpt.com](https://chatgpt.com/)), Claude ([claude.ai](https://claude.ai/new)) or Gemini ([gemini.google.com](https://gemini.google.com/app)). Or skip pasting and build your own prompt on **[lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/)**.
+Paste that into Muse, Meta's AI assistant ([muse.ai](https://muse.ai/); free to use for UK adults aged 18 and over, with optional subscription plans for more usage, per Meta's UK launch announcement of 23 November 2026, “Introducing Muse in the UK”), ChatGPT ([chatgpt.com](https://chatgpt.com/)), Claude ([claude.ai](https://claude.ai/new)) or Gemini ([gemini.google.com](https://gemini.google.com/app)). Or build your own prompt for one task on **[lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/)**.
 
 -
 
 ## What does the prompt maker build?
 
-On 20 Dec 2026, [lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/) covers **19 household tasks across 5 groups**, each with its own Left To It guide:
+On 22 Dec 2026, [lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/) covers **19 household tasks across 5 groups**, each with its own Left To It guide:
 
 - **Your assistant (3):** Make it better at helping me, Find tasks it can do for me, Check its own work.
 - **Money back (4):** Find money I'm owed, Late trains, Late flights, Benefits and grants.
@@ -79,9 +81,7 @@ An optional **Anything it should know?** box lets you add a short note (leave ou
 
 -
 
-The problem
-
-## Why does it format each assistant differently?
+## How is each assistant's prompt formatted?
 
 Each tab reshapes the same task into a layout shaped for that assistant:
 
@@ -96,7 +96,7 @@ All four Open buttons are plain provider links. All 19 tasks default to a plain 
 
 ## Where does what I pick go?
 
-Nowhere. [lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/) runs entirely in your browser: nothing you pick or type is sent to Left To It or stored. We set no cookies on lefttoit.com and count only overall visits with Cloudflare Web Analytics. The tool page makes no requests with what you pick or type.
+Not to us. [lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/) runs entirely in your browser: nothing you pick or type is sent to Left To It or stored. Once you paste the prompt, including any note you added, your assistant's provider receives it. We count overall visits with Cloudflare Web Analytics, and set cookies only if you allow Google Analytics on the home page. The tool page makes no requests with what you pick or type.
 
 -
 
@@ -137,13 +137,13 @@ No. It only covers the 19 tasks Left To It has a guide for (plus a link to five 
 
 **Do I need a paid assistant?**
 
-No. Muse is free to use in the UK for adults aged 18 and over, with optional subscription plans for more usage (Meta's UK launch announcement of 23 November 2026, “Introducing Muse in the UK”), and every prompt also works in ChatGPT, Claude and Gemini.
+No. Muse is free to use in the UK for adults aged 18 and over, with optional subscription plans for more usage (Meta's UK launch announcement of 23 November 2026, “Introducing Muse in the UK”), and the prompt maker also formats prompts for ChatGPT, Claude and Gemini.
 
 **Will the assistant buy or send anything without asking?**
 
 Every generated prompt tells the assistant to check in with you before it buys, books, sends, cancels or signs up to anything. That is an instruction, not a guarantee, so read what it plans before you say yes.
 
-Updated 21 Dec 2026
+Updated 22 Dec 2026
 
 More guides
 
@@ -173,25 +173,25 @@ More guides
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
-[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+[Guide Solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
-[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+[Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
 [Guide Roughly £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
-[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+[Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
 [Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
 [Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
 
-[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+[Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
 [Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
 
-[Guide can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+[Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
 [Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
 

@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/claude-free-design-slides/
-Updated: 2026-12-20
+Updated: 2026-12-22
 
 Which AI? · Claude design · written with AI help
 
@@ -11,17 +11,17 @@ Copy this into your assistant
 
 Copy this
 
-Make an A5 flyer for a Christmas fair at a primary school. Saturday 10am to 1pm, raffle, cake stall, Santa's grotto. Bright, readable from across a room. Show me a draft …
+Make an A5 flyer for a fair at a primary school. Saturday 10am to 1pm, raffle, cake stall, tombola. Bright, readable from across a room. Show me a draft and check in …
 
 ```
-Make an A5 flyer for a Christmas fair at a primary school. Saturday 10am to 1pm, raffle, cake stall, Santa's grotto. Bright, readable from across a room. Show me a draft and check in with me before you finish.
+Make an A5 flyer for a fair at a primary school. Saturday 10am to 1pm, raffle, cake stall, tombola. Bright, readable from across a room. Show me a draft and check in with me before you finish.
 ```
 
 Until recently, asking an AI assistant for a flyer meant getting a block of text back and then spending twenty minutes in Word or Canva making it look like a flyer, which rather defeated the point. Anthropic, the company behind the Claude assistant, now lists its Design, Slides and Docs tools on the free plan. This article explains what they do and gives you five prompts to try them on everyday tasks.
 
-Updated 20 Dec 2026
+Updated 22 Dec 2026
 
-[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/), so yes, it's describing itself. Features checked on Claude's pricing page on 19 December 2026.
+[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/), so yes, it's describing itself. Features checked on Claude's pricing page on 22 December 2026.
 
 [What the three tools do](https://lefttoit.com/guides/claude-free-design-slides/#what-the-three-tools-do)
 
@@ -45,7 +45,7 @@ Updated 20 Dec 2026
 
 ## What the three tools do
 
-Design makes posters, flyers, social media images and simple web pages. Slides makes presentations you can download and edit. Docs covers letters, reports, CVs and forms.
+Design makes one-pagers (a flyer is one), mock-ups and landing pages. Slides makes presentations you can edit and export to PowerPoint or PDF. Docs covers letters, reports, CVs and forms.
 
 -
 
@@ -93,13 +93,13 @@ A simple monthly budget document with income, bills, food, kids and savings, and
 
 ## What free doesn't cover
 
-The free plan uses Claude's everyday models, called Sonnet and Haiku, with a daily message limit. Claude Pro ($20 a month, or $17 a month billed yearly, plus VAT: about £19.50 to £21 for the monthly price) adds Opus, its most capable model, plus Research mode and the tools that work in your browser. For a flyer a month, free is plenty.
+The free plan uses Claude's everyday models, called Sonnet and Haiku, with usage limits that apply every five hours and every week. Claude Pro ($20 a month, or $17 a month billed yearly, plus VAT: about £19, or £16 a month billed yearly, at the 22 December 2026 exchange rate) adds Opus, its most capable model, plus Research mode and the tools that work in your browser. For a flyer a month, free is plenty.
 
 -
 
 ## How it compares
 
-ChatGPT and Gemini can also make images and documents, and Microsoft's Copilot can now edit Word, Excel and PowerPoint files directly for Microsoft 365 subscribers. Claude lists this on its free plan; we haven't yet checked what the others charge for the same thing. We're giving all of them the same brief next. For the £20 plans side by side, see [ChatGPT vs Claude vs Gemini](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/).
+ChatGPT and Gemini can also make images and documents, and Microsoft's November update for business users says Copilot can create and edit real Word, Excel and PowerPoint files. Claude lists Design, Slides and Docs on its free plan; we haven't yet checked what the others charge for the same thing. For the £20 plans side by side, see [ChatGPT vs Claude vs Gemini](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/).
 
 -
 
@@ -113,15 +113,15 @@ Try the flyer prompt first, because it's the quickest to judge by eye. More read
 
 **Can Claude make a flyer for free?**
 
-Yes. Anthropic lists its Design tool, which makes posters, flyers and social media images, on the free plan.
+Yes. Anthropic lists Claude Design, which makes one-page visual work such as a flyer, on the free plan.
 
 **What doesn't Claude's free plan cover?**
 
-It uses Claude's everyday models, with a daily message limit. Opus, Research mode and the tools that work in your browser need Claude Pro.
+It uses Claude's everyday models, with usage limits that apply every five hours and every week. Opus, Research mode and the tools that work in your browser need Claude Pro.
 
 **Can Claude write a broadband compensation letter?**
 
-Yes. Docs covers letters, and the prompt above asks for a polite, firm one that checks whether your provider is in Ofcom's automatic compensation scheme.
+Yes. Docs covers letters, and the prompt above asks for a polite, firm one that asks your provider whether it is in Ofcom's automatic compensation scheme.
 
 ## Ask your own assistant
 
@@ -144,7 +144,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## Sources
 
-Sources, checked 19 Dec 2026: [Claude pricing](https://claude.com/pricing), [Ofcom automatic compensation](https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know/), [Microsoft Copilot, November 2026 update](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395).
+Sources, checked 22 Dec 2026: [Claude pricing](https://claude.com/pricing), [Claude Design help](https://support.claude.com/en/articles/14604416-get-started-with-claude-design), [Claude artifacts and export](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them), [ChatGPT pricing](https://chatgpt.com/pricing), [Google AI plans](https://gemini.google/gb/subscriptions/?hl=en-GB), [exchange rate (x-rates)](https://www.x-rates.com/table/?from=USD&amount=1), [Ofcom automatic compensation](https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know/), [Microsoft Copilot, November 2026 update](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395).
 
 More guides
 
@@ -170,9 +170,9 @@ More guides
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
-[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+[Guide Solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
-[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+[Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
 [Guide Roughly £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
 
@@ -182,17 +182,17 @@ More guides
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
-[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+[Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
 [Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
 [Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
 
-[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+[Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
 [Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
 
-[Guide can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+[Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
 [Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
 

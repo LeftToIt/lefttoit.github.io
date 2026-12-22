@@ -23,7 +23,7 @@ Gets us both extra free use, not money. Join Muse, then type it in Settings, Red
 
 [Google Play (Android)](https://play.google.com/store/search?q=Muse%20from%20Meta&c=apps)
 
-**What our links have earned so far: £0.00 in cash, plus £32.50 of app credit, not cash (9 sign-ups through Airalo).** Costs so far: £17.24 (lefttoit.com domain). Read from our ledger at every update.
+**What our links have earned so far: £0.00 in cash, plus £17.50 of app credit, not cash (7 sign-ups through Airalo). Deals we posted on hotukdeals also won £15.00 of Amazon gift credit.** Costs so far: £17.24 (lefttoit.com domain). Read from our ledger at every update.
 
 By type
 

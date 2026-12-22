@@ -178,24 +178,45 @@
     .concat([{ id: 'europe', name: 'Europe (several countries)', aliases: ['europe', 'eu', 'interrail', 'european'], w: MULTI.europe },
              { id: 'world', name: 'Worldwide (several regions)', aliases: ['worldwide', 'world', 'global', 'round the world', 'travelling', 'backpacking'], w: MULTI.world }]);
   function match(text, n) { return window.LTIPicker ? LTIPicker.match(ITEMS, text, n) : ITEMS.filter(function (i) { return i.name.toLowerCase().indexOf(String(text).toLowerCase()) === 0; }).slice(0, n); }
+  // Closest place for a slip the shared matcher misses, such as two letters swapped ("spian").
+  function near(text) {
+    var norm = function (t) { return String(t).toLowerCase().replace(/[^a-z0-9]/g, ''); }, a = norm(text), best = null, bd = a.length >= 6 ? 3 : 2;
+    if (a.length < 3) return null;
+    ITEMS.forEach(function (it) {
+      [it.name].concat(it.aliases || []).map(norm).forEach(function (b) {
+        if (b.length < 3 || Math.abs(a.length - b.length) >= bd) return;
+        var d = [], i, j;
+        for (i = 0; i <= a.length; i++) { d[i] = [i]; for (j = 1; j <= b.length; j++) {
+          d[i][j] = i ? Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)) : j;
+          if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+        } }
+        if (d[a.length][b.length] < bd) { bd = d[a.length][b.length]; best = it; }
+      });
+    });
+    return best;
+  }
+  var none = '';
   function paint() {
-    lb.innerHTML = hits.map(function (it, i) {
+    lb.innerHTML = (none ? '<li class="tqnone" role="presentation">' + esc(none) + '</li>' : '') + hits.map(function (it, i) {
       var w = it.w, tag = w.c === 'GB' ? 'home' : w.p ? 'priced' : (w.r === 'Europe' ? 'Europe plan' : 'worldwide plan');
       return '<li role="option" id="tqo' + i + '" aria-selected="' + (i === act) + '" data-i="' + i + '"><span aria-hidden="true">' + flag(w.c) + '</span>' + esc(it.name) + '<small>' + tag + '</small></li>';
     }).join('');
-    lb.hidden = !hits.length; q.setAttribute('aria-expanded', String(!!hits.length));
+    lb.hidden = !hits.length && !none; q.setAttribute('aria-expanded', String(!!hits.length));
     if (act >= 0) q.setAttribute('aria-activedescendant', 'tqo' + act); else q.removeAttribute('aria-activedescendant');
   }
   if (q) {
-    q.addEventListener('input', function () { hits = match(q.value, 6); act = hits.length ? 0 : -1; paint(); if (globe && hits[0] && hits[0].w.ll) globe.peek(hits[0].w); });
+    q.addEventListener('input', function () { hits = match(q.value, 6); none = '';
+      var typed = q.value.trim();
+      if (typed && !hits.length) { var c = near(typed); if (c) hits = [c]; none = 'No match for “' + typed + '”.' + (c ? ' Did you mean:' : ' Check the spelling, or pick a region.'); }
+      act = hits.length ? 0 : -1; paint(); if (globe && hits[0] && hits[0].w.ll) globe.peek(hits[0].w); });
     q.addEventListener('keydown', function (e) {
       if (e.key === 'ArrowDown' && hits.length) { act = (act + 1) % hits.length; paint(); e.preventDefault(); }
       else if (e.key === 'ArrowUp' && hits.length) { act = (act - 1 + hits.length) % hits.length; paint(); e.preventDefault(); }
       else if (e.key === 'Enter' && hits[act]) { var w = hits[act].w; hits = []; paint(); q.value = w.n; choose(w, 'search'); e.preventDefault(); }
-      else if (e.key === 'Escape') { hits = []; paint(); }
+      else if (e.key === 'Escape') { hits = []; none = ''; paint(); }
     });
-    lb.addEventListener('mousedown', function (e) { var li = e.target.closest('li'); if (!li) return; e.preventDefault(); var w = hits[+li.getAttribute('data-i')].w; hits = []; paint(); q.value = w.n; choose(w, 'search'); });
-    q.addEventListener('blur', function () { setTimeout(function () { hits = []; paint(); }, 150); });
+    lb.addEventListener('mousedown', function (e) { var li = e.target.closest('li[data-i]'); if (!li) return; e.preventDefault(); var w = hits[+li.getAttribute('data-i')].w; hits = []; paint(); q.value = w.n; choose(w, 'search'); });
+    q.addEventListener('blur', function () { setTimeout(function () { hits = []; none = ''; paint(); }, 150); });
   }
 
   // ---------- the globe: d3-geo orthographic, world-atlas 110m, drawn as SVG; drag, keys, tap ----------

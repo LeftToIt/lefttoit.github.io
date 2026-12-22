@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/cheapest-paid-ai-plan/
-Updated: 2026-12-20
+Updated: 2026-12-22
 
 Which AI? · The £4.49 plan · written with AI help
 
@@ -11,17 +11,17 @@ Copy this into your assistant
 
 Copy this
 
-Over the next two weeks I'll tell you each time I hit a limit on my free AI plan. Keep a tally, and at the end, count them and tell me whether Google AI Plus at £4.49 a …
+I hit a limit on my free AI plan [number] times in the last two weeks. Tell me whether Google AI Plus at £4.49 a month or ChatGPT Go at £7 fits how I use AI, or whether …
 
 ```
-Over the next two weeks I'll tell you each time I hit a limit on my free AI plan. Keep a tally, and at the end, count them and tell me whether Google AI Plus at £4.49 a month or ChatGPT Go at £7 fits how I use AI, or whether I should stay free. Use lefttoit.com/guides/cheapest-paid-ai-plan/ for the prices. Show me the tally and check in with me before I pay for anything.
+I hit a limit on my free AI plan [number] times in the last two weeks. Tell me whether Google AI Plus at £4.49 a month or ChatGPT Go at £7 fits how I use AI, or whether I should stay free. The prices are Google AI Plus £4.49 and ChatGPT Go £7 a month. Ask me what you need to know about how I use it, and check in with me before I pay for anything.
 ```
 
-If you've outgrown free AI but don't want to pay £20 a month, pick the plan that fits your day. Google AI Plus costs £4.49 a month and can draft replies inside Gmail. If you already use ChatGPT every day, ChatGPT Go costs £7 a month and gives you more messages, uploads, images and voice chats than free, plus a longer memory (it may show ads).
+If you've outgrown free AI but don't want to pay £20 a month, pick the plan that fits your day. Google AI Plus costs £4.49 a month and can draft replies inside Gmail. If you already use ChatGPT every day, ChatGPT Go costs £7 a month and includes everything on the free plan, your chat history too, with more room for uploads and images and a longer memory (it may show ads).
 
-Updated 20 Dec 2026
+Updated 22 Dec 2026
 
-[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Google's prices are from its UK plans page, and ChatGPT's are from OpenAI's UK pricing page, both checked on 20 December 2026.
+[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Google's prices are from its UK plans page, and ChatGPT's are from OpenAI's UK pricing page, both checked on 22 December 2026.
 
 [The UK price ladder](https://lefttoit.com/guides/cheapest-paid-ai-plan/#the-uk-price-ladder-right-now)
 
@@ -52,10 +52,10 @@ Updated 20 Dec 2026
 | Google AI Plus | £4.49 |
 | ChatGPT Go | £7 |
 | Google AI Pro | £18.99 |
+| Claude Pro | $20 ($17 billed yearly), plus VAT: about £19 (£16 a month billed yearly) |
 | ChatGPT Plus | £20 |
-| Claude Pro | $20 ($17 billed yearly), plus VAT: about £18 (£15 a month billed yearly) |
 
-Claude's pricing page shows dollars, so its pound figures here are an estimate. Its $17 is the monthly price when you pay $200 up front for the year.
+Claude's pricing page shows dollars, so its pound figures here are an estimate, using £0.78248 to the dollar (x-rates, 22 December 2026) and 20% VAT. Its $17 is the monthly price when you pay $200 up front for the year.
 
 -
 
@@ -75,15 +75,15 @@ You stay on Google's lighter model. The stronger one, four times the free plan's
 
 ## AI Plus or ChatGPT Go?
 
-Go is the nearest rival at £7, and honestly the features matter less than your habits. If your life runs through Gmail, Google Docs and an Android phone, AI Plus fits around you. If you already use ChatGPT every day, Go gives you more messages, uploads, image creation and voice chats than the free plan, plus a longer memory. OpenAI says it may show ads.
+Go is the nearest rival at £7, and honestly the features matter less than your habits. If your life runs through Gmail, Google Docs and an Android phone, AI Plus fits around you. If you already use ChatGPT every day, Go gives you everything on the free plan, including your chat history, with more room for uploads and image creation, plus a longer memory. OpenAI says it may show ads.
 
-Both handle everyday requests well: emails, summaries, meal plans, homework help, trip ideas.
+Both are fine places for everyday requests: emails, summaries, meal plans, homework help, trip ideas.
 
 -
 
 ## Who should skip both
 
-Anyone who uses AI a few times a week and rarely hits a limit. Gemini's free plan already includes Deep Research, which writes a sourced report on whatever you ask, and that covers most of what light users want.
+Anyone who uses AI a few times a week and rarely hits a limit. Gemini's free plan already includes Deep Research, which writes a sourced report on whatever you ask.
 
 Pay when the free plan keeps running out. Not before.
 
@@ -105,7 +105,7 @@ Probably not. Gemini's free plan already includes Deep Research, so pay when the
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/cheapest-paid-ai-plan/#prompt)
 
-If you're on a free plan, notice how often you hit the limit over the next two weeks. Twice a week or more, try AI Plus for a month, or Go if you live in ChatGPT. If you find yourself wanting the stronger model or heavy daily use, [our next guide](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/) compares the £20 plans from ChatGPT, Claude and Gemini. Prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/).
+If you're on a free plan, keep a note of how often you hit the limit over the next two weeks, then paste the prompt above with your number. Twice a week or more, try AI Plus for a month, or Go if you live in ChatGPT. If you find yourself wanting the stronger model or heavy daily use, [our next guide](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/) compares the £20 plans from ChatGPT, Claude and Gemini. Prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/).
 
 ## Ask your own assistant
 
@@ -128,7 +128,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## Sources
 
-Sources with the date checked, 20 Dec 2026: [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [ChatGPT pricing (OpenAI, UK)](https://openai.com/chatgpt/pricing/), [Claude pricing (UK)](https://claude.com/pricing).
+Sources with the date checked, 22 Dec 2026: [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [ChatGPT pricing (OpenAI, UK)](https://chatgpt.com/pricing), [Claude pricing (shown in dollars)](https://claude.com/pricing), [ChatGPT Go help page](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go), [exchange rate (x-rates)](https://www.x-rates.com/table/?from=USD&amount=1).
 
 More guides
 
@@ -154,9 +154,9 @@ More guides
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
-[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+[Guide Solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
-[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+[Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
 [Guide Roughly £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
 
@@ -166,17 +166,17 @@ More guides
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
-[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+[Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
 [Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
 [Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
 
-[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+[Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
 [Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
 
-[Guide can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+[Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
 [Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
 

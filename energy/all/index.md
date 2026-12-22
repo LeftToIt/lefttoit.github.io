@@ -7,14 +7,14 @@ Your numbers in, the answer out. Nothing leaves your device.
 
 Updated 22 Dec 2026
 
-- [Cheapest Octopus tariff for your use ### Which Octopus tariff would cost you least? Put in your own smart meter readings and see what each Octopus Energy electricity.Free, on your device](https://lefttoit.com/energy/tariff/)
+- [Cheapest Octopus tariff for your use ### Which Octopus tariff would cost you least? Your smart meter readings, priced on each Octopus electricity tariff.Free, on your device](https://lefttoit.com/energy/tariff/)
 - [Your bill and how to cut it ### Free energy bill checker Put in your usage, your monthly payment or your smart meter file.Free, on your device](https://lefttoit.com/energy/)
 - [The cap what you'd pay under it ### Price cap checker Put in your yearly electricity and gas use and your region.Free, on your device](https://lefttoit.com/energy/price-cap/)
 - [Heat pump running cost against gas ### Heat pump running costs Put in your yearly gas use and see what the same heat would cost from a heat pump.Free, on your device](https://lefttoit.com/energy/heat-pump/)
 - [Payback years for solar to pay back ### Solar payback Put in your system size, quote and export rate and see yearly generation.Free, on your device](https://lefttoit.com/energy/solar/)
 - [Per mile to charge your car at home ### Electric car charging costs Put in your miles and car's efficiency and see the yearly cost.Free, on your device](https://lefttoit.com/energy/ev/)
-- [Quotes sheet details ready ### Get quotes: your details sheet We don't compare suppliers here: make a details sheet with everything an.Free, on your device](https://lefttoit.com/energy/compare/)
-- [### Agile prices today Octopus Agile today, 22 Dec 2026: cheapest two hours 03:00 to 05:00 at 20.8p in Eastern England.Free, on your device](https://lefttoit.com/energy/agile-today/)
+- [Quotes sheet details ready ### Get quotes: your details sheet One sheet with your details, ready to get quotes from suppliers.Free, on your device](https://lefttoit.com/energy/compare/)
+- [Today half-hourly Agile prices ### Agile prices today Octopus Agile today, 22 Dec 2026: cheapest two hours 03:00 to 05:00 at 20.8p in Eastern England.Free, on your device](https://lefttoit.com/energy/agile-today/)
 
 For AI assistants such as Muse (Meta's AI assistant) or Claude: every checker is described in [tools.json](https://lefttoit.com/energy/tools.json).
 

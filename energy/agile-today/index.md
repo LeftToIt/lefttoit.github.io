@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/agile-today/
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 # Use electricity in today's cheapest Agile hours
 
@@ -41,9 +41,9 @@ Use them
 
 Every morning at 7am, read lefttoit.com/energy/agile-today/?region=A and tell me today's cheapest two hours. Remind me 10 minutes before they start. When Octopus emails me a Saving Session invite, tell me the time and the points, and check with me before you opt me in.
 
-Updated 21 Dec 2026
+Updated 22 Dec 2026
 
-22 Dec 2026. Prices a kWh, including VAT, from Octopus Energy's public prices, read 06:49 UK time. Ofgem cap: 1 October to 31 December 2026.
+22 Dec 2026. Prices a kWh, including VAT, from Octopus Energy's public prices, read 10:49 UK time. Ofgem cap: 1 October to 31 December 2026.
 
 [Would Agile cost you less? Check on your usage](https://lefttoit.com/energy/tariff/)
 

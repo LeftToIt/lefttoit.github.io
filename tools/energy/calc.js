@@ -184,7 +184,7 @@
       inputs: { miles: miles, milesPerKwh: mpk, chargeLoss: loss }, chargingKwh: r0(kwh), options: out,
       notes: ['Home charging only. Assumes ' + Math.round((1 - loss) * 100) + '% charging efficiency (' + Math.round(loss * 100) + '% lost between plug and battery).'] };
     if (o.offPeak) res.notes.push('Assumes all home charging is at the off-peak rate. EV tariffs have their own daytime rate for the rest of the home, which can be higher than the cap: the Octopus tariff checker prices both on your usage.');
-    if (o.mpg && o.fuelPence) {
+    if (num(o.fuelPence, 0) > 0) { // a typed fuel price is enough: 45 mpg unless another figure is given
       var litres = miles / num(o.mpg, 45) * 4.54609, fuel = litres * num(o.fuelPence, 0) / 100;
       res.petrol = { mpg: num(o.mpg, 45), pencePerLitre: num(o.fuelPence, 0), yearGBP: r0(fuel), pencePerMile: r2(fuel * 100 / miles) };
     }

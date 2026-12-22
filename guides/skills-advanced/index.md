@@ -61,7 +61,7 @@ Two assistants agreeing is not proof, because they can make the same mistake, so
 
 Updated 22 Dec 2026
 
-The three: a way to prepare a list of tasks while you are away, a way to get a second opinion on an answer that matters, and a way to split a big task into checked pieces. None of them is about one subject, so you can try them on money admin, planning or research. They sit alongside our [five money skills](https://lefttoit.com/guides/skills/).
+The three: a way to prepare a list of tasks while you are away, a way to get a second opinion on an answer that matters, and a way to split a big task into checked pieces. None of them is about one subject, so you can try them on money admin, planning or research. They sit alongside our [seven money skills](https://lefttoit.com/guides/skills/).
 
 Between them they teach four habits that are meant to stop an assistant guessing: get a plan you approve first, check each step before the next, settle facts on the official page, and finish with one honest report that says what is not verified.
 
@@ -222,7 +222,7 @@ You decide
 
 ## Next: start with the money skills
 
-All three files are free, carry no paid links, and can be copied or downloaded. The [five money skills](https://lefttoit.com/guides/skills/) cover Delay Repay, flight claims, subscriptions, renewals and energy, each with its own Copy box.
+All three files are free, carry no paid links, and can be copied or downloaded. The [seven money skills](https://lefttoit.com/guides/skills/) cover Delay Repay, flight claims, forgotten subscriptions, contract renewals, your energy tariff, money you are owed, and expiring points and vouchers, each with its own Copy box.
 
 Written with Claude, Anthropic's AI assistant. The test results are from our own runs.
 
@@ -261,7 +261,7 @@ Yes. It is plain text. Change the steps to suit you, and keep any rule that says
 
 More guides
 
-[Next in the story when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+[Next in the story When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
@@ -287,9 +287,9 @@ More guides
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
-[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+[Guide Solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
 
-[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+[Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
 [Guide Roughly £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
 
@@ -301,11 +301,11 @@ More guides
 
 [Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
 
-[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+[Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
 [Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
 
-[Guide can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+[Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
 [Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
 
@@ -363,6 +363,6 @@ More guides
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
-**Done? Next:**[Start with the five money skills](https://lefttoit.com/guides/skills/)
+**Done? Next:**[Start with the seven money skills](https://lefttoit.com/guides/skills/)
 
 [Find the rest of what you're owed](https://lefttoit.com/guides/find-money-owed/)

@@ -11,6 +11,13 @@
 
   function gbp(n) { return '£' + (Math.round(n * 100) % 100 ? n.toFixed(2) : String(Math.round(n))); }
   function dataText(gb) { return gb >= 9999 ? 'Unlimited data' : gb + 'GB data'; }
+  // A typed price: "£20" and "25,50" are fine (a comma is the decimal point); a minus sign is refused.
+  function money(t) {
+    t = String(t || '');
+    if (/[-\u2212]/.test(t)) return { v: '', bad: true };
+    return { v: t.replace(/,/g, '.').replace(/[^0-9.]/g, ''), bad: false };
+  }
+  var NO_MINUS = 'Enter a price of £0 or more, without a minus sign.';
   var SHORT = { 'Community Fibre Mobile': 'Community Fibre' };
   function termText(d) { return d.term_months === 1 ? '30-day plan' : d.term_months + '-month contract'; }
 
@@ -174,7 +181,14 @@
     this.$ = function (sel) { return root.querySelector(sel); };
     this.$$ = function (sel) { return Array.prototype.slice.call(root.querySelectorAll(sel)); };
     var nowIn = this.$('[name=now]');
-    if (nowIn) { nowIn.value = this.s.now; nowIn.addEventListener('input', function () { self.s.now = nowIn.value.replace(/[^0-9.]/g, ''); self.update(); }); }
+    if (nowIn) {
+      var bad = document.createElement('p');
+      bad.className = 'hint nowbad'; bad.setAttribute('role', 'alert'); bad.hidden = true; bad.textContent = NO_MINUS;
+      nowIn.parentNode.insertBefore(bad, nowIn.nextSibling);
+      this.readNow = function (text) { var m = money(text); self.s.now = m.v; bad.hidden = !m.bad; };
+      nowIn.value = this.s.now; this.readNow(this.s.now);
+      nowIn.addEventListener('input', function () { self.readNow(nowIn.value); self.update(); });
+    }
     var netIn = this.$('[name=net]');
     if (netIn) { netIn.value = this.s.net; netIn.addEventListener('change', function () { self.s.net = netIn.value; self.update(); }); }
     this.$$('[data-set]').forEach(function (b) {
@@ -363,6 +377,7 @@
       ['intro','esim','roaming','cashback'].forEach(function(k) { c.s[k]=h[k]==='1'; });
       ['now','cur','type','end'].forEach(function(k) { c.s[k]=h[k] || ''; });
       ['net','now','end'].forEach(function(k) { var i=c.$('[name='+k+']'); if (i) i.value=c.s[k]; });
+      if (c.readNow) c.readNow(c.s.now);
       var custom=c.$('[name=need_custom]'); if (custom) custom.value=GBS.indexOf(+c.s.need)===-1 ? c.s.need : '';
       if (c.picker && c.s.cur) { if (c.s.cur==='unsure') c.picker.set(null,null,'not-sure'); else c.picker.set(c.s.cur); }
       else if (c.picker && c.net0) c.picker.clear();
@@ -380,13 +395,14 @@
       var r = RISES[net.value]; band.innerHTML = r.bands.map(function (b, i) { return '<option value="' + i + '">' + esc(b[0]) + '</option>'; }).join(''); run();
     };
     var run = function () {
-      var r = RISES[net.value], b = r.bands[+band.value || 0], p = parseFloat(pay.value);
+      var r = RISES[net.value], b = r.bands[+band.value || 0], m = money(pay.value), p = parseFloat(m.v);
       var two = function (a, c) { out.innerHTML = '<span class="l1">' + esc(a) + '</span><span class="l1">' + (c ? esc(c) : '&nbsp;') + '</span>'; };
       if (typeof b[1] === 'string') { two('Set per plan'); note.textContent = cap(b[1]) + '. ' + r.note; return; }
       if (b[1] === 0) { two('No rise'); note.textContent = r.note; return; }
       if (b[1] === null) { two('No set amount'); note.textContent = r.note; return; }
       two('+' + gbp(b[1]) + ' a month', p > 0 ? gbp(p) + ' becomes ' + gbp(p + b[1]) : '');
       note.textContent = (p > 0 ? 'That’s ' + gbp(b[1] * 12) + ' more a year. ' : '') + r.note;
+      if (m.bad) note.textContent = NO_MINUS;
     };
     net.addEventListener('change', fill); band.addEventListener('change', run); pay.addEventListener('input', run); fill();
   }
