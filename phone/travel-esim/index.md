@@ -231,4 +231,6 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Look at lefttoit.com/phone/travel-esim/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
 
-**Done? Next:**[Compare UK SIM-only plans](https://lefttoit.com/phone/)
+**Done? Next:**[Check the Airalo referral offer](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Compare UK SIM-only plans](https://lefttoit.com/phone/)

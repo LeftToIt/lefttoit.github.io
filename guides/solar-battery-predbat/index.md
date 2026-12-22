@@ -313,7 +313,9 @@ More guides
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
-**Done? Next:**[Octopus Flux](https://octopus.energy/smart/flux/)
+**Done? Next:**[Check payback for your own solar quote](https://lefttoit.com/energy/solar/)
+
+[Octopus Flux](https://octopus.energy/smart/flux/)
 
 [Predbat docs](https://springfall2008.github.io/batpred/)
 

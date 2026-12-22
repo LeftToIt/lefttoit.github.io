@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/flight-delay/
-Updated: 2026-12-14
+Updated: 2026-12-22
 
 # Get up to £520 back for a late flight
 
@@ -108,6 +108,8 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Look at lefttoit.com/flight-delay/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
 
-**Next:**[Train late too? Delay Repay](https://lefttoit.com/guides/find-money-owed/)
+**Next:**[Draft a flight delay claim](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Train late too? Delay Repay](https://lefttoit.com/guides/delay-repay-monthly/)
 
 [CAA: delays and how to complain](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/)

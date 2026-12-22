@@ -1,8 +1,12 @@
 Source: https://lefttoit.com/tools-directory/
-Updated: 2026-12-17
+Updated: 2026-12-22
 
 # Tools
 
+- [Energy bill Check what you pay for gas and electricity.](https://lefttoit.com/energy/)
+- [Solar payback See how long a solar quote could take to pay for itself.](https://lefttoit.com/energy/solar/)
+- [SIM-only deals Compare the total cost of phone plans.](https://lefttoit.com/phone/)
+- [Travel eSIMs Compare data plans by destination and trip length.](https://lefttoit.com/phone/travel-esim/)
 - [Prompt maker The right prompt for Muse, ChatGPT, Claude or Gemini.](https://lefttoit.com/prompt-maker/)
 - [Sign-up bonuses The bonuses you haven't claimed yet.](https://lefttoit.com/bonuses/)
 - [Easy wins Codes and freebies that take 5 minutes.](https://lefttoit.com/easy/)

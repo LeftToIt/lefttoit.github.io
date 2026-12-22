@@ -277,4 +277,8 @@ More guides
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
-**Done? Next:**[Open Muse](https://muse.ai/)
+**Done? Next:**[Check for subscriptions you still pay for](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Find old accounts](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Open Muse](https://muse.ai/)
