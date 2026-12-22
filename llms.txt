@@ -26,6 +26,10 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [Check what your broadband provider owes you](https://lefttoit.com/guides/broadband-compensation/): Ofcom's automatic compensation amounts from 1 April 2026, a checker that turns dates into pounds, the providers signed up, and a prompt that searches email for unpaid claims.
 - [Energy suppliers owe £40 for each missed deadline](https://lefttoit.com/guides/energy-supplier-compensation/): the deadlines in law for switching, final bills, refunds, meters and visits in England, Wales and Scotland, and a prompt that searches email for misses.
 
+## Bills
+
+- [£100 Household Energy Payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/): England's one-off payment for council tax bands A to D, who is paid automatically, who must give bank details by 1 March 2027, and a prompt that searches email for the council's letters.
+
 ## Part 1: Muse's menu
 
 - [Muse's menu: 12 tasks it will offer you](https://lefttoit.com/guides/muse-menu/): The tasks Muse suggests itself (Ideas tab, or "What can you help me with?"), from Meta's own pages, each with one line and a prompt that ends on a check-in.
