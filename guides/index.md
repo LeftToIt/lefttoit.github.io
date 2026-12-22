@@ -39,7 +39,7 @@ Start here
 
 New to Muse? Start with the code and the tasks Muse offers itself.
 
-- [48 hrs to redeem the code ### Muse invite code Our code How to redeem a Muse invite code in the UK.Start here](https://lefttoit.com/guides/muse-invite-code/)
+- [48 hrs to redeem the code ### Muse invite code How to redeem a Muse invite code in the UK: where to type it (Settings, Redeem invite code), the 48-hour window.Start here](https://lefttoit.com/guides/muse-invite-code/)
 - [1 prompt old accounts in your inbox, with delete pages ### Old accounts sweep My Proton referral link. A copy-and-paste prompt that has your AI assistant list every account that has your email.Privacy](https://lefttoit.com/guides/old-accounts-sweep/)
 - [12 tasks Muse offers you itself ### Muse's own menu of 12 tasks The 12 tasks Muse, Meta's AI assistant, offers you itself, on one page. One line each and a prompt that gets the most from it. UK.Part 1](https://lefttoit.com/guides/muse-menu/)
 
@@ -104,8 +104,8 @@ Codes
 
 Each code page says what you get, what I get, and the task to give your assistant before you buy.
 
-- [£2.50 off your first eSIM ### Airalo referral code Our code Airalo referral code for UK travellers: about £2.50 off your first eSIM.Airalo](https://lefttoit.com/guides/airalo-referral-code/)
-- [£5 off a first Tapo order ### Tapo referral code Our code Tapo referral code UK: £5 off a first order of £40+ at uk.store.tapo.com.Tapo](https://lefttoit.com/guides/tapo-referral-code/)
+- [£2.50 off your first eSIM ### Airalo referral code Airalo referral code for UK travellers: about £2.50 off your first eSIM.Airalo](https://lefttoit.com/guides/airalo-referral-code/)
+- [£5 off a first Tapo order ### Tapo referral code Tapo referral code UK: £5 off a first order of £40+ at uk.store.tapo.com.Tapo](https://lefttoit.com/guides/tapo-referral-code/)
 
 Tasks and builds
 
