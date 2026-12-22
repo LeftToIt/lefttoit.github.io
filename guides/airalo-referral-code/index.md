@@ -141,7 +141,7 @@ Read lefttoit.com/guides/airalo-referral-code/, then find the cheapest eSIM data
 
 ## Get next week's task.
 
-- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [By email](https://lefttoit.beehiiv.com/subscribe)
 - [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
 - [Threads @left.to.it](https://www.threads.com/@left.to.it)
 - [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
@@ -170,7 +170,7 @@ More guides
 
 [Next in the story Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
 
-[Guide Money owed, late trains, forgotten subscriptions: ask AI to help](https://lefttoit.com/guides/new-to-ai/)
+[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 

@@ -16,7 +16,7 @@ Copy this
 Search my email for flight bookings, then for any delay or cancellation emails about them. For each flight, find the airline, route, date and how late I landed, and …
 
 ```
-Search my email for flight bookings, then for any delay or cancellation emails about them. For each flight, find the airline, route, date and how late I landed, and check it against the CAA's rules at caa.co.uk: does UK law cover it, was it 3+ hours late or cancelled under 14 days before, and did the airline blame extraordinary circumstances? Work out what I'm owed per person using the CAA's amounts, and link the airline's own claim form. List them, best first, then check in with me.
+Search my email for flight bookings, then for any delay or cancellation emails about them. For each flight, find the airline, route, date and how late I landed, and check it against the CAA's rules at caa.co.uk: does UK law cover it, was it 3+ hours late or cancelled under 14 days before, and did the airline blame extraordinary circumstances? Leave out flights more than six years old (five if I live in Scotland). Work out what I'm owed per person using the CAA's amounts, and link the airline's own claim form. List them, best first, then check in with me.
 ```
 
 How to ask Dots
@@ -26,7 +26,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again each month. Search my email for flight bookings, then for any delay or cancellation emails about them. For each flight, find the airline, route, date and how late I landed, and check it against the CAA's rules at caa.co.uk: does UK law cover it, was it 3+ hours late or cancelled under 14 days before, and did the airline blame extraordinary circumstances? Work out what I'm owed per person using the CAA's amounts, and link the airline's own claim form. List them, best first, then check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Make this an ongoing dot and run it now, then again each month. Search my email for flight bookings, then for any delay or cancellation emails about them. For each flight, find the airline, route, date and how late I landed, and check it against the CAA's rules at caa.co.uk: does UK law cover it, was it 3+ hours late or cancelled under 14 days before, and did the airline blame extraordinary circumstances? Leave out flights more than six years old (five if I live in Scotland). Work out what I'm owed per person using the CAA's amounts, and link the airline's own claim form. List them, best first, then check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
 [The problem](https://lefttoit.com/guides/flight-delay-claim/#problem)
@@ -87,7 +87,7 @@ They usually charge "a significant proportion of the compensation", says the [CA
 
 ## The catch
 
-Six years is the window for the free complaint schemes, five if you live in Scotland ([CAA, ADR, checked 13 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/)). Old emails may be gone, so older flights can be harder to prove.
+Old flights run out of time. The free complaint schemes take the last six years, five if you live in Scotland, and need your complaint within 12 months of the airline's final reply ([CAA, ADR, checked 22 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/)). The CAA's own team won't take one with less than a year left to go to court ([CAA, checked 22 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-the-caa-can-help/)). Old emails may be gone, so older flights can be harder to prove.
 
 -
 
@@ -133,7 +133,7 @@ Put in your flight and see what you're owed: **[lefttoit.com/flight-delay/ →](
 
 **How far back can I claim?**
 
-The free complaint schemes take cases from the last six years, five in Scotland.
+Six years in England and Wales, five in Scotland. Don't leave it: some routes close sooner.
 
 **Does the assistant send the claim for me?**
 
@@ -163,7 +163,7 @@ Read lefttoit.com/guides/flight-delay-claim/ and do this task for me: Flight del
 
 ## Get next week's task.
 
-- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [By email](https://lefttoit.beehiiv.com/subscribe)
 - [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
 - [Threads @left.to.it](https://www.threads.com/@left.to.it)
 - [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
@@ -186,11 +186,11 @@ More guides
 
 [Next in the story Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
-[Guide Money owed, late trains, forgotten subscriptions: ask AI to help](https://lefttoit.com/guides/new-to-ai/)
+[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 50**
+**Show all 54**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -260,6 +260,8 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
+[Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
@@ -285,6 +287,12 @@ More guides
 [Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+
+[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [All guides](https://lefttoit.com/guides/)
 

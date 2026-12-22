@@ -57,13 +57,13 @@ Tap something above to see its tasks.
 Hi. I'd like your help with 2 tasks.
 
 1. Get back the money I'm owed
-   - Search my email from the last 2 years for refunds, cashback, delay pay, deposits and credits I never claimed or that never arrived.
-   - Work out what each is worth and the deadline to claim it.
+   - Search my email from the last 2 years for refunds, cashback, delay pay, deposits and credits I never claimed or that never arrived. For late trains, only the last 28 days.
+   - Work out what each is worth and the deadline to claim it. Leave out any that have closed.
    - Draft the claim or chase message for each one.
    Show me: A list with the amount, who owes it and the deadline, biggest first.
 
 2. Find missed Delay Repay claims in your email
-   - Find my train tickets and journeys in my email.
+   - Find my train tickets and journeys from the last 28 days in my email.
    - Check each one against the train company's Delay Repay rules (15 or 30 minutes late, depending on the company).
    - Draft eligible claims for my review. Never submit them.
    Show me: Each late journey with the amount I can claim and its deadline.
@@ -153,6 +153,8 @@ Same price either way.
 
 Ad [DiscoverCars AI Search with our link](https://www.discovercars.com/uk/ai-search?a_aid=lefttoit)
 
+[or go to DiscoverCars AI Search directly](https://www.discovercars.com/uk/ai-search)
+
 - **A restaurant table**[Table booking guide](https://lefttoit.com/guides/book-a-table/)
 - **Junk email**[Unsubscribe guide](https://lefttoit.com/guides/unsubscribe-sweep/)
 - **Old accounts**[Old accounts guide](https://lefttoit.com/guides/old-accounts-sweep/)
@@ -185,13 +187,13 @@ Start with the prompt
 ### Check what your assistant can access.
 
 ```
-Search my connected email from the last three years for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for.
+Search my connected email for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for.
 ```
 
 **Read the whole prompt**
 
 ```
-Search my connected email from the last three years for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. List each with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first.
+Search my connected email for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. Start with trains from the last 28 days (claims usually close after that), then look back three years for the rest, and six for flights (five in Scotland). List each claim still open with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first.
 ```
 
 To search your inbox, your assistant needs email access you approve. If it cannot search email, find the booking and delay emails yourself and share only the relevant details.

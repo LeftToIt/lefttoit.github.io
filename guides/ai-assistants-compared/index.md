@@ -37,7 +37,7 @@ Make this an ongoing dot and run it now, then again each month. Tell me exactly 
 
 Muse is Meta's free AI assistant in the UK.
 
-MuseMeta. Free
+MuseMeta. Free to a limit
 
 £0
 
@@ -53,13 +53,13 @@ ChatGPTDots, Plus
 
 £20
 
-Grok Botwith SuperGrok
+Grok BotGrok Premium, plus tax
 
-£30
+$30
 
 Cost a month in the UK, cheapest first. Meta, Amazon, Microsoft, OpenAI and xAI prices
 
-Cost a month in the UK, cheapest first. [Meta, Amazon, Microsoft, OpenAI and xAI prices](https://www.microsoft.com/en-gb/copilot/pricing/individuals) (checked 13 Dec)
+Cost a month in the UK, cheapest first. [Meta, Amazon, Microsoft, OpenAI and xAI prices](https://www.microsoft.com/en-gb/copilot/pricing/individuals) (checked 22 Dec)
 
 **Figures**
 
@@ -69,9 +69,9 @@ Cost a month in the UK, cheapest first. [Meta, Amazon, Microsoft, OpenAI and xAI
 | Alexa+ | £8.99 |
 | Copilot | £18.99 |
 | ChatGPT | £20 |
-| Grok Bot | £30 |
+| Grok Bot | $30 |
 
-These are assistants that do tasks for you, not just chat: they check, book, buy and follow up, asking you first. Checked 13 December 2026.
+These are assistants that do tasks for you, not just chat: they check, book, buy and follow up, asking you first. Checked 22 December 2026.
 
 Updated 22 Dec 2026
 
@@ -83,13 +83,13 @@ The problem
 
 | Assistant | In the UK? | Cost a month | What it does for you |
 | --- | --- | --- | --- |
-| Muse (Meta) | Yes | Free | Keeps working after you close it: browses, emails, books and buys, asking first |
+| Muse (Meta) | Yes | Free up to a limit; paid from $20 | Keeps working after you close it: browses, emails, books and buys, asking first |
 | Alexa+ (Amazon) | Yes, since March 2026 | Free with Prime (£8.99), or £19.99 | Books tables, orders from Amazon, runs your smart home |
-| Copilot (Microsoft) | Yes. Tasks is a waitlist preview | Free with limits; tasks with 365 Premium, £18.99 | Books appointments and cancels unused subscriptions, asking first |
+| Copilot (Microsoft) | Yes. Copilot Tasks is becoming Cowork, in preview | Free with limits; Cowork with 365 Premium, £18.99 | Drafts and sends email, manages your calendar and files, asking before sensitive actions |
 | ChatGPT Dots (OpenAI) | Yes, since 2 Dec | With Plus, £20 | Always-on assistant that carries tasks on in the background and chases goals like price-match refunds |
 | Claude Cowork (Anthropic) | Yes | With Claude Pro, $20 ($17 billed yearly), plus tax | Works through files and apps on your computer |
 | Claude Duet (Anthropic) | Not yet ("next") | Paid Claude plans | Checks your email and diary, picks up tasks |
-| Grok Bot (xAI) | Yes | With SuperGrok, £30 | Runs scheduled tasks on its own cloud computer |
+| Grok Bot (xAI) | Yes | With Grok Premium, $30 plus tax | Runs scheduled tasks on its own cloud computer |
 | Gemini Task (Google) | No | Google AI Pro and up | Background tasks, shopping and booking |
 | Personal Computer (Perplexity) | Yes, Mac app | Free app; tasks use Pro credits ($20) | Works in the background on a Mac across files, apps and the web |
 | Manus | Yes | Free plan; Pro from $20 | Long research and booking tasks on its own cloud computer |
@@ -105,7 +105,7 @@ Prices in $ are billed in US dollars, so the pound figure moves with the exchang
 
 - **Free, today:** Muse. Nothing to pay, just a Meta account.
 - **Already pay for Prime:** try Alexa+ for bookings and Amazon orders.
-- **Already pay for ChatGPT Plus, Claude Pro or SuperGrok:** use the one you pay for.
+- **Already pay for ChatGPT Plus, Claude Pro or Grok Premium:** use the one you pay for.
 - **Happy to tinker:** OpenClaw is free and runs on your own computer.
 - **Want two:** one does the task, the other checks it. We use Muse and Claude.
 
@@ -115,7 +115,7 @@ Choosing between the big three paid plans? [ChatGPT vs Claude vs Gemini: which �
 
 ## Where do these facts come from?
 
-Read 13 December 2026: [Muse plans (Meta help)](https://www.meta.com/help/subscriptions/1021145227643680/), [Alexa+ in the UK (TechRadar, 19 Mar)](https://www.techradar.com/home/smart-home/tough-night-for-chelsea-mate-amazon-alexa-has-arrived-in-the-uk-and-its-got-more-than-just-a-british-accent), [Alexa+ price and Prime (GB News)](https://www.gbnews.com/tech/amazon-alexa-plus-uk-release-date-price), [Copilot UK prices (Microsoft)](https://www.microsoft.com/en-gb/copilot/pricing/individuals), [Copilot Tasks (Microsoft)](https://www.microsoft.com/en-us/microsoft-copilot/blog/?p=7226), [dots reaches the UK (9to5Google, 2 Dec)](https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/), [Claude Pro and Cowork UK prices](https://aitoolsreview.co.uk/insights/claude-cowork-pricing), [Duet opens in 150 countries, UK "next" (9to5Mac, 10 Dec)](https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries), [Grok Bot plans (Engadget)](https://engadget.com/2309308/spacexai-grok-bot-availability-plans), [Gemini Task countries (Google help)](https://support.google.com/gemini/answer/17094507?hl=en-GB), [Personal Computer for all Macs (Perplexity)](https://perplexity.ai/hub/blog/personal-computer-is-available-to-all-mac-users), [Manus prices (Manus help)](https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus), [Poke review (Unite.AI)](https://www.unite.ai/poke-review/), [Lindy prices](https://lindy.ai/pricing), [OpenClaw](https://openclaw.ai/).
+Read 22 December 2026: [Muse plans (Meta help)](https://www.meta.com/help/subscriptions/1021145227643680/), [Alexa+ in the UK (TechRadar, 19 Mar)](https://www.techradar.com/home/smart-home/tough-night-for-chelsea-mate-amazon-alexa-has-arrived-in-the-uk-and-its-got-more-than-just-a-british-accent), [Alexa+ price and Prime (GB News)](https://www.gbnews.com/tech/amazon-alexa-plus-uk-release-date-price), [Copilot UK prices (Microsoft)](https://www.microsoft.com/en-gb/copilot/pricing/individuals), [Copilot Cowork for personal accounts (Microsoft)](https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-cowork), [dots reaches the UK (9to5Google, 2 Dec)](https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/), [Claude Pro and Cowork UK prices](https://aitoolsreview.co.uk/insights/claude-cowork-pricing), [Duet opens in 150 countries, UK "next" (9to5Mac, 10 Dec)](https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries), [Grok plans and pricing](https://grok.com/pricing), [Gemini Task countries (Google help)](https://support.google.com/gemini/answer/17094507?hl=en-GB), [Personal Computer for all Macs (Perplexity)](https://perplexity.ai/hub/blog/personal-computer-is-available-to-all-mac-users), [Manus prices (Manus help)](https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus), [Poke review (Unite.AI)](https://www.unite.ai/poke-review/), [Lindy prices](https://lindy.ai/pricing), [OpenClaw](https://openclaw.ai/).
 
 -
 
@@ -133,7 +133,7 @@ Then give it a first task: **[find money you're owed →](https://lefttoit.com/g
 
 **Which personal AI assistant is free in the UK?**
 
-Muse, from Meta: no fee for UK adults, just a Meta account. Manus has a free plan with daily credits. OpenClaw is free too, but you run it yourself and pay for the AI model.
+Muse, from Meta: free for UK adults up to a usage limit, just a Meta account. Manus has a free plan with daily credits. OpenClaw is free too, but you run it yourself and pay for the AI model.
 
 **Is Alexa+ free in the UK?**
 
@@ -153,7 +153,7 @@ No. Google's help page lists the UK as excluded.
 
 **Is Grok Bot in the UK?**
 
-Yes, with SuperGrok: £30 a month or £300 a year.
+Yes, with Grok Premium: $30 a month plus tax.
 
 **Checked today, 22 Dec:** Muse's sign-up page works.
 
@@ -171,7 +171,7 @@ Read lefttoit.com/guides/ai-assistants-compared/ and do this task for me: AI ass
 
 ## Get next week's task.
 
-- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [By email](https://lefttoit.beehiiv.com/subscribe)
 - [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
 - [Threads @left.to.it](https://www.threads.com/@left.to.it)
 - [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
@@ -182,27 +182,27 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## Key facts
 
-**TL;DR:** Ten of these 13 work in the UK, and Muse is free with nothing else to pay (Manus has a free plan too, with daily limits).
+**TL;DR:** Ten of these 13 work in the UK, and Muse is free up to a usage limit (Manus has a free plan too, with daily limits).
 
 **More**
 
-Alexa+ comes with Prime (£8.99 a month), ChatGPT Dots with Plus (£20) and Grok Bot with SuperGrok (£30). Claude Duet and Gemini Task aren't here yet.
+Alexa+ comes with Prime (£8.99 a month), ChatGPT Dots with Plus (£20) and Grok Bot with Grok Premium ($30). Claude Duet and Gemini Task aren't here yet.
 
 Time 4 minutes to read
 
 Needs Nothing
 
-Cost Muse is free; most others come with a paid plan
+Cost Muse is free to start; most others come with a paid plan
 
 More guides
 
 [Next in the story Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide Money owed, late trains, forgotten subscriptions: ask AI to help](https://lefttoit.com/guides/new-to-ai/)
+[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 50**
+**Show all 54**
 
 [Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
@@ -272,6 +272,8 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
+[Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
@@ -297,6 +299,12 @@ More guides
 [Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+
+[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [All guides](https://lefttoit.com/guides/)
 

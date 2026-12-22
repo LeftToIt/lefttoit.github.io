@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/price-cap/
-Updated: 2026-12-15
+Updated: 2026-12-22
 
 # See your energy bill under the January price cap
 
@@ -13,7 +13,7 @@ Updated: 2026-12-15
 
 [Ask your own assistant](https://lefttoit.com/energy/price-cap/#ask-your-own-assistant)
 
-Price cap up 26% from 1 January. See your own bill.
+That is £443 (26%) more than October to December for the same use, paying by Direct Debit. See your own bill.
 
 -
 
@@ -52,7 +52,7 @@ kWh: the energy units on your bill. Standing charge: the daily fee.
 
 Your bill
 
-From 1 January 2027, Ofgem's price cap is 32.69p per kWh plus 54.77p a day for electricity, and 10.96p per kWh plus 29.65p a day for gas (Great Britain average, Direct Debit). A typical home pays about **£2,166 a year for electricity and gas together** (2,500 kWh of electricity and 9,500 kWh of gas); the same use cost £1,723 under the 1 October to 31 December 2026 cap, so that is £443 more (26%). Worked out 14 December 2026 from Ofgem's published figures.
+From 1 January 2027, Ofgem's price cap is 32.69p per kWh plus 54.77p a day for electricity, and 10.96p per kWh plus 29.65p a day for gas (Great Britain average, Direct Debit). A typical home pays about **£2,166 a year for electricity and gas together** (2,500 kWh of electricity and 9,500 kWh of gas); the same use cost £1,723 under the 1 October to 31 December 2026 cap, so that is £443 more (26%). Worked out 22 December 2026 from Ofgem's published figures.
 
 -
 
@@ -60,7 +60,7 @@ Pay less
 
 **Cut it:** [compare Octopus tariffs on your usage](https://lefttoit.com/energy/tariff/), or [switch supplier (Ofgem)](https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/switch-your-home-energy-supplier).
 
-Updated 15 Dec 2026
+Updated 22 Dec 2026
 
 Oct to Dec
 
@@ -74,7 +74,7 @@ From 1 Jan
 
 Energy price cap, typical home. Ofgem
 
-Energy price cap, typical home. [Ofgem](https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027) (checked 12 Dec)
+Energy price cap, typical home. [Ofgem](https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027) (checked 19 Dec)
 
 **Figures**
 

@@ -5,7 +5,7 @@ Checked 22 Dec 2026
 
 # How much will my phone bill go up in April?
 
-**+£2.50 a month** on EE, O2 and Vodafone; **+£1.80 to £2.30** on Three.
+Newer plans: **+£2.50 a month** on EE, O2 and most Vodafone; **+£1.80 to £2.30** on Three. Older EE plans differ.
 
 [Deals](https://lefttoit.com/phone/april-price-rise/#compare)
 
@@ -64,7 +64,7 @@ Cheapest verified offers |
 
 **How much will my phone bill go up in April 2027?**
 
-Most big networks add a set amount: £2.50 a month on EE, O2 and most Vodafone plans, £1.80 to £2.30 on Three. 30-day plans have no set rise.
+Most big networks add a set amount: £2.50 a month on EE plans taken out from 31 July 2025 (£1.50 for 10 April 2024 to 30 July 2025), O2 airtime plans with calls and most Vodafone plans, £1.80 to £2.30 on Three. Most 30-day plans have no set rise.
 
 **Can I leave my phone contract because of the April price rise?**
 

@@ -110,3 +110,18 @@
     targets.forEach(function (t) { if (t) io.observe(t); });
   }
 })();
+
+/* First screen (22 Dec 2026). html.lti-top: not scrolled yet. html.lti-used: the visitor has picked something.
+   shell.css keeps the stuck bottom bars out of the way until one of those changes. Also shortens one menu label for phones. */
+(function () {
+  var root = document.documentElement;
+  function top() { root.classList.toggle('lti-top', window.scrollY < 8); }
+  addEventListener('scroll', top, { passive: true }); addEventListener('pageshow', top); top();
+  function used(e) { if (e.target.closest && e.target.closest('main') && e.target.closest('button,select,label,input[type=checkbox],input[type=radio],input[type=range]')) root.classList.add('lti-used'); }
+  document.addEventListener('click', used, true); document.addEventListener('change', used, true);
+  var a = document.querySelector('.lti-nav>a[href="/links/"]'), t = a && a.lastChild;
+  if (t && t.nodeType === 3 && t.nodeValue === 'Codes and links') {
+    var w = document.createElement('span'), s = document.createElement('span'); s.className = 'lti-long'; s.textContent = ' and links';
+    w.textContent = 'Codes'; w.appendChild(s); a.replaceChild(w, t);
+  }
+})();

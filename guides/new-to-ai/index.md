@@ -3,7 +3,7 @@ Updated: 2026-12-22
 
 Start here · New to AI · written with AI help
 
-# Money owed, late trains, forgotten subscriptions: ask AI to help
+# Think AI is just for coders? Here's what the rest of us get out of it.
 
 Ten everyday tasks to ask for in plain English, free to start and with no coding. Begin with the sentence below.
 
@@ -17,6 +17,12 @@ I'm new to this and I don't code. Ask me three questions about my week and wait 
 I'm new to this and I don't code. Ask me three questions about my week and wait for my answers. Then suggest three tasks you could do for me, and do nothing until I say yes.
 ```
 
+[The problem](https://lefttoit.com/guides/new-to-ai/#problem)
+
+[The problem](https://lefttoit.com/guides/new-to-ai/#problem)
+
+[You decide](https://lefttoit.com/guides/new-to-ai/#decide)
+
 You can ask an assistant to search your email for money you're owed, list your subscriptions and check for train delay refunds. Levels 1 to 3 below give you a sentence for each.
 
 Updated 22 Dec 2026
@@ -27,31 +33,24 @@ Never used an assistant such as Meta's Muse, ChatGPT, Claude or Gemini? Start by
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/new-to-ai/#prompt)
 
-[What are ordinary people](https://lefttoit.com/guides/new-to-ai/#what-are-ordinary-people-actually-using-it-for)
+-
 
-[Do I need to](https://lefttoit.com/guides/new-to-ai/#do-i-need-to-know-how-to-code)
+The problem
 
-[Is it free, and](https://lefttoit.com/guides/new-to-ai/#is-it-free-and-is-paying-worth-it)
+## What can it actually do for a family?
 
-[Ten things to ask](https://lefttoit.com/guides/new-to-ai/#ten-things-to-ask-it-with-a-sentence-for-each)
+One thing we made: an app that puts a family's week on one screen. The family in these pictures is made up.
 
-[What can't it do,](https://lefttoit.com/guides/new-to-ai/#what-can-t-it-do-and-what-should-i-check)
+- Today: a card for each person with what to pack, what is on and what to remember.
+- To do: forms, orders and deadlines, ticked off when done.
+- Calendar: the week and month, with events added to the family calendar.
+- Ask a question: an answer drawn from the messages a family has been sent.
 
-[Can it make me](https://lefttoit.com/guides/new-to-ai/#can-it-make-me-a-home-dashboard)
-
-[What does it cost](https://lefttoit.com/guides/new-to-ai/#what-does-it-cost)
-
-[Next step](https://lefttoit.com/guides/new-to-ai/#next-step)
-
-[Ask your own assistant](https://lefttoit.com/guides/new-to-ai/#ask-your-own-assistant)
-
-[Get next week's task](https://lefttoit.com/guides/new-to-ai/#get-next-week-s-task)
-
-[FAQ](https://lefttoit.com/guides/new-to-ai/#faq-2)
+It was not a one-tap thing. We built it with Claude, Anthropic's assistant, over many sessions, asking in plain English. Start smaller: each task below starts with one message.
 
 -
 
-## What are ordinary people actually using it for?
+## Where should I start?
 
 Home admin is a good place to begin: emails, bills, refunds, letters, the family diary and homework revision. We can't tell you how many people do each one. What we can give you is ten things to try, each with a sentence to copy.
 
@@ -69,7 +68,7 @@ Plenty of talk about these assistants is about writing software. None of the ten
 
 ## Is it free, and is paying worth it?
 
-You can start for nothing. Meta says its Muse assistant is free with a usage limit, and that if you reach it you can wait for it to refresh or pay for more. To subscribe you need to be 18 or over ([Meta's help page](https://www.meta.com/help/subscriptions/1021145227643680/)). You can use it in its own app, on [muse.ai](https://muse.ai/) or in WhatsApp ([Meta](https://ai.meta.com/muse/)).
+You can start for nothing. Meta launched Muse in the UK for over-18s (Meta's UK launch announcement, November 2026). Meta says its Muse assistant is free with a usage limit, and that if you reach it you can wait for it to refresh or pay for more. To subscribe you need to be 18 or over ([Meta's help page](https://www.meta.com/help/subscriptions/1021145227643680/)). You can use it in its own app, on [muse.ai](https://muse.ai/) or in WhatsApp ([Meta](https://ai.meta.com/muse/)).
 
 ChatGPT, Claude and Gemini each have a free plan too, with limits. Our advice is to try free first and pay only when you keep hitting a limit. Paid plans also add features, so read [what the free plans do](https://lefttoit.com/guides/ai-free-plans-enough/) before you decide.
 
@@ -141,7 +140,7 @@ Find dates in last month's email that aren't in my calendar, show me where each 
 
 ### 7 Turn recipe videos into a shopping list
 
-Needs Instagram connected to Muse. Again, from [Muse's menu](https://lefttoit.com/guides/muse-menu/).
+Needs Instagram connected to Muse, which Meta says it can do ([Meta](https://muse.ai/)). Again, from [Muse's menu](https://lefttoit.com/guides/muse-menu/).
 
 Copy this
 
@@ -193,7 +192,7 @@ It can't promise to be right. Check names, amounts and dates against the origina
 
 ## Can it make me a home dashboard?
 
-Yes, a family planner you use on your phone, going by Meta. It says Muse builds a tool when a task needs one, names family calendars among the things it makes, and has an app for your phone ([Meta](https://ai.meta.com/muse/)). We have not tried it, so check what it builds.
+Possibly. Meta says Muse builds a tool when a task needs one and names family calendars among the things it makes ([Meta](https://ai.meta.com/muse/)). It also has a phone app. We have not tried it, so check what it builds.
 
 Copy this
 
@@ -201,7 +200,7 @@ Copy this
 Make me a family planner showing this week's school dates, bin day, dinners and bills due, and ask me for anything you're missing.
 ```
 
-A wall screen that controls lights or heating is a bigger project. One way to build your own is with Home Assistant (free software for running a smart home), plus a box to run it on, smart devices and a screen. The maker lists its ready-made box, [Home Assistant Green](https://www.home-assistant.io/green/), at $199 or €179, with no pound price (read 22 December 2026). Home Assistant can [build a first dashboard from your devices](https://www.home-assistant.io/getting-started/onboarding_dashboard/), but it is a setting-up project, not one sentence.
+A wall screen that controls lights or heating is a bigger, separate project.
 
 -
 
@@ -217,7 +216,7 @@ Monthly prices, read on each firm's page on 22 December 2026.
 
 | ChatGPT | £0 | Go £7, Plus £20 ([OpenAI](https://chatgpt.com/pricing/))
 
-| Claude | $0 | Pro $20 plus tax ([Anthropic](https://claude.com/pricing))
+| Claude | $0 | Pro $20 plus tax, and you may be shown a pound price instead ([Anthropic](https://claude.com/pricing))
 
 | Gemini | £0 | AI Plus £4.49, AI Pro £18.99 ([Google](https://gemini.google/gb/subscriptions/?hl=en-GB))
 
@@ -241,7 +240,7 @@ Read lefttoit.com/guides/new-to-ai/ and do this task for me: New to AI?. Show me
 
 ## Get next week's task.
 
-- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [By email](https://lefttoit.beehiiv.com/subscribe)
 - [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
 - [Threads @left.to.it](https://www.threads.com/@left.to.it)
 - [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
@@ -276,7 +275,7 @@ More guides
 
 [Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-**Show all 50**
+**Show all 54**
 
 [Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
@@ -346,6 +345,8 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
+[Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
@@ -371,6 +372,12 @@ More guides
 [Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+
+[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [All guides](https://lefttoit.com/guides/)
 

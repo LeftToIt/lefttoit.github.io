@@ -47,7 +47,7 @@ Updated 22 Dec 2026
 
 Anthropic now lists Claude Design, Slides and Docs on its free plan, which means you can ask for a five-slide pitch, a letter or a poster for the school fair and get an actual file back, rather than a wall of text you then have to lay out yourself. Free users also get memory and up to 5 projects. A project is a folder of chats and files Claude keeps in mind, so you stop repeating yourself. For the step-by-step on Claude's free design tools, see [five things to try with them](https://lefttoit.com/guides/claude-free-design-slides/).
 
-The free plan runs on Claude's everyday models. Opus, its most capable one, is paid. So is Research mode (which searches the web and writes you a report), Claude Code for building software, and Claude in Chrome, which works inside your web browser for you. Claude Pro is $20 a month ($17 a month billed yearly) plus VAT. That is listed in dollars and comes to about £19 a month (£16 billed yearly) with 20% VAT, at the 22 December 2026 exchange rate. Your card's rate may differ.
+The free plan runs on Claude's everyday models. Opus, its stronger model, is paid. So is Research mode (which searches the web and writes you a report), Claude Code for building software, and Claude in Chrome, which works inside your web browser for you. Claude Pro is $20 a month ($17 a month billed yearly) plus VAT. That is listed in dollars and comes to about £19 a month (£16 billed yearly) with 20% VAT, at the 22 December 2026 exchange rate. Your card's rate may differ.
 
 -
 
@@ -71,7 +71,7 @@ When you keep hitting the free plan's limit. That's the honest test.
 
 A few other reasons hold up. You build software, or you use an assistant for work every single day, in which case £20 is small if it saves you an hour a week. Or you want one that carries tasks on for you rather than just answering: ChatGPT's Dots and Claude's handed-off and scheduled tasks are on paid plans.
 
-There's one big exception to that last point. Meta's Muse, the assistant inside WhatsApp and the Meta AI app, is free in the UK and can book and shop with partner retailers. We've written separately about [the rules to give it before you let it pay](https://lefttoit.com/guides/muse-shopping-rules/).
+There's one big exception to that last point. Meta's Muse, the assistant in WhatsApp and its own Muse app, is free in the UK and can book and shop with partner retailers. We've written separately about [the rules to give it before you let it pay](https://lefttoit.com/guides/muse-shopping-rules/).
 
 ## FAQ
 
@@ -103,7 +103,7 @@ Read lefttoit.com/guides/ai-free-plans-enough/, then ask me what I use AI for an
 
 ## Get next week's task.
 
-- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [By email](https://lefttoit.beehiiv.com/subscribe)
 - [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
 - [Threads @left.to.it](https://www.threads.com/@left.to.it)
 - [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
@@ -120,11 +120,11 @@ More guides
 
 [Next in the story Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
-[Guide Money owed, late trains, forgotten subscriptions: ask AI to help](https://lefttoit.com/guides/new-to-ai/)
+[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 50**
+**Show all 54**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -194,6 +194,8 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
+[Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
@@ -219,6 +221,12 @@ More guides
 [Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+
+[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [All guides](https://lefttoit.com/guides/)
 

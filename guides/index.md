@@ -7,6 +7,8 @@ Left To It guides · written with AI help (Claude)
 
 **What is Muse?** Meta's free AI assistant for UK adults, in an app, at muse.ai or in WhatsApp. It does tasks for you, not just chat.
 
+[For this time of year](https://lefttoit.com/guides/#for-this-time-of-year)
+
 [New to Muse](https://lefttoit.com/guides/#new-to-muse)
 
 [Which AI should you](https://lefttoit.com/guides/#which-ai-should-you-use-and-is-it-worth-paying-f)
@@ -35,6 +37,14 @@ What Muse, Meta's AI assistant, offers, what it won't mention, and how to make i
 
 Updated 22 Dec 2026
 
+Right now
+
+## For this time of year
+
+- [This month ### Turn your Christmas train tickets into a list of claims and… Christmas 2026 train late or cancelled? What you can claim during engineering works and strikes, when each operator starts paying.This month](https://lefttoit.com/guides/christmas-train-delays/)
+- [This month ### Let your AI assistant check your payslips for three tax issues Three checks for money HMRC may owe you: Marriage Allowance, your tax code and uniform or work clothing relief.This month](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+- [This month ### Let your AI assistant add up your sales before the tax deadline Side income from selling or gigs over £1,000 in a tax year? The 31 January deadline, what counts.This month](https://lefttoit.com/guides/side-income-tax-return/)
+
 Start here
 
 ## New to Muse?
@@ -42,7 +52,7 @@ Start here
 How to redeem an invite code inside the 48-hour window, and the first tasks to give it.
 
 - [48 hrs to redeem the code ### Muse invite code How to redeem a Muse invite code in the UK: where to type it (Settings, Redeem invite code), the 48-hour window.Start here](https://lefttoit.com/guides/muse-invite-code/)
-- [New to AI? ### Money owed, late trains, forgotten subscriptions New to AI and not a coder? Ten everyday tasks with a sentence to copy for each, what you get free, prices and what to check.New to AI?](https://lefttoit.com/guides/new-to-ai/)
+- [New to AI? ### New to AI? New to AI and not a coder? Ten everyday tasks with a sentence to copy for each, what you get free, prices and what to check.New to AI?](https://lefttoit.com/guides/new-to-ai/)
 
 Which AI?
 
@@ -81,7 +91,7 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Bills ### Council tax check Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
 - [Bills ### Car insurance renewal Our Admiral link. Since 1 Jan 2022 your renewal can't cost more than a new customer pays (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
 
-**Show all 21**
+**Show all 24**
 
 - [Bills ### Am I missing a benefit? Check, plus the £150 Warm Home Discount The Warm Home Discount is £150 off your electricity bill this winter (GOV.UK).Bills](https://lefttoit.com/guides/benefits-grants-check/)
 - [Travel ### Can my AI assistant shortlist hotels rated 8+ under budget? Our Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
@@ -99,6 +109,9 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Money back ### Check what your broadband provider owes you, in a minute Broadband down, engineer no-show or late start? Ofcom's scheme pays £10.34 a day, £32.31 a missed visit or £6.46 a day.Money back](https://lefttoit.com/guides/broadband-compensation/)
 - [Money back ### Energy supplier compensation Energy suppliers in England, Wales and Scotland owe £40 for each set deadline they miss, and £40 more if they pay late.Money back](https://lefttoit.com/guides/energy-supplier-compensation/)
 - [Bills ### Some water companies won't let you switch back from a meter Water meter switch-back rules, company by company for England and Wales, checked at source 22 Dec 2026.Bills](https://lefttoit.com/guides/water-meter-switch-back/)
+- [Money back ### Turn your Christmas train tickets into a list of claims and… Christmas 2026 train late or cancelled? What you can claim during engineering works and strikes, when each operator starts paying.Money back](https://lefttoit.com/guides/christmas-train-delays/)
+- [Bills ### Let your AI assistant add up your sales before the tax deadline Side income from selling or gigs over £1,000 in a tax year? The 31 January deadline, what counts.Bills](https://lefttoit.com/guides/side-income-tax-return/)
+- [Bills ### April 2027 price rise Mobile and broadband early exit fees, provider by provider, with April 2027 price rises and when leaving is free.Bills](https://lefttoit.com/guides/leaving-contract-fees/)
 - [Bills ### £100 energy payment England's £100 Household Energy Payment: bands A to D, who is paid automatically, who must give bank details by 1 March 2027.Bills](https://lefttoit.com/guides/household-energy-payment/)
 
 Codes

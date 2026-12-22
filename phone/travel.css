@@ -228,3 +228,12 @@ html body main .trow .tacts :is(.btn,.lti-share){margin:0!important}
 @media (min-width:561px){.tw{--rowh:80px}}
 /* a long place name ("Europe (several countries)") takes two lines beside Change, which is as tall */
 .tname.tlong{white-space:normal;line-height:1.15!important}
+
+/* Website swarm, 22 Dec 2026: the globe stays inside its card, and + and − sit under it, not across its edge */
+.tglobe{margin-bottom:68px}
+.tzoom{right:0;left:0;bottom:auto;top:calc(100% + 14px);flex-direction:row;justify-content:flex-end;align-items:center}
+.tzoom .tzall{order:-1}
+@media (min-width:860px){
+ .ts1{grid-template-columns:minmax(0,1fr) minmax(0,360px)}
+ .tglobe{width:100%;max-width:360px;margin:0 0 68px}
+}

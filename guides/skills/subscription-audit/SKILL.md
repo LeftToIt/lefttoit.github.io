@@ -14,17 +14,22 @@ Build one list of everything the person pays for on repeat, put the likely-unuse
 ## Steps
 
 1. **Collect evidence.** Search the email you can read for receipts, renewal notices, trial-ending emails, price-change emails and payment alerts. If the person pasted bank or card statement lines instead, use those. Never ask for passwords, card numbers or bank logins.
-2. **Build the list.** For each subscription give: the firm, what it costs and how often, the next renewal date, the last sign the person used it (an opened email, a login alert, an order), and the email or line that proves it. Convert every price to a yearly figure and add a total.
+2. **Build the list.** For each subscription give: the firm, what it costs and how often, the next renewal date, the last sign the person used it (an opened email, a login alert, an order), and the email or line that proves it. Convert every price to a yearly figure and add a total. Keep out of the total anything someone else pays for.
 3. **Flag the awkward ones.** Free trials that turned paid. Prices that went up. Two subscriptions for the same thing. Anything renewing in the next 30 days. Put anything you could not find a price or date for on a separate "needs you" list, and say what to look for.
 4. **Find each firm's own cancel page** and link it. Do not use a third-party cancellation service.
 5. **Check in.** Show the list. Ask which to cancel. Cancel nothing yet.
-6. **Cancel the ones they pick.** For each: say the last day of access and any fee first. Use the firm's own cancel page or account settings. If it will not cancel online, draft a short written cancellation for the person to send. After each one, show the confirmation and look for the confirmation email.
+6. **Cancel the ones they pick.** For each: say the last day of access and any fee first. Use the firm's own cancel page or account settings (or the Apple or Google account, if it is billed through an app store). If it will not cancel online, draft a short written cancellation for the person to send. After each one, show the confirmation and look for the confirmation email.
 7. **Finish.** Show what the person now saves a month and a year. Offer to run again in three months, or to warn them seven days before any new trial ends.
 
-## Facts to know (Left To It read these on 21 December 2026, re-read before quoting)
+## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
 
 - The UK government estimates £1.6 billion a year goes on unwanted subscriptions (GOV.UK).
-- New subscription contract rules start on 1 January 2027: reminders before a trial or a 12-month-plus contract renews, easier leaving, and a 14-day cooling-off period after a trial or a 12-month-plus renewal (legislation.gov.uk). They only cover subscriptions signed up to on or after 1 January 2027: ones the person already has are not covered, even if they renew after that date (GOV.UK guidance, read 22 December 2026).
+- New subscription contract rules start on 1 January 2027 (legislation.gov.uk and GOV.UK guidance). They only cover subscriptions signed up to on or after that date: ones the person already has are not covered, even if they renew after it.
+- They do not cover everything. Left out: phone, mobile and broadband; gas, electricity and water; insurance, banking, credit and other money products; prescriptions; renting a home; childcare; package holidays and timeshares; some charity memberships; some very small firms delivering food and household goods. Those follow their own rules.
+- The next three points apply only to subscriptions signed up to on or after 1 January 2027 that the new rules cover, not to older ones:
+- Reminders: before a free or discounted period moves to full price; after that, and for weekly or monthly plans with no offer, roughly every six months; and before yearly renewals, with an extra earlier one.
+- A 14-day cooling-off period: when you first sign up (for goods, from the first delivery), again when a free or discounted period ends, and again after a renewal for 12 months or more. The refund can be less than the full amount if you have used the service or goods.
+- Leaving must be easy and straightforward.
 
 ## Rules
 

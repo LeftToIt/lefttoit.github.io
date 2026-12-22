@@ -35,15 +35,17 @@ Make this an ongoing dot and run it now, then again every month. Search my conne
 
 [Key facts](https://lefttoit.com/guides/expiring-points-vouchers/#facts)
 
-Source: [Nectar Collector Rules](https://www.nectar.com/about/privacy-and-legal/collector-rules), clauses 9 and 18, checked 13 Dec.
+Do Nectar points expire? Not on a set date. But Nectar may close an account with no points earned or redeemed for 12 months in a row, and the points are lost (Nectar rules, checked 13 Dec).
 
 Updated 22 Dec 2026
+
+Source: [Nectar Collector Rules](https://www.nectar.com/about/privacy-and-legal/collector-rules), clauses 9 and 18, checked 13 Dec.
 
 Every scheme has its own rule. Your assistant reads each one, so you don't have to.
 
 -
 
-## What's the catch?
+## Will my assistant see every points balance?
 
 Some schemes only show balances in their app, not in email. Your assistant tells you which ones to check, and what it couldn't see.
 
@@ -123,7 +125,7 @@ Read lefttoit.com/guides/expiring-points-vouchers/ and do this task for me: Expi
 
 ## Get next week's task.
 
-- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [By email](https://lefttoit.beehiiv.com/subscribe)
 - [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
 - [Threads @left.to.it](https://www.threads.com/@left.to.it)
 - [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
@@ -146,11 +148,11 @@ More guides
 
 [Next in the story Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
 
-[Guide Money owed, late trains, forgotten subscriptions: ask AI to help](https://lefttoit.com/guides/new-to-ai/)
+[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 50**
+**Show all 54**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -220,6 +222,8 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
+[Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
@@ -245,6 +249,12 @@ More guides
 [Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+
+[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [All guides](https://lefttoit.com/guides/)
 

@@ -43,15 +43,17 @@ Updated 22 Dec 2026
 
 Not tried at home yet · Checked 22 Dec
 
+To find subscriptions you have forgotten, have your assistant search your email for them, with price and renewal date, then tick the ones to cancel. It can cancel through each firm's own cancel page. The government estimates £1.6 billion a year goes on unwanted subscriptions.
+
 Source: [GOV.UK](https://www.gov.uk/government/consultations/consultation-on-the-implementation-of-the-new-subscription-contracts-regime/outcome/government-response-to-consultation-on-the-implementation-of-the-new-subscription-contracts-regime-web-accessible-version), checked 13 Dec.
 
 That's about 5.8% of active subscriptions, the same estimate says. It reads email only: no logins, no passwords.
 
 -
 
-## What changes on 1 January 2027?
+## What changes from 1 January 2027?
 
-New subscription rules come into force on 1 January 2027 ([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2026/1275/regulation/1/made), checked 13 Dec). The government says firms will have to:
+New subscription rules apply from 1 January 2027 ([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2026/1275/regulation/1/made), checked 13 Dec). The government says that from then firms must:
 
 - send reminders, especially before a trial or a 12-month-plus contract renews;
 - make leaving straightforward, and online if you joined online;
@@ -63,7 +65,7 @@ New subscription rules come into force on 1 January 2027 ([legislation.gov.uk](h
 
 You do this
 
-## How do I get my assistant to do it?
+## How do I get my assistant to find and cancel subscriptions?
 
 ### 1 The list
 
@@ -101,7 +103,7 @@ Made-up example of the format:
 
 Check it
 
-## Is it safe?
+## Is it safe to let an assistant cancel subscriptions?
 
 It cancels only what you tick, through the firm's own page. It sends nothing else.
 
@@ -127,7 +129,7 @@ Yes, through the firm's own cancel page, once you say which ones.
 
 No. It reads your connected email and uses the firm's own page.
 
-**When do the new subscription rules start?**
+**From what date do the new subscription rules apply?**
 
 1 January 2027, the regulations say.
 
@@ -155,7 +157,7 @@ Read lefttoit.com/guides/cancel-unused-subscriptions/ and do this task for me: C
 
 ## Get next week's task.
 
-- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [By email](https://lefttoit.beehiiv.com/subscribe)
 - [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
 - [Threads @left.to.it](https://www.threads.com/@left.to.it)
 - [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
@@ -184,11 +186,11 @@ More guides
 
 [Next in the story Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
 
-[Guide Money owed, late trains, forgotten subscriptions: ask AI to help](https://lefttoit.com/guides/new-to-ai/)
+[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 50**
+**Show all 54**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -258,6 +260,8 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
+[Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
@@ -283,6 +287,12 @@ More guides
 [Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+
+[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [All guides](https://lefttoit.com/guides/)
 

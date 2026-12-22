@@ -13,10 +13,10 @@ Copy this into your assistant
 
 Copy this
 
-Search my connected email from the last three years for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges …
+Search my connected email for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might …
 
 ```
-Search my connected email from the last three years for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. List each with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first.
+Search my connected email for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. Start with trains from the last 28 days (claims usually close after that), then look back three years for the rest, and six for flights (five in Scotland). List each claim still open with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first.
 ```
 
 How to ask Dots
@@ -26,7 +26,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again each month. Search my connected email from the last three years for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. List each with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Make this an ongoing dot and run it now, then again each month. Search my connected email for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. Start with trains from the last 28 days (claims usually close after that), then look back three years for the rest, and six for flights (five in Scotland). List each claim still open with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
 [The problem](https://lefttoit.com/guides/find-money-owed/#problem)
@@ -44,6 +44,8 @@ Make this an ongoing dot and run it now, then again each month. Search my connec
 Updated 22 Dec 2026
 
 [Tried at home: £68.48 back](https://lefttoit.com/about/#receipts) · Checked 22 Dec
+
+Yes, an AI assistant can find money you're owed if it can read your email. Muse, Meta's AI assistant, offered to look and found £54.96 of Delay Repay for two late GWR trains that we had never claimed. GWR has paid both. The prompt tells it to file nothing without your yes.
 
 Each line comes with the amount, the email that proves it and any deadline.
 
@@ -86,7 +88,7 @@ Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/ref
 
 You do this
 
-## How do I set it up?
+## How do I set it up to find money I'm owed?
 
 ### 1 One search, right now
 
@@ -96,12 +98,14 @@ You do this
 
 **Pick what to chase.** Ask it to draft each claim, and read it before anything is sent.
 
-### 2 A monthly sweep
+### 2 A monthly sweep, with a weekly train check
+
+Trains are checked weekly, because a monthly check can miss a 28-day deadline.
 
 Copy this
 
 ```
-Set up a task called 'Find money owed'. Search my connected email for refunds promised but unpaid, cashback that never tracked, train/flight delay compensation, duplicate charges and group claims I might qualify for. List each with value, deadline and evidence. File nothing and share no details without my approval. Run on the 1st monthly at 9am UK time; message me only for a new claim worth doing or a deadline within 30 days. Show me proof it is scheduled, then check in with me.
+Set up a task called 'Find money owed'. Search my connected email for refunds promised but unpaid, cashback that never tracked, train/flight delay compensation, duplicate charges and group claims I might qualify for. List each claim still open with value, deadline and evidence. File nothing and share no details without my approval. Run the full sweep on the first Monday of each month, and check late trains every Monday, at 9am UK time; message me only for a new claim worth doing or a deadline within 30 days. Show me proof it is scheduled, then check in with me.
 ```
 
 **Ask for proof it's scheduled.** Assistants sometimes say "done" when it isn't.
@@ -122,7 +126,7 @@ What it finds
 
 Made-up example of the format:
 
-- **Train delay, 8 Dec:** £12.40. Claim by 5 Jan. Proof: booking email.
+- **Train delay, 8 Dec:** £12.40. Claim within 28 days of 8 Dec. Proof: booking email.
 - **Cashback:** £6.15 tracked, not paid. Proof: confirmation, 2 Sep.
 - **Charged twice:** £7.99 in March. Proof: two receipts.
 
@@ -158,11 +162,11 @@ Probably not for the one-off search, but we have only tested Muse, which is free
 
 **What if it finds nothing?**
 
-It found nothing in the email it searched. If you set up Level 2, it checks again each month.
+It found nothing in the email it searched. If you set up Level 2, it checks trains again each week and the rest each month.
 
 **How far back should it look?**
 
-We used three years. Recent items matter most: claim windows are short.
+It depends on the claim. Late trains: usually 28 days ([GWR](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay), checked 22 Dec 2026). Late flights: six years, five in Scotland ([CAA](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-the-caa-can-help/), checked 22 Dec 2026). For the rest we used three years.
 
 **Checked today, 22 Dec:** Muse's sign-up page works.
 
@@ -182,7 +186,7 @@ Read lefttoit.com/guides/find-money-owed/ and do this task for me: Find money yo
 
 ## Get next week's task.
 
-- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [By email](https://lefttoit.beehiiv.com/subscribe)
 - [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
 - [Threads @left.to.it](https://www.threads.com/@left.to.it)
 - [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
@@ -241,11 +245,11 @@ More guides
 
 [Next in the story Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
-[Guide Money owed, late trains, forgotten subscriptions: ask AI to help](https://lefttoit.com/guides/new-to-ai/)
+[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 50**
+**Show all 54**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -319,6 +323,8 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
+[Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
@@ -340,6 +346,12 @@ More guides
 [Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+
+[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [All guides](https://lefttoit.com/guides/)
 

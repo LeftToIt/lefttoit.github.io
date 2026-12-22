@@ -73,13 +73,13 @@ These are for people who asked for the meter themselves. If your company fitted 
 
 | [Essex and Suffolk](https://www.eswater.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-esw.pdf) | We couldn't confirm it: ask first and get it in writing
 
-| [Hafren Dyfrdwy](https://www.hdcymru.co.uk/content/dam/stw/my-account/our-charges/2026/hd-end-user-charges-scheme-hh-2026-27.pdf) | Yes: 12 months, or 30 days after your second bill if later
+| [Hafren Dyfrdwy](https://www.hdcymru.co.uk/content/dam/stw/my-account/our-charges/2026/hd-end-user-charges-scheme-hh-2026-27.pdf) | Ask first and get it in writing: this scheme says 12 months, but the company's [metering policy](https://www.hdcymru.co.uk/help-and-contact/legal/metering-installation-policy/) says 24
 
 | [Northumbrian](https://www.nwl.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-nw.pdf) | Yes: about 24 months
 
-| [Portsmouth](https://www.portsmouthwater.co.uk/wp-content/uploads/2025/02/COP-DOMESTIC-CUSTOMERS.pdf) | Yes: 24 months, or a month after your fourth bill if later. From its 2024 code, so confirm it
+| [Portsmouth](https://www.portsmouthwater.co.uk/wp-content/uploads/2025/02/COP-DOMESTIC-CUSTOMERS.pdf) | Ask first and get it in writing: this 2024 code says 24 months, but the [2025-26 charges scheme](https://www.portsmouthwater.co.uk/wp-content/uploads/2025/01/SCHEME-OF-CHARGES_HOUSEHOLD_2025-2026.pdf) says 12
 
-| [SES](https://seswater.co.uk/-/media/files/2026/ses-hh-retail-2026-27.pdf) | Yes: 24 months, not where metering is compulsory
+| [SES](https://www.seswater.co.uk/siteassets/documents/your-account/our-charges-explained/ses-hh-retail-2026-27.pdf) | Yes: 24 months, not where metering is compulsory
 
 | [Severn Trent](https://www.stwater.co.uk/content/dam/stw/my-account/our-charges/2026/st-end-user-charges-scheme-2026-27-hh.pdf) | Yes: 12 months, or 30 days after your second bill if later
 
@@ -158,7 +158,7 @@ Read lefttoit.com/guides/water-meter-switch-back/ and do this task for me: Some 
 
 ## Get next week's task.
 
-- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [By email](https://lefttoit.beehiiv.com/subscribe)
 - [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
 - [Threads @left.to.it](https://www.threads.com/@left.to.it)
 - [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
@@ -185,13 +185,13 @@ Cost Nothing
 
 More guides
 
-[Next in the story £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
+[Next in the story April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
-[Guide Money owed, late trains, forgotten subscriptions: ask AI to help](https://lefttoit.com/guides/new-to-ai/)
+[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 50**
+**Show all 54**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -263,6 +263,8 @@ More guides
 
 [Guide Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
 
+[Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
+
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
@@ -286,6 +288,12 @@ More guides
 [Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+
+[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [All guides](https://lefttoit.com/guides/)
 

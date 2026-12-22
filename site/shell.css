@@ -1229,3 +1229,19 @@ html body main .copy pre{padding-right:20px}
 /* 22 Dec 2026: the prompt maker link sat near black on the black ask box; table row names broke mid word on phones */
 .lti-ask .lti-pmlink a,.lti-pmlink a:visited{color:var(--lti-y)}
 main table td:first-child{overflow-wrap:break-word;word-break:normal}
+
+/* ===== No control hidden or awkward (website swarm, 22 Dec 2026) ===== */
+/* The stuck bottom bars (home quiz, energy, prompt maker, bonuses) wait until the visitor scrolls or picks something
+   (site/shared/sections.js sets the two classes), so they never sit on a field on the first screen. */
+html.lti-top:not(.lti-used) body :is(a.hq-bar,a.peek,div.pmacts,div.lv-bar){visibility:hidden}
+/* Phones: the main menu is one row. The logo is the home link, so "Home" is left to the logo and the menu button,
+   and "Codes and links" shows as "Codes". It still wraps, never cuts off, on screens too narrow for it. */
+@media(max-width:480px){
+ html body .lti-h .lti-nav>a[href="/"],html body .lti-h .lti-nav .lti-long{display:none}
+ html body .lti-h .lti-nav{justify-content:space-between;gap:0}
+ html body .lti-h .lti-nav>a{flex:1 0 auto;justify-content:center;padding-left:4px;padding-right:4px;margin-left:0;font-size:13.5px}
+ html body .lti-h .lti-nav>a:first-child{margin-left:-4px;justify-content:flex-start}
+}
+@media(max-width:380px){
+ html body .lti-h .lti-nav>a{font-size:13px;padding-left:2px;padding-right:2px;gap:3px;min-width:44px}
+}

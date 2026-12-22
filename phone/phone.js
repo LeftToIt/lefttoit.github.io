@@ -15,7 +15,7 @@
   function money(t) {
     t = String(t || '');
     if (/[-\u2212]/.test(t)) return { v: '', bad: true };
-    return { v: t.replace(/,/g, '.').replace(/[^0-9.]/g, ''), bad: false };
+    return { v: t.replace(/,(?=\d{3}(\D|$))/g, '').replace(/,/g, '.').replace(/[^0-9.]/g, ''), bad: false };
   }
   var NO_MINUS = 'Enter a price of £0 or more, without a minus sign.';
   var SHORT = { 'Community Fibre Mobile': 'Community Fibre' };

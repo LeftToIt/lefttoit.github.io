@@ -8,6 +8,8 @@
     if (!kv) return; var i = kv.indexOf('=');
     QS[dec(i < 0 ? kv : kv.slice(0, i))] = dec((i < 0 ? '1' : kv.slice(i + 1)).replace(/\+/g, ' '));
   });
+  // A link may write 3,100 for 3100 (22 Dec 2026): number boxes reject the comma, which silently gave a typical home's sum.
+  Object.keys(QS).forEach(function (k) { if (/^\d{1,3}(,\d{3})+(\.\d+)?$/.test(QS[k])) QS[k] = QS[k].replace(/,/g, ''); });
   var C = window.EnergyCalc;
   function gbp(x) { return (x < 0 ? '-£' : '£') + Math.abs(Math.round(x)).toLocaleString('en-GB'); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -56,12 +58,14 @@
     });
     return p;
   }
+  var badLink = [];   // figures in the link a number box would not take: said, never silently swapped
   function prefill(form) {
-    var any = false;
+    var any = false; badLink = [];
     Array.prototype.forEach.call(form.elements, function (el) {
       if (!el.name || QS[el.name] === undefined) return;
       any = true;
       if (el.type === 'checkbox') el.checked = QS[el.name] === '1'; else el.value = QS[el.name];
+      if (el.type === 'number' && QS[el.name] !== '' && el.value === '') badLink.push({ el: el, text: 'Enter \u201c' + ((el.labels && el.labels[0] && el.labels[0].textContent) || el.name).trim() + '\u201d as a number: \u201c' + QS[el.name].slice(0, 20) + '\u201d from the link isn\u2019t one, so the typical figure is used for now.' });
     });
     return any;
   }
@@ -96,6 +100,7 @@
       if (page.shape) p = page.shape(p);
       try { last = C[page.tool](p); } catch (err) { status.className = 'err'; status.textContent = 'That didn’t work: ' + err.message; return; }
       last.example = !touched; if (pcErr && !form.elements.region.value) (last.warnings = last.warnings || []).push(pcErr);
+      badLink.forEach(function (b) { if (b.el.value === '') (last.warnings = last.warnings || []).push(b.text); });
       last.page = location.origin + location.pathname;
       last.checkedAt = new Date().toISOString();
       out.innerHTML = '<p class="stamp">' + (touched ? 'Worked out on your numbers.' : 'Example: a typical home, from Ofgem\'s typical use and the price cap ' + esc(last.period || (C.CAPS && C.CAPS[0] ? C.CAPS[0].label : '')) + '. Change any answer to yours.') + '</p>' +   // B10: example labelled with a named, dated source (13 Dec 2026)

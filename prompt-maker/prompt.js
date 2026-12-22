@@ -79,7 +79,7 @@
   }
   reset();
   var q = /[?&]task=([a-z-]+)/.exec(root.location.search);
-  if (q && G[q[1]]) { st.goal = q[1]; st.group = G[q[1]].group; st.often = G[q[1]].often || 'once'; touched = true; }
+  if (q && Object.prototype.hasOwnProperty.call(G, q[1])) { st.goal = q[1]; st.group = G[q[1]].group; st.often = G[q[1]].often || 'once'; touched = true; }
 
   var $ = function (s) { return box.querySelector(s); }, $$ = function (s) { return box.querySelectorAll(s); };
   var pre = $('.pmout'), copy = $('.pmcopy'), open = $('.pmopen'), lbl = $('.pmlbl'), tip = $('.pmtip'), next = d.querySelector('.pmnext'), extra = $('#pmx');

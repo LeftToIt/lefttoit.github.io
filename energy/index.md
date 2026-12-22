@@ -45,7 +45,7 @@ Your kWh is on your bill as "annual consumption".
 
 **Rough: worked back from the price cap. ? More about this**
 
-We work back from today's price cap to your usage, then price it at January's. Rougher than kWh: a Direct Debit is often set higher or lower than you really use.
+We work back from the price cap to your usage, then price it at the cap from 1 January. Rougher than kWh: a Direct Debit is often set higher or lower than you really use.
 
 **Or paste readings**
 

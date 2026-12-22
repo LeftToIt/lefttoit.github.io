@@ -29,7 +29,7 @@ Copy for Dots
 Make this an ongoing dot and run it now, then again each month. Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators GOV.UK lists on gov.uk/benefits-calculators. Ask me for what the calculator needs, one question at a time: income (mine and my partner's), savings, rent or mortgage, childcare, current benefits and my council tax bill. Then list each benefit I may get, the rough amount, the official GOV.UK page to claim, and anything I need to have ready. Also check the Warm Home Discount and Council Tax Reduction. Keep it plain. Show me the list and check in with me before starting any claim. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
-Source: [GOV.UK, Warm Home Discount Scheme](https://www.gov.uk/the-warm-home-discount-scheme), checked 13 Dec.
+Source: [GOV.UK, Warm Home Discount Scheme](https://www.gov.uk/the-warm-home-discount-scheme), checked 22 Dec.
 
 Updated 22 Dec 2026
 
@@ -55,7 +55,7 @@ GOV.UK calls the calculators it lists free and anonymous. Your assistant sends n
 
 ### 1 The check
 
-GOV.UK lists three free, independent calculators: [Turn2us](https://benefits-calculator.turn2us.org.uk/), [Policy in Practice](https://www.betteroffcalculator.co.uk/) and [entitledto](https://www.entitledto.co.uk/) ([GOV.UK, Benefits calculators](https://www.gov.uk/benefits-calculators), checked 13 Dec). Use only those and GOV.UK.
+GOV.UK lists three free, independent calculators: [Turn2us](https://benefits-calculator.turn2us.org.uk/), [Policy in Practice](https://www.betteroffcalculator.co.uk/) and [entitledto](https://www.entitledto.co.uk/) ([GOV.UK, Benefits calculators](https://www.gov.uk/benefits-calculators), checked 22 Dec). Use only those and GOV.UK.
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/benefits-grants-check/#prompt)
 
@@ -81,11 +81,11 @@ Watch my email for letters about my claims and the Warm Home Discount. Tell me w
 
 ## Who gets the Warm Home Discount?
 
-In England and Wales, you may qualify if on 23 August 2026 you or your partner got Universal Credit, Housing Benefit, income-related ESA or Pension Credit, your supplier is in the scheme and your name is on the electricity bill (GOV.UK, checked 13 Dec).
+In England and Wales, you may qualify if on 23 August 2026 you or your partner got Universal Credit, Housing Benefit, income-related ESA or Pension Credit, your supplier is in the scheme and your name is on the electricity bill (GOV.UK, checked 22 Dec).
 
-- Letters go out from late October 2026 to early January 2027.
+- The letter window is late October 2026 to early January 2027.
 - If you qualify, your supplier takes it off your bill by 31 March 2027.
-- No letter by early January? Call the Warm Home Discount helpline (number on [GOV.UK](https://www.gov.uk/the-warm-home-discount-scheme)) before 26 February 2027.
+- No letter by early January? Call the Warm Home Discount helpline, listed on [GOV.UK](https://www.gov.uk/the-warm-home-discount-scheme/get-help), before 26 February 2027.
 
 Scotland has its own rules: check the [GOV.UK page](https://www.gov.uk/the-warm-home-discount-scheme/if-you-live-in-scotland).
 
@@ -103,9 +103,13 @@ Start with [GOV.UK: Benefits calculators](https://www.gov.uk/benefits-calculator
 
 No. It comes off your electricity bill. The money is not paid to you (GOV.UK).
 
+**Can I get the Warm Home Discount on a prepayment meter?**
+
+Yes, you can still qualify. Your electricity supplier can tell you how you'll get it, for example as a top-up voucher ([GOV.UK](https://www.gov.uk/the-warm-home-discount-scheme), checked 22 Dec).
+
 **Can Council Tax Reduction cut my bill?**
 
-It can, by up to 100% if you're on a low income or get benefits. Each council runs its own scheme ([GOV.UK](https://www.gov.uk/apply-council-tax-reduction), checked 13 Dec).
+It can, by up to 100% if you're on a low income or get benefits. Each council runs its own scheme ([GOV.UK](https://www.gov.uk/apply-council-tax-reduction), checked 22 Dec).
 
 **Are the calculators safe?**
 
@@ -131,7 +135,7 @@ Read lefttoit.com/guides/benefits-grants-check/ and do this task for me: Benefit
 
 ## Get next week's task.
 
-- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [By email](https://lefttoit.beehiiv.com/subscribe)
 - [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
 - [Threads @left.to.it](https://www.threads.com/@left.to.it)
 - [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
@@ -154,11 +158,11 @@ More guides
 
 [Next in the story Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
-[Guide Money owed, late trains, forgotten subscriptions: ask AI to help](https://lefttoit.com/guides/new-to-ai/)
+[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 50**
+**Show all 54**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -228,6 +232,8 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
+[Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
@@ -253,6 +259,12 @@ More guides
 [Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+
+[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [All guides](https://lefttoit.com/guides/)
 

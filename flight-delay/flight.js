@@ -64,7 +64,7 @@
     var t = $(b.getAttribute('data-copy')).textContent;
     if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { b.textContent = 'Copied'; });
   });
-  function q(k) { var m = location.search.match(new RegExp('[?&]' + k + '=([^&]+)')); return m ? decodeURIComponent(m[1]) : ''; }
+  function q(k) { var m = location.search.match(new RegExp('[?&]' + k + '=([^&]+)')); if (!m) return ''; try { return decodeURIComponent(m[1]); } catch (e) { return ''; } }
   var NONE = 'Airport not found. Try the city name or 3-letter code. Still missing? Claim on the airline\u2019s own delay form: it works out what you\u2019re owed.';
   function start(items) {
     items.forEach(function (i) { A[i.id] = i; });

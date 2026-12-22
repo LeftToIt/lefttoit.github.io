@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/links/
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 # Codes and links
 
@@ -77,9 +77,9 @@ Ad [Expedia hotels and trips (we earn a commission)](https://expedia.com/affilia
 
 [or go to Expedia directly](https://www.expedia.co.uk/) **Same price either way.** Nothing extra for you; using ours keeps this site free. No discount for you. We earn a commission on eligible bookings. https://expedia.com/affiliate/XVP12sc
 
-Ad [Airalo eSIM](https://lefttoit.com/guides/airalo-referral-code/), code DANIEL67516: about £2.50 off your first eSIM in the UK; we get £2.50 of Airalo credit (Airmoney), not cash. airalo.com
+Ad [Airalo eSIM](https://lefttoit.com/guides/airalo-referral-code/), code DANIEL67516: about £2.50 off your first eSIM in the UK; we get £2.50 of Airalo credit (Airmoney), not cash. [airalo.com](https://www.airalo.com/)
 
-Ad Nomad eSIM, code BHPARGIDOAMO: US$5 off your first eSIM; we get US$5 credit. nomadesim.com
+Ad Nomad eSIM, code BHPARGIDOAMO: US$5 off your first eSIM; we get US$5 credit. [nomadesim.com](https://www.nomadesim.com/)
 
 **Apps, websites and privacy 7**
 
