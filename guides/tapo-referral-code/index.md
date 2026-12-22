@@ -106,7 +106,7 @@ No. That's why Level 1 comes first.
 
 No. Every step works by hand. We use Muse, Meta's AI assistant, free in the UK.
 
-**Checked today, 21 Dec:** My Tapo referral link works.
+**Checked today, 22 Dec:** My Tapo referral link works.
 
 Ad
 

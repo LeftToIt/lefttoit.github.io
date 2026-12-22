@@ -128,7 +128,7 @@ No. It only unsubscribes.
 
 No. Any assistant that reads email and uses a browser can do it.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 

@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/phone/first-phone-for-child/
 Updated: 2026-12-21
 
-Checked 21 Dec 2026
+Checked 22 Dec 2026
 
 # First phone for my child: which plan?
 
@@ -29,13 +29,13 @@ How long do you want to commit?
 
 What kind of plan?
 
-Cheapest deals we verified for your data and contract length. 28 deals from 10 providers checked 21 Dec 2026.
+Cheapest deals we verified for your data and contract length. 28 deals from 10 providers checked 22 Dec 2026.
 
 **How we compare prices**
 
 We add upfront costs and actual bills, including introductory prices and known rises. Fixed plans use the full contract. Rolling plans compare 12 months at today’s terms, with no 12-month commitment. Cashback paid later and gift cards do not reduce the main price.
 
-Cheapest deals we verified for your data and contract length. 28 deals from 10 providers checked 21 Dec 2026.
+Cheapest deals we verified for your data and contract length. 28 deals from 10 providers checked 22 Dec 2026.
 
 Cheapest verified offers |
 
@@ -94,7 +94,7 @@ Paste this into your assistant, such as Muse (Meta’s free AI assistant):
 
 My child is getting their first phone. Use lefttoit.com/phone/first-phone-for-child to find a cheap 30-day SIM-only plan with about 15GB, and tell me how to turn on content blocks and a spend cap on that network. Check in with me before you order anything.
 
-Checked 21 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
+Checked 22 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
 
 ## Ask your own assistant
 

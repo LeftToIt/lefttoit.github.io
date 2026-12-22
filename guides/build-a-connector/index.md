@@ -150,7 +150,7 @@ Only if you allow it. Start read-only.
 
 For this feature, yes. Other assistants have their own ways.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 

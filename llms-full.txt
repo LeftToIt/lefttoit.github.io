@@ -171,7 +171,7 @@ No. Google's help page lists the UK as excluded.
 
 Yes, with SuperGrok: £30 a month or £300 a year.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -673,7 +673,7 @@ No. First purchase only.
 
 No. We use Muse, Meta's AI assistant, free in the UK.
 
-**Checked today, 21 Dec:** Airalo's site works.
+**Checked today, 22 Dec:** Airalo's site works.
 
 Ad
 
@@ -1123,7 +1123,7 @@ Make this an ongoing dot and run it now, then again each week until I say stop. 
 
 Updated 13 Dec 2026
 
-Not tried at home yet · Checked 21 Dec
+Not tried at home yet · Checked 22 Dec
 
 Source: [OpenTable UK terms of use](https://www.opentable.co.uk/c/legal/terms-and-conditions/), checked 13 Dec.
 
@@ -1791,7 +1791,7 @@ Only if you allow it. Start read-only.
 
 For this feature, yes. Other assistants have their own ways.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -1980,7 +1980,7 @@ Make this an ongoing dot and run it now, then again each month. Search my connec
 
 Updated 13 Dec 2026
 
-Not tried at home yet · Checked 21 Dec
+Not tried at home yet · Checked 22 Dec
 
 Source: [GOV.UK](https://www.gov.uk/government/consultations/consultation-on-the-implementation-of-the-new-subscription-contracts-regime/outcome/government-response-to-consultation-on-the-implementation-of-the-new-subscription-contracts-regime-web-accessible-version), checked 13 Dec.
 
@@ -2376,7 +2376,7 @@ This prompt stops at the shortlist. You check the terms and book.
 
 No. The prompt is for your own assistant, or you can use Discover Cars’ AI Search directly.
 
-**Checked today, 21 Dec:** My DiscoverCars link and Muse's sign-up page work.
+**Checked today, 22 Dec:** My DiscoverCars link and my Discover Cars AI Search link and Muse's sign-up page work.
 
 Ad
 
@@ -2579,7 +2579,7 @@ Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
 Updated 20 Dec 2026
 
-Not tried at home yet · Checked 21 Dec
+Not tried at home yet · Checked 22 Dec
 
 Source: [FCA](https://www.fca.org.uk/news/press-releases/fca-confirms-measures-protect-customers-loyalty-penalty-home-motor-insurance-markets), checked 13 Dec.
 
@@ -4260,7 +4260,7 @@ As good as your figures. Give it your real usage.
 
 No. Any assistant that reads your bills works. Muse is free in the UK.
 
-**Checked today, 21 Dec:** Octopus Energy's site and Muse's sign-up page work.
+**Checked today, 22 Dec:** Octopus Energy's site and Muse's sign-up page work.
 
 Ad
 
@@ -4714,7 +4714,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Updated 13 Dec 2026
 
-[Tried at home: £13.52 back, £54.96 approved, on its way](https://lefttoit.com/about/#receipts) · Checked 21 Dec
+[Tried at home: £13.52 back, £54.96 approved, on its way](https://lefttoit.com/about/#receipts) · Checked 22 Dec
 
 Each line comes with the amount, the deadline and the email that proves it.
 
@@ -4835,7 +4835,7 @@ Then you know. The monthly task keeps watching.
 
 I used three years. Recent items matter most: claim windows are short.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -5369,7 +5369,7 @@ Ad Expedia link **[expedia.com/affiliate/XVP12sc](https://expedia.com/affiliate/
 
 Updated 20 Dec 2026
 
-Not tried at home yet · Checked 21 Dec
+Not tried at home yet · Checked 22 Dec
 
 On Expedia's 10-point scale, 8.2 shows as "Very good", 8.6 "Excellent" and 9.4 "Exceptional" ([Expedia, checked 13 Dec](https://www.expedia.co.uk/deals/free-cancellation)).
 
@@ -6037,7 +6037,7 @@ They tend to get refused. Let Muse draft its own; you approve.
 
 You.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -6317,7 +6317,7 @@ No.
 
 Meta's personal AI assistant, free for UK adults 18+ at muse.ai, with optional paid plans. It does the legwork; you make the call.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -6611,7 +6611,7 @@ A note needs no syncing, and you can read it too.
 
 No. You can write in the note yourself.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -6944,7 +6944,7 @@ No. Calls are US-only, on paid plans.
 
 So you see what it found first. You make the call.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -7513,7 +7513,7 @@ Meta says every purchase needs your approval. Add your own monthly limit too.
 
 No. Levels 0 and 1 cover most tasks.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -8326,7 +8326,7 @@ Once a day is plenty.
 
 No. Any assistant that browses and runs a daily task can do it.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -8623,7 +8623,7 @@ Not to find draws. Watching for wins needs your email connected.
 
 No. Any assistant that browses and runs a daily task can do it.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -9421,7 +9421,7 @@ No. It reads your connected email.
 
 No. Any assistant that reads email and runs a weekly task can do it.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -9678,7 +9678,7 @@ They use Muse's ordinary tools. The tasks and prompts are mine.
 
 No. The Notes entry needs a Mac; some Claude features may need a paid Claude plan.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -12066,7 +12066,7 @@ On Agile, 19 of 60 complete days, 14 August to 13 October 2026, most of them in 
 
 Solar, a battery, a smart meter and an inverter you can control locally. Home Assistant and Predbat are free software; the hardware is not.
 
-**Checked today, 21 Dec:** Octopus Energy's site works.
+**Checked today, 22 Dec:** Octopus Energy's site works.
 
 Ad
 
@@ -12324,7 +12324,7 @@ No. That's why Level 1 comes first.
 
 No. Every step works by hand. We use Muse, Meta's AI assistant, free in the UK.
 
-**Checked today, 21 Dec:** My Tapo referral link works.
+**Checked today, 22 Dec:** My Tapo referral link works.
 
 Ad
 
@@ -12598,7 +12598,7 @@ No. It only unsubscribes.
 
 No. Any assistant that reads email and uses a browser can do it.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 

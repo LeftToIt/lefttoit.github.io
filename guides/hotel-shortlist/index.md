@@ -57,7 +57,7 @@ Ad Expedia link **[expedia.com/affiliate/XVP12sc](https://expedia.com/affiliate/
 
 Updated 20 Dec 2026
 
-Not tried at home yet · Checked 21 Dec
+Not tried at home yet · Checked 22 Dec
 
 On Expedia's 10-point scale, 8.2 shows as "Very good", 8.6 "Excellent" and 9.4 "Exceptional" ([Expedia, checked 13 Dec](https://www.expedia.co.uk/deals/free-cancellation)).
 

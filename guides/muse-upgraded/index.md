@@ -182,7 +182,7 @@ Meta says every purchase needs your approval. Add your own monthly limit too.
 
 No. Levels 0 and 1 cover most tasks.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 

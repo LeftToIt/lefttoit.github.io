@@ -155,7 +155,7 @@ No. Google's help page lists the UK as excluded.
 
 Yes, with SuperGrok: £30 a month or £300 a year.
 
-**Checked today, 21 Dec:** Muse's sign-up page works.
+**Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 
