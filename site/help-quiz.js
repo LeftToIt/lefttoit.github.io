@@ -61,7 +61,10 @@
     var b = ev.target.closest('button'); if (!b || !box.contains(b)) return;
     var k, n;
     if (b.classList.contains('hq-want')) {
-      k = b.getAttribute('data-want'); example = false; var g = data.groups[k];
+      k = b.getAttribute('data-want');
+      // Opening a new category replaces the starter example, never shared or personal picks.
+      if (example && !open[k]) { picks = {}; open = {}; }
+      example = false; var g = data.groups[k];
       if (open[k]) {
         delete open[k]; data.tasks.forEach(function (t) { if (t.group === k) delete picks[t.id]; });
         n = chosen().length; draw(g + ': closed', n ? count(chosen()) + ' still picked' : 'No tasks picked now');
@@ -70,7 +73,9 @@
         draw(g + ': ' + n + ' to choose from', 'Tick the ones that fit you, below', '#hq-g-' + k);
       }
     } else if (b.classList.contains('hq-task')) {
-      k = b.getAttribute('data-task'); example = false;
+      k = b.getAttribute('data-task');
+      if (example && !picks[k]) picks = {};
+      example = false;
       if (picks[k]) delete picks[k]; else picks[k] = 1;
       n = chosen().length;
       var pg = isPage(T[k]);

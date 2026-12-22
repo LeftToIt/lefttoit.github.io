@@ -80,7 +80,7 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Bills ### Council tax check Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
 - [Bills ### Car insurance renewal My Admiral link. Since 1 Jan 2022 your renewal can't cost more than a new customer pays (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
 
-**Show all 19**
+**Show all 20**
 
 - [Bills ### Am I missing a benefit? Check, plus the £150 Warm Home Discount The Warm Home Discount is £150 off your electricity bill this winter (GOV.UK).Bills](https://lefttoit.com/guides/benefits-grants-check/)
 - [Travel ### Can my AI assistant shortlist hotels rated 8+ under budget? Our Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
@@ -97,6 +97,7 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Smart home ### Shelly: leak sensor test Review one supervised leak alert test without changing your settings.Smart home](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 - [Money back ### Check what your broadband provider owes you, in a minute Broadband down, engineer no-show or late start? Ofcom's scheme pays £10.34 a day, £32.31 a missed visit or £6.46 a day.Money back](https://lefttoit.com/guides/broadband-compensation/)
 - [Money back ### Energy supplier compensation Energy suppliers in England, Wales and Scotland owe £40 for each set deadline they miss, and £40 more if they pay late.Money back](https://lefttoit.com/guides/energy-supplier-compensation/)
+- [Bills ### Some water companies won't let you switch back from a meter Water meter switch-back rules, company by company for England and Wales, checked at source 22 Dec 2026.Bills](https://lefttoit.com/guides/water-meter-switch-back/)
 
 Codes
 
@@ -149,7 +150,7 @@ More
 ## More guides
 
 - [Guide ### Skip writing AI prompts Pick a UK money or admin task, set three rules and copy a ready-to-paste prompt for Muse, ChatGPT.Guide](https://lefttoit.com/guides/prompt-maker/)
-- [Guide ### Roughly £83 in UK sign-up bonuses could still be yours UK sign-up bonuses you haven't claimed yet: up to about £83, ranked biggest first.Guide](https://lefttoit.com/guides/sign-up-bonuses/)
+- [Guide ### Up to about £83 in UK sign-up bonuses could still be yours UK sign-up bonuses you haven't claimed yet: up to about £83, ranked biggest first.Guide](https://lefttoit.com/guides/sign-up-bonuses/)
 
 [Left To It links and codes](https://lefttoit.com/links/)
 

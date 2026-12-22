@@ -1,11 +1,11 @@
 Source: https://lefttoit.com/guides/sign-up-bonuses/
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 Tools · Sign-up bonuses · written with AI help (Claude)
 
-# Roughly £83 in UK sign-up bonuses could still be yours
+# Up to about £83 in UK sign-up bonuses could still be yours
 
-Tick what you already use, or your assistant checks your email, and you see what's left: about £83.
+Tick what you already use, or your assistant checks your email, and you see what's left: up to about £83.
 
 Copy this into your assistant
 
@@ -35,7 +35,7 @@ Make this an ongoing dot and run it now, then again each month. Open https://lef
 
 See which UK sign-up bonuses are still open to you, biggest first.
 
-Updated 21 Dec 2026
+Updated 22 Dec 2026
 
 -
 
@@ -51,7 +51,7 @@ The problem
 
 ## What is still waiting to be claimed?
 
-On 20 Dec 2026, [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) lists about £83 in UK sign-up bonuses plus extra perks. That is a ceiling, not a typical amount: it assumes you haven't claimed any and meet every condition, and it shrinks as you tick what you already use. How it breaks down: the four biggest add up to about £80: **£50 cash from Vodafone** (only the biggest mobile or eSIM deal counts, so this stands in for the rest), **a £10 Quidco bonus** once your first £5 of cashback is confirmed, **£15 off a first Myprotein order** (store credit once you spend £45) and **£5 off a first Tapo order** of £40 or more. Smaller bonuses on the page bring it to about £83. Proton credit (US$20 on a paid plan) and Dropbox storage are perks, not cash, and are not counted.
+On 22 Dec 2026, [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) lists about £83 in UK sign-up bonuses plus extra perks. That is a ceiling, not a typical amount: it assumes you haven't claimed any and meet every condition, and it shrinks as you tick what you already use. How it breaks down: the four biggest add up to about £80: **up to £50 cash from Vodafone** (for new customers who buy an eligible product through the link; the amount depends on the product, and it is paid after the order is confirmed and the cooling-off period has passed; we count only the biggest mobile deal and the biggest travel eSIM deal), **a £10 Quidco bonus** once you have £5 of confirmed cashback from your own purchases, **£15 off a first Myprotein order** of £45 or more and **£5 off a first Tapo order** of £40 or more. About £2.50 off a first Airalo eSIM brings it to about £83. Proton credit (US$20 on a paid plan) and Dropbox storage are perks, not cash, and are not counted.
 
 Vodafonecash
 
@@ -87,11 +87,13 @@ Firm pages
 | Quidco | £10 |
 | Tapo | £5 off |
 
-Examples, each re-read on the firm's own page on 20 Dec 2026:
+Examples, checked on 22 Dec 2026:
 
-- **Vodafone:** up to £50 cash each ([vodafone.co.uk/refer-a-friend](https://www.vodafone.co.uk/refer-a-friend))
-- **Myprotein:** £15 off a first order (our £15 credit comes once you spend £45) ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list))
-- **Tapo:** £5 off a first order of £40 or more (Tapo's own referral page; or go direct at [tapo.com/uk](https://www.tapo.com/uk/))
+- **Vodafone:** up to £50 cash each when a new customer buys an eligible product through the link ([offer](https://www.vodafone.co.uk/refer-a-friend), [how it works](https://www.vodafone.co.uk/help/account/refer-a-friend))
+- **Quidco:** £10 for the new member after £5 of confirmed cashback; gift cards, bonus promotions and no-spend offers don't count ([Quidco's refer a friend page](https://www.quidco.com/article/refer-a-friend/))
+- **Myprotein:** you get £15 off your first order of £45 or more; we get £15 credit once you spend £45 ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list))
+- **Tapo:** £5 off a first order of £40 or more (Tapo's terms are under Refer A Friend at the foot of [uk.store.tapo.com](https://uk.store.tapo.com/))
+- **Airalo:** about £2.50 off your first eSIM for new customers who type a referral code at checkout ([airalo.com/refer-and-earn](https://www.airalo.com/refer-and-earn))
 - **Proton:** US$20 of Proton credit each on an eligible paid plan ([proton.me/support/referral-program](https://proton.me/support/referral-program))
 - **Dropbox:** 500 MB extra free storage each when you install the app and confirm your email ([help.dropbox.com](https://help.dropbox.com/storage-space/earn-space-referring-friends))
 
@@ -103,7 +105,7 @@ Examples, each re-read on the firm's own page on 20 Dec 2026:
 - Ranked by what you get, never by what we get.
 - No bank, card, investing or insurance offers on /bonuses/.
 - Our referral links and codes pay us cash, store credit, points or extra storage if you use ours; a plain **Go direct** link sits beside each one.
-- Nothing you tick on /bonuses/ leaves your browser; we don't set cookies on lefttoit.com and count only visits via Cloudflare Web Analytics.
+- Nothing you tick on /bonuses/ leaves your browser; we count visits with Cloudflare Web Analytics, and we set no cookies.
 
 -
 
@@ -117,7 +119,7 @@ Tick what you already use at **[Sign-up bonuses you haven't claimed →](https:/
 
 **Do I have to create an account to use the bonuses checker?**
 
-No. Open [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) and tick what you already use; nothing leaves your browser.
+No. Open [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) and tick what you already use; nothing you tick leaves your browser.
 
 **How does Left To It get paid?**
 
@@ -129,7 +131,7 @@ No. /bonuses/ excludes bank, card, investing and insurance offers.
 
 **Do I need an AI assistant to use it?**
 
-No. You can tick the page yourself in under a minute, or paste the prompt above into Muse, Claude or Gemini.
+No. You can tick the page yourself in about a minute, or paste the prompt above into Muse, Claude or Gemini.
 
 Ad
 
@@ -156,7 +158,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## Key facts
 
-**~£83** in UK sign-up bonuses waiting if you haven't claimed them. Tick what you use to see what's left
+**Up to £83** in UK sign-up bonuses waiting if you haven't claimed them. Tick what you use to see what's left
 
 Time 1 minute
 
@@ -172,7 +174,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 47**
+**Show all 48**
 
 [Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -237,6 +239,8 @@ More guides
 [Guide Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
 
 [Guide Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
+
+[Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

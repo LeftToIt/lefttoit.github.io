@@ -5,13 +5,19 @@ Updated: 2026-12-22
 
 # Find refunds, cut bills and stay on top of renewals.
 
-Pick a task and copy the prompt into your assistant. Check what it finds before you decide what to do.
+Check a bill or a delayed flight yourself, or build a prompt for your AI assistant. You decide what to do next.
 
 [Pick your tasks](https://lefttoit.com/#quiz)
 
 [See one example](https://lefttoit.com/#story)
 
+**No AI needed** [Check my energy bill](https://lefttoit.com/energy/)
+
 [Compare SIM-only deals](https://lefttoit.com/phone/)
+
+[Check a flight delay](https://lefttoit.com/flight-delay/)
+
+[Check solar payback](https://lefttoit.com/energy/solar/)
 
 Fair. Private. Free.
 
@@ -25,7 +31,7 @@ Tap any. Their tasks open below.
 
 ### 2 Which of these fit you?
 
-Tick any. You get one prompt, plus the pages you need.
+Pick a checker to use yourself or a task for your AI assistant.
 
 #### Money back
 
@@ -87,6 +93,8 @@ Add it in Settings within 48 hours of joining.
 - **Benefits and grants**[Benefits guide](https://lefttoit.com/guides/benefits-grants-check/)
 
 [Official benefits calculators](https://www.gov.uk/benefits-calculators)
+- **Broadband outage**[Check broadband compensation](https://lefttoit.com/guides/broadband-compensation/)
+- **Energy supplier problems**[Check energy compensation](https://lefttoit.com/guides/energy-supplier-compensation/)
 - **Energy bills**[Energy guide](https://lefttoit.com/guides/energy-review/)
 
 [Free energy bill checker](https://lefttoit.com/energy/)
@@ -120,6 +128,8 @@ Ad [Admiral with our link](https://r.admiral.com/danl-1165)
 - **Sign-up bonuses**[Tick what you have, see what's left](https://lefttoit.com/bonuses/)
 - **Discount codes**[Our codes and what you get](https://lefttoit.com/links/)
 - **Quick freebies**[Easy wins: 5 minutes each](https://lefttoit.com/easy/)
+- **Solar panels**[Check solar payback](https://lefttoit.com/energy/solar/)
+- **Energy quotes**[Prepare my details for energy quotes](https://lefttoit.com/energy/compare/)
 - **Octopus energy tariffs**[Find your cheapest Octopus tariff](https://lefttoit.com/energy/tariff/)
 - **SIM-only phone deals**[Compare SIM-only deals](https://lefttoit.com/phone/)
 - **Data for trips abroad**[Compare travel eSIMs](https://lefttoit.com/phone/travel-esim/)
@@ -242,7 +252,7 @@ The best option comes first, even when it pays us nothing, and we say plainly wh
 
 ****Private** +**
 
-Our tools run in your browser. On this homepage, optional Google Analytics is off until you allow it.
+We don't track you: no cookies from us, no account, and our tools forget everything when you close the page.
 
 We count visits as one total, like a door counter. Once you click through to a company, their rules apply.
 

@@ -123,6 +123,7 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [Sign-up bonuses guide](https://lefttoit.com/guides/sign-up-bonuses/): UK sign-up bonuses you haven't claimed yet: up to about £83, ranked biggest first. Tick what you already use at lefttoit.com/bonuses/ or ask your assistant.
 - [Two AIs agreeing isn't proof](https://lefttoit.com/guides/skills-advanced/): Three free SKILL.md files that ask an AI assistant to check its work and report what is not verified. Tested on made-up tasks. Copy or download.
 - [Train delays, forgotten refunds, expiring vouchers](https://lefttoit.com/guides/skills/): Seven free SKILL.md files tested on made-up data: Delay Repay, flights, subscriptions, renewals, energy, refunds, vouchers.
+- [Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/): Can you go back from a water meter? Company by company rules: two years, 12 months or no going back. Checked 22 Dec 2026.
 
 ## Plain and optional affiliate prompts
 
