@@ -63,7 +63,7 @@ These cover homes in England, Wales and Scotland. Northern Ireland isn't covered
 | What it has to do | Deadline |
 | --- | --- |
 | Offer a first smart meter appointment, if you asked on or after 23 February 2026 | 30 working days (about 6 weeks) |
-| Check a meter, smart meter or home display you've reported as faulty, and tell you what happens next | 5 working days |
+| Check a meter you've reported as faulty, and tell you what happens next (smart meter and home display faults: reported on or after 23 February 2026) | 5 working days |
 | Act on a broken prepayment meter | 3 hours, or 4 on a weekend or bank holiday |
 | Turn up for a visit you've agreed | The slot you were given |
 | Give notice if it moves a visit without your agreement | At least 1 working day |
@@ -75,7 +75,7 @@ Being switched to a supplier by mistake is worth £40 too.
 
 ## The catch
 
-One failure pays once, however long it drags on. Suppliers are also let off in some cases, such as severe weather, not being able to get in, or a real dispute about what happened. And some clocks only start when they have what they need from you, such as a forwarding address for the final bill. Report a broken meter at night and it starts the next morning.
+One failure pays once, however long it drags on. Suppliers are also let off in some cases, such as severe weather, not being able to get in, or a real dispute about what happened. And some clocks only start when they have what they need from you, such as a forwarding address for the final bill.
 
 -
 
@@ -96,7 +96,7 @@ Then check its list yourself. Open each email, look at both dates and the except
 Copy this
 
 ```
-Go: write a short message to [supplier] about [the missed deadline]. Give my account number, both dates and the deadline, and say £40 is due under the Electricity and Gas (Standards of Performance) (Suppliers) Regulations 2015. Say this is a formal complaint and ask for a reference. Only if that £40 wasn't paid within 10 working days of the miss, ask for the extra £40 for late payment too. Show me the message before you send it, then save the reply.
+Go: write a short message to [supplier] about [the missed deadline]. Give my account number, both dates and the deadline, quote the emails that show the miss, and say £40 is due under the Electricity and Gas (Standards of Performance) (Suppliers) Regulations 2015. Say this is a formal complaint and ask for a reference. Only if that £40 wasn't paid within 10 working days of the miss, ask for the extra £40 for late payment too. Show me the message before you send it, then save the reply.
 ```
 
 ### 3 It watches for the answer
@@ -115,7 +115,7 @@ You decide
 
 Start with the last time you changed supplier: the switch, the final bill and the refund each have their own deadline. Then [check your energy bill](https://lefttoit.com/energy/), or see [what your broadband provider owes you](https://lefttoit.com/guides/broadband-compensation/).
 
-Sources, all checked 22 Dec 2026: the [supplier standards in law](https://www.legislation.gov.uk/uksi/2015/1544), and Ofgem, the energy regulator, on the [February 2026 smart meter rules](https://www.ofgem.gov.uk/press-release/ofgem-roll-out-tougher-smart-meter-rules-february) and on [switching](https://www.ofgem.gov.uk/information-consumers/energy-advice-households/get-compensation-problems-switching-energy-suppliers).
+Sources, all checked 22 Dec 2026: the [supplier standards in law](https://www.legislation.gov.uk/uksi/2015/1544), the [2026 smart meter amendment](https://www.legislation.gov.uk/uksi/2026/73/made), and Ofgem, the energy regulator, on the [February 2026 smart meter rules](https://www.ofgem.gov.uk/press-release/ofgem-roll-out-tougher-smart-meter-rules-february) and on [switching](https://www.ofgem.gov.uk/information-consumers/energy-advice-households/get-compensation-problems-switching-energy-suppliers).
 
 ## FAQ
 
@@ -129,7 +129,11 @@ It should be. The supplier has 10 working days from the miss to pay you, but it 
 
 **Do the smart meter rules cover an old request?**
 
-No. The appointment deadline only covers requests made on or after 23 February 2026.
+No. The appointment deadline only covers requests made on or after 23 February 2026, and the smart meter and home display fault deadline only covers faults reported from that date.
+
+**Is a failed smart meter installation paid?**
+
+The February 2026 regulations add no payment for an installation that fails. If yours did, complain to your supplier and ask what it will offer.
 
 **What if my supplier says no?**
 
@@ -145,7 +149,7 @@ No. Any assistant that can read your email and open web pages will do it.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -210,7 +214,7 @@ More guides
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
-[Guide Solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+[Guide We have a big solar battery and were still paying in October](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
@@ -246,7 +250,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -264,23 +268,23 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
-[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+[Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
-[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+[Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
 
 [Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
-[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+[Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
 [Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 
-[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+[Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 
-[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+[Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 

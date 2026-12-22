@@ -1,11 +1,11 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/unsubscribe-sweep/
-Updated: 2026-12-20
+Updated: 2026-12-22
 
 Part 2 · Secret menu, entry 5 · written with AI help (Claude)
 
-# Keep junk mail out of your inbox
+# A weekly junk mail sweep that asks before it unsubscribes
 
 Your assistant unsubscribes and clears it every week.
 
@@ -16,7 +16,7 @@ Copy this
 Scan my connected email for marketing mail I never open. Group it by sender and show me the list first. Unsubscribe me only from the senders I approve. Never touch …
 
 ```
-Scan my connected email for marketing mail I never open. Group it by sender and show me the list first. Unsubscribe me only from the senders I approve. Never touch service mail: bills, delivery notices, security alerts, booking confirmations, even if they contain offers. Where unsubscribing needs me to sign in or change settings myself, or the link is broken, put the sender on a separate stuck list with the reason. Keep going until every approved sender is done or on the stuck list, then check in with me with both lists.
+Scan my connected email for marketing mail I never open. Group it by sender and show me the list first. Unsubscribe me only from the senders I approve. Never touch service mail: bills, delivery notices, security alerts, booking confirmations, even if they contain offers. Do not delete or archive any emails. Where unsubscribing needs me to sign in or change settings myself, or the link is broken, put the sender on a separate stuck list with the reason. Keep going until every approved sender is done or on the stuck list, then check in with me with both lists.
 ```
 
 How to ask Dots
@@ -26,7 +26,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again every week. Scan my connected email for marketing mail I never open. Group it by sender and show me the list first. Unsubscribe me only from the senders I approve. Never touch service mail: bills, delivery notices, security alerts, booking confirmations, even if they contain offers. Where unsubscribing needs me to sign in or change settings myself, or the link is broken, put the sender on a separate stuck list with the reason. Keep going until every approved sender is done or on the stuck list, then check in with me with both lists. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Make this an ongoing dot and run it now, then again every week. Scan my connected email for marketing mail I never open. Group it by sender and show me the list first. Unsubscribe me only from the senders I approve. Never touch service mail: bills, delivery notices, security alerts, booking confirmations, even if they contain offers. Do not delete or archive any emails. Where unsubscribing needs me to sign in or change settings myself, or the link is broken, put the sender on a separate stuck list with the reason. Keep going until every approved sender is done or on the stuck list, then check in with me with both lists. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
 [The problem](https://lefttoit.com/guides/unsubscribe-sweep/#problem)
@@ -41,11 +41,9 @@ Make this an ongoing dot and run it now, then again every week. Scan my connecte
 
 [Key facts](https://lefttoit.com/guides/unsubscribe-sweep/#facts)
 
-Muse is Meta's free AI assistant in the UK.
-
 The hard part is knowing what not to unsubscribe from.
 
-Updated 20 Dec 2026
+Updated 22 Dec 2026
 
 -
 
@@ -53,7 +51,7 @@ The problem
 
 ## Why does the stuck list matter?
 
-A failed unsubscribe fails quietly and the mail keeps coming. The list turns it into two minutes of clicking.
+A failed unsubscribe fails quietly and the mail keeps coming. The list turns it into a short task for you.
 
 -
 
@@ -72,16 +70,16 @@ Connect every inbox you use ("Connect my Gmail" or Settings, Connectors).
 Copy this
 
 ```
-Set up a weekly task called 'Unsubscribe sweep'. Once a week, find new marketing senders in my connected email that I never open and add them to a list for me to approve. Unsubscribe me only from senders I've approved. Never touch bills, delivery notices, security alerts or booking confirmations, and leave any sender you're unsure about. Send me one short summary: what was removed, what is stuck and why, and any new senders waiting for my yes. Show me proof the task is scheduled and how often it runs, then check in.
+Set up a weekly task called 'Unsubscribe sweep'. Once a week, find new marketing senders in my connected email that I never open and add them to a list for me to approve. Unsubscribe me only from senders I've approved. Never touch bills, delivery notices, security alerts or booking confirmations, do not delete or archive any emails, and leave any sender you're unsure about. Send me one short summary: what was removed, what is stuck and why, and any new senders waiting for my yes. Show me proof the task is scheduled and how often it runs, then check in.
 ```
 
-**Check how often it really runs.** My "weekly" sweep ran 19 times in seven days.
+**Check how often it really runs.** Our "weekly" sweep ran 19 times in seven days after its timing changed. If yours runs more often than you asked, pause the task and run Level 1 by hand.
 
 -
 
 What it finds
 
-## What happened when I let Muse sweep my inbox?
+## What happened when we let Muse sweep our inbox?
 
 - **Easy ones first:** working one-click links.
 - **Then a stuck list:** broken links, no one-click, or "sign in to change preferences".
@@ -104,7 +102,7 @@ Check it
 
 ## Is it safe to let an assistant unsubscribe for me?
 
-Yes, with the approval step: you OK every sender, and service mail stays off limits.
+Safer with the approval step: you check every sender, and the prompts tell it to leave service mail alone.
 
 -
 
@@ -118,21 +116,21 @@ A daily price watch on total cost, not sticker price. **[Read the price-drop wat
 
 **Will it unsubscribe me from things I need?**
 
-Not if you keep the approval step.
+It shouldn't, if you check each sender before approving. The service mail rule is an instruction, not a lock.
 
 **Does it delete my emails?**
 
-No. It only unsubscribes.
+It shouldn't: both prompts tell it not to delete or archive any email.
 
 **Do I need Muse?**
 
-No. Any assistant that reads email and uses a browser can do it.
+We have only tested Muse. Another assistant needs to read email and use a browser, and to schedule for the weekly version.
 
 **Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -157,7 +155,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## Key facts
 
-**19** runs in 7 days by my "weekly" sweep after its timing changed: check yours
+**19** runs in 7 days by our "weekly" sweep after its timing changed: check yours
 
 **TL;DR:** A weekly sweep that unsubscribes you from junk mail.
 
@@ -199,7 +197,7 @@ More guides
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
-[Guide Solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+[Guide We have a big solar battery and were still paying in October](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
@@ -235,7 +233,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -257,19 +255,19 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
-[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+[Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
-[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+[Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
 
 [Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 
-[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+[Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 
-[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+[Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 

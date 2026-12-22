@@ -44,17 +44,17 @@ Your cheapest eSIM
 
 -
 
-**Simbye** 10GB, 30 days · checked 2026-12-22
+**Simbye** 10GB, 30 days · checked 22 Dec 2026
 
 £10 [Go to Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-spain) Ad
 -
 
-**Airalo** 10GB, 7 days · checked 2026-12-22
+**Airalo** 10GB, 7 days · checked 22 Dec 2026
 
 £10.50 [Go to Airalo](https://www.airalo.com/spain-esim)
 -
 
-**Saily** 10GB, 30 days · checked 2026-12-22
+**Saily** 10GB, 30 days · checked 22 Dec 2026
 
 £12.99 [Go to Saily](https://saily.com/esim-spain/)
 
@@ -211,7 +211,7 @@ At home on wi-fi before you go. Most plans only start counting when they first c
 
 **We don’t want your data**
 
-This runs in your browser; nothing you type is sent to us. No cookies from us; we only count visits. Providers record your click when you go to them.
+This runs in your browser; nothing you type is sent to us. No cookies from us; we only keep totals: visits, paid-link taps and where visits come from. Providers record your click when you go to them.
 
 **Ask your own assistant instead**
 

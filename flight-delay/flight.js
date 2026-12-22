@@ -26,11 +26,23 @@
       'Booking reference: [reference]. Passengers: [names].\n\nUnder ' + o.law + ' I am owed ' + o.cur + o.n + ' for each passenger, as the flight is ' +
       fmt(r.km) + ' km. Please pay within 28 days, or tell me in writing what extraordinary circumstances you say caused the delay.\n\n[Your name]';
   }
+  // The airlines' own claim pages, by the group picked (read 22 Dec 2026; BA's is linked from its delays page).
+  var FORMS = {
+    uk: [['British Airways', 'https://www.britishairways.com/travel/feedbackclaims/public/en_gb'], ['easyJet', 'https://www.easyjet.com/en/claim/eu261'], ['Virgin Atlantic', 'https://www.virginatlantic.com/en-GB/help/delays-and-cancellations']],
+    eu: [['Ryanair', 'https://onlineform.ryanair.com/gb/en/eu-261']]
+  };
+  function forms(al) {
+    var f = FORMS[al];
+    if (!f) return 'use the "delay compensation" form on your airline\'s own site.';
+    return f.map(function (x) { return '<a href="' + x[1] + '" rel="noopener">' + x[0] + '</a>'; }).join(' · ') + ' · others: the "delay compensation" form on its site.';
+  }
+  function step(t) { var s = $('fd-step'); if (s) s.textContent = t; }
   function show() {
     var out = $('fd-out'), late = +$('fd-late').value, why = $('fd-why').value, al = $('fd-airline').value;
     if (!from || !to) return;
     var r = owed(from, to, al, late), res = { from: from.id.toUpperCase(), to: to.id.toUpperCase(), airline: al, hours_late: late, km: r.km, uk261: r.uk, eu261: r.eu, owed_each: r.owed };
     $('results-json').textContent = JSON.stringify(res);
+    step(from.id !== to.id && r.owed.length ? 'Claim free on the airline\'s own form. Your answer above says where.' : 'Nothing to claim on the flight picked above.');
     if (from.id === to.id) { out.innerHTML = '<p>Pick two different airports.</p>'; return; }
     if (!r.uk && !r.eu) { out.innerHTML = '<b class="big">Not covered</b><p>Neither UK nor EU law covers this flight with this airline (' + fmt(r.km) + ' km). Check the rules where you flew from.</p>'; return; }
     if (late < 3) { out.innerHTML = '<b class="big">£0</b><p>Under 3 hours late: no money, but the airline must give food and drink while you wait. ' + fmt(r.km) + ' km.</p>'; return; }
@@ -40,7 +52,7 @@
     var prompt = 'Find my booking for my ' + from.name + ' to ' + to.name + ' flight in my email. Fill in this claim letter with the flight number, date, booking reference and names, find the airline\'s claim form, and show me before you send anything.';
     out.innerHTML = (EX ? '<p class="fd-ex">Example: London Gatwick to Malaga, landed 4 hours late, UK airline. UK261 rates (CAA). Change the flight to yours.</p>' : '') +
       '<b class="big">' + esc(main) + '</b><p>' + esc(o[0].law) + ', ' + fmt(r.km) + ' km. Per passenger with a ticket.</p>' + both + warn +
-      '<p><b>Claim it free from the airline:</b> <a href="https://www.easyjet.com/en/claim/eu261" rel="noopener">easyJet</a> · <a href="https://onlineform.ryanair.com/gb/en/eu-261" rel="noopener">Ryanair</a> · <a href="https://www.virginatlantic.com/en-GB/help/delays-and-cancellations" rel="noopener">Virgin Atlantic</a> · others: the "delay compensation" form on its site.</p>' +
+      '<p><b>Claim it free from the airline:</b> ' + forms(al) + '</p>' +
       '<p>Or a claims firm does it: <a href="https://www.airhelp.com/en-gb/" rel="noopener">AirHelp</a>, <a href="https://www.flightright.co.uk/" rel="noopener">Flightright</a>. No win, no fee; they keep a share.</p>' +
       '<details><summary>Claim it: letter to copy</summary><div class="fd-letter" id="fd-letter">' + esc(letter(r, from, to)) + '</div>' +
       '<button type="button" class="fd-copy" data-copy="fd-letter">Copy letter</button>' +

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/old-accounts-sweep/
-Updated: 2026-12-13
+Updated: 2026-12-22
 
 Tasks · Privacy · written with AI help (Claude)
 
@@ -39,7 +39,7 @@ Make this an ongoing dot and run it now, then again each month. Search my email 
 
 Ad Proton link **[pr.tn/ref/BMQHJP2E](https://pr.tn/ref/BMQHJP2E)** [or go to Proton directly](https://proton.me/)
 
-Updated 13 Dec 2026
+Updated 22 Dec 2026
 
 -
 
@@ -67,7 +67,7 @@ You do the closing. Most sites ask you to sign in first, so that step stays your
 
 ### 3 Keep your real address off the next one
 
-An email alias is a forwarding address you give a site instead of your own. If it starts getting spam or turns up in a breach, you switch that one alias off. Apple (Hide My Email, with iCloud+), Firefox Relay and Proton Pass all do this. Proton Pass Plus gives unlimited aliases; its free plan has fewer ((Ad) [my Proton link](https://pr.tn/ref/BMQHJP2E)
+An email alias is a forwarding address you give a site instead of your own. If it starts getting spam or turns up in a breach, you switch that one alias off. Apple (Hide My Email, with iCloud+), Firefox Relay and Proton Pass all do this. Proton Pass Plus gives unlimited aliases; its free plan has fewer ((Ad) [our Proton link](https://pr.tn/ref/BMQHJP2E)
 
 [or go to Proton directly](https://proton.me/), prices on Proton's page).
 
@@ -77,8 +77,8 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** fewer places holding your details. With my Proton link you also get a 2-week free trial. Pick a paid plan and you get US$20 of Proton credit after a full month (two if you pay monthly).
-- **Me:** US$20 of Proton credit on the same terms. That's why this is an ad.
+- **You:** fewer places holding your details. With our Proton link you also get a 2-week free trial. Pick a paid plan and you get US$20 of Proton credit after a full month (two if you pay monthly).
+- **Us:** US$20 of Proton credit on the same terms. That's why this is an ad.
 - **Won't work:** you already have a Proton account, or you stay on the free plan.
 
 -
@@ -105,13 +105,13 @@ Have I Been Pwned (haveibeenpwned.com) is free: type your email address.
 
 **Do I need an AI assistant for this?**
 
-No. Search your inbox for "welcome" and "verify". I use Muse, Meta's AI assistant, free in the UK.
+No. Search your inbox for "welcome" and "verify". We use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 
-My Proton referral link is [pr.tn/ref/BMQHJP2E](https://pr.tn/ref/BMQHJP2E)
+Our Proton referral link is [pr.tn/ref/BMQHJP2E](https://pr.tn/ref/BMQHJP2E)
 
-[or go to Proton directly](https://proton.me/): sign up through it on a paid Proton plan and we both get US$20 of Proton credit. Terms from Proton's referral page, read 13 Dec 2026. Not endorsed by Proton. Every step above works without it.
+[or go to Proton directly](https://proton.me/): sign up through it on a paid Proton plan and you and we both get US$20 of Proton credit. Terms from Proton's referral page, read 13 Dec 2026. Not endorsed by Proton. Every step above works without it.
 
 ## Ask your own assistant
 
@@ -172,7 +172,7 @@ More guides
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
-[Guide Solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+[Guide We have a big solar battery and were still paying in October](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
@@ -204,7 +204,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -226,23 +226,23 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
-[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+[Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
-[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+[Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
 
 [Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
-[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+[Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
 [Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 
-[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+[Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 
-[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+[Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 

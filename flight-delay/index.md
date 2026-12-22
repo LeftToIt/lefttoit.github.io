@@ -37,7 +37,7 @@ Each passenger, if you landed 3 hours or more late on a flight UK law covers. Pi
 
 Claim it
 
-Claim free on the airline's own form: the link is in your answer above.
+Claim free on the airline's own form.
 
 Flight from the UK
 

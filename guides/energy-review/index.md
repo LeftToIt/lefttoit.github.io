@@ -1,13 +1,13 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/energy-review/
-Updated: 2026-12-13
+Updated: 2026-12-22
 
 Part 2 · Secret menu, entry 2 · written with AI help (Claude)
 
-# Pay less for your energy
+# Check gas and electricity separately: our estimated saving was £200 a year
 
-Your assistant prices gas and electricity separately. Mine: about £200 a year less.
+Your assistant prices gas and electricity separately. Ours: about £200 a year less.
 
 Copy this into your assistant
 
@@ -58,7 +58,7 @@ Price cap, typical home, a year. [Ofgem](https://www.ofgem.gov.uk/press-release/
 
 You get your options side by side, a pick and the sums behind it.
 
-Updated 13 Dec 2026
+Updated 22 Dec 2026
 
 -
 
@@ -68,9 +68,9 @@ The problem
 
 The best deal for one may not be the best for the other.
 
-**Muse said: don't touch the electricity** (my export payments are good). **Fix the gas alone for 12 months.**
+**Muse said: don't touch the electricity** (our export payments are good). **Fix the gas alone for 12 months.**
 
-Its estimate: **about £200 a year less** for my usage and solar. An estimate, not a promise for yours.
+Its estimate: **about £200 a year less** for our usage and solar. An estimate, not a promise for yours.
 
 -
 
@@ -142,7 +142,7 @@ Use lefttoit.com/energy/tariff with my usage (ask me for it, or read my latest b
 
 You decide
 
-## Next: what happened when I gave my assistant a colleague
+## Next: what happened when we gave our assistant a colleague
 
 Muse does the legwork. Claude, Anthropic's assistant, checks it. **[Read how they work together →](https://lefttoit.com/guides/muse-and-claude/)**
 
@@ -154,7 +154,7 @@ Yes. Give it your bills; check its sums before you act.
 
 **Will it switch my supplier without asking?**
 
-No. The prompts forbid it.
+The prompts tell it not to. Check before giving it any account access.
 
 **Is splitting suppliers always cheaper?**
 
@@ -166,13 +166,13 @@ As good as your figures. Give it your real usage.
 
 **Do I need Muse?**
 
-No. Any assistant that reads your bills works. Muse is free in the UK.
+No. Level 1 works with any assistant that can read your bills; Levels 2 and 3 need scheduling and email access. Muse is free in the UK.
 
 **Checked today, 22 Dec:** Octopus Energy's site and Muse's sign-up page work.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -197,13 +197,13 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## Key facts
 
-**~£200** a year less, by Muse's estimate for my usage
+**~£200** a year less, by Muse's estimate for our usage
 
 **TL;DR:** Treat gas and electricity as two decisions, not one.
 
 **More**
 
-Your assistant (I use Muse, Meta's AI assistant) prices each option in yearly pounds and recommends one. You decide.
+Your assistant (we use Muse, Meta's AI assistant) prices each option in yearly pounds and recommends one. You decide.
 
 Time 1 minute to paste
 
@@ -213,7 +213,7 @@ Cost Muse is free for UK adults 18+
 
 More guides
 
-[Next in the story I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+[Next in the story Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
@@ -239,7 +239,7 @@ More guides
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
-[Guide Solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+[Guide We have a big solar battery and were still paying in October](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
@@ -275,7 +275,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -297,19 +297,19 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
 [Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
-[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+[Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
 [Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 
-[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+[Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 
-[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+[Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 

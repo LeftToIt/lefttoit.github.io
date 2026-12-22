@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-insurance-renewal/
-Updated: 2026-12-20
+Updated: 2026-12-22
 
 Tasks · Bills · Car insurance · written with AI help (Claude)
 
@@ -39,7 +39,7 @@ Make this an ongoing dot and run it now, then again every week. Find my car insu
 
 Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
-Updated 20 Dec 2026
+Updated 22 Dec 2026
 
 Not tried at home yet · Checked 22 Dec
 
@@ -67,7 +67,7 @@ Copy this
 Go with the quote I picked. If it's a new insurer, buy the policy with the exact details we checked, show me the confirmation and policy documents, then turn off auto-renewal with my current insurer and show me their confirmation. If I'm staying, renew at the price we agreed and show me the confirmation. Add the new renewal date to my calendar and check in with me when it's all done.
 ```
 
-Thinking of Admiral? Ad: through my link, [r.admiral.com/danl-1165](https://r.admiral.com/danl-1165), or direct with Admiral. Buy online through the link: quotes from a price comparison site, renewals and saved quotes don't count (Admiral's page, checked 13 Dec).
+Thinking of Admiral? Ad: through our link, [r.admiral.com/danl-1165](https://r.admiral.com/danl-1165), or direct with Admiral. Buy online through the link: quotes from a price comparison site, renewals and saved quotes don't count (Admiral's page, checked 13 Dec).
 
 ### 3 Every year, automatically
 
@@ -86,7 +86,7 @@ What it finds
 As Admiral's refer-a-friend page says today (checked 13 Dec):
 
 - **You:** the page lists no reward for the person who buys.
-- **Me:** £60 for a single car policy, £75 for MultiCar, paid within 120 days of your purchase. That's why this is an ad.
+- **Us:** £60 for a single car policy, £75 for MultiCar, paid within 120 days of your purchase. That's why this is an ad.
 
 -
 
@@ -116,11 +116,11 @@ Yes, when you say go. It checks in first.
 
 **Do I need Muse for this?**
 
-No. I use Muse, Meta's AI assistant, free in the UK.
+No. We use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 
-My Admiral referral link: [r.admiral.com/danl-1165](https://r.admiral.com/danl-1165), or go direct to Admiral. Admiral's page says I get £60 for a single car policy or £75 for MultiCar bought online through the link; it lists no reward for you. Not endorsed by Admiral. Every step above works without the link.
+Our Admiral referral link: [r.admiral.com/danl-1165](https://r.admiral.com/danl-1165), or go direct to Admiral. Admiral's page says we get £60 for a single car policy or £75 for MultiCar bought online through the link; it lists no reward for you. Not endorsed by Admiral. Every step above works without the link.
 
 **Ad.**
 
@@ -185,7 +185,7 @@ More guides
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
-[Guide Solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+[Guide We have a big solar battery and were still paying in October](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
@@ -217,7 +217,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -239,23 +239,23 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
-[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+[Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
-[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+[Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
 
 [Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
-[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+[Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
 [Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 
-[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+[Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 
-[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+[Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 

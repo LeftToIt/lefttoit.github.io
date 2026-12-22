@@ -49,7 +49,7 @@ The best option comes first, even when it pays us nothing, and we say plainly wh
 
 We don't track you: no cookies from us, no account, and our tools forget everything when you close the page.
 
-We count visits as one total, like a door counter. Once you click through to a company, their rules apply.
+Cloudflare Web Analytics counts visits. We also keep daily totals of taps on paid links, by page and link, and of which website or post of ours sent people here. Our totals hold no cookies, IDs, IP addresses or browser details, and nothing about you. If your browser sends Do Not Track or Global Privacy Control, you are left out of our totals. Once you click through to a company, their rules apply.
 
 If you save a link choice, it stays in this browser for 6 months, then we ask again.
 
@@ -89,7 +89,7 @@ First name only: judge the receipts, not the name. Ask me anything: [hello@leftt
 
 Each guide gives one task: the exact prompt, what the assistant found, what we did and what went wrong. It started with Muse, Meta's free AI assistant in the UK, and covers Claude and free tools too.
 
-**Your privacy: We don't want your data. No cookies from us. Visits are counted by Cloudflare Web Analytics, which stores nothing on your device.**
+**Your privacy: We don't want your data. No cookies from us. Visits are counted by Cloudflare Web Analytics, which stores nothing on your device. We total paid-link taps and where visits come from.**
 
 Nothing to sign up for. The energy checkers work everything out in your browser; we never see your numbers.
 

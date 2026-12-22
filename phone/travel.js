@@ -12,6 +12,7 @@
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function gbp(n) { return '£' + (Math.round(n * 100) % 100 ? n.toFixed(2) : String(Math.round(n))); }
   function gbText(g) { return g >= UNL ? 'Unlimited' : (g % 1 ? String(g) : g) + 'GB'; }
+  function ukDate(iso) { var p = String(iso).split('-'); return p.length === 3 ? (+p[2]) + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][+p[1] - 1] + ' ' + p[0] : String(iso); }
   var GBS = [1, 3, 5, 10, 15, 20, 30, 50, 9999];   // slider stops; the last is Unlimited
   function snap(gb) { for (var i = 0; i < GBS.length; i++) if (GBS[i] >= gb) return GBS[i]; return GBS[GBS.length - 1]; }
   function band(gb, days) { return gb >= UNL ? 'unlimited' : gb <= need('light', days) ? 'light' : gb <= need('normal', days) ? 'normal' : 'heavy'; }
@@ -94,7 +95,7 @@
     return '<p class="tcode">' + (b ? '<span class="adq">Ad</span> ' + b : '') + '</p>';
   }
   function row(r, i) {
-    return '<li class="trow' + (i === 0 ? ' top1' : '') + '"><div><b class="tprov">' + esc(r.prov) + '</b> <span class="tdata">' + esc(gbText(r.p.gb)) + ', ' + r.p.days + ' days · checked ' + esc(r.checked) + '</span></div>' +
+    return '<li class="trow' + (i === 0 ? ' top1' : '') + '"><div><b class="tprov">' + esc(r.prov) + '</b> <span class="tdata">' + esc(gbText(r.p.gb)) + ', ' + r.p.days + ' days · checked ' + esc(ukDate(r.checked)) + '</span></div>' +
       '<span class="tp">' + gbp(r.p.price) + '</span>' + go(r) + '</li>';
   }
   function update() {

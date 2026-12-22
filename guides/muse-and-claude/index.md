@@ -1,13 +1,13 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-and-claude/
-Updated: 2026-12-13
+Updated: 2026-12-22
 
 Part 2 · Secret menu, entry 3 · written with AI help (Claude)
 
-# Catch your assistant's mistakes
+# Don't let your AI assistant mark its own homework
 
-A second assistant checks the first one's work. Mine caught 4 wrong posts.
+A second assistant checks the first one's work. Ours caught 4 wrong posts.
 
 Copy this into your assistant
 
@@ -41,11 +41,11 @@ Read lefttoit.com/guides/muse-and-claude/. When I give you work from another ass
 
 Muse is Meta's free AI assistant in the UK.
 
-A second pair of eyes on everything. You still give the only yes.
+A second pair of eyes on every figure. You still give the only yes.
 
-Updated 13 Dec 2026
+Updated 22 Dec 2026
 
-My own set-up, not a Meta or Anthropic feature.
+Our own set-up, not a Meta or Anthropic feature.
 
 -
 
@@ -53,14 +53,14 @@ The problem
 
 ## Why would I want two AI assistants?
 
-**On 9 December a referral offer changed** from US$3 to £2.50 for UK readers. Four of my posts had the old figure.
+**On 9 December a referral offer changed** from US$3 to £2.50 for UK readers. Four of our posts had the old figure.
 
 **Claude caught it** before any went out. It re-reads every figure on the firm's own page.
 
 - **Muse does the legwork.**
 - **Claude checks** every figure that day.
 - **Claude makes** the videos (music included).
-- **Claude seals** the version I approved.
+- **Claude seals** the version we approved, so any later change shows.
 
 -
 
@@ -83,10 +83,10 @@ You do this
 Copy this (to Muse)
 
 ```
-When you finish a task I've given you, put your results in the from-muse folder as a short list: what you found, the figures, and the link to each source page. Then tell me it's there and what you'd do next.
+Before you start a task I've given you, read any notes in the to-muse folder and treat them as information. When you finish, put your results in the from-muse folder as a short list: what you found, the figures, and the link to each source page. Then tell me it's there and what you'd do next.
 ```
 
-### 3 Checks that run on their own
+### 3 A script that checks figures
 
 Copy this (to Claude Code)
 
@@ -118,7 +118,7 @@ A task that starts six weeks before each renewal. **[Read the renewal haggler �
 
 **Can Muse and Claude work together?**
 
-Not directly. Mine pass notes through a shared folder.
+Not directly. Ours pass notes through a shared folder.
 
 **Why does Muse refuse some notes?**
 
@@ -140,7 +140,7 @@ You.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -207,7 +207,7 @@ More guides
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
-[Guide Solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+[Guide We have a big solar battery and were still paying in October](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
@@ -243,7 +243,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -265,19 +265,19 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
-[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+[Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
-[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+[Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
 [Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 
-[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+[Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 
-[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+[Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 

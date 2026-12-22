@@ -200,9 +200,9 @@ To search your inbox, your assistant needs email access you approve. If it canno
 
 It digs, you decide
 
-### Mine searched three inboxes, three years back.
+### Ours searched three inboxes, three years back.
 
-How it goes. My real result: £54.96, paid
+How it goes. Our real result: £54.96, paid
 
 - You
 
@@ -238,7 +238,7 @@ The result
 
 £54.96
 
-### Two late trains I never claimed for. Bet yours finds more.
+### Two late trains we never claimed for. Bet yours finds more.
 
 GWR has paid it.
 
@@ -254,7 +254,7 @@ The best option comes first, even when it pays us nothing, and we say plainly wh
 
 We don't track you: no cookies from us, no account, and our tools forget everything when you close the page.
 
-We count visits as one total, like a door counter. Once you click through to a company, their rules apply.
+Cloudflare Web Analytics counts visits. We also keep daily totals of taps on paid links, by page and link, and of which website or post of ours sent people here. Our totals hold no cookies, IDs, IP addresses or browser details, and nothing about you. If your browser sends Do Not Track or Global Privacy Control, you are left out of our totals. Once you click through to a company, their rules apply.
 
 If you save a link choice, it stays in this browser for 6 months, then we ask again.
 
@@ -268,7 +268,7 @@ Pick one.
 
 [Claim sign-up bonuses Tick what you already use. See which bonuses are still yours.](https://lefttoit.com/bonuses/)
 
-[Cut your energy bill It prices gas and electricity separately. Its estimate for mine: about £200 a year less.](https://lefttoit.com/guides/energy-review/)
+[Cut your energy bill It prices gas and electricity separately. Its estimate for ours: about £200 a year less.](https://lefttoit.com/guides/energy-review/)
 
 [Never miss a renewal It starts 6 weeks early and drafts the haggle for you.](https://lefttoit.com/guides/renewal-haggler/)
 
@@ -290,7 +290,7 @@ Pick one.
 
 ### What is Left To It?
 
-Free UK guides that hand money admin to the AI assistant on your phone. Each gives you the exact prompt and what really happened. One found £54.96 of train delay pay I had never claimed; GWR has since paid it.
+Free UK guides that hand money admin to the AI assistant on your phone. Each gives you the exact prompt and what really happened. One found £54.96 of train delay pay we had never claimed; GWR has since paid it.
 
 ### Which assistant do I need?
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/broadband-mobile-contract-end/
-Updated: 2026-12-20
+Updated: 2026-12-22
 
 Tasks · Bills · Contract end · written with AI help (Claude)
 
@@ -43,7 +43,7 @@ Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or
 
 Ad Vodafone link **[aklam.io/ke1R4CuM](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
-Updated 20 Dec 2026
+Updated 22 Dec 2026
 
 Broadband moves with One Touch Switch: your new provider does it. Mobile moves in one working day with a free text ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider), checked 13 Dec).
 
@@ -95,7 +95,7 @@ Copy this
 Go with the deal I approved. For broadband, use One Touch Switch where available and show me the proposed switch date. For mobile, tell me where to enter my PAC or STAC with the new provider. If you can complete the order, show me the confirmation. If I need to sign in, verify my identity or pay, take me to the right page and tell me what to do. Do not say the switch is booked until the provider confirms it. Once I have confirmation, help me check the old provider’s final bill.
 ```
 
-Switching to Vodafone? Ad: through my link, [vodafone.co.uk/refer-a-friend](https://aklam.io/ke1R4CuM), or direct at [vodafone.co.uk](https://www.vodafone.co.uk).
+Switching to Vodafone? Ad: through our link, [vodafone.co.uk/refer-a-friend](https://aklam.io/ke1R4CuM), or direct at [vodafone.co.uk](https://www.vodafone.co.uk).
 
 ### 3 Every contract, every year
 
@@ -111,8 +111,8 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** up to £50 when you order through my link (Vodafone's page, checked 13 Dec).
-- **Me:** up to £50 too. That's why this is an ad.
+- **You:** up to £50 when you order through our link (Vodafone's page, checked 13 Dec).
+- **Us:** up to £50 too. That's why this is an ad.
 
 -
 
@@ -142,11 +142,11 @@ It can place the order if it has access and the provider supports it. Otherwise,
 
 **Do I need Muse for this?**
 
-No. I use Muse, Meta's AI assistant, free in the UK.
+No. We use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 
-My Vodafone refer-a-friend link: [aklam.io/ke1R4CuM](https://aklam.io/ke1R4CuM), or go direct to [vodafone.co.uk](https://www.vodafone.co.uk). Vodafone's page says "Refer a friend and get up to £50 cash each." Not endorsed by Vodafone. Every step above works without the link.
+Our Vodafone refer-a-friend link: [aklam.io/ke1R4CuM](https://aklam.io/ke1R4CuM), or go direct to [vodafone.co.uk](https://www.vodafone.co.uk). Vodafone's page says "Refer a friend and get up to £50 cash each." Not endorsed by Vodafone. Every step above works without the link.
 
 **Ad.**
 
@@ -209,7 +209,7 @@ More guides
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
-[Guide Solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+[Guide We have a big solar battery and were still paying in October](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
@@ -241,7 +241,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -263,23 +263,23 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
-[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+[Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
-[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+[Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
 
 [Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
-[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+[Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
 [Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 
-[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+[Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 
-[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+[Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 

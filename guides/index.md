@@ -40,7 +40,7 @@ Start here
 New to Muse? Start with the code and the tasks Muse offers itself.
 
 - [48 hrs to redeem the code ### Muse invite code How to redeem a Muse invite code in the UK: where to type it (Settings, Redeem invite code), the 48-hour window.Start here](https://lefttoit.com/guides/muse-invite-code/)
-- [1 prompt old accounts in your inbox, with delete pages ### Old accounts sweep My Proton referral link. A copy-and-paste prompt that has your AI assistant list every account that has your email.Privacy](https://lefttoit.com/guides/old-accounts-sweep/)
+- [1 prompt old accounts in your inbox, with delete pages ### Old accounts sweep Our Proton referral link. A copy-and-paste prompt that has your AI assistant list every account that has your email.Privacy](https://lefttoit.com/guides/old-accounts-sweep/)
 - [12 tasks Muse offers you itself ### Muse's own menu of 12 tasks The 12 tasks Muse, Meta's AI assistant, offers you itself, on one page. One line each and a prompt that gets the most from it. UK.Part 1](https://lefttoit.com/guides/muse-menu/)
 
 Which AI?
@@ -75,10 +75,10 @@ Everyday tasks
 
 Each one: it finds, shows you, checks in, then does it on your go. Bills, travel and money back.
 
-- [Bills ### Contract end date My Vodafone link. Check when your broadband or mobile contract ends, what you will pay next and how to switch.Bills](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+- [Bills ### Contract end date Our Vodafone link. Check when your broadband or mobile contract ends, what you will pay next and how to switch.Bills](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 - [Bills ### Cancel unused subscriptions The government estimates £1.6 billion a year goes on unwanted subscriptions.Bills](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 - [Bills ### Council tax check Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
-- [Bills ### Car insurance renewal My Admiral link. Since 1 Jan 2022 your renewal can't cost more than a new customer pays (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
+- [Bills ### Car insurance renewal Our Admiral link. Since 1 Jan 2022 your renewal can't cost more than a new customer pays (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
 
 **Show all 21**
 
@@ -90,7 +90,7 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Money back ### Nectar points can go after 12 months with none earned or spent Nectar can close an account with no points earned or spent for 12 months, and the points go with it.Money back](https://lefttoit.com/guides/expiring-points-vouchers/)
 - [Money back ### Myprotein referral code Our Myprotein referral code: £15 off a new customer's first order.Money back](https://lefttoit.com/guides/myprotein-referral-code/)
 - [Money back ### Quidco referral Our Quidco referral link. £10 bonus once you earn £5 confirmed cashback.Money back](https://lefttoit.com/guides/quidco-referral-code/)
-- [Smart home ### I wish I'd found Shelly before I fitted smart lights Write a brief for a registered electrician and a checklist for testing one light.Smart home](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+- [Smart home ### For an ordinary light, you may not need a smart bulb Write a brief for a registered electrician and a checklist for testing one light.Smart home](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 - [Smart home ### Shelly: TV standby cost Measure your TV for a week and put a cost on standby.Smart home](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 - [Smart home ### Shelly: window open, heating on Find out if the window and heating overlap often enough for a reminder.Smart home](https://lefttoit.com/guides/shelly-window-open-heating/)
 - [Smart home ### Shelly: bathroom drying Time the return to normal humidity across several similar showers.Smart home](https://lefttoit.com/guides/shelly-bathroom-drying/)
@@ -104,7 +104,7 @@ Codes
 
 ## Referral codes, with the task that goes with them
 
-Each code page says what you get, what I get, and the task to give your assistant before you buy.
+Each code page says what you get, what we get, and the task to give your assistant before you buy.
 
 - [£2.50 off your first eSIM ### Airalo referral code Airalo referral code for UK travellers: about £2.50 off your first eSIM.Airalo](https://lefttoit.com/guides/airalo-referral-code/)
 - [£5 off a first Tapo order ### Tapo referral code Tapo referral code UK: £5 off a first order of £40+ at uk.store.tapo.com.Tapo](https://lefttoit.com/guides/tapo-referral-code/)
@@ -116,27 +116,27 @@ Tasks and builds
 A task before you book, and the real numbers from a house with solar.
 
 - [Deposit and excess beside each price ### Use your own AI assistant to find car hire Use your personal AI assistant to compare car hire for your dates, then check the payment and cancellation terms before you book.Car hire](https://lefttoit.com/guides/car-hire-compare/)
-- [23 kWh battery, planned by Predbat ### Solar, a big battery and Octopus smart tariffs run by Predbat My Octopus refer-a-friend link. Solar, a 23 kWh battery and Octopus Agile then Flux, run by Predbat.Solar](https://lefttoit.com/guides/solar-battery-predbat/)
+- [23 kWh battery, planned by Predbat ### We have a big solar battery and were still paying in October Our Octopus refer-a-friend link. Solar, a 23 kWh battery and Octopus Agile then Flux, run by Predbat.Solar](https://lefttoit.com/guides/solar-battery-predbat/)
 
 Part 2
 
 ## Muse's secret menu
 
-What it can do but won't tell you. Each entry tested on my own Muse, with the result written down.
+What it can do but won't tell you. Each entry tested on our own Muse, with the result written down.
 
 - [9 tasks it won't suggest ### The full secret menu Tasks Muse, Meta's AI assistant, can do but won't suggest.Part 2: the whole secret menu](https://lefttoit.com/guides/secret-menu/)
-- [£54.96 in train delay pay, now paid ### Muse found £54.96 of train delay pay I never claimed Copy one prompt and your AI assistant searches your email for refunds, cashback and delay pay you never collected.Secret menu 1](https://lefttoit.com/guides/find-money-owed/)
-- [£200 a year less on energy (Muse's estimate) ### Two decisions, not one Ask your AI assistant to treat gas and electricity as two decisions, not one bundle.Secret menu 2](https://lefttoit.com/guides/energy-review/)
-- [4 posts fixed before they went out ### I gave my assistant a colleague I pair Muse, Meta's AI assistant, with Claude through a shared folder. Muse does the legwork; Claude checks every figure. How to set it up.Secret menu 3](https://lefttoit.com/guides/muse-and-claude/)
+- [£54.96 in train delay pay, now paid ### Find money you're owed Copy one prompt and your AI assistant searches your email for refunds, cashback and delay pay you never collected.Secret menu 1](https://lefttoit.com/guides/find-money-owed/)
+- [£200 a year less on energy (Muse's estimate) ### Check gas and electricity separately Ask your AI assistant to treat gas and electricity as two decisions, not one bundle.Secret menu 2](https://lefttoit.com/guides/energy-review/)
+- [4 posts fixed before they went out ### Don't let your AI assistant mark its own homework We pair Muse, Meta's AI assistant, with Claude through a shared folder. Muse does the legwork; Claude checks every figure. How to set it up.Secret menu 3](https://lefttoit.com/guides/muse-and-claude/)
 
 **Show all 10**
 
 - [6 weeks early, on every renewal ### Muse starts on every renewal 6 weeks early A task for Muse, Meta's AI assistant: every contract from your email on one list, worked six weeks before renewal, with quotes and a drafted haggle you approve.Secret menu 4](https://lefttoit.com/guides/renewal-haggler/)
-- [Weekly sweep of mail you never open ### Muse clears my junk mail every week A weekly task for Muse, Meta's AI assistant: it groups the marketing mail you never open, unsubscribes from the senders you approve and lists the ones it can't finish.Secret menu 5](https://lefttoit.com/guides/unsubscribe-sweep/)
+- [Weekly sweep of mail you never open ### A weekly junk mail sweep that asks before it unsubscribes A weekly task for Muse, Meta's AI assistant: it groups the marketing mail you never open, unsubscribes from the senders you approve and lists the ones it can't finish.Secret menu 5](https://lefttoit.com/guides/unsubscribe-sweep/)
 - [Total cost not the sticker price ### The 'bargain' was more expensive than new A daily task for Muse, Meta's AI assistant: watch prices on total cost, not sticker price, and catch drops inside a returns window.Secret menu 6](https://lefttoit.com/guides/price-drop-watch/)
 - [46 free prize draws checked ### Not one lets Muse enter for you A daily task for Muse, Meta's AI assistant: find free UK prize draws, read the rules, list the ones you can enter.Secret menu 7](https://lefttoit.com/guides/prize-draw-finder/)
-- [1 note two assistants share ### Claude writes in an Apple Note The Muse Mac app can read your Apple Notes.Secret menu 8](https://lefttoit.com/guides/muse-mac-notes/)
-- [Your own connector, built safely ### My Muse has a custom connector Meta doesn't review Muse, Meta's AI assistant, can guide you through a custom connector for a service it doesn't support.Secret menu 9](https://lefttoit.com/guides/build-a-connector/)
+- [1 note two assistants share ### Turn one Apple Note into a mailbox for your AI assistant The Muse Mac app can read your Apple Notes.Secret menu 8](https://lefttoit.com/guides/muse-mac-notes/)
+- [Your own connector, built safely ### Build a connector Muse, Meta's AI assistant, can guide you through a custom connector for a service it doesn't support.Secret menu 9](https://lefttoit.com/guides/build-a-connector/)
 
 Part 3
 

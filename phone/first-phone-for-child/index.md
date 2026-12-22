@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/phone/first-phone-for-child/
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 Checked 22 Dec 2026
 
@@ -86,7 +86,7 @@ An older phone passed down or a basic Android is fine. Any unlocked phone works 
 
 **We don’t want your data**
 
-This runs in your browser; nothing you type is sent to us. No cookies from us; we only count visits. Providers record your click when you go to them.
+This runs in your browser; nothing you type is sent to us. No cookies from us; we only keep totals: visits, paid-link taps and where visits come from. Providers record your click when you go to them.
 
 **Ask your own assistant instead**
 

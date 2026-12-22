@@ -1,11 +1,11 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/solar-battery-predbat/
-Updated: 2026-12-13
+Updated: 2026-12-22
 
 Builds · Solar, battery and Predbat · written with AI help (Claude)
 
-# Run solar and a home battery on the cheapest Octopus rates
+# We have a big solar battery and were still paying in October
 
 Predbat plans when to charge and discharge, so you don't have to.
 
@@ -49,9 +49,9 @@ Make this an ongoing dot and run it now, then again each month. Use lefttoit.com
 
 Aug Sep Oct
 
-Days that ended in credit, 19 of 60 complete days. My Octopus account
+Days that ended in credit, 19 of 60 complete days. Our Octopus account
 
-Days that ended in credit, 19 of 60 complete days. [My Octopus account](https://octopus.energy/dashboard/) (checked 12 Dec)
+Days that ended in credit, 19 of 60 complete days. [Our Octopus account](https://octopus.energy/dashboard/) (checked 12 Dec)
 
 **Figures**
 
@@ -61,11 +61,11 @@ Days that ended in credit, 19 of 60 complete days. [My Octopus account](https://
 | Sep | 5 of 30 |
 | Oct | 0 of 12 |
 
-**Not a standard setup.** The panels, battery and inverter are an ordinary install; the clever part (Home Assistant, Predbat) I added and look after myself.
+**Not a standard setup.** The panels, battery and inverter are an ordinary install; the clever part (Home Assistant, Predbat) we added and look after ourselves.
 
 Ad Octopus link **[share.octopus.energy/clean-bison-919](https://share.octopus.energy/clean-bison-919)** [or go to Octopus Energy directly](https://octopus.energy/)
 
-Updated 13 Dec 2026
+Updated 22 Dec 2026
 
 -
 
@@ -73,6 +73,8 @@ Updated 13 Dec 2026
 
 - On Agile, 14 Aug to 13 Oct 2026, export beat import plus standing charge on **19 of 60 complete days**: 14 of 18 in August, 5 of 30 in September, 0 of 12 in October.
 - Meter readings at tariff rates, not invoices; includes household use, so not "battery profit". Not a payback figure.
+
+Why were we still paying in October? We haven't separated the causes: these figures can't tell less sun from our own use or price changes.
 
 Don't buy this expecting a credit all year.
 
@@ -83,7 +85,7 @@ The problem
 ## What is the kit?
 
 - 7.2 kWp of solar in two arrays (January 2026), a 23.04 kWh battery, a FoxESS H1 G2 6 kW hybrid inverter.
-- Added by me: an Intel NUC running Home Assistant, a Waveshare Modbus adapter, the FoxESS and Octopus integrations, a Solcast forecast, and Predbat.
+- Added by us: an Intel NUC running Home Assistant, a Waveshare Modbus adapter, the FoxESS and Octopus integrations, a Solcast forecast, and Predbat.
 
 -
 
@@ -97,7 +99,7 @@ Predbat reads prices, the solar forecast, recent use and battery level, then pla
 
 ## Agile or Flux?
 
-Agile was great in summer, not in winter. We moved to Flux, import and export, on 12 November 2026.
+On Agile, far more days ended in credit in August than in October. We haven't separated the season from the tariff. We moved to Flux, import and export, on 12 November 2026.
 
 Our Flux rates, late November 2026, per kWh (they vary by region):
 
@@ -142,7 +144,7 @@ Check it
 
 ## What about Saving Sessions?
 
-An automation joins every Octopus Saving Session and Power Down event. I haven't totalled the earnings.
+An automation joins every Octopus Saving Session and Power Down event. We haven't totalled the earnings.
 
 -
 
@@ -150,13 +152,13 @@ What it finds
 
 ## What do I get, and what do you get?
 
-You and I each get £50 Octopus credit when you switch through my link. That's why this is an ad.
+You and we each get £50 Octopus credit when you switch through our link, once your first direct debit has been taken. That's why this is an ad.
 
 ## FAQ
 
 **Is Agile or Flux better with solar and a battery?**
 
-For my house, Agile was great in summer, not in winter. We moved to Flux, import and export, on 12 November 2026.
+We can't say from these figures, which only show Agile. We moved to Flux, import and export, on 12 November 2026.
 
 **How often did the days end in credit?**
 
@@ -170,7 +172,7 @@ Solar, a battery, a smart meter and an inverter you can control locally. Home As
 
 Ad
 
-My Octopus refer-a-friend link: [share.octopus.energy/clean-bison-919](https://share.octopus.energy/clean-bison-919)
+Our Octopus refer-a-friend link: [share.octopus.energy/clean-bison-919](https://share.octopus.energy/clean-bison-919)
 
 [or go to Octopus Energy directly](https://octopus.energy/). Octopus Energy is an energy supplier: if you switch to it through the link, we each get £50 credit once your first direct debit has been taken. Not endorsed by Octopus. Everything above works without the link.
 
@@ -199,7 +201,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 **More**
 
-Solar, a 23 kWh battery and Octopus smart tariffs, planned by Predbat. Agile was great in summer and stopped making sense in winter, so we moved to Flux all year round. This is not a standard install: the clever part I added myself.
+Solar, a 23 kWh battery and Octopus smart tariffs, planned by Predbat. On Agile most complete days in August ended in credit and none of the 12 complete days from 1 to 13 October did. We haven't separated the causes, such as season, our own use and prices. So on 12 November we moved to Flux and plan to stay on it all year. This is not a standard install: the clever part we added ourselves.
 
 Time 4 minutes to read
 
@@ -267,7 +269,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -289,23 +291,23 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
-[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+[Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
-[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+[Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
 
 [Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
-[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+[Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
 [Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 
-[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+[Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 
-[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+[Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 

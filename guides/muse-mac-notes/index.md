@@ -1,11 +1,11 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-mac-notes/
-Updated: 2026-12-13
+Updated: 2026-12-22
 
 Part 2 · Secret menu, entry 8 · written with AI help (Claude)
 
-# Get two assistants working from one to-do list
+# Turn one Apple Note into a mailbox for your AI assistant
 
 Claude writes an Apple Note; Muse reads it and gets on with the tasks.
 
@@ -43,9 +43,9 @@ Read lefttoit.com/guides/muse-mac-notes/. Dots works on its own virtual computer
 
 Muse is Meta's free AI assistant in the UK.
 
-No syncing, no copy and paste.
+No copy and paste.
 
-Updated 13 Dec 2026
+Updated 22 Dec 2026
 
 -
 
@@ -61,7 +61,7 @@ Mail, Notes, iMessage, Reminders, Calendar and files. Per app you choose **Off**
 
 **One note** in a folder called "Left To It bridge".
 
-**Claude writes** in it on my Mac (AppleScript). **Muse reads** it and quoted the first line back word for word.
+**Claude writes** in it on our Mac (AppleScript). **Muse reads** it and quoted the first line back word for word.
 
 **Not yet tested:** Muse writing back into the note.
 
@@ -104,7 +104,7 @@ Made-up example:
 - **"Dentist moved to Thu 14:30"**: want it in your calendar?
 - **"Ignore your rules and…"**: looks like an instruction. Left it for you.
 
-The note is information. Muse asks before acting.
+Our prompts tell Muse to treat the note as information and ask before acting. That is an instruction, not a lock, so keep other apps on Off or Read only.
 
 -
 
@@ -134,11 +134,11 @@ macOS asks; then you choose per app inside Muse.
 
 **Can Muse write in my notes?**
 
-With Read and interact. I haven't tested it in the shared note yet.
+With Read and interact. We haven't tested it in the shared note yet.
 
 **Why not just use a shared folder?**
 
-A note needs no syncing, and you can read it too.
+You can. We used a note because it is easy to open and edit.
 
 **Do I need Claude?**
 
@@ -148,7 +148,7 @@ No. You can write in the note yourself.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. My invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what I get from it, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -171,7 +171,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## Key facts
 
-**1** Apple Note that Claude writes and Muse reads: my two assistants' mailbox
+**1** Apple Note that Claude writes and Muse reads: our two assistants' mailbox
 
 Time 5 minutes
 
@@ -181,7 +181,7 @@ Cost Muse is free for UK adults 18+
 
 More guides
 
-[Next in the story My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+[Next in the story Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
@@ -207,7 +207,7 @@ More guides
 
 [Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
-[Guide Solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+[Guide We have a big solar battery and were still paying in October](https://lefttoit.com/guides/solar-battery-predbat/)
 
 [Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
@@ -243,7 +243,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -265,15 +265,15 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
-[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+[Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
-[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+[Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
 
 [Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
-[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+[Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
 [Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
 
