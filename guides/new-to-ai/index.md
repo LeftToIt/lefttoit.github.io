@@ -11,10 +11,10 @@ Copy this into your assistant
 
 Copy this
 
-I'm new to this and I don't code, so ask me three questions about my week, then suggest three tasks you could do for me, and do nothing until I say yes.
+I'm new to this and I don't code. Ask me three questions about my week and wait for my answers. Then suggest three tasks you could do for me, and do nothing until I say …
 
 ```
-I'm new to this and I don't code, so ask me three questions about my week, then suggest three tasks you could do for me, and do nothing until I say yes.
+I'm new to this and I don't code. Ask me three questions about my week and wait for my answers. Then suggest three tasks you could do for me, and do nothing until I say yes.
 ```
 
 You can ask an assistant to search your email for money you're owed, list your subscriptions and check for train delay refunds. Levels 1 to 3 below give you a sentence for each.
@@ -77,7 +77,7 @@ ChatGPT, Claude and Gemini each have a free plan too, with limits. Our advice is
 
 ## Ten things to ask it, with a sentence for each
 
-We have not run these sentences for this page. Some tasks need your email or calendar connected, so only connect what you're happy for it to read. Meta says Muse can connect to your email and calendar ([Meta](https://muse.ai/)), so start there if a step doesn't name an assistant. Claude's free plan also lists app connections ([Anthropic](https://claude.com/pricing)).
+We tried the wording on Claude, Gemini and OpenAI models with no email or calendar connected, and improved the lines that left a beginner stuck. We have not tried them in Muse or with real accounts. Some tasks need your email or calendar connected, so only connect what you're happy for it to read. Meta says Muse can connect to your email and calendar ([Meta](https://muse.ai/)), so start there if a step doesn't name an assistant. Claude's free plan also lists app connections ([Anthropic](https://claude.com/pricing)).
 
 ### 1 Find money you're owed
 
@@ -86,7 +86,7 @@ Needs your email connected. More help in [finding money you're owed](https://lef
 Copy this
 
 ```
-Search my email for refunds, cashback and delay money I haven't received, show me the proof for each, and file nothing until I say yes.
+Search my email for refunds, cashback and delay money I haven't received, show me the proof for each, and file nothing until I say yes; if you can't see my email, tell me how to connect it or what to paste.
 ```
 
 ### 2 List your subscriptions
@@ -96,7 +96,7 @@ Needs your email connected. See [cancelling unused subscriptions](https://leftto
 Copy this
 
 ```
-Search my email for every subscription I pay for, show me the price and next renewal date of each, and cancel nothing yet.
+Search my email for every subscription I pay for, show me the price and next renewal date of each, and cancel nothing yet; if you can't see my email, tell me how to connect it or what to paste.
 ```
 
 ### 3 Check for train delay refunds
@@ -116,7 +116,7 @@ No email connection needed. Read [watching for a price drop](https://lefttoit.co
 Copy this
 
 ```
-I want to buy [item] for no more than £[price] delivered, so check UK shops, show me the total cost and source of each, and buy nothing.
+I want to buy [item] for no more than £[price] delivered, so check UK shops, show me the total cost and source of each, and buy nothing; if you can't check shops live, tell me what to search for and what to send you back.
 ```
 
 ### 5 Sort your email
@@ -136,7 +136,7 @@ Needs your email and calendar connected. Also on [Muse's menu](https://lefttoit.
 Copy this
 
 ```
-Find dates in last month's email that aren't in my calendar, show me where each came from, and add nothing until I choose.
+Find dates in last month's email that aren't in my calendar, show me where each came from, and add nothing until I choose; if you can't see my email or calendar, tell me how to connect them or what to paste.
 ```
 
 ### 7 Turn recipe videos into a shopping list
@@ -146,7 +146,7 @@ Needs Instagram connected to Muse. Again, from [Muse's menu](https://lefttoit.co
 Copy this
 
 ```
-Pick the three quickest recipe Reels I've saved on Instagram, make one shopping list grouped by aisle, and order nothing.
+Pick the three quickest recipe Reels I've saved on Instagram, make one shopping list grouped by aisle, and order nothing; if you can't see my saved Reels, tell me what to send you.
 ```
 
 ### 8 Write a letter for a dispute
@@ -176,7 +176,7 @@ Gemini's free plan includes Deep Research, which reads web pages and writes a re
 Copy this
 
 ```
-Research which [washing machine] would suit a household of [number] with a budget of £[amount], and give me a link for every claim.
+Research which [washing machine] would suit a household of [number] with a budget of £[amount], and give me a link for every claim; if you can't browse the web, tell me how to turn that on or what to paste.
 ```
 
 -
@@ -229,7 +229,7 @@ You decide
 
 ## Next step
 
-Copy the first sentence at the top, or start with [the money you might be owed](https://lefttoit.com/guides/find-money-owed/).
+Copy the message at the top, or start with [the money you might be owed](https://lefttoit.com/guides/find-money-owed/).
 
 ## Ask your own assistant
 
@@ -266,7 +266,7 @@ Not on day one. Wait. If a limit keeps stopping you, or you need something the f
 
 **Will it send or buy things without asking?**
 
-Meta says Muse checks with you before important actions. Whichever you use, end your request with "do nothing until I say yes".
+Meta says Muse checks with you before important actions. You can add "do nothing until I say yes", but still check what it did.
 
 More guides
 
