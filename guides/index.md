@@ -109,7 +109,7 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 
 **Show all 29**
 
-- [Bills ### Am I missing a benefit? Check, plus the £150 Warm Home Discount The Warm Home Discount is £150 off your electricity bill this winter (GOV.UK).Bills](https://lefttoit.com/guides/benefits-grants-check/)
+- [Bills ### Am I missing a benefit? Check, plus the £150 Warm Home Discount The Warm Home Discount is £150 off your electricity bill this winter if you qualify (GOV.UK).Bills](https://lefttoit.com/guides/benefits-grants-check/)
 - [Travel ### Can my AI assistant shortlist hotels rated 8+ under budget? Our Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
 - [Travel ### Flight delay claim Landed 3+ hours late? UK law pays £220 to £520 each.Travel](https://lefttoit.com/guides/flight-delay-claim/)
 - [Travel ### Can my AI assistant book a restaurant table for me? Yes Copy one prompt: your assistant finds three restaurants with menus, prices and free tables, books your pick.Travel](https://lefttoit.com/guides/book-a-table/)

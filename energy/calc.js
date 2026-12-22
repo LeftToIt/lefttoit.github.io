@@ -166,7 +166,7 @@
       generationKwh: r0(gen), usedAtHomeKwh: r0(selfKwh), exportedKwh: r0(gen) - r0(selfKwh) - r0(lossKwh), batteryLossKwh: r0(lossKwh),
       billSavingGBP: r0(saved), exportEarningsGBP: r0(earned), yearBenefitGBP: r0(yearly),
       paybackYears: cost > 0 && yearly > 0 ? Math.round(cost / yearly * 10) / 10 : null,
-      notes: ['Rough estimate. Your installer’s MCS estimate for your roof is better than the regional yield used here.',
+      notes: ['Rough estimate. Your installer’s MCS estimate for your roof is better than the regional yield used here, which is our own cautious estimate: the EU’s PVGIS figures for 2023 average about 10% higher for a south-facing roof.',
         exportUnit ? 'Export earnings use the export rate given.' : 'No export rate given, so export earns nothing here. Add your supplier’s export rate (Smart Export Guarantee).']
     };
   }

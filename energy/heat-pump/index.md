@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/heat-pump/
-Updated: 2026-12-15
+Updated: 2026-12-22
 
 # Find out if a heat pump would cost less to run
 
@@ -47,15 +47,15 @@ kWh: the energy units on your bill. Standing charge: the daily fee.
 
 Heat pump or boiler
 
-At the price cap from 1 January 2027, a typical gas-heated home (9,500 kWh of gas a year) would pay about **£236 a year less** running a heat pump (SCOP 3) than its gas boiler, counting the gas standing charge it no longer pays. Worked out 14 December 2026 from Ofgem's published figures.
+At the price cap from 1 January 2027, a typical gas-heated home (9,500 kWh of gas a year) would pay about **£236 a year less** running a heat pump (SCOP 3) than its gas boiler, counting the gas standing charge it no longer pays. Worked out 22 December 2026 from Ofgem's published figures.
 
 -
 
 Next step
 
-**Next:** check the [Boiler Upgrade Scheme grant](https://www.gov.uk/apply-boiler-upgrade-scheme), get quotes from [MCS installers](https://mcscertified.com/find-an-installer/) or [Octopus](https://octopus.energy/heat-pump-explore/), and see [Cosy Octopus](https://octopus.energy/smart/cosy-octopus/), its heat pump tariff.
+**Next:** check for a grant ([England and Wales](https://www.gov.uk/apply-boiler-upgrade-scheme), [Scotland](https://www.homeenergyscotland.org/home-energy-scotland-grant-loan)), get quotes from [MCS installers](https://mcscertified.com/find-an-installer/) or [Octopus](https://octopus.energy/heat-pump-explore/), and see [Cosy Octopus](https://octopus.energy/smart/cosy-octopus/), its heat pump tariff.
 
-Updated 15 Dec 2026
+Updated 22 Dec 2026
 
 ## How this works
 

@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/solar/
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 # Find out when solar panels would pay for themselves
 
@@ -46,7 +46,7 @@ kWh: the energy units on your bill. Standing charge: the daily fee.
 
 Your saving
 
-A typical 4 kWp system makes about 3,520 kWh a year and saves a typical home about **£403 a year** on its bill at the price cap from 1 January 2027, before any export payments. Worked out 14 December 2026 from Ofgem's published figures.
+A typical 4 kWp system makes about 3,520 kWh a year and saves a typical home about **£403 a year** on its bill at the price cap from 1 January 2027, before any export payments. Worked out 22 December 2026 from Ofgem's published figures.
 
 -
 
@@ -54,11 +54,11 @@ Next step
 
 **Next:** get quotes from [MCS-certified installers](https://mcscertified.com/find-an-installer/) or [Octopus](https://octopus.energy/order/solar/).
 
-Updated 21 Dec 2026
+Updated 22 Dec 2026
 
 ## How this works
 
-**Generation:** a typical yield for your region (your installer's MCS figure is better). **Savings:** what you use yourself, at the cap's electricity rate. **Export:** at the export rate you bring.
+**Generation:** our own cautious estimate for your region (your installer's MCS figure is better). **Savings:** what you use yourself, at the cap's electricity rate. **Export:** at the export rate you bring.
 
 ## For AI assistants
 

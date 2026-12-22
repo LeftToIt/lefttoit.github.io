@@ -65,9 +65,9 @@ We don’t want your data: nothing you pick leaves this page. Visits are counted
 **Is your own network cheaper?**
 
 - [O2](https://www.o2.co.uk/international/using-your-phone-abroad): Europe at no extra cost, up to 25GB.
-- [Three](https://www.three.co.uk/support/roaming-and-calling-abroad/roaming-abroad/go-roam): £2 or £2.75 a day in Europe, by when you joined.
-- [EE](https://ee.co.uk/help/mobile/roaming/roaming-costs): a daily fee on most plans.
-- [Vodafone](https://www.vodafone.co.uk/mobile/global-roaming): a daily fee on most plans.
+- [Three](https://www.three.co.uk/blog/how-much-does-it-cost-to-roam): no daily fee in Europe if you joined before October 2021 or your plan includes it. Otherwise £2 a day, or £2.75 if you joined from 18 December 2025.
+- [EE](https://ee.co.uk/help/terms-and-conditions/mobile/pay-monthly/roaming/roaming-plans): no daily fee in the EU on plans launched before 7 July 2021. Most newer plans have one.
+- [Vodafone](https://www.vodafone.co.uk/newscentre/smart-living/everything-you-need-to-know-about/roaming-with-vodafone-in-2022-everything-you-need-to-know/): no new daily fee in Europe on plans started before 11 August 2021. Newer plans pay £2.75 a day unless roaming is included.
 
 Outside Europe, roaming usually costs more than an eSIM.
 

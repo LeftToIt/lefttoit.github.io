@@ -59,9 +59,9 @@ Example. Put yours in.
 
 1 missed visit at £32.31: £32.31
 
-Payments start on Wed 9 Dec, after two full working days.
+Ofcom's rule: the first payment is for Wed 9 Dec, two working days on. BT's own example starts a day later, which is £10.34 less.
 
-Reported out of hours? Use the next working day. Bank holidays: England and Wales. Your dates stay on this page.
+Home broadband and landlines only. Reported out of hours? Use the next working day. Weekend reports count from the next working day; if the fault line was open, you may be owed one more day. Bank holidays: England and Wales. Your dates stay on this page.
 
 | What went wrong | What it pays |
 | --- | --- |
@@ -69,7 +69,11 @@ Reported out of hours? Use the next working day. Bank holidays: England and Wale
 | Engineer doesn't turn up, or cancels with under 24 hours' notice | £32.31 a visit |
 | New service starts late | £6.46 a day, counting the missed start date |
 
-So a line reported dead on a Monday and fixed the next Monday pays £51.70, if there's no bank holiday in between. That's five payments: one at the end of Wednesday, then Thursday to Sunday. Rates and rules: [Ofcom, checked 22 Dec 2026](https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know).
+So under Ofcom's rules, a line reported dead on a Monday and fixed the next Monday pays at least £51.70, if there's no bank holiday in between. That's five payments: one at the end of Wednesday, then Thursday to Sunday ([the scheme's code, paragraphs 14 and 16](https://www.ofcom.org.uk/siteassets/resources/documents/consultations/uncategorised/98684---automatic-compensation/associated-documents/industry-code-of-practice-for-automatic-compensation-2024-v1.pdf?v=392135)).
+
+**BT's own example pays £10.34 less.** For the same week it starts on the Thursday and pays £41.36 ([BT](https://www.bt.com/help/account-and-billing/automatic-compensation), checked 22 Dec). If your provider leaves out that first payment, ask why and quote paragraph 16.
+
+Rates and rules: [Ofcom, checked 22 Dec 2026](https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know).
 
 -
 
@@ -83,6 +87,8 @@ BT, EE, Hyperoptic, Plusnet, Sky (and NOW Broadband), TalkTalk, Utility Warehous
 
 ## The catch
 
+It's for home broadband and landlines only. The scheme leaves out services sold to businesses, so ask what your contract pays.
+
 Slow or on-and-off broadband doesn't count. It has to be dead. You also get nothing if the fault was your own equipment, or if you turned down the first repair date. Bad weather and strikes are no excuse for the provider, though. If the scheme doesn't pay, Ofcom says you still shouldn't be charged for a service you're not receiving.
 
 -
@@ -93,7 +99,7 @@ You do this
 
 ### 1 Find what was never paid
 
-**Connect your email** (in Muse, Meta's AI assistant, ask "Connect my Gmail"). Gemini or Claude with Gmail work too. Faults you reported by phone may not be there, so add those dates yourself.
+**Connect your email** (in Muse, Meta's AI assistant, ask "Connect my Gmail"). Gemini or Claude with Gmail work too. So does ChatGPT Plus once Gmail is connected; we haven't confirmed it on ChatGPT's Free or Go plans. Faults you reported by phone may not be there, so add those dates yourself.
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/broadband-compensation/#prompt)
 
@@ -121,7 +127,7 @@ You decide
 
 Got a number? Find your provider's compensation page, or its complaints address, through [Ofcom's list](https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know). Had enough of them? [Check when your contract ends](https://lefttoit.com/guides/broadband-mobile-contract-end/).
 
-We checked every figure on Ofcom's own pages on 22 Dec 2026. Read them here: [automatic compensation](https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know) and [the new rates and the six-week wait](https://www.ofcom.org.uk/phones-and-broadband/accessibility/quicker-complaints-resolution-and-more-money-in-your-pocket-when-things-go-wrong).
+We checked Ofcom's rates and rules on its own pages on 22 Dec 2026. Read them here: [automatic compensation](https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know) and [the new rates and the six-week wait](https://www.ofcom.org.uk/phones-and-broadband/accessibility/quicker-complaints-resolution-and-more-money-in-your-pocket-when-things-go-wrong).
 
 ## FAQ
 

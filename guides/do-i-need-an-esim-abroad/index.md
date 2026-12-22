@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 # Up to £56 to roam for a week: Japan, Australia and Thailand compared
 
-You don't need an eSIM for Japan, Australia or Thailand, but a week's roaming cost £30 to £56, against £7.50 to £12.50 on a 10GB Airalo eSIM.
+A week's roaming cost £30 to £56, against £7.50 to £12.50 for a 10GB Airalo eSIM. Check your plan first: some already include roaming.
 
 Updated 22 Dec 2026
 
@@ -55,9 +55,9 @@ Pay monthly prices for seven days of use, without any roaming your plan already 
 | Airalo eSIM, unlimited | £16.50 | £16.50 | £16.50 |
 
 - **EE:** Japan is £8 a day with 500MB of data a day ([EE, Japan](https://ee.co.uk/help/mobile/roaming/roaming-costs/countries/japan)). Australia and Thailand have a £30 weekly pass that uses your UK allowance, or £6 a day ([EE price guide, 4 November 2026](https://ee.co.uk/content/dam/help/terms-and-conditions/price-plans/mobile/_ee-pay-monthly-standard-and-non-standard-price-guide-4th_November_2026.pdf)).
-- **O2:** £7 for each day you use it, with unlimited minutes, texts and data ([O2 Travel](https://www.o2.co.uk/international/o2-travel)).
-- **Three:** these are the 7-day passes in the [current price guide](https://www.three.co.uk/content/dam/threedigital/terms-and-conditions/price-guides/latest-price-guides/threeyourwayplans-priceguide-post19apr2026-12102026.pdf). Without a pass the daily charge depends on when you joined, up to £8 ([Three](https://www.three.co.uk/support/roaming-and-calling-abroad/roaming-abroad/go-roam)). Data from your allowance is capped at 12GB a month abroad.
-- **Vodafone:** £8 a day in all three. In Japan it covers up to 25GB of data, and it's £6 a day if you bought your plan before 11 August 2021 ([Vodafone's roaming checker](https://www.vodafone.co.uk/mobile/global-roaming) and [price page](https://www.vodafone.co.uk/pricechanges/out-of-bundle)).
+- **O2:** £7 for each day you use it, with unlimited minutes, texts and data ([O2 Travel](https://www.o2.co.uk/international/o2-travel)). Ultimate plans include 75 places outside Europe, and Plus plans 27, so check yours.
+- **Three:** these are the 7-day passes in the [current price guide](https://www.three.co.uk/content/dam/threedigital/terms-and-conditions/price-guides/latest-price-guides/threeyourwayplans-priceguide-post19apr2026-12102026.pdf). Without a pass the daily charge depends on when you joined, up to £8 ([Three](https://www.three.co.uk/support/roaming-and-calling-abroad/roaming-abroad/go-roam)). Pay monthly plans started before 1 October 2021 include Australia at no extra cost, but not Japan or Thailand, and Complete plans include all three ([Three, by plan](https://www.three.co.uk/blog/how-much-does-it-cost-to-roam)). Data from your allowance is capped at 12GB a month abroad.
+- **Vodafone:** £8 a day in all three, or £6 if your plan started before 11 August 2021. In Japan it covers up to 25GB of data ([Vodafone's roaming checker](https://www.vodafone.co.uk/mobile/global-roaming) and [price page](https://www.vodafone.co.uk/pricechanges/out-of-bundle)).
 - **Airalo:** 7-day plans for [Japan](https://www.airalo.com/japan-esim), [Australia](https://www.airalo.com/australia-esim) and [Thailand](https://www.airalo.com/thailand-esim).
 
 We read these pages but haven't bought or used any of these passes or eSIMs for this guide. On another network, or pay as you go? Its own roaming page is the one to read: Ofcom says mobile companies [must publish their roaming charges](https://www.ofcom.org.uk/phones-telecoms-and-internet/advice-for-consumers/costs-and-billing/using-your-mobile-abroad).
@@ -88,7 +88,7 @@ Install the eSIM at home while you have a good connection, then switch it on whe
 
 ## Is there money off an eSIM?
 
-Our code **DANIEL67516** <span class="lti-adl">Ad</span> takes £2.50 off your first Airalo purchase, and we get £2.50 of Airalo credit ([Airalo's referral page](https://www.airalo.com/refer-and-earn)). It may not work alongside another Airalo offer, so compare the totals. Or go [straight to Airalo](https://www.airalo.com/) without a code.
+Ad: our code **DANIEL67516** takes £2.50 off your first Airalo purchase, and we get £2.50 of Airalo credit ([Airalo's referral page](https://www.airalo.com/refer-and-earn)). It may not work alongside another Airalo offer, so compare the totals. Or go [straight to Airalo](https://www.airalo.com/) without a code.
 
 Also worth pricing: Sim Local. Ad: [a discount on your first eSIM through our link](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266) (20% when checked 22 Dec, usually 10%), or [go to Sim Local directly](https://www.simlocal.com/). We earn €5 when a new customer spends €20 or more. Compare the final totals, not the discounts.
 
@@ -125,15 +125,15 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 **Do I need an eSIM for Japan?**
 
-No. Roaming works, but on the prices above a week is £42 to £56 on EE, O2, Three or Vodafone, and £10.50 for Airalo's 10GB eSIM.
+No. Roaming works, but unless your plan includes Japan, a week is £42 to £56 on EE, O2, Three or Vodafone at the prices above, and £10.50 for Airalo's 10GB eSIM.
 
 **Do I need an eSIM for Australia?**
 
-No. A week's roaming is £30 to £56 on the EE, O2, Three and Vodafone prices we found, and Airalo's 10GB eSIM is £12.50.
+No. Some plans include Australia, such as Three pay monthly plans started before 1 October 2021. Otherwise a week's roaming is £30 to £56 on the EE, O2, Three and Vodafone prices we found, and Airalo's 10GB eSIM is £12.50.
 
 **Do I need an eSIM for Thailand?**
 
-No. A week's roaming is £30 to £56 on the EE, O2, Three and Vodafone prices we found, and Airalo's 10GB eSIM is £7.50.
+No. Unless your plan includes Thailand, a week's roaming is £30 to £56 on the EE, O2, Three and Vodafone prices we found, and Airalo's 10GB eSIM is £7.50.
 
 **What if my trip is longer than a week?**
 

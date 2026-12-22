@@ -33,7 +33,7 @@ Source: [GOV.UK, Warm Home Discount Scheme](https://www.gov.uk/the-warm-home-dis
 
 Updated 22 Dec 2026
 
-GOV.UK calls the calculators it lists free and anonymous. Your assistant sends nothing until you say go.
+GOV.UK calls the calculators it lists free and anonymous. Our prompts tell your assistant to check with you before it starts any claim.
 
 [Check yours](https://lefttoit.com/guides/benefits-grants-check/#how-do-i-check-what-i-m-entitled-to)
 
@@ -74,7 +74,7 @@ Some forms need you to sign in yourself. Your assistant tells you when, and carr
 Copy this
 
 ```
-Watch my email for letters about my claims and the Warm Home Discount. Tell me when a decision arrives, when a payment is due, or when a form needs an answer, and check in with me with what to do next. In early January 2027, if no Warm Home Discount letter has come, tell me and help me contact the scheme before 26 February.
+Watch my email for letters about my claims and the Warm Home Discount. Tell me when a decision arrives, when a payment is due, or when a form needs an answer, and check in with me with what to do next. In early January 2027, if no Warm Home Discount letter has come, tell me and help me contact the scheme before 26 February. If I live in Scotland, check now whether I have to apply to my electricity supplier instead.
 ```
 
 -
@@ -87,7 +87,9 @@ In England and Wales, you may qualify if on 23 August 2026 you or your partner g
 - If you qualify, your supplier takes it off your bill by 31 March 2027.
 - No letter by early January? Call the Warm Home Discount helpline, listed on [GOV.UK](https://www.gov.uk/the-warm-home-discount-scheme/get-help), before 26 February 2027.
 
-Scotland has its own rules: check the [GOV.UK page](https://www.gov.uk/the-warm-home-discount-scheme/if-you-live-in-scotland). The Warm Home Discount isn't available in Northern Ireland; GOV.UK points to the Affordable Warmth scheme instead.
+In Scotland, some people get it automatically, such as those on Pension Credit. Others have to apply to their electricity supplier, and no letter will come. Don't wait: suppliers can only give a limited number ([GOV.UK, Scotland](https://www.gov.uk/the-warm-home-discount-scheme/if-you-live-in-scotland), checked 22 Dec).
+
+The Warm Home Discount isn't available in Northern Ireland; GOV.UK points to the Affordable Warmth scheme instead.
 
 -
 
