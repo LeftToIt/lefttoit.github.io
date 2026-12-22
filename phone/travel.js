@@ -17,7 +17,7 @@
   function band(gb, days) { return gb >= UNL ? 'unlimited' : gb <= need('light', days) ? 'light' : gb <= need('normal', days) ? 'normal' : 'heavy'; }
   function need(use, days) { if (typeof use === 'number') return use; return use === 'unlimited' ? UNL : Math.max(1, Math.ceil(RATE[use] * days)); }
   function byId(id) { for (var i = 0; i < D.countries.length; i++) if (D.countries[i].id === id) return D.countries[i]; return null; }
-  function link(c, prov) { var u = c.links[prov]; return prov === 'Simbye' ? AWIN + encodeURIComponent(u) : u; }
+  function link(c, prov, p) { var u = (p && p.url) || c.links[prov]; return prov === 'Simbye' ? AWIN + encodeURIComponent(u) : u; }
   function flag(cc) { return cc && cc.length === 2 ? String.fromCodePoint(0x1F1E6 + cc.charCodeAt(0) - 65, 0x1F1E6 + cc.charCodeAt(1) - 65) : ''; }
   function current(c, prov) {
     var stamp = c.provider_checked ? c.provider_checked[prov] : c.checked;
@@ -37,7 +37,7 @@
         if (use === 'unlimited' ? p.gb < UNL : p.gb < n) return;
         if (!best || p.price < best.price || (p.price === best.price && p.gb > best.gb)) best = p;
       });
-      if (best) out.push({ checked: (c.provider_checked || {})[prov] || c.checked || D.checked, prov: prov, p: best, url: link(c, prov), plain: c.links[prov], ad: prov === 'Simbye', code: prov === 'Airalo' ? D.codes.Airalo : null });
+      if (best) out.push({ checked: (c.provider_checked || {})[prov] || c.checked || D.checked, prov: prov, p: best, url: link(c, prov, best), plain: best.url || c.links[prov], ad: prov === 'Simbye', code: prov === 'Airalo' ? D.codes.Airalo : null });
     });
     return out.sort(function (a, b) { return a.p.price - b.p.price; });
   }

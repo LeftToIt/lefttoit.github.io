@@ -100,7 +100,7 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [Cheapest paid AI plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/): Google AI Plus is £4.49 a month in the UK. What it adds over free, what it doesn't, and how it compares with ChatGPT Go at £7.
 - [Free Claude design and slides](https://lefttoit.com/guides/claude-free-design-slides/): Claude's free plan now makes slides, documents and designs. What the tools do, five prompts to try, and what free doesn't cover.
 - [Council tax check](https://lefttoit.com/guides/council-tax-check/): Live alone? GOV.UK: 25% off council tax. Your assistant checks your band against similar homes on your street and fills in the forms when you say go.
-- [Delay Repay every month](https://lefttoit.com/guides/delay-repay-monthly/): Your assistant finds last month's train trips in your email, checks each for Delay Repay (15 or 30 minutes late) and, on your go, claims and tracks the money.
+- [Check Delay Repay](https://lefttoit.com/guides/delay-repay-monthly/): Find train tickets in your email, check operator rules and draft Delay Repay claims. You review and submit each claim.
 - [Expiring points and vouchers](https://lefttoit.com/guides/expiring-points-vouchers/): Nectar can close accounts idle for 12 months, points and all. Your assistant finds points, gift cards and vouchers about to expire and uses them in time.
 - [Flight delay claim](https://lefttoit.com/guides/flight-delay-claim/): Landed 3+ hours late? UK law pays £220 to £520 each (CAA). Your assistant finds the flights in your email and claims on the airline's own form, no cut taken.
 - [Hotel shortlist](https://lefttoit.com/guides/hotel-shortlist/): Ad, with an optional Expedia link. Compare three hotels under budget, then review the exact room and book it yourself.
@@ -116,7 +116,7 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [Shelly: TV standby cost](https://lefttoit.com/guides/shelly-tv-standby-cost/): Measure your TV for a week and put a cost on standby.
 - [Shelly: window open, heating on](https://lefttoit.com/guides/shelly-window-open-heating/): Find out if the window and heating overlap often enough for a reminder.
 - [Sign-up bonuses guide](https://lefttoit.com/guides/sign-up-bonuses/): UK sign-up bonuses you haven't claimed yet: up to about £83, ranked biggest first. Tick what you already use at lefttoit.com/bonuses/ or ask your assistant.
-- [Free files that turn a guessing assistant into a checking…](https://lefttoit.com/guides/skills-advanced/): Three free SKILL.md files that make an AI assistant plan first, check its work and report what is not verified. Tested on made-up tasks. Copy or download.
+- [Two AIs agreeing isn't proof](https://lefttoit.com/guides/skills-advanced/): Three free SKILL.md files that ask an AI assistant to check its work and report what is not verified. Tested on made-up tasks. Copy or download.
 - [Train delays, late flights, unwanted subscriptions](https://lefttoit.com/guides/skills/): Five free SKILL.md files, each tested on made-up data: Delay Repay, flight delay claims, subscriptions, renewals, energy. Copy or download.
 
 ## Plain and optional affiliate prompts

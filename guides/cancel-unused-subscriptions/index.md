@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/cancel-unused-subscriptions/
-Updated: 2026-12-13
+Updated: 2026-12-22
 
 Tasks · Bills · Subscriptions · written with AI help (Claude)
 
@@ -39,7 +39,7 @@ Make this an ongoing dot and run it now, then again each month. Search my connec
 
 [Key facts](https://lefttoit.com/guides/cancel-unused-subscriptions/#facts)
 
-Updated 13 Dec 2026
+Updated 22 Dec 2026
 
 Not tried at home yet · Checked 22 Dec
 
@@ -57,7 +57,7 @@ New subscription rules come into force on 1 January 2027 ([legislation.gov.uk](h
 - make leaving straightforward, and online if you joined online;
 - give you 14 days to change your mind after a trial or a 12-month-plus renewal.
 
-Until then, your assistant does the reminding.
+**They only cover subscriptions you sign up to on or after 1 January 2027.** Ones you already have aren't covered, even if they renew after that date ([GOV.UK guidance](https://assets.publishing.service.gov.uk/media/6acf97da2de3184ccf8b814e/subscription-contracts-rules-guidance.pdf), checked 22 Dec). For those, your assistant does the reminding.
 
 -
 
@@ -130,6 +130,10 @@ No. It reads your connected email and uses the firm's own page.
 **When do the new subscription rules start?**
 
 1 January 2027, the regulations say.
+
+**Do the new rules cover subscriptions I already have?**
+
+No. They only cover ones you sign up to on or after 1 January 2027.
 
 **Do I need Muse for this?**
 
@@ -214,7 +218,7 @@ More guides
 
 [Guide Train delays, late flights, unwanted subscriptions: five free AI files do the legwork](https://lefttoit.com/guides/skills/)
 
-[Guide Free files that turn a guessing assistant into a checking one](https://lefttoit.com/guides/skills-advanced/)
+[Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
 [Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -228,7 +232,7 @@ More guides
 
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
-[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+[Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
 
 [Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
 

@@ -1221,3 +1221,7 @@ html body main input[name=need_custom]{margin-right:8px}
 html body main .tag{margin-top:4px}
 @media(max-width:600px){html body main .basis li{row-gap:8px!important}html body main td .tag.tag{margin-top:14px}}
 html body main div.stat:has(>div+div){gap:12px!important}
+/* 22 Dec 2026 UI sweep. D7/D8: on a link card the plain "go direct" link takes its own line and wraps, so it never runs into the Copy button. */
+html body main div.l.lr a.lti-direct{display:flex;width:fit-content;max-width:100%;white-space:normal;margin-left:0}
+/* D8: a hanging space in wrapped mono text takes about 8px of the right padding */
+html body main .copy pre{padding-right:20px}

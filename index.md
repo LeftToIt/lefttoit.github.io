@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 # Find refunds, cut bills and stay on top of renewals.
 
@@ -56,10 +56,10 @@ Hi. I'd like your help with 2 tasks.
    - Draft the claim or chase message for each one.
    Show me: A list with the amount, who owes it and the deadline, biggest first.
 
-2. Get paid for every late train
+2. Find missed Delay Repay claims in your email
    - Find my train tickets and journeys in my email.
    - Check each one against the train company's Delay Repay rules (15 or 30 minutes late, depending on the company).
-   - Draft a Delay Repay claim for each late one.
+   - Draft eligible claims for my review. Never submit them.
    Show me: Each late journey with the amount I can claim and its deadline.
 
 Do them one at a time, starting with the one worth the most to me. Show me what you found before moving on. Ask me before you send, buy or sign up to anything.
@@ -298,7 +298,7 @@ Then you know. You can ask it to check again every month.
 
 Some links and codes pay us a small fee, and each one is clearly labelled. Every task works without them.
 
-Updated 21 Dec 2026
+Updated 22 Dec 2026
 
 ## Ask your own assistant
 

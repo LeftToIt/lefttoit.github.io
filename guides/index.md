@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 Left To It guides · written with AI help (Claude)
 
@@ -31,7 +31,7 @@ Left To It guides · written with AI help (Claude)
 
 What Muse, Meta's AI assistant, offers, what it won't mention, and how to make it stronger. Exact prompts, real results.
 
-Updated 21 Dec 2026
+Updated 22 Dec 2026
 
 Start here
 
@@ -67,7 +67,7 @@ Free skills
 Five tested files that teach an assistant one money task properly. Download one or copy it into any chat.
 
 - [Free download ### Train delays, late flights, unwanted subscriptions Five free, tested SKILL.md files for UK money tasks: Delay Repay, flight delay claims, subscriptions, renewals and energy.Free download](https://lefttoit.com/guides/skills/)
-- [Free download ### Free files that turn a guessing assistant into a checking one Three free SKILL.md files for bigger tasks with any AI assistant, tested on Claude: an away queue, a second opinion and split-and-check.Free download](https://lefttoit.com/guides/skills-advanced/)
+- [Free download ### Two AIs agreeing isn't proof Three free SKILL.md files for bigger tasks with any AI assistant, tested with and without: an away queue, a second opinion and split-and-check.Free download](https://lefttoit.com/guides/skills-advanced/)
 
 Everyday tasks
 
@@ -86,7 +86,7 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Travel ### can my AI assistant shortlist hotels rated 8+ under budget? Our Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
 - [Travel ### Flight delay claim Landed 3+ hours late? UK law pays £220 to £520 each.Travel](https://lefttoit.com/guides/flight-delay-claim/)
 - [Travel ### Can my AI assistant book a restaurant table for me? Yes Copy one prompt: your assistant finds three restaurants with menus, prices and free tables, books your pick.Travel](https://lefttoit.com/guides/book-a-table/)
-- [Money back ### Train 15 minutes late? Delay Repay can pay 25% of your single A monthly task for your AI assistant. It finds last month's train journeys in your email.Money back](https://lefttoit.com/guides/delay-repay-monthly/)
+- [Money back ### Find missed Delay Repay claims hiding in your email Check train tickets in your email against operator rules and draft eligible Delay Repay claims.Money back](https://lefttoit.com/guides/delay-repay-monthly/)
 - [Money back ### Nectar points can go after 12 months with none earned or spent Nectar can close an account with no points earned or spent for 12 months, and the points go with it.Money back](https://lefttoit.com/guides/expiring-points-vouchers/)
 - [Money back ### Myprotein referral code Our Myprotein referral code: £15 off a new customer's first order.Money back](https://lefttoit.com/guides/myprotein-referral-code/)
 - [Money back ### Quidco referral Our Quidco referral link. £10 bonus once you earn £5 confirmed cashback.Money back](https://lefttoit.com/guides/quidco-referral-code/)

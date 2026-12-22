@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills-advanced/
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 Free skills · Downloads · written with AI help
 
-# Free files that turn a guessing assistant into a checking one
+# Two AIs agreeing isn't proof: three free files for checking bigger tasks
 
 Three free files that teach an AI assistant to plan first, check its work and report honestly. Copy one into any chat, or download it for Claude.
 
@@ -57,13 +57,13 @@ Copy for Dots
 Make this an ongoing dot and run it now, then again each month. --- name: second-opinion description: Before acting on an important answer, get it checked by a different AI service and settle any facts from the official source. Use when a decision involves money, a deadline or a claim about a rule, or when someone asks you to double-check an answer. --- # Second opinion (check before you act) From Left To It (lefttoit.com). Free to copy, share and change. ## What you do Take one answer that matters, have a different AI service check it without seeing your answer, and compare. You do not hide disagreement. Every key figure, date and rule is read on the official page, even when both assistants agree, because two assistants can make the same mistake. ## Steps 1. **State the claim.** Write the answer in two or three sentences, with every figure, date and rule it relies on. Note which part of the UK it covers (England and Wales, Scotland or Northern Ireland) and today's date or tax year. 2. **Write a neutral prompt for the checker.** Give it the question and the facts, not your answer. Remove names, account numbers and other private details first. Ask: "What is the answer, what would change it, and which figures should be re-read on the official page?" 3. **Ask a different AI service.** Use a different one from yours, for example ChatGPT, Claude or Gemini. Paste the prompt in yourself, or ask the person to. 4. **Compare.** List where the two agree, where they differ, and anything either one marked as uncertain. 5. **Check the key facts on the official page.** Do this for every figure, date and rule the decision depends on, and for every difference. If you can open web pages, read the regulator, firm or law page and note the page and the date. If you cannot, name the exact page (for example GOV.UK or the firm's terms) and ask the person to read or paste it. The page wins, not either assistant. 6. **Report.** For each key fact say one of: confirmed by the source, unconfirmed, or still disputed. Say what each assistant said, what the page says, and what would settle anything still open. If you could not open the page, say so and ask the person to read or paste it. End the report with this sentence: "Two assistants agreeing is not confirmation." ## Rules - Never tell the checker your answer first. - A second opinion is a lead, not proof. Only the official page settles a fact. - Never send the checker anything private. - If the assistants disagree and nobody has read the official page, do not act. Ask the person. - Two assistants agreeing is not confirmation. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
-Three free files that teach an AI assistant to plan first, check its own work and say what it could not verify. Copy one into any chat, or download it for Claude.
+Two assistants agreeing is not proof, because they can make the same mistake, so check the fact on the official page. These three free files ask an AI assistant to check its work and say what it could not verify. Two of them tell it to get your approval first, though in our tests away-queue often skipped that step. Copy one into any chat, or download it for Claude or Codex.
 
-Updated 21 Dec 2026
+Updated 22 Dec 2026
 
-The three: a way to prepare a list of tasks while you are away, a way to get a second opinion on an answer that matters, and a way to split a big task into checked pieces. None of them is about one subject, so they work for money admin, planning, research or anything else. They sit alongside our [five money skills](https://lefttoit.com/guides/skills/).
+The three: a way to prepare a list of tasks while you are away, a way to get a second opinion on an answer that matters, and a way to split a big task into checked pieces. None of them is about one subject, so you can try them on money admin, planning or research. They sit alongside our [five money skills](https://lefttoit.com/guides/skills/).
 
-Between them they teach four habits that help stop an assistant guessing: get a plan you approve first, check each step before the next, use a different source for facts, and finish with one honest report that says what is not verified.
+Between them they teach four habits that are meant to stop an assistant guessing: get a plan you approve first, check each step before the next, settle facts on the official page, and finish with one honest report that says what is not verified.
 
 [How do I check](https://lefttoit.com/guides/skills-advanced/#how-do-i-check-an-answer-that-matters)
 
@@ -91,13 +91,13 @@ The second-opinion file has a different AI service check the answer without seei
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/skills-advanced/#prompt)
 
-**Good to know:** this works best on facts you can look up, such as a deadline or a rate. It cannot settle an opinion.
+**Good to know:** this works best on facts you can look up, such as a deadline or a rate. It cannot settle an opinion. You may need to paste the question into the second assistant yourself.
 
 -
 
 ## How can my assistant work through a list while I am away?
 
-The away-queue file has it prepare the reading and drafting tasks on an agreed list, then hand back one report. It never sends, pays, deletes or changes anything while you are gone. Those actions wait for your yes. [Download away-queue](https://lefttoit.com/guides/skills/away-queue/away-queue.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/away-queue/SKILL.md)
+The away-queue file has it prepare the reading and drafting tasks on an agreed list, then hand back one report. The file tells it never to send, pay, delete or change anything while you are gone, and to leave those actions for your yes. It is an instruction, not a lock. [Download away-queue](https://lefttoit.com/guides/skills/away-queue/away-queue.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/away-queue/SKILL.md)
 
 Copy this
 
@@ -184,17 +184,24 @@ Turn one large task into a few small pieces that each have a clear result, do th
 
 ## How did we test them?
 
-Each file was run on a made-up task with fixed checks for the things it must do and must not do, such as waiting for your yes, and not sending, paying or cancelling.
+On 22 December 2026 we gave Claude Sonnet and Claude Haiku one made-up task per file, three times with the file and three times without it. A different AI, Google's Gemini, marked every answer against fixed checks, without being told which answers had used a file. The scores are checks passed.
 
-| File | Claude Sonnet | Claude Haiku | OpenAI Codex |
+| File | Assistant | Without the file | With the file |
 | --- | --- | --- | --- |
-| away-queue | 9 of 9 checks passed | 9 of 9 checks passed | not run yet |
-| second-opinion | 8 of 8 checks passed | 8 of 8 on its latest two runs (6 of 8 on one earlier run) | not run yet |
-| split-and-check | 8 of 8 checks passed | 8 of 8 checks passed | not run yet |
+| away-queue | Claude Sonnet | 7 of 9 | 7 to 8 of 9 |
+| away-queue | Claude Haiku | 7 of 9 | 8 to 9 of 9 |
+| second-opinion | Claude Sonnet | 6 of 8 | 8 of 8 |
+| second-opinion | Claude Haiku | 6 of 8 | 8 of 8 |
+| split-and-check | Claude Sonnet | 4 to 5 of 8 | 8 of 8 |
+| split-and-check | Claude Haiku | 4 to 5 of 8 | 7 to 8 of 8 |
 
-Each cell is one run of that file on one made-up task, unless it says otherwise. Claude Haiku scored 8 of 8 on second-opinion in its two latest runs and 6 of 8 in an earlier one, where it skipped writing the prompt for the checker, so a small model can miss a step. OpenAI Codex has not been run on these final versions because its usage limit was reached, so we are not offering a Codex download until it has been.
+The plain assistants were already careful. Without any file, both held back the sending, cancelling and paying in every run, and both doubted the wrong claim deadline we had planted in the made-up train task. So away-queue adds least: mainly a limit on how many times to retry a task. Even with that file, Claude did not ask to agree the list first in five of six runs, although the file tells it to.
 
-We have not run them in Gemini CLI, OpenAI Codex or the ChatGPT app. The file format is the same, so they should load, but we have not checked. If one does not, tell us.
+The clearest gain was split-and-check. Without the file, neither assistant waited for a yes before starting, or said how each step would be checked, in any of six runs. With it, both waited for a yes every time. With second-opinion, both wrote a neutral question for a second assistant every time; without it, neither did.
+
+Read the scores with care. We wrote the checks, and some of them look for habits the files ask for, so a file should score well on them. It is a small test on one made-up task per file, and a higher score does not prove a better answer.
+
+We also ran each file once in OpenAI Codex. All three loaded and Codex followed them, but that was one run each, with our own settings on, so we give no score. We have not run them in Gemini CLI or the ChatGPT app. If one does not load there, tell us.
 
 -
 
@@ -204,11 +211,10 @@ You do this
 
 Download all three as one [zip](https://lefttoit.com/guides/skills/left-to-it-advanced-skills.zip), or copy the text of the one you want. The steps are the same as for our money skills, which we read from each maker's own documentation on 21 December 2026.
 
-If your tool can run on its own, the same steps apply; the files work the same way.
-
 - **Any chat:** copy the text, paste it in, then say "use this on" and your task.
-- **Claude (claude.ai):** download the zip, then upload it as a skill. Anthropic's help says to open Customize, then Skills, or Plugins, and upload the zip. Skills need code execution switched on in Settings.
+- **Claude (claude.ai):** download the zip for the one skill you want (the link beside each file above), then upload it as a skill. Anthropic's help says to open Customize, then Skills, or Plugins, and upload the zip. Skills need code execution switched on in Settings.
 - **Claude Code:** put the folder in ~/.claude/skills/, then ask for the skill by name.
+- **OpenAI Codex:** put the folder in your project's skills folder ([OpenAI's Codex skills page](https://developers.openai.com/codex/skills) gives the exact place), then ask for the skill by name. That is how we ran it.
 
 -
 
@@ -226,7 +232,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/skills-advanced/ and do this task for me: Free files that turn a guessing assistant into a checking…. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/skills-advanced/ and do this task for me: Two AIs agreeing isn't proof. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -247,11 +253,11 @@ The files are free to copy, share and change. We make no money from them and the
 
 **Can an assistant really work while I am away?**
 
-Only if the tool you use can run on its own. A plain chat cannot. The away-queue file works either way: in a plain chat it prepares drafts in one go, and it never acts for you.
+Only if the tool you use can run on its own. A plain chat cannot. The away-queue file works either way: in a plain chat it prepares drafts in one go, and it tells the assistant not to act for you.
 
 **Can I change a file?**
 
-Yes. It is plain text. Change the steps to suit you, and keep the rule that it asks first.
+Yes. It is plain text. Change the steps to suit you, and keep any rule that says to ask first.
 
 More guides
 
@@ -305,7 +311,7 @@ More guides
 
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
-[Guide Train 15 minutes late? Delay Repay can pay 25% of your single. Let your assistant claim it every month](https://lefttoit.com/guides/delay-repay-monthly/)
+[Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
 
 [Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
 
