@@ -27,7 +27,7 @@ I think people will soon send AI assistants to do loads of everyday tasks for th
 
 Some links pay me a small fee. Each one is clearly marked, with a plain link to the company beside it.
 
-Each guide says if I've tried it on my own bills. So far: £68.48 back, and £32.50 app credit from our links, not cash. Claude helps me write; I run each task myself before marking it tried.
+Each guide says if I've tried it on my own bills. So far: £13.52 back, £54.96 from GWR, now paid, and £32.50 app credit from our links, not cash. Claude helps me write; I run each task myself before marking it tried.
 
 ## Choose a task
 
@@ -71,11 +71,11 @@ A guide is marked "Tried at home" only when I have run the task myself and the r
 
 **See the receipts.**
 
-The emails behind the figures. Personal details (name, email address, claim numbers) were left out before each picture was taken, so there is nothing under the black bars. Money from the GWR emails is approved, not yet paid. A £5.00 refund paid straight to the bank has no email, so it is not shown.
+The emails behind the figures. Personal details (name, email address, claim numbers) were left out before each picture was taken, so there is nothing under the black bars. GWR has since paid the money in its emails. A £5.00 refund paid straight to the bank has no email, so it is not shown.
 
-GWR Delay Repay, £36.64: approved, not yet paid
+GWR Delay Repay, £36.64: paid
 
-GWR Delay Repay, £18.32: approved, not yet paid
+GWR Delay Repay, £18.32: paid
 
 TopCashback cashback, £8.52: paid out
 

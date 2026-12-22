@@ -24,7 +24,7 @@ Build one list of everything the person pays for on repeat, put the likely-unuse
 ## Facts to know (Left To It read these on 21 December 2026, re-read before quoting)
 
 - The UK government estimates £1.6 billion a year goes on unwanted subscriptions (GOV.UK).
-- New subscription contract rules start on 1 January 2027: reminders before a trial or a 12-month-plus contract renews, easier leaving, and a 14-day cooling-off period after a trial or renewal (legislation.gov.uk).
+- New subscription contract rules start on 1 January 2027: reminders before a trial or a 12-month-plus contract renews, easier leaving, and a 14-day cooling-off period after a trial or a 12-month-plus renewal (legislation.gov.uk). They only cover subscriptions signed up to on or after 1 January 2027: ones the person already has are not covered, even if they renew after that date (GOV.UK guidance, read 22 December 2026).
 
 ## Rules
 

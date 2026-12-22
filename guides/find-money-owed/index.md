@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/find-money-owed/
-Updated: 2026-12-13
+Updated: 2026-12-22
 
 Part 2 · Secret menu, entry 1 · written with AI help (Claude)
 
@@ -43,9 +43,9 @@ Make this an ongoing dot and run it now, then again each month. Search my connec
 
 Muse is Meta's free AI assistant in the UK.
 
-Updated 13 Dec 2026
+Updated 22 Dec 2026
 
-[Tried at home: £68.48 back](https://lefttoit.com/about/#receipts) · Checked 22 Dec
+[Tried at home: £13.52 back, £54.96 from GWR, now paid](https://lefttoit.com/about/#receipts) · Checked 22 Dec
 
 Each line comes with the amount, the deadline and the email that proves it.
 
@@ -57,7 +57,7 @@ The problem
 
 Yes, if it can read your email. Muse searched three of my inboxes, three years back.
 
-**Most was already paid. Two lines weren't:** two late GWR trains, £54.96 of Delay Repay I never claimed. Both claims are in, and GWR says the money is on its way.
+**Most was already paid. Two lines weren't:** two late GWR trains, £54.96 of Delay Repay I never claimed. Both claims are in, and GWR has now paid both.
 
 **Late trains pay more the later you are:**
 
@@ -195,7 +195,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## Key facts
 
-**£54.96** in train delay pay I never claimed, approved and on its way
+**£54.96** in train delay pay I never claimed, now paid
 
 **TL;DR:** One prompt finds money you're owed in your email.
 
@@ -203,7 +203,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 Your assistant (I use Muse, Meta's AI assistant) lists refunds, cashback and delay pay you never collected.
 
-How it goes. My real result: £54.96, approved
+How it goes. My real result: £54.96, paid
 
 - You
 
@@ -231,7 +231,7 @@ Yes, draft both.
 
 Ready for your check. I'll watch for GWR's reply.
 
-- **£54.96** GWR: "payment is on its way"
+- **£54.96** GWR has paid it
 
 Time 1 minute to paste
 
@@ -247,7 +247,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 45**
+**Show all 47**
 
 [Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -312,6 +312,10 @@ More guides
 [Guide Fan or window? A Shelly sensor and your AI assistant show which dries faster](https://lefttoit.com/guides/shelly-bathroom-drying/)
 
 [Guide Does your Shelly leak sensor reach your phone? Your AI assistant checks](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+
+[Guide Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
+
+[Guide Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

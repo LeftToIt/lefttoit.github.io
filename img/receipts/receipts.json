@@ -3,15 +3,15 @@
   "file": "gwr-delay-repay-1.png",
   "date": "29 Nov 2026, 08:40",
   "amount": 36.64,
-  "state": "approved, not yet paid",
-  "caption": "GWR Delay Repay, £36.64: approved, not yet paid"
+  "state": "paid",
+  "caption": "GWR Delay Repay, £36.64: paid"
  },
  {
   "file": "gwr-delay-repay-2.png",
   "date": "29 Nov 2026, 08:39",
   "amount": 18.32,
-  "state": "approved, not yet paid",
-  "caption": "GWR Delay Repay, £18.32: approved, not yet paid"
+  "state": "paid",
+  "caption": "GWR Delay Repay, £18.32: paid"
  },
  {
   "file": "topcashback-payout.png",

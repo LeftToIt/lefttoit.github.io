@@ -192,7 +192,7 @@ It digs, you decide
 
 ### Mine searched three inboxes, three years back.
 
-How it goes. My real result: £54.96, approved
+How it goes. My real result: £54.96, paid
 
 - You
 
@@ -220,7 +220,7 @@ Yes, draft both.
 
 Ready for your check. I'll watch for GWR's reply.
 
-- **£54.96** GWR: "payment is on its way"
+- **£54.96** GWR has paid it
 
 -
 
@@ -230,7 +230,7 @@ The result
 
 ### Two late trains I never claimed for. Bet yours finds more.
 
-GWR: “payment is on its way”.
+GWR has paid it.
 
 [Try it on your email](https://lefttoit.com/guides/find-money-owed/)
 
@@ -280,7 +280,7 @@ Pick one.
 
 ### What is Left To It?
 
-Free UK guides that hand money admin to the AI assistant on your phone. Each gives you the exact prompt and what really happened. One found £54.96 of train delay pay I had never claimed; GWR says it is on its way.
+Free UK guides that hand money admin to the AI assistant on your phone. Each gives you the exact prompt and what really happened. One found £54.96 of train delay pay I had never claimed; GWR has since paid it.
 
 ### Which assistant do I need?
 

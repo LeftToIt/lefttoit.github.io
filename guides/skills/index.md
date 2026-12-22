@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/skills/
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 Free skills · Downloads · written with AI help
 
@@ -34,7 +34,7 @@ Find every train journey the person made in the last 28 days, check each one aga
 1. **Get the journeys.** Use the email or files you can read. Search for train tickets, e-tickets and booking confirmations from the last 28 days. If you cannot read email, ask the person to paste the journeys (date, operator, from, to, ticket type, price).
 2. **Find how late each train arrived.** Use the operator's own journey history, Realtime Trains or National Rail's live information. Use the time it arrived at the destination on the ticket, against the booked time. If you cannot find it, mark the journey "needs you: check the arrival time" and do not guess.
 3. **Check the operator's rules on its own page, today.** Do not rely on memory. Left To It read these on 21 December 2026 and they may have changed:
-   - Every UK train operator pays Delay Repay from 30 minutes late. 13 operators also pay from 15 minutes late (GOV.UK, train operating companies passengers charter compensation).
+   - GOV.UK says every operator in its report pays Delay Repay from 30 minutes late, and 13 of them also pay from 15 minutes (GOV.UK, train operating companies passengers charter compensation, read 22 December 2026). Operators outside that report set their own rules.
    - GWR, as one example: single ticket 15 to 29 minutes 25%, 30 to 59 minutes 50%, 60 to 119 minutes 100%, over 120 minutes 100%. Return ticket 12.5%, 25%, 50%, 100%. The claim must reach GWR within 28 days of the delay (gwr.com).
    - Other operators set their own windows and rates. Read theirs.
 4. **Work out the refund.** Apply the percentage to the price of the ticket type, as the operator's page says: the single fare for a single, the whole return fare for a return (the return percentages are lower because they cover both journeys). Season tickets use a fraction of the ticket price per journey: read the operator's page. Show the sum. Never round up.
@@ -57,7 +57,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again each month. --- name: delay-repay-check description: Check which UK train journeys from the last 28 days qualify for Delay Repay, work out the refund for each, and prepare the claims. Use when someone asks if a late train can be refunded, or wants a monthly Delay Repay check from their email, tickets or a pasted list of journeys. --- # Delay Repay check (UK trains) From Left To It (lefttoit.com). Free to copy, share and change. ## What you do Find every train journey the person made in the last 28 days, check each one against the operator's own Delay Repay rules, show a list of what is owed, and prepare each claim. Send nothing until the person says "go". ## Steps 1. **Get the journeys.** Use the email or files you can read. Search for train tickets, e-tickets and booking confirmations from the last 28 days. If you cannot read email, ask the person to paste the journeys (date, operator, from, to, ticket type, price). 2. **Find how late each train arrived.** Use the operator's own journey history, Realtime Trains or National Rail's live information. Use the time it arrived at the destination on the ticket, against the booked time. If you cannot find it, mark the journey "needs you: check the arrival time" and do not guess. 3. **Check the operator's rules on its own page, today.** Do not rely on memory. Left To It read these on 21 December 2026 and they may have changed: - Every UK train operator pays Delay Repay from 30 minutes late. 13 operators also pay from 15 minutes late (GOV.UK, train operating companies passengers charter compensation). - GWR, as one example: single ticket 15 to 29 minutes 25%, 30 to 59 minutes 50%, 60 to 119 minutes 100%, over 120 minutes 100%. Return ticket 12.5%, 25%, 50%, 100%. The claim must reach GWR within 28 days of the delay (gwr.com). - Other operators set their own windows and rates. Read theirs. 4. **Work out the refund.** Apply the percentage to the price of the ticket type, as the operator's page says: the single fare for a single, the whole return fare for a return (the return percentages are lower because they cover both journeys). Season tickets use a fraction of the ticket price per journey: read the operator's page. Show the sum. Never round up. 5. **Show the list.** One row per journey: date, route, operator, minutes late, amount due, claim deadline, link to the operator's own claim form. Put the nearest deadline first. Add a total. 6. **Check in.** Ask which claims to prepare. Claims go to the train company, not to National Rail, and never to a claims company that takes a cut. 7. **On "go", prepare each claim.** Fill in the operator's own claim form using details from the ticket. Show the completed form before anything is submitted. The person types any bank details themselves. 8. **Afterwards.** Save each claim reference. Tell the person when to look for payment and offer to check again in two weeks. ## Rules - Never submit, pay or share bank details without a clear "go" for that claim. - Never state a figure you did not read on the operator's page or the ticket. If you are unsure, say so. - Keep it short. Lead with the total owed and the earliest deadline. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Make this an ongoing dot and run it now, then again each month. --- name: delay-repay-check description: Check which UK train journeys from the last 28 days qualify for Delay Repay, work out the refund for each, and prepare the claims. Use when someone asks if a late train can be refunded, or wants a monthly Delay Repay check from their email, tickets or a pasted list of journeys. --- # Delay Repay check (UK trains) From Left To It (lefttoit.com). Free to copy, share and change. ## What you do Find every train journey the person made in the last 28 days, check each one against the operator's own Delay Repay rules, show a list of what is owed, and prepare each claim. Send nothing until the person says "go". ## Steps 1. **Get the journeys.** Use the email or files you can read. Search for train tickets, e-tickets and booking confirmations from the last 28 days. If you cannot read email, ask the person to paste the journeys (date, operator, from, to, ticket type, price). 2. **Find how late each train arrived.** Use the operator's own journey history, Realtime Trains or National Rail's live information. Use the time it arrived at the destination on the ticket, against the booked time. If you cannot find it, mark the journey "needs you: check the arrival time" and do not guess. 3. **Check the operator's rules on its own page, today.** Do not rely on memory. Left To It read these on 21 December 2026 and they may have changed: - GOV.UK says every operator in its report pays Delay Repay from 30 minutes late, and 13 of them also pay from 15 minutes (GOV.UK, train operating companies passengers charter compensation, read 22 December 2026). Operators outside that report set their own rules. - GWR, as one example: single ticket 15 to 29 minutes 25%, 30 to 59 minutes 50%, 60 to 119 minutes 100%, over 120 minutes 100%. Return ticket 12.5%, 25%, 50%, 100%. The claim must reach GWR within 28 days of the delay (gwr.com). - Other operators set their own windows and rates. Read theirs. 4. **Work out the refund.** Apply the percentage to the price of the ticket type, as the operator's page says: the single fare for a single, the whole return fare for a return (the return percentages are lower because they cover both journeys). Season tickets use a fraction of the ticket price per journey: read the operator's page. Show the sum. Never round up. 5. **Show the list.** One row per journey: date, route, operator, minutes late, amount due, claim deadline, link to the operator's own claim form. Put the nearest deadline first. Add a total. 6. **Check in.** Ask which claims to prepare. Claims go to the train company, not to National Rail, and never to a claims company that takes a cut. 7. **On "go", prepare each claim.** Fill in the operator's own claim form using details from the ticket. Show the completed form before anything is submitted. The person types any bank details themselves. 8. **Afterwards.** Save each claim reference. Tell the person when to look for payment and offer to check again in two weeks. ## Rules - Never submit, pay or share bank details without a clear "go" for that claim. - Never state a figure you did not read on the operator's page or the ticket. If you are unsure, say so. - Keep it short. Lead with the total owed and the earliest deadline. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
 [The problem](https://lefttoit.com/guides/skills/#problem)
@@ -72,9 +72,9 @@ Make this an ongoing dot and run it now, then again each month. --- name: delay-
 
 Five free files that each teach an AI assistant one UK money task. Copy one into any chat, or download it for Claude or OpenAI Codex.
 
-Updated 21 Dec 2026
+Updated 22 Dec 2026
 
-The five: claiming Delay Repay on late trains (GWR pays 12.5% to 100% of the fare), claiming £220 to £520 for a late flight, finding forgotten subscriptions (about £1.6bn a year goes on unwanted ones), spotting contracts before they renew so you can haggle, and checking your energy tariff with every sum shown. Each file asks before it sends or pays. Gemini CLI should load them too, but we could not test it.
+The five: claiming Delay Repay on late trains (GWR pays 12.5% to 100% of the fare), claiming £220 to £520 if a flight got you there 3 or more hours late and the airline was not hit by extraordinary circumstances, finding forgotten subscriptions (about £1.6bn a year goes on unwanted ones), spotting contracts before they renew so you can haggle, and checking your energy tariff with every sum shown. Each file asks before it sends or pays. Gemini CLI and Antigravity should load them too, but we have not tested either. Filling in a form or cancelling on a website needs an assistant that can use a web browser; without one it drafts the wording and you send it. Our tests did not try live form filling or cancelling.
 
 -
 
@@ -92,7 +92,7 @@ The file finds train journeys from the last 28 days, checks each against the ope
 
 ## Which flights might still pay £220 to £520?
 
-The file finds past delayed or cancelled flights, checks them against UK law, works out what each passenger is owed and prepares the claim on the airline's own form. No claims company takes a cut. [Download flight-delay-claim-check](https://lefttoit.com/guides/skills/flight-delay-claim-check/flight-delay-claim-check.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/flight-delay-claim-check/SKILL.md)
+The file finds past delayed or cancelled flights, checks them against UK law, works out what each passenger is owed and prepares the claim on the airline's own form. No claims company takes a cut. The Civil Aviation Authority says delay compensation needs you to arrive 3 or more hours late, and none is owed for extraordinary circumstances such as severe weather. [Download flight-delay-claim-check](https://lefttoit.com/guides/skills/flight-delay-claim-check/flight-delay-claim-check.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/flight-delay-claim-check/SKILL.md)
 
 Copy this
 
@@ -165,7 +165,7 @@ Build one list of everything the person pays for on repeat, put the likely-unuse
 ## Facts to know (Left To It read these on 21 December 2026, re-read before quoting)
 
 - The UK government estimates £1.6 billion a year goes on unwanted subscriptions (GOV.UK).
-- New subscription contract rules start on 1 January 2027: reminders before a trial or a 12-month-plus contract renews, easier leaving, and a 14-day cooling-off period after a trial or renewal (legislation.gov.uk).
+- New subscription contract rules start on 1 January 2027: reminders before a trial or a 12-month-plus contract renews, easier leaving, and a 14-day cooling-off period after a trial or a 12-month-plus renewal (legislation.gov.uk). They only cover subscriptions signed up to on or after 1 January 2027: ones the person already has are not covered, even if they renew after that date (GOV.UK guidance, read 22 December 2026).
 
 ## Rules
 
@@ -182,7 +182,7 @@ The problem
 
 ## Which of my contracts renews soon?
 
-The file lists every household contract with its end date, starts six weeks before each renewal, lines up like-for-like offers and drafts the haggle. [Download renewal-radar](https://lefttoit.com/guides/skills/renewal-radar/renewal-radar.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/renewal-radar/SKILL.md)
+The file lists every household contract with its end date, works to a date six weeks before each renewal (put it in your calendar and ask it then), lines up like-for-like offers and drafts the haggle. [Download renewal-radar](https://lefttoit.com/guides/skills/renewal-radar/renewal-radar.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/renewal-radar/SKILL.md)
 
 Copy this
 
@@ -216,7 +216,7 @@ Keep one list of what renews and when. Six weeks before each renewal, find bette
 - Say when something is an estimate.
 ```
 
-**Pair it with:** an email connector, and your calendar if you want the six-week marks added (it asks first). Many contracts never email an end date, so the file keeps a "couldn't find" list for you.
+**Pair it with:** an email connector, and your calendar if you want the six-week marks added. Many contracts never email an end date, so the file keeps a "couldn't find" list for you.
 
 -
 
@@ -273,7 +273,7 @@ Every file was run on made-up emails, bills and flights, with the right answers 
 | renewal-radar | 8 of 8 checks passed | 8 of 8 checks passed | 8 of 8 checks passed |
 | energy-tariff-brief | 10 of 10 checks passed | 10 of 10 checks passed | 10 of 10 checks passed |
 
-We have not run them in Gemini CLI or the ChatGPT app, because Gemini CLI is moving to Antigravity and we had no working sign-in for either. The file format is the same, so they should load. If one does not, tell us.
+We have not run them in Gemini CLI, Antigravity or the ChatGPT app, because Gemini CLI is moving to Antigravity and we had no working sign-in for either. The file format is the same, so they should load. If one does not, tell us.
 
 -
 
@@ -316,7 +316,7 @@ You decide
 
 Not sure where to start? Try the Delay Repay file first: if a train was late, the refund comes from the train company, not from us. To get a file, use the zip links above: [all five (zip)](https://lefttoit.com/guides/skills/left-to-it-skills.zip), or copy the text from any box into a chat. Train delays and flights are two of the places money hides. The [find money you're owed](https://lefttoit.com/guides/find-money-owed/) guide covers refunds, credits and cashback too.
 
-Written with Claude, Anthropic's AI assistant. The money figures and rules were read on the operators', regulators' and makers' own pages on 21 December 2026; the test results are from our own runs.
+Written with Claude, Anthropic's AI assistant. The money figures and rules were read on the operators', regulators' and makers' own pages on 21 and 22 December 2026; the test results are from our own runs.
 
 ## Ask your own assistant
 
@@ -353,7 +353,7 @@ No. Every file stops and asks before it sends, claims, cancels, switches or pays
 
 **Where do the figures come from?**
 
-From the operators' and regulators' own pages, read on 21 December 2026: GWR and GOV.UK for Delay Repay, the Civil Aviation Authority for flights, GOV.UK and legislation.gov.uk for subscriptions. Each file tells the assistant to re-read those pages before it quotes anything.
+From the operators' and regulators' own pages, read on 21 and 22 December 2026: GWR and GOV.UK for Delay Repay, the Civil Aviation Authority for flights, GOV.UK and legislation.gov.uk for subscriptions. The Delay Repay, flight and subscription files tell the assistant to re-read those pages before quoting them. The renewal and energy files work from your own bills and current prices. The one exception: if the flight file cannot open the CAA page, it may quote the stored amounts, labelled as not re-checked that day.
 
 **Can I change a file?**
 
@@ -367,7 +367,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 45**
+**Show all 47**
 
 [Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -428,6 +428,10 @@ More guides
 [Guide Fan or window? A Shelly sensor and your AI assistant show which dries faster](https://lefttoit.com/guides/shelly-bathroom-drying/)
 
 [Guide Does your Shelly leak sensor reach your phone? Your AI assistant checks](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+
+[Guide Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
+
+[Guide Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

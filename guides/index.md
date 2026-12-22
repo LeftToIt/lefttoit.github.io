@@ -80,7 +80,7 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Bills ### Council tax check Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
 - [Bills ### Car insurance renewal My Admiral link. Since 1 Jan 2022 your renewal can't cost more than a new customer pays (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
 
-**Show all 17**
+**Show all 19**
 
 - [Bills ### Am I missing a benefit? Check, plus the £150 Warm Home Discount The Warm Home Discount is £150 off your electricity bill this winter (GOV.UK).Bills](https://lefttoit.com/guides/benefits-grants-check/)
 - [Travel ### can my AI assistant shortlist hotels rated 8+ under budget? Our Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
@@ -95,6 +95,8 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Smart home ### Shelly: window open, heating on Find out if the window and heating overlap often enough for a reminder.Smart home](https://lefttoit.com/guides/shelly-window-open-heating/)
 - [Smart home ### Shelly: bathroom drying Time the return to normal humidity across several similar showers.Smart home](https://lefttoit.com/guides/shelly-bathroom-drying/)
 - [Smart home ### Shelly: leak sensor test Review one supervised leak alert test without changing your settings.Smart home](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+- [Money back ### Check what your broadband provider owes you, in a minute Broadband down, engineer no-show or late start? Ofcom's scheme pays £10.34 a day, £32.31 a missed visit or £6.46 a day.Money back](https://lefttoit.com/guides/broadband-compensation/)
+- [Money back ### Energy supplier compensation Energy suppliers in England, Wales and Scotland owe £40 for each set deadline they miss, and £40 more if they pay late.Money back](https://lefttoit.com/guides/energy-supplier-compensation/)
 
 Codes
 
@@ -121,7 +123,7 @@ Part 2
 What it can do but won't tell you. Each entry tested on my own Muse, with the result written down.
 
 - [9 tasks it won't suggest ### The full secret menu Tasks Muse, Meta's AI assistant, can do but won't suggest.Part 2: the whole secret menu](https://lefttoit.com/guides/secret-menu/)
-- [£54.96 in train delay pay, approved and on its way ### Muse found £54.96 of train delay pay I never claimed Copy one prompt and your AI assistant searches your email for refunds, cashback and delay pay you never collected.Secret menu 1](https://lefttoit.com/guides/find-money-owed/)
+- [£54.96 in train delay pay, now paid ### Muse found £54.96 of train delay pay I never claimed Copy one prompt and your AI assistant searches your email for refunds, cashback and delay pay you never collected.Secret menu 1](https://lefttoit.com/guides/find-money-owed/)
 - [£200 a year less on energy (Muse's estimate) ### Two decisions, not one Ask your AI assistant to treat gas and electricity as two decisions, not one bundle.Secret menu 2](https://lefttoit.com/guides/energy-review/)
 - [4 posts fixed before they went out ### I gave my assistant a colleague I pair Muse, Meta's AI assistant, with Claude through a shared folder. Muse does the legwork; Claude checks every figure. How to set it up.Secret menu 3](https://lefttoit.com/guides/muse-and-claude/)
 

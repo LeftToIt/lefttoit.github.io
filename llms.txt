@@ -5,7 +5,7 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 > Free UK guides that hand money admin to the AI assistant on your phone (Muse, Meta's AI assistant; Claude; Gemini). Each guide gives the exact prompt and what really happened; the assistant waits for your yes before anything is claimed, bought or sent. Paid links are marked Ad and every task works without them.
 
 ## Start here
-- [What Left To It does, with one real example](https://lefttoit.com/): paste one prompt and your assistant searches your email for refunds, cashback and delay pay you never collected. The author's run found £54.96 of train delay pay (two late GWR trains) never claimed; GWR says the payment is on its way.
+- [What Left To It does, with one real example](https://lefttoit.com/): paste one prompt and your assistant searches your email for refunds, cashback and delay pay you never collected. The author's run found £54.96 of train delay pay (two late GWR trains) never claimed; GWR has since paid it.
 - [The full prompt and steps for that example](https://lefttoit.com/guides/find-money-owed/)
 
 - [Left To It guides](https://lefttoit.com/guides/): every guide on one page.
@@ -20,6 +20,11 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 
 - [Compare car hire with your AI assistant](https://lefttoit.com/guides/car-hire-compare/): a prompt that compares car hire with deposit and excess beside each price, and a reminder before free cancellation ends. Carries the author's DiscoverCars affiliate link, marked Ad.
 - [Solar, a big battery and Octopus smart tariffs, run by Predbat](https://lefttoit.com/guides/solar-battery-predbat/): the author's real numbers, what went wrong and what to buy first. Carries the author's Octopus refer-a-friend link, marked Ad.
+
+## Money back
+
+- [Check what your broadband provider owes you](https://lefttoit.com/guides/broadband-compensation/): Ofcom's automatic compensation amounts from 1 April 2026, a checker that turns dates into pounds, the providers signed up, and a prompt that searches email for unpaid claims.
+- [Energy suppliers owe £40 for each missed deadline](https://lefttoit.com/guides/energy-supplier-compensation/): the deadlines in law for switching, final bills, refunds, meters and visits in England, Wales and Scotland, and a prompt that searches email for misses.
 
 ## Part 1: Muse's menu
 

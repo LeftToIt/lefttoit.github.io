@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20",
+ "checked": "2026-12-22",
  "days": [
   3,
   5,
@@ -26,6 +26,53 @@
     "benidorm"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 29.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 4.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 37.0
+     },
+     {
+      "gb": 50.0,
+      "days": 180,
+      "price": 34.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -95,22 +142,22 @@
      {
       "gb": 5.0,
       "days": 30,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 10.0,
       "days": 30,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 20.0,
       "days": 30,
-      "price": 16.0
+      "price": 16.5
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 31.0
+      "price": 31.5
      },
      {
       "gb": 9999,
@@ -182,15 +229,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-spain",
     "Airalo": "https://www.airalo.com/spain-esim",
     "Saily": "https://saily.com/esim-spain/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "france",
@@ -201,6 +250,53 @@
     "disneyland paris"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 17.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 21.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 4.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 9.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 33.0
+     },
+     {
+      "gb": 50.0,
+      "days": 180,
+      "price": 34.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -250,7 +346,7 @@
      {
       "gb": 5.0,
       "days": 15,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 10.0,
@@ -260,12 +356,12 @@
      {
       "gb": 20.0,
       "days": 15,
-      "price": 16.0
+      "price": 16.5
      },
      {
       "gb": 9999,
       "days": 15,
-      "price": 31.0
+      "price": 31.5
      },
      {
       "gb": 10.0,
@@ -275,17 +371,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 17.5
+      "price": 18.0
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 28.0
+      "price": 28.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 44.0
+      "price": 44.5
      }
     ],
     "Saily": [
@@ -352,15 +448,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-france",
     "Airalo": "https://www.airalo.com/france-esim",
     "Saily": "https://saily.com/esim-france/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "italy",
@@ -373,6 +471,53 @@
     "venice"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 30.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 4.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 33.0
+     },
+     {
+      "gb": 50.0,
+      "days": 180,
+      "price": 34.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -382,17 +527,17 @@
      {
       "gb": 3.0,
       "days": 3,
-      "price": 4.0
+      "price": 4.5
      },
      {
       "gb": 9999,
       "days": 3,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 9999,
       "days": 5,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 3.0,
@@ -412,17 +557,17 @@
      {
       "gb": 9999,
       "days": 7,
-      "price": 16.0
+      "price": 16.5
      },
      {
       "gb": 9999,
       "days": 10,
-      "price": 22.5
+      "price": 23.0
      },
      {
       "gb": 5.0,
       "days": 15,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 10.0,
@@ -432,12 +577,12 @@
      {
       "gb": 20.0,
       "days": 15,
-      "price": 17.5
+      "price": 18.0
      },
      {
       "gb": 9999,
       "days": 15,
-      "price": 31.0
+      "price": 31.5
      },
      {
       "gb": 10.0,
@@ -447,17 +592,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 17.5
+      "price": 18.0
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 28.0
+      "price": 28.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 39.0
+      "price": 39.5
      }
     ],
     "Saily": [
@@ -524,15 +669,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-italy",
     "Airalo": "https://www.airalo.com/italy-esim",
     "Saily": "https://saily.com/esim-italy/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "portugal",
@@ -545,6 +692,53 @@
     "porto"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 29.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 4.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 41.0
+     },
+     {
+      "gb": 50.0,
+      "days": 180,
+      "price": 34.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -574,22 +768,22 @@
      {
       "gb": 5.0,
       "days": 7,
-      "price": 6.0
+      "price": 6.5
      },
      {
       "gb": 10.0,
       "days": 7,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 9999,
       "days": 7,
-      "price": 21.5
+      "price": 22.0
      },
      {
       "gb": 9999,
       "days": 10,
-      "price": 27.5
+      "price": 28.0
      },
      {
       "gb": 5.0,
@@ -609,7 +803,7 @@
      {
       "gb": 9999,
       "days": 15,
-      "price": 38.5
+      "price": 39.0
      },
      {
       "gb": 5.0,
@@ -629,12 +823,12 @@
      {
       "gb": 50.0,
       "days": 30,
-      "price": 28.0
+      "price": 28.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 55.0
+      "price": 55.5
      }
     ],
     "Saily": [
@@ -701,15 +895,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-portugal",
     "Airalo": "https://www.airalo.com/portugal-esim",
     "Saily": "https://saily.com/esim-portugal/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "greece",
@@ -724,6 +920,53 @@
     "santorini"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 17.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 30.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 4.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 42.0
+     },
+     {
+      "gb": 50.0,
+      "days": 180,
+      "price": 34.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -753,7 +996,7 @@
      {
       "gb": 5.0,
       "days": 7,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 10.0,
@@ -768,7 +1011,7 @@
      {
       "gb": 9999,
       "days": 10,
-      "price": 25.5
+      "price": 26.0
      },
      {
       "gb": 5.0,
@@ -798,17 +1041,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 22.5
+      "price": 23.0
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 28.0
+      "price": 28.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 44.5
+      "price": 45.5
      }
     ],
     "Saily": [
@@ -875,15 +1118,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-greece",
     "Airalo": "https://www.airalo.com/greece-esim",
     "Saily": "https://saily.com/esim-greece/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "turkey",
@@ -897,6 +1142,53 @@
     "istanbul"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 17.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 26.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 4.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 42.0
+     },
+     {
+      "gb": 50.0,
+      "days": 180,
+      "price": 34.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -906,17 +1198,17 @@
      {
       "gb": 3.0,
       "days": 3,
-      "price": 4.0
+      "price": 4.5
      },
      {
       "gb": 9999,
       "days": 3,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 9999,
       "days": 5,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 3.0,
@@ -941,7 +1233,7 @@
      {
       "gb": 9999,
       "days": 10,
-      "price": 24.0
+      "price": 24.5
      },
      {
       "gb": 5.0,
@@ -951,27 +1243,27 @@
      {
       "gb": 10.0,
       "days": 15,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 20.0,
       "days": 15,
-      "price": 17.5
+      "price": 18.0
      },
      {
       "gb": 9999,
       "days": 15,
-      "price": 31.0
+      "price": 31.5
      },
      {
       "gb": 10.0,
       "days": 30,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 20.0,
       "days": 30,
-      "price": 17.5
+      "price": 18.0
      },
      {
       "gb": 50.0,
@@ -981,7 +1273,7 @@
      {
       "gb": 9999,
       "days": 30,
-      "price": 47.0
+      "price": 47.5
      }
     ],
     "Saily": [
@@ -1048,15 +1340,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-turkey",
     "Airalo": "https://www.airalo.com/turkey-esim",
     "Saily": "https://saily.com/esim-turkey/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "usa",
@@ -1072,6 +1366,53 @@
     "las vegas"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 3.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 17.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 26.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 8.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 18.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 42.0
+     },
+     {
+      "gb": 50.0,
+      "days": 180,
+      "price": 38.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -1116,7 +1457,7 @@
      {
       "gb": 9999,
       "days": 10,
-      "price": 25.5
+      "price": 26.0
      },
      {
       "gb": 5.0,
@@ -1131,12 +1472,12 @@
      {
       "gb": 20.0,
       "days": 15,
-      "price": 20.0
+      "price": 20.5
      },
      {
       "gb": 9999,
       "days": 15,
-      "price": 36.0
+      "price": 36.5
      },
      {
       "gb": 10.0,
@@ -1146,17 +1487,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 24.0
+      "price": 24.5
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 32.0
+      "price": 32.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 47.0
+      "price": 47.5
      }
     ],
     "Saily": [
@@ -1223,15 +1564,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/usa-data-esim",
     "Airalo": "https://www.airalo.com/united-states-esim",
     "Saily": "https://saily.com/esim-united-states/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "uae",
@@ -1243,6 +1586,33 @@
     "emirates"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 4.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 21.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 8.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 16.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -1257,7 +1627,7 @@
      {
       "gb": 9999,
       "days": 3,
-      "price": 10.0
+      "price": 10.5
      },
      {
       "gb": 9999,
@@ -1282,12 +1652,12 @@
      {
       "gb": 9999,
       "days": 7,
-      "price": 22.0
+      "price": 22.5
      },
      {
       "gb": 9999,
       "days": 10,
-      "price": 28.0
+      "price": 28.5
      },
      {
       "gb": 5.0,
@@ -1302,12 +1672,12 @@
      {
       "gb": 20.0,
       "days": 15,
-      "price": 26.5
+      "price": 27.0
      },
      {
       "gb": 9999,
       "days": 15,
-      "price": 39.0
+      "price": 39.5
      },
      {
       "gb": 5.0,
@@ -1317,7 +1687,7 @@
      {
       "gb": 10.0,
       "days": 30,
-      "price": 16.0
+      "price": 16.5
      },
      {
       "gb": 20.0,
@@ -1327,7 +1697,7 @@
      {
       "gb": 9999,
       "days": 30,
-      "price": 57.5
+      "price": 58.0
      }
     ],
     "Saily": [
@@ -1394,13 +1764,15 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/united-arab-emirates-esim",
     "Airalo": "https://www.airalo.com/united-arab-emirates-esim",
     "Saily": "https://saily.com/esim-united-arab-emirates/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
    "withheld": 0
   },
@@ -1413,6 +1785,53 @@
     "koh samui"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 17.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 26.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 6.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 9.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 42.0
+     },
+     {
+      "gb": 50.0,
+      "days": 180,
+      "price": 38.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -1422,7 +1841,7 @@
      {
       "gb": 3.0,
       "days": 3,
-      "price": 4.0
+      "price": 4.5
      },
      {
       "gb": 9999,
@@ -1432,7 +1851,7 @@
      {
       "gb": 9999,
       "days": 5,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 3.0,
@@ -1452,12 +1871,12 @@
      {
       "gb": 9999,
       "days": 7,
-      "price": 16.0
+      "price": 16.5
      },
      {
       "gb": 9999,
       "days": 10,
-      "price": 20.0
+      "price": 20.5
      },
      {
       "gb": 5.0,
@@ -1467,7 +1886,7 @@
      {
       "gb": 10.0,
       "days": 15,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 20.0,
@@ -1477,7 +1896,7 @@
      {
       "gb": 9999,
       "days": 15,
-      "price": 28.0
+      "price": 28.5
      },
      {
       "gb": 10.0,
@@ -1492,12 +1911,12 @@
      {
       "gb": 50.0,
       "days": 30,
-      "price": 21.5
+      "price": 22.0
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 39.0
+      "price": 39.5
      }
     ],
     "Saily": [
@@ -1564,15 +1983,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/thailand-data-esim",
     "Airalo": "https://www.airalo.com/thailand-esim",
     "Saily": "https://saily.com/esim-thailand/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "japan",
@@ -1583,6 +2004,53 @@
     "osaka"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 17.0
+     },
+     {
+      "gb": 3.0,
+      "days": 15,
+      "price": 5.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 30.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 6.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 17.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 55.0
+     },
+     {
+      "gb": 50.0,
+      "days": 180,
+      "price": 38.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -1597,12 +2065,12 @@
      {
       "gb": 9999,
       "days": 3,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 9999,
       "days": 5,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 3.0,
@@ -1622,32 +2090,32 @@
      {
       "gb": 9999,
       "days": 7,
-      "price": 16.0
+      "price": 16.5
      },
      {
       "gb": 9999,
       "days": 10,
-      "price": 21.5
+      "price": 22.0
      },
      {
       "gb": 5.0,
       "days": 15,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 10.0,
       "days": 15,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 20.0,
       "days": 15,
-      "price": 17.5
+      "price": 18.0
      },
      {
       "gb": 9999,
       "days": 15,
-      "price": 30.5
+      "price": 31.0
      },
      {
       "gb": 10.0,
@@ -1657,17 +2125,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 20.0
+      "price": 20.5
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 36.0
+      "price": 36.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 48.0
+      "price": 48.5
      }
     ],
     "Saily": [
@@ -1734,15 +2202,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-japan",
     "Airalo": "https://www.airalo.com/japan-esim",
     "Saily": "https://saily.com/esim-japan/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "germany",
@@ -1753,6 +2223,53 @@
     "munich"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 17.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 26.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 4.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 9.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 42.0
+     },
+     {
+      "gb": 50.0,
+      "days": 180,
+      "price": 34.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -1767,12 +2284,12 @@
      {
       "gb": 9999,
       "days": 3,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 9999,
       "days": 5,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 3.0,
@@ -1782,7 +2299,7 @@
      {
       "gb": 5.0,
       "days": 7,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 10.0,
@@ -1797,27 +2314,27 @@
      {
       "gb": 9999,
       "days": 10,
-      "price": 24.0
+      "price": 24.5
      },
      {
       "gb": 5.0,
       "days": 15,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 10.0,
       "days": 15,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 20.0,
       "days": 15,
-      "price": 16.0
+      "price": 16.5
      },
      {
       "gb": 9999,
       "days": 15,
-      "price": 31.0
+      "price": 31.5
      },
      {
       "gb": 10.0,
@@ -1827,17 +2344,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 17.5
+      "price": 18.0
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 28.0
+      "price": 28.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 39.0
+      "price": 39.5
      }
     ],
     "Saily": [
@@ -1904,15 +2421,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-germany",
     "Airalo": "https://www.airalo.com/germany-esim",
     "Saily": "https://saily.com/esim-germany/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "netherlands",
@@ -1922,6 +2441,53 @@
     "amsterdam"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 25.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 4.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 37.0
+     },
+     {
+      "gb": 50.0,
+      "days": 180,
+      "price": 34.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -1936,12 +2502,12 @@
      {
       "gb": 9999,
       "days": 3,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 9999,
       "days": 5,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 3.0,
@@ -1966,27 +2532,27 @@
      {
       "gb": 9999,
       "days": 10,
-      "price": 24.0
+      "price": 24.5
      },
      {
       "gb": 5.0,
       "days": 15,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 10.0,
       "days": 15,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 20.0,
       "days": 15,
-      "price": 16.0
+      "price": 16.5
      },
      {
       "gb": 9999,
       "days": 15,
-      "price": 31.0
+      "price": 31.5
      },
      {
       "gb": 10.0,
@@ -1996,17 +2562,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 17.5
+      "price": 18.0
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 28.0
+      "price": 28.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 39.0
+      "price": 39.5
      }
     ],
     "Saily": [
@@ -2073,15 +2639,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-netherlands",
     "Airalo": "https://www.airalo.com/netherlands-esim",
     "Saily": "https://saily.com/esim-netherlands/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "ireland",
@@ -2092,6 +2660,48 @@
     "republic of ireland"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 25.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 41.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -2116,12 +2726,12 @@
      {
       "gb": 3.0,
       "days": 7,
-      "price": 6.0
+      "price": 6.5
      },
      {
       "gb": 5.0,
       "days": 7,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 10.0,
@@ -2131,7 +2741,7 @@
      {
       "gb": 9999,
       "days": 7,
-      "price": 21.5
+      "price": 22.0
      },
      {
       "gb": 9999,
@@ -2146,12 +2756,12 @@
      {
       "gb": 10.0,
       "days": 15,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 20.0,
       "days": 15,
-      "price": 20.0
+      "price": 20.5
      },
      {
       "gb": 9999,
@@ -2171,17 +2781,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 20.5
+      "price": 21.0
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 33.5
+      "price": 34.0
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 56.5
+      "price": 57.5
      }
     ],
     "Saily": [
@@ -2248,15 +2858,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-ireland",
     "Airalo": "https://www.airalo.com/ireland-esim",
     "Saily": "https://saily.com/esim-ireland/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "poland",
@@ -2318,7 +2930,7 @@
      {
       "gb": 3.0,
       "days": 3,
-      "price": 4.0
+      "price": 4.5
      },
      {
       "gb": 9999,
@@ -2338,7 +2950,7 @@
      {
       "gb": 5.0,
       "days": 7,
-      "price": 6.0
+      "price": 6.5
      },
      {
       "gb": 10.0,
@@ -2348,12 +2960,12 @@
      {
       "gb": 9999,
       "days": 7,
-      "price": 21.5
+      "price": 22.0
      },
      {
       "gb": 9999,
       "days": 10,
-      "price": 27.5
+      "price": 28.0
      },
      {
       "gb": 5.0,
@@ -2373,7 +2985,7 @@
      {
       "gb": 9999,
       "days": 15,
-      "price": 38.5
+      "price": 39.0
      },
      {
       "gb": 5.0,
@@ -2393,12 +3005,12 @@
      {
       "gb": 50.0,
       "days": 30,
-      "price": 28.0
+      "price": 28.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 55.0
+      "price": 55.5
      }
     ],
     "Saily": [
@@ -2469,11 +3081,11 @@
     "Airalo": "https://www.airalo.com/poland-esim",
     "Saily": "https://saily.com/esim-poland/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Simbye": "2026-12-20",
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
    "withheld": 0
   },
@@ -2486,6 +3098,48 @@
     "hrvatska"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 17.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 30.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 41.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -2510,7 +3164,7 @@
      {
       "gb": 3.0,
       "days": 7,
-      "price": 6.0
+      "price": 6.5
      },
      {
       "gb": 5.0,
@@ -2525,7 +3179,7 @@
      {
       "gb": 9999,
       "days": 7,
-      "price": 19.5
+      "price": 20.0
      },
      {
       "gb": 9999,
@@ -2535,7 +3189,7 @@
      {
       "gb": 5.0,
       "days": 15,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 10.0,
@@ -2545,7 +3199,7 @@
      {
       "gb": 20.0,
       "days": 15,
-      "price": 19.5
+      "price": 20.0
      },
      {
       "gb": 9999,
@@ -2565,17 +3219,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 20.5
+      "price": 21.0
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 28.0
+      "price": 28.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 46.5
+      "price": 47.5
      }
     ],
     "Saily": [
@@ -2642,15 +3296,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-croatia",
     "Airalo": "https://www.airalo.com/croatia-esim",
     "Saily": "https://saily.com/esim-croatia/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "cyprus",
@@ -2732,7 +3388,7 @@
      {
       "gb": 3.0,
       "days": 7,
-      "price": 6.0
+      "price": 6.5
      },
      {
       "gb": 5.0,
@@ -2742,7 +3398,7 @@
      {
       "gb": 10.0,
       "days": 7,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 9999,
@@ -2752,7 +3408,7 @@
      {
       "gb": 9999,
       "days": 10,
-      "price": 27.5
+      "price": 28.0
      },
      {
       "gb": 5.0,
@@ -2797,7 +3453,7 @@
      {
       "gb": 9999,
       "days": 30,
-      "price": 54.5
+      "price": 55.5
      }
     ],
     "Saily": [
@@ -2868,11 +3524,11 @@
     "Airalo": "https://www.airalo.com/cyprus-esim",
     "Saily": "https://saily.com/esim-cyprus/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Simbye": "2026-12-20",
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
    "withheld": 0
   },
@@ -2884,6 +3540,48 @@
     "valletta"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 17.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 25.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 4.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 41.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -2923,32 +3621,32 @@
      {
       "gb": 9999,
       "days": 7,
-      "price": 21.5
+      "price": 22.0
      },
      {
       "gb": 9999,
       "days": 10,
-      "price": 27.5
+      "price": 28.0
      },
      {
       "gb": 5.0,
       "days": 15,
-      "price": 10.0
+      "price": 10.5
      },
      {
       "gb": 10.0,
       "days": 15,
-      "price": 15.5
+      "price": 16.0
      },
      {
       "gb": 20.0,
       "days": 15,
-      "price": 21.5
+      "price": 22.0
      },
      {
       "gb": 9999,
       "days": 15,
-      "price": 39.0
+      "price": 39.5
      },
      {
       "gb": 5.0,
@@ -2958,22 +3656,22 @@
      {
       "gb": 10.0,
       "days": 30,
-      "price": 16.0
+      "price": 16.5
      },
      {
       "gb": 20.0,
       "days": 30,
-      "price": 22.5
+      "price": 23.0
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 33.5
+      "price": 34.0
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 55.0
+      "price": 55.5
      }
     ],
     "Saily": [
@@ -3040,15 +3738,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-malta",
     "Airalo": "https://www.airalo.com/malta-esim",
     "Saily": "https://saily.com/esim-malta/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "egypt",
@@ -3059,6 +3759,48 @@
     "cairo"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 3.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 22.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 35.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 6.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 21.0
+     },
+     {
+      "gb": 50.0,
+      "days": 180,
+      "price": 39.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -3073,7 +3815,7 @@
      {
       "gb": 9999,
       "days": 3,
-      "price": 15.5
+      "price": 16.0
      },
      {
       "gb": 9999,
@@ -3098,22 +3840,22 @@
      {
       "gb": 9999,
       "days": 7,
-      "price": 25.5
+      "price": 26.0
      },
      {
       "gb": 9999,
       "days": 10,
-      "price": 28.0
+      "price": 28.5
      },
      {
       "gb": 5.0,
       "days": 15,
-      "price": 15.5
+      "price": 16.0
      },
      {
       "gb": 10.0,
       "days": 15,
-      "price": 25.5
+      "price": 26.0
      },
      {
       "gb": 20.0,
@@ -3123,27 +3865,27 @@
      {
       "gb": 9999,
       "days": 15,
-      "price": 39.0
+      "price": 39.5
      },
      {
       "gb": 5.0,
       "days": 30,
-      "price": 16.0
+      "price": 16.5
      },
      {
       "gb": 10.0,
       "days": 30,
-      "price": 26.5
+      "price": 27.0
      },
      {
       "gb": 20.0,
       "days": 30,
-      "price": 33.5
+      "price": 34.0
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 71.5
+      "price": 72.5
      }
     ],
     "Saily": [
@@ -3205,15 +3947,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-egypt",
     "Airalo": "https://www.airalo.com/egypt-esim",
     "Saily": "https://saily.com/esim-egypt/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "morocco",
@@ -3224,6 +3968,43 @@
     "agadir"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 3.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 21.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 42.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 8.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 18.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 21.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -3253,17 +4034,17 @@
      {
       "gb": 5.0,
       "days": 7,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 10.0,
       "days": 7,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 9999,
       "days": 7,
-      "price": 20.0
+      "price": 20.5
      },
      {
       "gb": 9999,
@@ -3278,17 +4059,17 @@
      {
       "gb": 10.0,
       "days": 15,
-      "price": 20.0
+      "price": 20.5
      },
      {
       "gb": 20.0,
       "days": 15,
-      "price": 25.5
+      "price": 26.0
      },
      {
       "gb": 9999,
       "days": 15,
-      "price": 36.0
+      "price": 36.5
      },
      {
       "gb": 10.0,
@@ -3298,17 +4079,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 26.5
+      "price": 27.0
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 39.0
+      "price": 39.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 55.0
+      "price": 55.5
      }
     ],
     "Saily": [
@@ -3370,15 +4151,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-morocco",
     "Airalo": "https://www.airalo.com/morocco-esim",
     "Saily": "https://saily.com/esim-morocco/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "mexico",
@@ -3388,6 +4171,33 @@
     "mexico city"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 4.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 6.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 16.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 26.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -3402,7 +4212,7 @@
      {
       "gb": 9999,
       "days": 3,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 9999,
@@ -3452,7 +4262,7 @@
      {
       "gb": 9999,
       "days": 15,
-      "price": 32.0
+      "price": 32.5
      },
      {
       "gb": 10.0,
@@ -3462,17 +4272,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 24.0
+      "price": 24.5
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 36.0
+      "price": 36.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 47.0
+      "price": 47.5
      }
     ],
     "Saily": [
@@ -3539,15 +4349,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-mexico",
     "Airalo": "https://www.airalo.com/mexico-esim",
     "Saily": "https://saily.com/esim-mexico/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "canada",
@@ -3557,6 +4369,33 @@
     "vancouver"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 3.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 7.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 11.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 19.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 26.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -3571,12 +4410,12 @@
      {
       "gb": 9999,
       "days": 3,
-      "price": 14.0
+      "price": 14.5
      },
      {
       "gb": 9999,
       "days": 5,
-      "price": 18.5
+      "price": 19.0
      },
      {
       "gb": 3.0,
@@ -3596,22 +4435,22 @@
      {
       "gb": 9999,
       "days": 7,
-      "price": 23.0
+      "price": 23.5
      },
      {
       "gb": 9999,
       "days": 10,
-      "price": 27.0
+      "price": 27.5
      },
      {
       "gb": 5.0,
       "days": 15,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 10.0,
       "days": 15,
-      "price": 16.0
+      "price": 16.5
      },
      {
       "gb": 20.0,
@@ -3621,7 +4460,7 @@
      {
       "gb": 9999,
       "days": 15,
-      "price": 35.0
+      "price": 35.5
      },
      {
       "gb": 5.0,
@@ -3636,17 +4475,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 29.5
+      "price": 30.0
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 67.0
+      "price": 68.0
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 64.5
+      "price": 65.5
      }
     ],
     "Saily": [
@@ -3713,15 +4552,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-canada",
     "Airalo": "https://www.airalo.com/canada-esim",
     "Saily": "https://saily.com/esim-canada/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "australia",
@@ -3732,6 +4573,48 @@
     "melbourne"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 17.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 30.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 6.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 17.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 42.0
+     },
+     {
+      "gb": 50.0,
+      "days": 180,
+      "price": 38.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -3746,12 +4629,12 @@
      {
       "gb": 9999,
       "days": 3,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 9999,
       "days": 5,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 3.0,
@@ -3761,22 +4644,22 @@
      {
       "gb": 5.0,
       "days": 7,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 10.0,
       "days": 7,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 9999,
       "days": 7,
-      "price": 16.0
+      "price": 16.5
      },
      {
       "gb": 9999,
       "days": 10,
-      "price": 21.5
+      "price": 22.0
      },
      {
       "gb": 5.0,
@@ -3791,12 +4674,12 @@
      {
       "gb": 20.0,
       "days": 15,
-      "price": 20.0
+      "price": 20.5
      },
      {
       "gb": 9999,
       "days": 15,
-      "price": 31.0
+      "price": 31.5
      },
      {
       "gb": 10.0,
@@ -3806,17 +4689,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 22.5
+      "price": 23.0
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 36.0
+      "price": 36.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 47.0
+      "price": 47.5
      }
     ],
     "Saily": [
@@ -3883,15 +4766,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-australia",
     "Airalo": "https://www.airalo.com/australia-esim",
     "Saily": "https://saily.com/esim-australia/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "india",
@@ -3902,6 +4787,43 @@
     "mumbai"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 3.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 21.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 34.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 11.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 19.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 28.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 51.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -3916,12 +4838,12 @@
      {
       "gb": 9999,
       "days": 3,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 9999,
       "days": 5,
-      "price": 17.5
+      "price": 18.0
      },
      {
       "gb": 3.0,
@@ -3941,12 +4863,12 @@
      {
       "gb": 9999,
       "days": 7,
-      "price": 24.0
+      "price": 24.5
      },
      {
       "gb": 9999,
       "days": 10,
-      "price": 29.5
+      "price": 30.0
      },
      {
       "gb": 5.0,
@@ -3956,7 +4878,7 @@
      {
       "gb": 10.0,
       "days": 15,
-      "price": 16.0
+      "price": 16.5
      },
      {
       "gb": 20.0,
@@ -3966,22 +4888,22 @@
      {
       "gb": 9999,
       "days": 15,
-      "price": 39.0
+      "price": 39.5
      },
      {
       "gb": 10.0,
       "days": 30,
-      "price": 16.0
+      "price": 16.5
      },
      {
       "gb": 20.0,
       "days": 30,
-      "price": 28.0
+      "price": 28.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 55.0
+      "price": 55.5
      }
     ],
     "Saily": [
@@ -4048,15 +4970,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-india",
     "Airalo": "https://www.airalo.com/india-esim",
     "Saily": "https://saily.com/esim-india/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "vietnam",
@@ -4067,6 +4991,48 @@
     "ho chi minh"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 18.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 34.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 6.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 17.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 46.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -4081,7 +5047,7 @@
      {
       "gb": 9999,
       "days": 3,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 9999,
@@ -4096,7 +5062,7 @@
      {
       "gb": 5.0,
       "days": 7,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 10.0,
@@ -4106,17 +5072,17 @@
      {
       "gb": 9999,
       "days": 7,
-      "price": 17.5
+      "price": 18.0
      },
      {
       "gb": 9999,
       "days": 10,
-      "price": 21.5
+      "price": 22.0
      },
      {
       "gb": 5.0,
       "days": 15,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 10.0,
@@ -4126,12 +5092,12 @@
      {
       "gb": 20.0,
       "days": 15,
-      "price": 20.0
+      "price": 20.5
      },
      {
       "gb": 9999,
       "days": 15,
-      "price": 31.0
+      "price": 31.5
      },
      {
       "gb": 10.0,
@@ -4141,17 +5107,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 22.5
+      "price": 23.0
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 36.0
+      "price": 36.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 47.0
+      "price": 47.5
      }
     ],
     "Saily": [
@@ -4218,13 +5184,15 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/vietnam-esim",
     "Airalo": "https://www.airalo.com/vietnam-esim",
     "Saily": "https://saily.com/esim-vietnam/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
    "withheld": 0
   },
@@ -4236,6 +5204,48 @@
     "jakarta"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 17.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 30.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 6.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 17.0
+     },
+     {
+      "gb": 50.0,
+      "days": 30,
+      "price": 38.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -4250,7 +5260,7 @@
      {
       "gb": 9999,
       "days": 3,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 9999,
@@ -4265,7 +5275,7 @@
      {
       "gb": 5.0,
       "days": 7,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 10.0,
@@ -4275,17 +5285,17 @@
      {
       "gb": 9999,
       "days": 7,
-      "price": 17.5
+      "price": 18.0
      },
      {
       "gb": 9999,
       "days": 10,
-      "price": 22.5
+      "price": 23.0
      },
      {
       "gb": 5.0,
       "days": 15,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 10.0,
@@ -4295,12 +5305,12 @@
      {
       "gb": 20.0,
       "days": 15,
-      "price": 20.0
+      "price": 20.5
      },
      {
       "gb": 9999,
       "days": 15,
-      "price": 31.0
+      "price": 31.5
      },
      {
       "gb": 10.0,
@@ -4310,17 +5320,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 24.0
+      "price": 24.5
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 36.0
+      "price": 36.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 47.0
+      "price": 47.5
      }
     ],
     "Saily": [
@@ -4387,15 +5397,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-indonesia",
     "Airalo": "https://www.airalo.com/indonesia-esim",
     "Saily": "https://saily.com/esim-indonesia/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "switzerland",
@@ -4406,6 +5418,48 @@
     "geneva"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 30.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 4.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 6.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 17.0
+     },
+     {
+      "gb": 50.0,
+      "days": 180,
+      "price": 33.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -4420,12 +5474,12 @@
      {
       "gb": 9999,
       "days": 3,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 9999,
       "days": 5,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 3.0,
@@ -4450,7 +5504,7 @@
      {
       "gb": 9999,
       "days": 10,
-      "price": 24.0
+      "price": 24.5
      },
      {
       "gb": 5.0,
@@ -4465,12 +5519,12 @@
      {
       "gb": 20.0,
       "days": 15,
-      "price": 21.5
+      "price": 22.0
      },
      {
       "gb": 9999,
       "days": 15,
-      "price": 31.0
+      "price": 31.5
      },
      {
       "gb": 10.0,
@@ -4480,17 +5534,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 22.5
+      "price": 23.0
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 35.0
+      "price": 35.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 43.0
+      "price": 43.5
      }
     ],
     "Saily": [
@@ -4557,15 +5611,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-switzerland",
     "Airalo": "https://www.airalo.com/switzerland-esim",
     "Saily": "https://saily.com/esim-switzerland/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "austria",
@@ -4575,6 +5631,53 @@
     "osterreich"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 30.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 9.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 37.0
+     },
+     {
+      "gb": 50.0,
+      "days": 180,
+      "price": 34.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -4609,7 +5712,7 @@
      {
       "gb": 10.0,
       "days": 7,
-      "price": 8.0
+      "price": 8.5
      },
      {
       "gb": 9999,
@@ -4624,7 +5727,7 @@
      {
       "gb": 5.0,
       "days": 15,
-      "price": 6.0
+      "price": 6.5
      },
      {
       "gb": 10.0,
@@ -4639,7 +5742,7 @@
      {
       "gb": 9999,
       "days": 15,
-      "price": 36.0
+      "price": 36.5
      },
      {
       "gb": 5.0,
@@ -4664,7 +5767,7 @@
      {
       "gb": 9999,
       "days": 30,
-      "price": 48.0
+      "price": 48.5
      }
     ],
     "Saily": [
@@ -4731,15 +5834,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-austria",
     "Airalo": "https://www.airalo.com/austria-esim",
     "Saily": "https://saily.com/esim-austria/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "belgium",
@@ -4749,6 +5854,53 @@
     "bruges"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 29.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 4.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 42.0
+     },
+     {
+      "gb": 50.0,
+      "days": 180,
+      "price": 34.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -4768,7 +5920,7 @@
      {
       "gb": 9999,
       "days": 5,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 3.0,
@@ -4778,7 +5930,7 @@
      {
       "gb": 5.0,
       "days": 7,
-      "price": 6.0
+      "price": 6.5
      },
      {
       "gb": 10.0,
@@ -4813,7 +5965,7 @@
      {
       "gb": 9999,
       "days": 15,
-      "price": 33.5
+      "price": 34.0
      },
      {
       "gb": 5.0,
@@ -4828,17 +5980,17 @@
      {
       "gb": 20.0,
       "days": 30,
-      "price": 16.0
+      "price": 16.5
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 26.0
+      "price": 26.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 57.0
+      "price": 57.5
      }
     ],
     "Saily": [
@@ -4905,15 +6057,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-belgium",
     "Airalo": "https://www.airalo.com/belgium-esim",
     "Saily": "https://saily.com/esim-belgium/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "czechia",
@@ -4923,6 +6077,38 @@
     "prague"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 6.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 17.0
+     },
+     {
+      "gb": 50.0,
+      "days": 30,
+      "price": 38.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -4947,7 +6133,7 @@
      {
       "gb": 3.0,
       "days": 7,
-      "price": 4.0
+      "price": 4.5
      },
      {
       "gb": 5.0,
@@ -4972,7 +6158,7 @@
      {
       "gb": 5.0,
       "days": 15,
-      "price": 6.0
+      "price": 6.5
      },
      {
       "gb": 10.0,
@@ -4987,7 +6173,7 @@
      {
       "gb": 9999,
       "days": 15,
-      "price": 38.5
+      "price": 39.0
      },
      {
       "gb": 5.0,
@@ -4997,7 +6183,7 @@
      {
       "gb": 10.0,
       "days": 30,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 20.0,
@@ -5012,7 +6198,7 @@
      {
       "gb": 9999,
       "days": 30,
-      "price": 55.0
+      "price": 55.5
      }
     ],
     "Saily": [
@@ -5079,15 +6265,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-czech-republic",
     "Airalo": "https://www.airalo.com/czech-republic-esim",
     "Saily": "https://saily.com/esim-czech-republic/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "iceland",
@@ -5096,6 +6284,48 @@
     "reykjavik"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 2.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 16.0
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 25.0
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 5.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 6.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 10.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 17.0
+     },
+     {
+      "gb": 9999,
+      "days": 30,
+      "price": 43.0
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -5155,12 +6385,12 @@
      {
       "gb": 20.0,
       "days": 15,
-      "price": 23.5
+      "price": 24.0
      },
      {
       "gb": 9999,
       "days": 15,
-      "price": 38.5
+      "price": 39.0
      },
      {
       "gb": 5.0,
@@ -5170,22 +6400,22 @@
      {
       "gb": 10.0,
       "days": 30,
-      "price": 15.5
+      "price": 16.0
      },
      {
       "gb": 20.0,
       "days": 30,
-      "price": 24.5
+      "price": 25.0
      },
      {
       "gb": 50.0,
       "days": 30,
-      "price": 39.0
+      "price": 39.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 55.0
+      "price": 55.5
      }
     ],
     "Saily": [
@@ -5252,15 +6482,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/esim-iceland",
     "Airalo": "https://www.airalo.com/iceland-esim",
     "Saily": "https://saily.com/esim-iceland/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "europe",
@@ -5272,6 +6504,57 @@
     "multi country"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 1.0,
+      "days": 7,
+      "price": 4.0
+     },
+     {
+      "gb": 9999,
+      "days": 7,
+      "price": 21.0,
+      "url": "https://simbye.com/products/esim-europe"
+     },
+     {
+      "gb": 9999,
+      "days": 15,
+      "price": 38.0,
+      "url": "https://simbye.com/products/esim-europe"
+     },
+     {
+      "gb": 3.0,
+      "days": 30,
+      "price": 6.0
+     },
+     {
+      "gb": 5.0,
+      "days": 30,
+      "price": 8.0
+     },
+     {
+      "gb": 10.0,
+      "days": 30,
+      "price": 12.0
+     },
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 19.0
+     },
+     {
+      "gb": 50.0,
+      "days": 30,
+      "price": 38.0,
+      "url": "https://simbye.com/products/esim-europe"
+     },
+     {
+      "gb": 100.0,
+      "days": 30,
+      "price": 42.0,
+      "url": "https://simbye.com/products/esim-europe"
+     }
+    ],
     "Airalo": [
      {
       "gb": 1.0,
@@ -5301,47 +6584,47 @@
      {
       "gb": 9999,
       "days": 7,
-      "price": 20.0
+      "price": 20.5
      },
      {
       "gb": 9999,
       "days": 10,
-      "price": 24.0
+      "price": 24.5
      },
      {
       "gb": 5.0,
       "days": 15,
-      "price": 12.0
+      "price": 12.5
      },
      {
       "gb": 9999,
       "days": 15,
-      "price": 32.0
+      "price": 32.5
      },
      {
       "gb": 10.0,
       "days": 30,
-      "price": 16.0
+      "price": 16.5
      },
      {
       "gb": 20.0,
       "days": 30,
-      "price": 24.0
+      "price": 24.5
      },
      {
       "gb": 9999,
       "days": 30,
-      "price": 48.0
+      "price": 48.5
      },
      {
       "gb": 20.0,
       "days": 90,
-      "price": 28.0
+      "price": 28.5
      },
      {
       "gb": 20.0,
       "days": 365,
-      "price": 32.0
+      "price": 32.5
      }
     ],
     "Saily": [
@@ -5408,15 +6691,17 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/europe-data-esim",
     "Airalo": "https://www.airalo.com/europe-esim",
     "Saily": "https://saily.com/esim-europe/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Airalo": "2026-12-20",
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Airalo": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   },
   {
    "id": "world",
@@ -5427,6 +6712,23 @@
     "round the world"
    ],
    "plans": {
+    "Simbye": [
+     {
+      "gb": 20.0,
+      "days": 30,
+      "price": 27.0
+     },
+     {
+      "gb": 50.0,
+      "days": 30,
+      "price": 42.0
+     },
+     {
+      "gb": 100.0,
+      "days": 30,
+      "price": 51.0
+     }
+    ],
     "Saily": [
      {
       "gb": 1.0,
@@ -5461,13 +6763,15 @@
     ]
    },
    "links": {
+    "Simbye": "https://simbye.com/products/world-esim",
     "Saily": "https://saily.com/esim-global/"
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "provider_checked": {
-    "Saily": "2026-12-20"
+    "Simbye": "2026-12-22",
+    "Saily": "2026-12-22"
    },
-   "withheld": 1
+   "withheld": 0
   }
  ],
  "note": "Travel eSIMs for lefttoit.com/phone/travel-esim/. Written by travel_sweep.py from each provider page in pounds (Simbye: its Shopify product data). Ranked by price only. Simbye pays us through Awin (merchant 107814); Airalo shows our refer-a-friend code; Saily pays nothing (Awin pending). Built only when phone-checker/TRAVEL_LIVE exists.",

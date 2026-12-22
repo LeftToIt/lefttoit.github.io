@@ -1,0 +1,301 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
+Source: https://lefttoit.com/guides/broadband-compensation/
+Updated: 2026-12-22
+
+Tasks · Money back · Broadband · written with AI help (Claude)
+
+# Check what your broadband provider owes you, in a minute
+
+Broadband down, engineer didn't show, or a new line started late? Your assistant looks for money you were never paid. Know the dates already? Use the checker below.
+
+Copy this into your assistant
+
+Copy this
+
+Search my email since 1 April 2026 for three things: broadband or landline faults I reported, engineer visits that were missed or cancelled, and new broadband that …
+
+```
+Search my email since 1 April 2026 for three things: broadband or landline faults I reported, engineer visits that were missed or cancelled, and new broadband that started after the agreed date. For each one, note the provider, the dates and any reference. Read Ofcom's page "Automatic compensation: What you need to know" at ofcom.org.uk for the current amounts, the exceptions and which providers have signed up, then work out what each one should have paid. Check my bills from the 60 days after for a credit. List anything that looks unpaid, biggest first, with the email that shows it, and tell me what you couldn't check. Don't contact anyone: check in with me first.
+```
+
+How to ask Dots
+
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own virtual computer and asks before it acts.
+
+Copy for Dots
+
+```
+Make this an ongoing dot and run it now, then again each month. Search my email since 1 April 2026 for three things: broadband or landline faults I reported, engineer visits that were missed or cancelled, and new broadband that started after the agreed date. For each one, note the provider, the dates and any reference. Read Ofcom's page "Automatic compensation: What you need to know" at ofcom.org.uk for the current amounts, the exceptions and which providers have signed up, then work out what each one should have paid. Check my bills from the 60 days after for a credit. List anything that looks unpaid, biggest first, with the email that shows it, and tell me what you couldn't check. Don't contact anyone: check in with me first. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+```
+
+[The problem](https://lefttoit.com/guides/broadband-compensation/#problem)
+
+[You do this](https://lefttoit.com/guides/broadband-compensation/#do)
+
+[You decide](https://lefttoit.com/guides/broadband-compensation/#decide)
+
+[Key facts](https://lefttoit.com/guides/broadband-compensation/#facts)
+
+Updated 22 Dec 2026
+
+Not tried at home yet · Checked 22 Dec
+
+-
+
+## How much are you owed?
+
+Put in your dates and the checker adds it up, using the amounts Ofcom, the UK's telecoms regulator, has set since 1 April 2026.
+
+What went wrong?
+
+Engineer visits missed
+
+**1**
+
+Example. Put yours in.
+
+**£84.01**
+
+5 days without service at £10.34: £51.70
+
+1 missed visit at £32.31: £32.31
+
+Payments start on Wed 9 Dec, after two full working days.
+
+Reported out of hours? Use the next working day. Bank holidays: England and Wales. Your dates stay on this page.
+
+| What went wrong | What it pays |
+| --- | --- |
+| Broadband or landline dead, and not fixed two full working days after you report it | £10.34, then £10.34 for each full day after |
+| Engineer doesn't turn up, or cancels with under 24 hours' notice | £32.31 a visit |
+| New service starts late | £6.46 a day, counting the missed start date |
+
+So a line reported dead on a Monday and fixed the next Monday pays £51.70, if there's no bank holiday in between. That's five payments: one at the end of Wednesday, then Thursday to Sunday. Rates and rules: [Ofcom, checked 22 Dec 2026](https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know).
+
+-
+
+The problem
+
+## Which providers pay?
+
+BT, EE, Hyperoptic, Plusnet, Sky (and NOW Broadband), TalkTalk, Utility Warehouse, Virgin Media, Vodafone and Zen Internet have signed up. Hyperoptic and TalkTalk have limits for some customers, so read their own pages. With anyone else, ask what they pay: the scheme is voluntary.
+
+-
+
+## The catch
+
+Slow or on-and-off broadband doesn't count. It has to be dead. You also get nothing if the fault was your own equipment, or if you turned down the first repair date. Bad weather and strikes are no excuse for the provider, though.
+
+-
+
+You do this
+
+## How do I get my assistant to check?
+
+### 1 Find what was never paid
+
+**Connect your email** (in Muse, Meta's AI assistant, ask "Connect my Gmail"). Gemini or Claude with Gmail work too. Faults you reported by phone may not be there, so add those dates yourself.
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/broadband-compensation/#prompt)
+
+### 2 You say go, it asks for the money
+
+Copy this
+
+```
+Go: write a short message to [provider] about [the fault, missed visit or late start]. Give the dates, my reference and the sum, and say it's due under Ofcom's automatic compensation scheme. Ask for it as a bill credit. Say this is a formal complaint and ask for a reference. Show me the message before you send it, then save the reply and the reference.
+```
+
+### 3 It watches for the answer
+
+Copy this
+
+```
+Watch my email and bills for [provider]'s answer about my compensation. If it pays, tell me the amount and whether it matches. If it says no, tell me the reason and whether Ofcom's page allows it. If six weeks pass from my complaint, or it sends a deadlock letter, find which free ombudsman scheme it belongs to on Ofcom's page, draft the case and check in with me before sending.
+```
+
+-
+
+You decide
+
+## Next: ask your provider
+
+Got a number? Find your provider's compensation page, or its complaints address, through [Ofcom's list](https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know). Had enough of them? [Check when your contract ends](https://lefttoit.com/guides/broadband-mobile-contract-end/).
+
+We checked every figure on Ofcom's own pages on 22 Dec 2026. Read them here: [automatic compensation](https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know) and [the new rates and the six-week wait](https://www.ofcom.org.uk/phones-and-broadband/accessibility/quicker-complaints-resolution-and-more-money-in-your-pocket-when-things-go-wrong).
+
+## FAQ
+
+**When should the money arrive?**
+
+Within 30 calendar days of the fix, the missed visit or the day your service starts. It normally comes as a credit on your bill.
+
+**Do I have to claim?**
+
+Not for a missed visit or a late start: those should be paid automatically. For a fault, you have to report it, and then payment should follow by itself.
+
+**What if my provider says no?**
+
+Complain to it first. After six weeks, or sooner with a deadlock letter, you can go to its free ombudsman scheme. The wait was eight weeks until April 2026 ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/accessibility/quicker-complaints-resolution-and-more-money-in-your-pocket-when-things-go-wrong), checked 22 Dec).
+
+**Do I get paid twice if the landline and broadband both die?**
+
+No. If both come from the same provider and fail together, it counts once.
+
+**Can a missed visit be added to a repair?**
+
+Yes. The £32.31 for a missed visit is paid on top of the daily amount.
+
+**Do I need Muse?**
+
+No. Any assistant that can read your email and open web pages will do it, and the checker needs no assistant at all.
+
+Ad
+
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/broadband-compensation/ and do this task for me: Broadband compensation. Show me what you find and check in with me before you buy, book or send anything.
+
+## Get next week's task.
+
+- [By email](https://prodigious-trailblazer-2982.kit.com/a102beb97e)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## Key facts
+
+**£10.34 a day** once broadband has been dead for two full working days after you report it (Ofcom)
+
+**TL;DR:** Ten providers have signed up to pay set amounts when broadband stops, an engineer doesn't show or a new line starts late.
+
+**More**
+
+Missed visits and late starts should be paid without asking. A fault only counts once you've reported it.
+
+Time 1 minute for the checker, 2 to paste the prompt
+
+Needs Your dates, or your email connected
+
+Cost Nothing
+
+More guides
+
+[Next in the story Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 47**
+
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+
+[Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+
+[Guide ChatGPT, Claude or Gemini: which £20 plan, and what each leaves out](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
+
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
+
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
+
+[Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide solar, a big battery and Octopus smart tariffs run by Predbat: real numbers from my house](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Roughly £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
+
+[Guide Train delays, late flights, unwanted subscriptions: five free AI files do the legwork](https://lefttoit.com/guides/skills/)
+
+[Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
+
+[Guide when does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide People in the UK spend £1.6 billion a year on subscriptions they don't want. Your assistant lists yours and cancels the ones you pick](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Living alone? Get 25% off council tax, and check your band against your street](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Nectar points can go after 12 months with none earned or spent. Find what's about to expire](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+
+[Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+
+[Guide A Shelly window sensor and your AI assistant show if you heat the outdoors](https://lefttoit.com/guides/shelly-window-open-heating/)
+
+[Guide Fan or window? A Shelly sensor and your AI assistant show which dries faster](https://lefttoit.com/guides/shelly-bathroom-drying/)
+
+[Guide Does your Shelly leak sensor reach your phone? Your AI assistant checks](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Muse found £54.96 of train delay pay I never claimed. Here's the prompt (it takes 1 minute to paste)](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Two decisions, not one: how Muse found about £200 a year on my energy (its estimate)](https://lefttoit.com/guides/energy-review/)
+
+[Guide I gave my assistant a colleague. Claude fixed 4 wrong posts before any went out](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide Muse clears my junk mail every week. The clever bit is the 'stuck list' it hands back instead of guessing](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Claude writes in an Apple Note. Muse reads it on my Mac. That's how my two assistants talk now](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide My Muse has a custom connector Meta doesn't review. It kept failing to sign in. Here's the safe way to build one](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/links/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[Ofcom: the scheme and who pays](https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know)
+
+[Check your contract end](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Open Muse](https://muse.ai/)
