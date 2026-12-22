@@ -220,7 +220,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Meta's free Muse assistant: three limits to know before signing up](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
 
@@ -337,6 +337,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -497,7 +499,7 @@ More guides
 
 [Related Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
@@ -616,6 +618,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -826,15 +830,15 @@ Cost Plans are paid; the code takes ~£2.50 off
 
 More guides
 
+[Related Up to £56 to roam for a week: Japan, Australia and Thailand compared](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
+
+[Related Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
+
 [Related Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
-
-[Related Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
-
-[Related Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -855,6 +859,8 @@ More guides
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
 [Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
 [Guide We have a big solar battery and were still paying in October](https://lefttoit.com/guides/solar-battery-predbat/)
 
@@ -877,6 +883,8 @@ More guides
 [Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
 [Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
 
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
@@ -905,10 +913,6 @@ More guides
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
 [Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
-
-[Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
-
-[Guide Up to £56 to roam for a week: Japan, Australia and Thailand compared](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
 
 [Guide Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
 
@@ -951,6 +955,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -1026,7 +1032,7 @@ We haven't tried this prompt yet, so open the email behind each line before you 
 
 It may not have been sent yet, or it may sit in your online account rather than your inbox. Sign in and look for your contract summary or latest bill, or ask the firm. Run the prompt again in February and March.
 
-For phone, broadband and pay TV, check what you agreed when you signed up. Under [Ofcom's rules](https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/ofcom-bans-mid-contract-price-rises-linked-to-inflation), a price rise written into a contract from 17 January 2025 has to be shown in pounds and pence when you sign up. An older contract may still give the rise as a percentage or an inflation link, so ask the firm what that means in pounds.
+For phone, broadband and pay TV, check what you agreed when you signed up. Under [Ofcom's rules](https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/ofcom-bans-mid-contract-price-rises-linked-to-inflation), a price rise written into a contract from 17 January 2025 has to be shown in pounds and pence when you sign up. An older contract may still mention a percentage or inflation. The big phone and broadband groups [agreed that April 2026 would be the last rise set that way](https://www.gov.uk/government/publications/telecoms-consumer-charter/telecoms-consumer-charter), so ask the firm for your new figure in pounds.
 
 -
 
@@ -1054,7 +1060,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/april-bill-rises/ and do this task for me: Phone, energy, council tax. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/april-bill-rises/ and do this task for me: April bill rises. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -1085,7 +1091,7 @@ More guides
 
 [Related Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -1206,6 +1212,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -1398,7 +1406,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -1517,6 +1525,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
 
@@ -1695,13 +1705,13 @@ More guides
 
 [Related Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
-[Related Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+[Related Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
-[Related Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
+[Related Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -1752,6 +1762,8 @@ More guides
 [Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
 
 [Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
 
 [Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
 
@@ -1817,9 +1829,9 @@ More guides
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
-[Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
-
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -2048,7 +2060,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -2165,6 +2177,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -2398,7 +2412,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -2515,6 +2529,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -2746,7 +2762,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -2864,6 +2880,8 @@ More guides
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
+
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
 [Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
@@ -2950,8 +2968,8 @@ The problem
 
 | Your assistant | What happens |
 | --- | --- |
-| Always-on: Muse, or ChatGPT Dots on a paid ChatGPT plan | It can find them and, if you ask, keep watching for new ones and renewals |
-| A chat with your email connected: ChatGPT, Claude or Gemini | It finds them when you ask. Whether you can connect email depends on the app, your plan and where you live |
+| Always-on: Muse, or ChatGPT Dots on a paid ChatGPT plan | If it can read your email, it can find them and, if you ask, keep watching for new ones and renewals |
+| A chat with your email connected: Claude or Gemini, or ChatGPT if your account offers it (look in Settings, then Plugins) | It finds them when you ask. Whether you can connect email depends on the app, your plan and where you live |
 | A chat without your email | It can't see your receipts. Paste them in instead |
 
 -
@@ -3089,7 +3107,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -3208,6 +3226,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -3445,7 +3465,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -3562,6 +3582,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -3767,13 +3789,13 @@ More guides
 
 [Related Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
-[Related April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+[Related Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
 [Related Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -3855,6 +3877,8 @@ More guides
 
 [Guide Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
 
+[Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
@@ -3889,7 +3913,7 @@ More guides
 
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
-[Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -4070,7 +4094,7 @@ More guides
 
 [Related Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -4189,6 +4213,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -4363,7 +4389,7 @@ More guides
 
 [Related Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -4482,6 +4508,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -4696,7 +4724,7 @@ More guides
 
 [Related Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -4817,6 +4845,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -4958,7 +4988,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/claim-refused-ombudsman/ and do this task for me: You may not need court to challenge a refused refund. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/claim-refused-ombudsman/ and use the prompt at the top of it for me. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -4991,13 +5021,17 @@ The Rail Ombudsman says it won't review or progress cases from 1pm on 24 Decembe
 
 More guides
 
-[Related Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+[Related Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
+
+[Related Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
+
+[Related Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
+
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 70**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -5073,8 +5107,6 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
-[Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
-
 [Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
 
 [Guide Up to £56 to roam for a week: Japan, Australia and Thailand compared](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
@@ -5113,9 +5145,13 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
+[Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -5125,13 +5161,9 @@ More guides
 
 [Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
 
-[Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
-
 [Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
 
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
-
-[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 
@@ -5302,7 +5334,7 @@ More guides
 
 [Related Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -5421,6 +5453,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -5575,7 +5609,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/confusing-letter-or-bill/ and use the prompt at the top of it for me. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/confusing-letter-or-bill/ and do this task for me: Explain a letter or bill. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -5604,13 +5638,13 @@ Ring the sender before that date, even if you're still unsure what the letter me
 
 More guides
 
+[Related Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
+
 [Related Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
 
 [Related Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
 
-[Related How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
-
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -5629,6 +5663,8 @@ More guides
 [Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
 [Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
+
+[Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
 [Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
 
@@ -5684,8 +5720,6 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
-[Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
-
 [Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
 
 [Guide Up to £56 to roam for a week: Japan, Australia and Thailand compared](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
@@ -5729,6 +5763,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -5943,7 +5979,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -6060,6 +6096,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -6296,7 +6334,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -6413,6 +6451,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -6557,7 +6597,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/do-i-need-an-esim-abroad/ and do this task for me: Up to £56 to roam for a week. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/do-i-need-an-esim-abroad/ and use the prompt at the top of it for me. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -6590,13 +6630,17 @@ The sums change, especially with daily charges. Price every day you'll be away, 
 
 More guides
 
+[Related Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Related Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
+
 [Related Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
+
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 70**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -6613,8 +6657,6 @@ More guides
 [Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
 [Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
-
-[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
 
 [Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
 
@@ -6674,8 +6716,6 @@ More guides
 
 [Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
 
-[Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
-
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
@@ -6715,6 +6755,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -6965,7 +7007,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -7082,6 +7124,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -7311,7 +7355,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -7428,6 +7472,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -7565,7 +7611,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/europe-travel-checks-2027/ and use the prompt at the top of it for me. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/europe-travel-checks-2027/ and do this task for me: Europe travel checks 2027. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -7598,11 +7644,15 @@ More guides
 
 [Related Up to £56 to roam for a week: Japan, Australia and Thailand compared](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
 
+[Related Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Related Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+**Show all 71**
+
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 70**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -7647,10 +7697,6 @@ More guides
 [Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
 [Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
-
-[Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
-
-[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
 
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
@@ -7721,6 +7767,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -7936,7 +7984,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -8057,6 +8105,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -8342,7 +8392,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -8461,6 +8511,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
 
@@ -8690,7 +8742,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -8808,6 +8860,8 @@ More guides
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
+
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
 [Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
@@ -8913,7 +8967,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/half-term-day-out/ and use the prompt at the top of it for me. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/half-term-day-out/ and do this task for me: Half-term day out. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -8942,13 +8996,17 @@ It should say so. Ask it for ideas only, then check each venue's page yourself.
 
 More guides
 
-[Related Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+[Related Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Related Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Related Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 70**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -8998,11 +9056,7 @@ More guides
 
 [Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
 
-[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
-
 [Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
-
-[Guide Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
 
 [Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
 
@@ -9068,9 +9122,11 @@ More guides
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
-[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+[Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
-[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
+
+[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
 [Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
 
@@ -9188,7 +9244,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/hotel-price-drop-after-booking/ and use the prompt at the top of it for me. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/hotel-price-drop-after-booking/ and do this task for me: Hotel price drop. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -9217,13 +9273,17 @@ Our prompt tells it not to. You book and cancel yourself, so you see each confir
 
 More guides
 
-[Related April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+[Related Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Related Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
+
+[Related The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 70**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -9269,8 +9329,6 @@ More guides
 
 [Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
 
-[Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
-
 [Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
 
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
@@ -9301,9 +9359,9 @@ More guides
 
 [Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
 
-[Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
-
 [Guide Up to £56 to roam for a week: Japan, Australia and Thailand compared](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
+
+[Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
@@ -9320,8 +9378,6 @@ More guides
 [Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
 [Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
-
-[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
 
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 
@@ -9342,6 +9398,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -9563,15 +9621,15 @@ Cost Your time; the stay itself
 
 More guides
 
+[Related Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
+
 [Related Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
 [Related Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
 
-[Related Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
-
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -9617,6 +9675,8 @@ More guides
 
 [Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
 
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
 [Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
 
 [Guide Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
@@ -9646,8 +9706,6 @@ More guides
 [Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
 
 [Guide Up to £56 to roam for a week: Japan, Australia and Thailand compared](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
-
-[Guide Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
 
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
@@ -9688,6 +9746,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -9801,7 +9861,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/household-dates-in-one-list/ and do this task for me: Missed MOT, lapsed tax, school fine. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/household-dates-in-one-list/ and do this task for me: Household dates list. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -9830,13 +9890,17 @@ Run the prompt again after each MOT or tax renewal, and at the start of each sch
 
 More guides
 
-[Related Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+[Related Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Related Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Related When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 70**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -9872,13 +9936,9 @@ More guides
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
-[Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
-
 [Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
 [Guide Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
-
-[Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
 [Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
 
@@ -9934,8 +9994,6 @@ More guides
 
 [Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
 
-[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
-
 [Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
 [Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
@@ -9957,6 +10015,10 @@ More guides
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
+
+[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
 [Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
 
@@ -10157,7 +10219,7 @@ More guides
 
 [Related Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -10277,6 +10339,8 @@ More guides
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
+
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
 [Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
@@ -10306,6 +10370,327 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Check your energy bill](https://lefttoit.com/energy/)
 
 [Check for benefits you could be missing](https://lefttoit.com/guides/benefits-grants-check/)
+
+
+---
+
+Source: https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/
+Updated: 2026-12-22
+
+Left To It guide · written with AI help
+
+# Email access can mean sending too: set AI's limits before connecting
+
+Connecting your email can let an assistant send as well as read. Check what Meta's Muse, ChatGPT or Claude can do, and set the limits, before you say yes.
+
+Updated 22 Dec 2026
+
+**Copy this to your assistant:**
+
+Copy this
+
+```
+Before I connect my email, tell me in plain English: what you will be able to read and do, whether you can send or delete without asking me, what you keep, whether it is used to train AI, and how I disconnect you. Link the firm's own help page for each answer, and say "I don't know" where you can't find one. Connect nothing yet.
+```
+
+We have not tried this prompt. An assistant can get its own rules wrong, so open the links it gives you and compare them with what's below, which we read on each firm's pages on 22 December 2026.
+
+[How do I check](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/#how-do-i-check-what-i-ve-already-connected)
+
+[Is it safe to](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/#is-it-safe-to-let-an-assistant-read-my-email)
+
+[What can Muse see](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/#what-can-muse-see-and-do)
+
+[What can ChatGPT see](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/#what-can-chatgpt-see-and-do)
+
+[What can Claude see](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/#what-can-claude-see-and-do)
+
+[Will my email be](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/#will-my-email-be-used-to-train-ai)
+
+[How do I disconnect it](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/#how-do-i-disconnect-it)
+
+[Next step](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/#next-step)
+
+[Ask your own assistant](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/#ask-your-own-assistant)
+
+[Get next week's task](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/#get-next-week-s-task)
+
+[FAQ](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/#faq-2)
+
+-
+
+## How do I check what I've already connected?
+
+Start at Google if your email is Gmail, because one page shows the apps you've let into your Google account. Open [your linked apps](https://myaccount.google.com/linkedapps), choose **Access to your Google Account**, pick the app and select **See details** to read what it can do ([Google help](https://support.google.com/accounts/answer/13533235)).
+
+Other email providers have their own pages, and we only checked Gmail's.
+
+Then ask the assistant itself. We have not tried this one either.
+
+Copy this
+
+```
+List every account you're connected to and what you can do in each. Show me what you've read from my email and what you've saved about me. Don't send, delete or change anything.
+```
+
+-
+
+Check it
+
+## Is it safe to let an assistant read my email?
+
+It depends on what you're happy to hand over, because connecting your email (the firms call the link a "connector" or an "app") lets the assistant into the account and not just into one message. Think about what is in there. Payslips, medical letters and password reset links often are.
+
+So the sensible order is to check what it can do, set it to ask first, and only then connect. You can disconnect at any time, but that does not unsend an email or wipe what the assistant has already read.
+
+-
+
+The problem
+
+## What can Muse see and do?
+
+Muse is Meta's assistant, and Meta says that connecting your email may let it read new messages so it can tell you about anything important, though it won't download your whole inbox unless you ask it to ([Meta help](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/)). You can turn the reading of new emails on or off in Settings.
+
+By default it will not take many important actions, such as sending an email, without your approval. "Many" is not "all", so set it yourself. Go to Settings, then Permissions, and pick **Always ask**, which makes it ask before any action on a connector; **Ask for some actions** covers every change and only the reads it counts as important ([Meta help](https://www.meta.com/en-gb/help/superintelligence/1385290430137537/)).
+
+-
+
+## What can ChatGPT see and do?
+
+ChatGPT can search your email only if your account offers the connection: look in Settings, then Plugins. If it isn't there, paste the emails in. We found no OpenAI page that says which UK accounts get it.
+
+If yours does, OpenAI says ChatGPT can access information needed for the requests you make, limited to what the Google account you connect can already see ([OpenAI help](https://help.openai.com/en/articles/10408842-google-app-data-controls-faq)).
+
+The permission it lists for Gmail is one Google calls "gmail.modify". In Google's words that means read, compose and send emails, without being able to permanently delete them straight away and skip the bin ([Google](https://developers.google.com/workspace/gmail/api/auth/scopes)). That is a lot more than reading.
+
+ChatGPT has settings for when it asks first, and the choices can include **Always ask** ([OpenAI help](https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt)). Look under Settings, then Plugins.
+
+-
+
+## What can Claude see and do?
+
+Claude, made by Anthropic, can search and read your Gmail, write drafts, send, reply and forward, and manage labels ([Claude help](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)). It can also open attachments up to about 12 MB, if the setting for running code and creating files is on.
+
+It asks for your approval before each send, reply or forward, except in Auto mode (a setting that lets it carry on without asking unless an automatic check flags something). Anthropic says that check can miss risky actions. Stay out of Auto mode for email, or set the tool to **Always ask** where you're offered that.
+
+Anthropic also says Claude only fetches what a request needs, and that what it fetches is stored with that chat, encrypted, until you delete the chat. Its always-on mode, Claude Duet, is different: it checks your connected apps every few hours, and what it has read can stay in your tasks and memory.
+
+-
+
+## Will my email be used to train AI?
+
+Check this setting before you connect, since the three firms do not start from the same place.
+
+- **Muse:** the setting to use your chats for training is on when you first use it, and Meta says those chats can include information from connectors. Go to Settings, then Data controls, and turn off the training setting. Meta says turning it off covers earlier chats too ([Muse privacy policy](https://muse.ai/privacy)).
+- **ChatGPT:** OpenAI says it does not train its general models on data taken directly from connected Google apps. There are exceptions, including text you paste in yourself, anything that appears in ChatGPT's reply, and chats you rate with a thumbs up or down, which OpenAI says may be used even with the switch off. Turn off **Improve the model for everyone** and OpenAI says app data is not used to improve models even when it shows up in a chat ([OpenAI help](https://help.openai.com/en/articles/10408842-google-app-data-controls-faq)).
+- **Claude:** Anthropic says it does not train on Gmail connector data, but on a personal plan where you've agreed to training, email text you copy in, or details that appear in Claude's replies, may be used. To switch that off, open Settings, then Privacy, and turn off **Help improve our AI models** ([Claude privacy help](https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings)).
+
+-
+
+## How do I disconnect it?
+
+- **Muse:** Settings, then Connectors, then disconnect your email. Information it already used might stay in its memories and your chat history, so ask it to forget those too ([Meta help](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/)).
+- **ChatGPT:** Settings, then Plugins, pick Gmail and choose **Disconnect**. Your chats and saved memories stay, so delete the ones you don't want; memory is under Settings, then Personalisation ([OpenAI help](https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt)).
+- **Claude:** open [your connectors](https://claude.ai/customize/connectors/yours), pick the Google one and click **Disconnect**. Delete any chats holding email you want gone, and check Duet's tasks and memory if you use it ([Claude help](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)).
+
+To be thorough, also remove the app's access on [your Google linked apps page](https://myaccount.google.com/linkedapps). Look for **Remove access** under the app's details. If you sign in to Claude with Google, leave that sign-in entry alone.
+
+[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/), which is one of the three assistants described here.
+
+-
+
+You decide
+
+## Next step
+
+Open [your Google linked apps](https://myaccount.google.com/linkedapps) now and remove anything you don't recognise or no longer use. New to all this? Start with [what an assistant can do for the rest of us](https://lefttoit.com/guides/new-to-ai/).
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/ and use the prompt at the top of it for me. Show me what you find and check in with me before you buy, book or send anything.
+
+## Get next week's task.
+
+- [By email](https://lefttoit.beehiiv.com/subscribe)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## FAQ
+
+**Can it send an email without asking me?**
+
+Muse asks before many important actions by default, and Claude asks before sending unless you use Auto mode. With ChatGPT it depends on the permission setting you have picked for connected apps, so look before you connect. Wherever a firm offers you Always ask for your email, choose that one.
+
+**Does disconnecting delete what it has read?**
+
+No. Disconnecting stops new access. Delete the chats and memories separately.
+
+**Do I have to connect my email at all?**
+
+No. You can paste in the one message you want help with, although what you paste may be used for training if that setting is on. With ChatGPT, rating the chat with a thumbs up or down can allow it even when the setting is off.
+
+More guides
+
+[Related Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+**Show all 71**
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+
+[Guide Meta's free Muse assistant: three limits to know before signing up](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
+
+[Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+
+[Guide ChatGPT, Claude or Gemini: which £20 plan, and what each leaves out](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
+
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
+
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
+
+[Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide We have a big solar battery and were still paying in October](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Up to about £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
+
+[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+
+[Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
+
+[Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+
+[Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+
+[Guide A Shelly window sensor and your AI assistant show if you heat the outdoors](https://lefttoit.com/guides/shelly-window-open-heating/)
+
+[Guide Fan or window? A Shelly sensor and your AI assistant show which dries faster](https://lefttoit.com/guides/shelly-bathroom-drying/)
+
+[Guide Does your Shelly leak sensor reach your phone? Your AI assistant checks](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+
+[Guide Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
+
+[Guide Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
+
+[Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
+
+[Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
+
+[Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
+
+[Guide Up to £56 to roam for a week: Japan, Australia and Thailand compared](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
+
+[Guide Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
+
+[Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+
+[Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
+
+[Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
+[Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+
+[Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+
+[Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
+[Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
+
+[Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
+[Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
+
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
+[Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/links/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[See more tasks](https://lefttoit.com/guides/)
 
 
 ---
@@ -10422,7 +10807,7 @@ The date you signed up, or took a new contract, usually decides it. Amounts are 
 
 | [BT](https://www.bt.com/content/dam/bt/storefront/pdfs/BT_PhoneTariff_Residential.pdf) (31 March) | Signed from 31 Jul 2025: broadband £4, mobile £2.50. From 10 Apr 2024 to 30 Jul 2025: broadband £3, mobile £1.50. Fixed price broadband doesn't rise during the minimum term
 
-| [EE mobile](https://ee.co.uk/prices-explained) (31 March) | SIM only: £2.50 from 31 Jul 2025, £1.50 from 10 Apr 2024 to 30 Jul 2025. Handset: £4 from 10 Sep 2024, £1.50 from 10 Apr to 9 Sep 2024
+| [EE mobile](https://ee.co.uk/prices-explained) (31 March, or 1 March once your minimum term has ended) | SIM only: £2.50 from 31 Jul 2025, £1.50 from 10 Apr 2024 to 30 Jul 2025. Handset: £4 from 10 Sep 2024, £1.50 from 10 Apr to 9 Sep 2024
 
 | [EE broadband](https://ee.co.uk/prices-explained) (31 March) | £4 from 6 Aug 2025; £3 from 10 Apr 2024 to 5 Aug 2025. 4G and 5G home broadband has different dates
 
@@ -10432,7 +10817,7 @@ The date you signed up, or took a new contract, usually decides it. Amounts are 
 
 | [Three broadband](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25) (1 April) | Joined or upgraded from 9 Nov 2025: £3.50. [From 8 Sep 2024 to 8 Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase): £2.00
 
-| [Vodafone](https://www.vodafone.co.uk/pricechanges) (1 April) | Mobile airtime £2.50; home broadband £3.50. The page gives no sign-up dates, so check older contracts
+| [Vodafone](https://www.vodafone.co.uk/pricechanges) (1 April) | Bought [from 12 Nov 2025](https://binaries.vodafone.co.uk/gbnnsauqav4t/21BGUpysMSvIyiRSsAZio4/ccdd5360f0e49a3743ce5b135fec8b39/Pay_Monthly_Airtime_Agreement___GigaCube_Terms_-_12_November_2025.pdf): airtime £2.50, Basics £1.50, [home broadband](https://binaries.vodafone.co.uk/gbnnsauqav4t/cgjm8oM2grG9KaD7cQaCM/dec4a3f3ad6223d6204efe17109057e8/hbb-price-plan-121125.pdf) £3.50. [From 2 Jul 2024 to 11 Nov 2025](https://binaries.vodafone.co.uk/gbnnsauqav4t/14NacfTq2oSQS6axxzkQFc/73bff7d6aeeca33e472ec9fe6a03bb44/evo-paym-direct.pdf), during your minimum term: airtime £1.80, Basics £1, [home broadband](https://binaries.vodafone.co.uk/gbnnsauqav4t/7aUWqHkLC05tizMQ1rOHdL/807306bfc7bc6ca6e61d029a6a5d243e/hbb-phone-terms-jul-24.pdf) £3. Bought through Currys? Check your contract
 
 | [Virgin Media](https://www.virginmedia.com/help/annual-price-change) (April) | £4 after 2 Oct 2025; £3.50 from 9 Jan 2025. Joined on 2 Oct 2025 itself? Ask
 
@@ -10442,7 +10827,7 @@ The date you signed up, or took a new contract, usually decides it. Amounts are 
 
 | [Sky](https://www.sky.com/broadband) | We found no 2027 figure. Sky says prices may change during your term
 
-**Older Virgin Media or TalkTalk contract?** Their pages still show rises linked to inflation for contracts before 9 Jan 2025 (Virgin) and 12 Aug 2024 (TalkTalk). The government's [Telecoms Consumer Charter](https://www.gov.uk/government/publications/telecoms-consumer-charter/telecoms-consumer-charter), which both groups signed, says April 2026 is the last inflation-linked rise on core subscriptions. We couldn't confirm what those customers will pay in April 2027.
+**Joined before the dates in the table?** Some older contracts and web pages still mention inflation-linked rises. The government's [Telecoms Consumer Charter](https://www.gov.uk/government/publications/telecoms-consumer-charter/telecoms-consumer-charter) says April 2026 is the last one on core subscriptions, and that those contracts then move to pounds and pence. The groups behind BT, EE, Plusnet, Sky, TalkTalk, Three, Virgin Media and Vodafone signed it. We found no April 2027 figure for those customers, so check your letter.
 
 -
 
@@ -10492,7 +10877,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/leaving-contract-fees/ and do this task for me: April 2027 price rise. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/leaving-contract-fees/ and do this task for me: Leave a contract early. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -10529,7 +10914,7 @@ More guides
 
 [Related Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -10649,6 +11034,8 @@ More guides
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
+
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
 [Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
@@ -10677,7 +11064,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/make-ai-write-in-your-voice/
-Updated: 2026-12-20
+Updated: 2026-12-22
 
 Which AI? · Writing in your voice · written with AI help
 
@@ -10697,7 +11084,7 @@ Write the way people talk. Mix long sentences with short ones, use plain words a
 
 If you use an AI assistant to help you write (emails, posts, a newsletter, articles like this one), you've probably noticed it all comes out sounding the same, and readers notice too. We write our articles with Claude, Anthropic's AI assistant, so we had the same problem. This is the method we built to fix it, step by step, with the exact prompts and real before-and-after examples from our own drafts.
 
-Updated 20 Dec 2026
+Updated 22 Dec 2026
 
 Written with Claude, Anthropic's AI assistant, using the method it describes.
 
@@ -10823,7 +11210,7 @@ If you don't have time for Steps 1 and 2 yet, paste this before your next reques
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/make-ai-write-in-your-voice/#prompt)
 
-It won't sound like you yet. It won't sound like a chatbot either. We keep more ready-to-paste prompts for everyday tasks in [our guides](https://lefttoit.com/guides/).
+It won't sound like you yet, but it should sound less like a chatbot. We keep more ready-to-paste prompts for everyday tasks in [our guides](https://lefttoit.com/guides/).
 
 ## Ask your own assistant
 
@@ -10866,7 +11253,7 @@ More guides
 
 [Related Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -10985,6 +11372,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -11167,7 +11556,7 @@ More guides
 
 [Related Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -11291,6 +11680,8 @@ More guides
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
+
 [Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
 
 [Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
@@ -11401,7 +11792,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/meal-plan-shopping-list/ and do this task for me: Seven dinners, one shopping list. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/meal-plan-shopping-list/ and do this task for me: Meal plan and shopping list. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -11432,11 +11823,11 @@ More guides
 
 [Related Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
+[Related Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
+
 [Related Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
 
-[Related The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
-
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -11538,6 +11929,8 @@ More guides
 
 [Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 
 [Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
@@ -11554,9 +11947,9 @@ More guides
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
-[Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
-
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -11774,7 +12167,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -11891,6 +12284,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -12100,7 +12495,7 @@ More guides
 
 [Related Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -12219,6 +12614,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -12442,7 +12839,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -12559,6 +12956,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -12823,17 +13222,17 @@ More guides
 
 [Related Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
-[Related Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
+[Related Meta's free Muse assistant: three limits to know before signing up](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
+
+[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
 [Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
-
-[Guide Meta's free Muse assistant: three limits to know before signing up](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
 
 [Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
@@ -12944,6 +13343,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -13112,21 +13513,19 @@ More guides
 
 [Related The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
 
-[Related Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
+[Related Meta's free Muse assistant: three limits to know before signing up](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
 
 [Related Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
 [Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
-
-[Guide Meta's free Muse assistant: three limits to know before signing up](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
 
 [Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
@@ -13240,11 +13639,15 @@ More guides
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
+
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
 [Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
 
 [Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
 
@@ -13366,7 +13769,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/muse-uk-free-safe-calls/ and do this task for me: Meta's free Muse assistant. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/muse-uk-free-safe-calls/ and use the prompt at the top of it for me. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -13399,21 +13802,23 @@ No. Meta says an email address or phone number is enough to make a Meta account.
 
 More guides
 
-[Related Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Related Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 
-[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
+[Related Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
-[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+[Related Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-**Show all 70**
+[Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+**Show all 71**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
 [Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide ChatGPT, Claude or Gemini: which £20 plan, and what each leaves out](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
+[Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
-[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
+[Guide ChatGPT, Claude or Gemini: which £20 plan, and what each leaves out](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
 [Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
 
@@ -13489,8 +13894,6 @@ More guides
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
-[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
-
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
 [Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
@@ -13524,6 +13927,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -13785,7 +14190,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -13902,6 +14307,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -14088,7 +14495,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -14205,6 +14612,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -14369,7 +14778,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/new-subscription-rules/ and use the prompt at the top of it for me. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/new-subscription-rules/ and do this task for me: New subscription rules. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -14406,7 +14815,7 @@ More guides
 
 [Related April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -14527,6 +14936,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -14817,7 +15228,7 @@ More guides
 
 [Related Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
@@ -14936,6 +15347,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -15118,7 +15531,7 @@ One prompt has your assistant search your inbox for sign-up emails, list the acc
 
 Time 10 minutes
 
-Needs An assistant that can read your email (Muse, Claude or ChatGPT with an email connector)
+Needs An assistant that can read your email (Muse or Claude with your email connected, or ChatGPT if your account offers it)
 
 Cost Free. An alias service is optional
 
@@ -15132,7 +15545,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -15251,6 +15664,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -15375,7 +15790,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/parcel-not-arrived/ and use the prompt at the top of it for me. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/parcel-not-arrived/ and do this task for me: Parcel not arrived. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -15410,7 +15825,7 @@ More guides
 
 [Related Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -15535,6 +15950,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -15765,13 +16182,13 @@ More guides
 
 [Related Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
-[Related Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+[Related Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
 
 [Related Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -15829,6 +16246,8 @@ More guides
 
 [Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
 
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
 [Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
@@ -15850,8 +16269,6 @@ More guides
 [Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
 
 [Guide Up to £56 to roam for a week: Japan, Australia and Thailand compared](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
-
-[Guide Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
 
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
@@ -15890,6 +16307,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -16035,7 +16454,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/private-parking-charge-appeal/ and use the prompt at the top of it for me. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/private-parking-charge-appeal/ and do this task for me: Private parking charge. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -16064,13 +16483,17 @@ The prompt tells it not to. You read it, then send it.
 
 More guides
 
-[Related Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
+[Related Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
+
+[Related You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+
+[Related Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 70**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -16146,6 +16569,8 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
+[Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
+
 [Guide Up to £56 to roam for a week: Japan, Australia and Thailand compared](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
 
 [Guide Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
@@ -16182,13 +16607,11 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
-[Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
-
-[Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
-
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -16203,8 +16626,6 @@ More guides
 [Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
 
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
-
-[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 
@@ -16411,7 +16832,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -16528,6 +16949,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -16713,7 +17136,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -16830,6 +17253,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -17028,7 +17453,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -17145,6 +17570,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -17359,13 +17786,13 @@ More guides
 
 [Related Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
-[Related April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+[Related Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
 [Related Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -17449,6 +17876,8 @@ More guides
 
 [Guide Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
 
+[Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
@@ -17481,7 +17910,7 @@ More guides
 
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
-[Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -17621,7 +18050,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/return-refund-deadlines/ and do this task for me: Your Christmas return window may close before Christmas. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/return-refund-deadlines/ and do this task for me: Return deadlines. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -17658,9 +18087,9 @@ More guides
 
 [Related Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
-[Related Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+[Related You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -17756,6 +18185,8 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
+[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+
 [Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
 [Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
@@ -17778,13 +18209,13 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
-[Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
-
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -17971,7 +18402,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -18088,6 +18519,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -18212,7 +18645,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/sell-old-phone/ and do this task for me: Selling an old phone. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/sell-old-phone/ and do this task for me: Sell an old phone. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -18251,7 +18684,7 @@ More guides
 
 [Related The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -18375,6 +18808,8 @@ More guides
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
+
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
 [Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
@@ -18490,7 +18925,7 @@ More guides
 
 [Related Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -18609,6 +19044,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -18739,7 +19176,7 @@ More guides
 
 [Related Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -18858,6 +19295,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -18980,7 +19419,7 @@ More guides
 
 [Related Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -19099,6 +19538,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -19225,7 +19666,7 @@ More guides
 
 [Related For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -19344,6 +19785,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -19466,7 +19909,7 @@ More guides
 
 [Related A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -19585,6 +20028,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -19772,7 +20217,7 @@ More guides
 
 [Related Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -19897,6 +20342,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
 
@@ -20097,7 +20544,7 @@ More guides
 
 [Related 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -20216,6 +20663,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -20508,7 +20957,7 @@ More guides
 
 [Related Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -20627,6 +21076,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -21155,7 +21606,7 @@ More guides
 
 [Related Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -21274,6 +21725,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -21521,7 +21974,7 @@ More guides
 
 [Related A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -21640,6 +22093,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -21829,7 +22284,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -21947,6 +22402,8 @@ More guides
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
+
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
 [Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
@@ -21985,16 +22442,16 @@ Part 2 · Secret menu, entry 5 · written with AI help (Claude)
 
 # A weekly junk mail sweep that asks before it unsubscribes
 
-Your assistant lists the senders you never open and unsubscribes from the ones you approve.
+Your assistant lists the marketing senders you leave unread. You tick the ones to go.
 
 Copy this into your assistant
 
 Copy this
 
-Scan my connected email for marketing mail I never open. Group it by sender and show me the list first. Unsubscribe me only from the senders I approve. Never touch …
+Search my email for marketing emails from the last 30 days. List the senders whose emails I leave unread, with roughly how many each sends a week. Leave out banks, …
 
 ```
-Scan my connected email for marketing mail I never open. Group it by sender and show me the list first. Unsubscribe me only from the senders I approve. Never touch service mail: bills, delivery notices, security alerts, booking confirmations, even if they contain offers. Do not delete or archive any emails. Where unsubscribing needs me to sign in or change settings myself, or the link is broken, put the sender on a separate stuck list with the reason. Keep going until every approved sender is done or on the stuck list, then check in with me with both lists.
+Search my email for marketing emails from the last 30 days. List the senders whose emails I leave unread, with roughly how many each sends a week. Leave out banks, bills, deliveries, security alerts and anyone I've emailed. Show me the list first. When I tick the ones to go, use the unsubscribe link only for brands I recognise. Don't click anything from unknown senders, and don't delete anything.
 ```
 
 How to ask Dots
@@ -22004,7 +22461,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again every week. Scan my connected email for marketing mail I never open. Group it by sender and show me the list first. Unsubscribe me only from the senders I approve. Never touch service mail: bills, delivery notices, security alerts, booking confirmations, even if they contain offers. Do not delete or archive any emails. Where unsubscribing needs me to sign in or change settings myself, or the link is broken, put the sender on a separate stuck list with the reason. Keep going until every approved sender is done or on the stuck list, then check in with me with both lists. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Make this an ongoing dot and run it now, then again every week. Search my email for marketing emails from the last 30 days. List the senders whose emails I leave unread, with roughly how many each sends a week. Leave out banks, bills, deliveries, security alerts and anyone I've emailed. Show me the list first. When I tick the ones to go, use the unsubscribe link only for brands I recognise. Don't click anything from unknown senders, and don't delete anything. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
 [The problem](https://lefttoit.com/guides/unsubscribe-sweep/#problem)
@@ -22013,25 +22470,47 @@ Make this an ongoing dot and run it now, then again every week. Scan my connecte
 
 [What it finds](https://lefttoit.com/guides/unsubscribe-sweep/#finds)
 
-[Check it](https://lefttoit.com/guides/unsubscribe-sweep/#check)
-
 [You decide](https://lefttoit.com/guides/unsubscribe-sweep/#decide)
 
 [Key facts](https://lefttoit.com/guides/unsubscribe-sweep/#facts)
 
-Yes, Muse can unsubscribe you from emails. Muse, Meta's AI assistant, lists the marketing senders you never open, unsubscribes the ones you approve and gives you a stuck list for any it can't finish. We have only tested Muse.
-
 Updated 22 Dec 2026
 
-The hard part is knowing what not to unsubscribe from.
+Not tried at home yet · Checked 22 Dec
 
 -
 
 The problem
 
-## Why does the stuck list matter?
+## Which AI can do this?
 
-A failed unsubscribe fails quietly and the mail keeps coming. The list turns it into a short task for you.
+| Your AI | What it does | What you do |
+| --- | --- | --- |
+| Always-on assistant with your email, such as Muse | Lists the senders and can act on the ones you tick | Tick, then finish any that need a sign-in |
+| Chat AI connected to your email (Claude or Gemini, or ChatGPT if your account offers it) | Makes the list | Click unsubscribe yourself |
+| AI without your email | Cannot see your inbox | Use your email service, below |
+
+What you can connect depends on the app, your plan and your settings. ChatGPT can search your email only if your account offers the connection: look in Settings, then Plugins. If it isn't there, paste the emails in. Gemini, for one, needs chat history and Gmail's smart features turned on ([Google's help page](https://support.google.com/gemini/answer/15229592), checked 22 Dec). Before you connect your email, check what the app keeps and who sees it.
+
+-
+
+## Can I unsubscribe without an AI?
+
+Yes. Your email service may have its own list:
+
+- **Gmail:** on a computer, More, then Manage subscriptions. In the Android app, Menu, then Manage subscriptions ([Google](https://support.google.com/mail/answer/15621070), checked 22 Dec).
+- **Outlook.com:** Settings, Mail, then Subscriptions ([Microsoft](https://support.microsoft.com/en-us/outlook/how-to-manage-email-subscriptions-in-outlook-com), checked 22 Dec).
+- **iCloud Mail on iPhone:** Settings, your name, iCloud, Mail, iCloud Mail Cleanup, then Get Recommendations. Later emails from senders you unsubscribe from this way go to Trash ([Apple](https://support.apple.com/guide/iphone/automatically-clean-up-icloud-mail-iphb48813489/ios), checked 22 Dec).
+
+Emails may take a few days to stop.
+
+-
+
+## What if an email looks like a scam?
+
+Don't click anything in it, unsubscribe link included. Forward it to the government's reporting address, shown on [GOV.UK](https://www.gov.uk/report-suspicious-emails-websites-phishing) (checked 22 Dec).
+
+If a real company keeps emailing after you opt out, you can complain to the Information Commissioner ([ICO](https://ico.org.uk/for-the-public/online/spam-emails/), checked 22 Dec).
 
 -
 
@@ -22047,16 +22526,20 @@ You do this
 
 ### 1 One sweep, right now
 
-Connect every inbox you use ("Connect my Gmail" or Settings, Connectors).
+Connect your email to your assistant first.
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/unsubscribe-sweep/#prompt)
 
+When it has finished, ask which senders are still left for you to do, and why.
+
 ### 2 A weekly sweep
+
+This needs an assistant that can run a task on a schedule.
 
 Copy this
 
 ```
-Set up a weekly task called 'Unsubscribe sweep'. Once a week, find new marketing senders in my connected email that I never open and add them to a list for me to approve. Unsubscribe me only from senders I've approved. Never touch bills, delivery notices, security alerts or booking confirmations, do not delete or archive any emails, and leave any sender you're unsure about. Send me one short summary: what was removed, what is stuck and why, and any new senders waiting for my yes. Show me proof the task is scheduled and how often it runs, then check in.
+Set up a weekly task called 'Unsubscribe sweep'. Once a week, find new marketing senders in my email whose emails I leave unread. Leave out banks, bills, deliveries, security alerts and anyone I've emailed. Show me the new ones and wait for my ticks. Unsubscribe only from the ones I tick, and only for brands I recognise. Don't click anything from unknown senders, and don't delete or archive anything. Tell me what was removed, and what is stuck and why. Show me proof the task is scheduled and how often it runs.
 ```
 
 **Check how often it really runs.** Our "weekly" sweep ran 19 times in seven days after its timing changed. If yours runs more often than you asked, pause the task and use the prompt at the top of the page when you want a sweep.
@@ -22071,24 +22554,17 @@ What it finds
 - **Then a stuck list:** broken links, no one-click, or "sign in to change preferences".
 - **Some left alone on purpose:** senders that mix offers with order updates.
 
+A failed unsubscribe fails quietly and the mail keeps coming, so ask for the stuck list.
+
 -
 
 ## What does a good result look like?
 
 Example only, made up to show the format:
 
-- **Unsubscribed (9 you approved).**
+- **Unsubscribed (9 you ticked).**
 - **Stuck (3):** a supermarket (sign in needed), a phone shop (link broken), a cinema (no one-click).
 - **Left alone (2):** offers mixed with delivery updates.
-- **New this week:** 4 senders. Approve any?
-
--
-
-Check it
-
-## Is it safe to let an assistant unsubscribe for me?
-
-Safer with the approval step: you check every sender, and the prompts tell it to leave service mail alone.
 
 -
 
@@ -22096,27 +22572,27 @@ You decide
 
 ## Next: the price-drop watch
 
-A daily price watch on total cost, not sticker price. **[Read the price-drop watch →](https://lefttoit.com/guides/price-drop-watch/)**
+Bought something online? Your assistant can check whether the price drops while you can still return it. **[Read the price-drop watch →](https://lefttoit.com/guides/price-drop-watch/)**
 
 ## FAQ
 
 **Will it unsubscribe me from things I need?**
 
-It shouldn't, if you check each sender before approving. The service mail rule is an instruction, not a lock.
+It shouldn't, if you check the list before you tick. Leaving out bills and alerts is an instruction to the AI, not a lock, and it can misjudge a sender.
 
 **Does it delete my emails?**
 
-It shouldn't: both prompts tell it not to delete or archive any email.
+It shouldn't: both sets of words tell it not to delete.
 
 **Do I need Muse?**
 
-We have only tested Muse. Another assistant needs to read email and use a browser, and to schedule for the weekly version.
+No. An AI that can read your email can make the list. Muse ran our real sweep. We also tried the first prompt once in Claude, on 22 December 2026, with a made-up mailbox. It listed the right senders, warned us off a scam one and gave us the unsubscribe links to open ourselves, because it had no browser.
 
 **Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, up to a usage limit, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -22143,17 +22619,17 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 **19** runs in 7 days by our "weekly" sweep after its timing changed: check yours
 
-**TL;DR:** A weekly sweep that unsubscribes you from junk mail.
+**TL;DR:** Your AI finds the marketing senders you leave unread, shows you the list, and helps you unsubscribe from the ones you tick.
 
 **More**
 
-Muse, Meta's AI assistant, can sweep your inbox once a week: it groups the marketing mail you never open by sender, unsubscribes from the ones you approve, leaves bills, deliveries and security alerts alone (that's the rule you give it), and hands you a short "stuck list" of the senders it couldn't finish.
+It needs to be able to read your email and, to unsubscribe for you, use a browser.
 
-Time About 2 minutes to paste, then once a week
+Time About 2 minutes to paste
 
-Needs Your email connected (every inbox you actually use)
+Needs An AI that can read your email. To unsubscribe for you, it also needs a browser it can use
 
-Cost Muse is free for UK adults 18+, with a usage limit and optional paid plans
+Cost Muse is free up to a usage limit
 
 More guides
 
@@ -22165,7 +22641,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -22282,6 +22758,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -22511,7 +22989,7 @@ More guides
 
 [Related Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -22630,6 +23108,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
@@ -22792,7 +23272,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/write-a-complaint/ and use the prompt at the top of it for me. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/write-a-complaint/ and do this task for me: Draft a complaint. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -22829,13 +23309,13 @@ The sections of the Consumer Rights Act used here cover England, Wales, Scotland
 
 More guides
 
+[Related You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+
 [Related Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Related Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
 
-[Related Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
-
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -22909,6 +23389,8 @@ More guides
 
 [Guide Does your Shelly leak sensor reach your phone? Your AI assistant checks](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
+[Guide Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
+
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
 [Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
@@ -22951,13 +23433,13 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
-[Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
-
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 

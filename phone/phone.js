@@ -92,9 +92,21 @@
     var r = R[item.rise], b = r.bands[0], guess = false;
     if (item.rise === 'Three') {
       // Bands 0-2: from 9 Nov 2025 (or older and out of contract). Bands 3-5: 8 Sep 2024 to 8 Nov 2025. Each by data size.
-      if (s.joined === 'oldin') return { amt: null, text: r.note };
+      if (s.joined === 'oldin') return { amt: null, old: true, text: r.bands[6][2] };
       guess = !s.joined;   // not told: use the lower set amount, so a saving is never overstated by it
       b = r.bands[(need >= 100 ? 2 : need >= 5 ? 1 : 0) + (s.joined === 'new' || s.joined === 'oldout' ? 0 : 3)];
+    }
+    if (item.rise === 'EE' || item.rise === 'Vodafone') {
+      // Bands 0 and 1: newer and earlier airtime plans. The last band: before the pounds figures began.
+      if (s.joined === 'oldin') return { amt: null, old: true, text: r.bands[r.bands.length - 1][2] };
+      guess = !s.joined; b = r.bands[s.joined === 'new' ? 0 : 1];
+      var when = ' a month from ' + (item.rise === 'EE' ? '31 Mar 2027 (1 Mar once your minimum term has ended)' : '1 Apr 2027') + '.';
+      if (item.rise === 'EE' && s.type === 'phone') return { amt: b[1], guess: guess, from: r.from, text: 'EE adds ' + gbp(b[1]) + when + ' If your phone and airtime are one handset plan from 10 Sep 2024 or later, it’s ' + gbp(r.bands[2][1]) + '.' };
+      return { amt: b[1], guess: guess, from: r.from, text: name + ' adds ' + gbp(b[1]) + when + (item.rise === 'Vodafone' ? ' Basics plans: ' + gbp(r.bands[s.joined === 'new' ? 2 : 3][1]) + '.' + (s.joined === 'mid' ? ' ' + b[2] : '') : '') };
+    }
+    if (item.rise === 'iD Mobile') {
+      if (s.type !== 'phone') return { amt: 0, text: 'iD Mobile SIM-only plans have no set April rise.' };
+      return { amt: r.bands[1][1], from: r.from, text: 'iD Mobile adds ' + gbp(r.bands[1][1]) + ' a month to phone contracts from 15 Jan 2025, or ' + gbp(r.bands[0][1]) + ' from 11 Mar 2026. We’ve used ' + gbp(r.bands[1][1]) + '.' };
     }
     if (typeof b[1] === 'string') return { amt: null, text: r.note };
     if (b[1] === null) return { amt: null, text: name + ' has no set amount. ' + r.note };
@@ -160,11 +172,11 @@
     };
     this.preset = preset;
     this.net0 = null;   // the picked network item (from /phone/networks.json via the shared picker)
-    var who = root.querySelector('.who'), whoMore = root.querySelector('.who-more'), endRow = root.querySelector('.endrow'), joinRow = root.querySelector('.joinrow'), endIn = root.querySelector('[name=end]');
+    var who = root.querySelector('.who'), whoMore = root.querySelector('.who-more'), endRow = root.querySelector('.endrow'), joinRows = [].slice.call(root.querySelectorAll('.joinrow')), endIn = root.querySelector('[name=end]');
     var showMore = function () {
       if (whoMore) whoMore.hidden = !self.s.cur;
       if (endRow) endRow.hidden = !(self.s.type === 'contract' || self.s.type === 'phone');
-      if (joinRow) joinRow.hidden = !(self.s.cur === 'three' && self.s.type !== 'payg' && self.s.type !== 'rolling');
+      joinRows.forEach(function (j) { j.hidden = !(self.s.cur === j.getAttribute('data-net') && self.s.type !== 'payg' && self.s.type !== 'rolling'); });
     };
     if (endIn) { endIn.value = this.s.end; endIn.addEventListener('change', function () { self.s.end = endIn.value; self.update(); }); }
     if (who && window.LTIPicker && root.hasAttribute('data-hash')) {
@@ -179,7 +191,10 @@
             if (!self.s.type) self.s.type = child.values.months > 1 ? 'contract' : 'rolling';
             var ni = self.$('[name=now]'); if (ni) ni.value = self.s.now;
           } else if (how === 'child-other') { var n2 = self.$('[name=now]'); if (n2) n2.focus(); }
-          else if (how !== 'child') { self.s.cur = item ? item.id : 'unsure'; self.net0 = item; }
+          else if (how !== 'child') {
+            var was = self.s.cur; self.s.cur = item ? item.id : 'unsure'; self.net0 = item;
+            if (was && was !== self.s.cur) self.s.joined = '';   // each network has its own dates
+          }
           showMore(); self.update();
         }
       });
@@ -342,13 +357,13 @@
       el.replaceChildren(headline,document.createTextNode(' '+DATA.scope));
     }
     this.planFill();
-    var jn=this.$('.joinnote');   // the pick shows its effect right under the buttons, not only further down the page
-    if (jn) jn.textContent=!s.joined ? 'Pick one to see your April rise.' : cr ? cr.text : '';
+    // the pick shows its effect right under the buttons, not only further down the page
+    this.$$('.joinnote').forEach(function (jn) { jn.textContent=jn.parentNode.hidden ? '' : !s.joined ? 'Pick one to see your April rise.' : cr ? cr.text : ''; });
     var sv=this.$('.p-save');
     if (sv) sv.textContent=!d ? 'No verified deal fits these settings.' : !this.own ? 'Add your current bill to compare first-year costs.' :
       (this.save>0 ? 'Estimated first-year saving: '+gbp(this.save)+'.' : 'This deal does not beat your estimated first-year cost.') +
-      (cr && cr.amt === null ? (s.joined === 'oldin' && this.net0 && this.net0.rise === 'Three' ? ' Your Three rise (December’s CPI plus 3.9%) is not included.' : ' Your current provider’s unverified rise is not included.') : '') +
-      (cr && cr.guess ? ' We’ve used Three’s lower April rise: pick when you joined for yours.' : '');
+      (cr && cr.amt === null ? (cr.old ? ' Your April rise is not included: we found no figure for it.' : ' Your current provider’s unverified rise is not included.') : '') +
+      (cr && cr.guess ? ' We’ve used the lower April rise for ' + this.net0.name + ': pick when you joined for yours.' : '');
   };
   function cap(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
   function esc(t) { return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -408,13 +423,13 @@
     var run = function () {
       var r = RISES[net.value], b = r.bands[+band.value || 0], m = money(pay.value), p = parseFloat(m.v);
       var two = function (a, c) { out.innerHTML = '<span class="l1">' + esc(a) + '</span><span class="l1">' + (c ? esc(c) : '&nbsp;') + '</span>'; };
-      // Three's plan names are longer than the closed drop-down on a phone, so the chosen one is written out in full.
-      var chosen = net.value === 'Three' ? 'Your pick: ' + b[0] + '. ' : '';
+      // Long plan names don't fit the closed drop-down on a phone, so the chosen one is written out in full.
+      var chosen = b[0].length > 30 ? 'Your pick: ' + b[0] + '. ' : '';
       if (typeof b[1] === 'string') { two('Set per plan'); note.textContent = cap(b[1]) + '. ' + r.note; return; }
       if (b[1] === 0) { two('No rise'); note.textContent = r.note; return; }
-      if (b[1] === null) { two('No set amount'); note.textContent = chosen + r.note; return; }
+      if (b[1] === null) { two(b[2] ? 'No figure yet' : 'No set amount'); note.textContent = chosen + (b[2] || r.note); return; }
       two('+' + gbp(b[1]) + ' a month', p > 0 ? gbp(p) + ' becomes ' + gbp(p + b[1]) : '');
-      note.textContent = chosen + (p > 0 ? 'That’s ' + gbp(b[1] * 12) + ' more a year. ' : '') + r.note;
+      note.textContent = chosen + (p > 0 ? 'That’s ' + gbp(b[1] * 12) + ' more a year. ' : '') + (b[2] ? b[2] + ' ' : '') + r.note;
       if (m.bad) note.textContent = NO_MINUS;
     };
     net.addEventListener('change', fill); band.addEventListener('change', run); pay.addEventListener('input', run); fill();
@@ -440,7 +455,7 @@
           contract:{type:'string',enum:['rolling','12','24','any','norise'],description:'30-day rolling by default. Any is a legacy mixed-term first-year comparison.'},
           network:{type:'string',enum:['any','EE','O2','Three','Vodafone']},
           no_scheduled_rise:{type:'boolean'}, intro_only:{type:'boolean'}, esim:{type:'boolean'}, eu_roaming:{type:'boolean'},
-          include_claim_cashback:{type:'boolean'}, current_monthly:{type:'number'}, current_provider:{type:'string'}, plan_type:{type:'string'}, joined:{type:'string',enum:['new','mid','oldout','oldin'],description:'Three customers only: when they joined or last upgraded'}, contract_end:{type:'string'}
+          include_claim_cashback:{type:'boolean'}, current_monthly:{type:'number'}, current_provider:{type:'string'}, plan_type:{type:'string'}, joined:{type:'string',enum:['new','mid','oldout','oldin'],description:'EE, Vodafone and Three customers only: when they joined or last upgraded. The dates for each are in /phone/tools.json'}, contract_end:{type:'string'}
         }},
         execute: function (a) {
           var s={need:String(a.need_gb == null ? 30 : a.need_gb),net:a.network || 'any',term:normalizeTerm(a.contract),

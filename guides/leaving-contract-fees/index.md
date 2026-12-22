@@ -110,7 +110,7 @@ The date you signed up, or took a new contract, usually decides it. Amounts are 
 
 | [BT](https://www.bt.com/content/dam/bt/storefront/pdfs/BT_PhoneTariff_Residential.pdf) (31 March) | Signed from 31 Jul 2025: broadband £4, mobile £2.50. From 10 Apr 2024 to 30 Jul 2025: broadband £3, mobile £1.50. Fixed price broadband doesn't rise during the minimum term
 
-| [EE mobile](https://ee.co.uk/prices-explained) (31 March) | SIM only: £2.50 from 31 Jul 2025, £1.50 from 10 Apr 2024 to 30 Jul 2025. Handset: £4 from 10 Sep 2024, £1.50 from 10 Apr to 9 Sep 2024
+| [EE mobile](https://ee.co.uk/prices-explained) (31 March, or 1 March once your minimum term has ended) | SIM only: £2.50 from 31 Jul 2025, £1.50 from 10 Apr 2024 to 30 Jul 2025. Handset: £4 from 10 Sep 2024, £1.50 from 10 Apr to 9 Sep 2024
 
 | [EE broadband](https://ee.co.uk/prices-explained) (31 March) | £4 from 6 Aug 2025; £3 from 10 Apr 2024 to 5 Aug 2025. 4G and 5G home broadband has different dates
 
@@ -120,7 +120,7 @@ The date you signed up, or took a new contract, usually decides it. Amounts are 
 
 | [Three broadband](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25) (1 April) | Joined or upgraded from 9 Nov 2025: £3.50. [From 8 Sep 2024 to 8 Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase): £2.00
 
-| [Vodafone](https://www.vodafone.co.uk/pricechanges) (1 April) | Mobile airtime £2.50; home broadband £3.50. The page gives no sign-up dates, so check older contracts
+| [Vodafone](https://www.vodafone.co.uk/pricechanges) (1 April) | Bought [from 12 Nov 2025](https://binaries.vodafone.co.uk/gbnnsauqav4t/21BGUpysMSvIyiRSsAZio4/ccdd5360f0e49a3743ce5b135fec8b39/Pay_Monthly_Airtime_Agreement___GigaCube_Terms_-_12_November_2025.pdf): airtime £2.50, Basics £1.50, [home broadband](https://binaries.vodafone.co.uk/gbnnsauqav4t/cgjm8oM2grG9KaD7cQaCM/dec4a3f3ad6223d6204efe17109057e8/hbb-price-plan-121125.pdf) £3.50. [From 2 Jul 2024 to 11 Nov 2025](https://binaries.vodafone.co.uk/gbnnsauqav4t/14NacfTq2oSQS6axxzkQFc/73bff7d6aeeca33e472ec9fe6a03bb44/evo-paym-direct.pdf), during your minimum term: airtime £1.80, Basics £1, [home broadband](https://binaries.vodafone.co.uk/gbnnsauqav4t/7aUWqHkLC05tizMQ1rOHdL/807306bfc7bc6ca6e61d029a6a5d243e/hbb-phone-terms-jul-24.pdf) £3. Bought through Currys? Check your contract
 
 | [Virgin Media](https://www.virginmedia.com/help/annual-price-change) (April) | £4 after 2 Oct 2025; £3.50 from 9 Jan 2025. Joined on 2 Oct 2025 itself? Ask
 
@@ -130,7 +130,7 @@ The date you signed up, or took a new contract, usually decides it. Amounts are 
 
 | [Sky](https://www.sky.com/broadband) | We found no 2027 figure. Sky says prices may change during your term
 
-**Older Virgin Media or TalkTalk contract?** Their pages still show rises linked to inflation for contracts before 9 Jan 2025 (Virgin) and 12 Aug 2024 (TalkTalk). The government's [Telecoms Consumer Charter](https://www.gov.uk/government/publications/telecoms-consumer-charter/telecoms-consumer-charter), which both groups signed, says April 2026 is the last inflation-linked rise on core subscriptions. We couldn't confirm what those customers will pay in April 2027.
+**Joined before the dates in the table?** Some older contracts and web pages still mention inflation-linked rises. The government's [Telecoms Consumer Charter](https://www.gov.uk/government/publications/telecoms-consumer-charter/telecoms-consumer-charter) says April 2026 is the last one on core subscriptions, and that those contracts then move to pounds and pence. The groups behind BT, EE, Plusnet, Sky, TalkTalk, Three, Virgin Media and Vodafone signed it. We found no April 2027 figure for those customers, so check your letter.
 
 -
 
@@ -180,7 +180,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/leaving-contract-fees/ and do this task for me: April 2027 price rise. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/leaving-contract-fees/ and do this task for me: Leave a contract early. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -217,7 +217,7 @@ More guides
 
 [Related Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -336,6 +336,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 

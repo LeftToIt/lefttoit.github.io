@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/make-ai-write-in-your-voice/
-Updated: 2026-12-20
+Updated: 2026-12-22
 
 Which AI? · Writing in your voice · written with AI help
 
@@ -19,7 +19,7 @@ Write the way people talk. Mix long sentences with short ones, use plain words a
 
 If you use an AI assistant to help you write (emails, posts, a newsletter, articles like this one), you've probably noticed it all comes out sounding the same, and readers notice too. We write our articles with Claude, Anthropic's AI assistant, so we had the same problem. This is the method we built to fix it, step by step, with the exact prompts and real before-and-after examples from our own drafts.
 
-Updated 20 Dec 2026
+Updated 22 Dec 2026
 
 Written with Claude, Anthropic's AI assistant, using the method it describes.
 
@@ -145,7 +145,7 @@ If you don't have time for Steps 1 and 2 yet, paste this before your next reques
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/make-ai-write-in-your-voice/#prompt)
 
-It won't sound like you yet. It won't sound like a chatbot either. We keep more ready-to-paste prompts for everyday tasks in [our guides](https://lefttoit.com/guides/).
+It won't sound like you yet, but it should sound less like a chatbot. We keep more ready-to-paste prompts for everyday tasks in [our guides](https://lefttoit.com/guides/).
 
 ## Ask your own assistant
 
@@ -188,7 +188,7 @@ More guides
 
 [Related Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -307,6 +307,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 

@@ -16,7 +16,7 @@
   "cur": "who they are with now, an id from /phone/networks.json (e.g. vodafone, tesco, giffgaff) or unsure",
   "type": "their plan now: contract, rolling (30-day), payg or phone (paying off a phone)",
   "end": "when their contract ends, YYYY-MM",
-  "joined": "Three only, when they joined or last upgraded: new (from 9 Nov 2025), mid (8 Sep 2024 to 8 Nov 2025), oldout or oldin (before 8 Sep 2024, out of or still in contract on 31 Mar 2026)"
+  "joined": "when they joined or last upgraded. Three: new (from 9 Nov 2025), mid (8 Sep 2024 to 8 Nov 2025), oldout or oldin (before 8 Sep 2024, out of or still in contract on 31 Mar 2026). EE: new (from 31 Jul 2025), mid (10 Apr 2024 to 30 Jul 2025), oldin (before that). Vodafone: new (from 12 Nov 2025), mid (2 Jul 2024 to 11 Nov 2025), oldin (before that)"
  },
  "networks": "https://lefttoit.com/phone/networks.json",
  "verified_winners": "https://lefttoit.com/phone/deals.json",

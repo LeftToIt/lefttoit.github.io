@@ -31,6 +31,10 @@ What kind of plan?
 
 When did you join or last upgrade with Three?
 
+When did you join or last upgrade with EE?
+
+When did you join or last upgrade with Vodafone?
+
 Cheapest deals we verified for your data and contract length. 36 deals from 10 providers checked 22 Dec 2026.
 
 **How we compare prices**

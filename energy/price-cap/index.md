@@ -3,7 +3,7 @@ Updated: 2026-12-22
 
 # See your energy bill under the January price cap
 
-**From 1 January 2027: £2,166 a year for a typical home.**
+**The energy price cap rises 26% on 1 January 2027, to £2,166 a year for a typical home paying by Direct Debit.** It runs to 31 March 2027. On a fixed tariff? Your rates don't change until your fix ends.
 
 [How this works](https://lefttoit.com/energy/price-cap/#how-this-works)
 
@@ -85,7 +85,7 @@ Energy price cap, typical home. [Ofgem](https://www.ofgem.gov.uk/press-release/e
 
 ## How this works
 
-**Prices:** Ofgem's published cap rates for your region, Direct Debit. **Your use:** from a bill or your supplier's app; leave blank for Ofgem's typical home. **Not a cap on your bill:** it caps each unit rate and the daily standing charge. Figures are for Direct Debit on a single-rate meter. Ofgem's caps for prepayment, paying on receipt of a bill and Economy 7 are a little different, and we don't show them yet.
+**Prices:** Ofgem's published cap rates for your region, Direct Debit. **Your use:** from a bill or your supplier's app; leave blank for Ofgem's typical home. **Not a cap on your bill:** it caps each unit rate and the daily standing charge. Figures are for Direct Debit on a single-rate meter. The checker covers Direct Debit only. The table under Questions shows the other ways to pay.
 
 ## For AI assistants
 
@@ -102,6 +102,21 @@ Electricity 32.69p a kWh and 54.77p a day, gas 10.96p a kWh and 29.65p a day (Of
 ### What will a typical home pay?
 
 About £2,166 a year. The same use cost £1,723 under the October to December 2026 cap, so £443 more (26%).
+
+### What is the cap if I don't pay by Direct Debit?
+
+| How you pay | Oct to Dec 2026 | Jan to Mar 2027 | Rise |
+| --- | --- | --- | --- |
+| Direct Debit | £1,723 | £2,166 | 26% |
+| On receipt of a bill | £1,861 | £2,328 | 25% |
+| Prepayment meter | £1,678 | £2,108 | 26% |
+| Economy 7, electricity only | £1,046 | £1,265 | 21% |
+
+A year for a typical home. Your bill depends on what you use.
+
+### When does the price cap change again?
+
+1 April 2027. Ofgem will publish the new cap by 23 February 2027.
 
 ### Does the cap limit my whole bill?
 

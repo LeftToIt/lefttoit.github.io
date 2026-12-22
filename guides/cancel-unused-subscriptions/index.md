@@ -57,8 +57,8 @@ The problem
 
 | Your assistant | What happens |
 | --- | --- |
-| Always-on: Muse, or ChatGPT Dots on a paid ChatGPT plan | It can find them and, if you ask, keep watching for new ones and renewals |
-| A chat with your email connected: ChatGPT, Claude or Gemini | It finds them when you ask. Whether you can connect email depends on the app, your plan and where you live |
+| Always-on: Muse, or ChatGPT Dots on a paid ChatGPT plan | If it can read your email, it can find them and, if you ask, keep watching for new ones and renewals |
+| A chat with your email connected: Claude or Gemini, or ChatGPT if your account offers it (look in Settings, then Plugins) | It finds them when you ask. Whether you can connect email depends on the app, your plan and where you live |
 | A chat without your email | It can't see your receipts. Paste them in instead |
 
 -
@@ -196,7 +196,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -315,6 +315,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 

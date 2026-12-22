@@ -7,16 +7,16 @@ Part 2 · Secret menu, entry 5 · written with AI help (Claude)
 
 # A weekly junk mail sweep that asks before it unsubscribes
 
-Your assistant lists the senders you never open and unsubscribes from the ones you approve.
+Your assistant lists the marketing senders you leave unread. You tick the ones to go.
 
 Copy this into your assistant
 
 Copy this
 
-Scan my connected email for marketing mail I never open. Group it by sender and show me the list first. Unsubscribe me only from the senders I approve. Never touch …
+Search my email for marketing emails from the last 30 days. List the senders whose emails I leave unread, with roughly how many each sends a week. Leave out banks, …
 
 ```
-Scan my connected email for marketing mail I never open. Group it by sender and show me the list first. Unsubscribe me only from the senders I approve. Never touch service mail: bills, delivery notices, security alerts, booking confirmations, even if they contain offers. Do not delete or archive any emails. Where unsubscribing needs me to sign in or change settings myself, or the link is broken, put the sender on a separate stuck list with the reason. Keep going until every approved sender is done or on the stuck list, then check in with me with both lists.
+Search my email for marketing emails from the last 30 days. List the senders whose emails I leave unread, with roughly how many each sends a week. Leave out banks, bills, deliveries, security alerts and anyone I've emailed. Show me the list first. When I tick the ones to go, use the unsubscribe link only for brands I recognise. Don't click anything from unknown senders, and don't delete anything.
 ```
 
 How to ask Dots
@@ -26,7 +26,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again every week. Scan my connected email for marketing mail I never open. Group it by sender and show me the list first. Unsubscribe me only from the senders I approve. Never touch service mail: bills, delivery notices, security alerts, booking confirmations, even if they contain offers. Do not delete or archive any emails. Where unsubscribing needs me to sign in or change settings myself, or the link is broken, put the sender on a separate stuck list with the reason. Keep going until every approved sender is done or on the stuck list, then check in with me with both lists. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Make this an ongoing dot and run it now, then again every week. Search my email for marketing emails from the last 30 days. List the senders whose emails I leave unread, with roughly how many each sends a week. Leave out banks, bills, deliveries, security alerts and anyone I've emailed. Show me the list first. When I tick the ones to go, use the unsubscribe link only for brands I recognise. Don't click anything from unknown senders, and don't delete anything. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
 [The problem](https://lefttoit.com/guides/unsubscribe-sweep/#problem)
@@ -35,25 +35,47 @@ Make this an ongoing dot and run it now, then again every week. Scan my connecte
 
 [What it finds](https://lefttoit.com/guides/unsubscribe-sweep/#finds)
 
-[Check it](https://lefttoit.com/guides/unsubscribe-sweep/#check)
-
 [You decide](https://lefttoit.com/guides/unsubscribe-sweep/#decide)
 
 [Key facts](https://lefttoit.com/guides/unsubscribe-sweep/#facts)
 
-Yes, Muse can unsubscribe you from emails. Muse, Meta's AI assistant, lists the marketing senders you never open, unsubscribes the ones you approve and gives you a stuck list for any it can't finish. We have only tested Muse.
-
 Updated 22 Dec 2026
 
-The hard part is knowing what not to unsubscribe from.
+Not tried at home yet · Checked 22 Dec
 
 -
 
 The problem
 
-## Why does the stuck list matter?
+## Which AI can do this?
 
-A failed unsubscribe fails quietly and the mail keeps coming. The list turns it into a short task for you.
+| Your AI | What it does | What you do |
+| --- | --- | --- |
+| Always-on assistant with your email, such as Muse | Lists the senders and can act on the ones you tick | Tick, then finish any that need a sign-in |
+| Chat AI connected to your email (Claude or Gemini, or ChatGPT if your account offers it) | Makes the list | Click unsubscribe yourself |
+| AI without your email | Cannot see your inbox | Use your email service, below |
+
+What you can connect depends on the app, your plan and your settings. ChatGPT can search your email only if your account offers the connection: look in Settings, then Plugins. If it isn't there, paste the emails in. Gemini, for one, needs chat history and Gmail's smart features turned on ([Google's help page](https://support.google.com/gemini/answer/15229592), checked 22 Dec). Before you connect your email, check what the app keeps and who sees it.
+
+-
+
+## Can I unsubscribe without an AI?
+
+Yes. Your email service may have its own list:
+
+- **Gmail:** on a computer, More, then Manage subscriptions. In the Android app, Menu, then Manage subscriptions ([Google](https://support.google.com/mail/answer/15621070), checked 22 Dec).
+- **Outlook.com:** Settings, Mail, then Subscriptions ([Microsoft](https://support.microsoft.com/en-us/outlook/how-to-manage-email-subscriptions-in-outlook-com), checked 22 Dec).
+- **iCloud Mail on iPhone:** Settings, your name, iCloud, Mail, iCloud Mail Cleanup, then Get Recommendations. Later emails from senders you unsubscribe from this way go to Trash ([Apple](https://support.apple.com/guide/iphone/automatically-clean-up-icloud-mail-iphb48813489/ios), checked 22 Dec).
+
+Emails may take a few days to stop.
+
+-
+
+## What if an email looks like a scam?
+
+Don't click anything in it, unsubscribe link included. Forward it to the government's reporting address, shown on [GOV.UK](https://www.gov.uk/report-suspicious-emails-websites-phishing) (checked 22 Dec).
+
+If a real company keeps emailing after you opt out, you can complain to the Information Commissioner ([ICO](https://ico.org.uk/for-the-public/online/spam-emails/), checked 22 Dec).
 
 -
 
@@ -69,16 +91,20 @@ You do this
 
 ### 1 One sweep, right now
 
-Connect every inbox you use ("Connect my Gmail" or Settings, Connectors).
+Connect your email to your assistant first.
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/unsubscribe-sweep/#prompt)
 
+When it has finished, ask which senders are still left for you to do, and why.
+
 ### 2 A weekly sweep
+
+This needs an assistant that can run a task on a schedule.
 
 Copy this
 
 ```
-Set up a weekly task called 'Unsubscribe sweep'. Once a week, find new marketing senders in my connected email that I never open and add them to a list for me to approve. Unsubscribe me only from senders I've approved. Never touch bills, delivery notices, security alerts or booking confirmations, do not delete or archive any emails, and leave any sender you're unsure about. Send me one short summary: what was removed, what is stuck and why, and any new senders waiting for my yes. Show me proof the task is scheduled and how often it runs, then check in.
+Set up a weekly task called 'Unsubscribe sweep'. Once a week, find new marketing senders in my email whose emails I leave unread. Leave out banks, bills, deliveries, security alerts and anyone I've emailed. Show me the new ones and wait for my ticks. Unsubscribe only from the ones I tick, and only for brands I recognise. Don't click anything from unknown senders, and don't delete or archive anything. Tell me what was removed, and what is stuck and why. Show me proof the task is scheduled and how often it runs.
 ```
 
 **Check how often it really runs.** Our "weekly" sweep ran 19 times in seven days after its timing changed. If yours runs more often than you asked, pause the task and use the prompt at the top of the page when you want a sweep.
@@ -93,24 +119,17 @@ What it finds
 - **Then a stuck list:** broken links, no one-click, or "sign in to change preferences".
 - **Some left alone on purpose:** senders that mix offers with order updates.
 
+A failed unsubscribe fails quietly and the mail keeps coming, so ask for the stuck list.
+
 -
 
 ## What does a good result look like?
 
 Example only, made up to show the format:
 
-- **Unsubscribed (9 you approved).**
+- **Unsubscribed (9 you ticked).**
 - **Stuck (3):** a supermarket (sign in needed), a phone shop (link broken), a cinema (no one-click).
 - **Left alone (2):** offers mixed with delivery updates.
-- **New this week:** 4 senders. Approve any?
-
--
-
-Check it
-
-## Is it safe to let an assistant unsubscribe for me?
-
-Safer with the approval step: you check every sender, and the prompts tell it to leave service mail alone.
 
 -
 
@@ -118,27 +137,27 @@ You decide
 
 ## Next: the price-drop watch
 
-A daily price watch on total cost, not sticker price. **[Read the price-drop watch →](https://lefttoit.com/guides/price-drop-watch/)**
+Bought something online? Your assistant can check whether the price drops while you can still return it. **[Read the price-drop watch →](https://lefttoit.com/guides/price-drop-watch/)**
 
 ## FAQ
 
 **Will it unsubscribe me from things I need?**
 
-It shouldn't, if you check each sender before approving. The service mail rule is an instruction, not a lock.
+It shouldn't, if you check the list before you tick. Leaving out bills and alerts is an instruction to the AI, not a lock, and it can misjudge a sender.
 
 **Does it delete my emails?**
 
-It shouldn't: both prompts tell it not to delete or archive any email.
+It shouldn't: both sets of words tell it not to delete.
 
 **Do I need Muse?**
 
-We have only tested Muse. Another assistant needs to read email and use a browser, and to schedule for the weekly version.
+No. An AI that can read your email can make the list. Muse ran our real sweep. We also tried the first prompt once in Claude, on 22 December 2026, with a made-up mailbox. It listed the right senders, warned us off a scam one and gave us the unsubscribe links to open ourselves, because it had no browser.
 
 **Checked today, 22 Dec:** Muse's sign-up page works.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, up to a usage limit, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -165,17 +184,17 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 **19** runs in 7 days by our "weekly" sweep after its timing changed: check yours
 
-**TL;DR:** A weekly sweep that unsubscribes you from junk mail.
+**TL;DR:** Your AI finds the marketing senders you leave unread, shows you the list, and helps you unsubscribe from the ones you tick.
 
 **More**
 
-Muse, Meta's AI assistant, can sweep your inbox once a week: it groups the marketing mail you never open by sender, unsubscribes from the ones you approve, leaves bills, deliveries and security alerts alone (that's the rule you give it), and hands you a short "stuck list" of the senders it couldn't finish.
+It needs to be able to read your email and, to unsubscribe for you, use a browser.
 
-Time About 2 minutes to paste, then once a week
+Time About 2 minutes to paste
 
-Needs Your email connected (every inbox you actually use)
+Needs An AI that can read your email. To unsubscribe for you, it also needs a browser it can use
 
-Cost Muse is free for UK adults 18+, with a usage limit and optional paid plans
+Cost Muse is free up to a usage limit
 
 More guides
 
@@ -187,7 +206,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -304,6 +323,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 

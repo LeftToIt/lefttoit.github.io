@@ -1,3 +1,5 @@
+Ad: this page carries our referral code or paid links, each marked Ad.
+
 Source: https://lefttoit.com/phone/contract-ended/
 Updated: 2026-12-22
 
@@ -31,6 +33,10 @@ What kind of plan?
 
 When did you join or last upgrade with Three?
 
+When did you join or last upgrade with EE?
+
+When did you join or last upgrade with Vodafone?
+
 Cheapest deals we verified for your data and contract length. 36 deals from 10 providers checked 22 Dec 2026.
 
 **How we compare prices**
@@ -55,6 +61,8 @@ Cheapest verified offers |
 - Text **PAC to 65075** free to keep your number. The code lasts 30 days.
 - Check your minimum term and any exit fee before switching.
 -
+
+Switching to Vodafone or Three? New customers can get cash with our referral links: Ad [Vodafone](https://aklam.io/ke1R4CuM) , up to £50 cash (or [go direct](https://www.vodafone.co.uk/)); Ad [Three](https://aklam.io/qg8821fc) , usually £20 cash on a monthly SIM (or [go direct](https://www.three.co.uk/)). We get a reward too. It doesn’t change our ranking.
 
 **Switch in four steps**
 

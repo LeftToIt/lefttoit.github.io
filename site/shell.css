@@ -994,6 +994,7 @@ html body main .lti-dots-ask{margin:0 0 20px}
 html body main .lti-dots-ask .lti-action-h{margin:0 0 4px}
 html body main .lti-dots-ask .lti-dots-note{font-size:14px;line-height:1.4;margin:0 0 6px}
 html body main .lti-dots-ask .copy{margin:0}
+@media(min-width:561px){html body main #prompt>.lti-dots-note{margin:12px 0 0}}   /* the line under the prompt: clear of the copy box when the "Read the whole prompt" button is hidden (22 Dec 2026) */
 
 /* 14 Dec 2026 (owner: "find all the things within a page"): desktop drop-downs under the main links, "On this page" lists */
 .lti-dd{display:none}

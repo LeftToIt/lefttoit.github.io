@@ -41,7 +41,7 @@ We haven't tried this prompt yet, so open the email behind each line before you 
 
 It may not have been sent yet, or it may sit in your online account rather than your inbox. Sign in and look for your contract summary or latest bill, or ask the firm. Run the prompt again in February and March.
 
-For phone, broadband and pay TV, check what you agreed when you signed up. Under [Ofcom's rules](https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/ofcom-bans-mid-contract-price-rises-linked-to-inflation), a price rise written into a contract from 17 January 2025 has to be shown in pounds and pence when you sign up. An older contract may still give the rise as a percentage or an inflation link, so ask the firm what that means in pounds.
+For phone, broadband and pay TV, check what you agreed when you signed up. Under [Ofcom's rules](https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/ofcom-bans-mid-contract-price-rises-linked-to-inflation), a price rise written into a contract from 17 January 2025 has to be shown in pounds and pence when you sign up. An older contract may still mention a percentage or inflation. The big phone and broadband groups [agreed that April 2026 would be the last rise set that way](https://www.gov.uk/government/publications/telecoms-consumer-charter/telecoms-consumer-charter), so ask the firm for your new figure in pounds.
 
 -
 
@@ -69,7 +69,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/april-bill-rises/ and do this task for me: Phone, energy, council tax. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/april-bill-rises/ and do this task for me: April bill rises. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -100,7 +100,7 @@ More guides
 
 [Related Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
 
-**Show all 70**
+**Show all 71**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -221,6 +221,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
+
+[Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
