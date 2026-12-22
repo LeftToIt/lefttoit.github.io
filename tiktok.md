@@ -103,9 +103,9 @@ Ad [Lovable, 10 free credits](https://lovable.dev/invite/EJJ327N)
 
 Ad [Tapo, £5 off a first £40 order](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
 
-[or go to Tapo directly](https://www.tapo.com/uk/) **You get £5 off a first order of £40 or more, plus 1,000 Tapo points** with our link. Direct: nothing extra. Smart home kit (cameras, plugs, bulbs). New customers, first order of £40 or more: enter the code at checkout. We each get 1,000 Tapo points too. **FRIEND-UU53UU7QYPGN**[Copy code and open site (Ad)](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
+[or go to Tapo directly](https://uk.store.tapo.com/) **You get £5 off a first order of £40 or more, plus 1,000 Tapo points** with our link. Direct: nothing extra. Smart home kit (cameras, plugs, bulbs). New customers, first order of £40 or more: enter the code at checkout. We each get 1,000 Tapo points too. **FRIEND-UU53UU7QYPGN**[Copy code and open site (Ad)](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
 
-[or go to Tapo directly](https://www.tapo.com/uk/) https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/
+[or go to Tapo directly](https://uk.store.tapo.com/) https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/
 
 Ad [Myprotein refer-a-friend, code DAN-R24G](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G)
 

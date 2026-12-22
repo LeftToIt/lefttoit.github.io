@@ -51,7 +51,7 @@ The problem
 
 ## What is still waiting to be claimed?
 
-On 22 Dec 2026, [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) lists about £83 in UK sign-up bonuses plus extra perks. That is a ceiling, not a typical amount: it assumes you haven't claimed any and meet every condition, and it shrinks as you tick what you already use. How it breaks down: the four biggest add up to about £80: **up to £50 cash from Vodafone** (for new customers who buy an eligible product through the link; the amount depends on the product, and it is paid after the order is confirmed and the cooling-off period has passed; we count only the biggest mobile deal and the biggest travel eSIM deal), **a £10 Quidco bonus** once you have £5 of confirmed cashback from your own purchases, **£15 off a first Myprotein order** of £45 or more and **£5 off a first Tapo order** of £40 or more. About £2.50 off a first Airalo eSIM brings it to about £83. Proton credit (US$20 on a paid plan) and Dropbox storage are perks, not cash, and are not counted.
+On 22 Dec 2026, [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) lists about £83 in UK sign-up bonuses plus extra perks. That is a ceiling, not a typical amount: it assumes you haven't claimed any and meet every condition, and it shrinks as you tick what you already use. The total counts one mobile deal, so it leaves out Three's £20 or so. The four biggest that count add up to about £80: **up to £50 cash from Vodafone** (for new customers who buy an eligible product through the link; the amount depends on the product, and it is paid after the order is confirmed and the cooling-off period has passed; we count only the biggest mobile deal and the biggest travel eSIM deal), **a £10 Quidco bonus** once you have £5 of confirmed cashback from your own purchases, **£15 off a first Myprotein order** and **£5 off a first Tapo order** of £40 or more. About £2.50 off a first Airalo eSIM brings it to about £83. Proton credit (US$20 on a paid plan) and Dropbox storage are perks, not cash, and are not counted.
 
 Vodafonecash
 
@@ -91,7 +91,7 @@ Examples, checked on 22 Dec 2026:
 
 - **Vodafone:** up to £50 cash each when a new customer buys an eligible product through the link ([offer](https://www.vodafone.co.uk/refer-a-friend), [how it works](https://www.vodafone.co.uk/help/account/refer-a-friend))
 - **Quidco:** £10 for the new member after £5 of confirmed cashback; gift cards, bonus promotions and no-spend offers don't count ([Quidco's refer a friend page](https://www.quidco.com/article/refer-a-friend/))
-- **Myprotein:** you get £15 off your first order of £45 or more; we get £15 credit once you spend £45 ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list))
+- **Myprotein:** you get £15 off your first order; we get £15 credit once you spend £45. Check the basket shows the £15 before you pay ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list))
 - **Tapo:** £5 off a first order of £40 or more (Tapo's terms are under Refer A Friend at the foot of [uk.store.tapo.com](https://uk.store.tapo.com/))
 - **Airalo:** about £2.50 off your first eSIM for new customers who type a referral code at checkout ([airalo.com/refer-and-earn](https://www.airalo.com/refer-and-earn))
 - **Proton:** US$20 of Proton credit each on an eligible paid plan ([proton.me/support/referral-program](https://proton.me/support/referral-program))
@@ -168,13 +168,17 @@ Cost Free; no sign-up with us (each firm has its own)
 
 More guides
 
-[Next in the story Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
+[Related Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Related Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Related 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -200,6 +204,8 @@ More guides
 
 [Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
+[Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
+
 [Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
@@ -222,11 +228,7 @@ More guides
 
 [Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
 
-[Guide Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
-
 [Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
-
-[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
 [Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
@@ -264,13 +266,13 @@ More guides
 
 [Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
 
-[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
-
 [Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 
 [Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
@@ -278,9 +280,19 @@ More guides
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

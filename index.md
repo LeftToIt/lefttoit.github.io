@@ -202,17 +202,21 @@ To search your inbox, your assistant needs email access you approve. If it canno
 
 It digs, you decide
 
-### Ours searched three inboxes, three years back.
+### Ours found £54.96 in train refunds we had never claimed.
 
-How it goes. Our real result: £54.96, paid
-
-- You
-
-Search my email from the last 3 years for money I'm owed: refunds, cashback, delay pay. Show the proof.
+How it went, in short. Our real result: £54.96, paid
 
 - Muse
 
-Searching 3 inboxes, 3 years back
+Want me to look through your email for money you're owed?
+
+- You
+
+Yes please.
+
+- Muse
+
+Searching your email
 
 - Muse
 
@@ -222,7 +226,7 @@ Two late trains you never claimed:
 
 - GWR, another late trainDelay Repay, email attached **£18.32**
 
-Other refunds: all paid. Draft both claims? You see them before they go.
+Want me to draft both claims? You see them before they go.
 
 - You
 
@@ -292,11 +296,11 @@ Pick one.
 
 ### What is Left To It?
 
-Free UK guides that hand money admin to the AI assistant on your phone. Each gives you the exact prompt and what really happened. One found £54.96 of train delay pay we had never claimed; GWR has since paid it.
+Free UK guides that hand money admin to the AI assistant on your phone. Each gives you the exact prompt and what really happened. Muse offered to check our email and found £54.96 of train delay pay we had never claimed; GWR has since paid it.
 
 ### Which assistant do I need?
 
-Any that can read your email, for this one: Muse (Meta's AI assistant, free for UK adults 18+), Claude or Gemini.
+Any that can read your email, for this one: Muse (Meta's AI assistant, free for UK adults 18+), Claude, Gemini or ChatGPT. What each can reach depends on your plan. If yours can't read email, paste the emails in.
 
 ### Is it safe to let it read my email?
 

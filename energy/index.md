@@ -131,10 +131,8 @@ Every checker here takes its settings in the link and shows its results as JSON 
 
 ```
 
-**Next:**[Check every Octopus tariff on your use](https://lefttoit.com/energy/tariff/)
+**Done? Next:**[Has your supplier missed a deadline?](https://lefttoit.com/guides/energy-supplier-compensation/)
 
-[Today's cheapest hours](https://lefttoit.com/energy/agile-today/)
-
-[How to switch (Ofgem)](https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/switch-your-home-energy-supplier)
+[£100 energy payment: who gets it](https://lefttoit.com/guides/household-energy-payment/)
 
 > This page is an interactive checker that works in the browser. Assistants can set it up by link: see https://lefttoit.com/energy/tools.json.

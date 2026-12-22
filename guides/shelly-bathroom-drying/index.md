@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/shelly-bathroom-drying/
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 Left To It guide · written with AI help
 
@@ -8,12 +8,12 @@ Left To It guide · written with AI help
 Compare how quickly your bathroom dries with different ventilation habits.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings. Show me what you found and check in with me before you act.
+Use only what I paste. A file I attach counts too. Don’t open links, sign in, or change or control any devices. Here are humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings. Show me what you found and check in with me before you act.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-bathroom-drying/#prompt)
 
-[Try it over a](https://lefttoit.com/guides/shelly-bathroom-drying/#try-it-over-a-few-showers)
+[Run the test](https://lefttoit.com/guides/shelly-bathroom-drying/#try-it-over-a-few-showers)
 
 [FAQ](https://lefttoit.com/guides/shelly-bathroom-drying/#faq-2)
 
@@ -27,11 +27,11 @@ Use only what I paste. Don’t open links, sign in, or change or control any dev
 
 ## Before you start
 
-Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
+Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs. First take out names, addresses, phone numbers, network names and device ID numbers.
 
 We’d like to know whether our bathroom clears quicker with the extractor running longer or the window open a crack. A steamy mirror tells us what’s happening now. It doesn’t tell us which option gets the room back to normal sooner.
 
-A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) can give you temperature and humidity readings to compare. **This is a test plan, not a result from our house.** The sensor does the measuring. Your AI assistant does the comparing: you paste in the readings and your notes from each shower, and it works out which option got humidity back to normal sooner. It reads only what you paste. It doesn't control the fan, the window or anything else.
+A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) can give you temperature and humidity readings to compare. **This is a test plan, not a result from our house.** The sensor does the measuring. Your AI assistant does the comparing: in the Shelly app, open the sensor’s humidity chart and tap Export .csv, then attach that file with your notes from each shower, and it works out which option got humidity back to normal sooner. It reads only what you paste. It doesn't control the fan, the window or anything else.
 
 -
 
@@ -41,7 +41,7 @@ A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) 
 - **Record humidity before each shower.** Note the shower’s approximate length, when it ends and what you did afterwards. For one set of trials, run the extractor for longer using its existing controls, with the window shut. For another, keep the extractor on its normal run and open the window a crack, if that’s safe. Keep everything else the same, so the only difference is the fan or the window.
 - **Repeat each option.** Compare showers of roughly the same length in similar conditions. Use the same rule as the prompt: the time until humidity is back within five percentage points of its pre-shower level. The option that gets there sooner on repeat showers wins. If there was no observed return during the trial, say so rather than guessing.
 
-A battery sensor doesn’t report every second, so a flat line can be an old reading. If the room recovered between reports, give a time range instead of an exact minute. This is a comparison of ventilation habits, not a diagnosis of damp or mould.
+On batteries, the Shelly H&T Gen3 normally sends a reading only when humidity changes by 5% or two hours have passed. That is too coarse for this test. Before you start, open the sensor’s settings in the Shelly app and set Humidity Threshold to 1. This may use the batteries faster. If the room still recovered between two readings, give a time range instead of an exact minute. This is a comparison of ventilation habits, not a diagnosis of damp or mould.
 
 ## FAQ
 
@@ -63,7 +63,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings. Show me what you found and check in with me before you act.
+Use only what I paste. A file I attach counts too. Don’t open links, sign in, or change or control any devices. Here are humidity and temperature readings, shower end times, and fan and window notes. Compare each trial with its pre-shower baseline. As a comparison rule, use the time until humidity is within five percentage points of its starting level. Tell me which option got there sooner on repeat trials, and which trials are too sparse or too different to compare. Use the last reading above the band and the first one in it to give a time range if both exist. Flag a later rebound; don’t call one sample sustained drying or guess if there is no bracket. Don’t diagnose damp or mould, and don’t change any settings. Show me what you found and check in with me before you act.
 
 ## Get next week's task.
 
@@ -80,17 +80,21 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 Choose one dry spot, then log a few similar showers before changing your usual routine. [Next: Test your leak alert](https://lefttoit.com/guides/shelly-leak-sensor-test/).
 
-Updated 21 Dec 2026
+Updated 22 Dec 2026
 
 More guides
 
-[Next in the story Does your Shelly leak sensor reach your phone? Your AI assistant checks](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+[Related Does your Shelly leak sensor reach your phone? Your AI assistant checks](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+
+[Related A Shelly window sensor and your AI assistant show if you heat the outdoors](https://lefttoit.com/guides/shelly-window-open-heating/)
+
+[Related Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -152,8 +156,6 @@ More guides
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
-[Guide A Shelly window sensor and your AI assistant show if you heat the outdoors](https://lefttoit.com/guides/shelly-window-open-heating/)
-
 [Guide Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
 
 [Guide Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
@@ -169,8 +171,6 @@ More guides
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
 [Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
-
-[Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
 [Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
 
@@ -188,15 +188,27 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

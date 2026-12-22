@@ -1,7 +1,7 @@
 Source: https://lefttoit.com/flight-delay/
 Updated: 2026-12-22
 
-# Get up to £520 back for a late flight
+# How much is your late flight worth? Up to £520
 
 Landed 3+ hours late? Pick your flight to see what you're owed under UK law.
 
@@ -15,7 +15,7 @@ Landed 3+ hours late? Pick your flight to see what you're owed under UK law.
 
 [Ask your own assistant](https://lefttoit.com/flight-delay/#ask-your-own-assistant)
 
-[Copy the AI prompt](https://lefttoit.com/guides/flight-delay-claim/)
+[Get the AI prompt](https://lefttoit.com/guides/flight-delay-claim/)
 
 -
 
@@ -108,7 +108,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Look at lefttoit.com/flight-delay/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
+Read lefttoit.com/flight-delay/, then search my email for flights in the last six years (five from Scotland) that landed 3 or more hours late, work out what each one owes me and draft the claims for me to check. Check in with me before you buy, switch or send anything.
 
 **Next:**[Draft a flight delay claim](https://lefttoit.com/guides/flight-delay-claim/)
 

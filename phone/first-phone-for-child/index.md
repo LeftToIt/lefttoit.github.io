@@ -98,12 +98,4 @@ My child is getting their first phone. Use lefttoit.com/phone/first-phone-for-ch
 
 Checked 22 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
 
-## Ask your own assistant
-
-Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
-
-**See the prompt**
-
-Look at lefttoit.com/phone/first-phone-for-child/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
-
 **Done? Next:**[Compare SIM-only plans](https://lefttoit.com/phone/)

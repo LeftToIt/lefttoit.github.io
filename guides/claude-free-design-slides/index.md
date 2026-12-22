@@ -11,11 +11,13 @@ Copy this into your assistant
 
 Copy this
 
-Make an A5 flyer for a fair at a primary school. Saturday 10am to 1pm, raffle, cake stall, tombola. Bright, readable from across a room. Show me a draft and check in …
+Make an A5 flyer for a fair at [school or place] on [date], [start time] to [end time], with [raffle, cake stall, tombola]. Bright, readable from across a room. Show me …
 
 ```
-Make an A5 flyer for a fair at a primary school. Saturday 10am to 1pm, raffle, cake stall, tombola. Bright, readable from across a room. Show me a draft and check in with me before you finish.
+Make an A5 flyer for a fair at [school or place] on [date], [start time] to [end time], with [raffle, cake stall, tombola]. Bright, readable from across a room. Show me a draft and check in with me before you finish.
 ```
+
+Paste it, then change the words in [square brackets] to yours before you send.
 
 Until recently, asking an AI assistant for a flyer meant getting a block of text back and then spending twenty minutes in Word or Canva making it look like a flyer, which rather defeated the point. Anthropic, the company behind the Claude assistant, now lists its Design, Slides and Docs tools on the free plan. This article explains what they do and gives you five prompts to try them on everyday tasks.
 
@@ -25,7 +27,7 @@ Updated 22 Dec 2026
 
 [What the three tools do](https://lefttoit.com/guides/claude-free-design-slides/#what-the-three-tools-do)
 
-[Five things to try](https://lefttoit.com/guides/claude-free-design-slides/#five-things-to-try-this-week)
+[Five to try](https://lefttoit.com/guides/claude-free-design-slides/#five-things-to-try-this-week)
 
 [What free doesn't cover](https://lefttoit.com/guides/claude-free-design-slides/#what-free-doesn-t-cover)
 
@@ -68,7 +70,7 @@ Five slides pitching my dog-walking service to my street: what I offer, prices, 
 Copy this
 
 ```
-My broadband was off completely from 3 to 7 November. I reported it on 3 November. Write a polite, firm letter asking what compensation I'm owed, and whether my provider is in Ofcom's automatic compensation scheme. Show me the letter and check in with me before I send it.
+My broadband was off completely from [date] to [date]. I reported it to [provider] on [date]. Write a polite, firm letter asking what compensation I'm owed, and whether my provider is in Ofcom's automatic compensation scheme. Show me the letter and check in with me before I send it.
 ```
 
 (Under that scheme, providers that have signed up pay £10.34 a day once a total loss of service goes unfixed for two full working days after you report it.)
@@ -78,7 +80,7 @@ My broadband was off completely from 3 to 7 November. I reported it on 3 Novembe
 Copy this
 
 ```
-Turn these notes into a one-page UK CV. Plain layout, no photo, no date of birth. Show me what you made and check in with me before you finish.
+Turn these notes into a one-page UK CV: [paste your work history, dates, skills and qualifications]. Don't invent anything; ask me about gaps. Plain layout, no photo, no date of birth. Show me what you made and check in with me before you finish.
 ```
 
 **A family budget.**
@@ -93,7 +95,7 @@ A simple monthly budget document with income, bills, food, kids and savings, and
 
 ## What free doesn't cover
 
-The free plan uses Claude's everyday models, called Sonnet and Haiku, with usage limits that apply every five hours and every week. Claude Pro ($20 a month, or $17 a month billed yearly, plus VAT: about £19, or £16 a month billed yearly, at the 22 December 2026 exchange rate) adds Opus, its stronger model, plus Research mode and the tools that work in your browser. For a flyer a month, free is plenty.
+The free plan uses Claude's everyday models, called Sonnet and Haiku, with usage limits that apply every five hours and every week. Claude Pro ($20 a month, or $17 a month billed yearly, plus VAT: about £19, or £16 a month billed yearly, at the 22 December 2026 exchange rate) adds Opus, its stronger model, plus Research mode and Claude in Chrome, which clicks around websites for you. For a flyer a month, free is plenty.
 
 -
 
@@ -117,7 +119,7 @@ Yes. Anthropic lists Claude Design, which makes one-page visual work such as a f
 
 **What doesn't Claude's free plan cover?**
 
-It uses Claude's everyday models, with usage limits that apply every five hours and every week. Opus, Research mode and the tools that work in your browser need Claude Pro.
+It uses Claude's everyday models, with usage limits that apply every five hours and every week. Opus, Research mode and Claude in Chrome, which clicks around websites for you, need Claude Pro.
 
 **Can Claude write a broadband compensation letter?**
 
@@ -148,17 +150,19 @@ Sources, checked 22 Dec 2026: [Claude pricing](https://claude.com/pricing), [Cla
 
 More guides
 
-[Next in the story How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+[Related How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+
+[Related Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+
+[Related Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 56**
-
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
-
-[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
 [Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
@@ -179,8 +183,6 @@ More guides
 [Guide Up to about £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
 
 [Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
-
-[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
@@ -252,15 +254,27 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

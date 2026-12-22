@@ -7,7 +7,7 @@ Part 2 · Secret menu, entry 5 · written with AI help (Claude)
 
 # A weekly junk mail sweep that asks before it unsubscribes
 
-Your assistant unsubscribes and clears it every week.
+Your assistant lists the senders you never open and unsubscribes from the ones you approve.
 
 Copy this into your assistant
 
@@ -75,7 +75,7 @@ Copy this
 Set up a weekly task called 'Unsubscribe sweep'. Once a week, find new marketing senders in my connected email that I never open and add them to a list for me to approve. Unsubscribe me only from senders I've approved. Never touch bills, delivery notices, security alerts or booking confirmations, do not delete or archive any emails, and leave any sender you're unsure about. Send me one short summary: what was removed, what is stuck and why, and any new senders waiting for my yes. Show me proof the task is scheduled and how often it runs, then check in.
 ```
 
-**Check how often it really runs.** Our "weekly" sweep ran 19 times in seven days after its timing changed. If yours runs more often than you asked, pause the task and run Level 1 by hand.
+**Check how often it really runs.** Our "weekly" sweep ran 19 times in seven days after its timing changed. If yours runs more often than you asked, pause the task and use the prompt at the top of the page when you want a sweep.
 
 -
 
@@ -173,13 +173,17 @@ Cost Muse is free for UK adults 18+, with a usage limit and optional paid plans
 
 More guides
 
-[Next in the story The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+[Related Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Related Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Related Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
-
-[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -203,8 +207,6 @@ More guides
 
 [Guide We have a big solar battery and were still paying in October](https://lefttoit.com/guides/solar-battery-predbat/)
 
-[Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
-
 [Guide Up to about £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
 
 [Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
@@ -214,8 +216,6 @@ More guides
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
 [Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
-
-[Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
 [Guide Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
 
@@ -230,8 +230,6 @@ More guides
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
 [Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
-
-[Guide Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
 
 [Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
 
@@ -269,6 +267,8 @@ More guides
 
 [Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
+[Guide The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
 [Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
 
 [Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
@@ -277,15 +277,27 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

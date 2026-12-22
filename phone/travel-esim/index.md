@@ -223,14 +223,6 @@ Free · Oldest price check 22 Dec 2026 · Map: Natural Earth
 
 Checked 22 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
 
-## Ask your own assistant
-
-Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
-
-**See the prompt**
-
-Look at lefttoit.com/phone/travel-esim/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
-
 **Done? Next:**[Check the Airalo referral offer](https://lefttoit.com/guides/airalo-referral-code/)
 
 [Compare UK SIM-only plans](https://lefttoit.com/phone/)

@@ -65,7 +65,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Look at lefttoit.com/prompt-maker/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
+Read lefttoit.com/prompt-maker/, then ask me which task I want done and write me the prompt for it. Check in with me before you buy, switch or send anything.
 
 **Next:**[Tasks it won't suggest](https://lefttoit.com/guides/secret-menu/)
 

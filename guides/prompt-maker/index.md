@@ -31,11 +31,11 @@ Pick a task, then tap three choices (the rules) and copy a prompt for your assis
 
 [Copy the prompt](https://lefttoit.com/guides/prompt-maker/#copy-the-prompt)
 
-[What does the prompt](https://lefttoit.com/guides/prompt-maker/#what-does-the-prompt-maker-build)
+[What it builds](https://lefttoit.com/guides/prompt-maker/#what-does-the-prompt-maker-build)
 
-[How is each assistant's](https://lefttoit.com/guides/prompt-maker/#how-is-each-assistant-s-prompt-formatted)
+[Prompt formats](https://lefttoit.com/guides/prompt-maker/#how-is-each-assistant-s-prompt-formatted)
 
-[Where does what I](https://lefttoit.com/guides/prompt-maker/#where-does-what-i-pick-go)
+[Your privacy](https://lefttoit.com/guides/prompt-maker/#where-does-what-i-pick-go)
 
 [Next: build your prompt now](https://lefttoit.com/guides/prompt-maker/#next-build-your-prompt-now)
 
@@ -53,7 +53,7 @@ A shortcut first: this one prompt asks your assistant to choose the task for you
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/prompt-maker/#prompt)
 
-Paste that into Muse, Meta's AI assistant ([muse.ai](https://muse.ai/); free to use for UK adults aged 18 and over, with optional subscription plans for more usage, per Meta's UK launch announcement of 23 November 2026, “Introducing Muse in the UK”), ChatGPT ([chatgpt.com](https://chatgpt.com/)), Claude ([claude.ai](https://claude.ai/new)) or Gemini ([gemini.google.com](https://gemini.google.com/app)). Or build your own prompt for one task on **[lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/)**.
+Paste that into Muse, Meta's AI assistant ([muse.ai](https://muse.ai/); [free up to a usage limit](https://www.meta.com/en-gb/help/subscriptions/1021145227643680/), with optional paid plans, for UK adults aged 18 and over, per Meta's UK launch announcement of 23 November 2026), ChatGPT ([chatgpt.com](https://chatgpt.com/)), Claude ([claude.ai](https://claude.ai/new)) or Gemini ([gemini.google.com](https://gemini.google.com/app)). Or build your own prompt for one task on **[lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/)**.
 
 -
 
@@ -137,7 +137,7 @@ No. It only covers the 19 tasks Left To It has a guide for (plus a link to five 
 
 **Do I need a paid assistant?**
 
-No. Muse is free to use in the UK for adults aged 18 and over, with optional subscription plans for more usage (Meta's UK launch announcement of 23 November 2026, “Introducing Muse in the UK”), and the prompt maker also formats prompts for ChatGPT, Claude and Gemini.
+No. Muse is [free up to a usage limit](https://www.meta.com/en-gb/help/subscriptions/1021145227643680/), with optional paid plans, for UK adults aged 18 and over (Meta's UK launch announcement of 23 November 2026), and the prompt maker also formats prompts for ChatGPT, Claude and Gemini.
 
 **Will the assistant buy or send anything without asking?**
 
@@ -147,13 +147,15 @@ Updated 22 Dec 2026
 
 More guides
 
-[Next in the story Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+[Related Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
 
-[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
+[Related Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
-[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+[Related How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
-**Show all 56**
+[Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+**Show all 62**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -166,8 +168,6 @@ More guides
 [Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
 [Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
-
-[Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
 [Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
 
@@ -251,15 +251,27 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

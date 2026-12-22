@@ -31,8 +31,6 @@ Make this an ongoing dot and run it now, then again each month. Search my email 
 
 [The problem](https://lefttoit.com/guides/side-income-tax-return/#problem)
 
-[The problem](https://lefttoit.com/guides/side-income-tax-return/#problem)
-
 [You decide](https://lefttoit.com/guides/side-income-tax-return/#decide)
 
 [Key facts](https://lefttoit.com/guides/side-income-tax-return/#facts)
@@ -70,7 +68,7 @@ If a site reports you to HMRC, it gives you a copy. It covers January to Decembe
 
 ## I missed the 5 October date. What now?
 
-Register now. You then have 3 months from the date on HMRC's letter or email to send the return, but the tax is still due by 31 January 2027 ([deadlines](https://www.gov.uk/self-assessment-tax-returns/deadlines), checked 22 Dec). If you register after 5 October and have not paid all of it by 31 January, you can get a failure to notify penalty, based on the amount still to pay ([penalties](https://www.gov.uk/self-assessment-tax-returns/penalties), checked 22 Dec).
+5 October 2026 was the date to tell HMRC you need to send a tax return for 2025 to 2026. If you haven't, [register for Self Assessment on GOV.UK](https://www.gov.uk/register-for-self-assessment) now. You then have 3 months from the date on HMRC's letter or email to send the return, but the tax is still due by 31 January 2027 ([deadlines](https://www.gov.uk/self-assessment-tax-returns/deadlines), checked 22 Dec). If you register after 5 October and have not paid all of it by 31 January, you can get a failure to notify penalty, based on the amount still to pay ([penalties](https://www.gov.uk/self-assessment-tax-returns/penalties), checked 22 Dec).
 
 -
 
@@ -122,7 +120,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/side-income-tax-return/ and do this task for me: Let your AI assistant add up your sales before the tax…. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/side-income-tax-return/, then add up my sales and gig payments from 6 April 2025 to 5 April 2026 and list any missing records. Check in with me before you buy, switch or send anything.
 
 ## Get next week's task.
 
@@ -153,13 +151,19 @@ Cost Muse is free for UK adults 18+
 
 More guides
 
-[Next in the story Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
+[Related Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Related Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
+[Related Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+
+**Show all 62**
+
+[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
-
-**Show all 56**
 
 [Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
@@ -239,8 +243,6 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
-
 [Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
 [Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
@@ -259,13 +261,21 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
-[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
 
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 
@@ -274,3 +284,5 @@ More guides
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Find money you're owed](https://lefttoit.com/guides/find-money-owed/)
+
+[Married? Check Marriage Allowance](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)

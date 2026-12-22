@@ -35,9 +35,9 @@ Updated 22 Dec 2026
 
 GOV.UK calls the calculators it lists free and anonymous. Your assistant sends nothing until you say go.
 
-[How do I check](https://lefttoit.com/guides/benefits-grants-check/#how-do-i-check-what-i-m-entitled-to)
+[Check yours](https://lefttoit.com/guides/benefits-grants-check/#how-do-i-check-what-i-m-entitled-to)
 
-[Who gets the Warm](https://lefttoit.com/guides/benefits-grants-check/#who-gets-the-warm-home-discount)
+[Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/#who-gets-the-warm-home-discount)
 
 [Next step](https://lefttoit.com/guides/benefits-grants-check/#next-step)
 
@@ -81,13 +81,13 @@ Watch my email for letters about my claims and the Warm Home Discount. Tell me w
 
 ## Who gets the Warm Home Discount?
 
-In England and Wales, you may qualify if on 23 August 2026 you or your partner got Universal Credit, Housing Benefit, income-related ESA or Pension Credit, your supplier is in the scheme and your name is on the electricity bill (GOV.UK, checked 22 Dec).
+In England and Wales, you may qualify if on 23 August 2026 you or your partner got Universal Credit, Housing Benefit, income-related ESA or Pension Credit, your supplier is in the scheme and your name, or your partner's, is on the electricity bill (GOV.UK, checked 22 Dec).
 
 - The letter window is late October 2026 to early January 2027.
 - If you qualify, your supplier takes it off your bill by 31 March 2027.
 - No letter by early January? Call the Warm Home Discount helpline, listed on [GOV.UK](https://www.gov.uk/the-warm-home-discount-scheme/get-help), before 26 February 2027.
 
-Scotland has its own rules: check the [GOV.UK page](https://www.gov.uk/the-warm-home-discount-scheme/if-you-live-in-scotland).
+Scotland has its own rules: check the [GOV.UK page](https://www.gov.uk/the-warm-home-discount-scheme/if-you-live-in-scotland). The Warm Home Discount isn't available in Northern Ireland; GOV.UK points to the Affordable Warmth scheme instead.
 
 -
 
@@ -156,13 +156,17 @@ Cost Free
 
 More guides
 
-[Next in the story Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+[Related £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
+
+[Related Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
+
+[Related Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
-
-[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -200,9 +204,9 @@ More guides
 
 [Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
-[Guide Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
-
 [Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
 [Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
 
@@ -234,8 +238,6 @@ More guides
 
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
-[Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
-
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
@@ -260,15 +262,25 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
-[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
 
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 
@@ -281,3 +293,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [GOV.UK: Warm Home Discount](https://www.gov.uk/the-warm-home-discount-scheme)
 
 [Check your energy bill](https://lefttoit.com/energy/)
+
+[£100 energy payment: who gets it](https://lefttoit.com/guides/household-energy-payment/)

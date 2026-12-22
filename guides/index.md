@@ -11,17 +11,17 @@ Left To It guides · written with AI help (Claude)
 
 [New to Muse](https://lefttoit.com/guides/#new-to-muse)
 
-[Which AI should you](https://lefttoit.com/guides/#which-ai-should-you-use-and-is-it-worth-paying-f)
+[Which AI?](https://lefttoit.com/guides/#which-ai-should-you-use-and-is-it-worth-paying-f)
 
 [Skill files for your assistant](https://lefttoit.com/guides/#skill-files-for-your-assistant)
 
 [Hand these to your assistant](https://lefttoit.com/guides/#hand-these-to-your-assistant)
 
-[Referral codes, with the](https://lefttoit.com/guides/#referral-codes-with-the-task-that-goes-with-them)
+[Referral codes](https://lefttoit.com/guides/#referral-codes-with-the-task-that-goes-with-them)
 
 [Where to begin](https://lefttoit.com/guides/#where-to-begin)
 
-[Car hire, solar and](https://lefttoit.com/guides/#car-hire-solar-and-a-battery)
+[Car hire and solar](https://lefttoit.com/guides/#car-hire-solar-and-a-battery)
 
 [Muse's secret menu](https://lefttoit.com/guides/#muse-s-secret-menu)
 
@@ -41,11 +41,20 @@ Right now
 
 ## For this time of year
 
-- [This month ### Turn your Christmas train tickets into a list of claims and… Christmas 2026 train late or cancelled? What you can claim during engineering works and strikes, when each operator starts paying.This month](https://lefttoit.com/guides/christmas-train-delays/)
+- [This month ### Phone, energy, council tax Copy one prompt to list April 2027 price rises from your own emails.This month](https://lefttoit.com/guides/april-bill-rises/)
+- [This month ### Turn your Christmas train tickets into a list of claims and… Christmas 2026 train late or cancelled? What you can claim, and when each operator starts paying.This month](https://lefttoit.com/guides/christmas-train-delays/)
 - [This month ### Your energy bill, HMRC letter or parking notice, in plain… Photograph a confusing letter or bill and get it in plain English.This month](https://lefttoit.com/guides/confusing-letter-or-bill/)
 - [This month ### Let your AI assistant check your payslips for three tax issues Three checks for money HMRC may owe you: Marriage Allowance, your tax code and uniform or work clothing relief.This month](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+**Show all 11**
+
+- [This month ### Seven dinners, one shopping list Stuck on what's for dinner? Copy a prompt and your AI assistant drafts seven dinners and one shopping list around your household.This month](https://lefttoit.com/guides/meal-plan-shopping-list/)
+- [This month ### Signed up before 1 January? The new subscription rules… UK subscription rules apply from 1 January 2027, to new sign-ups only.This month](https://lefttoit.com/guides/new-subscription-rules/)
+- [This month ### Parcel never turned up? Your assistant finds the order and… Parcel not arrived? Copy a prompt and your assistant finds the order, checks when it was due and drafts the message to the shop.This month](https://lefttoit.com/guides/parcel-not-arrived/)
 - [This month ### Your Christmas return window may close before Christmas Christmas present to return? Online orders give 14 days to cancel, faulty goods 30 days for a refund.This month](https://lefttoit.com/guides/return-refund-deadlines/)
-- [This month ### Let your AI assistant add up your sales before the tax deadline Side income from selling or gigs over £1,000 in a tax year? The 31 January deadline, what counts.This month](https://lefttoit.com/guides/side-income-tax-return/)
+- [This month ### Selling an old phone Old phone in a drawer? Copy a prompt and your AI assistant makes a wipe checklist for your model and compares buyers' offers.This month](https://lefttoit.com/guides/sell-old-phone/)
+- [This month ### Let your AI assistant add up your sales before the tax deadline Sold things or did gigs for over £1,000 in a tax year? What counts, and the 31 January deadline.This month](https://lefttoit.com/guides/side-income-tax-return/)
+- [This month ### Parcel missing or item faulty? Your assistant drafts the… Parcel never came or item broken? Copy a prompt and your assistant drafts the complaint using your UK consumer rights.This month](https://lefttoit.com/guides/write-a-complaint/)
 
 Start here
 
@@ -93,7 +102,7 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Bills ### Let an AI assistant fill in your council tax discount form Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
 - [Bills ### Car insurance renewal Our Admiral link. Since 1 Jan 2022 your renewal can't cost more than a new customer pays (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
 
-**Show all 24**
+**Show all 25**
 
 - [Bills ### Am I missing a benefit? Check, plus the £150 Warm Home Discount The Warm Home Discount is £150 off your electricity bill this winter (GOV.UK).Bills](https://lefttoit.com/guides/benefits-grants-check/)
 - [Travel ### Can my AI assistant shortlist hotels rated 8+ under budget? Our Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
@@ -111,8 +120,9 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Money back ### Check what your broadband provider owes you, in a minute Broadband down, engineer no-show or late start? Ofcom's scheme pays £10.34 a day, £32.31 a missed visit or £6.46 a day.Money back](https://lefttoit.com/guides/broadband-compensation/)
 - [Money back ### Energy supplier compensation Energy suppliers in England, Wales and Scotland owe £40 for each set deadline they miss, and £40 more if they pay late.Money back](https://lefttoit.com/guides/energy-supplier-compensation/)
 - [Bills ### Some water companies won't let you switch back from a meter Water meter switch-back rules, company by company for England and Wales, checked at source 22 Dec 2026.Bills](https://lefttoit.com/guides/water-meter-switch-back/)
-- [Money back ### Turn your Christmas train tickets into a list of claims and… Christmas 2026 train late or cancelled? What you can claim during engineering works and strikes, when each operator starts paying.Money back](https://lefttoit.com/guides/christmas-train-delays/)
-- [Bills ### Let your AI assistant add up your sales before the tax deadline Side income from selling or gigs over £1,000 in a tax year? The 31 January deadline, what counts.Bills](https://lefttoit.com/guides/side-income-tax-return/)
+- [Money back ### Turn your Christmas train tickets into a list of claims and… Christmas 2026 train late or cancelled? What you can claim, and when each operator starts paying.Money back](https://lefttoit.com/guides/christmas-train-delays/)
+- [Bills ### Signed up before 1 January? The new subscription rules… UK subscription rules apply from 1 January 2027, to new sign-ups only.Bills](https://lefttoit.com/guides/new-subscription-rules/)
+- [Bills ### Let your AI assistant add up your sales before the tax deadline Sold things or did gigs for over £1,000 in a tax year? What counts, and the 31 January deadline.Bills](https://lefttoit.com/guides/side-income-tax-return/)
 - [Bills ### April 2027 price rise Mobile and broadband early exit fees, provider by provider, with April 2027 price rises and when leaving is free.Bills](https://lefttoit.com/guides/leaving-contract-fees/)
 - [Bills ### £100 energy payment England's £100 Household Energy Payment: who gets it, who is paid automatically.Bills](https://lefttoit.com/guides/household-energy-payment/)
 
@@ -129,9 +139,9 @@ Start here
 
 ## Where to begin
 
-New to Muse? Start with the code and the tasks Muse offers itself.
+New to Muse? Start with the [invite code](https://lefttoit.com/guides/muse-invite-code/), then the tasks Muse offers itself.
 
-- [1 prompt old accounts in your inbox, with delete pages ### Old accounts sweep Our Proton referral link. A copy-and-paste prompt that has your AI assistant list every account that has your email.Privacy](https://lefttoit.com/guides/old-accounts-sweep/)
+- [2 prompts old accounts in your inbox, then their delete pages ### Old accounts sweep Our Proton referral link. A copy-and-paste prompt that has your AI assistant list every account that has your email.Privacy](https://lefttoit.com/guides/old-accounts-sweep/)
 - [12 tasks Muse offers you itself ### Muse's own menu of 12 tasks The 12 tasks Muse, Meta's AI assistant, offers you itself, on one page. One line each and a prompt that gets the most from it. UK.Part 1](https://lefttoit.com/guides/muse-menu/)
 
 Tasks and builds
@@ -159,7 +169,7 @@ What it can do but won't tell you. Each entry tested on our own Muse, with the r
 - [6 weeks early, on every renewal ### Muse starts on every renewal 6 weeks early A task for Muse, Meta's AI assistant: every contract from your email on one list, worked six weeks before renewal, with quotes and a drafted haggle you approve.Secret menu 4](https://lefttoit.com/guides/renewal-haggler/)
 - [Weekly sweep of mail you never open ### A weekly junk mail sweep that asks before it unsubscribes A weekly task for Muse, Meta's AI assistant: it groups the marketing mail you never open, unsubscribes from the senders you approve and lists the ones it can't finish.Secret menu 5](https://lefttoit.com/guides/unsubscribe-sweep/)
 - [Total cost not the sticker price ### The 'bargain' was more expensive than new A daily task for Muse, Meta's AI assistant: watch prices on total cost, not sticker price, and catch drops inside a returns window.Secret menu 6](https://lefttoit.com/guides/price-drop-watch/)
-- [46 free prize draws checked ### Not one lets Muse enter for you A daily task for Muse, Meta's AI assistant: find free UK prize draws, read the rules, list the ones you can enter.Secret menu 7](https://lefttoit.com/guides/prize-draw-finder/)
+- [46 free prize draws checked ### Not one says Muse may enter for you A daily task for Muse, Meta's AI assistant: find free UK prize draws, read the rules, list the ones you can enter.Secret menu 7](https://lefttoit.com/guides/prize-draw-finder/)
 - [1 note two assistants share ### Turn one Apple Note into a mailbox for your AI assistant The Muse Mac app can read your Apple Notes.Secret menu 8](https://lefttoit.com/guides/muse-mac-notes/)
 - [Your own connector, built safely ### Build a connector Muse, Meta's AI assistant, can guide you through a custom connector for a service it doesn't support.Secret menu 9](https://lefttoit.com/guides/build-a-connector/)
 
@@ -175,7 +185,7 @@ More
 
 ## More guides
 
-- [Guide ### Skip writing AI prompts Pick a UK money or admin task, set three rules and copy a ready-to-paste prompt for Muse, ChatGPT.Guide](https://lefttoit.com/guides/prompt-maker/)
+- [Guide ### Skip writing AI prompts Pick a UK money or admin task, set three rules and copy a ready-to-paste prompt.Guide](https://lefttoit.com/guides/prompt-maker/)
 - [Guide ### Up to about £83 in UK sign-up bonuses could still be yours UK sign-up bonuses you haven't claimed yet: up to about £83, ranked biggest first.Guide](https://lefttoit.com/guides/sign-up-bonuses/)
 
 [Left To It links and codes](https://lefttoit.com/links/)

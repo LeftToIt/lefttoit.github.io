@@ -1,0 +1,245 @@
+Source: https://lefttoit.com/guides/meal-plan-shopping-list/
+Updated: 2026-12-22
+
+Left To It guide · written with AI help
+
+# Seven dinners, one shopping list: copy this into an AI assistant
+
+Get a draft of seven dinners for your household and one list to shop from, built around what you already have.
+
+Updated 22 Dec 2026
+
+**Copy this into ChatGPT, Gemini or Claude:**
+
+Copy this
+
+```
+Plan my dinners for the next 7 days and write one shopping list. First ask me, all in one message: how many people are eating and roughly their ages; any allergies, intolerances or foods we won't eat; how long I have to cook on busy nights and quiet nights; my budget for the week; what kit I cook with; and what's already in my fridge, freezer and cupboards, with any use-by dates. Stick to my answers, including my budget as far as you can estimate it. Then show the plan as a short table: day, dinner, minutes to cook. Use what I already have first, soonest use-by date first, and never use anything past its use-by date. Then give one shopping list grouped by supermarket aisle, with rough amounts, leaving out what I have. Don't quote prices as fact; if you estimate the total, say it's a guess. Ask which dinners I want swapped, and after each swap show the whole updated list. Don't order or buy anything.
+```
+
+An AI assistant is an app or website you type to in ordinary English. ChatGPT, Gemini and Claude each have a free version ([OpenAI](https://help.openai.com/en/articles/8400551-chatgpt-image-inputs-faq), [Google](https://gemini.google/subscriptions/), [Anthropic](https://claude.com/pricing)). Open one, paste the words into the message box and send. You may need to sign in.
+
+We haven't tried this prompt yet. Read the plan before you shop: it's a draft, and you know your household better than any assistant.
+
+[What it needs](https://lefttoit.com/guides/meal-plan-shopping-list/#what-does-it-need-from-you)
+
+[Check before you shop](https://lefttoit.com/guides/meal-plan-shopping-list/#what-should-you-check-before-you-shop)
+
+[Change the plan](https://lefttoit.com/guides/meal-plan-shopping-list/#what-if-the-plan-isn-t-right)
+
+[Next step](https://lefttoit.com/guides/meal-plan-shopping-list/#next-step)
+
+[Ask your own assistant](https://lefttoit.com/guides/meal-plan-shopping-list/#ask-your-own-assistant)
+
+[Get next week's task](https://lefttoit.com/guides/meal-plan-shopping-list/#get-next-week-s-task)
+
+[FAQ](https://lefttoit.com/guides/meal-plan-shopping-list/#faq-2)
+
+-
+
+## What does it need from you?
+
+Answers to its questions, in your own words. "Two adults, one child of six, no mushrooms, half an hour on weeknights, half a bag of rice and some eggs" is enough to start.
+
+You can send a photo of your fridge or cupboard instead of typing it all out. ChatGPT takes photos on its free plan, within usage limits ([OpenAI](https://help.openai.com/en/articles/8400551-chatgpt-image-inputs-faq)). Gemini lets you attach photos once you're signed in ([Google](https://support.google.com/gemini/answer/14903178)), and Claude accepts them too ([Anthropic](https://support.claude.com/en/articles/8241126-upload-files-to-claude)). It can only go on what's visible, so check its list of what it spotted and add anything hidden behind the milk.
+
+-
+
+## What should you check before you shop?
+
+**Allergies.** Never take the assistant's word that something is safe. Read the label on everything you buy, and for loose or counter food, ask the staff. Packaged food has to show any of 14 listed allergens in the ingredients, picked out in bold or another way ([Food Standards Agency](https://www.gov.uk/government/publications/food-allergy-and-intolerance-advice-for-consumers/food-allergy-and-intolerance-advice-for-consumers), guidance for England, Wales and Northern Ireland). If yours isn't one of the 14, check the whole label.
+
+**Dates.** A use-by date is about safety: past it, the food is no longer safe to eat. A best before date is about quality ([GOV.UK](https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates)). The assistant can't see a date you haven't given it.
+
+**Balance.** The NHS says to eat at least 5 portions of fruit and vegetables a day, and to aim for at least 2 portions of fish a week, one of them oily, such as salmon or sardines ([NHS Eatwell Guide](https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/)). A dinner plan covers only part of that.
+
+-
+
+## What if the plan isn't right?
+
+Say so in the same chat. In the message below, put your own days in place of [days] and keep the one change you want from the second set of brackets.
+
+Copy this
+
+```
+Swap the dinners for [days] with something [quicker / cheaper / without meat / the children will eat]. Keep the rest. Show the new plan and the whole shopping list again.
+```
+
+-
+
+You decide
+
+## Next step
+
+Copy the first prompt, answer its questions and take the list on your next shop. New to this? See [what the rest of us get out of AI](https://lefttoit.com/guides/new-to-ai/).
+
+Written with Claude, Anthropic's AI assistant. Sources checked on 22 December 2026.
+
+## Ask your own assistant
+
+Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
+
+**See the prompt**
+
+Read lefttoit.com/guides/meal-plan-shopping-list/ and do this task for me: Seven dinners, one shopping list. Show me what you find and check in with me before you buy, book or send anything.
+
+## Get next week's task.
+
+- [By email](https://lefttoit.beehiiv.com/subscribe)
+- [Instagram @left.to.it](https://www.instagram.com/left.to.it/)
+- [Threads @left.to.it](https://www.threads.com/@left.to.it)
+- [TikTok @left.to.it](https://www.tiktok.com/@left.to.it)
+- [YouTube @lefttoit](https://www.youtube.com/@lefttoit)
+- [Medium @lefttoit](https://medium.com/@lefttoit)
+
+Free. We don't want your data: the sign-up happens on their site, not ours.
+
+## FAQ
+
+**Will it order the shopping?**
+
+This prompt tells it not to. You take the list to the shop, or add the items to your supermarket's app yourself.
+
+**Does it know what things cost?**
+
+Don't count on it. Check prices with the shop, and treat any total it gives as a guess.
+
+**Can I use it next week?**
+
+Yes. Send the prompt again with what's left over and the dinners you'd happily repeat.
+
+More guides
+
+[Related Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Related Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Related The 'bargain' was more expensive than new. Muse's price watch caught the delivery charge](https://lefttoit.com/guides/price-drop-watch/)
+
+**Show all 62**
+
+[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
+
+[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+
+[Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+
+[Guide ChatGPT, Claude or Gemini: which £20 plan, and what each leaves out](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
+
+[Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
+
+[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
+
+[Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+[Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
+
+[Guide Use your own AI assistant to find car hire](https://lefttoit.com/guides/car-hire-compare/)
+
+[Guide We have a big solar battery and were still paying in October](https://lefttoit.com/guides/solar-battery-predbat/)
+
+[Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
+
+[Guide Up to about £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
+
+[Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
+
+[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+
+[Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
+
+[Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+[Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+[Guide Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
+
+[Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+
+[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
+
+[Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
+
+[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+
+[Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+
+[Guide A Shelly window sensor and your AI assistant show if you heat the outdoors](https://lefttoit.com/guides/shelly-window-open-heating/)
+
+[Guide Fan or window? A Shelly sensor and your AI assistant show which dries faster](https://lefttoit.com/guides/shelly-bathroom-drying/)
+
+[Guide Does your Shelly leak sensor reach your phone? Your AI assistant checks](https://lefttoit.com/guides/shelly-leak-sensor-test/)
+
+[Guide Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
+
+[Guide Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
+
+[Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
+
+[Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+
+[Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+
+[Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
+
+[Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
+
+[Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
+
+[Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
+
+[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+
+[Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
+
+[Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
+
+[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
+[Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+
+[Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
+[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
+[Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
+
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
+[Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
+
+[All guides](https://lefttoit.com/guides/)
+
+[Left To It links and codes](https://lefttoit.com/links/)
+
+Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
+
+**Done? Next:**[See more tasks](https://lefttoit.com/guides/)

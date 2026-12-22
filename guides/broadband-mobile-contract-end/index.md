@@ -7,7 +7,7 @@ Tasks · Bills · Contract end · written with AI help (Claude)
 
 # Get a cheaper broadband or mobile deal before your contract ends
 
-Your assistant finds your end dates and three cheaper deals, then switches on your yes.
+Your assistant finds your end dates and three cheaper deals, then helps you switch when you say yes.
 
 Copy this into your assistant
 
@@ -39,7 +39,7 @@ Make this an ongoing dot and run it now, then again each month. Search my connec
 
 [Key facts](https://lefttoit.com/guides/broadband-mobile-contract-end/#facts)
 
-When does your broadband or mobile contract end? Look for your provider's end-of-contract email, text or letter: it must reach you 10 to 40 days before the end, with the price you will pay after (Ofcom, checked 13 Dec). For an earlier date, ask your provider.
+When does your broadband or mobile contract end? Look for your provider's end-of-contract email, text or letter: it must reach you 10 to 40 days before the end, with the price you will pay after (Ofcom, checked 13 Dec). To find out sooner, ask your provider.
 
 Ad Vodafone link **[aklam.io/ke1R4CuM](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
@@ -87,6 +87,8 @@ You do this
 
 ### 2 Approve the deal and start the switch
 
+**Check the end date first.** If your minimum term hasn't ended, leaving can cost an early exit fee: [work out yours](https://lefttoit.com/guides/leaving-contract-fees/).
+
 **Broadband:** once you approve the deal, ask your assistant to place the order if it can use the provider’s checkout. One Touch Switch means the new provider moves you, so you don't call the old one. Your old service should stop by itself once the new one works ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-broadband-provider), checked 13 Dec).
 
 **Mobile:** text PAC to 65075 to keep your number, or STAC to 75075 for a new one. The code comes within a minute and lasts 30 days.
@@ -94,7 +96,7 @@ You do this
 Copy this
 
 ```
-Go with the deal I approved. For broadband, use One Touch Switch where available and show me the proposed switch date. For mobile, tell me where to enter my PAC or STAC with the new provider. If you can complete the order, show me the confirmation. If I need to sign in, verify my identity or pay, take me to the right page and tell me what to do. Do not say the switch is booked until the provider confirms it. Once I have confirmation, help me check the old provider’s final bill.
+Go with the deal I approved. First check whether I'm still in my minimum term. If leaving now would cost a fee, show me the amount and wait for my yes. For broadband, use One Touch Switch where available and show me the proposed switch date. For mobile, tell me where to enter my PAC or STAC with the new provider. If you can complete the order, show me the confirmation. If I need to sign in, verify my identity or pay, take me to the right page and tell me what to do. Do not say the switch is booked until the provider confirms it. Once I have confirmation, help me check the old provider’s final bill.
 ```
 
 Switching to Vodafone? Ad: through our link, [vodafone.co.uk/refer-a-friend](https://aklam.io/ke1R4CuM), or direct at [vodafone.co.uk](https://www.vodafone.co.uk).
@@ -185,13 +187,17 @@ Cost Your time
 
 More guides
 
-[Next in the story Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+[Related April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+
+[Related Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
+
+[Related Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
+[Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
-
-[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -225,6 +231,8 @@ More guides
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
+[Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
 [Guide Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
 
 [Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
@@ -255,13 +263,9 @@ More guides
 
 [Guide Does your Shelly leak sensor reach your phone? Your AI assistant checks](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
-[Guide Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
-
 [Guide Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
-
-[Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
@@ -295,9 +299,19 @@ More guides
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

@@ -17,17 +17,19 @@ I use an AI assistant for [what you use it for], about [how often]. Tell me whet
 I use an AI assistant for [what you use it for], about [how often]. Tell me whether the free plans of ChatGPT, Claude or Gemini in the UK would cover that, and which limit I'd hit first. Only suggest paying if the free plans clearly can't do it. Use lefttoit.com/guides/ai-free-plans-enough/ as the source for what each free plan includes, then show me what you found and check in with me before you act.
 ```
 
+Paste it, then change the words in [square brackets] to yours before you send.
+
 If you've been wondering whether to pay for ChatGPT, Claude or Gemini, this is the place to start, because the free plans now do a lot. Making a slide deck, getting a sourced research report, having an assistant remember you between chats: each of those is now free on at least one of them. What you pay for, mostly, is using them more. One free assistant, Meta's Muse, will even book and shop for you inside WhatsApp (more below).
 
 Updated 22 Dec 2026
 
 [Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Claude, Gemini and ChatGPT details checked on their own pricing pages on 22 December 2026. Plans change often, so check before you pay.
 
-[Claude's free plan was](https://lefttoit.com/guides/ai-free-plans-enough/#claude-s-free-plan-was-the-surprise)
+[Claude's free plan](https://lefttoit.com/guides/ai-free-plans-enough/#claude-s-free-plan-was-the-surprise)
 
 [Gemini's research tool is free](https://lefttoit.com/guides/ai-free-plans-enough/#gemini-s-research-tool-is-free)
 
-[ChatGPT free is fine](https://lefttoit.com/guides/ai-free-plans-enough/#chatgpt-free-is-fine-for-everyday-stuff)
+[ChatGPT free](https://lefttoit.com/guides/ai-free-plans-enough/#chatgpt-free-is-fine-for-everyday-stuff)
 
 [When paying is worth it](https://lefttoit.com/guides/ai-free-plans-enough/#when-paying-is-worth-it)
 
@@ -118,15 +120,15 @@ Sources, checked 22 Dec 2026: [Claude pricing](https://claude.com/pricing), [exc
 
 More guides
 
-[Next in the story Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+[Related Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
-[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
+[Related Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
+
+[Related Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
+
+**Show all 62**
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
-
-[Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
 [Guide ChatGPT, Claude or Gemini: which £20 plan, and what each leaves out](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
@@ -222,15 +224,27 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

@@ -57,7 +57,7 @@ Ad [Vodafone, up to £50 each](https://aklam.io/ke1R4CuM)
 
 Ad [Fastr full fibre, York city centre only](https://tidd.ly/49Rdh7l)
 
-[or go to Fastr directly](https://fastrbroadband.co.uk/) **Same price either way.** Nothing extra for you; using ours keeps this site free. Full fibre broadband only for homes and businesses inside York's city walls. From £35.99 a month (150 Mbps), 24-month contract with no price rises during it; first 3 months free if you sign up by 31 December 2026 (Fastr's page, read 12 Dec 2026). We earn a commission; you pay the same. https://tidd.ly/49Rdh7l
+[or go to Fastr directly](https://fastrbroadband.co.uk/) **Same price either way.** Nothing extra for you; using ours keeps this site free. Full fibre broadband only for homes and businesses inside York's city walls. From £35.99 a month (150 Mbps), 24-month contract with no price rises during it ; first 3 months free if you sign up by 31 December 2026 (Fastr's page, read 12 Dec 2026). We earn a commission; you pay the same. https://tidd.ly/49Rdh7l
 
 **Travel 6**
 
@@ -115,9 +115,9 @@ Ad [Lovable, 10 free credits](https://lovable.dev/invite/EJJ327N)
 
 Ad [Tapo, £5 off a first £40 order](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
 
-[or go to Tapo directly](https://www.tapo.com/uk/) **You get £5 off a first order of £40 or more, plus 1,000 Tapo points** with our link. Direct: nothing extra. Smart home kit (cameras, plugs, bulbs). New customers, first order of £40 or more: enter the code at checkout. We each get 1,000 Tapo points too. **FRIEND-UU53UU7QYPGN**[Copy code and open site (Ad)](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
+[or go to Tapo directly](https://uk.store.tapo.com/) **You get £5 off a first order of £40 or more, plus 1,000 Tapo points** with our link. Direct: nothing extra. Smart home kit (cameras, plugs, bulbs). New customers, first order of £40 or more: enter the code at checkout. We each get 1,000 Tapo points too. **FRIEND-UU53UU7QYPGN**[Copy code and open site (Ad)](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
 
-[or go to Tapo directly](https://www.tapo.com/uk/) https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/
+[or go to Tapo directly](https://uk.store.tapo.com/) https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/
 
 Ad [Myprotein refer-a-friend, code DAN-R24G](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G)
 

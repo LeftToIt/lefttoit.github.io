@@ -105,7 +105,7 @@ New customers; enter the code at checkout. [How it works](https://lefttoit.com/g
 
 FRIEND-UU53UU7QYPGN [Copy code and open Tapo smart home kit](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
 
-[or go to Tapo directly](https://www.tapo.com/uk/)
+[or go to Tapo directly](https://uk.store.tapo.com/)
 
 Ad
 

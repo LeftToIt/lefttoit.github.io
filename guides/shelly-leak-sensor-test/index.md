@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/shelly-leak-sensor-test/
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 Left To It guide · written with AI help
 
@@ -8,7 +8,7 @@ Left To It guide · written with AI help
 Check whether your leak sensor’s warning reaches you when you test it.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the redacted sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices. Show me what you found and check in with me before you act.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices. Show me what you found and check in with me before you act.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-leak-sensor-test/#prompt)
@@ -27,9 +27,9 @@ Use only what I paste. Don’t open links, sign in, or change or control any dev
 
 ## Before you start
 
-Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
+Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs. First take out names, addresses, phone numbers, network names and device ID numbers.
 
-A sensor that beeps under the sink has only told you about the sensor. It doesn’t tell you the message reached your phone. The test is one supervised alarm: someone is there, the sensor is set off as Shelly’s own test guidance describes, and you watch for the notification to arrive. If it doesn’t, you’ve found the gap before a leak does.
+A sensor that beeps under the sink has only told you about the sensor. It doesn’t tell you the message reached your phone. The test is one supervised alarm: someone is there, the sensing cable is made damp on purpose, and you watch for the notification to arrive. If it doesn’t, you’ve found the gap before a leak does.
 
 The [Shelly Flood Gen4](https://www.shelly.com/blogs/documentation/shelly-flood-gen4) has a sensing cable and an onboard alarm. We want to check the whole route, from the sensor under the sink to the notification we’d actually notice. **We haven’t run this test at our house yet.**
 
@@ -37,7 +37,7 @@ The [Shelly Flood Gen4](https://www.shelly.com/blogs/documentation/shelly-flood-
 
 ## Check that the message arrives
 
-- **Use Shelly’s test guidance.** Have someone there to witness it and follow the device and sensing-cable instructions. Don’t pour water under the sink or wet the main unit. Verify what happens at the sensor and whether the expected message arrives on your phone.
+- **Set off the cable, not the box.** Shelly’s online guide has no test steps, so check the leaflet in the box first. If it has none either, our suggestion: unclip a short length of the sensing cable, keep the main unit well away and dry, and touch the cable to a damp cloth on a plate for at least five seconds, because the sensor checks every five. In the Shelly app, make sure the alarm is not set to Rain (no alarm) or Economic (buzzer off). Have someone there to witness it. Don’t pour water under the sink. Verify what happens at the sensor and whether the expected message arrives on your phone.
 - **Keep the alarm rule simple.** If your chosen connection exposes a leak state in Home Assistant, use it for a fixed notification like “Water detected under the kitchen sink. Check it now.” If Home Assistant doesn’t see a leak state, use the manufacturer’s supported alert route and test that instead. The alert should work without a language model. A local rule doesn’t make a phone notification internet-independent. Verify both parts on your own setup.
 - **Read battery, last contact and last successful test together.** Check what your connection exposes and how often it normally reports. No leak events is normal. An old battery reading or a gap in the history is a reason to investigate or retest, not proof it’s offline. [Shelly device settings guide](https://www.shelly.com/blogs/documentation/shelly-flood-gen4-device-smart-control)
 
@@ -65,7 +65,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the redacted sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices. Show me what you found and check in with me before you act.
+Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are the sensor and notification records, a timestamped battery reading and my notes from the last supervised test. Say what separately verifies that the sensor detected water, that the notification was sent, and that my phone received it. Evidence of one doesn’t prove the next. Separate verified results from gaps in the logs. If something is missing, suggest one check I can do in person. If I ask whether it is still checking in, ask what its normal reporting cadence is. Don’t infer it is offline from a lack of leak events, and don’t change any settings or control any devices. Show me what you found and check in with me before you act.
 
 ## Get next week's task.
 
@@ -82,17 +82,21 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 Arrange one supervised test and check what reaches your phone. [Next: Go back to the smart-light plan](https://lefttoit.com/guides/shelly-keep-your-light-switches/).
 
-Updated 21 Dec 2026
+Updated 22 Dec 2026
 
 More guides
 
-[Next in the story Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
+[Related For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+
+[Related Fan or window? A Shelly sensor and your AI assistant show which dries faster](https://lefttoit.com/guides/shelly-bathroom-drying/)
+
+[Related Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -150,17 +154,13 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
-
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
 [Guide A Shelly window sensor and your AI assistant show if you heat the outdoors](https://lefttoit.com/guides/shelly-window-open-heating/)
 
-[Guide Fan or window? A Shelly sensor and your AI assistant show which dries faster](https://lefttoit.com/guides/shelly-bathroom-drying/)
+[Guide Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
 
 [Guide Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
-
-[Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
@@ -190,15 +190,27 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

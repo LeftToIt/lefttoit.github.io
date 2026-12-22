@@ -5,7 +5,7 @@ Updated: 2026-12-22
 
 **From 1 January 2027, the price cap is 32.69p a kWh.**
 
-[What each Octopus tariff](https://lefttoit.com/energy/tariff/#what-each-octopus-tariff-would-cost-you)
+[Your cost per tariff](https://lefttoit.com/energy/tariff/#what-each-octopus-tariff-would-cost-you)
 
 [Questions](https://lefttoit.com/energy/tariff/#questions)
 

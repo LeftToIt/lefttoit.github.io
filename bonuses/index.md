@@ -166,7 +166,9 @@ You get £5 off a first order of £40 or more
 
 New Tapo store customers; the code shows on the page the link opens. You also get 1,000 Tapo points. We get 1,000 Tapo points.
 
-[Get it](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/) Ad [Go direct](https://www.tapo.com/uk/)
+[Get it](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
+
+[or go to Tapo directly](https://uk.store.tapo.com/) Ad [Go direct](https://www.tapo.com/uk/)
 
 Checked 12 Dec 2026 on Tapo's referral page
 
@@ -476,7 +478,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Look at lefttoit.com/bonuses/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
+Read lefttoit.com/bonuses/, then check my email for which of these companies I already use, and list the bonuses I can still get, biggest first. Check in with me before you buy, switch or send anything.
 
 **Next:**[Every code and link](https://lefttoit.com/links/)
 

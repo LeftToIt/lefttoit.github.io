@@ -31,27 +31,25 @@ In England, eligible homes in council tax bands A to D, and some in band E, can 
 
 Updated 22 Dec 2026
 
-**Copy this to your assistant:**
-
 [The prompt is at the top of the page](https://lefttoit.com/guides/household-energy-payment/#prompt)
 
-With your email connected, your assistant can look for those letters. What it finds is a clue rather than proof, so check it against your latest council tax bill and your bank's list of direct debits.
+With your email connected, your assistant can look for letters from your council. What it finds is a clue rather than proof, so check it against your latest council tax bill and your bank's list of direct debits.
 
-[Will I get the](https://lefttoit.com/guides/household-energy-payment/#will-i-get-the-100-as-cash-or-as-credit)
+[Cash or credit](https://lefttoit.com/guides/household-energy-payment/#will-i-get-the-100-as-cash-or-as-credit)
 
 [Who gets it](https://lefttoit.com/guides/household-energy-payment/#who-gets-it)
 
 [When will my council write](https://lefttoit.com/guides/household-energy-payment/#when-will-my-council-write)
 
-[I don't pay council](https://lefttoit.com/guides/household-energy-payment/#i-don-t-pay-council-tax-do-i-miss-out)
+[No council tax bill](https://lefttoit.com/guides/household-energy-payment/#i-don-t-pay-council-tax-do-i-miss-out)
 
-[Who gets nothing from](https://lefttoit.com/guides/household-energy-payment/#who-gets-nothing-from-the-main-scheme)
+[Who is left out](https://lefttoit.com/guides/household-energy-payment/#who-gets-nothing-from-the-main-scheme)
 
-[Is a text about](https://lefttoit.com/guides/household-energy-payment/#is-a-text-about-the-payment-a-scam)
+[Scam texts](https://lefttoit.com/guides/household-energy-payment/#is-a-text-about-the-payment-a-scam)
 
-[What about new builds](https://lefttoit.com/guides/household-energy-payment/#what-about-new-builds-and-band-challenges)
+[New builds](https://lefttoit.com/guides/household-energy-payment/#what-about-new-builds-and-band-challenges)
 
-[What about Scotland, Wales](https://lefttoit.com/guides/household-energy-payment/#what-about-scotland-wales-and-northern-ireland)
+[Outside England](https://lefttoit.com/guides/household-energy-payment/#what-about-scotland-wales-and-northern-ireland)
 
 [Next step](https://lefttoit.com/guides/household-energy-payment/#next-step)
 
@@ -65,13 +63,13 @@ With your email connected, your assistant can look for those letters. What it fi
 
 ## Will I get the £100 as cash or as credit?
 
-The Household Energy Payment is a one-off £100 for each eligible household in England, and how it reaches you depends mostly on how you pay council tax. Payments run from 4 January 2027.
+The Household Energy Payment is a one-off £100 for each eligible household in England, and how it reaches you depends mostly on how you pay council tax. Payments run from 4 January 2027, and most are expected by 31 March. The scheme closes on 31 May 2027 ([GOV.UK](https://www.gov.uk/government/news/100-household-energy-payment-factsheet), checked 22 Dec).
 
 - **You pay council tax by direct debit in the liable person's name:** your council can pay that bank account by itself. Look for the reference GOV ENERGY PAYMENT.
 - **You don't, someone else pays it, or the details don't match:** your council should ask for bank details instead. Send them by 1 March 2027.
 - **You don't give them:** your council can put the £100 on your council tax account instead.
 
-Missing the date need not mean losing the money. It can mean credit on your council tax account rather than cash in your bank. GOV.UK says that credit comes off your bill, or you can reclaim it.
+Missing the date need not mean losing the money. It can mean credit on your council tax account rather than cash in your bank. GOV.UK says that credit comes off your bill, or you can reclaim it. Not liable for council tax? Don't rely on the credit: send your bank details when you're asked.
 
 -
 
@@ -90,6 +88,8 @@ If your council has no direct debit details for you, its letter, due in December
 ## I don't pay council tax. Do I miss out?
 
 Not necessarily. An eligible home can still qualify with a 100% council tax support discount, or where it is exempt because everyone there is a student, severely mentally impaired or under 18. An annexe lived in by a dependent relative counts too.
+
+But don't wait for the automatic credit. GOV.UK says there are exceptions for people who aren't liable for council tax, because the council may not have their details. Send your bank details when you're asked ([GOV.UK](https://www.gov.uk/government/news/100-household-energy-payment-factsheet), checked 22 Dec).
 
 -
 
@@ -133,7 +133,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/household-energy-payment/ and do this task for me: £100 energy payment. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/household-energy-payment/, then tell me whether my home can get the £100 Household Energy Payment and whether I need to send my council my bank details. Check in with me before you buy, switch or send anything.
 
 ## Get next week's task.
 
@@ -154,11 +154,11 @@ In England, not if you pay by direct debit and the details match the person liab
 
 **How much is it, and when is it paid?**
 
-£100 for each eligible household in England, paid from 4 January 2027.
+£100 for each eligible household in England, paid from 4 January 2027. Most payments are expected by 31 March 2027.
 
 **What is the deadline?**
 
-1 March 2027 for bank details.
+1 March 2027 to send bank details if you want the £100 in your bank. The scheme itself closes on 31 May 2027.
 
 **Can my assistant claim it for me?**
 
@@ -166,13 +166,17 @@ No. It can find your letters and your council's page; you enter your bank detail
 
 More guides
 
-[Next in the story Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+[Related Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Related Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
+
+[Related Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -210,11 +214,7 @@ More guides
 
 [Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
-[Guide Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
-
 [Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
-
-[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
 
 [Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
@@ -242,11 +242,11 @@ More guides
 
 [Guide Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
 
-[Guide Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
-
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+
+[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
@@ -270,15 +270,27 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 
@@ -291,3 +303,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [GOV.UK: find your local council](https://www.gov.uk/find-local-council)
 
 [Check your energy bill](https://lefttoit.com/energy/)
+
+[Check for benefits you could be missing](https://lefttoit.com/guides/benefits-grants-check/)

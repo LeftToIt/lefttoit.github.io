@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/shelly-window-open-heating/
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 Left To It guide · written with AI help
 
@@ -8,12 +8,12 @@ Left To It guide · written with AI help
 Compare one window’s opening times with the heating history you already have.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted opening and closing times for one window and the heating history for the same week. The heating signal measures [describe it]. Check both time zones, including any clock change; ask if either is missing. Calculate the overlap for each opening and label each heating signal separately. If the closing event is missing, mark the duration unknown. Separate repeat patterns and uncertain periods. If the heating data is only a setpoint or a whole-house signal, explain what it cannot prove. Suggest one reminder if the overlap keeps happening. Don’t estimate a cost, control the heating or change any settings. Show me what you found and check in with me before you act.
+Use only what I paste. A file I attach counts too. Don’t open links, sign in, or change or control any devices. Here are opening and closing times for one window and the heating history for the same week. The heating signal measures [describe it]. Check both time zones, including any clock change; ask if either is missing. Calculate the overlap for each opening and label each heating signal separately. If the closing event is missing, mark the duration unknown. Separate repeat patterns and uncertain periods. If the heating data is only a setpoint or a whole-house signal, explain what it cannot prove. Suggest one reminder if the overlap keeps happening. Don’t estimate a cost, control the heating or change any settings. Show me what you found and check in with me before you act.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-window-open-heating/#prompt)
 
-[Give Home Assistant two](https://lefttoit.com/guides/shelly-window-open-heating/#give-home-assistant-two-things-to-compare)
+[What to compare](https://lefttoit.com/guides/shelly-window-open-heating/#give-home-assistant-two-things-to-compare)
 
 [FAQ](https://lefttoit.com/guides/shelly-window-open-heating/#faq-2)
 
@@ -27,7 +27,7 @@ Use only what I paste. Don’t open links, sign in, or change or control any dev
 
 ## Before you start
 
-Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs.
+Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs. First take out names, addresses, phone numbers, network names and device ID numbers.
 
 We can remember the one time we opened a window while the heating was on. What we don’t know is whether it keeps happening in the same room for long enough to bother with.
 
@@ -37,11 +37,11 @@ We can remember the one time we opened a window while the heating was on. What w
 
 ## Give Home Assistant two things to compare
 
-Start with one room and one window. A [Shelly BLU Door/Window sensor](https://kb.shelly.cloud/knowledge-base/shellyblu-door-window) records when the window opens and closes. Home Assistant’s [BTHome integration](https://www.home-assistant.io/integrations/bthome/) is how Home Assistant reads Bluetooth devices of this kind. Check that Home Assistant reliably logs both opening and closing before you start counting.
+Start with one room and one window. A [Shelly BLU Door/Window sensor](https://kb.shelly.cloud/knowledge-base/shellyblu-door-window) records when the window opens and closes. It uses Bluetooth, not Wi-Fi. Home Assistant (free software that runs smart home devices from a small computer at home) needs a Bluetooth adapter, or a nearby mains-powered Shelly (Gen 2 or newer) set to pass Bluetooth on. Its [BTHome integration](https://www.home-assistant.io/integrations/bthome/) can then read the sensor. Check that Home Assistant reliably logs both opening and closing before you start counting.
 
 Look for heating history that actually tells you something. Your target temperature isn’t proof the heating ran. A room-level demand signal can help, but a valve calling for heat isn’t proof hot water reached its radiator. A whole-house boiler signal is a useful comparison, as long as you don’t pass it off as room-level data. If you only have the thermostat setpoint, leave the question open.
 
-Your AI assistant does the comparing, and what it can tell you depends on your heating data. With a room-level heating signal it can show that the window was open while that room was calling for heat. With only a whole-house signal it can show the window was open while the boiler was running. It can’t prove warm water reached that room’s radiator. Once you have a week of readings, paste the window's opening times and the heating history into your assistant, and it works out how often and for how long the two overlapped. It reads only what you paste. It doesn't control the heating or the window.
+Your AI assistant does the comparing, and what it can tell you depends on your heating data. With a room-level heating signal it can show that the window was open while that room was calling for heat. With only a whole-house signal it can show the window was open while the boiler was running. It can’t prove warm water reached that room’s radiator. Once you have a week of readings, open History in Home Assistant, choose the window sensor, the heating and the dates, then open the menu at the top right and choose Download data. Do it within 10 days, before Home Assistant deletes the detail. Attach that file with your prompt, and your assistant works out how often and for how long the two overlapped. It reads only what you paste. It doesn't control the heating or the window.
 
 Keep a week of normal readings. Separate quick airing from a window left open for a long time. A missed reading is a gap, not a closed window.
 
@@ -65,7 +65,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are redacted opening and closing times for one window and the heating history for the same week. The heating signal measures [describe it]. Check both time zones, including any clock change; ask if either is missing. Calculate the overlap for each opening and label each heating signal separately. If the closing event is missing, mark the duration unknown. Separate repeat patterns and uncertain periods. If the heating data is only a setpoint or a whole-house signal, explain what it cannot prove. Suggest one reminder if the overlap keeps happening. Don’t estimate a cost, control the heating or change any settings. Show me what you found and check in with me before you act.
+Use only what I paste. A file I attach counts too. Don’t open links, sign in, or change or control any devices. Here are opening and closing times for one window and the heating history for the same week. The heating signal measures [describe it]. Check both time zones, including any clock change; ask if either is missing. Calculate the overlap for each opening and label each heating signal separately. If the closing event is missing, mark the duration unknown. Separate repeat patterns and uncertain periods. If the heating data is only a setpoint or a whole-house signal, explain what it cannot prove. Suggest one reminder if the overlap keeps happening. Don’t estimate a cost, control the heating or change any settings. Show me what you found and check in with me before you act.
 
 ## Get next week's task.
 
@@ -82,17 +82,21 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 Choose one window and check Home Assistant can see both opening and closing before measuring. [Next: Compare bathroom ventilation](https://lefttoit.com/guides/shelly-bathroom-drying/).
 
-Updated 21 Dec 2026
+Updated 22 Dec 2026
 
 More guides
 
-[Next in the story Fan or window? A Shelly sensor and your AI assistant show which dries faster](https://lefttoit.com/guides/shelly-bathroom-drying/)
+[Related Fan or window? A Shelly sensor and your AI assistant show which dries faster](https://lefttoit.com/guides/shelly-bathroom-drying/)
+
+[Related Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
+
+[Related A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -152,8 +156,6 @@ More guides
 
 [Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
-[Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
-
 [Guide Does your Shelly leak sensor reach your phone? Your AI assistant checks](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
 [Guide Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
@@ -172,8 +174,6 @@ More guides
 
 [Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
-[Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
-
 [Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
 
 [Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
@@ -190,15 +190,27 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

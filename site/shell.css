@@ -473,6 +473,7 @@ main .lti-cardcode.lti-cc-top{margin:4px 0 12px;border-radius:14px;font-size:14p
 .lti-adnote{margin:4px 0 12px}.lti-adnote summary{cursor:pointer;font:600 13px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:#3F3C2C;text-decoration:underline;text-underline-offset:3px}.lti-adnote .fine{margin:6px 0 0}
 @media(max-width:600px){
  main.lti-guide>p.lead,main.lti-gwide>p.lead{display:none}
+main:not(:has(.lti-goal)):has(>p.lead+.lti-mf+.copy,>p.lead+.lti-mf+p+.copy)>p.lead{display:block}
  main:has(>.lti-adnote)>h1{font-size:clamp(28px,8vw,36px)}
  main:has(>.lti-adnote)>.lead{font-size:17px;line-height:1.35}
 }

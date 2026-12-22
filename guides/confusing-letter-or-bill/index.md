@@ -19,15 +19,15 @@ This is a photo of a letter or bill I don't understand. I've covered some privat
 
 An AI assistant is an app you type to, and a prompt is just the message you send. Before the photo, cover bank and card numbers, passwords and reference numbers. We haven't tried this one yet, so check the answer against the letter. Before you take the photo, see what to cover up below.
 
-[How do I take](https://lefttoit.com/guides/confusing-letter-or-bill/#how-do-i-take-it-step-by-step)
+[Step by step](https://lefttoit.com/guides/confusing-letter-or-bill/#how-do-i-take-it-step-by-step)
 
-[What should I cover](https://lefttoit.com/guides/confusing-letter-or-bill/#what-should-i-cover-up-first)
+[What to cover up](https://lefttoit.com/guides/confusing-letter-or-bill/#what-should-i-cover-up-first)
 
-[Which assistant can read](https://lefttoit.com/guides/confusing-letter-or-bill/#which-assistant-can-read-a-photo)
+[Which assistant?](https://lefttoit.com/guides/confusing-letter-or-bill/#which-assistant-can-read-a-photo)
 
-[What should I check](https://lefttoit.com/guides/confusing-letter-or-bill/#what-should-i-check-with-the-sender)
+[Check with the sender](https://lefttoit.com/guides/confusing-letter-or-bill/#what-should-i-check-with-the-sender)
 
-[What if it looks](https://lefttoit.com/guides/confusing-letter-or-bill/#what-if-it-looks-like-a-scam)
+[Is it a scam?](https://lefttoit.com/guides/confusing-letter-or-bill/#what-if-it-looks-like-a-scam)
 
 [Next step](https://lefttoit.com/guides/confusing-letter-or-bill/#next-step)
 
@@ -122,7 +122,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/confusing-letter-or-bill/ and do this task for me: Your energy bill, HMRC letter or parking notice, in plain…. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/confusing-letter-or-bill/ and use the prompt at the top of it for me. Show me what you find and check in with me before you buy, book or send anything.
 
 ## Get next week's task.
 
@@ -151,13 +151,17 @@ Ring the sender before that date, even if you're still unsure what the letter me
 
 More guides
 
-[Next in the story Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+[Related Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
+
+[Related Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
+
+[Related How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -170,8 +174,6 @@ More guides
 [Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
 [Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
-
-[Guide How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
 [Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
 
@@ -194,8 +196,6 @@ More guides
 [Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
 [Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
-
-[Guide Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
 
 [Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
@@ -227,8 +227,6 @@ More guides
 
 [Guide Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
 
-[Guide Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
-
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
@@ -259,11 +257,25 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+
+[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
 
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/shelly-tv-standby-cost/
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 Left To It guide · written with AI help
 
@@ -8,7 +8,7 @@ Left To It guide · written with AI help
 Use a week of readings to estimate what your TV costs on standby.
 
 ```
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data. Show me what you found and ask me before suggesting any next step.
+Use only what I paste. A file I attach counts too. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data. Show me what you found and ask me before suggesting any next step.
 ```
 
 [Copy the prompt](https://lefttoit.com/guides/shelly-tv-standby-cost/#prompt)
@@ -39,13 +39,13 @@ The TV remote says it’s off. We’d like to know what “off” costs before w
 
 Start with the TV on its own. A soundbar, console or set-top box might be doing its own thing in the background. Put them all behind one meter and you won’t know which one to blame. Measure those separately if the TV turns out to be uninteresting.
 
-Use a UK energy-monitoring plug, such as the [Shelly Plus Plug UK](https://kb.shelly.cloud/knowledge-base/shelly-plus-plug-uk), with a compatible TV. Add it using the [Shelly integration in Home Assistant](https://www.home-assistant.io/integrations/shelly/) and check that you can see power in watts and accumulated energy in kWh. The [Energy dashboard](https://www.home-assistant.io/dashboards/energy/) can show the TV as an individual device.
+Use a UK energy-monitoring plug, such as the [Shelly Plus Plug UK](https://kb.shelly.cloud/knowledge-base/shelly-plus-plug-uk), with a compatible TV. Home Assistant is free software that runs smart home devices from a small computer at home. If you don’t have it, the Shelly app can record the plug’s use. If you do, add it using the [Shelly integration in Home Assistant](https://www.home-assistant.io/integrations/shelly/) and check that you can see power in watts and accumulated energy in kWh. The [Energy dashboard](https://www.home-assistant.io/dashboards/energy/) can show the TV as an individual device.
 
-The plug measures the TV's power and energy. Your AI assistant then works out the cost: you paste in the readings and your unit rate, and it calculates standby kWh and pounds. Copy the week’s readings out of Home Assistant’s history view to paste them. A plug may not read a very small load reliably, so if standby shows as 0 W, treat it as unmeasured, not free.
+The plug measures the TV's power and energy. Your AI assistant then works out the cost: you paste in the readings and your unit rate, and it calculates standby kWh and pounds. To get the readings out of Home Assistant, open History, choose the plug and the dates, then open the menu at the top right and choose Download data. Attach that file with your prompt. Do it within 10 days: by default Home Assistant deletes the detailed readings after that. No Home Assistant? In the Shelly app, open the plug’s consumption chart and tap Export .csv. A plug may not read a very small load reliably, so if standby shows as 0 W, treat it as unmeasured, not free.
 
 Leave the plug on. Use the TV as normal and make a rough note of when it goes into standby and when you turn it back on. That gives your assistant something better than a chart to guess from. If you spot an overnight spike, keep it in the data and don’t assume it was an update.
 
-For a flat tariff, multiply **standby kWh × your unit rate in £/kWh**. For a time-of-use tariff, match the readings to the right rates where the timestamps allow. Leave out the standing charge. You pay that whether the TV is plugged in or not.
+For a flat tariff, multiply **standby kWh × your unit rate in pounds**. Bills usually show pence, so divide by 100 first: 27p is £0.27. For a time-of-use tariff, match the readings to the right rates where the timestamps allow. Leave out the standing charge. You pay that whether the TV is plugged in or not.
 
 **Using the figure to decide about a gadget.** If the week looks typical and the standby readings cover enough of it, multiply by 52 for a rough yearly cost. Then set the gadget’s price against that yearly figure multiplied by the years you expect to keep the TV. If the gadget costs more than that total, it won’t pay for itself; if it costs far less, it might. The monitoring plug is a measuring tool you can keep and move to the next appliance, so you aren’t buying a gadget to find this out.
 
@@ -69,7 +69,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Use only what I paste. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data. Show me what you found and ask me before suggesting any next step.
+Use only what I paste. A file I attach counts too. Don’t open links, sign in, or change or control any devices. Here are seven days of timestamped power and energy readings for one TV, my notes on standby, the length of each measured interval, and my electricity unit rates and units. Calculate standby kWh and cost. Separate confirmed standby from uncertain periods, don’t fill gaps with guesses, and flag overnight spikes without assuming a cause. If the standby coverage is sufficient and the week looks representative, show a rough annual estimate and the arithmetic. Tell me whether a second test is worth doing. Use only the supplied data. Show me what you found and ask me before suggesting any next step.
 
 ## Get next week's task.
 
@@ -86,17 +86,21 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 Put one TV behind the meter for seven normal days before deciding whether another test is worth it. [Next: Compare open windows with heating](https://lefttoit.com/guides/shelly-window-open-heating/).
 
-Updated 21 Dec 2026
+Updated 22 Dec 2026
 
 More guides
 
-[Next in the story A Shelly window sensor and your AI assistant show if you heat the outdoors](https://lefttoit.com/guides/shelly-window-open-heating/)
+[Related A Shelly window sensor and your AI assistant show if you heat the outdoors](https://lefttoit.com/guides/shelly-window-open-heating/)
+
+[Related Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
+
+[Related For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -154,8 +158,6 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
-
 [Guide Fan or window? A Shelly sensor and your AI assistant show which dries faster](https://lefttoit.com/guides/shelly-bathroom-drying/)
 
 [Guide Does your Shelly leak sensor reach your phone? Your AI assistant checks](https://lefttoit.com/guides/shelly-leak-sensor-test/)
@@ -176,8 +178,6 @@ More guides
 
 [Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
-[Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
-
 [Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
 
 [Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
@@ -194,15 +194,27 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

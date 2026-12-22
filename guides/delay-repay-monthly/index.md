@@ -87,7 +87,7 @@ GWR needs your claim within 28 days of the delay. Other operators set their own 
 
 ## How long do I have to claim Delay Repay?
 
-GWR's window is 28 days. A monthly check can miss the deadline. A journey on the 2nd can run out before the 1st of next month, so Level 3 is the safer one. You type any bank details yourself: use the official claim form.
+GWR's window is 28 days. A monthly check can miss the deadline. A journey on the 2nd can run out before the 1st of next month, so use step 2, the weekly check, or step 3. You type any bank details yourself: use the official claim form.
 
 -
 
@@ -97,7 +97,7 @@ You do this
 
 ### 1 Last month, right now
 
-Connect your email (Muse: ask "Connect my Gmail"). We use Muse, Meta's AI assistant, free in the UK. Another assistant can work if it can read your email and check arrival times. Levels 2 and 3 also need scheduling or monitoring.
+Connect your email (Muse: ask "Connect my Gmail"). We use Muse, Meta's AI assistant, free in the UK. Another assistant can work if it can read your email and check arrival times. Steps 2 and 3 also need scheduling or monitoring.
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/delay-repay-monthly/#prompt)
 
@@ -143,7 +143,7 @@ No. The claim is in your name and only you can confirm you travelled. You check 
 
 **Do I need Muse?**
 
-No. Choose an assistant that can read your email and verify arrival times. Levels 2 and 3 also need scheduling or monitoring. Muse is free in the UK.
+No. Choose an assistant that can read your email and verify arrival times. Steps 2 and 3 also need scheduling or monitoring. Muse is free in the UK.
 
 **Do I claim from National Rail?**
 
@@ -192,13 +192,17 @@ Cost Muse is free for UK adults 18+
 
 More guides
 
-[Next in the story Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
+[Related Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+
+[Related Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+
+[Related Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+
+[Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
-
-[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -244,9 +248,9 @@ More guides
 
 [Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
-[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
-
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+
+[Guide Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
 
 [Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
 
@@ -276,8 +280,6 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
-
 [Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
 [Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
@@ -296,15 +298,25 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
-[Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 
@@ -317,3 +329,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Find money you're owed](https://lefttoit.com/guides/find-money-owed/)
 
 [Open Muse](https://muse.ai/)
+
+[Christmas trains: what you can claim](https://lefttoit.com/guides/christmas-train-delays/)

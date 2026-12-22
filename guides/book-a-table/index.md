@@ -19,15 +19,7 @@ Find three restaurants near [area] with a table for [number] on [date] at about 
 Find three restaurants near [area] with a table for [number] on [date] at about [time], around £[amount] a head. For each, show the menu link, a typical main course price, the review score, how to book (its own site, OpenTable or ResDiary), the times free on that night, and the cancellation rule or card hold. Link each one. Say which you'd pick and why, then check in with me.
 ```
 
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each week until I say stop. Find three restaurants near [area] with a table for [number] on [date] at about [time], around £[amount] a head. For each, show the menu link, a typical main course price, the review score, how to book (its own site, OpenTable or ResDiary), the times free on that night, and the cancellation rule or card hold. Link each one. Say which you'd pick and why, then check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it, then change the words in [square brackets] to yours before you send.
 
 [You do this](https://lefttoit.com/guides/book-a-table/#do)
 
@@ -68,7 +60,7 @@ You do this
 Copy this
 
 ```
-Go: book [restaurant] for [number] on [date] at [time] in my name, on its own booking page or the site it uses. Add [dietary needs] to the notes. If it needs a card, tell me the cancellation rule first. Send me the confirmation, add it to my calendar with the address, and remind me the morning before. Then check in with me.
+Go: book [restaurant] for [number] on [date] at [time] in my name, on its own booking page or the site it uses. Add any dietary needs to the notes: [needs, or none]. If it needs a card or a deposit, stop, tell me the amount and the cancellation rule, and wait for my yes. Send me the confirmation, add it to my calendar with the address, and remind me the morning before. Then check in with me.
 ```
 
 ### 3 Every occasion, sorted
@@ -97,7 +89,7 @@ Yes. It finds options, checks in, then books when you say go.
 
 **Will I be charged if I don't turn up?**
 
-Only if the restaurant holds a card and you miss its cancellation rule. Your assistant tells you the rule before it books.
+You could be, if the restaurant holds your card or took a deposit and you miss its cancellation rule. Your assistant tells you the rule before it books.
 
 **How late can I cancel?**
 
@@ -150,13 +142,17 @@ Cost The meal; any card hold is shown before you book
 
 More guides
 
-[Next in the story Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
+[Related Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
+
+[Related Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Related Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
+
+[Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
-
-[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -200,11 +196,9 @@ More guides
 
 [Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
 
-[Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
-
 [Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
 
-[Guide Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
+[Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
 
 [Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
 
@@ -254,15 +248,25 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

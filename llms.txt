@@ -104,6 +104,7 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 
 - [AI assistants compared](https://lefttoit.com/guides/ai-assistants-compared/): 13 personal AI assistants for UK users: Muse, Alexa+, Copilot, ChatGPT, Claude, Grok and more. Which work here, what they cost, what they do.
 - [Are free AI plans enough?](https://lefttoit.com/guides/ai-free-plans-enough/): Claude, ChatGPT and Gemini free plans compared for UK users, December 2026: what each does free, and when paying is worth it.
+- [Phone, energy, council tax](https://lefttoit.com/guides/april-bill-rises/): Copy one prompt to list April 2027 price rises from your emails: what you pay now, the new price and the start date.
 - [Benefits and grants check](https://lefttoit.com/guides/benefits-grants-check/): Warm Home Discount: £150 off electricity (GOV.UK). Your assistant uses the calculators GOV.UK lists to check what you may get, then helps with the forms.
 - [Book a table](https://lefttoit.com/guides/book-a-table/): Your assistant finds 3 restaurants with menus, prices and free tables, books on your go and adds a reminder. Cancel 30+ min ahead on OpenTable.
 - [Contract end date](https://lefttoit.com/guides/broadband-mobile-contract-end/): When does your contract end? Your provider must tell you 10 to 40 days before (Ofcom). Then compare deals and switch.
@@ -111,7 +112,7 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [Car insurance renewal](https://lefttoit.com/guides/car-insurance-renewal/): Can renewal cost more than a new customer pays? No, not with the same insurer (FCA, since 2022). Another may still be cheaper.
 - [ChatGPT, Claude or Gemini?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/): ChatGPT Plus, Claude Pro and Google AI Pro compared for UK users, December 2026: prices, what each adds, and which fits your day.
 - [Cheapest paid AI plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/): Google AI Plus is £4.49 a month in the UK. What it adds over free, what it doesn't, and how it compares with ChatGPT Go at £7.
-- [Turn your Christmas train tickets into a list of claims and…](https://lefttoit.com/guides/christmas-train-delays/): Christmas 2026 train late or cancelled? What you can claim during engineering works and strikes, when operators start paying, and your 28-day deadline.
+- [Turn your Christmas train tickets into a list of claims and…](https://lefttoit.com/guides/christmas-train-delays/): Christmas 2026 train late or cancelled? What you can claim, and when each operator starts paying.
 - [Free Claude design and slides](https://lefttoit.com/guides/claude-free-design-slides/): Claude's free plan now makes slides, documents and designs. What the tools do, five prompts to try, and what free doesn't cover.
 - [Your energy bill, HMRC letter or parking notice, in plain…](https://lefttoit.com/guides/confusing-letter-or-bill/): Photograph a confusing letter or bill and get it in plain English. What to cover up first, a prompt to copy, and what to check with the sender.
 - [Council tax check](https://lefttoit.com/guides/council-tax-check/): Do you get 25% off council tax if you live alone? Yes, but you have to apply (GOV.UK). Copy a prompt that fills in your council's form.
@@ -122,22 +123,27 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [April 2027 price rise](https://lefttoit.com/guides/leaving-contract-fees/): How much to leave a mobile or broadband contract early? Each provider's sum, April 2027 rises and when it's free. Checked 22 Dec 2026.
 - [Make AI write in your voice](https://lefttoit.com/guides/make-ai-write-in-your-voice/): Stop AI writing sounding like a chatbot: a step-by-step method with the exact prompts and real before-and-after examples.
 - [Let your AI assistant check your payslips for three tax…](https://lefttoit.com/guides/marriage-allowance-tax-code-check/): One AI prompt for three tax checks: Marriage Allowance, tax code and uniform relief. Claim for 2022 to 2023 by 5 April 2027.
+- [Seven dinners, one shopping list](https://lefttoit.com/guides/meal-plan-shopping-list/): Stuck on what's for dinner? Copy a prompt and your AI assistant drafts seven dinners and one shopping list around your household, your budget and your cupboard.
 - [Muse shopping rules](https://lefttoit.com/guides/muse-shopping-rules/): Meta's Muse can buy things for you in WhatsApp. Where it shops, how it pays, and the spending rules to give it first.
 - [Myprotein referral code](https://lefttoit.com/guides/myprotein-referral-code/): Ad, Myprotein referral code DAN-R24G: £15 off a new customer's first order. Not combinable with a site code. We get £15 credit once you spend £45.
+- [Signed up before 1 January? The new subscription rules…](https://lefttoit.com/guides/new-subscription-rules/): UK subscription rules apply from 1 January 2027, to new sign-ups only. What changes, what's left out, and a prompt to sort your subscriptions by sign-up date.
 - [Old accounts sweep](https://lefttoit.com/guides/old-accounts-sweep/): One prompt lists every old account with your email and its delete page; you choose what to close. Then sign up with aliases.
-- [Prompt maker guide](https://lefttoit.com/guides/prompt-maker/): Pick a UK money or admin task, set three rules and copy a ready-to-paste prompt for Muse, ChatGPT, Claude or Gemini at lefttoit.com/prompt-maker/.
+- [Parcel never turned up? Your assistant finds the order and…](https://lefttoit.com/guides/parcel-not-arrived/): Copy a prompt: your assistant finds the order, checks when it was due and drafts the message to the shop. You send it.
+- [Prompt maker guide](https://lefttoit.com/guides/prompt-maker/): Pick a UK money or admin task, set three rules and copy a ready-to-paste prompt.
 - [Quidco referral code](https://lefttoit.com/guides/quidco-referral-code/): £10 once you earn £5 confirmed cashback. Your assistant checks Quidco and TopCashback before each buy, then buys through the better one.
 - [Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/): Online: 14 days to cancel. Faulty: 30 days for a refund. Copy a prompt that finds your last day and drafts the message to the shop.
+- [Selling an old phone](https://lefttoit.com/guides/sell-old-phone/): Copy a prompt and your AI assistant makes a wipe checklist for your old phone and compares buyers' offers. You choose who gets it.
 - [Shelly: bathroom drying](https://lefttoit.com/guides/shelly-bathroom-drying/): Time the return to normal humidity across several similar showers.
 - [Shelly: keep your light switches](https://lefttoit.com/guides/shelly-keep-your-light-switches/): Write a brief for a registered electrician and a checklist for testing one light.
 - [Shelly: leak sensor test](https://lefttoit.com/guides/shelly-leak-sensor-test/): Review one supervised leak alert test without changing your settings.
 - [Shelly: TV standby cost](https://lefttoit.com/guides/shelly-tv-standby-cost/): Measure your TV for a week and put a cost on standby.
 - [Shelly: window open, heating on](https://lefttoit.com/guides/shelly-window-open-heating/): Find out if the window and heating overlap often enough for a reminder.
-- [Let your AI assistant add up your sales before the tax…](https://lefttoit.com/guides/side-income-tax-return/): Side income from selling or gigs over £1,000 in a tax year? The 31 January deadline, what counts, and a prompt that totals your sales from your email.
+- [Let your AI assistant add up your sales before the tax…](https://lefttoit.com/guides/side-income-tax-return/): Sold things or did gigs for over £1,000 in a tax year? What counts, and the 31 January deadline.
 - [Sign-up bonuses guide](https://lefttoit.com/guides/sign-up-bonuses/): UK sign-up bonuses you haven't claimed yet: up to about £83, ranked biggest first. Tick what you already use at lefttoit.com/bonuses/ or ask your assistant.
 - [Two AIs agreeing isn't proof](https://lefttoit.com/guides/skills-advanced/): Three free SKILL.md files that ask an AI assistant to check its work and report what is not verified. Tested on made-up tasks. Copy or download.
 - [Train delays, forgotten refunds, expiring vouchers](https://lefttoit.com/guides/skills/): Seven free SKILL.md files tested on made-up data: Delay Repay, flights, subscriptions, renewals, energy, refunds, vouchers.
 - [Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/): Can you go back from a water meter? Company by company rules: two years, 12 months or no going back. Checked 22 Dec 2026.
+- [Parcel missing or item faulty? Your assistant drafts the…](https://lefttoit.com/guides/write-a-complaint/): Parcel never came or item broken? Copy a prompt and your assistant drafts the complaint using your UK consumer rights. You check it and send it.
 
 ## Plain and optional affiliate prompts
 

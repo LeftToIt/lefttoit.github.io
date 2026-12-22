@@ -39,8 +39,6 @@ Make this an ongoing dot and run it now, then again each month. Search my email 
 
 Updated 22 Dec 2026
 
-Not tried at home yet · Checked 22 Dec
-
 -
 
 The problem
@@ -53,22 +51,26 @@ These cover homes in England, Wales and Scotland. Northern Ireland isn't covered
 
 | What it has to do | Deadline |
 | --- | --- |
-| Finish your switch (the new supplier pays) | 5 working days |
+| Finish your switch (the new supplier pays) | 5 working days, but see when the clock starts |
 | Send your final bill | 6 weeks after you leave |
 | Refund the credit on your account | 10 working days after the final bill |
 | Tell you what it's doing about a switch you never agreed to | 20 working days |
 | Move you back, once both suppliers agree the switch was a mistake | 21 working days |
 
+**When the switching clock starts.** If you asked to start before your cooling-off period ends, the 5 working days run from when the new supplier has the details it needs. If you didn't, they also wait for 14 days to pass from when you signed up. Signed up after 5pm on a working day? It's 6 working days. If you asked for a later date, that date is the deadline. Moving a prepayment meter debt takes longer ([the law](https://www.legislation.gov.uk/uksi/2015/1544), checked 22 Dec).
+
 **Meters and visits**
 
 | What it has to do | Deadline |
 | --- | --- |
-| Offer a first smart meter appointment, if you asked on or after 23 February 2026 | 30 working days (about 6 weeks) |
+| Offer a first smart meter appointment, if you asked on or after 23 February 2026 | A date within 30 working days (about 6 weeks) of you asking |
 | Check a meter you've reported as faulty, and tell you what happens next (smart meter and home display faults: reported on or after 23 February 2026) | 5 working days |
 | Act on a broken prepayment meter | 3 hours, or 4 on a weekend or bank holiday |
 | Turn up for a visit you've agreed | The slot you were given |
 | Give notice if it moves a visit without your agreement | At least 1 working day |
 | Reconnect you once you've paid or agreed a plan | 24 hours |
+
+**Reported a fault or paid to be reconnected out of hours?** The clock starts when working hours next begin: 8am to 8pm on working days, 9am to 5pm on other days.
 
 Being switched to a supplier by mistake is worth £40 too.
 
@@ -116,7 +118,7 @@ You decide
 
 Start with the last time you changed supplier: the switch, the final bill and the refund each have their own deadline. Then [check your energy bill](https://lefttoit.com/energy/), or see [what your broadband provider owes you](https://lefttoit.com/guides/broadband-compensation/).
 
-Sources, all checked 22 Dec 2026: the [supplier standards in law](https://www.legislation.gov.uk/uksi/2015/1544), the [2026 smart meter amendment](https://www.legislation.gov.uk/uksi/2026/73/made), and Ofgem, the energy regulator, on the [February 2026 smart meter rules](https://www.ofgem.gov.uk/press-release/ofgem-roll-out-tougher-smart-meter-rules-february) and on [switching](https://www.ofgem.gov.uk/information-consumers/energy-advice-households/get-compensation-problems-switching-energy-suppliers).
+Sources, all checked 22 Dec 2026: the [supplier standards in law](https://www.legislation.gov.uk/uksi/2015/1544), the [2026 smart meter amendment](https://www.legislation.gov.uk/uksi/2026/73/made), and Ofgem, the energy regulator, on the [February 2026 smart meter rules](https://www.ofgem.gov.uk/press-release/ofgem-roll-out-tougher-smart-meter-rules-february). The switching limit is [regulation 6ZA](https://www.legislation.gov.uk/uksi/2015/1544/regulation/6ZA) of the same law.
 
 ## FAQ
 
@@ -134,7 +136,7 @@ No. The appointment deadline only covers requests made on or after 23 February 2
 
 **Is a failed smart meter installation paid?**
 
-It can be. Ofgem says £40 is due when a smart meter installation appointment fails due to a fault within the supplier's control ([Ofgem](https://www.ofgem.gov.uk/press-release/ofgem-roll-out-tougher-smart-meter-rules-february), checked 22 Dec).
+Often, yes. Ofgem says £40 is paid automatically when a smart meter installation visit fails because of a fault within the supplier's control ([Ofgem](https://www.ofgem.gov.uk/press-release/ofgem-roll-out-tougher-smart-meter-rules-february), checked 22 Dec). If that happened to you since 23 February 2026 and no £40 arrived, ask for it.
 
 **What if my supplier says no?**
 
@@ -175,12 +177,6 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 **£40** for each deadline missed, and another £40 if that is paid late (Ofgem)
 
-**TL;DR:** In England, Wales and Scotland, your energy supplier owes you £40 each time it misses one of these deadlines.
-
-**More**
-
-It has 10 working days to pay you, without being asked. If it pays late, it owes another £40.
-
 Time 2 minutes to paste
 
 Needs Your email connected
@@ -189,13 +185,17 @@ Cost Nothing
 
 More guides
 
-[Next in the story Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
+[Related £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
+
+[Related Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
+
+[Related Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
+
+[Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
-
-[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -263,19 +263,15 @@ More guides
 
 [Guide Does your Shelly leak sensor reach your phone? Your AI assistant checks](https://lefttoit.com/guides/shelly-leak-sensor-test/)
 
-[Guide Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
+[Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
-
-[Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
 [Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
-
-[Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
 [Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
 
@@ -293,15 +289,27 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 
@@ -314,3 +322,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Check your energy bill](https://lefttoit.com/energy/)
 
 [Open Muse](https://muse.ai/)
+
+[£100 energy payment: who gets it](https://lefttoit.com/guides/household-energy-payment/)

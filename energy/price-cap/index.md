@@ -115,4 +115,8 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Use lefttoit.com/energy/price-cap/ to check my energy costs. Find my usage and tariff in my email or bills, run the numbers, and tell me in one line what it means for me. Check in with me before changing anything.
 
+**Done? Next:**[£100 energy payment: who gets it](https://lefttoit.com/guides/household-energy-payment/)
+
+[Check for benefits you could be missing](https://lefttoit.com/guides/benefits-grants-check/)
+
 > This page is an interactive checker that works in the browser. Assistants can set it up by link: see https://lefttoit.com/energy/tools.json.

@@ -216,12 +216,4 @@ Open the checker with settings after the #, for example lefttoit.com/phone/#need
 
 This page’s link: lefttoit.com/phone/
 
-## Ask your own assistant
-
-Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
-
-**See the prompt**
-
-Look at lefttoit.com/phone/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
-
 **Done? Next:**[Find your contract end date](https://lefttoit.com/guides/broadband-mobile-contract-end/)

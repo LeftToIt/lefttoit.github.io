@@ -47,7 +47,7 @@ What it finds
 
 ### 1 Find money you're owed
 
-**[Muse found £54.96 of train delay pay →](https://lefttoit.com/guides/find-money-owed/)** One prompt, three inboxes.
+**[Muse found £54.96 of train delay pay →](https://lefttoit.com/guides/find-money-owed/)** It offered to look, and we had never claimed it.
 
 ### 2 Energy as two decisions, not one
 
@@ -121,7 +121,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/secret-menu/ and do this task for me: Muse's secret menu. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/secret-menu/, then pick the three of its tasks that would help me most and ask which one to start. Check in with me before you buy, switch or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=find)
 
@@ -138,13 +138,13 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 ## Key facts
 
-**£54.96** of train delay pay, found by the first secret-menu prompt
+**£54.96** of train delay pay, found when Muse offered to look and we said yes
 
-**TL;DR:** Tasks Muse can do that it never offers.
+**TL;DR:** Tasks Muse can do that aren't on its usual menu.
 
 **More**
 
-Muse, Meta's AI assistant, can do far more than the tasks it suggests. These are the ones we found by asking for things it never offered: each has the exact prompt, what actually happened, and what to watch out for.
+Muse, Meta's AI assistant, can do far more than the tasks it suggests. It offered us the first one itself; we found the rest by asking. Each has the exact prompt, what actually happened, and what to watch out for.
 
 Time 1 to 10 minutes an entry
 
@@ -154,13 +154,17 @@ Cost Muse is free for UK adults 18+, with a usage limit and optional paid plans
 
 More guides
 
-[Next in the story Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+[Related Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[Related Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+
+[Related Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+
+[Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
-
-[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -238,8 +242,6 @@ More guides
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
-[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
-
 [Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
 [Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
@@ -256,7 +258,7 @@ More guides
 
 [Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
 
-[Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
@@ -264,9 +266,19 @@ More guides
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

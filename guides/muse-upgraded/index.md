@@ -59,7 +59,7 @@ Chat in the app, at muse.ai or in WhatsApp, with one memory everywhere. Reminder
 
 ### 1 Add connectors
 
-Muse reads (and, if you allow, acts in) your email, calendar, Drive or Instagram. Ask "Connect my Gmail" or use Settings, Connectors. With three inboxes connected, one prompt found [£54.96 of train delay pay](https://lefttoit.com/guides/find-money-owed/).
+Muse reads (and, if you allow, acts in) your email, calendar, Drive or Instagram. Ask "Connect my Gmail" or use Settings, Connectors. Muse offered to look for money we were owed, and found [£54.96 of train delay pay](https://lefttoit.com/guides/find-money-owed/).
 
 Copy this (to Muse)
 
@@ -90,6 +90,8 @@ Look in my Notes for anything I wrote this month with a date in it, and list eac
 ### 4 Link it to Claude (or another assistant)
 
 Muse does the legwork; Claude, Anthropic's assistant, checks it. When a referral offer changed under four of our posts, Claude [caught all four before any went out](https://lefttoit.com/guides/muse-and-claude/).
+
+First [set up the shared folder](https://lefttoit.com/guides/muse-and-claude/).
 
 Copy this (to Muse)
 
@@ -194,7 +196,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/muse-upgraded/ and do this task for me: Muse, upgraded. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/muse-upgraded/, then ask me what I have connected, and tell me which level I am at and what the next one needs. Check in with me before you buy, switch or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=better)
 
@@ -221,13 +223,17 @@ Cost Muse is free for UK adults 18+, with a usage limit and optional paid plans.
 
 More guides
 
-[Next in the story Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+[Related Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
+
+[Related Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Related Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
+
+[Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
-
-[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -307,13 +313,9 @@ More guides
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 
-[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
-
 [Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
 
 [Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
-
-[Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
 
 [Guide Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
@@ -325,15 +327,27 @@ More guides
 
 [Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 
-[Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
+[Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

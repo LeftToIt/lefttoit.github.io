@@ -43,7 +43,7 @@ Make this an ongoing dot and run it now, then again every week. Search my connec
 
 Updated 22 Dec 2026
 
-[Tried at home: £68.48 back](https://lefttoit.com/about/#receipts) · Checked 22 Dec
+[Tried at home: £68.48 back in train refunds and cashback](https://lefttoit.com/about/#receipts) · Checked 22 Dec
 
 Yes, an AI assistant can find money you're owed if it can read your email. Muse, Meta's AI assistant, offered to look and found £54.96 of Delay Repay for two late GWR trains that we had never claimed. GWR has paid both. The prompt tells it to file nothing without your yes.
 
@@ -162,7 +162,7 @@ Probably not for the one-off search, but we have only tested Muse, which is free
 
 **What if it finds nothing?**
 
-It found nothing in the email it searched. If you set up Level 2, it checks trains again each week and the rest each month.
+It found nothing in the email it searched. If you set up step 2, it checks trains again each week and the rest each month.
 
 **How far back should it look?**
 
@@ -205,15 +205,19 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 Your assistant (we use Muse, Meta's AI assistant) lists refunds, cashback and delay pay you never collected. The prompt tells it to file nothing without your approval.
 
-How it goes. Our real result: £54.96, paid
-
-- You
-
-Search my email from the last 3 years for money I'm owed: refunds, cashback, delay pay. Show the proof.
+How it went, in short. Our real result: £54.96, paid
 
 - Muse
 
-Searching 3 inboxes, 3 years back
+Want me to look through your email for money you're owed?
+
+- You
+
+Yes please.
+
+- Muse
+
+Searching your email
 
 - Muse
 
@@ -223,7 +227,7 @@ Two late trains you never claimed:
 
 - GWR, another late trainDelay Repay, email attached **£18.32**
 
-Other refunds: all paid. Draft both claims? You see them before they go.
+Want me to draft both claims? You see them before they go.
 
 - You
 
@@ -243,13 +247,17 @@ Cost Muse is free for UK adults 18+
 
 More guides
 
-[Next in the story Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
+[Related Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
+
+[Related Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
+
+[Related Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+[Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
-
-[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -299,8 +307,6 @@ More guides
 
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
-[Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
-
 [Guide Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
 
 [Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
@@ -319,8 +325,6 @@ More guides
 
 [Guide Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
 
-[Guide Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
-
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
@@ -330,6 +334,8 @@ More guides
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+
+[Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
 [Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
 
@@ -347,15 +353,25 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
-[Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
 
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 
@@ -368,3 +384,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Flight delay money](https://lefttoit.com/flight-delay/)
 
 [Train delay refunds](https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/)
+
+[Has your energy supplier missed a deadline?](https://lefttoit.com/guides/energy-supplier-compensation/)

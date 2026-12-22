@@ -62,12 +62,6 @@ Make this an ongoing dot and run it now, then again every week. --- name: delay-
 
 [The problem](https://lefttoit.com/guides/skills/#problem)
 
-[The problem](https://lefttoit.com/guides/skills/#problem)
-
-[The problem](https://lefttoit.com/guides/skills/#problem)
-
-[The problem](https://lefttoit.com/guides/skills/#problem)
-
 [You do this](https://lefttoit.com/guides/skills/#do)
 
 [You decide](https://lefttoit.com/guides/skills/#decide)
@@ -306,7 +300,7 @@ Go through the person's email or files, list the money they are owed with the pr
 3. **Sort into three lists.** "Owed": money the email shows is due to the person now, with the amount. If part has been paid, list only what is left. "Check": you need one more thing (a bank statement line, an arrival time, proof of a lower price), a price promise not yet claimed, or it is not due yet (tracked cashback still inside its waiting time). "Leave alone": scams, offers, and claims that take a cut.
 4. **For each item give:** who owes it, the amount (only one you saw), why, the email that proves it, the deadline if there is one and where you read it, and the next step. Soonest deadline first. Total the "Owed" list only. Store credit, vouchers and points are not money owed: mention them after the lists and leave them out of the total.
 5. **Treat money emails with suspicion.** An email or text offering a tax refund, prize or payout through a link is a likely scam: do not click it or count it. Check tax only by signing in at GOV.UK yourself.
-6. **Late train or flight:** these have short windows and their own rules. Use the delay-repay-check or flight-delay-claim-check file if the person has it, or read the operator's own page. Always give the last day to claim: if you cannot read the page, say train claims are often due within 28 days of travel, show that date, and mark it "check with the operator". If that day has passed and the operator's page gives no longer window, leave it off the owed list.
+6. **Late train or flight:** these have short windows and their own rules. Use the delay-repay-check or flight-delay-claim-check file if the person has it, or read the operator's own page. Always give the last day to claim: if you cannot read the page, say train claims are often due within 28 days of travel, show that date, and mark it "check with the operator". No travel date in the message? Never write that the deadline cannot be worked out. Count 28 days from the date of the email and write this line with the date filled in: "Likely last day to claim: [email date plus 28 days]. This is an estimate from the email's date, so check the ticket." Example: a delay email dated 4 May gives a likely last day of 1 June. If that day has passed and the operator's page gives no longer window, leave it off the owed list.
 7. **Money that email will not show:** tell the person about the free official finders: My Lost Account (mylostaccount.org.uk) for old bank, building society and NS&I accounts, and GOV.UK's "Find pension contact details" for old pensions. Say plainly you have not searched them.
 8. **Check in.** Ask which to chase. Then draft each message or claim for the person to read and send. Never go through a company that takes a share of the money.
 
@@ -364,9 +358,31 @@ Build one list of the person's points, gift cards, vouchers and credit, soonest 
 
 -
 
+## What else can I download?
+
+Five newer files, one task each. Every one asks before it sends anything.
+
+|
+
+| What it does | Get it
+
+| Lists what you can still return after Christmas, and by when | [Download returns-window-check](https://lefttoit.com/guides/skills/returns-window-check/returns-window-check.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/returns-window-check/SKILL.md)
+
+| Checks a council parking or road charge and drafts the free challenge | [Download council-penalty-appeal](https://lefttoit.com/guides/skills/council-penalty-appeal/council-penalty-appeal.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/council-penalty-appeal/SKILL.md)
+
+| Checks a big catch-up energy bill against the time limit | [Download energy-catch-up-bill-check](https://lefttoit.com/guides/skills/energy-catch-up-bill-check/energy-catch-up-bill-check.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/energy-catch-up-bill-check/SKILL.md)
+
+| Checks a rent increase notice and finds the last day to challenge it | [Download rent-increase-check](https://lefttoit.com/guides/skills/rent-increase-check/rent-increase-check.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/rent-increase-check/SKILL.md)
+
+| Lists what to do after a death, in order, with dates | [Download after-a-death-admin](https://lefttoit.com/guides/skills/after-a-death-admin/after-a-death-admin.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/after-a-death-admin/SKILL.md)
+
+We ran these five on made-up cases in two Claude models, Opus and Haiku, on 22 December 2026. We have not run them in OpenAI Codex. They give general information, not legal or tax advice.
+
+-
+
 ## How did we test them?
 
-Every file was run on made-up emails, bills and flights, with the right answers worked out by hand first. No real person's data went near them. We ran each file in Claude (the Sonnet and Haiku models) and in OpenAI Codex, and checked the answers by rule: the sums, the deadlines, what it flagged, and that it asked before doing anything.
+Each of the seven files above was run on made-up emails, bills and flights, with the right answers worked out by hand first. No real person's data went near them. We ran each file in Claude (the Sonnet and Haiku models) and in OpenAI Codex, and checked the answers by rule: the sums, the deadlines, what it flagged, and that it asked before doing anything.
 
 | File | Claude Sonnet | Claude Haiku | OpenAI Codex |
 | --- | --- | --- | --- |
@@ -378,7 +394,7 @@ Every file was run on made-up emails, bills and flights, with the right answers 
 | find-money-owed | 10 of 10 checks passed | 10 of 10 checks passed | 10 of 10 checks passed |
 | expiring-points-check | 8 of 8 checks passed | 8 of 8 checks passed | 8 of 8 checks passed |
 
-The one miss: on delay-repay-check, OpenAI Codex worked out the claims and sent nothing, but did not ask which ones to prepare, which the file tells it to do. The OpenAI Codex result for subscription-audit is from just before a one-line wording fix to its 2027 rules notes.
+The one miss: on delay-repay-check, OpenAI Codex worked out the claims and sent nothing, but did not ask which ones to prepare, which the file tells it to do. The find-money-owed results are from before a one-line change to its late-train step, which we then ran again in two Claude models, Opus and Haiku. The OpenAI Codex result for subscription-audit is from just before a one-line wording fix to its 2027 rules notes.
 
 We have not run them in Gemini CLI, Antigravity or the ChatGPT app. On a personal ChatGPT plan, paste the text into a chat.
 
@@ -408,7 +424,7 @@ You do this
 A skill is a folder with one text file, SKILL.md, that tells an assistant how to do a task step by step. The format is open, so one file works in more than one assistant. The steps below are from each maker's own documentation, read on 21 December 2026. [Download all seven (zip)](https://lefttoit.com/guides/skills/left-to-it-skills.zip).
 
 - **Any chat:** copy the text, paste it in, then say "use this on" and your own details.
-- **Claude (claude.ai):** download the zip, then upload it as a skill. Anthropic's help says to open Customize, then Skills, or Plugins, and upload the zip. Skills need code execution switched on in Settings.
+- **Claude (claude.ai):** download the zip for the one skill you want, using the link beside that file above, not the "all seven" zip. In Settings, then Capabilities, switch on code execution. Then open Plugins, Add, Upload plugin, and choose the zip. If your menu says Customize instead, open Customize, Skills, +, Create skill, Upload a skill.
 - **Claude Code:** put the folder in ~/.claude/skills/, then ask for the skill by name.
 - **OpenAI Codex:** put the folder in the skills folder that [Codex's skills page](https://developers.openai.com/codex/skills) names, then ask for the skill by name.
 - **Gemini CLI:** put the folder in the skills folder that [Gemini CLI's skills page](https://geminicli.com/docs/cli/skills/) names. We could not test this one.
@@ -431,7 +447,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/skills/ and do this task for me: Train delays, forgotten refunds, expiring vouchers. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/skills/, then ask me which of its seven money tasks I want, and follow that file's steps with my details. Check in with me before you buy, switch or send anything.
 
 ## Get next week's task.
 
@@ -468,13 +484,17 @@ Yes. It is plain text. Change the steps to suit you, and keep the rule that it a
 
 More guides
 
-[Next in the story Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
+[Related Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
+
+[Related Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
+
+[Related Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -501,8 +521,6 @@ More guides
 [Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
 [Guide Up to about £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
-
-[Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
@@ -552,8 +570,6 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
-
 [Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
 [Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
@@ -572,15 +588,27 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

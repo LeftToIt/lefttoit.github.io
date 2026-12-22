@@ -53,7 +53,7 @@ ChatGPTDots, Plus
 
 £20
 
-Grok BotGrok Premium, plus tax
+Grok BotX Subscription Premium, plus tax
 
 $30
 
@@ -89,8 +89,8 @@ The problem
 | ChatGPT Dots (OpenAI) | Yes, since 2 Dec | With Plus, £20 | Always-on assistant that carries tasks on in the background and chases goals like price-match refunds |
 | Claude Cowork (Anthropic) | Yes | With Claude Pro, $20 ($17 billed yearly), plus tax | Works through files and apps on your computer |
 | Claude Duet (Anthropic) | Not yet ("next") | Paid Claude plans | Checks your email and diary, picks up tasks |
-| Grok Bot (xAI) | Yes | With Grok Premium, $30 plus tax | Runs scheduled tasks on its own cloud computer |
-| Gemini Task (Google) | No | Google AI Pro and up | Background tasks, shopping and booking |
+| Grok Bot (xAI) | Yes | With X Subscription Premium, US$30 plus tax | Runs scheduled tasks on its own cloud computer |
+| Gemini Task (Google) | No | Not in the UK | Background tasks, shopping and booking |
 | Personal Computer (Perplexity) | Yes, Mac app | Free app; Pro ($20) includes some use each week, then you buy credits | Works in the background on a Mac across files, apps and the web |
 | Manus | Yes | Free plan; Pro from $20 | Long research and booking tasks on its own cloud computer |
 | Poke | Not stated | Free plan; Pro $19, Ultra $199 | You text it: plans your day, diary and reminders |
@@ -105,7 +105,7 @@ Prices in $ are billed in US dollars, so the pound figure moves with the exchang
 
 - **Free, today:** Muse. Nothing to pay, just a Meta account.
 - **Already pay for Prime:** try Alexa+ for bookings and Amazon orders.
-- **Already pay for ChatGPT Plus, Claude Pro or Grok Premium:** use the one you pay for.
+- **Already pay for ChatGPT Plus, Claude Pro or X Subscription Premium:** use the one you pay for.
 - **Happy to tinker:** OpenClaw is free and runs on your own computer.
 - **Want two:** one does the task, the other checks it. We use Muse and Claude.
 
@@ -153,7 +153,7 @@ No. Google's help page lists the UK as excluded.
 
 **Is Grok Bot in the UK?**
 
-Yes, with Grok Premium: $30 a month plus tax.
+Yes, with X Subscription Premium: US$30 a month plus tax.
 
 **Checked today, 22 Dec:** Muse's sign-up page works.
 
@@ -167,7 +167,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/ai-assistants-compared/ and do this task for me: AI assistants compared. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/ai-assistants-compared/, then ask me what I want done and which assistants I already pay for, and tell me which of the 13 fits me best. Check in with me before you buy, switch or send anything.
 
 ## Get next week's task.
 
@@ -186,7 +186,7 @@ Free. We don't want your data: the sign-up happens on their site, not ours.
 
 **More**
 
-Alexa+ comes with Prime (£8.99 a month), ChatGPT Dots with Plus (£20) and Grok Bot with Grok Premium ($30). Claude Duet and Gemini Task aren't here yet.
+Alexa+ comes with Prime (£8.99 a month), ChatGPT Dots with Plus (£20) and Grok Bot with X Subscription Premium (US$30). Claude Duet and Gemini Task aren't here yet.
 
 Time 4 minutes to read
 
@@ -196,17 +196,17 @@ Cost Muse is free to start; most others come with a paid plan
 
 More guides
 
-[Next in the story Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Related Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
+[Related ChatGPT, Claude or Gemini: which £20 plan, and what each leaves out](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
-[Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+[Related Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
-**Show all 56**
+[Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
+
+**Show all 62**
 
 [Guide Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
-
-[Guide ChatGPT, Claude or Gemini: which £20 plan, and what each leaves out](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
 [Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
@@ -300,15 +300,27 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

@@ -23,21 +23,21 @@ Updated 20 Dec 2026
 
 Written with Claude, Anthropic's AI assistant, using the method it describes.
 
-[Why AI writing sounds](https://lefttoit.com/guides/make-ai-write-in-your-voice/#why-ai-writing-sounds-like-ai)
+[Why it sounds like AI](https://lefttoit.com/guides/make-ai-write-in-your-voice/#why-ai-writing-sounds-like-ai)
 
-[Step 1: get a](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-1-get-a-real-sample-of-the-voice-you-want)
+[1 Voice sample](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-1-get-a-real-sample-of-the-voice-you-want)
 
-[Step 2: turn the](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-2-turn-the-sample-into-a-voice-sheet)
+[2 Voice sheet](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-2-turn-the-sample-into-a-voice-sheet)
 
-[Step 3: list the](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-3-list-the-habits-to-strip-out)
+[3 Habits to cut](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-3-list-the-habits-to-strip-out)
 
-[Step 4: draft with](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-4-draft-with-both-lists-loaded)
+[4 Draft](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-4-draft-with-both-lists-loaded)
 
-[Step 5: turn lists](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-5-turn-lists-back-into-sentences)
+[5 Lists to sentences](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-5-turn-lists-back-into-sentences)
 
-[Step 6: check it,](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-6-check-it-then-read-it-aloud)
+[6 Check it](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-6-check-it-then-read-it-aloud)
 
-[Step 7: say it](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-7-say-it-was-written-with-ai)
+[7 Say it's AI](https://lefttoit.com/guides/make-ai-write-in-your-voice/#step-7-say-it-was-written-with-ai)
 
 [Try a quick version now](https://lefttoit.com/guides/make-ai-write-in-your-voice/#try-a-quick-version-now)
 
@@ -182,13 +182,17 @@ We do. Every article we publish says it was written with an AI assistant, becaus
 
 More guides
 
-[Next in the story Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+[Related Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
+[Related Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
+
+[Related Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -200,7 +204,7 @@ More guides
 
 [Guide Meta's Muse Can Shop in WhatsApp: Spending Rules Ready to Paste](https://lefttoit.com/guides/muse-shopping-rules/)
 
-[Guide Skip the Canva fiddling: Claude's free AI plan designs flyers for you](https://lefttoit.com/guides/claude-free-design-slides/)
+[Guide Airalo referral code UK, about £2.50 off your first eSIM](https://lefttoit.com/guides/airalo-referral-code/)
 
 [Guide Tapo referral code UK, £5 off a first order of £40+](https://lefttoit.com/guides/tapo-referral-code/)
 
@@ -211,8 +215,6 @@ More guides
 [Guide Find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
 [Guide Up to about £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
-
-[Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
 [Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
 
@@ -286,15 +288,25 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
-[Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
 
-[Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+[Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

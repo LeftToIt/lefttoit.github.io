@@ -59,7 +59,7 @@ No fees and no sign-up. Some links give us a small fee at no cost to you, each o
 
 **Who: one person, no staff, no investors.**
 
-A guide is marked "Tried at home" only when I have run the task myself and the result is in our ledger. The rest say "Not tried at home yet": they are checked against the company's own pages, not my bills.
+A guide is marked "Tried at home" only when I have run the task myself and the result is in our ledger. Newer guides I haven't run say "Not tried at home yet": they are checked against the company's own pages, not my bills.
 
 **How: written with Claude, Anthropic's AI. Run by me.**
 

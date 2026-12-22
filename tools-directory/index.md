@@ -18,4 +18,4 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Look at lefttoit.com/tools-directory/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
+Read lefttoit.com/tools-directory/, then ask me what I want to check, then use the right checker with my own figures and tell me the answer in one line. Check in with me before you buy, switch or send anything.

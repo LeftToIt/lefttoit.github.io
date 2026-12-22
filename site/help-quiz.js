@@ -54,6 +54,7 @@
     $('.hq-main').textContent = main || (n ? count(c) + ' picked' + (example ? ' as an example' : '') : 'No tasks picked yet');
     $('.hq-more').textContent = more || (ask.length ? 'Your prompt is ready below' : n ? 'Open your pages below' : 'Tick one and your prompt appears');
     bar.setAttribute('href', to || (ask.length ? '#hq-prompt' : n ? '#hq-go' : '#hq-tasks'));
+    bar.classList.toggle('hq-still', example && !main);   // the starter example does not float over the page
     if (main) { bar.classList.remove('hq-pulse'); void bar.offsetWidth; bar.classList.add('hq-pulse'); }
   }
 

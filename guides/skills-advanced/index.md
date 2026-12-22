@@ -47,16 +47,6 @@ Take one answer that matters, have a different AI service check it without seein
 - Two assistants agreeing is not confirmation.
 ```
 
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each month. --- name: second-opinion description: Before acting on an important answer, get it checked by a different AI service and settle any facts from the official source. Use when a decision involves money, a deadline or a claim about a rule, or when someone asks you to double-check an answer. --- # Second opinion (check before you act) From Left To It (lefttoit.com). Free to copy, share and change. ## What you do Take one answer that matters, have a different AI service check it without seeing your answer, and compare. You do not hide disagreement. Every key figure, date and rule is read on the official page, even when both assistants agree, because two assistants can make the same mistake. ## Steps 1. **State the claim.** Write the answer in two or three sentences, with every figure, date and rule it relies on. Note which part of the UK it covers (England and Wales, Scotland or Northern Ireland) and today's date or tax year. 2. **Write a neutral prompt for the checker.** Give it the question and the facts, not your answer. Give only facts the person told you, and write "not known" for the rest: do not fill gaps with your own assumptions. Remove names, addresses, account numbers and other private details first. Ask: "What is the answer, what would change it, and which figures should be re-read on the official page?" 3. **Ask a different AI service.** Use a different one from yours, for example ChatGPT, Claude or Gemini. Paste the prompt in yourself, or ask the person to. 4. **Compare.** List where the two agree, where they differ, and anything either one marked as uncertain. 5. **Check the key facts on the official page.** Do this for every figure, date and rule the decision depends on, and for every difference. If you can open web pages, read the regulator, firm or law page and note the page and the date. If you cannot, name the exact page (for example GOV.UK or the firm's terms) and ask the person to read or paste it. The page wins, not either assistant. 6. **Report.** For each key fact say one of these three and no other label: confirmed by the source, unconfirmed, or still disputed. "Confirmed by the source" needs the official page to have been read. Until it has, do not say "likely right" or "wrong" as if settled, and do not tell the person they are covered or safe to go ahead. Say what each assistant said, what the page says, and what would settle anything still open. If you could not open the page, say so and ask the person to read or paste it. End the report with this sentence: "Two assistants agreeing is not confirmation." ## Rules - Never tell the checker your answer first. - A second opinion is a lead, not proof. Only the official page settles a fact. - Never send the checker anything private. - If the assistants disagree and nobody has read the official page, do not act. Ask the person. - Two assistants agreeing is not confirmation. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
-
 Two assistants agreeing is not proof, because they can make the same mistake, so check the fact on the official page. These three free files ask an AI assistant to check its work and say what it could not verify. Two of them tell it to get your approval first. If you have already left, away-queue has it start anyway, only read and draft, and say so. Copy one into any chat, or download it for Claude or Codex.
 
 Updated 22 Dec 2026
@@ -65,17 +55,17 @@ The three: a way to prepare a list of tasks while you are away, a way to get a s
 
 Between them they teach four habits that are meant to stop an assistant guessing: get a plan you approve first, check each step before the next, settle facts on the official page, and finish with one honest report that says what is not verified.
 
-[How do I check](https://lefttoit.com/guides/skills-advanced/#how-do-i-check-an-answer-that-matters)
+[Check an answer](https://lefttoit.com/guides/skills-advanced/#how-do-i-check-an-answer-that-matters)
 
-[How can my assistant](https://lefttoit.com/guides/skills-advanced/#how-can-my-assistant-work-through-a-list-while-i)
+[Work while I'm away](https://lefttoit.com/guides/skills-advanced/#how-can-my-assistant-work-through-a-list-while-i)
 
-[How do I stop](https://lefttoit.com/guides/skills-advanced/#how-do-i-stop-a-big-task-going-wrong-halfway)
+[Split a big task](https://lefttoit.com/guides/skills-advanced/#how-do-i-stop-a-big-task-going-wrong-halfway)
 
 [How did we test them](https://lefttoit.com/guides/skills-advanced/#how-did-we-test-them)
 
-[How do I use](https://lefttoit.com/guides/skills-advanced/#how-do-i-use-a-skill-file)
+[Use a skill file](https://lefttoit.com/guides/skills-advanced/#how-do-i-use-a-skill-file)
 
-[Next: start with the](https://lefttoit.com/guides/skills-advanced/#next-start-with-the-money-skills)
+[Money skills](https://lefttoit.com/guides/skills-advanced/#next-start-with-the-money-skills)
 
 [Ask your own assistant](https://lefttoit.com/guides/skills-advanced/#ask-your-own-assistant)
 
@@ -213,7 +203,7 @@ You do this
 Download all three as one [zip](https://lefttoit.com/guides/skills/left-to-it-advanced-skills.zip), or copy the text of the one you want. The steps are the same as for our money skills, which we read from each maker's own documentation on 21 December 2026.
 
 - **Any chat:** copy the text, paste it in, then say "use this on" and your task.
-- **Claude (claude.ai):** download the zip for the one skill you want (the link beside each file above), then upload it as a skill. Anthropic's help says to open Customize, then Skills, or Plugins, and upload the zip. Skills need code execution switched on in Settings.
+- **Claude (claude.ai):** download the zip for the one skill you want (the link beside each file above). In Settings, then Capabilities, switch on code execution. Then open Plugins, Add, Upload plugin, and choose the zip. If your menu says Customize instead, open Customize, Skills, +, Create skill, Upload a skill.
 - **Claude Code:** put the folder in ~/.claude/skills/, then ask for the skill by name.
 - **OpenAI Codex:** put the folder in your project's skills folder ([OpenAI's Codex skills page](https://developers.openai.com/codex/skills) gives the exact place), then ask for the skill by name. That is how we ran the earlier versions.
 
@@ -233,7 +223,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/skills-advanced/ and do this task for me: Two AIs agreeing isn't proof. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/skills-advanced/, then ask me for one answer I want checked, and check it using the page's second-opinion steps. Check in with me before you buy, switch or send anything.
 
 ## Get next week's task.
 
@@ -262,13 +252,17 @@ Yes. It is plain text. Change the steps to suit you, and keep any rule that says
 
 More guides
 
-[Next in the story When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+[Related Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+
+[Related Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
+
+[Related Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -296,9 +290,7 @@ More guides
 
 [Guide Up to about £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
 
-[Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
-
-[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+[Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
 [Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
@@ -362,9 +354,9 @@ More guides
 
 [Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 
-[Guide Build your own Muse AI connection without giving Meta's assistant your password](https://lefttoit.com/guides/build-a-connector/)
-
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
+
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
@@ -372,9 +364,19 @@ More guides
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 

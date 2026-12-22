@@ -25,11 +25,11 @@ This is general information, not personal tax advice. All three checks and claim
 
 [Why 5 April 2027](https://lefttoit.com/guides/marriage-allowance-tax-code-check/#why-5-april-2027)
 
-[Can my partner and](https://lefttoit.com/guides/marriage-allowance-tax-code-check/#can-my-partner-and-i-claim-marriage-allowance)
+[Marriage Allowance](https://lefttoit.com/guides/marriage-allowance-tax-code-check/#can-my-partner-and-i-claim-marriage-allowance)
 
 [Is my tax code right](https://lefttoit.com/guides/marriage-allowance-tax-code-check/#is-my-tax-code-right)
 
-[Can I claim for](https://lefttoit.com/guides/marriage-allowance-tax-code-check/#can-i-claim-for-my-uniform-or-work-clothes)
+[Work clothes](https://lefttoit.com/guides/marriage-allowance-tax-code-check/#can-i-claim-for-my-uniform-or-work-clothes)
 
 [Next step](https://lefttoit.com/guides/marriage-allowance-tax-code-check/#next-step)
 
@@ -111,7 +111,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/guides/marriage-allowance-tax-code-check/ and do this task for me: Let your AI assistant check your payslips for three tax…. Show me what you find and check in with me before you buy, book or send anything.
+Read lefttoit.com/guides/marriage-allowance-tax-code-check/, then check my payslips and tax code for money HMRC may owe me, and link the GOV.UK page for each claim. Check in with me before you buy, switch or send anything.
 
 ## Get next week's task.
 
@@ -144,13 +144,17 @@ If HMRC needs to change it after you update your details, GOV.UK says it tells y
 
 More guides
 
-[Next in the story Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
+[Related Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Related Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+
+[Related Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+
+**Show all 62**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
-
-**Show all 56**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -192,8 +196,6 @@ More guides
 
 [Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
-[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
-
 [Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
 [Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
@@ -232,8 +234,6 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
-
 [Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
 [Guide Don't let your AI assistant mark its own homework](https://lefttoit.com/guides/muse-and-claude/)
@@ -252,11 +252,23 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
-[Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+[Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
+
+[Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
+[Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
+
+[Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
+
+[Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
 
 [All guides](https://lefttoit.com/guides/)
 
@@ -267,3 +279,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 **Done? Next:**[Claim Marriage Allowance on GOV.UK](https://www.gov.uk/marriage-allowance)
 
 [Find other money you're owed](https://lefttoit.com/guides/find-money-owed/)
+
+[Sell things online? Check if you need a tax return](https://lefttoit.com/guides/side-income-tax-return/)
