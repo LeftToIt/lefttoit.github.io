@@ -15,6 +15,8 @@ Landed 3+ hours late? Pick your flight to see what you're owed under UK law.
 
 [Ask your own assistant](https://lefttoit.com/flight-delay/#ask-your-own-assistant)
 
+[Copy the AI prompt](https://lefttoit.com/guides/flight-delay-claim/)
+
 -
 
 Your flight
