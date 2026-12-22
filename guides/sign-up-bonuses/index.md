@@ -196,7 +196,7 @@ More guides
 
 [Guide find the old accounts that have your email, close the ones you don't use](https://lefttoit.com/guides/old-accounts-sweep/)
 
-[Guide Train delays, late flights, unwanted subscriptions: five free AI files do the legwork](https://lefttoit.com/guides/skills/)
+[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 

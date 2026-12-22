@@ -37,7 +37,7 @@ Make this an ongoing dot and run it now, then again every week. Search my email 
 
 Updated 22 Dec 2026
 
-[Tried at home: £5.00 back, £54.96 from GWR, now paid](https://lefttoit.com/about/#receipts) · Checked 22 Dec
+[Tried at home: £59.96 back](https://lefttoit.com/about/#receipts) · Checked 22 Dec
 
 £5
 
@@ -224,7 +224,7 @@ More guides
 
 [Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
-[Guide Train delays, late flights, unwanted subscriptions: five free AI files do the legwork](https://lefttoit.com/guides/skills/)
+[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 

@@ -66,7 +66,7 @@ Free skills
 
 Five tested files that teach an assistant one money task properly. Download one or copy it into any chat.
 
-- [Free download ### Train delays, late flights, unwanted subscriptions Five free, tested SKILL.md files for UK money tasks: Delay Repay, flight delay claims, subscriptions, renewals and energy.Free download](https://lefttoit.com/guides/skills/)
+- [Free download ### Train delays, forgotten refunds, expiring vouchers Seven free, tested SKILL.md files for UK money tasks: Delay Repay, flights, subscriptions, renewals, energy, refunds and expiring vouchers.Free download](https://lefttoit.com/guides/skills/)
 - [Free download ### Two AIs agreeing isn't proof Three free SKILL.md files for bigger tasks with any AI assistant, tested with and without: an away queue, a second opinion and split-and-check.Free download](https://lefttoit.com/guides/skills-advanced/)
 
 Everyday tasks

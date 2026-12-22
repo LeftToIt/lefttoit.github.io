@@ -27,7 +27,7 @@ I think people will soon send AI assistants to do loads of everyday tasks for th
 
 Some links pay me a small fee. Each one is clearly marked, with a plain link to the company beside it.
 
-Each guide says if I've tried it on my own bills. So far: £13.52 back, £54.96 from GWR, now paid, and £32.50 app credit from our links, not cash. Claude helps me write; I run each task myself before marking it tried.
+Each guide says if I've tried it on my own bills. So far: £68.48 back, and £32.50 app credit from our links, not cash. Claude helps me write; I run each task myself before marking it tried.
 
 ## Choose a task
 

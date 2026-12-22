@@ -9,7 +9,7 @@ From Left To It (lefttoit.com). Free to copy, share and change.
 
 ## What you do
 
-Treat gas and electricity as two decisions, not one bundle. Work from the person's real figures, show every sum, recommend one option per fuel, and let them decide. You never switch anything.
+Treat gas and electricity as two decisions, not one bundle. Work from the person's real figures, show every sum, recommend one option per fuel, and let them decide. Switch nothing without their clear instruction.
 
 ## Steps
 
