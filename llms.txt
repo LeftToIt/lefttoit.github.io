@@ -30,6 +30,10 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 
 - [£100 Household Energy Payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/): England's one-off payment for council tax bands A to D, who is paid automatically, who must give bank details by 1 March 2027, and a prompt that searches email for the council's letters.
 
+## New to AI
+
+- [Money owed, late trains, forgotten subscriptions: ask AI to help](https://lefttoit.com/guides/new-to-ai/): for people who have never used an assistant and don't code. Ten everyday tasks with a sentence to copy, free plans and prices, and what to check.
+
 ## Part 1: Muse's menu
 
 - [Muse's menu: 12 tasks it will offer you](https://lefttoit.com/guides/muse-menu/): The tasks Muse suggests itself (Ideas tab, or "What can you help me with?"), from Meta's own pages, each with one line and a prompt that ends on a check-in.

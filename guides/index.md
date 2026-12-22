@@ -7,7 +7,7 @@ Left To It guides · written with AI help (Claude)
 
 **What is Muse?** Meta's free AI assistant for UK adults, in an app, at muse.ai or in WhatsApp. It does tasks for you, not just chat.
 
-[Where to begin](https://lefttoit.com/guides/#where-to-begin)
+[New to Muse](https://lefttoit.com/guides/#new-to-muse)
 
 [Which AI should you](https://lefttoit.com/guides/#which-ai-should-you-use-and-is-it-worth-paying-f)
 
@@ -16,6 +16,8 @@ Left To It guides · written with AI help (Claude)
 [Hand these to your assistant](https://lefttoit.com/guides/#hand-these-to-your-assistant)
 
 [Referral codes, with the](https://lefttoit.com/guides/#referral-codes-with-the-task-that-goes-with-them)
+
+[Where to begin](https://lefttoit.com/guides/#where-to-begin)
 
 [Car hire, solar and](https://lefttoit.com/guides/#car-hire-solar-and-a-battery)
 
@@ -35,13 +37,12 @@ Updated 22 Dec 2026
 
 Start here
 
-## Where to begin
+## New to Muse?
 
-New to Muse? Start with the code and the tasks Muse offers itself.
+How to redeem an invite code inside the 48-hour window, and the first tasks to give it.
 
 - [48 hrs to redeem the code ### Muse invite code How to redeem a Muse invite code in the UK: where to type it (Settings, Redeem invite code), the 48-hour window.Start here](https://lefttoit.com/guides/muse-invite-code/)
-- [1 prompt old accounts in your inbox, with delete pages ### Old accounts sweep Our Proton referral link. A copy-and-paste prompt that has your AI assistant list every account that has your email.Privacy](https://lefttoit.com/guides/old-accounts-sweep/)
-- [12 tasks Muse offers you itself ### Muse's own menu of 12 tasks The 12 tasks Muse, Meta's AI assistant, offers you itself, on one page. One line each and a prompt that gets the most from it. UK.Part 1](https://lefttoit.com/guides/muse-menu/)
+- [New to AI? ### Money owed, late trains, forgotten subscriptions New to AI and not a coder? Ten everyday tasks with a sentence to copy for each, what you get free, prices and what to check.New to AI?](https://lefttoit.com/guides/new-to-ai/)
 
 Which AI?
 
@@ -108,6 +109,15 @@ Each code page says what you get, what we get, and the task to give your assista
 
 - [£2.50 off your first eSIM ### Airalo referral code Airalo referral code for UK travellers: about £2.50 off your first eSIM.Airalo](https://lefttoit.com/guides/airalo-referral-code/)
 - [£5 off a first Tapo order ### Tapo referral code Tapo referral code UK: £5 off a first order of £40+ at uk.store.tapo.com.Tapo](https://lefttoit.com/guides/tapo-referral-code/)
+
+Start here
+
+## Where to begin
+
+New to Muse? Start with the code and the tasks Muse offers itself.
+
+- [1 prompt old accounts in your inbox, with delete pages ### Old accounts sweep Our Proton referral link. A copy-and-paste prompt that has your AI assistant list every account that has your email.Privacy](https://lefttoit.com/guides/old-accounts-sweep/)
+- [12 tasks Muse offers you itself ### Muse's own menu of 12 tasks The 12 tasks Muse, Meta's AI assistant, offers you itself, on one page. One line each and a prompt that gets the most from it. UK.Part 1](https://lefttoit.com/guides/muse-menu/)
 
 Tasks and builds
 
