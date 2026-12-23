@@ -1302,3 +1302,8 @@ html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="true"]{--c:
 html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="false"] .lti-ai-star{color:#111}
 html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="false"]:focus-visible{outline-color:#111}
 /* AI-PICKER END */
+
+/* Small intro, last thing on the home page (23 Dec 2026) */
+html body main .lti-madeby{max-width:600px;width:calc(100% - 40px);margin:28px auto 32px;padding:18px 0 0;border-top:2px solid var(--lti-ink)}
+html body main .lti-madeby p{margin:0;font:500 15px/1.55 var(--lti-sans)}
+html body main .lti-madeby a{display:inline-block;padding:11px 0;color:inherit;font-weight:700}
