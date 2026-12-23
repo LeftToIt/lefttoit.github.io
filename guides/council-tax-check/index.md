@@ -47,7 +47,7 @@ The problem
 
 One that can open your council's website and fill in a form:
 
-- **An always-on assistant:** Muse, Meta's AI assistant, free for most everyday needs (Meta's UK launch announcement, checked 22 Dec 2026), or ChatGPT Dots, ChatGPT's always-on assistant, on paid plans ([Tech.eu, 2 Dec 2026](https://tech.eu/2026/12/02/openai-rolls-out-ai-assistant-dots-in-uk/)).
+- **An always-on assistant:** Muse, Meta's AI assistant, free for most everyday needs (Meta's UK launch announcement, checked 22 Dec 2026), or ChatGPT Dots, ChatGPT's always-on assistant, for Plus, Pro and eligible business customers aged over 18 ([Tech.eu, 2 Dec 2026](https://tech.eu/2026/12/02/openai-rolls-out-ai-assistant-dots-in-uk/)).
 - **An AI that uses your browser:** Claude in Chrome, on paid Claude plans ([Anthropic](https://claude.com/blog/claude-in-chrome-generally-available)).
 
 An AI that only chats or searches can explain the form, but you fill it in. Some council forms need you to sign in yourself first. You are giving an AI your home address and account number, so use one you trust.

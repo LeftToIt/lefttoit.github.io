@@ -76,7 +76,7 @@ The problem
 ## Which assistant can do this?
 
 - **Muse,** Meta's assistant, is in the UK for people aged 18 and over, free for most everyday use (Meta's UK launch announcement, checked 22 Dec 2026). You can connect your email, and [ask for reminders in the chat](https://www.meta.com/help/superintelligence/1484325780075655/).
-- **ChatGPT:** it can search your email if you connect Gmail, but [whether you can depends on your plan and region](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt) (checked 22 Dec 2026), so look in Settings, then Plugins. On the free plan, [scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) work, but only 3 can be active (checked 22 Dec 2026). Use the monthly check in Level 3 instead of one reminder per card.
+- **ChatGPT:** it can search your email if you connect Gmail, but [whether you can depends on your plan and region](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt) (checked 22 Dec 2026), so look in Settings, then Plugins. On the free plan, [scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) work, but only 3 can be active (checked 22 Dec 2026). Use the monthly check in step 3 instead of one reminder per card.
 - **Claude:** the free plan can [search Gmail](https://claude.com/docs/connectors/google/gmail), but [scheduled tasks](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) need a paid plan (checked 22 Dec 2026). On free, put the dates in your phone's calendar yourself.
 - **Gemini:** on a personal account it can [search Gmail](https://support.google.com/gemini/answer/15229592?hl=en-GB) once Google Workspace is connected, with Gemini's History setting and Gmail's smart features on. Google is adding [schedules](https://support.google.com/gemini/answer/16316416?hl=en-GB) gradually, so yours may not have them yet. Neither page says whether you need a paid plan (checked 22 Dec 2026).
 
@@ -102,7 +102,7 @@ You do this
 
 ### 1 The list and the reminders
 
-**Connect your email** to your assistant first, then copy the prompt at the top and send it. Rather not connect it? Type your cards in with the Level 2 prompt instead, and leave out its line about looking in your email.
+**Connect your email** to your assistant first, then copy the prompt at the top and send it. Rather not connect it? Type your cards in instead: use the prompt in step 2 below and leave out its line about looking in your email.
 
 Made-up example of a good result:
 

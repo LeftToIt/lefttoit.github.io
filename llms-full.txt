@@ -1343,7 +1343,7 @@ Then send this as a follow-up: "Explain any calculator question I type out in pl
 
 **Already get a benefit?** If you or your partner claim Universal Credit, Housing Benefit, income-related ESA and Pension Credit stop, among others ([GOV.UK](https://www.gov.uk/universal-credit), checked 22 Dec 2026). Talk to Citizens Advice, or [Advice NI](https://www.adviceni.net/contact) in Northern Ireland, before you claim Universal Credit.
 
-**Does your visa say "no recourse to public funds"?** Check before you claim any benefit. GOV.UK's list of public funds includes Universal Credit, Child Benefit, Council Tax Reduction and Scottish Child Payment, with some exceptions ([GOV.UK](https://www.gov.uk/government/publications/public-funds--2/public-funds), checked 23 Dec 2026). If you're unsure, ask Citizens Advice or the office that pays the benefit.
+**Does your visa say "no recourse to public funds"?** Check before you claim any benefit. GOV.UK's list of public funds includes Universal Credit, Child Benefit, Council Tax Reduction and Scottish Child Payment, with some exceptions ([GOV.UK](https://www.gov.uk/government/publications/public-funds--2/public-funds), checked 23 Dec 2026). If you're unsure, ask Citizens Advice or the office that pays the benefit. **Had a Migration Notice letter too?** Get [immigration advice](https://www.gov.uk/find-an-immigration-adviser) now, before you claim: getting Universal Credit when your visa doesn't allow it could affect your status or a future application ([GOV.UK](https://www.gov.uk/government/publications/no-recourse-to-public-funds-guidance-for-local-authorities/cross-government-guidance-for-local-authorities-and-councils-in-england-on-rights-and-entitlements-to-service-and-support-for-migrants-subject-to-a-no), checked 23 Dec 2026). If the advice won't come before the letter's deadline, ask the Migration Notice helpline for more time before that date. It may say no.
 
 **Live in Scotland with children, or pregnant?** Unless your visa has that condition, don't wait to claim Scottish Child Payment or Best Start Grant. Scottish Child Payment doesn't affect the UK or Scottish Government benefits you already get ([mygov.scot](https://www.mygov.scot/scottish-child-payment), checked 23 Dec 2026). Best Start Grant payments have age limits: you can claim the Pregnancy and Baby Payment only until the day your baby is 6 months old, or later if you've taken over a child's care ([mygov.scot](https://www.mygov.scot/best-start-grant-best-start-foods), checked 23 Dec 2026).
 
@@ -1377,7 +1377,7 @@ Watch my email for letters about my claims and the Warm Home Discount. Tell me w
 
 A Universal Credit claim can stop money you already get. If you or your partner claim Universal Credit, Housing Benefit, income-related ESA and Pension Credit stop, among others ([GOV.UK](https://www.gov.uk/universal-credit), checked 22 Dec 2026).
 
-If you already get benefits or care for someone, talk to [Citizens Advice](https://www.citizensadvice.org.uk/benefits/) or a local benefits adviser before you claim Universal Credit. If you've had a Migration Notice, still claim by the deadline in the letter. If your visa says "no recourse to public funds", get advice before you claim any benefit.
+If you already get benefits or care for someone, talk to [Citizens Advice](https://www.citizensadvice.org.uk/benefits/) or a local benefits adviser before you claim Universal Credit. If you've had a Migration Notice, still claim by the deadline in the letter. If your visa says "no recourse to public funds", get advice before you claim any benefit, even if you've had a Migration Notice.
 
 You can't use the calculators if you're under 18. GOV.UK says they won't give accurate results for students, prisoners, people who aren't British or Irish citizens, people on strike, people living outside the UK, or people living permanently in residential care or a nursing home.
 
@@ -2422,7 +2422,7 @@ The problem
 
 - **An always-on assistant:** Muse, Meta's AI assistant, is free for UK adults, with optional paid plans, and can read your email if you connect it.
 - **A chat AI linked to your email:** Claude offers its Gmail connection on every plan, including free ([Claude](https://claude.com/docs/connectors/google/gmail), checked 22 Dec 2026). Gemini can connect to Gmail on a personal Google account ([Google](https://support.google.com/gemini/table/17434654), checked 22 Dec 2026). On ChatGPT Plus you can connect Gmail: open Settings, then Plugins. On Free or Go it may not be offered, so paste the emails in ([OpenAI](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt), checked 22 Dec 2026).
-- **A chat AI without your email:** use the second prompt under Level 1, with your price and end date. It needs to be able to search the web.
+- **A chat AI without your email:** use the second prompt in step 1, with your price and end date. It needs to be able to search the web.
 
 -
 
@@ -2482,7 +2482,7 @@ Switching to Vodafone? Ad: [Vodafone through our link](https://aklam.io/ke1R4CuM
 
 This one needs an always-on assistant that can read your email, such as Meta's Muse. An ordinary chat only checks when you ask.
 
-Copy this into the same chat as Level 1
+Copy this into the same chat as step 1
 
 ```
 From now on, whenever a broadband or mobile end-of-contract email or annual best-deal notice arrives, tell me the end date and both prices, find three cheaper deals as above, and check in with me before switching anything. Tell me now that this is set up.
@@ -6798,7 +6798,7 @@ The problem
 
 One that can open your council's website and fill in a form:
 
-- **An always-on assistant:** Muse, Meta's AI assistant, free for most everyday needs (Meta's UK launch announcement, checked 22 Dec 2026), or ChatGPT Dots, ChatGPT's always-on assistant, on paid plans ([Tech.eu, 2 Dec 2026](https://tech.eu/2026/12/02/openai-rolls-out-ai-assistant-dots-in-uk/)).
+- **An always-on assistant:** Muse, Meta's AI assistant, free for most everyday needs (Meta's UK launch announcement, checked 22 Dec 2026), or ChatGPT Dots, ChatGPT's always-on assistant, for Plus, Pro and eligible business customers aged over 18 ([Tech.eu, 2 Dec 2026](https://tech.eu/2026/12/02/openai-rolls-out-ai-assistant-dots-in-uk/)).
 - **An AI that uses your browser:** Claude in Chrome, on paid Claude plans ([Anthropic](https://claude.com/blog/claude-in-chrome-generally-available)).
 
 An AI that only chats or searches can explain the form, but you fill it in. Some council forms need you to sign in yourself first. You are giving an AI your home address and account number, so use one you trust.
@@ -8932,7 +8932,7 @@ The problem
 ## Which assistant can do this?
 
 - **Muse,** Meta's assistant, is in the UK for people aged 18 and over, free for most everyday use (Meta's UK launch announcement, checked 22 Dec 2026). You can connect your email, and [ask for reminders in the chat](https://www.meta.com/help/superintelligence/1484325780075655/).
-- **ChatGPT:** it can search your email if you connect Gmail, but [whether you can depends on your plan and region](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt) (checked 22 Dec 2026), so look in Settings, then Plugins. On the free plan, [scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) work, but only 3 can be active (checked 22 Dec 2026). Use the monthly check in Level 3 instead of one reminder per card.
+- **ChatGPT:** it can search your email if you connect Gmail, but [whether you can depends on your plan and region](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt) (checked 22 Dec 2026), so look in Settings, then Plugins. On the free plan, [scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) work, but only 3 can be active (checked 22 Dec 2026). Use the monthly check in step 3 instead of one reminder per card.
 - **Claude:** the free plan can [search Gmail](https://claude.com/docs/connectors/google/gmail), but [scheduled tasks](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) need a paid plan (checked 22 Dec 2026). On free, put the dates in your phone's calendar yourself.
 - **Gemini:** on a personal account it can [search Gmail](https://support.google.com/gemini/answer/15229592?hl=en-GB) once Google Workspace is connected, with Gemini's History setting and Gmail's smart features on. Google is adding [schedules](https://support.google.com/gemini/answer/16316416?hl=en-GB) gradually, so yours may not have them yet. Neither page says whether you need a paid plan (checked 22 Dec 2026).
 
@@ -8958,7 +8958,7 @@ You do this
 
 ### 1 The list and the reminders
 
-**Connect your email** to your assistant first, then copy the prompt at the top and send it. Rather not connect it? Type your cards in with the Level 2 prompt instead, and leave out its line about looking in your email.
+**Connect your email** to your assistant first, then copy the prompt at the top and send it. Rather not connect it? Type your cards in instead: use the prompt in step 2 below and leave out its line about looking in your email.
 
 Made-up example of a good result:
 
@@ -10697,6 +10697,8 @@ We tried an earlier version once in Claude, with four made-up hotels pasted in, 
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/hotel-shortlist/#prompt)
 
+Travelling with children, or need more than one room? Add the children's ages and the number of rooms before you send it.
+
 ### 2 Review and book it yourself
 
 Copy this
@@ -10748,7 +10750,7 @@ A guest score of 8 or more out of 10.
 
 **Can I rebook if the price drops?**
 
-Yes, if your booking still cancels free. Book the new room first, check it, then cancel the old one before its deadline.
+Yes, if your booking still cancels free. Book the new room first, check it, then cancel the old one before its deadline. Check what cancelling costs before you confirm: Expedia may add an admin fee.
 
 **Do I need Meta's Muse?**
 

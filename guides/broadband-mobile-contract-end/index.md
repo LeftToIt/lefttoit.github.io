@@ -93,7 +93,7 @@ The problem
 
 - **An always-on assistant:** Muse, Meta's AI assistant, is free for UK adults, with optional paid plans, and can read your email if you connect it.
 - **A chat AI linked to your email:** Claude offers its Gmail connection on every plan, including free ([Claude](https://claude.com/docs/connectors/google/gmail), checked 22 Dec 2026). Gemini can connect to Gmail on a personal Google account ([Google](https://support.google.com/gemini/table/17434654), checked 22 Dec 2026). On ChatGPT Plus you can connect Gmail: open Settings, then Plugins. On Free or Go it may not be offered, so paste the emails in ([OpenAI](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt), checked 22 Dec 2026).
-- **A chat AI without your email:** use the second prompt under Level 1, with your price and end date. It needs to be able to search the web.
+- **A chat AI without your email:** use the second prompt in step 1, with your price and end date. It needs to be able to search the web.
 
 -
 
@@ -153,7 +153,7 @@ Switching to Vodafone? Ad: [Vodafone through our link](https://aklam.io/ke1R4CuM
 
 This one needs an always-on assistant that can read your email, such as Meta's Muse. An ordinary chat only checks when you ask.
 
-Copy this into the same chat as Level 1
+Copy this into the same chat as step 1
 
 ```
 From now on, whenever a broadband or mobile end-of-contract email or annual best-deal notice arrives, tell me the end date and both prices, find three cheaper deals as above, and check in with me before switching anything. Tell me now that this is set up.

@@ -97,6 +97,8 @@ We tried an earlier version once in Claude, with four made-up hotels pasted in, 
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/hotel-shortlist/#prompt)
 
+Travelling with children, or need more than one room? Add the children's ages and the number of rooms before you send it.
+
 ### 2 Review and book it yourself
 
 Copy this
@@ -148,7 +150,7 @@ A guest score of 8 or more out of 10.
 
 **Can I rebook if the price drops?**
 
-Yes, if your booking still cancels free. Book the new room first, check it, then cancel the old one before its deadline.
+Yes, if your booking still cancels free. Book the new room first, check it, then cancel the old one before its deadline. Check what cancelling costs before you confirm: Expedia may add an admin fee.
 
 **Do I need Meta's Muse?**
 
