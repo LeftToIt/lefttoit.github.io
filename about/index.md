@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/about/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Hi, I'm Dan.
 

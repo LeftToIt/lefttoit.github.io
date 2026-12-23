@@ -1247,14 +1247,16 @@ main table td:first-child{overflow-wrap:break-word;word-break:normal}
 /* The stuck bottom bars (home quiz, energy, prompt maker, bonuses) wait until the visitor scrolls or picks something
    (site/shared/sections.js sets the two classes), so they never sit on a field on the first screen. */
 html.lti-top:not(.lti-used) body :is(a.hq-bar,a.peek,div.pmacts,div.lv-bar){visibility:hidden}
-/* Phones: the main menu is one row. The logo is the home link, so "Home" is left to the logo and the menu button,
+/* Phones: the main menu is one row, Home first, then Start here,
    and "Codes and links" shows as "Codes". It still wraps, never cuts off, on screens too narrow for it. */
 @media(max-width:480px){
- html body .lti-h .lti-nav>a[href="/"],html body .lti-h .lti-nav .lti-long{display:none}
+ html body .lti-h .lti-nav .lti-long{display:none}
  html body .lti-h .lti-nav{justify-content:space-between;gap:0}
  html body .lti-h .lti-nav>a{flex:1 0 auto;justify-content:center;padding-left:4px;padding-right:4px;margin-left:0;font-size:13.5px}
  html body .lti-h .lti-nav>a:first-child{margin-left:-4px;justify-content:flex-start}
 }
+/* Too narrow for all seven: Codes stays in the menu button, so Home and Start here fit on one row */
+@media(max-width:420px){html body .lti-h .lti-nav>a[href="/links/"]{display:none}}
 @media(max-width:380px){
  html body .lti-h .lti-nav>a{font-size:13px;padding-left:2px;padding-right:2px;gap:3px;min-width:44px}
 }
