@@ -7,7 +7,7 @@ Tasks · Bills · Subscriptions · written with AI help (Claude)
 
 # Let your AI assistant do the subscription hunt. You decide
 
-Your assistant lists every subscription in your email; you pick what to cancel.
+Your assistant lists the subscriptions it finds in your email; you pick what to cancel.
 
 Copy this into your assistant
 

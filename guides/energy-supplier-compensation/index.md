@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/energy-supplier-compensation/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Tasks · Money back · Energy supplier · written with AI help (Claude)
 
@@ -41,7 +41,7 @@ Make this an ongoing dot and run it now, then again each month. Search my email 
 
 [Key facts](https://lefttoit.com/guides/energy-supplier-compensation/#facts)
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 -
 
@@ -56,7 +56,7 @@ These cover homes in England, Wales and Scotland. Northern Ireland isn't covered
 | What it has to do | Deadline |
 | --- | --- |
 | Finish your switch (the new supplier pays) | 5 working days, but see when the clock starts |
-| Send your final bill | 6 weeks after you leave |
+| Send your final bill | 6 weeks after you switch. If you left without switching, such as by moving out, 6 weeks from when you left or when the supplier was told, whichever is later |
 | Refund the credit on your account | 10 working days after the final bill |
 | Tell you what it's doing about a switch you never agreed to | 20 working days |
 | Move you back, once both suppliers agree the switch was a mistake | 21 working days |

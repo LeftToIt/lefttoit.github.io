@@ -7,7 +7,7 @@ Tasks · Travel · Hotels · written with AI help (Claude)
 
 # Get a hotel shortlist that fits your budget
 
-Your assistant compares three options and gives you the links. You choose and book.
+Your assistant shortlists up to three. You check the offer and book it.
 
 Copy this into your assistant
 
@@ -91,7 +91,7 @@ You do this
 
 ### 1 Three options, side by side
 
-We haven't tried this prompt on a real trip yet. If your assistant can't search a hotel site, it should ask you to look.
+We tried an earlier version once in Claude, with four made-up hotels pasted in, not on a real trip. If your assistant can't search a hotel site, it should ask you to look.
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/hotel-shortlist/#prompt)
 
@@ -150,7 +150,7 @@ Yes, if your booking still cancels free. Book the new room first, check it, then
 
 **Do I need Meta's Muse?**
 
-No. The shortlist needs an assistant that can search the web. We use Muse, Meta's AI assistant, free in the UK.
+No. The shortlist works best with an assistant that can search the web; otherwise you paste in the options. We use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 
@@ -178,13 +178,13 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 ## Key facts
 
-**8+** out of 10: "Very good" or better on Expedia. Three picks under budget
+**8+** out of 10: "Very good" or better on Expedia. Up to three picks under budget
 
-**TL;DR:** Ask your assistant to shortlist three hotels rated 8+ out of 10 under your budget.
+**TL;DR:** Ask your assistant to shortlist up to three hotels rated 8+ out of 10 under your budget.
 
 **More**
 
-You book. Ask it to remind you before the cancellation deadline. Cancel in Expedia's Trips, under "Change or cancel" (checked 13 Dec).
+You may need to paste in the options yourself. You book. Ask it to remind you before the cancellation deadline. Cancel in Expedia's Trips, under "Change or cancel" (checked 13 Dec).
 
 Time 2 minutes to paste
 

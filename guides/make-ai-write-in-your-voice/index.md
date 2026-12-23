@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/make-ai-write-in-your-voice/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Which AI? · Writing in your voice · written with AI help
 
@@ -21,7 +21,7 @@ Know someone who needs this?
 
 If you use an AI assistant to help you write (emails, posts, a newsletter, articles like this one), you've probably noticed it all comes out sounding the same, and readers notice too. We write our articles with Claude, Anthropic's AI assistant, so we had the same problem. This is the method we built to fix it, step by step, with the exact prompts and real before-and-after examples from our own drafts.
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 Written with Claude, Anthropic's AI assistant, using the method it describes.
 
@@ -63,7 +63,7 @@ Luckily the giveaways are predictable once you know what to look for, and most o
 
 ## Step 1: get a real sample of the voice you want
 
-Written samples are less useful than you'd think, because people tidy themselves up when they write. Talking is better. Record five minutes of yourself explaining something you know well, like your work, a hobby or why you switched energy supplier, and get it transcribed. Most phones' voice recorder apps can do this, or you can give the recording to any assistant and ask for a transcript.
+Written samples are less useful than you'd think, because people tidy themselves up when they write. Talking is better. Record five minutes of yourself explaining something you know well, like your work, a hobby or why you switched energy supplier, and get it transcribed. Many phones' voice recorder apps can turn speech into text. If yours can't, check that your assistant accepts recordings: not all of them do.
 
 Ours was a few minutes of recorded talking, transcribed and nothing else. That transcript is the raw material, because it holds the things a chatbot can't guess: how long you talk before you make your point, which words you reach for, how you explain something hard.
 
@@ -81,9 +81,9 @@ Edit the rules it gives you until they sound right. Ours came down to a handful.
 
 ## Step 3: list the habits to strip out
 
-This is the part most guides skip. Alongside "write like this" you need "never do this", because a chatbot drifts back to its defaults within a few paragraphs.
+This part is easy to skip. Alongside "write like this" you need "never do this", because a chatbot drifts back to its defaults within a few paragraphs.
 
-Our list has two halves. The first is words. These are some of the ones we ban: "delve", "unlock", "seamless", "elevate", "leverage", "robust", "cutting-edge", "game-changer", "holistic", "in today's world" and "it's worth noting". The second half is shapes, which matter more, because a draft can avoid every banned word and still read like a machine wrote it. We look for four sentences in a row of the same length, or three that start the same way, bullet lists where a sentence would do, telling you what something isn't before telling you what it is, long dashes, and a closing paragraph that repeats the article. They're harder to spot than words. That's why we check for them with a small program (Step 6).
+Our list has two halves. The first is words. These are some of the ones we ban: "delve", "unlock", "seamless", "elevate", "leverage", "robust", "cutting-edge", "game-changer", "holistic", "in today's world" and "it's worth noting". The second half is shapes, which matter more, because a draft can avoid every banned word and still read like a machine wrote it. We look for four sentences in a row of the same length, or three that start the same way, bullet lists where a sentence would do, telling you what something isn't before telling you what it is, long dashes, and a closing paragraph that repeats the article. They're harder to spot than words. That's why a small program checks for some of them (Step 6).
 
 -
 

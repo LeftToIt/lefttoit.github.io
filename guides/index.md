@@ -115,7 +115,7 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 **Show all 35**
 
 - [Bills ### Universal Credit, council tax, energy bills Your assistant asks a few questions, takes you through a free calculator GOV.UK lists, shows what you could get and waits.Bills](https://lefttoit.com/guides/benefits-grants-check/)
-- [Travel ### Can my AI assistant shortlist hotels rated 8+ under budget? Our Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
+- [Travel ### Can my AI assistant shortlist hotels rated 8+ under budget? Our Expedia link. A copy-and-paste prompt: your assistant shortlists up to three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
 - [Travel ### Flight delay claim Landed 3+ hours late and it was the airline's fault? UK law pays £220 to £520 per person.Travel](https://lefttoit.com/guides/flight-delay-claim/)
 - [Travel ### Your AI assistant can do the restaurant research Your assistant finds three restaurants with menus, prices and how to book.Travel](https://lefttoit.com/guides/book-a-table/)
 - [Money back ### Can AI claim your train refund? It can do all but send it Check train tickets in your email against operator rules and draft eligible Delay Repay claims.Money back](https://lefttoit.com/guides/delay-repay-monthly/)

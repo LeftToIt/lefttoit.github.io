@@ -129,7 +129,7 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [Flight delay claim](https://lefttoit.com/guides/flight-delay-claim/): Landed 3+ hours late, airline's fault? UK law pays £220 to £520 each (CAA). Your assistant finds the flights and claims on the airline's own form.
 - [Half-term day out](https://lefttoit.com/guides/half-term-day-out/): Copy a prompt and your assistant suggests half-term days out that fit your budget, with sources, and lists what to check before you go.
 - [Hotel price drop](https://lefttoit.com/guides/hotel-price-drop-after-booking/): Hotel price dropped after you booked? Check it cancels free, book the lower rate, then cancel the old one. Checked 22 Dec 2026.
-- [Hotel shortlist](https://lefttoit.com/guides/hotel-shortlist/): Ad, with an optional Expedia link. Compare three hotels under budget, then review the exact room and book it yourself.
+- [Hotel shortlist](https://lefttoit.com/guides/hotel-shortlist/): Ad, with an optional Expedia link. Compare up to three hotels under budget, then review the exact room and book it yourself.
 - [Household dates list](https://lefttoit.com/guides/household-dates-in-one-list/): One prompt lists your MOT, car tax, bin and school dates with a warning date for each. Check them and add alerts to your calendar.
 - [Is AI safe with my email?](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/): What Muse, ChatGPT and Claude can see and do in your email, the training settings and how to disconnect. Checked 22 December 2026.
 - [Leave a contract early](https://lefttoit.com/guides/leaving-contract-fees/): How much to leave a mobile or broadband contract early? Each provider's sum, April 2027 rises and when it's free. Checked 22 Dec 2026.

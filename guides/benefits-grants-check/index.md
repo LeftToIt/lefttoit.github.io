@@ -57,7 +57,7 @@ GOV.UK lists three free, independent calculators: [Turn2us](https://benefits-cal
 
 Then send this as a follow-up: "Take me through one of those calculators, and if you can't fill it in yourself, tell me what to type on each screen. Only give amounts the calculator showed. Also check the Warm Home Discount and Council Tax Reduction. If I already get any benefit, tell me to speak to Citizens Advice, or Advice NI in Northern Ireland, before I claim anything new. If I've had a Migration Notice letter, remind me of its deadline first."
 
-**Already get a benefit?** If you or your partner claim Universal Credit, Housing Benefit, income-related ESA and Pension Credit stop, among others ([GOV.UK](https://www.gov.uk/universal-credit/other-financial-support), checked 22 Dec). Talk to Citizens Advice, or [Advice NI](https://www.adviceni.net/contact) in Northern Ireland, before you claim anything new.
+**Already get a benefit?** If you or your partner claim Universal Credit, Housing Benefit, income-related ESA and Pension Credit stop, among others ([GOV.UK](https://www.gov.uk/universal-credit), checked 22 Dec). Talk to Citizens Advice, or [Advice NI](https://www.adviceni.net/contact) in Northern Ireland, before you claim anything new.
 
 **Had a Migration Notice?** That's the letter telling you to move to Universal Credit. Your old benefits will end even if you don't claim, so claim by the deadline in the letter. If you can't, contact the Migration Notice helpline before that date: you may get more time if you have a good reason. In England, Scotland and Wales, you only get the top-up that protects your current amount if you claim after the letter comes and by its deadline ([GOV.UK](https://www.gov.uk/guidance/move-to-universal-credit-if-you-get-a-migration-notice-letter), checked 23 Dec). The rules differ in Northern Ireland, and if you or your partner is State Pension age.
 
@@ -87,7 +87,7 @@ Watch my email for letters about my claims and the Warm Home Discount. Tell me w
 
 ## What should I check before claiming?
 
-A new claim can stop money you already get. If you or your partner claim Universal Credit, Housing Benefit, income-related ESA and Pension Credit stop, among others ([GOV.UK](https://www.gov.uk/universal-credit/other-financial-support), checked 22 Dec).
+A new claim can stop money you already get. If you or your partner claim Universal Credit, Housing Benefit, income-related ESA and Pension Credit stop, among others ([GOV.UK](https://www.gov.uk/universal-credit), checked 22 Dec).
 
 If you already get benefits, care for someone, or have a visa with conditions, talk to [Citizens Advice](https://www.citizensadvice.org.uk/benefits/) or a local benefits adviser first.
 

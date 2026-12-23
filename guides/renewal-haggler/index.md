@@ -133,7 +133,7 @@ The prompts tell it not to. Check before giving it any account access.
 
 **When will my provider tell me my end date?**
 
-Phone, broadband and pay-TV providers must tell you 10 to 40 days before your contract ends ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out)). That's later than our six-week start, so find the date yourself. For a mobile, texting INFO to 85075 tells you whether you're still in contract (Ofcom). If you're out of contract, [check SIM-only deals](https://lefttoit.com/phone/contract-ended/).
+Phone, broadband and pay-TV providers must tell you 10 to 40 days before your contract ends ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out)). That's later than our six-week start, so find the date yourself. For a mobile, you can text INFO to 85075 to [check whether you're in or out of contract](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider). If you're out of contract, [check SIM-only deals](https://lefttoit.com/phone/contract-ended/).
 
 **Does it need my passwords?**
 
@@ -141,7 +141,7 @@ No. It reads your connected email.
 
 **Do I need Muse?**
 
-Not always, but we've only tested Muse. Another assistant may manage it if it can read your email and run a weekly task.
+No. Any assistant that can read your email and run a weekly task may manage it. We tried these prompts once each in Claude on 22 December 2026, with made-up details pasted in, not a live inbox. We also have a weekly renewals check set up in Muse.
 
 Ad
 

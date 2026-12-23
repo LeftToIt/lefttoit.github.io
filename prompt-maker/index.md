@@ -57,7 +57,7 @@ Each prompt is written from the same task we test on Muse (Meta's free AI assist
 
 Every prompt tells the assistant to check in with you before it buys, books, sends, cancels or signs up to anything. You stay in charge.
 
-It only covers tasks Left To It has a guide for. Each guide shows what happened when we tried it.
+It only covers tasks Left To It has a guide for. Where we have tried a task ourselves, its guide says what happened.
 
 ## Ask your own assistant
 

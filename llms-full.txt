@@ -1339,7 +1339,7 @@ GOV.UK lists three free, independent calculators: [Turn2us](https://benefits-cal
 
 Then send this as a follow-up: "Take me through one of those calculators, and if you can't fill it in yourself, tell me what to type on each screen. Only give amounts the calculator showed. Also check the Warm Home Discount and Council Tax Reduction. If I already get any benefit, tell me to speak to Citizens Advice, or Advice NI in Northern Ireland, before I claim anything new. If I've had a Migration Notice letter, remind me of its deadline first."
 
-**Already get a benefit?** If you or your partner claim Universal Credit, Housing Benefit, income-related ESA and Pension Credit stop, among others ([GOV.UK](https://www.gov.uk/universal-credit/other-financial-support), checked 22 Dec). Talk to Citizens Advice, or [Advice NI](https://www.adviceni.net/contact) in Northern Ireland, before you claim anything new.
+**Already get a benefit?** If you or your partner claim Universal Credit, Housing Benefit, income-related ESA and Pension Credit stop, among others ([GOV.UK](https://www.gov.uk/universal-credit), checked 22 Dec). Talk to Citizens Advice, or [Advice NI](https://www.adviceni.net/contact) in Northern Ireland, before you claim anything new.
 
 **Had a Migration Notice?** That's the letter telling you to move to Universal Credit. Your old benefits will end even if you don't claim, so claim by the deadline in the letter. If you can't, contact the Migration Notice helpline before that date: you may get more time if you have a good reason. In England, Scotland and Wales, you only get the top-up that protects your current amount if you claim after the letter comes and by its deadline ([GOV.UK](https://www.gov.uk/guidance/move-to-universal-credit-if-you-get-a-migration-notice-letter), checked 23 Dec). The rules differ in Northern Ireland, and if you or your partner is State Pension age.
 
@@ -1369,7 +1369,7 @@ Watch my email for letters about my claims and the Warm Home Discount. Tell me w
 
 ## What should I check before claiming?
 
-A new claim can stop money you already get. If you or your partner claim Universal Credit, Housing Benefit, income-related ESA and Pension Credit stop, among others ([GOV.UK](https://www.gov.uk/universal-credit/other-financial-support), checked 22 Dec).
+A new claim can stop money you already get. If you or your partner claim Universal Credit, Housing Benefit, income-related ESA and Pension Credit stop, among others ([GOV.UK](https://www.gov.uk/universal-credit), checked 22 Dec).
 
 If you already get benefits, care for someone, or have a visa with conditions, talk to [Citizens Advice](https://www.citizensadvice.org.uk/benefits/) or a local benefits adviser first.
 
@@ -3088,7 +3088,7 @@ Tasks · Bills · Subscriptions · written with AI help (Claude)
 
 # Let your AI assistant do the subscription hunt. You decide
 
-Your assistant lists every subscription in your email; you pick what to cancel.
+Your assistant lists the subscriptions it finds in your email; you pick what to cancel.
 
 Copy this into your assistant
 
@@ -8175,7 +8175,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/energy-supplier-compensation/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Tasks · Money back · Energy supplier · written with AI help (Claude)
 
@@ -8215,7 +8215,7 @@ Make this an ongoing dot and run it now, then again each month. Search my email 
 
 [Key facts](https://lefttoit.com/guides/energy-supplier-compensation/#facts)
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 -
 
@@ -8230,7 +8230,7 @@ These cover homes in England, Wales and Scotland. Northern Ireland isn't covered
 | What it has to do | Deadline |
 | --- | --- |
 | Finish your switch (the new supplier pays) | 5 working days, but see when the clock starts |
-| Send your final bill | 6 weeks after you leave |
+| Send your final bill | 6 weeks after you switch. If you left without switching, such as by moving out, 6 weeks from when you left or when the supplier was told, whichever is later |
 | Refund the credit on your account | 10 working days after the final bill |
 | Tell you what it's doing about a switch you never agreed to | 20 working days |
 | Move you back, once both suppliers agree the switch was a mistake | 21 working days |
@@ -10584,7 +10584,7 @@ Tasks · Travel · Hotels · written with AI help (Claude)
 
 # Get a hotel shortlist that fits your budget
 
-Your assistant compares three options and gives you the links. You choose and book.
+Your assistant shortlists up to three. You check the offer and book it.
 
 Copy this into your assistant
 
@@ -10668,7 +10668,7 @@ You do this
 
 ### 1 Three options, side by side
 
-We haven't tried this prompt on a real trip yet. If your assistant can't search a hotel site, it should ask you to look.
+We tried an earlier version once in Claude, with four made-up hotels pasted in, not on a real trip. If your assistant can't search a hotel site, it should ask you to look.
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/hotel-shortlist/#prompt)
 
@@ -10727,7 +10727,7 @@ Yes, if your booking still cancels free. Book the new room first, check it, then
 
 **Do I need Meta's Muse?**
 
-No. The shortlist needs an assistant that can search the web. We use Muse, Meta's AI assistant, free in the UK.
+No. The shortlist works best with an assistant that can search the web; otherwise you paste in the options. We use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 
@@ -10755,13 +10755,13 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 ## Key facts
 
-**8+** out of 10: "Very good" or better on Expedia. Three picks under budget
+**8+** out of 10: "Very good" or better on Expedia. Up to three picks under budget
 
-**TL;DR:** Ask your assistant to shortlist three hotels rated 8+ out of 10 under your budget.
+**TL;DR:** Ask your assistant to shortlist up to three hotels rated 8+ out of 10 under your budget.
 
 **More**
 
-You book. Ask it to remind you before the cancellation deadline. Cancel in Expedia's Trips, under "Change or cancel" (checked 13 Dec).
+You may need to paste in the options yourself. You book. Ask it to remind you before the cancellation deadline. Cancel in Expedia's Trips, under "Change or cancel" (checked 13 Dec).
 
 Time 2 minutes to paste
 
@@ -12278,7 +12278,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/make-ai-write-in-your-voice/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Which AI? · Writing in your voice · written with AI help
 
@@ -12300,7 +12300,7 @@ Know someone who needs this?
 
 If you use an AI assistant to help you write (emails, posts, a newsletter, articles like this one), you've probably noticed it all comes out sounding the same, and readers notice too. We write our articles with Claude, Anthropic's AI assistant, so we had the same problem. This is the method we built to fix it, step by step, with the exact prompts and real before-and-after examples from our own drafts.
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 Written with Claude, Anthropic's AI assistant, using the method it describes.
 
@@ -12342,7 +12342,7 @@ Luckily the giveaways are predictable once you know what to look for, and most o
 
 ## Step 1: get a real sample of the voice you want
 
-Written samples are less useful than you'd think, because people tidy themselves up when they write. Talking is better. Record five minutes of yourself explaining something you know well, like your work, a hobby or why you switched energy supplier, and get it transcribed. Most phones' voice recorder apps can do this, or you can give the recording to any assistant and ask for a transcript.
+Written samples are less useful than you'd think, because people tidy themselves up when they write. Talking is better. Record five minutes of yourself explaining something you know well, like your work, a hobby or why you switched energy supplier, and get it transcribed. Many phones' voice recorder apps can turn speech into text. If yours can't, check that your assistant accepts recordings: not all of them do.
 
 Ours was a few minutes of recorded talking, transcribed and nothing else. That transcript is the raw material, because it holds the things a chatbot can't guess: how long you talk before you make your point, which words you reach for, how you explain something hard.
 
@@ -12360,9 +12360,9 @@ Edit the rules it gives you until they sound right. Ours came down to a handful.
 
 ## Step 3: list the habits to strip out
 
-This is the part most guides skip. Alongside "write like this" you need "never do this", because a chatbot drifts back to its defaults within a few paragraphs.
+This part is easy to skip. Alongside "write like this" you need "never do this", because a chatbot drifts back to its defaults within a few paragraphs.
 
-Our list has two halves. The first is words. These are some of the ones we ban: "delve", "unlock", "seamless", "elevate", "leverage", "robust", "cutting-edge", "game-changer", "holistic", "in today's world" and "it's worth noting". The second half is shapes, which matter more, because a draft can avoid every banned word and still read like a machine wrote it. We look for four sentences in a row of the same length, or three that start the same way, bullet lists where a sentence would do, telling you what something isn't before telling you what it is, long dashes, and a closing paragraph that repeats the article. They're harder to spot than words. That's why we check for them with a small program (Step 6).
+Our list has two halves. The first is words. These are some of the ones we ban: "delve", "unlock", "seamless", "elevate", "leverage", "robust", "cutting-edge", "game-changer", "holistic", "in today's world" and "it's worth noting". The second half is shapes, which matter more, because a draft can avoid every banned word and still read like a machine wrote it. We look for four sentences in a row of the same length, or three that start the same way, bullet lists where a sentence would do, telling you what something isn't before telling you what it is, long dashes, and a closing paragraph that repeats the article. They're harder to spot than words. That's why a small program checks for some of them (Step 6).
 
 -
 
@@ -20107,7 +20107,7 @@ The prompts tell it not to. Check before giving it any account access.
 
 **When will my provider tell me my end date?**
 
-Phone, broadband and pay-TV providers must tell you 10 to 40 days before your contract ends ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out)). That's later than our six-week start, so find the date yourself. For a mobile, texting INFO to 85075 tells you whether you're still in contract (Ofcom). If you're out of contract, [check SIM-only deals](https://lefttoit.com/phone/contract-ended/).
+Phone, broadband and pay-TV providers must tell you 10 to 40 days before your contract ends ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out)). That's later than our six-week start, so find the date yourself. For a mobile, you can text INFO to 85075 to [check whether you're in or out of contract](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider). If you're out of contract, [check SIM-only deals](https://lefttoit.com/phone/contract-ended/).
 
 **Does it need my passwords?**
 
@@ -20115,7 +20115,7 @@ No. It reads your connected email.
 
 **Do I need Muse?**
 
-Not always, but we've only tested Muse. Another assistant may manage it if it can read your email and run a weekly task.
+No. Any assistant that can read your email and run a weekly task may manage it. We tried these prompts once each in Claude on 22 December 2026, with made-up details pasted in, not a live inbox. We also have a weekly renewals check set up in Muse.
 
 Ad
 
