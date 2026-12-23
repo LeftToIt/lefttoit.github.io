@@ -159,6 +159,8 @@ It shouldn't: both sets of words tell it not to delete.
 
 No. An AI that can read your email can make the list. Muse ran our real sweep. We also tried the first prompt once in Claude, on 22 December 2026, with a made-up mailbox. It listed the right senders, warned us off a scam one and gave us the unsubscribe links to open ourselves, because it had no browser.
 
+**Checked today, 23 Dec:** Muse's sign-up page works.
+
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, up to a usage limit, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.

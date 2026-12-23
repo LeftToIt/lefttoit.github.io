@@ -141,6 +141,8 @@ No. Any assistant that can search the web can make the list. The daily check nee
 
 Nobody can promise that. Treat it as a hobby, not income.
 
+**Checked today, 23 Dec:** Muse's sign-up page works.
+
 ## Ask your own assistant
 
 Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.

@@ -115,6 +115,8 @@ No. That's why step 1 checks other shops first.
 
 No. Every step works by hand. We use Muse, Meta's AI assistant, free in the UK.
 
+**Checked today, 23 Dec:** Our Tapo referral link works.
+
 Our Tapo referral code is the one above: enter it on your first Tapo UK order of £40 or more for £5 off, and we each get 1,000 Tapo reward points (we get 1,000 more on our first referral). The same code is on [our Tapo link (Ad)](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
 
 [or go to Tapo directly](https://uk.store.tapo.com/). Not endorsed by Tapo or TP-Link. Step 1 works without our code.

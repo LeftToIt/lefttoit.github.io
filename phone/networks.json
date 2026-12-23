@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "note": "Who people are with now: names, other spellings, host network, April rise rule and our checked plans. Used by /site/picker.js.",
  "top": [
   "ee",
@@ -569,32 +569,12 @@
      }
     },
     {
-     "id": "spusu-10",
-     "label": "10GB",
-     "sub": "£6.90 a month · 30-day",
-     "values": {
-      "need": 10,
-      "now": 6.9,
-      "months": 1
-     }
-    },
-    {
      "id": "spusu-20",
      "label": "20GB",
      "sub": "£7.90 a month · 30-day",
      "values": {
       "need": 20,
       "now": 7.9,
-      "months": 1
-     }
-    },
-    {
-     "id": "spusu-30",
-     "label": "30GB",
-     "sub": "£9.90 a month · 30-day",
-     "values": {
-      "need": 30,
-      "now": 9.9,
       "months": 1
      }
     },

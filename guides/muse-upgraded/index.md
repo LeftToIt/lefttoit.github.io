@@ -186,6 +186,8 @@ Meta says every purchase needs your approval. A monthly limit you type is a requ
 
 No. Levels 0 and 1 cover most tasks.
 
+**Checked today, 23 Dec:** Muse's sign-up page works.
+
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.

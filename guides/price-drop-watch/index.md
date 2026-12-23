@@ -203,6 +203,8 @@ Once a day is plenty.
 
 No. Any assistant in the table above can help.
 
+**Checked today, 23 Dec:** Muse's sign-up page works.
+
 ## Ask your own assistant
 
 Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.

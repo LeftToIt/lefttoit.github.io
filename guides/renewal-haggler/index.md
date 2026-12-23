@@ -143,6 +143,8 @@ No. It reads your connected email.
 
 No. Any assistant that can read your email and run a weekly task may manage it. We tried earlier versions of these prompts once each in Claude on 22 December 2026, with made-up details pasted in, not a live inbox. We also have a weekly renewals check set up in Muse.
 
+**Checked today, 23 Dec:** Muse's sign-up page works.
+
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
