@@ -5,7 +5,7 @@ Updated: 2026-12-23
 
 Updated 23 Dec 2026
 
-It finds missing refunds, cashback and credit, shows the proof and drafts the chase.
+It finds missed refunds and credit, drafts the chase, and names the free finders for old pensions and accounts.
 
 Copy this file into your assistant
 

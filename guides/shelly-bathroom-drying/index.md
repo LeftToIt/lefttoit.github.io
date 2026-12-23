@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/shelly-bathroom-drying/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Left To It guide · written with AI help
 
@@ -33,7 +33,7 @@ Use the prompt with your own assistant, such as ChatGPT, and give it only the re
 
 We’d like to know whether our bathroom clears quicker with the extractor running longer or the window open a crack. A steamy mirror tells us what’s happening now. It doesn’t tell us which option gets the room back to normal sooner.
 
-A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) can give you temperature and humidity readings to compare. **This is a test plan, not a result from our house.** The sensor does the measuring. Your AI assistant does the comparing: in the Shelly app, open the sensor’s humidity chart and tap Export .csv, then attach that file with your notes from each shower, and it works out which option got humidity back to normal sooner. It reads only what you paste. It doesn't control the fan, the window or anything else.
+A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) can give you temperature and humidity readings to compare. **This is a test plan, not a result from our house.** The sensor does the measuring. Your AI assistant does the comparing: in the Shelly app, open the sensor’s humidity chart and tap Export .csv, then attach that file with your notes from each shower, and it works out which option got humidity back to normal sooner. **Check that file after the first shower:** if the readings are too far apart to compare, change the setting below before you go on. It reads only what you paste. It doesn't control the fan, the window or anything else.
 
 -
 
@@ -43,7 +43,7 @@ A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) 
 - **Record humidity before each shower.** Note the shower’s approximate length, when it ends and what you did afterwards. For one set of trials, run the extractor for longer using its existing controls, with the window shut. For another, keep the extractor on its normal run and open the window a crack, if that’s safe. Keep everything else the same, so the only difference is the fan or the window.
 - **Repeat each option.** Compare showers of roughly the same length in similar conditions. Use the same rule as the prompt: the time until humidity is back within five percentage points of its pre-shower level. The option that gets there sooner on repeat showers wins. If there was no observed return during the trial, say so rather than guessing.
 
-On batteries, the Shelly H&T Gen3 normally sends a reading only when humidity changes by 5% or two hours have passed. That is too coarse for this test. Before you start, open the sensor’s settings in the Shelly app and set Humidity Threshold to 1. This may use the batteries faster. If the room still recovered between two readings, give a time range instead of an exact minute. This is a comparison of ventilation habits, not a diagnosis of damp or mould.
+On batteries, the Shelly H&T Gen3 normally sends a reading only when humidity changes by 5%, the temperature changes by 0.5 °C or two hours have passed ([Shelly](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3), checked 23 Dec). That is too coarse for this test. Before you start, open the sensor’s settings in the Shelly app and set Humidity Threshold to 1. This may use the batteries faster. If the room still recovered between two readings, give a time range instead of an exact minute. This is a comparison of ventilation habits, not a diagnosis of damp or mould.
 
 ## FAQ
 
@@ -79,7 +79,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Choose one dry spot, then log a few similar showers before changing your usual routine. [Next: Test your leak alert](https://lefttoit.com/guides/shelly-leak-sensor-test/).
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 More guides
 
@@ -89,7 +89,7 @@ More guides
 
 [Related Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
-**Show all 75**
+**Show all 77**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -125,7 +125,7 @@ More guides
 
 [Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
-[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+[Guide Bills, refunds, tax and tricky letters: 68 free instruction files for your AI](https://lefttoit.com/guides/skills/)
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
@@ -153,7 +153,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -177,9 +177,9 @@ More guides
 
 [Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
-[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+[Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
-[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+[Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
 
 [Guide Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
@@ -227,6 +227,8 @@ More guides
 
 [Guide Don't pay £192 for a fast passport until you check your dates](https://lefttoit.com/guides/passport-renewal/)
 
+[Guide Turn your pothole photos and receipts into a claim letter](https://lefttoit.com/guides/pothole-damage-claim/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
@@ -234,6 +236,8 @@ More guides
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
+
+[Guide Find the gaps in your CV before an employer does](https://lefttoit.com/guides/write-cv-with-ai/)
 
 [All guides](https://lefttoit.com/guides/)
 

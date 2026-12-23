@@ -33,7 +33,7 @@ Left To It guides · written with AI help (Claude)
 
 [Ask your own assistant](https://lefttoit.com/guides/#ask-your-own-assistant)
 
-What Muse, Meta's AI assistant, offers, what it won't mention, and how to make it stronger. Exact prompts, real results.
+What Muse, Meta's AI assistant, can do, what it rarely suggests, and how to make it stronger. Exact prompts, real results.
 
 Updated 23 Dec 2026
 
@@ -46,7 +46,7 @@ Right now
 - [This month ### Christmas train delays Christmas 2026 train late or cancelled? What you can claim, and when each operator starts paying.This month](https://lefttoit.com/guides/christmas-train-delays/)
 - [This month ### You may not need court to challenge a refused refund Refund or complaint refused? Copy a prompt and your assistant finds the right ombudsman, the date you can take your case there and the deadline.This month](https://lefttoit.com/guides/claim-refused-ombudsman/)
 
-**Show all 18**
+**Show all 20**
 
 - [This month ### Has your postcode triggered a £25 Cold Weather Payment? £25 for each very cold week, paid automatically with some benefits.This month](https://lefttoit.com/guides/cold-weather-payment/)
 - [This month ### Explain a letter or bill Photograph a confusing letter or bill and get it in plain English.This month](https://lefttoit.com/guides/confusing-letter-or-bill/)
@@ -58,10 +58,12 @@ Right now
 - [This month ### New subscription rules UK subscription rules apply from 1 January 2027, to new sign-ups only.This month](https://lefttoit.com/guides/new-subscription-rules/)
 - [This month ### Parcel not arrived Parcel not arrived? Copy a prompt and your assistant finds the order, checks when it was due and drafts the message to the shop.This month](https://lefttoit.com/guides/parcel-not-arrived/)
 - [This month ### Don't pay £192 for a fast passport until you check your dates Renewing a UK passport online costs £102 and usually takes up to 3 weeks. Check your trip dates before you pay £192 for the 1 week service.This month](https://lefttoit.com/guides/passport-renewal/)
+- [This month ### Turn your pothole photos and receipts into a claim letter Pothole damaged your car? Copy one prompt to find who looks after the road, list your evidence and draft a claim. You check it and send it.This month](https://lefttoit.com/guides/pothole-damage-claim/)
 - [This month ### Your Christmas return window may close before Christmas Christmas present to return? Online orders give 14 days to cancel, faulty goods 30 days for a refund.This month](https://lefttoit.com/guides/return-refund-deadlines/)
 - [This month ### Selling an old phone Old phone in a drawer? Copy a prompt and your AI assistant makes a wipe checklist for your model and compares buyers' offers.This month](https://lefttoit.com/guides/sell-old-phone/)
 - [This month ### Let your AI assistant add up your sales before the tax deadline Sold things or did gigs for over £1,000 in a tax year? What counts, and the 31 January deadline.This month](https://lefttoit.com/guides/side-income-tax-return/)
 - [This month ### Draft a complaint Parcel never came or item broken? Copy a prompt and your assistant drafts the complaint using your UK consumer rights.This month](https://lefttoit.com/guides/write-a-complaint/)
+- [This month ### Find the gaps in your CV before an employer does Compare your CV with a job advert using one prompt.This month](https://lefttoit.com/guides/write-cv-with-ai/)
 
 Start here
 
@@ -96,7 +98,7 @@ Free skills
 
 Seven free files that teach an assistant one money task properly. Download one or copy it into any chat.
 
-- [Free download ### Train delays, forgotten refunds, expiring vouchers Seven free, tested SKILL.md files for UK money tasks: Delay Repay, flights, subscriptions, renewals, energy, refunds and expiring vouchers.Free download](https://lefttoit.com/guides/skills/)
+- [Free download ### Bills, refunds, tax and tricky letters 68 free SKILL.md files for Claude, ChatGPT and Gemini: money owed, bills, tax, letters, shopping and more.Free download](https://lefttoit.com/guides/skills/)
 - [Free download ### Two AIs agreeing isn't proof Three free SKILL.md files for bigger tasks with any AI assistant, tested with and without: an away queue, a second opinion and split-and-check.Free download](https://lefttoit.com/guides/skills-advanced/)
 
 Everyday tasks
@@ -110,7 +112,7 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Bills ### Let an AI assistant fill in your council tax discount form Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
 - [Bills ### Car insurance renewal Our Admiral link. Since 1 Jan 2022 your renewal can't cost more than a new customer pays (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
 
-**Show all 33**
+**Show all 35**
 
 - [Bills ### Universal Credit, council tax, energy bills Your assistant asks a few questions, takes you through a free calculator GOV.UK lists, shows what you could get and waits.Bills](https://lefttoit.com/guides/benefits-grants-check/)
 - [Travel ### Can my AI assistant shortlist hotels rated 8+ under budget? Our Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
@@ -120,7 +122,7 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Money back ### Turn a messy inbox into a list of vouchers left to spend Got gift cards for Christmas? Your assistant can find the emailed ones, list the expiry dates shown and remind you a month before.Money back](https://lefttoit.com/guides/expiring-points-vouchers/)
 - [Money back ### Myprotein referral code Our Myprotein referral code: £15 off a new customer's first order.Money back](https://lefttoit.com/guides/myprotein-referral-code/)
 - [Money back ### Quidco referral Our Quidco referral link. £10 bonus once you earn £5 confirmed cashback.Money back](https://lefttoit.com/guides/quidco-referral-code/)
-- [Smart home ### For an ordinary light, you may not need a smart bulb Write a brief for a registered electrician and a checklist for testing one light.Smart home](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+- [Smart home ### I wish I'd found Shelly before I fitted smart lights Write a brief for a registered electrician and a checklist for testing one light.Smart home](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 - [Smart home ### Shelly: TV standby cost Measure your TV for a week and put a cost on standby.Smart home](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 - [Smart home ### Shelly: window open, heating on Find out if the window and heating overlap often enough for a reminder.Smart home](https://lefttoit.com/guides/shelly-window-open-heating/)
 - [Smart home ### Shelly: bathroom drying Time the return to normal humidity across several similar showers.Smart home](https://lefttoit.com/guides/shelly-bathroom-drying/)
@@ -141,6 +143,8 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Bills ### How much a month might HMRC ask for if you pay in instalments? Can't pay your Self Assessment bill by 31 January? HMRC usually asks for around half of what's left each month.Bills](https://lefttoit.com/guides/cant-pay-tax-bill/)
 - [Money back ### Has your postcode triggered a £25 Cold Weather Payment? £25 for each very cold week, paid automatically with some benefits.Money back](https://lefttoit.com/guides/cold-weather-payment/)
 - [Travel ### Don't pay £192 for a fast passport until you check your dates Renewing a UK passport online costs £102 and usually takes up to 3 weeks. Check your trip dates before you pay £192 for the 1 week service.Travel](https://lefttoit.com/guides/passport-renewal/)
+- [Work ### Find the gaps in your CV before an employer does Compare your CV with a job advert using one prompt.Work](https://lefttoit.com/guides/write-cv-with-ai/)
+- [Money back ### Turn your pothole photos and receipts into a claim letter Pothole damaged your car? Copy one prompt to find who looks after the road, list your evidence and draft a claim. You check it and send it.Money back](https://lefttoit.com/guides/pothole-damage-claim/)
 
 Codes
 
@@ -155,10 +159,10 @@ Start here
 
 ## Where to begin
 
-New to Muse? Start with the [invite code](https://lefttoit.com/guides/muse-invite-code/), then the tasks Muse offers itself.
+New to Muse? Start with the [invite code](https://lefttoit.com/guides/muse-invite-code/), then 12 tasks Muse can do.
 
-- [2 prompts old accounts in your inbox, then their delete pages ### Old accounts sweep Our Proton referral link. A copy-and-paste prompt that has your AI assistant list every account that has your email.Privacy](https://lefttoit.com/guides/old-accounts-sweep/)
-- [12 tasks Muse offers you itself ### Muse's own menu of 12 tasks The 12 tasks Muse, Meta's AI assistant, offers you itself, on one page. One line each and a prompt that gets the most from it. UK.Part 1](https://lefttoit.com/guides/muse-menu/)
+- [2 prompts old accounts in your inbox, then their delete pages ### Old accounts sweep Our Proton referral link. Two prompts: one lists the old accounts your AI assistant can find in your inbox, one finds each delete page.Privacy](https://lefttoit.com/guides/old-accounts-sweep/)
+- [12 tasks Muse can do ### Muse's own menu of 12 tasks 12 tasks Muse, Meta's AI assistant, can do, on one page, each with a prompt to copy. UK.Part 1](https://lefttoit.com/guides/muse-menu/)
 
 Tasks and builds
 
@@ -175,7 +179,7 @@ Part 2
 
 What it can do but won't tell you. Each entry tested on our own Muse, with the result written down.
 
-- [9 tasks it rarely suggests ### The full secret menu Tasks Muse, Meta's AI assistant, can do but won't suggest.Part 2: the whole secret menu](https://lefttoit.com/guides/secret-menu/)
+- [9 tasks it rarely suggests ### The full secret menu Tasks Muse, Meta's AI assistant, can do but rarely suggests.Part 2: the whole secret menu](https://lefttoit.com/guides/secret-menu/)
 - [£54.96 in train delay pay, now paid ### Our AI offered to look for money we were owed Copy one prompt and your AI assistant searches your email for refunds, cashback and delay pay you never collected.Secret menu 1](https://lefttoit.com/guides/find-money-owed/)
 - [£200 a year less on energy (Muse's estimate) ### Check gas and electricity separately Ask your AI assistant to treat gas and electricity as two decisions, not one bundle.Secret menu 2](https://lefttoit.com/guides/energy-review/)
 - [4 posts fixed before they went out ### Don't let your AI assistant mark its own homework We pair Muse, Meta's AI assistant, with Claude through a shared folder. Muse does the legwork; Claude checks every figure. How to set it up.Secret menu 3](https://lefttoit.com/guides/muse-and-claude/)
@@ -226,7 +230,7 @@ More
 - [Guide ### Is my energy tariff still any good? It compares gas and electricity separately from your own bills, with every sum shown. A free file for Claude, ChatGPT or Gemini.Guide](https://lefttoit.com/guides/skills/energy-tariff-brief/)
 - [Guide ### Which points and vouchers are about to expire? It lists points, gift cards and vouchers, soonest to lapse first. A free file for Claude, ChatGPT or Gemini.Guide](https://lefttoit.com/guides/skills/expiring-points-check/)
 - [Guide ### Can I get a refund for a faulty item? It works out your legal remedy and drafts the letter to the seller. A free file for Claude, ChatGPT or Gemini.Guide](https://lefttoit.com/guides/skills/faulty-item-refund/)
-- [Guide ### What money am I owed that I never chased? It finds missing refunds, cashback and credit, shows the proof and drafts the chase. A free file for Claude, ChatGPT or Gemini.Guide](https://lefttoit.com/guides/skills/find-money-owed/)
+- [Guide ### What money am I owed that I never chased? It finds missed refunds and credit, drafts the chase, and names the free finders for old pensions and accounts.Guide](https://lefttoit.com/guides/skills/find-money-owed/)
 - [Guide ### How do I ask for flexible working? It checks your right to ask and drafts the request. A free file for Claude, ChatGPT or Gemini.Guide](https://lefttoit.com/guides/skills/flexible-working-request/)
 - [Guide ### The airline won't pay my delay claim It checks the reason they gave and drafts the free next step. A free file for Claude, ChatGPT or Gemini.Guide](https://lefttoit.com/guides/skills/flight-claim-chaser/)
 - [Guide ### Is my delayed flight owed compensation? It checks past flights against UK rules and prepares the claim, with no claims firm. A free file for Claude, ChatGPT or Gemini.Guide](https://lefttoit.com/guides/skills/flight-delay-claim-check/)

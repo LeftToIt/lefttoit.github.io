@@ -13,10 +13,10 @@ Copy this into your assistant
 
 Copy this
 
-Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators listed at gov.uk/benefits-calculators. Ask me what the calculator …
+Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators listed at gov.uk/benefits-calculators, plus mygov.scot, …
 
 ```
-Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators listed at gov.uk/benefits-calculators. Ask me what the calculator needs, one question at a time. Then list each benefit I may get, the rough amount and the official page to claim. Check with me before starting any claim.
+Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators listed at gov.uk/benefits-calculators, plus mygov.scot, gov.wales, nidirect.gov.uk and my council's website. First ask whether I live in England, Wales, Scotland or Northern Ireland, whether I already get any benefit, and whether I've had a Migration Notice letter. Then ask me what the calculator needs, one question at a time. List each benefit I may get, the estimate the calculator gave and the official page to claim. Never guess an amount. Don't start or send any claim.
 ```
 
 **Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
@@ -30,7 +30,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again each month. Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators listed at gov.uk/benefits-calculators. Ask me what the calculator needs, one question at a time. Then list each benefit I may get, the rough amount and the official page to claim. Check with me before starting any claim. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Make this an ongoing dot and run it now, then again each month. Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators listed at gov.uk/benefits-calculators, plus mygov.scot, gov.wales, nidirect.gov.uk and my council's website. First ask whether I live in England, Wales, Scotland or Northern Ireland, whether I already get any benefit, and whether I've had a Migration Notice letter. Then ask me what the calculator needs, one question at a time. List each benefit I may get, the estimate the calculator gave and the official page to claim. Never guess an amount. Don't start or send any claim. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
 [The problem](https://lefttoit.com/guides/benefits-grants-check/#problem)
@@ -55,9 +55,11 @@ GOV.UK lists three free, independent calculators: [Turn2us](https://benefits-cal
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/benefits-grants-check/#prompt)
 
-Then send this as a follow-up: "Take me through one of those calculators, and if you can't fill it in yourself, tell me what to type on each screen. Only give amounts the calculator showed. Also check the Warm Home Discount and Council Tax Reduction. If I already get any benefit, tell me to speak to Citizens Advice before I claim anything new."
+Then send this as a follow-up: "Take me through one of those calculators, and if you can't fill it in yourself, tell me what to type on each screen. Only give amounts the calculator showed. Also check the Warm Home Discount and Council Tax Reduction. If I already get any benefit, tell me to speak to Citizens Advice, or Advice NI in Northern Ireland, before I claim anything new. If I've had a Migration Notice letter, remind me of its deadline first."
 
-**Already get a benefit?** If you or your partner claim Universal Credit, Housing Benefit, income-related ESA and Pension Credit stop, among others ([GOV.UK](https://www.gov.uk/universal-credit/other-financial-support), checked 22 Dec). Talk to Citizens Advice before you claim anything new.
+**Already get a benefit?** If you or your partner claim Universal Credit, Housing Benefit, income-related ESA and Pension Credit stop, among others ([GOV.UK](https://www.gov.uk/universal-credit/other-financial-support), checked 22 Dec). Talk to Citizens Advice, or [Advice NI](https://www.adviceni.net/contact) in Northern Ireland, before you claim anything new.
+
+**Had a Migration Notice?** That's the letter telling you to move to Universal Credit. Your old benefits will end even if you don't claim, so claim by the deadline in the letter. If you can't, contact the Migration Notice helpline before that date: you may get more time if you have a good reason. In England, Scotland and Wales, you only get the top-up that protects your current amount if you claim after the letter comes and by its deadline ([GOV.UK](https://www.gov.uk/guidance/move-to-universal-credit-if-you-get-a-migration-notice-letter), checked 23 Dec). The rules differ in Northern Ireland, and if you or your partner is State Pension age.
 
 It asks a few questions, takes you through a calculator, shows what you could get, then stops. You decide what to claim. Results are estimates; the official claim decides.
 
@@ -66,10 +68,10 @@ It asks a few questions, takes you through a calculator, shows what you could ge
 Copy this
 
 ```
-Help me claim only the ones I choose. For each, find the official GOV.UK or council form and tell me what to have ready. Fill in what you can from what I've told you, or tell me what to type. Show me everything before it goes, and don't send anything until I say so. Note the reference and the date.
+Help me claim only the ones I choose. For each, find the official GOV.UK or council form and tell me what to have ready. Use only what I've told you, never guess an answer, and tell me what to type on each screen. I'll sign in, check the form and send it myself. Then help me note the reference, the date and when to chase.
 ```
 
-Some forms need you to sign in yourself. A chat assistant may only be able to tell you what to type.
+You're the one confirming the answers are true, so read them all before you send the form.
 
 ### 3 Keep an eye on it
 
@@ -78,7 +80,7 @@ For an assistant you've connected to your email.
 Copy this
 
 ```
-Watch my email for letters about my claims and the Warm Home Discount. Tell me when a decision arrives, when a payment is due, or when a form needs an answer, and check in with me with what to do next. In early January 2027, if no Warm Home Discount letter has come, tell me and help me contact the scheme before 26 February. If I live in Scotland, check now whether I have to apply to my electricity supplier instead.
+Watch my email for letters about my claims and the Warm Home Discount. Tell me when a decision arrives, when a payment is due, or when a form needs an answer, and check in with me with what to do next. In early January 2027, if no Warm Home Discount letter has come, ask me whether one came by post. If not, help me contact the scheme before 26 February. If I live in Scotland, check now whether I have to apply to my electricity supplier instead.
 ```
 
 -
@@ -91,7 +93,7 @@ If you already get benefits, care for someone, or have a visa with conditions, t
 
 You can't use the calculators if you're under 18. GOV.UK says they won't give accurate results for students, prisoners, people who aren't British or Irish citizens, people on strike, people living outside the UK, or people living permanently in residential care or a nursing home.
 
-In Northern Ireland, use [nidirect's benefits calculator](https://www.nidirect.gov.uk/articles/benefits-calculator). The Warm Home Discount doesn't apply there.
+In Northern Ireland, use [nidirect's benefits calculator](https://www.nidirect.gov.uk/articles/benefits-calculator). For advice, contact [Advice NI](https://www.adviceni.net/contact). The Warm Home Discount doesn't apply there. The [Affordable Warmth Scheme](https://www.nihe.gov.uk/article/1411/Affordable-Warmth-Scheme) is a grant for making a home warmer, such as insulation, not money off a bill. It may be open to homeowners and private renters with a total income under £23,000 a year before tax, while funding lasts (Housing Executive, checked 23 Dec).
 
 -
 
@@ -99,7 +101,7 @@ The problem
 
 ## Which assistant can do this?
 
-An assistant that can browse the web, such as Muse, ChatGPT, Claude or Gemini, can guide you through a calculator. How much it can fill in itself varies. One without web access can explain the questions, but you use the calculator yourself.
+An assistant that can browse the web, such as Meta's Muse, ChatGPT, Claude or Gemini, can guide you through a calculator. How much it can fill in itself varies. One without web access can explain the questions, but you use the calculator yourself.
 
 -
 
@@ -108,11 +110,11 @@ An assistant that can browse the web, such as Muse, ChatGPT, Claude or Gemini, c
 In England and Wales, you may qualify if on 23 August 2026 your supplier was in the scheme, you or your partner got Universal Credit, Housing Benefit, income-related ESA or Pension Credit, and your name or your partner's was on the electricity bill ([GOV.UK](https://www.gov.uk/the-warm-home-discount-scheme/if-you-live-in-england-and-wales), checked 22 Dec).
 
 - It's £150 off your electricity bill. The money isn't paid to you.
-- Letters usually arrive from late October 2026 to early January 2027.
+- Letters usually arrive from late October 2026 to early January 2027. Read yours: some people have to call the helpline by 26 February 2027 to confirm their details.
 - If you qualify, your supplier should take it off your bill by 31 March 2027.
 - No letter by early January and you think you're eligible? Call the helpline before 26 February 2027: the number is on [GOV.UK](https://www.gov.uk/the-warm-home-discount-scheme/get-help) (checked 22 Dec).
 
-In Scotland, some people get it automatically, such as those on Pension Credit. Others have to apply to their electricity supplier, and no letter will come. Don't wait: suppliers can only give a limited number ([GOV.UK, Scotland](https://www.gov.uk/the-warm-home-discount-scheme/if-you-live-in-scotland), checked 22 Dec).
+In Scotland, the same date and name rules apply, and your supplier must be in the scheme. Some people get it automatically, such as those on Pension Credit, and a letter should come by early January 2027. Others have to apply to their own electricity supplier, and the scheme won't send them a letter. Suppliers may add their own rules and can only give a limited number, so ask now, even if you got it last year. You need to stay with that supplier until it's paid ([GOV.UK, Scotland](https://www.gov.uk/the-warm-home-discount-scheme/if-you-live-in-scotland), checked 23 Dec).
 
 -
 
@@ -170,7 +172,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 **More**
 
-The most unclaimed money is in Universal Credit, Council Tax Support and Carer's Allowance ([Policy in Practice](https://policyinpractice.co.uk/publication/missing-out-2025), checked 22 Dec). Already get a benefit? Ask Citizens Advice first, because a new claim can stop it. Think you qualify for the Warm Home Discount but have no letter by early January 2027? Contact the scheme before 26 February 2027 (GOV.UK, checked 22 Dec).
+The most unclaimed money is in Universal Credit, Council Tax Support and Carer's Allowance ([Policy in Practice](https://policyinpractice.co.uk/publication/missing-out-2025), checked 22 Dec). Already get a benefit? Ask Citizens Advice first, because a new claim can stop it. But if you've had a Migration Notice letter, don't miss its deadline: claim Universal Credit by that date, or ask for more time before it ([GOV.UK](https://www.gov.uk/guidance/move-to-universal-credit-if-you-get-a-migration-notice-letter), checked 23 Dec). Think you qualify for the Warm Home Discount but have no letter by early January 2027? Contact the scheme before 26 February 2027 (GOV.UK, checked 22 Dec).
 
 Time About 15 minutes of questions
 
@@ -188,7 +190,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 75**
+**Show all 77**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -222,7 +224,7 @@ More guides
 
 [Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
-[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+[Guide Bills, refunds, tax and tricky letters: 68 free instruction files for your AI](https://lefttoit.com/guides/skills/)
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
@@ -246,7 +248,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -274,9 +276,9 @@ More guides
 
 [Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
-[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+[Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
-[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+[Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
 
 [Guide Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
@@ -324,6 +326,8 @@ More guides
 
 [Guide Don't pay £192 for a fast passport until you check your dates](https://lefttoit.com/guides/passport-renewal/)
 
+[Guide Turn your pothole photos and receipts into a claim letter](https://lefttoit.com/guides/pothole-damage-claim/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
@@ -331,6 +335,8 @@ More guides
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
+
+[Guide Find the gaps in your CV before an employer does](https://lefttoit.com/guides/write-cv-with-ai/)
 
 [All guides](https://lefttoit.com/guides/)
 

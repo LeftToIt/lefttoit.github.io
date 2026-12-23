@@ -27,7 +27,9 @@ Know someone who needs this?
 
 **Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It can search your email too, if you connect it: in Muse, send “Connect my Gmail”. If not, answer its questions. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
-**If you complain today, 22 December 2026, and hear nothing, you can usually take a phone or broadband complaint to your provider's scheme (Communications Ombudsman or CISAS) from 2 February 2027 (6 weeks) or the Energy Ombudsman from 16 February 2027 (8 weeks).** A deadlock letter, the business's final "no", lets you go sooner.
+**Count from the day you first complained. If you hear nothing, you can usually take a phone or broadband complaint to your provider's scheme (Communications Ombudsman or CISAS) after 6 weeks, or an energy complaint to the Energy Ombudsman after 8 weeks. For example, a complaint made on 22 December 2026 with no reply could go from 2 February 2027 (6 weeks) or 16 February 2027 (8 weeks).** A deadlock letter, the business's final "no", lets you go sooner.
+
+**Leave out account numbers and other personal details.** The Communications Ombudsman says not to put them into public AI tools ([its advice on using AI](https://www.commsombudsman.org/advice-for-consumers/using-ai-in-your-communications-dispute), checked 23 Dec). Add them yourself when you send your case.
 
 We haven't tried this prompt yet. Check the dates it gives against the ombudsman's own page.
 
@@ -153,7 +155,7 @@ More guides
 
 [Related Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
-**Show all 75**
+**Show all 77**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -189,7 +191,7 @@ More guides
 
 [Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
-[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+[Guide Bills, refunds, tax and tricky letters: 68 free instruction files for your AI](https://lefttoit.com/guides/skills/)
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
@@ -217,7 +219,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -245,9 +247,9 @@ More guides
 
 [Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
-[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+[Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
-[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+[Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
 
 [Guide Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
@@ -295,9 +297,13 @@ More guides
 
 [Guide Don't pay £192 for a fast passport until you check your dates](https://lefttoit.com/guides/passport-renewal/)
 
+[Guide Turn your pothole photos and receipts into a claim letter](https://lefttoit.com/guides/pothole-damage-claim/)
+
 [Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
 
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Find the gaps in your CV before an employer does](https://lefttoit.com/guides/write-cv-with-ai/)
 
 [All guides](https://lefttoit.com/guides/)
 

@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/claude-free-design-slides/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Which AI? · Claude design · written with AI help
 
@@ -23,7 +23,7 @@ Know someone who needs this?
 
 Until recently, asking an AI assistant for a flyer meant getting a block of text back and then spending twenty minutes in Word or Canva making it look like a flyer, which rather defeated the point. Anthropic, the company behind the Claude assistant, now lists its Design, Slides and Docs tools on the free plan. This article explains what they do and gives you five prompts to try them on everyday tasks.
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 [Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/), so yes, it's describing itself. Features checked on Claude's pricing page on 22 December 2026.
 
@@ -54,6 +54,8 @@ Design makes one-pagers (a flyer is one), mock-ups and landing pages. Slides mak
 -
 
 ## Five things to try this week
+
+These prompts are for Claude. Open [claude.ai](https://claude.ai) or the Claude app, start a new chat, then paste one in and fill in the brackets.
 
 **A flyer for the school fair.**
 
@@ -153,9 +155,9 @@ More guides
 
 [Related Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
 
-[Related Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+[Related Bills, refunds, tax and tricky letters: 68 free instruction files for your AI](https://lefttoit.com/guides/skills/)
 
-**Show all 75**
+**Show all 77**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -211,7 +213,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -241,9 +243,9 @@ More guides
 
 [Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
-[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+[Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
-[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+[Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
 
 [Guide Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
@@ -293,6 +295,8 @@ More guides
 
 [Guide Don't pay £192 for a fast passport until you check your dates](https://lefttoit.com/guides/passport-renewal/)
 
+[Guide Turn your pothole photos and receipts into a claim letter](https://lefttoit.com/guides/pothole-damage-claim/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
@@ -300,6 +304,8 @@ More guides
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
+
+[Guide Find the gaps in your CV before an employer does](https://lefttoit.com/guides/write-cv-with-ai/)
 
 [All guides](https://lefttoit.com/guides/)
 

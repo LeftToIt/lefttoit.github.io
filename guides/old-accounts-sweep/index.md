@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/old-accounts-sweep/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Tasks · Privacy · written with AI help (Claude)
 
@@ -16,7 +16,7 @@ Copy this
 Search my email for welcome, verify-your-email, sign-up and password-reset emails from the last 10 years. List every company I seem to have an account with: name, the …
 
 ```
-Search my email for welcome, verify-your-email, sign-up and password-reset emails from the last 10 years. List every company I seem to have an account with: name, the date of the first email, and the last time they emailed me. Put the ones I haven't heard from in over a year at the top. Don't open any links in the emails and don't log in anywhere. Check in with me when the list is ready.
+Search my email for welcome, verify-your-email, sign-up and password-reset emails from the last 10 years. List every company I seem to have an account with: name, the date of the first email, and the last time they emailed me. Put the ones I haven't heard from in over a year at the top. Put firms that only send marketing in a separate "maybe" list. Tell me which email address you searched. Don't open any links in the emails, don't log in anywhere, and don't send, delete or change anything. Check in with me when the list is ready.
 ```
 
 **Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
@@ -30,7 +30,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again each month. Search my email for welcome, verify-your-email, sign-up and password-reset emails from the last 10 years. List every company I seem to have an account with: name, the date of the first email, and the last time they emailed me. Put the ones I haven't heard from in over a year at the top. Don't open any links in the emails and don't log in anywhere. Check in with me when the list is ready. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Make this an ongoing dot and run it now, then again each month. Search my email for welcome, verify-your-email, sign-up and password-reset emails from the last 10 years. List every company I seem to have an account with: name, the date of the first email, and the last time they emailed me. Put the ones I haven't heard from in over a year at the top. Put firms that only send marketing in a separate "maybe" list. Tell me which email address you searched. Don't open any links in the emails, don't log in anywhere, and don't send, delete or change anything. Check in with me when the list is ready. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
 [You do this](https://lefttoit.com/guides/old-accounts-sweep/#do)
@@ -43,9 +43,7 @@ Make this an ongoing dot and run it now, then again each month. Search my email 
 
 Ad **[Proton through our link](https://pr.tn/ref/BMQHJP2E)** [or go to Proton directly](https://proton.me/)
 
-Updated 22 Dec 2026
-
-Not tried at home yet · Checked 23 Dec
+Updated 23 Dec 2026
 
 -
 
@@ -57,7 +55,7 @@ You do this
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/old-accounts-sweep/#prompt)
 
-It reads, it doesn't touch. You see a table and decide.
+The prompt tells it to read and report only. Set your assistant to ask before it acts. Deleted emails and other addresses won't show up, so the list may miss some.
 
 ### 2 The delete pages
 
@@ -66,14 +64,16 @@ It reads, it doesn't touch. You see a table and decide.
 Copy this
 
 ```
-For these accounts: [names from the list], find each company's own delete-account or close-account page on its website (not a link from an email). Give me the link and the steps. If a site has no delete option, draft a short data deletion request under UK GDPR I can send from its contact page. Check in with me before sending anything.
+For these accounts: [names from the list], find each company's own delete-account or close-account page on its website (not a link from an email). Give me the link and the steps. Warn me what I could lose with each one, such as a balance, points, a live subscription, photos or receipts. If a site has no delete option, draft a short data deletion request under UK GDPR I can send from its contact page. Don't sign in, close anything or send anything. Check in with me when it's ready.
 ```
 
-You do the closing. Most sites ask you to sign in first, so that step stays yours.
+You do the closing. Before you do, cancel any live subscription, spend or withdraw any balance, and save photos and receipts you need.
+
+If you send a deletion request, the firm has one calendar month to respond, and can take up to two more in some cases. It can refuse in some cases, such as when the law makes it keep records ([ICO](https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted/), checked 23 Dec).
 
 ### 3 Keep your real address off the next one
 
-An email alias is a forwarding address you give a site instead of your own. If it starts getting spam or turns up in a breach, you switch that one alias off. Apple (Hide My Email, with iCloud+), Firefox Relay and Proton Pass all do this. Proton Pass Plus gives unlimited aliases; its free plan has fewer ((Ad) [our Proton link](https://pr.tn/ref/BMQHJP2E)
+An email alias is a forwarding address you give a site instead of your own. If it starts getting spam or turns up in a breach, you switch that one alias off. Apple (Hide My Email, with iCloud+ or when you use Sign in with Apple), Firefox Relay and Proton Pass all do this. Proton Pass Plus gives unlimited aliases; its free plan has fewer (Ad: [our Proton link](https://pr.tn/ref/BMQHJP2E)
 
 [or go to Proton directly](https://proton.me/), prices on Proton's page).
 
@@ -83,9 +83,9 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** fewer places holding your details. With our Proton link you also get a 2-week free trial. Pick VPN Plus, Mail Plus, Pass Plus, Drive Plus or Unlimited and you get US$20 of Proton credit after a full month (two if you pay monthly).
+- **You:** fewer places holding your details. If you're new to Proton and pick an eligible plan through our link (VPN Plus, Mail Plus, Pass Plus, Drive Plus or Unlimited), you get a two-week free trial. Subscribe to a paid plan during the trial and you get US$20 of Proton credit after a full month (two if you pay monthly). It isn't cash: it only pays for Proton.
 - **Us:** US$20 of Proton credit on the same terms. That's why this is an ad.
-- **Won't work:** you already have a Proton account, or you stay on the free plan.
+- **Won't work:** you've used Proton before, you stay on the free plan, or you cancel before the first full month (two if you pay monthly).
 
 -
 
@@ -115,7 +115,7 @@ No. Search your inbox for "welcome" and "verify". We use Muse, Meta's AI assista
 
 Ad
 
-Our Proton referral link is [Proton through our link](https://pr.tn/ref/BMQHJP2E): sign up through it on an eligible paid plan (VPN Plus, Mail Plus, Pass Plus, Drive Plus or Unlimited) and you and we both get US$20 of Proton credit. Terms from [Proton's referral page](https://proton.me/support/referral-program), read 22 Dec 2026. Not endorsed by Proton. Every step above works without it.
+Our Proton referral link is [Proton through our link](https://pr.tn/ref/BMQHJP2E): sign up through it on an eligible paid plan (VPN Plus, Mail Plus, Pass Plus, Drive Plus or Unlimited) and you and we both get US$20 of Proton credit. Terms from [Proton's referral page](https://proton.me/support/referral-program), read 23 Dec 2026. Not endorsed by Proton. Every step above works without it.
 
 ## Ask your own assistant
 
@@ -139,15 +139,9 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 **2 prompts** one lists the accounts your inbox knows about, one finds the delete pages. You choose what to close
 
-**TL;DR:** Every forgotten account is one more place your email and password can leak from.
+Time Depends on your inbox
 
-**More**
-
-One prompt has your assistant search your inbox for sign-up emails, list the accounts, and find each site's delete page. You choose what to close. For the next sign-up, use an email alias instead of your real address.
-
-Time 10 minutes
-
-Needs An assistant that can read your email (Muse or Claude with your email connected, or ChatGPT if your account offers it)
+Needs An assistant that can read your email (Meta's Muse or Claude with your email connected, or ChatGPT if your account offers it)
 
 Cost Free. An alias service is optional
 
@@ -161,7 +155,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 75**
+**Show all 77**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -193,7 +187,7 @@ More guides
 
 [Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
-[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+[Guide Bills, refunds, tax and tricky letters: 68 free instruction files for your AI](https://lefttoit.com/guides/skills/)
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
@@ -219,7 +213,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -249,9 +243,9 @@ More guides
 
 [Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
-[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+[Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
-[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+[Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
 
 [Guide Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
@@ -299,11 +293,15 @@ More guides
 
 [Guide Don't pay £192 for a fast passport until you check your dates](https://lefttoit.com/guides/passport-renewal/)
 
+[Guide Turn your pothole photos and receipts into a claim letter](https://lefttoit.com/guides/pothole-damage-claim/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
+
+[Guide Find the gaps in your CV before an employer does](https://lefttoit.com/guides/write-cv-with-ai/)
 
 [All guides](https://lefttoit.com/guides/)
 

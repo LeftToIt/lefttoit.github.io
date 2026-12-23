@@ -141,7 +141,7 @@ window.LOS={"vodafone": [2.5, 1.8], "basics": [1.5, 1.0], "ee": [2.5, 1.5], "eeP
     var daily = t.say && provider === 'ee' && (service === 'mobile' || $('lf-eebb').value === 'mobile');
     if (daily) { rem = byDay.rem; riseIn = byDay.riseIn; }
     var times = gbp(price) + (daily ? ' a month for ' + t.say : ' × ' + m);
-    var sum = gbp(rem) + ' left to pay' + (riseIn ? ' (' + times + ', plus ' + gbp(riseIn) + ' in April rises)' : ' (' + times + ')');
+    var sum = gbp(rem) + ' left to pay' + (riseIn ? ' (' + times + ', plus ' + gbp(riseIn) + ' in yearly rises)' : ' (' + times + ')');
     function pct(off, who) { return { kind: 'calc', fee: rem * (1 - off / 100), lines: [sum + '.', 'Less ' + who + '’s ' + off + '% early payment discount: −' + gbp(rem * off / 100) + '.', 'Estimated exit fee: ' + gbp(rem * (1 - off / 100)) + '.'] }; }
     if (service === 'mobile' && provider === 'ee') {
       var left = daysLeft();
@@ -223,19 +223,19 @@ window.LOS={"vodafone": [2.5, 1.8], "basics": [1.5, 1.0], "ee": [2.5, 1.5], "eeP
       return;
     }
     /* phone payments are owed if you leave, so the headline counts them */
-    var out = r.fee.fee + r.hand, withPhone = r.hand ? ', phone included.' : '.';
+    var out = r.fee.fee + r.hand, withPhone = r.hand ? ', phone included.' : '.', nofee = r.fee.fee < 0.005 && !most;
     if (k === 'ended') {
       var mo = r.price - r.nu;
       big = r.hand ? 'No exit fee, but ' + about(r.hand) + ' phone still owed.' : 'No exit fee: your term has ended.';
       sub = mo > 0.004 ? 'Switching saves about ' + about(mo) + ' a month.' : mo < -0.004 ? 'The new deal costs ' + about(mo) + ' a month more.' : 'Both cost the same each month.';
     } else {
-      big = (most ? 'Leave now: at most about ' : 'Leave now costs about ') + about(out) + withPhone;
+      big = nofee ? (r.hand ? 'No exit fee, but ' + about(r.hand) + ' phone still owed.' : 'No exit fee if you leave now.') : (most ? 'Leave now: at most about ' : 'Leave now costs about ') + about(out) + withPhone;
       if (Math.abs(r.diff) < SAME) sub = 'Switching or waiting costs about the same.';
       else if (most) sub = r.diff > 0 ? 'Even then, leaving saves you ' + about(r.diff) + '.' : 'Ask for your fee: waiting may or may not win.';
       else sub = r.diff < 0 ? 'Waiting saves you ' + about(r.diff) + '.' : 'Waiting costs you ' + about(r.diff) + ' more.';
     }
     text('lv-big', big); text('lv-sub', sub);
-    text('lv-bar1', k === 'ended' ? (r.hand ? 'No exit fee, ' + about(r.hand) + ' phone owed' : 'No exit fee') : (most ? 'Leave: at most £' : r.hand ? 'Leave: about £' : 'Leave now: about £') + Math.round(out) + (r.hand ? ' inc. phone' : ''));
+    text('lv-bar1', k === 'ended' || nofee ? (r.hand ? 'No exit fee, ' + about(r.hand) + ' phone owed' : 'No exit fee') : (most ? 'Leave: at most £' : r.hand ? 'Leave: about £' : 'Leave now: about £') + Math.round(out) + (r.hand ? ' inc. phone' : ''));
     text('lv-bar2', k === 'ended' ? 'Your term has ended' : Math.abs(r.diff) < SAME ? 'About the same either way' : r.diff > 0 ? 'Leaving saves ' + about(r.diff) : most ? 'Ask for your fee' : 'Waiting saves ' + about(r.diff));
     text('lv-tag', dirty ? 'Your figures' : 'Example: change to yours');
     var ended = k === 'ended';

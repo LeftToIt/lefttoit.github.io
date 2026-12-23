@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/shelly-leak-sensor-test/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Left To It guide · written with AI help
 
@@ -39,7 +39,7 @@ The [Shelly Flood Gen4](https://www.shelly.com/blogs/documentation/shelly-flood-
 
 ## Check that the message arrives
 
-- **Set off the cable, not the box.** Shelly’s online guide has no test steps, so check the leaflet in the box first. If it has none either, our suggestion: unclip a short length of the sensing cable, keep the main unit well away and dry, and touch the cable to a damp cloth on a plate for at least five seconds, because the sensor checks every five. In the Shelly app, make sure the alarm is not set to Rain (no alarm) or Economic (buzzer off). Have someone there to witness it. Don’t pour water under the sink. Verify what happens at the sensor and whether the expected message arrives on your phone.
+- **Set off the cable, not the box.** Shelly’s online guide has no test steps, so check the leaflet in the box first. If it has none either, our suggestion: unclip a short length of the sensing cable, keep the main unit well away and dry, and touch the cable to a damp cloth on a plate for at least five seconds, because the sensor checks every five. In the Shelly app, make sure the alarm is not set to Rain (no alarm) or Economic (buzzer off). Check State hold time too: it's zero by default, but if you've raised it, the alert can wait up to 60 seconds ([Shelly](https://www.shelly.com/blogs/documentation/shelly-flood-gen4), checked 23 Dec). Keep the cable damp for longer than that. Have someone there to witness it. Don’t pour water under the sink. Verify what happens at the sensor and whether the expected message arrives on your phone.
 - **Keep the alarm rule simple.** If your chosen connection exposes a leak state in Home Assistant, use it for a fixed notification like “Water detected under the kitchen sink. Check it now.” If Home Assistant doesn’t see a leak state, use the manufacturer’s supported alert route and test that instead. The alert should work without a language model. A local rule doesn’t make a phone notification internet-independent. Verify both parts on your own setup.
 - **Read battery, last contact and last successful test together.** Check what your connection exposes and how often it normally reports. No leak events is normal. An old battery reading or a gap in the history is a reason to investigate or retest, not proof it’s offline. [Shelly device settings guide](https://www.shelly.com/blogs/documentation/shelly-flood-gen4-device-smart-control)
 
@@ -81,17 +81,17 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Arrange one supervised test and check what reaches your phone. [Next: Go back to the smart-light plan](https://lefttoit.com/guides/shelly-keep-your-light-switches/).
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 More guides
 
-[Related For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Related I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Related Fan or window? A Shelly sensor and your AI assistant show which dries faster](https://lefttoit.com/guides/shelly-bathroom-drying/)
 
 [Related Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
-**Show all 75**
+**Show all 77**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -127,7 +127,7 @@ More guides
 
 [Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
-[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+[Guide Bills, refunds, tax and tricky letters: 68 free instruction files for your AI](https://lefttoit.com/guides/skills/)
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
@@ -177,9 +177,9 @@ More guides
 
 [Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
-[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+[Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
-[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+[Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
 
 [Guide Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
@@ -229,6 +229,8 @@ More guides
 
 [Guide Don't pay £192 for a fast passport until you check your dates](https://lefttoit.com/guides/passport-renewal/)
 
+[Guide Turn your pothole photos and receipts into a claim letter](https://lefttoit.com/guides/pothole-damage-claim/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
@@ -236,6 +238,8 @@ More guides
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
+
+[Guide Find the gaps in your CV before an employer does](https://lefttoit.com/guides/write-cv-with-ai/)
 
 [All guides](https://lefttoit.com/guides/)
 

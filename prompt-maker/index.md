@@ -69,7 +69,7 @@ Read lefttoit.com/prompt-maker/, then ask me which task I want done and write me
 
 **Next:**[Tasks it rarely suggests](https://lefttoit.com/guides/secret-menu/)
 
-[The 12 tasks Muse offers](https://lefttoit.com/guides/muse-menu/)
+[12 tasks Muse can do](https://lefttoit.com/guides/muse-menu/)
 
 [How the prompt maker works](https://lefttoit.com/guides/prompt-maker/)
 

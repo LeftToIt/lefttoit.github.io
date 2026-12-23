@@ -5,7 +5,7 @@ Updated: 2026-12-23
 
 Part 2 of 3 · Muse's secret menu · written with AI help (Claude)
 
-# Get Muse doing tasks it rarely suggests
+# From train refunds to junk mail: nine tasks for Meta's Muse
 
 Tasks found in real use, each with the exact prompt.
 
@@ -57,23 +57,23 @@ What it finds
 
 ### 3 Give Muse a colleague
 
-**[Claude caught 4 wrong posts before any went out →](https://lefttoit.com/guides/muse-and-claude/)**
+**[Claude caught 4 wrong posts before any went out →](https://lefttoit.com/guides/muse-and-claude/)** Have Claude, a second AI assistant, check Muse's work.
 
 ### 4 The renewal haggler
 
-**[Muse starts on every renewal 6 weeks early →](https://lefttoit.com/guides/renewal-haggler/)** The catch: some contracts never email you the date.
+**[Muse starts six weeks before a renewal date it can find →](https://lefttoit.com/guides/renewal-haggler/)** You add any date that isn't in your email, and you say yes before anything is sent.
 
 ### 5 The weekly unsubscribe sweep
 
-**[Muse clears our junk mail every week →](https://lefttoit.com/guides/unsubscribe-sweep/)** Only senders you approve.
+**[A weekly junk mail sweep that asks before it unsubscribes →](https://lefttoit.com/guides/unsubscribe-sweep/)** Muse lists them. You tick the senders to go.
 
 ### 6 The price-drop watch
 
-**[The 'bargain' was more expensive than new →](https://lefttoit.com/guides/price-drop-watch/)** Total cost, checked daily.
+**[Price dropped after you bought it? Spot it in time to return it →](https://lefttoit.com/guides/price-drop-watch/)** Muse watches the price. You send the item back.
 
 ### 7 The prize-draw finder
 
-**[46 free prize draws checked. Not one says Muse may enter for you →](https://lefttoit.com/guides/prize-draw-finder/)** Muse finds, you enter.
+**[Find free prize draws worth entering →](https://lefttoit.com/guides/prize-draw-finder/)** Muse finds them. You enter.
 
 ### 8 Muse reads your Mac's Notes
 
@@ -99,9 +99,9 @@ You decide
 
 ## FAQ
 
-**Why won't Muse suggest these itself?**
+**Does Muse ever suggest these itself?**
 
-They work best when you say exactly what to bring back, so you have to ask.
+Sometimes. It offered us the first one. We found the rest by asking, and they work best when you say exactly what to bring back.
 
 **Are these official Meta features?**
 
@@ -137,11 +137,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 **£54.96** of train delay pay, found when Muse offered to look and we said yes
 
-**TL;DR:** Tasks Muse can do that aren't on its usual menu.
+**TL;DR:** Nine tasks Muse, Meta's AI assistant, can do but rarely suggests: from train delay pay and energy bills to junk mail, renewals and price drops.
 
 **More**
 
-Muse, Meta's AI assistant, can do far more than the tasks it suggests. It offered us the first one itself; we found the rest by asking. Each has the exact prompt, what actually happened, and what to watch out for.
+It offered us the first one itself; we found the rest by asking. We call them its secret menu. Each links to its own guide, with the exact prompt, what happened and what to watch out for.
 
 Time 1 to 10 minutes an entry
 
@@ -153,13 +153,13 @@ More guides
 
 [Related Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
-[Related Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+[Related Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
 [Related Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 75**
+**Show all 77**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -193,7 +193,7 @@ More guides
 
 [Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
-[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+[Guide Bills, refunds, tax and tricky letters: 68 free instruction files for your AI](https://lefttoit.com/guides/skills/)
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
@@ -221,7 +221,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -295,6 +295,8 @@ More guides
 
 [Guide Don't pay £192 for a fast passport until you check your dates](https://lefttoit.com/guides/passport-renewal/)
 
+[Guide Turn your pothole photos and receipts into a claim letter](https://lefttoit.com/guides/pothole-damage-claim/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
@@ -302,6 +304,8 @@ More guides
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
+
+[Guide Find the gaps in your CV before an employer does](https://lefttoit.com/guides/write-cv-with-ai/)
 
 [All guides](https://lefttoit.com/guides/)
 

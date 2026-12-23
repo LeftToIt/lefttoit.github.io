@@ -1,11 +1,11 @@
 Source: https://lefttoit.com/guides/skills/
 Updated: 2026-12-23
 
-# Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork
+# Bills, refunds, tax and tricky letters: 68 free instruction files for your AI
 
 Updated 23 Dec 2026
 
-Those seven, plus 61 more free files. Copy one into any chat, or download it. Each asks before it sends or pays.
+68 free files, no sign-up. Copy one into any chat, or download it. Each asks before it sends or pays.
 
 68 files
 
@@ -53,7 +53,7 @@ It checks past flights against UK rules and prepares the claim, with no claims f
 
 ### What money am I owed that I never chased?
 
-It finds missing refunds, cashback and credit, shows the proof and drafts the chase.
+It finds missed refunds and credit, drafts the chase, and names the free finders for old pensions and accounts.
 
 [Download](https://lefttoit.com/guides/skills/find-money-owed/find-money-owed.zip)
 
@@ -132,6 +132,8 @@ The pack adds to Claude in one go. The text file attaches to any chat.
 [Download pack](https://lefttoit.com/guides/skills/left-to-it-bills.zip)
 
 [One text file](https://lefttoit.com/guides/skills/left-to-it-bills.txt)
+
+For council tax, use the [council tax file](https://lefttoit.com/guides/skills/council-tax-check/), which is in the tax and benefits group and its pack.
 
 ### What subscriptions am I paying for and not using?
 
@@ -451,7 +453,7 @@ It plans dinners from what you have and prices the shopping list.
 
 ## How do I clear out the clutter? (2)
 
-### All 2 in one pack
+### Both in one pack
 
 The pack adds to Claude in one go. The text file attaches to any chat.
 
@@ -557,9 +559,11 @@ OpenAI lists skill uploads for Business, Enterprise, Healthcare and Edu workspac
 
 You need to be 18 or over and signed in. Google's page does not say which plans; we have not tested the files in Gemini. [Source, read 22 December 2026](https://support.google.com/gemini/answer/17094296?hl=en-GB)
 
-### How were these tested?
+### How were these tested, and what are the limits?
 
-With made-up examples, not real people's paperwork. We did not try live form filling or cancelling, and we have not tested the files in Gemini. Check any figure or date before you rely on it.
+With made-up examples, not real people's paperwork. We did not try live form filling or cancelling, and we have not tested the files in Gemini.
+
+Your assistant prepares the work. You check it and send it. No file promises a refund or a sum. Some cover only part of the UK, such as the council tax file (England and Wales), and those files say so. Check any figure or date before you rely on it.
 
 ## Ask your own assistant
 

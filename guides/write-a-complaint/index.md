@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/write-a-complaint/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Get a firm message asking the seller to refund, resend, repair or replace, naming the rule you rely on.
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 **Copy this:**
 
@@ -114,9 +114,9 @@ Neither is certain, and paying through a marketplace or PayPal can change what y
 
 A made-up example, to show the shape. The shop, order and dates are invented.
 
-Order 12345, a kettle, £35, delivered 3 December 2026. It leaks from the base. I am rejecting it under the Consumer Rights Act 2015, within the 30-day period, and I want a full refund. Please tell me how you will collect it, and reply by 5 January 2027.
+Order 12345, a kettle, £35, delivered 3 December 2026. It leaks from the base. I am rejecting it under the Consumer Rights Act 2015, within the 30-day period, and I want a full refund. Please tell me how you will collect it, and reply by 30 December 2026.
 
-It names the order, says what is wrong, states the right and asks for one thing by one date.
+It names the order, says what is wrong, states the right and asks for one thing by one date. The 30 days for this kettle end on 2 January 2027, so the reply date leaves a few days to act.
 
 -
 
@@ -154,7 +154,7 @@ No, the prompt tells it to stop at a draft, which you read, correct and then sen
 
 **Do I have to use its 14-day reply date?**
 
-No. It is our suggestion for giving the message an end point, not a legal deadline.
+No. It is our suggestion for giving the message an end point, not a legal deadline. But if you're rejecting a faulty item, tell the seller before the 30 days run out, and pick a reply date before then.
 
 **I bought from a private seller. Does this work?**
 
@@ -176,7 +176,7 @@ More guides
 
 [Related Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
 
-**Show all 75**
+**Show all 77**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -212,7 +212,7 @@ More guides
 
 [Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
-[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+[Guide Bills, refunds, tax and tricky letters: 68 free instruction files for your AI](https://lefttoit.com/guides/skills/)
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
@@ -240,7 +240,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -268,9 +268,9 @@ More guides
 
 [Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
-[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+[Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
-[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+[Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
 
 [Guide Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
@@ -318,9 +318,13 @@ More guides
 
 [Guide Don't pay £192 for a fast passport until you check your dates](https://lefttoit.com/guides/passport-renewal/)
 
+[Guide Turn your pothole photos and receipts into a claim letter](https://lefttoit.com/guides/pothole-damage-claim/)
+
 [Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
 
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
+
+[Guide Find the gaps in your CV before an employer does](https://lefttoit.com/guides/write-cv-with-ai/)
 
 [All guides](https://lefttoit.com/guides/)
 

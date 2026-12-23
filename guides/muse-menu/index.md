@@ -1,11 +1,11 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-menu/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Part 1 of 3 · Muse's menu · written with AI help (Claude)
 
-# Get more from the 12 tasks Muse offers
+# Refunds, bills, bookings: 12 prompts to give Meta's Muse
 
 One prompt for each, so it does the whole task, not half.
 
@@ -41,15 +41,15 @@ Read lefttoit.com/guides/muse-menu/. Pick the three of its 12 tasks that would s
 
 Muse is Meta's free AI assistant in the UK.
 
-The front of the menu. **Part 2 is the secret menu.**
+This is Part 1. **Part 2 is the secret menu:** tasks Muse can do but rarely suggests.
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 -
 
 You do this
 
-## How do I see what Muse offers me?
+## How do I see what Muse suggests for me?
 
 Open the **Ideas** tab, or ask: "What can you help me with?"
 
@@ -136,7 +136,7 @@ Make me a simple dashboard of my monthly spending from the statement I've attach
 Copy this
 
 ```
-Every Monday at 09:00, remind me to check what's due this week. Then show me the reminder in your Upcoming list so I know it's set, and check in.
+I'd like a reminder every Monday at 09:00 to check what's due this week. Show me the wording and the time first, and wait for my yes. Then set it, and show me the reminder in your Upcoming list so I know it's there.
 ```
 
 ### 10 A morning digest
@@ -144,7 +144,7 @@ Every Monday at 09:00, remind me to check what's due this week. Then show me the
 Copy this
 
 ```
-Every weekday at 07:30, send me a five-line digest: today's weather, my first calendar event, and the top three news stories in the UK. Show me tomorrow's as a sample first and ask if the length is right.
+I'd like a five-line digest every weekday at 07:30: the day's weather, my first calendar event, and the top three news stories in the UK. Show me a sample first and ask if the length is right. Set it up only when I say yes.
 ```
 
 ### 11 Watch for a price drop
@@ -152,12 +152,12 @@ Every weekday at 07:30, send me a five-line digest: today's weather, my first ca
 Copy this
 
 ```
-Watch [product, link] and tell me if the price drops below £[x]. Check once a day, not more. Buy nothing; check in when it moves.
+I'd like you to watch [product, link] once a day and tell me if the price drops below £[x]. Show me today's price and what you'll check, and wait for my yes before you start. Buy nothing.
 ```
 
 ### 12 Book something or fill in a form
 
-Muse asks before anything important, such as paying.
+Meta says Muse asks before anything important, such as paying.
 
 Copy this
 
@@ -171,25 +171,25 @@ You decide
 
 ## Next: Part 2, the secret menu
 
-Tasks Muse can do but won't mention. **[Open Muse's secret menu →](https://lefttoit.com/guides/secret-menu/)**
+Tasks Muse can do but rarely mentions. **[Open Muse's secret menu →](https://lefttoit.com/guides/secret-menu/)**
 
 ## FAQ
 
-**Will Muse really suggest these itself?**
+**Will Muse suggest these itself?**
 
-Yes, in its Ideas tab. This page adds tighter prompts.
+It may suggest some of them. What you see in its Ideas tab can differ, so use the prompts here if one is missing.
 
 **Does Muse act without asking?**
 
-It asks before sending or paying. To make it ask every time: Settings, Permissions.
+Meta's UK launch announcement (23 November 2026) says it asks before actions such as sending an email or making a purchase. To make it ask every time: Settings, Permissions.
 
 **Can Muse make phone calls for me in the UK?**
 
 No. Calls are US-only, on paid plans.
 
-**Why end every prompt with a check-in?**
+**Why does every prompt ask Muse to show you first?**
 
-So you see what it found first. You make the call.
+So you see what it found before anything happens. You make the call.
 
 Ad
 
@@ -215,17 +215,17 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 ## Key facts
 
-**12** tasks Muse offers you, one prompt each
+**12** tasks Muse can do, one prompt each
 
 Time 1 minute a prompt
 
 Needs Muse; some tasks need email, calendar or Instagram connected
 
-Cost Muse is free for UK adults 18+
+Cost Muse is free for UK adults 18+, with a usage limit and optional paid plans
 
 More guides
 
-[Related Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+[Related From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
 
 [Related Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
@@ -233,7 +233,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 75**
+**Show all 77**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -265,7 +265,7 @@ More guides
 
 [Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
-[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+[Guide Bills, refunds, tax and tricky letters: 68 free instruction files for your AI](https://lefttoit.com/guides/skills/)
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
@@ -293,7 +293,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -369,6 +369,8 @@ More guides
 
 [Guide Don't pay £192 for a fast passport until you check your dates](https://lefttoit.com/guides/passport-renewal/)
 
+[Guide Turn your pothole photos and receipts into a claim letter](https://lefttoit.com/guides/pothole-damage-claim/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
@@ -376,6 +378,8 @@ More guides
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
+
+[Guide Find the gaps in your CV before an employer does](https://lefttoit.com/guides/write-cv-with-ai/)
 
 [All guides](https://lefttoit.com/guides/)
 

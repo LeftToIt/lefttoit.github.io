@@ -33,7 +33,7 @@ What you would pay instead.
 
 0 if there is none.
 
-It decides your April rise.
+It decides your yearly rise.
 
 **More: your quote, credit, phone, end date**
 
@@ -57,7 +57,7 @@ Break-even: not before your term ends.
 
 ### The sum
 
-- £184.50 left to pay (£30.00 × 6, plus £4.50 April rise).
+- £184.50 left to pay (£30.00 × 6, plus £4.50 in yearly rises).
 - Less EE’s 4% early payment discount: −£7.38.
 - Estimated exit fee: £177.12.
 - New deal: £10.00 × 6 months = £60.00.
@@ -155,7 +155,7 @@ depends on costs Plusnet saves. Read 22 Dec 2026.
 estimate tables; not used here. Read 22 Dec 2026.
 - [EE: prices explained](https://ee.co.uk/prices-explained)
 
-EE April rise by sign-up date. Read 22 Dec 2026.
+EE yearly rise by sign-up date. Read 22 Dec 2026.
 - [EE: annual price changes](https://ee.co.uk/help/billing-payments/guide-to-bill/about-annual-prices-changes)
 
 4G and 5G home broadband bands; 1 March out of contract. Read 22 Dec 2026.

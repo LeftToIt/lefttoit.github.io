@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/shelly-tv-standby-cost/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Left To It guide · written with AI help
 
@@ -43,7 +43,7 @@ Start with the TV on its own. A soundbar, console or set-top box might be doing 
 
 Use a UK energy-monitoring plug, such as the [Shelly Plus Plug UK](https://kb.shelly.cloud/knowledge-base/shelly-plus-plug-uk), with a compatible TV. Home Assistant is free software that runs smart home devices from a small computer at home. If you don’t have it, the Shelly app can record the plug’s use. If you do, add it using the [Shelly integration in Home Assistant](https://www.home-assistant.io/integrations/shelly/) and check that you can see power in watts and accumulated energy in kWh. The [Energy dashboard](https://www.home-assistant.io/dashboards/energy/) can show the TV as an individual device.
 
-The plug measures the TV's power and energy. Your AI assistant then works out the cost: you paste in the readings and your unit rate, and it calculates standby kWh and pounds. To get the readings out of Home Assistant, open History, choose the plug and the dates, then open the menu at the top right and choose Download data. Attach that file with your prompt. Do it within 10 days: by default Home Assistant deletes the detailed readings after that. No Home Assistant? In the Shelly app, open the plug’s consumption chart and tap Export .csv. A plug may not read a very small load reliably, so if standby shows as 0 W, treat it as unmeasured, not free.
+The plug measures the TV's power and energy. Your AI assistant then works out the cost: you paste in the readings and your unit rate, and it calculates standby kWh and pounds. To get the readings out of Home Assistant, open History, choose the plug and the dates, then open the menu at the top right and choose Download data. Attach that file with your prompt. Do it within 10 days of the first reading: by default [Home Assistant keeps 10 days of history](https://www.home-assistant.io/integrations/recorder/) (checked 23 Dec). No Home Assistant? In the Shelly app, open the plug’s consumption chart and tap Export .csv. A plug may not read a very small load reliably, so if standby shows as 0 W, treat it as unmeasured, not free.
 
 Leave the plug on. Use the TV as normal and make a rough note of when it goes into standby and when you turn it back on. That gives your assistant something better than a chart to guess from. If you spot an overnight spike, keep it in the data and don’t assume it was an update.
 
@@ -85,7 +85,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Put one TV behind the meter for seven normal days before deciding whether another test is worth it. [Next: Compare open windows with heating](https://lefttoit.com/guides/shelly-window-open-heating/).
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 More guides
 
@@ -93,9 +93,9 @@ More guides
 
 [Related Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
-[Related For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Related I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
-**Show all 75**
+**Show all 77**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -131,7 +131,7 @@ More guides
 
 [Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
-[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+[Guide Bills, refunds, tax and tricky letters: 68 free instruction files for your AI](https://lefttoit.com/guides/skills/)
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
@@ -183,9 +183,9 @@ More guides
 
 [Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
-[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+[Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
-[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+[Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
 
 [Guide Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
@@ -233,6 +233,8 @@ More guides
 
 [Guide Don't pay £192 for a fast passport until you check your dates](https://lefttoit.com/guides/passport-renewal/)
 
+[Guide Turn your pothole photos and receipts into a claim letter](https://lefttoit.com/guides/pothole-damage-claim/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
@@ -240,6 +242,8 @@ More guides
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
+
+[Guide Find the gaps in your CV before an employer does](https://lefttoit.com/guides/write-cv-with-ai/)
 
 [All guides](https://lefttoit.com/guides/)
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/hotel-shortlist/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Tasks · Travel · Hotels · written with AI help (Claude)
 
@@ -61,11 +61,11 @@ You pay the same price; we earn up to 4% of eligible Expedia bookings.
 
 Ad Expedia link **[expedia.com/affiliate/XVP12sc](https://expedia.com/affiliate/XVP12sc)** [or go to Expedia directly](https://www.expedia.co.uk/)
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 Not tried at home yet · Checked 23 Dec
 
-On Expedia's 10-point scale, 8.2 shows as "Very good", 8.6 "Excellent" and 9.4 "Exceptional" ([Expedia, checked 13 Dec](https://www.expedia.co.uk/deals/free-cancellation)).
+"Rated 8+" means a guest score of 8 or more out of 10. Scores on two sites can differ, so the prompt asks which site each one comes from.
 
 -
 
@@ -79,6 +79,8 @@ On Expedia's 10-point scale, 8.2 shows as "Very good", 8.6 "Excellent" and 9.4 "
 
 ## The catch
 
+The 14-day right to cancel many online purchases doesn't cover a hotel booked for set dates ([the law](https://www.legislation.gov.uk/uksi/2013/3134/regulation/28), checked 23 Dec). The booking's own cancellation rules are what count.
+
 Expedia's terms bar robots and scrapers that monitor its pages. Ask your assistant for a reminder, then check the price in your own browser. We found no Expedia UK price guarantee page live on 13 Dec, so don't count on a price match.
 
 -
@@ -88,6 +90,8 @@ You do this
 ## How do I get a shortlist I can trust?
 
 ### 1 Three options, side by side
+
+We haven't tried this prompt on a real trip yet. If your assistant can't search a hotel site, it should ask you to look.
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/hotel-shortlist/#prompt)
 
@@ -99,19 +103,19 @@ Copy this
 Show me the exact room link, final total and cancellation cutoff so I can review and book it myself. Do not book or pay for me.
 ```
 
-Ad: through our link, [Expedia (our link)](https://expedia.com/affiliate/XVP12sc), or direct at [expedia.co.uk](https://www.expedia.co.uk) or [hotels.com](https://uk.hotels.com).
+Ad: through our link, [Expedia (our link)](https://expedia.com/affiliate/XVP12sc), or direct at [expedia.co.uk](https://www.expedia.co.uk) or [hotels.com](https://uk.hotels.com). Our link starts at expedia.com, so check the currency and the final total before you book.
 
 ### 3 Set a cancellation reminder
 
-Needs your email connected, so it can read the confirmation (Muse can do this).
+Needs your email connected, so it can read the confirmation.
 
 Copy this
 
 ```
-Find my cancellation cutoff and remind me three days before it. Ask me to open my booking site if I want to compare prices manually. Do not monitor or scrape Expedia, and do not cancel or rebook anything.
+Find my cancellation cutoff and remind me three days before it. If it's less than three days away, tell me now. Ask me to open my booking site if I want to compare prices manually. Do not monitor or scrape Expedia, and do not cancel or rebook anything.
 ```
 
-**If you choose to rebook, confirm the replacement before cancelling the original.** Then you're never left with nothing.
+**If you choose to rebook, confirm the replacement before cancelling the original.** You'll hold two bookings for a short time, and may see two payments, so cancel the first before its deadline.
 
 -
 
@@ -119,40 +123,38 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** the same price as booking direct.
+- **You:** nothing extra. Compare the price with the hotel's own site before you book.
 - **Us:** up to 4% of eligible bookings made through our link. That's why this is an ad.
 
 -
 
 You decide
 
-## Next: watch the price of something you want to buy
+## Next: hotel got cheaper after you booked?
 
-**[Price-drop watch guide →](https://lefttoit.com/guides/price-drop-watch/)**
+**[Hotel price drop guide →](https://lefttoit.com/guides/hotel-price-drop-after-booking/)**
 
 ## FAQ
 
 **Does the assistant book the hotel for me?**
 
-No. It shortlists options and gives you the exact room link. You book it yourself.
+The prompt tells it not to. It asks for options and the exact room link, and you book it yourself.
 
 **What does "rated 8+" mean on Expedia?**
 
-8 or more out of 10 from guest reviews. 8.2 shows as "Very good".
+A guest score of 8 or more out of 10.
 
 **Can I rebook if the price drops?**
 
-On a free-cancellation rate, yes, before the deadline. Check the hotel's fee first.
+Yes, if your booking still cancels free. Book the new room first, check it, then cancel the old one before its deadline.
 
-**Do I need Muse?**
+**Do I need Meta's Muse?**
 
-No. Any assistant that can search the web works. We use Muse, Meta's AI assistant, free in the UK.
+No. The shortlist needs an assistant that can search the web. We use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 
-Our Expedia link: [Expedia (our link)](https://expedia.com/affiliate/XVP12sc), or go to [expedia.co.uk](https://www.expedia.co.uk) directly. You pay the same; we get up to 4% of eligible bookings made through it. Not endorsed by Expedia. Every step above works without the link.
-
-**Ad.**
+Our Expedia link: [Expedia (our link)](https://expedia.com/affiliate/XVP12sc), or go to [expedia.co.uk](https://www.expedia.co.uk) directly. It gets you nothing extra; we get up to 4% of eligible bookings made through it. Not endorsed by Expedia. You don't need the link to use these prompts.
 
 ## Ask your own assistant
 
@@ -178,7 +180,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 **8+** out of 10: "Very good" or better on Expedia. Three picks under budget
 
-**TL;DR:** Your assistant shortlists three hotels rated 8+ out of 10 under your budget.
+**TL;DR:** Ask your assistant to shortlist three hotels rated 8+ out of 10 under your budget.
 
 **More**
 
@@ -200,7 +202,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 75**
+**Show all 77**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -232,7 +234,7 @@ More guides
 
 [Guide Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
-[Guide Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork](https://lefttoit.com/guides/skills/)
+[Guide Bills, refunds, tax and tricky letters: 68 free instruction files for your AI](https://lefttoit.com/guides/skills/)
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
@@ -256,7 +258,7 @@ More guides
 
 [Guide Quidco referral: £10 for you once you earn £5 cashback. Let your assistant check cashback before every buy](https://lefttoit.com/guides/quidco-referral-code/)
 
-[Guide For an ordinary light, you may not need a smart bulb](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
+[Guide I wish I'd found Shelly before I fitted smart lights. Here's why](https://lefttoit.com/guides/shelly-keep-your-light-switches/)
 
 [Guide A Shelly smart plug and your AI assistant show what your TV costs on standby](https://lefttoit.com/guides/shelly-tv-standby-cost/)
 
@@ -284,9 +286,9 @@ More guides
 
 [Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
-[Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
+[Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
-[Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
+[Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
 
 [Guide Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
@@ -336,6 +338,8 @@ More guides
 
 [Guide Don't pay £192 for a fast passport until you check your dates](https://lefttoit.com/guides/passport-renewal/)
 
+[Guide Turn your pothole photos and receipts into a claim letter](https://lefttoit.com/guides/pothole-damage-claim/)
+
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
 [Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
@@ -343,6 +347,8 @@ More guides
 [Guide Let your AI assistant add up your sales before the tax deadline](https://lefttoit.com/guides/side-income-tax-return/)
 
 [Guide Parcel missing or item faulty? Your assistant drafts the complaint and you send it](https://lefttoit.com/guides/write-a-complaint/)
+
+[Guide Find the gaps in your CV before an employer does](https://lefttoit.com/guides/write-cv-with-ai/)
 
 [All guides](https://lefttoit.com/guides/)
 
