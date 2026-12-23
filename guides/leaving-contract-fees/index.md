@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/leaving-contract-fees/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Tasks · Bills · Exit fees · written with AI help (Claude)
 
@@ -41,7 +41,7 @@ Make this an ongoing dot and run it now, then again each month. Work out what it
 
 [Key facts](https://lefttoit.com/guides/leaving-contract-fees/#facts)
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 Not tried at home yet · Checked 23 Dec
 
@@ -57,7 +57,11 @@ Our example: you pay £30 a month for an EE SIM, the £2.50 rise applies to you,
 
 A bigger saving or a longer time left can change the answer. Count any discount you'd lose on other services and any device you still have to pay off.
 
-If leaving wins and one of these two is your pick, new customers can get cash back. Ad: [Vodafone through our link](https://aklam.io/ke1R4CuM), up to £50, or [go to Vodafone directly](https://www.vodafone.co.uk). Ad: [Three through our link](https://aklam.io/qg8821fc), £20 on a monthly SIM, or [go to Three directly](https://www.three.co.uk/). We get the same amount. Choose on the full cost of the deal first, then count the cash.
+If leaving wins and you pick Vodafone or Three, new customers can get money back.
+
+**Check cashback first. It can pay more than our Three link, and about the same as our Vodafone link.** TopCashback, a free cashback site, lists £42 to £82 on Three's 12 and 24-month SIMs ([rates](https://www.topcashback.co.uk/three-sim-contracts/)) and £32 to £50 on Vodafone SIMs ([rates](https://www.topcashback.co.uk/vodafone-sim-only/)) for people new to Three or Vodafone (checked 23 Dec). It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our link for an order, not both.
+
+Ad: [Vodafone through our link](https://aklam.io/ke1R4CuM), up to £50, or [go to Vodafone directly](https://www.vodafone.co.uk). Ad: [Three through our link](https://aklam.io/qg8821fc), £20 on a 12 or 24-month SIM, or [go to Three directly](https://www.three.co.uk/). We get the same amount. Choose on the full cost of the deal first, then count the cash.
 
 -
 

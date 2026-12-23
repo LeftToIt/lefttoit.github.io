@@ -1,13 +1,13 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/tapo-referral-code/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Codes · Tapo referral code · written with AI help (Claude)
 
 # Pay £5 less on your first Tapo order
 
-On orders of £40 or more, after your assistant checks other shops.
+On orders of £40 or more. Above £100, Tapo's own 5% saves more.
 
 Ad Tapo code **FRIEND-UU53UU7QYPGN**
 
@@ -19,7 +19,7 @@ Ad Tapo code **FRIEND-UU53UU7QYPGN**
 
 [Key facts](https://lefttoit.com/guides/tapo-referral-code/#facts)
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 **Copy this answer**
 
@@ -44,7 +44,14 @@ Example: the smallest order the code works on. [Tapo UK store](https://uk.store.
 | A £40 first order | £40 |
 | With the code | £35 |
 
-Tapo referral code for the UK (Ad): **FRIEND-UU53UU7QYPGN** takes £5 off a first order of £40 or more at uk.store.tapo.com (checked 12 Dec). We each get 1,000 Tapo reward points.
+The £5 is for first orders, and Tapo has its own codes too.
+
+Tapo referral code for the UK (Ad): **FRIEND-UU53UU7QYPGN** takes £5 off a first order of £40 or more at uk.store.tapo.com (checked 23 Dec). You also get 1,000 Tapo reward points. Tapo's pages give our reward as 1,000 points or £5.
+
+**On a bigger basket, Tapo's own codes take more off (checked 23 Dec).** Tapo accepts one of these codes per order. Its own pay us nothing:
+
+- **5% off a first order** for [joining Tapo's emails](https://uk.store.tapo.com/pages/offers). On the discount alone, better than ours above £100, and on a basket too small for ours.
+- **8% off** if you're [16 to 26, a student or an apprentice](https://uk.store.tapo.com/pages/youthdiscount), or [55 or over](https://uk.store.tapo.com/pages/seniordiscount). You have to prove it first. On the discount alone, better than ours above £62.50.
 
 -
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/links/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Codes and links
 
@@ -39,9 +39,7 @@ Ad [Join Muse, add code 9XMS47](https://muse.ai/join) Muse is Meta's AI assistan
 
 **Cashback 2**
 
-Ad [TopCashback, free cashback site](https://www.topcashback.co.uk/ref/quantic)
-
-[or go to TopCashback directly](https://www.topcashback.co.uk/) **Same price either way.** Nothing extra for you; using ours keeps this site free. Free cashback site. Nothing extra for you; we get a bonus once you have earned £10 cashback. https://www.topcashback.co.uk/ref/quantic
+[TopCashback: £15 for new members](https://www.topcashback.co.uk/inf-26sep-za/) Free cashback site. Join on its own page by 31 December and spend £15 or more in one purchase through it. Takeaways don’t count, and it can end early. It pays us nothing.
 
 Ad [Quidco, £10 once your first £5 cashback is confirmed](https://quidco.com/raf/357087/)
 
@@ -51,7 +49,7 @@ Ad [Quidco, £10 once your first £5 cashback is confirmed](https://quidco.com/r
 
 Ad [Three mobile referral](https://aklam.io/qg8821fc)
 
-[or go to Three directly](https://www.three.co.uk/) **You get about £20 on SIM only (we split up to £80, half each)** with our link. Direct: nothing extra. Same price. Mobile network. We split up to £80, half each; SIM only is usually £20 each (Three's page, 13 Dec 2026). https://aklam.io/qg8821fc
+[or go to Three directly](https://www.three.co.uk/) **You get £20 on a 12 or 24-month SIM, £40 on a phone or broadband** with our link. Direct: nothing extra. Same price. Mobile network. £20 each on a 12 or 24-month SIM, £40 each on a phone or broadband (Three's terms, 23 Dec 2026). Cashback sites can pay more, so check first. https://aklam.io/qg8821fc
 
 Ad [Vodafone, up to £50 each](https://aklam.io/ke1R4CuM)
 
@@ -79,7 +77,7 @@ Ad [Expedia hotels and trips (we earn a commission)](https://expedia.com/affilia
 
 [or go to Expedia directly](https://www.expedia.co.uk/) **Same price either way.** Nothing extra for you; using ours keeps this site free. No discount for you. We earn a commission on eligible bookings. https://expedia.com/affiliate/XVP12sc
 
-Ad [Airalo eSIM](https://lefttoit.com/guides/airalo-referral-code/), code DANIEL67516: about £2.50 off your first eSIM in the UK; we get £2.50 of Airalo credit (Airmoney), not cash. [airalo.com](https://www.airalo.com/)
+Ad [Airalo eSIM](https://lefttoit.com/guides/airalo-referral-code/), code DANIEL67516: £2.50 off your first eSIM in the UK; we get £2.50 of Airalo credit (Airmoney), not cash. [airalo.com](https://www.airalo.com/)
 
 Ad Nomad eSIM, code BHPARGIDOAMO: US$5 off your first eSIM; we get US$5 credit. [nomadesim.com](https://www.nomadesim.com/)
 

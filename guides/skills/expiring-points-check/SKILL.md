@@ -24,5 +24,6 @@ Build one list of the person's points, gift cards, vouchers and credit, soonest 
 ## Rules
 
 - Spend, redeem, buy or add to a calendar only after a clear "go".
+- If a site blocks AI assistants such as Claude, ChatGPT or Muse, or its terms do not allow them, stop: give the person the link and the details ready to paste. Never work around the block, even if they say "go".
 - Never ask for or type a password or card number.
 - Never state a balance, date or rule you did not see. Say "not found" instead.

@@ -9,9 +9,10 @@ DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Phone price rises start: check your bill
-DESCRIPTION:EE's set rise is on 31 March 2027\; O2's is in April 2027. Che
- ck your own contract or price rise letter\, then compare SIM-only deals. 
- https://lefttoit.com/phone/april-price-rise/
+DESCRIPTION:EE's set rise is on 31 March 2027\, or 1 March if your minimum
+  term has ended. O2's is in April 2027. Check your own contract or price 
+ rise letter\, then compare SIM-only deals. https://lefttoit.com/phone/apr
+ il-price-rise/
 URL:https://lefttoit.com/phone/april-price-rise/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

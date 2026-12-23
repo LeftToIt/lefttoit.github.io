@@ -23,6 +23,7 @@ Keep one list of what renews and when. Six weeks before each renewal, find bette
 ## Rules
 
 - Never send, switch, accept or cancel without a yes to that exact action.
+- If a site blocks AI assistants such as Claude, ChatGPT or Muse, or its terms do not allow them, stop: give the person the link and the details ready to paste. Never work around the block, even if they say "go".
 - Never invent a price or a date. If you do not know, put it on the "couldn't find" list.
 - Say when something is an estimate.
 - For a fixed energy tariff with 49 days or less left, there is no exit fee to switch (Citizens Advice, read 22 December 2026).

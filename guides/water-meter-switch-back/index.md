@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/water-meter-switch-back/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Tasks · Bills · Water meter · written with AI help (Claude)
 
@@ -21,6 +21,8 @@ I'm thinking about asking for a water meter. My water company is [company] and m
 
 Paste it, then change the words in [square brackets] to yours before you send.
 
+Already have a meter? [Use this prompt instead](https://lefttoit.com/guides/water-meter-switch-back/#ask-your-own-assistant).
+
 **Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 Know someone who needs this?
@@ -31,7 +33,7 @@ Know someone who needs this?
 
 [Key facts](https://lefttoit.com/guides/water-meter-switch-back/#facts)
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 Not tried at home yet · Checked 23 Dec
 
@@ -128,6 +130,8 @@ You do this
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/water-meter-switch-back/#prompt)
 
+Already have a meter? [Use this prompt instead](https://lefttoit.com/guides/water-meter-switch-back/#ask-your-own-assistant).
+
 -
 
 You decide
@@ -146,7 +150,7 @@ Don't count on it. Switching back puts your bill on the old basis; the meter sta
 
 **When does the clock start?**
 
-It differs: fitting, the first metered charge or a later bill. Count from the earliest of those and put the deadline in your diary.
+It differs. It can run from the day the meter was fitted, your first metered charge or a later bill. Some companies give you two deadlines and use the later one: Severn Trent, Thames, Bristol and South West all do. Look at your company's row above, then ask it for your exact last date and put that in your diary.
 
 **Do I need Muse, Meta's AI assistant?**
 

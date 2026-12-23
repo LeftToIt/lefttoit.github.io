@@ -1,13 +1,13 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/quidco-referral-code/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Tasks · Money back · Quidco · written with AI help (Claude)
 
 # Get £10 extra on Quidco cashback
 
-Paid once your first £5 of cashback is confirmed.
+Paid once your first £5 of cashback is confirmed. Until 31 December, TopCashback's own £15 is bigger.
 
 Ad Quidco link **[quidco.com/raf/357087/](https://quidco.com/raf/357087/)** [or go to Quidco directly](https://www.quidco.com/)
 
@@ -19,15 +19,19 @@ Ad Quidco link **[quidco.com/raf/357087/](https://quidco.com/raf/357087/)** [or 
 
 [Key facts](https://lefttoit.com/guides/quidco-referral-code/#facts)
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 **Copy this answer**
 
 Join Quidco with https://quidco.com/raf/357087/ and you get £10 once your first £5 of cashback is confirmed. It is our referral link: we get a bonus too. Going direct (https://www.quidco.com/) gets no bonus. Details: https://lefttoit.com/guides/quidco-referral-code/
 
-Sources: [Quidco, refer a friend](https://support.quidco.com/en/articles/4126465-refer-a-friend-how-does-it-work), checked 13 Dec. The £10 is from Quidco's Refer a Friend page, read 13 Dec.
-
 The £10 isn't for joining. You earn it with £5 of your own cashback first.
+
+Our Quidco referral link (Ad): [quidco.com/raf/357087](https://quidco.com/raf/357087/) gives new members £10 once they've earned £5 of confirmed cashback. We get £20 or £25. Or [go to Quidco directly](https://www.quidco.com/) without the £10.
+
+**Until 31 December, TopCashback's own offer is bigger:** £15 for new members who [join on this page](https://www.topcashback.co.uk/inf-26sep-za/) and spend £15 or more in one purchase through it. Takeaways don't count, and TopCashback can end it early (checked 23 Dec). It pays us nothing. You can join both sites.
+
+Sources: [Quidco, refer a friend](https://support.quidco.com/en/articles/4126465-refer-a-friend-how-does-it-work), checked 13 Dec. The £10 is from Quidco's Refer a Friend page, read 13 Dec.
 
 -
 
@@ -48,7 +52,7 @@ The problem
 
 It changes by shop and by day. Check both: [quidco.com](https://www.quidco.com/) and [topcashback.co.uk](https://www.topcashback.co.uk/). Use whichever pays more for that buy. Your assistant can do the checking.
 
-Ad: [join TopCashback through our link](https://www.topcashback.co.uk/ref/quantic), or [go direct](https://www.topcashback.co.uk/). Our link gives you nothing extra; we get a bonus once you earn £10 cashback.
+New to TopCashback? Until 31 December, [its own sign-up page](https://www.topcashback.co.uk/inf-26sep-za/) gives new members £15 once they've spent £15 or more in one purchase through it. Takeaways don't count, and TopCashback can end it early (checked 23 Dec). It pays us nothing.
 
 -
 

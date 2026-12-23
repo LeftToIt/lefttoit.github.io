@@ -18,7 +18,7 @@ Build one list of everything the person pays for on repeat, put the likely-unuse
 3. **Flag the awkward ones.** Free trials that turned paid. Prices that went up. Two subscriptions for the same thing. Anything renewing in the next 30 days. Put anything you could not find a price or date for on a separate "needs you" list, and say what to look for.
 4. **Find each firm's own cancel page** and link it. Do not use a third-party cancellation service.
 5. **Check in.** Show the list. Ask which to cancel. Cancel nothing yet.
-6. **Cancel the ones they pick.** For each: say the last day of access and any fee first. Use the firm's own cancel page or account settings (or the Apple or Google account, if it is billed through an app store). If it will not cancel online, draft a short written cancellation for the person to send. After each one, show the confirmation and look for the confirmation email.
+6. **Cancel the ones they pick.** For each: say the last day of access and any fee first. Use the firm's own cancel page or account settings (or the Apple or Google account, if it is billed through an app store). If it will not cancel online, draft a short written cancellation for the person to send. If a firm's site blocks AI assistants such as Claude, ChatGPT or Muse, or its terms do not allow them, stop: give the person the link and the steps and any wording ready to paste, and never work around the block. After each one, show the confirmation (or ask the person for it) and look for the confirmation email.
 7. **Finish.** Show what the person now saves a month and a year. Offer to run again in three months, or to warn them seven days before any new trial ends.
 
 ## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)

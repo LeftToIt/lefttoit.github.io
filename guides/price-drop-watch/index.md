@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/price-drop-watch/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Part 2 · Secret menu, entry 6 · written with AI help (Claude)
 
@@ -60,7 +60,7 @@ Example: an air fryer, still inside its returns window. £15 to ask back. [Made-
 
 Your AI assistant can spot a price drop on something you bought online while you can still return it.
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/price-drop-watch/#prompt)
 
@@ -140,7 +140,7 @@ I want to buy [item]. The most I'd pay is £[price], delivered. Check reputable 
 
 ## Buying it again? Check cashback first
 
-Ad: [Quidco through our link](https://quidco.com/raf/357087/) pays new members £10 once their first £5 of cashback is confirmed, and we get a bonus; or [go to Quidco directly](https://www.quidco.com/). Ad: [TopCashback through our link](https://www.topcashback.co.uk/ref/quantic), or [go direct](https://www.topcashback.co.uk/): same price either way, and we get a bonus once you earn £10 cashback.
+Ad: [Quidco through our link](https://quidco.com/raf/357087/) pays new members £10 once their first £5 of cashback is confirmed, and we get a bonus; or [go to Quidco directly](https://www.quidco.com/). New to TopCashback? Until 31 December, [its own sign-up page](https://www.topcashback.co.uk/inf-26sep-za/) gives new members £15 once they've spent £15 or more in one purchase through it. Takeaways don't count, and TopCashback can end it early (checked 23 Dec). It pays us nothing.
 
 -
 

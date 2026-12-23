@@ -33,7 +33,7 @@ Every Monday, look for train journeys in my email from the last 28 days. Skip an
 
 - **Test it once** with a run now, if your tool allows, and check it really read the email.
 - **Check in.** End by asking which claims they want to take forward. Drafts are for them to approve.
-- **When they say "go" for a claim,** fill in the train company's own form and show it before submitting. They type any bank details. Save the reference so later runs skip it.
+- **When they say "go" for a claim,** fill in the train company's own form and show it before submitting. They type any bank details. If the train company's site blocks AI assistants, or its terms do not allow them, stop: give the person the link and the claim details ready to paste, and never work around the block. Save the reference so later runs skip it.
 
 ## What are the rules and figures?
 
@@ -93,7 +93,7 @@ Every Monday, look for train journeys in my email from the last 28 days. Skip an
 
 6. **Test it once** with a run now, if your tool allows, and check it really read the email.
 7. **Check in.** End by asking which claims they want to take forward. Drafts are for them to approve.
-8. **When they say "go" for a claim,** fill in the train company's own form and show it before submitting. They type any bank details. Save the reference so later runs skip it.
+8. **When they say "go" for a claim,** fill in the train company's own form and show it before submitting. They type any bank details. If the train company's site blocks AI assistants, or its terms do not allow them, stop: give the person the link and the claim details ready to paste, and never work around the block. Save the reference so later runs skip it.
 
 ## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
 

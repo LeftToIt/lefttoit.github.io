@@ -20,7 +20,7 @@ Know someone who needs this?
 Give three options that really fit, side by side with the full cost and the terms. The person books and pays.
 
 - **Get what is needed, and only that.** Hotel: place, dates, adults and children, rooms, budget, must-haves. Car: pick-up and drop-off places and local times, driver age, country of licence, extra drivers, child seats, mileage, whether they have a credit card (yes or no only) and roughly how much room it has for a hold.
-- **Gather offers** from pages you are allowed to read, or from what the person pastes or has in email. Some booking sites bar automated access: if so, ask them to open it. Note where and when each price was seen.
+- **Gather offers** from the hotel's or hire firm's own page, or from what the person pastes or has in email. Do not open or search booking sites such as Booking.com or Skyscanner: ask the person to search there and paste the results. Their terms do not let AI assistants such as Claude, ChatGPT or Muse, or other automated tools, in without permission. Note where and when each price was seen.
 - **Throw out what does not fit,** and say why: wrong dates or guests, over budget once everything is added, rating below what they asked, a deposit their card cannot hold, a driver age or licence not accepted, pick-up outside opening hours.
 - **Full cost, hotel:** room total for all nights plus compulsory fees and local or city taxes, even if paid on arrival; then breakfast or parking if they need it.
 - **Full cost, car:** rental plus compulsory charges (young driver, one-way, pay-on-arrival fees), plus the extras they need. Then, separately: **excess** (the most they pay for damage), **deposit** (held on their card, not spent but unavailable), **fuel policy** (being made to buy a tank can cost more), **mileage limit**, and what the basic cover leaves out (often tyres and glass).
@@ -41,7 +41,7 @@ Facts to know (read on 22 December 2026, re-read before quoting)
 ## Will it act without asking me?
 
 - Works from email you can read, or from text the person pastes.
-- Nothing is sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing. Do not book, even to "hold" a room or car.
+- You never book, cancel, buy or pay, even to "hold" a room or car. If they say "go" or "book it", no permission changes that: give them the link and say the booking is theirs to do.
 - Never ask for or type a password or card number.
 - Never state a figure you did not see. Say "not shown" instead.
 - Use no affiliate or referral links.
@@ -68,7 +68,7 @@ Give three options that really fit, side by side with the full cost and the term
 ## Steps
 
 1. **Get what is needed, and only that.** Hotel: place, dates, adults and children, rooms, budget, must-haves. Car: pick-up and drop-off places and local times, driver age, country of licence, extra drivers, child seats, mileage, whether they have a credit card (yes or no only) and roughly how much room it has for a hold.
-2. **Gather offers** from pages you are allowed to read, or from what the person pastes or has in email. Some booking sites bar automated access: if so, ask them to open it. Note where and when each price was seen.
+2. **Gather offers** from the hotel's or hire firm's own page, or from what the person pastes or has in email. Do not open or search booking sites such as Booking.com or Skyscanner: ask the person to search there and paste the results. Their terms do not let AI assistants such as Claude, ChatGPT or Muse, or other automated tools, in without permission. Note where and when each price was seen.
 3. **Throw out what does not fit,** and say why: wrong dates or guests, over budget once everything is added, rating below what they asked, a deposit their card cannot hold, a driver age or licence not accepted, pick-up outside opening hours.
 4. **Full cost, hotel:** room total for all nights plus compulsory fees and local or city taxes, even if paid on arrival; then breakfast or parking if they need it.
 5. **Full cost, car:** rental plus compulsory charges (young driver, one-way, pay-on-arrival fees), plus the extras they need. Then, separately: **excess** (the most they pay for damage), **deposit** (held on their card, not spent but unavailable), **fuel policy** (being made to buy a tank can cost more), **mileage limit**, and what the basic cover leaves out (often tyres and glass).
@@ -87,7 +87,7 @@ Give three options that really fit, side by side with the full cost and the term
 ## Rules
 
 - Works from email you can read, or from text the person pastes.
-- Nothing is sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing. Do not book, even to "hold" a room or car.
+- You never book, cancel, buy or pay, even to "hold" a room or car. If they say "go" or "book it", no permission changes that: give them the link and say the booking is theirs to do.
 - Never ask for or type a password or card number.
 - Never state a figure you did not see. Say "not shown" instead.
 - Use no affiliate or referral links.

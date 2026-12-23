@@ -150,7 +150,7 @@
       (d.deal_page ? 'Opens this deal’s own page' : 'Then pick: ' + esc(pickShort(d))) + '</span></span>';
   }
   // Vodafone and Three refer-a-friend: a quiet Ad line beside their own deals; the Go button stays the plain provider link (13 Dec 2026)
-  var REF = {Vodafone: ['https://aklam.io/ke1R4CuM', 'up to £50 each', 'you get up to £50 cash once Vodafone confirms your order; going direct gets you nothing extra. We get up to £50'], Three: ['https://aklam.io/qg8821fc', 'SIM only usually £20 each; we split up to £80 (in a shop or by phone, give code WXCJARUN)', 'you get about £20 on SIM only (we split up to £80, half each); going direct gets you nothing extra. We get the same']};
+  var REF = {Vodafone: ['https://aklam.io/ke1R4CuM', 'up to £50 each', 'you get up to £50 cash once Vodafone confirms your order; going direct gets you nothing extra. We get up to £50'], Three: ['https://aklam.io/qg8821fc', '£20 each on a 12 or 24-month SIM, £40 each on a phone or broadband (in a shop or by phone, give code WXCJARUN)', 'you get £20 on a 12 or 24-month SIM, £40 on a phone or broadband; going direct gets you nothing extra. We get the same']};
   function refLine(d) {
     var r = REF[d.brand]; if (!r) return '';
     return '<p class="refline l1"><span class="adq">Ad</span> New to ' + esc(d.brand) + '? <a href="' + r[0] + '" rel="sponsored noopener" target="_blank" data-lti-name="' + esc(d.brand) + ' referral" data-lti-gets="' + esc(r[2]) + '" data-lti-plain="' + esc(d.link) + '">Order through our referral link</a>: ' + esc(r[1]) + '. Same price. Or use the plain button.</p>';

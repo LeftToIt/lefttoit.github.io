@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/tools-directory/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Tools
 
@@ -13,6 +13,7 @@ Updated: 2026-12-22
 - [Flight delay money What a late flight owes you, with a claim letter.](https://lefttoit.com/flight-delay/)
 - [Tax money back Marriage Allowance and uniform tax relief, roughly what you get.](https://lefttoit.com/tax-money-back/)
 - [£100 energy payment check Does your £100 arrive by itself, or must you send bank details?](https://lefttoit.com/energy-payment-check/)
+- [Leave now or wait? What leaving your phone or broadband contract today would cost.](https://lefttoit.com/leave-or-stay/)
 
 ## Ask your own assistant
 

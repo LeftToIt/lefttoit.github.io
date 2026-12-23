@@ -53,6 +53,7 @@ Scams (GOV.UK):
 ## Will it act without asking me?
 
 - Use only facts the person gave. If asked to make something up, say no, and offer the honest wording.
+- If a site blocks AI assistants such as Claude, ChatGPT or Muse, or its terms do not allow them, stop: give the person the link and the details ready to paste. Never work around the block, even if they say "go".
 - Never claim a skill, qualification, date, number, employer or right to work that they did not state.
 - Apply, send, submit, sign up or pay nothing without a clear "go" for that exact thing.
 - Never ask for or type a password, card number or bank login.
@@ -109,6 +110,7 @@ Scams (GOV.UK):
 ## Rules
 
 - Use only facts the person gave. If asked to make something up, say no, and offer the honest wording.
+- If a site blocks AI assistants such as Claude, ChatGPT or Muse, or its terms do not allow them, stop: give the person the link and the details ready to paste. Never work around the block, even if they say "go".
 - Never claim a skill, qualification, date, number, employer or right to work that they did not state.
 - Apply, send, submit, sign up or pay nothing without a clear "go" for that exact thing.
 - Never ask for or type a password, card number or bank login.

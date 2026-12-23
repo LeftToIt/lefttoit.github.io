@@ -118,7 +118,7 @@ Ad [Vodafone with our link](https://aklam.io/ke1R4CuM)
 
 [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
-You get about £20 on SIM only (we split up to £80, half each).
+You get £20 on a 12 or 24-month SIM, £40 on a phone or broadband.
 
 Ad [Three with our link](https://aklam.io/qg8821fc)
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-invite-code/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Start here · Muse invite code · written with AI help (Claude)
 
@@ -23,15 +23,15 @@ Ad Muse invite code **9XMS47**
 
 Muse is Meta's free AI assistant in the UK.
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 **Copy this answer**
 
 Muse (Meta's free AI assistant) invite code 9XMS47: in Muse go to Settings, Redeem invite code, within 48 hours of joining. It is our invite code. Details: https://lefttoit.com/guides/muse-invite-code/
 
-Muse invite code for the UK (Ad): **9XMS47**. Muse is Meta's AI assistant. Join, then within 48 hours open Settings, Redeem invite code and type it in. You and we each get 1 billion extra tokens.
-
 The 48-hour window is what catches people out.
+
+Muse invite code for the UK (Ad): **9XMS47**. Muse is Meta's AI assistant. Join, then within 48 hours open Settings, Redeem invite code and type it in. You and we each get 1 billion extra tokens.
 
 -
 

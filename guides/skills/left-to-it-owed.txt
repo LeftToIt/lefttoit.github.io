@@ -47,7 +47,7 @@ Find every train journey the person made in the last 28 days, check each one aga
 4. **Work out the refund.** Apply the percentage to the price of the ticket type, as the operator's page says: the single fare for a single, the whole return fare for a return (the return percentages are lower because they cover both journeys). Season tickets use a fraction of the ticket price per journey (GWR's are above; read other operators' pages). Show the sum. Never round up.
 5. **Show the list.** One row per journey: date, route, operator, minutes late, amount due, claim deadline, link to the operator's own claim form. Put the nearest deadline first. Add a total.
 6. **Check in.** Ask which claims to prepare. Claims go to the train company whose train caused the delay, not to National Rail, and never to a claims company that takes a cut. (GWR says it passes a claim on if it finds another company caused the delay.) If the person did not travel because the train was late or cancelled, that is not Delay Repay: ask the ticket seller to refund the unused ticket.
-7. **On "go", prepare each claim.** Fill in the operator's own claim form using details from the ticket. Show the completed form before anything is submitted. The person types any bank details themselves.
+7. **On "go", prepare each claim.** Fill in the operator's own claim form using details from the ticket. Show the completed form before anything is submitted. The person types any bank details themselves. If the operator's site blocks AI assistants such as Claude, ChatGPT or Muse, or its terms do not allow them, stop: give the person the link and the claim details ready to paste, and never work around the block.
 8. **Afterwards.** Save each claim reference. Tell the person when to look for payment and offer to check again in two weeks.
 
 ## Rules
@@ -86,7 +86,7 @@ Find flights that may pay compensation, check them against the Civil Aviation Au
 5. **Check the time limit.** Leave off flights more than six years old (five in Scotland). Free dispute schemes (ADR) also need the complaint within 12 months of the airline's final reply, and the CAA's PACT team will not take one with less than a year left to go to court. Old emails may be gone, so mark older flights as harder to prove.
 6. **Show the list**, best first: flight, date, reason, amount per person, number of people, deadline, and a link to the airline's own claim form. Add a total. Say clearly which flights you are unsure about.
 7. **Check in.** Ask which to claim.
-8. **On "go", prepare the claim** on the airline's own form, using the booking details from the email. Show it first. Do not use a claims company: they usually take a large share of the payout. The person submits, or says "submit it" for you to do it. Save the reference. Offer to chase after eight weeks, and to draft the ADR or CAA complaint if the airline refuses.
+8. **On "go", prepare the claim** on the airline's own form, using the booking details from the email. Show it first. Do not use a claims company: they usually take a large share of the payout. The person submits, or says "submit it" for you to do it. If the airline's site blocks AI assistants such as Claude, ChatGPT or Muse, or its terms do not allow them, stop: give the person the link and the claim details ready to paste, and never work around the block. Save the reference. Offer to chase after eight weeks, and to draft the ADR or CAA complaint if the airline refuses.
 
 ## Rules
 
@@ -156,6 +156,7 @@ Build one list of the person's points, gift cards, vouchers and credit, soonest 
 ## Rules
 
 - Spend, redeem, buy or add to a calendar only after a clear "go".
+- If a site blocks AI assistants such as Claude, ChatGPT or Muse, or its terms do not allow them, stop: give the person the link and the details ready to paste. Never work around the block, even if they say "go".
 - Never ask for or type a password or card number.
 - Never state a balance, date or rule you did not see. Say "not found" instead.
 
@@ -189,7 +190,7 @@ Every Monday, look for train journeys in my email from the last 28 days. Skip an
 
 6. **Test it once** with a run now, if your tool allows, and check it really read the email.
 7. **Check in.** End by asking which claims they want to take forward. Drafts are for them to approve.
-8. **When they say "go" for a claim,** fill in the train company's own form and show it before submitting. They type any bank details. Save the reference so later runs skip it.
+8. **When they say "go" for a claim,** fill in the train company's own form and show it before submitting. They type any bank details. If the train company's site blocks AI assistants, or its terms do not allow them, stop: give the person the link and the claim details ready to paste, and never work around the block. Save the reference so later runs skip it.
 
 ## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
 
@@ -443,14 +444,14 @@ For each recent purchase that is now cheaper, say which route (if any) gets mone
 ## Steps
 
 1. **Collect** order and receipt emails from the last few weeks, or pasted text: shop, exact model, size and colour, price, order date, delivery date, online or in shop, gift or not.
-2. **Get today's price** on the same shop's page first, then other shops. Give the page and date for every price. If you cannot browse, use only prices the person gives and say so.
+2. **Get today's price** on the same shop's page first, then other shops. Give the page and date for every price. If you cannot browse, or a shop's terms bar AI assistants such as Claude, ChatGPT or Muse, use only prices the person gives and say so.
 3. **Test the routes, in this order:**
    - **The shop's price promise.** Read its terms today: time limit, what it counts from, whether it covers the shop's own drop, and exclusions.
    - **Online or phone order still inside the legal cancellation period:** cancel and buy at the new price (or ask the shop to refund the difference first, which it may refuse).
    - **Shop's returns window:** return and rebuy, only if its policy allows.
    - If none apply, say there is no right to the difference. The law does not give one just because the price fell. For anything bought in a shop, say plainly there is no legal right to return it or get the difference back.
 4. **Before suggesting cancel and rebuy,** warn: check stock and total cost including delivery and return postage; the new price may vanish; buy only after the person decides.
-5. **Check in** with: item, paid, now, difference after costs, route, last day. Draft the message. Send, cancel or buy nothing until "go" for that item.
+5. **Check in** with: item, paid, now, difference after costs, route, last day. Draft the message and send nothing until "go" for that item. The person does any cancelling, returning and rebuying.
 
 ## Facts to know (read on 22 December 2026, re-read before quoting)
 
@@ -461,7 +462,7 @@ For each recent purchase that is now cheaper, say which route (if any) gets mone
 
 ## Rules
 
-- Nothing sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- You never cancel an order, return, buy or pay. If they say "go", no permission changes that: say those steps are theirs to do. The only thing you may send is a price request, after they say "go" to its exact words.
 - Never ask for or type a password or card number.
 - Never state a price or date you did not see. Say "not found".
 - Works from email or pasted text. No claims firms or anyone taking a cut; no affiliate or referral links.
@@ -509,6 +510,7 @@ Make one table of open complaints with the key dates, say what to do today for e
 ## Rules
 
 - Nothing sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- If a site blocks AI assistants such as Claude, ChatGPT or Muse, or its terms do not allow them, stop: give the person the link and the details ready to paste. Never work around the block, even if they say "go".
 - Never ask for or type a password or card number.
 - Never state a figure or date you did not see. Say "not found".
 - Works from email or pasted text. No claims firms or anyone taking a cut; no affiliate or referral links.

@@ -193,11 +193,11 @@ We don’t rank these two, so compare the final price, not the discount.
 
 **Sim Local**: 20% off when you’re new. [Get 20% off](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266) Ad [Or go to Sim Local directly](https://www.simlocal.com/). We get €5 when you spend over €20.
 
-**Nomad**: US$5 off your first eSIM with our code. We get US$5 off a later order. [Go to Nomad directly](https://www.nomadesim.com/).
+**Nomad**: its own code **GIFT22** takes 22% off and beats ours on plans over about US$23. It’s on Nomad’s home page with no end date or limits shown, and pays us nothing. Our code takes US$5 off your first eSIM. We get US$5 off a later order. [Go to Nomad directly](https://www.nomadesim.com/).
 
 Ad **BHPARGIDOAMO**
 
-Checked 22 Dec 2026.
+Checked 23 Dec 2026.
 
 **How we rank**
 

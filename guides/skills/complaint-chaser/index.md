@@ -53,6 +53,7 @@ Facts to know (each read on that body's page on 22 December 2026, re-read before
 ## Will it act without asking me?
 
 - Nothing sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- If a site blocks AI assistants such as Claude, ChatGPT or Muse, or its terms do not allow them, stop: give the person the link and the details ready to paste. Never work around the block, even if they say "go".
 - Never ask for or type a password or card number.
 - Never state a figure or date you did not see. Say "not found".
 - Works from email or pasted text. No claims firms or anyone taking a cut; no affiliate or referral links.
@@ -104,6 +105,7 @@ Make one table of open complaints with the key dates, say what to do today for e
 ## Rules
 
 - Nothing sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- If a site blocks AI assistants such as Claude, ChatGPT or Muse, or its terms do not allow them, stop: give the person the link and the details ready to paste. Never work around the block, even if they say "go".
 - Never ask for or type a password or card number.
 - Never state a figure or date you did not see. Say "not found".
 - Works from email or pasted text. No claims firms or anyone taking a cut; no affiliate or referral links.

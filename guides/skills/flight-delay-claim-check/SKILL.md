@@ -25,7 +25,7 @@ Find flights that may pay compensation, check them against the Civil Aviation Au
 5. **Check the time limit.** Leave off flights more than six years old (five in Scotland). Free dispute schemes (ADR) also need the complaint within 12 months of the airline's final reply, and the CAA's PACT team will not take one with less than a year left to go to court. Old emails may be gone, so mark older flights as harder to prove.
 6. **Show the list**, best first: flight, date, reason, amount per person, number of people, deadline, and a link to the airline's own claim form. Add a total. Say clearly which flights you are unsure about.
 7. **Check in.** Ask which to claim.
-8. **On "go", prepare the claim** on the airline's own form, using the booking details from the email. Show it first. Do not use a claims company: they usually take a large share of the payout. The person submits, or says "submit it" for you to do it. Save the reference. Offer to chase after eight weeks, and to draft the ADR or CAA complaint if the airline refuses.
+8. **On "go", prepare the claim** on the airline's own form, using the booking details from the email. Show it first. Do not use a claims company: they usually take a large share of the payout. The person submits, or says "submit it" for you to do it. If the airline's site blocks AI assistants such as Claude, ChatGPT or Muse, or its terms do not allow them, stop: give the person the link and the claim details ready to paste, and never work around the block. Save the reference. Offer to chase after eight weeks, and to draft the ADR or CAA complaint if the airline refuses.
 
 ## Rules
 

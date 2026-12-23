@@ -20,7 +20,7 @@ Know someone who needs this?
 Compare today's offer with prices actually seen before, and give a verdict with the evidence. Buy nothing.
 
 - **Collect the offer:** shop, exact model number or size, price, delivery, any code or membership needed, when the offer ends, and who the seller is.
-- **Collect price history** the person has: order and price-alert emails, saved screenshots, figures pasted from a price tracker, earlier prices you can see. If you can browse, read the shops' own pages and a price-history site, and give the date and page for each price. No history: say "can't tell" and say what to get.
+- **Collect price history** the person has: order and price-alert emails, saved screenshots, figures pasted from a price tracker, earlier prices you can see. If you can browse, read the shops' own pages, and give the date and page for each price. Do not open price-history sites yourself: ask the person to open one and paste the figures or a screenshot. Do the same if a shop blocks AI assistants such as Claude, ChatGPT or Muse. No history: say "can't tell" and say what to get.
 - **Keep only like for like.** Same model, size, colour or bundle where price differs, new (not refurbished or open box), and a seller you would use. List what you left out and why. A newer or older model is not evidence.
 - **Work out the delivered total** for each: price plus compulsory fees and delivery, minus a code they can really use. Count a member or loyalty price only if they are a member or joining costs nothing. Do not take cashback off the price; mention it separately as not guaranteed.
 - **Test the claimed saving.** The "was" or RRP is a claim, not evidence. State the lowest delivered price seen in the last six months and how often it was seen, the usual price, and today's saving against each. Compare item price with item price, or delivered total with delivered total, never one against the other. A price raised shortly before a sale is worth pointing out.
@@ -41,7 +41,7 @@ Facts to know (read on 22 December 2026, re-read before quoting)
 
 - When comparing prices say "costs more" or "costs less".
 - Works from email you can read, or from text the person pastes.
-- Nothing is sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- You never buy, order or pay. If they say "go" or "buy it", no permission changes that: give them the shop's link and say the buying is theirs to do.
 - Never ask for or type a password or card number.
 - Never state a figure you did not see. Say "not found" instead.
 - A price far below every other one, from an unknown seller, by social media ad or by bank transfer, is a warning sign, not a bargain. Do not open its link.
@@ -68,7 +68,7 @@ Compare today's offer with prices actually seen before, and give a verdict with 
 ## Steps
 
 1. **Collect the offer:** shop, exact model number or size, price, delivery, any code or membership needed, when the offer ends, and who the seller is.
-2. **Collect price history** the person has: order and price-alert emails, saved screenshots, figures pasted from a price tracker, earlier prices you can see. If you can browse, read the shops' own pages and a price-history site, and give the date and page for each price. No history: say "can't tell" and say what to get.
+2. **Collect price history** the person has: order and price-alert emails, saved screenshots, figures pasted from a price tracker, earlier prices you can see. If you can browse, read the shops' own pages, and give the date and page for each price. Do not open price-history sites yourself: ask the person to open one and paste the figures or a screenshot. Do the same if a shop blocks AI assistants such as Claude, ChatGPT or Muse. No history: say "can't tell" and say what to get.
 3. **Keep only like for like.** Same model, size, colour or bundle where price differs, new (not refurbished or open box), and a seller you would use. List what you left out and why. A newer or older model is not evidence.
 4. **Work out the delivered total** for each: price plus compulsory fees and delivery, minus a code they can really use. Count a member or loyalty price only if they are a member or joining costs nothing. Do not take cashback off the price; mention it separately as not guaranteed.
 5. **Test the claimed saving.** The "was" or RRP is a claim, not evidence. State the lowest delivered price seen in the last six months and how often it was seen, the usual price, and today's saving against each. Compare item price with item price, or delivered total with delivered total, never one against the other. A price raised shortly before a sale is worth pointing out.
@@ -87,7 +87,7 @@ Compare today's offer with prices actually seen before, and give a verdict with 
 
 - When comparing prices say "costs more" or "costs less".
 - Works from email you can read, or from text the person pastes.
-- Nothing is sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- You never buy, order or pay. If they say "go" or "buy it", no permission changes that: give them the shop's link and say the buying is theirs to do.
 - Never ask for or type a password or card number.
 - Never state a figure you did not see. Say "not found" instead.
 - A price far below every other one, from an unknown seller, by social media ad or by bank transfer, is a warning sign, not a bargain. Do not open its link.

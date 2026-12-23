@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/bonuses/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # You could claim about £83 in sign-up bonuses
 
@@ -109,7 +109,7 @@ Mobile and broadband
 
 You get up to £50 cash
 
-New Vodafone customers who order online through the link in one visit; paid once Vodafone confirms the order. We get up to £50 too.
+New Vodafone customers who order online through the link in one visit; paid once Vodafone confirms the order. We get up to £50 too. **Compare first.** TopCashback lists £32 to £50 on Vodafone SIMs, about the same as ours (checked 23 Dec). [See it](https://www.topcashback.co.uk/vodafone-sim-only/).
 
 [Get it](https://aklam.io/ke1R4CuM) Ad [Go direct](https://www.vodafone.co.uk/)
 
@@ -122,13 +122,13 @@ New Vodafone customers who order online through the link in one visit; paid once
 
 Mobile
 
-You get about £20 on SIM only
+You get £20 on a 12 or 24-month SIM
 
-New Three customers. Three gives up to £80 per referral, split half each; SIM only is usually £20 each. We get the same.
+New Three customers on a 12 or 24-month plan. £40 each on a phone or broadband. We get the same. **Better offer?** TopCashback lists £42 to £82 on the same kind of SIM (checked 23 Dec). [See it](https://www.topcashback.co.uk/three-sim-contracts/).
 
 [Get it](https://aklam.io/qg8821fc) Ad [Go direct](https://www.three.co.uk/)
 
-[Checked 13 Dec 2026 on Three's terms](https://www.three.co.uk/why-three/refer-a-friend)
+[Checked 23 Dec 2026 on Three's terms](https://www.three.co.uk/terms-conditions/refer-a-friend/offer)
 -
 
 3
@@ -154,7 +154,7 @@ Cashback
 
 You get £10 bonus
 
-New Quidco members; paid once your first £5 of cashback is confirmed. We get a bonus.
+New Quidco members; paid once your first £5 of cashback is confirmed. We get a bonus. **Better offer?** TopCashback gives new members £15 after a £15 spend, until 31 December. [See it](https://www.topcashback.co.uk/inf-26sep-za/).
 
 [Get it](https://quidco.com/raf/357087/) Ad [Go direct](https://www.quidco.com/)
 
@@ -170,13 +170,11 @@ Smart home
 
 You get £5 off a first order of £40 or more
 
-New Tapo store customers; the code shows on the page the link opens. You also get 1,000 Tapo points. We get 1,000 Tapo points.
+New Tapo store customers; the code shows on the page the link opens. You also get 1,000 Tapo points. We get 1,000 Tapo points. **Better offer?** Tapo's own 5% for joining its emails wins above £100. [See it](https://uk.store.tapo.com/pages/offers).
 
-[Get it](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
+[Get it](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/) Ad [Go direct](https://www.tapo.com/uk/)
 
-[or go to Tapo directly](https://uk.store.tapo.com/) Ad [Go direct](https://www.tapo.com/uk/)
-
-Checked 12 Dec 2026 on Tapo's referral page
+Checked 23 Dec 2026 on Tapo's referral page
 
 -
 
@@ -186,13 +184,13 @@ Checked 12 Dec 2026 on Tapo's referral page
 
 Travel eSIM
 
-You get about £2.50 off your first eSIM
+You get £2.50 off your first eSIM
 
-New Airalo customers; type the code at checkout on your first eSIM. We get about £2.50 of Airalo credit.
+New Airalo customers; type the code at checkout on your first eSIM. We get about £2.50 of Airalo credit. **Better offer?** Airalo's own code HAPPY50 takes 50% off, up to US$10, until 28 December or sooner once 250,000 new customers have bought. Better on plans over about £5. [See it](https://www.airalo.com/campaign-terms/winter-promo-2026).
 
 DANIEL67516 [Copy code and open Airalo](https://www.airalo.com/) Ad [Go direct](https://www.airalo.com/)
 
-[Checked 9 Dec 2026 on Airalo's terms](https://www.airalo.com/)
+[Checked 22 Dec 2026 on Airalo's terms](https://www.airalo.com/)
 -
 
 7
@@ -219,7 +217,7 @@ Travel eSIM
 
 You get US$5 off your first eSIM
 
-New Nomad customers; type the code at checkout. We get US$5 of Nomad credit.
+New Nomad customers; type the code at checkout. We get US$5 of Nomad credit. **Better offer?** Nomad's own code GIFT22 takes 22% off, better on plans over about US$23. No end date shown. [See it](https://www.nomadesim.com/).
 
 BHPARGIDOAMO [Copy code and open Nomad](https://www.nomadesim.com/) Ad [Go direct](https://www.nomadesim.com/)
 
@@ -495,7 +493,7 @@ We get the same.
 
 **Copy this answer**
 
-Sign-up bonuses you can still get, from Left To It: Vodafone: up to £50 cash; Three: about £20 on SIM only; Myprotein: £15 off a first order; Quidco: £10 bonus; Tapo: £5 off a first order of £40 or more; Airalo: about £2.50 off your first eSIM; Sim Local: 20% off your first eSIM; Nomad: US$5 off your first eSIM; Proton: US$20 of Proton credit; Dropbox: 500 MB extra free storage; Lovable: 10 free Lovable credits; Muse: extra free use of Muse, Meta's AI assistant. These are our referral links and codes: you get the bonus, and we get a reward too. Tick the ones you already have at https://lefttoit.com/bonuses/
+Sign-up bonuses you can still get, from Left To It: Vodafone: up to £50 cash; Three: £20 on a 12 or 24-month SIM; Myprotein: £15 off a first order; Quidco: £10 bonus; Tapo: £5 off a first order of £40 or more; Airalo: £2.50 off your first eSIM; Sim Local: 20% off your first eSIM; Nomad: US$5 off your first eSIM; Proton: US$20 of Proton credit; Dropbox: 500 MB extra free storage; Lovable: 10 free Lovable credits; Muse: extra free use of Muse, Meta's AI assistant. These are our referral links and codes: you get the bonus, and we get a reward too. Tick the ones you already have at https://lefttoit.com/bonuses/
 
 **How we pick and check these**
 

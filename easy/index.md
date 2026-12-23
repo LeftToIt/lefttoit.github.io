@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/easy/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Get money back, freebies and codes in 5 minutes
 
@@ -31,6 +31,12 @@ From 15 or 30 minutes late; usually claim within 28 days
 
 [Find money you're owed](https://lefttoit.com/guides/find-money-owed/)
 
+### New to TopCashback?
+
+£15 for new members who spend £15 through it, by 31 December. Pays us nothing.
+
+[Join for the £15](https://www.topcashback.co.uk/inf-26sep-za/)
+
 Ad
 
 ### Quidco cashback
@@ -43,18 +49,6 @@ Free to join. [How it works](https://lefttoit.com/guides/quidco-referral-code/)
 
 [or go to Quidco directly](https://www.quidco.com/)
 
-Ad
-
-### TopCashback
-
-Free cashback on shopping
-
-Nothing extra for you; we get a bonus once you earn £10.
-
-[Get it](https://www.topcashback.co.uk/ref/quantic)
-
-[or go to TopCashback directly](https://www.topcashback.co.uk/)
-
 ## Cash when you switch
 
 Ad
@@ -63,7 +57,7 @@ Ad
 
 Up to £50 cash each
 
-New customers. You give your email, then order through the link.
+New customers. Compare TopCashback; it can pay about the same. You give your email, then order through the link.
 
 [Get it](https://aklam.io/ke1R4CuM)
 
@@ -73,9 +67,9 @@ Ad
 
 ### Three
 
-£20 cash each on a monthly SIM
+£20 cash each on a 12 or 24-month SIM
 
-New customers. Order through the link; paid to PayPal or your bank.
+New customers. TopCashback may pay more, so check it first. Order through the link; paid to PayPal or your bank.
 
 [Get it](https://aklam.io/qg8821fc)
 
@@ -117,7 +111,7 @@ Ad
 
 ### Airalo travel eSIM
 
-About £2.50 off your first eSIM
+£2.50 off your first eSIM
 
 Enter it at checkout on your first Airalo purchase. [How it works](https://lefttoit.com/guides/airalo-referral-code/)
 

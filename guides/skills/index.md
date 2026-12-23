@@ -421,7 +421,7 @@ Spending limits, a clear yes for each purchase and scam checks before paying.
 
 ### Can AI book a restaurant table for me?
 
-It checks the booking terms and books only after your go.
+It finds places that fit and shows the booking terms. You book.
 
 [Download](https://lefttoit.com/guides/skills/book-a-table/book-a-table.zip)
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/hotel-price-drop-after-booking/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Left To It guide · written with AI help
 
@@ -9,21 +9,21 @@ Left To It guide · written with AI help
 
 You want the lower price without ever being left with no room.
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 **Copy this:**
 
 Copy this
 
 ```
-I've already booked a hotel and want to know if I can safely move to a lower price. I'll paste my confirmation below, with the booking reference, PIN and card details already removed. Tell me: can I cancel free, until what date and time (and in which time zone), and what would it cost after that? Then help me compare the same hotel, dates, guests, room, meals and cancellation terms. Show each total with taxes and fees, a link and when you checked it. Say what you couldn't check. If the new one is cheaper on the same terms, give me the steps in this order: book the new one, check its confirmation, then cancel the old one. Don't book, cancel or pay for anything. Check in with me first.
+I've already booked a hotel and want to know if I can safely move to a lower price. I'll paste my confirmation below, with the booking reference, PIN and card details already removed. Tell me: can I cancel free, until what date and time (and in which time zone), and what would it cost after that? Then ask me to paste in the new offer I've found. Don't open booking sites yourself. Compare the hotel, dates, guests, room, meals and cancellation terms, and show each total with taxes and fees. Say what's missing or doesn't match, and what I should check on the page. If the new one is cheaper on the same terms, give me the steps in this order: book the new one, check its confirmation, then cancel the old one. Don't book, cancel or pay for anything. Check in with me first.
 ```
 
 Know someone who needs this?
 
 **Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
-If your booking still cancels free, book the lower rate, check it, then cancel the old one. The HotelMonitor price watch costs £0 (checked 22 Dec 2026). We haven't tried this prompt or the watcher, so we have no saving of our own to report.
+You find the new offer and paste it in, because Booking.com's terms don't let AI assistants use its site without permission. If your booking still cancels free, book the lower rate, check it, then cancel the old one. The HotelMonitor price watch costs £0 (checked 22 Dec 2026). We haven't tried this prompt or the watcher, so we have no saving of our own to report.
 
 [Can you still cancel free](https://lefttoit.com/guides/hotel-price-drop-after-booking/#can-you-still-cancel-free)
 

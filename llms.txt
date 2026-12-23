@@ -101,6 +101,7 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [Sign-up bonuses](https://lefttoit.com/bonuses/): Sign-up bonuses you can still get: tick the UK services you already use and see the bonuses left, biggest first (Vodafone, Three, Myprotein, Quidco, Tapo, travel eSIMs, Proton, Dropbox, Muse). Our referral links and codes, each marked Ad; figures read on each firm's page.
 - [Tax money back](https://lefttoit.com/tax-money-back/): Marriage Allowance and uniform tax relief, roughly what you get.
 - [£100 energy payment check](https://lefttoit.com/energy-payment-check/): Does your £100 arrive by itself, or must you send bank details?
+- [Leave now or wait?](https://lefttoit.com/leave-or-stay/): What leaving your phone or broadband contract today would cost.
 
 ## More guides
 
@@ -159,7 +160,7 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [Can AI work through my list while I'm away?](https://lefttoit.com/guides/skills/away-queue/): It works an agreed reading and drafting list and leaves one report. A free file for Claude, ChatGPT or Gemini.
 - [How do I challenge a benefit decision?](https://lefttoit.com/guides/skills/benefit-decision-challenge/): It gives the last day to ask and drafts the reasons in your words. A free file for Claude, ChatGPT or Gemini.
 - [What benefits or help with bills am I missing?](https://lefttoit.com/guides/skills/benefits-grants-check/): It points you to the official free calculators and claim pages, and flags scams. A free file for Claude, ChatGPT or Gemini.
-- [Can AI book a restaurant table for me?](https://lefttoit.com/guides/skills/book-a-table/): It checks the booking terms and books only after your go. A free file for Claude, ChatGPT or Gemini.
+- [Can AI book a restaurant table for me?](https://lefttoit.com/guides/skills/book-a-table/): It finds places that fit and shows the booking terms. You book. A free file for Claude, ChatGPT or Gemini.
 - [Am I owed compensation for a broadband fault?](https://lefttoit.com/guides/skills/broadband-compensation-check/): It works out what the automatic scheme should have paid and drafts the chase. A free file for Claude, ChatGPT or Gemini.
 - [What can I cook this week on my budget?](https://lefttoit.com/guides/skills/budget-meal-plan/): It plans dinners from what you have and prices the shopping list. A free file for Claude, ChatGPT or Gemini.
 - [My car insurance has gone up](https://lefttoit.com/guides/skills/car-insurance-renewal-brief/): It makes a like-for-like quote checklist and drafts a haggle message. A free file for Claude, ChatGPT or Gemini.

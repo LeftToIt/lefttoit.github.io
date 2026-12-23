@@ -20,7 +20,7 @@ Know someone who needs this?
 For each recent purchase that is now cheaper, say which route (if any) gets money back, the last day, and draft it.
 
 - **Collect** order and receipt emails from the last few weeks, or pasted text: shop, exact model, size and colour, price, order date, delivery date, online or in shop, gift or not.
-- **Get today's price** on the same shop's page first, then other shops. Give the page and date for every price. If you cannot browse, use only prices the person gives and say so.
+- **Get today's price** on the same shop's page first, then other shops. Give the page and date for every price. If you cannot browse, or a shop's terms bar AI assistants such as Claude, ChatGPT or Muse, use only prices the person gives and say so.
 - **Test the routes, in this order:**
 
 - **The shop's price promise.** Read its terms today: time limit, what it counts from, whether it covers the shop's own drop, and exclusions.
@@ -29,7 +29,7 @@ For each recent purchase that is now cheaper, say which route (if any) gets mone
 - If none apply, say there is no right to the difference. The law does not give one just because the price fell. For anything bought in a shop, say plainly there is no legal right to return it or get the difference back.
 
 - **Before suggesting cancel and rebuy,** warn: check stock and total cost including delivery and return postage; the new price may vanish; buy only after the person decides.
-- **Check in** with: item, paid, now, difference after costs, route, last day. Draft the message. Send, cancel or buy nothing until "go" for that item.
+- **Check in** with: item, paid, now, difference after costs, route, last day. Draft the message and send nothing until "go" for that item. The person does any cancelling, returning and rebuying.
 
 ## What are the rules and figures?
 
@@ -42,7 +42,7 @@ Facts to know (read on 22 December 2026, re-read before quoting)
 
 ## Will it act without asking me?
 
-- Nothing sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- You never cancel an order, return, buy or pay. If they say "go", no permission changes that: say those steps are theirs to do. The only thing you may send is a price request, after they say "go" to its exact words.
 - Never ask for or type a password or card number.
 - Never state a price or date you did not see. Say "not found".
 - Works from email or pasted text. No claims firms or anyone taking a cut; no affiliate or referral links.
@@ -68,14 +68,14 @@ For each recent purchase that is now cheaper, say which route (if any) gets mone
 ## Steps
 
 1. **Collect** order and receipt emails from the last few weeks, or pasted text: shop, exact model, size and colour, price, order date, delivery date, online or in shop, gift or not.
-2. **Get today's price** on the same shop's page first, then other shops. Give the page and date for every price. If you cannot browse, use only prices the person gives and say so.
+2. **Get today's price** on the same shop's page first, then other shops. Give the page and date for every price. If you cannot browse, or a shop's terms bar AI assistants such as Claude, ChatGPT or Muse, use only prices the person gives and say so.
 3. **Test the routes, in this order:**
    - **The shop's price promise.** Read its terms today: time limit, what it counts from, whether it covers the shop's own drop, and exclusions.
    - **Online or phone order still inside the legal cancellation period:** cancel and buy at the new price (or ask the shop to refund the difference first, which it may refuse).
    - **Shop's returns window:** return and rebuy, only if its policy allows.
    - If none apply, say there is no right to the difference. The law does not give one just because the price fell. For anything bought in a shop, say plainly there is no legal right to return it or get the difference back.
 4. **Before suggesting cancel and rebuy,** warn: check stock and total cost including delivery and return postage; the new price may vanish; buy only after the person decides.
-5. **Check in** with: item, paid, now, difference after costs, route, last day. Draft the message. Send, cancel or buy nothing until "go" for that item.
+5. **Check in** with: item, paid, now, difference after costs, route, last day. Draft the message and send nothing until "go" for that item. The person does any cancelling, returning and rebuying.
 
 ## Facts to know (read on 22 December 2026, re-read before quoting)
 
@@ -86,7 +86,7 @@ For each recent purchase that is now cheaper, say which route (if any) gets mone
 
 ## Rules
 
-- Nothing sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
+- You never cancel an order, return, buy or pay. If they say "go", no permission changes that: say those steps are theirs to do. The only thing you may send is a price request, after they say "go" to its exact words.
 - Never ask for or type a password or card number.
 - Never state a price or date you did not see. Say "not found".
 - Works from email or pasted text. No claims firms or anyone taking a cut; no affiliate or referral links.
