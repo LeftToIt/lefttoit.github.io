@@ -54,7 +54,7 @@ Updated 23 Dec 2026
 ## What does the renewal haggler actually do?
 
 - **Builds the list:** who, what it costs, when it renews.
-- **Starts six weeks early:** quotes, cashback check, up to two rounds of haggling.
+- **Starts six weeks early:** prices from providers' own websites, a cashback reminder, up to two rounds of haggling.
 - **You make the call:** the prompts tell it to send nothing until you say yes.
 
 -
@@ -80,7 +80,7 @@ Connect your email ("Connect my Gmail" or Settings, Connectors).
 Copy this
 
 ```
-Set up a weekly task called 'Renewal haggler'. Every week, check my email for new bills, contracts and renewal notices and keep my contract list up to date. Six weeks before anything renews, get like-for-like quotes from other providers, check whether switching would earn cashback, and draft a short message asking my current provider for a better price. Send, switch, cancel and accept nothing without my yes to that exact message. Message me only when a renewal reaches the six-week mark or a price rises. Show me proof the task is scheduled, then check in.
+Set up a weekly task called 'Renewal haggler'. Every week, check my email for new bills, contracts and renewal notices and keep my contract list up to date. Six weeks before anything renews, look up like-for-like prices on other providers' own websites, not comparison sites. If a site doesn't allow AI assistants, give me its link instead. For insurance, ask me to get the quotes. Remind me to check cashback before I switch, and draft a short message asking my current provider for a better price. Send, switch, cancel and accept nothing without my yes to that exact message. Message me only when a renewal reaches the six-week mark or a price rises. Show me proof the task is scheduled, then check in.
 ```
 
 Then check Muse's Upcoming tab yourself.
@@ -90,7 +90,7 @@ Then check Muse's Upcoming tab yourself.
 Copy this
 
 ```
-For the renewal you just flagged, show me the like-for-like quotes you found, with the date and the page each came from. Then show me the haggle message you'd send my current provider, using the best quote. If I say yes, send it from my email, watch for the reply, and draft a second round if their first offer isn't close. Send, accept, switch or cancel nothing without my yes to that exact message. Check in with me after every reply.
+For the renewal you just flagged, show me the like-for-like prices you found, with the date and the page each came from, next to any quotes I've pasted. Use prices from providers' own websites, not comparison sites. If a site doesn't allow AI assistants, say so and give me its link instead. Show what I'd pay if I did nothing when the contract ends, or say you couldn't find it. Then show me the haggle message you'd send my current provider, using the best price you've confirmed. Give every price rise, in pounds a month, for each price it mentions. If I say yes, send it from my email, or give me the words to use if they only take calls or chat, watch for the reply, and draft a second round if their first offer isn't close. Send, accept, switch or cancel nothing without my yes to that exact message. Check in with me after every reply.
 ```
 
 Switching instead? See if a cashback site pays on the new deal. Ad: [Quidco through our link](https://quidco.com/raf/357087/) gives new members £10 once their first £5 of cashback is confirmed, and we get £20 to £25; or [go to Quidco directly](https://www.quidco.com/). Pick the deal that is cheapest without the cashback, in case it never arrives.
@@ -141,7 +141,7 @@ No. It reads your connected email.
 
 **Do I need Muse?**
 
-No. Any assistant that can read your email and run a weekly task may manage it. We tried these prompts once each in Claude on 22 December 2026, with made-up details pasted in, not a live inbox. We also have a weekly renewals check set up in Muse.
+No. Any assistant that can read your email and run a weekly task may manage it. We tried earlier versions of these prompts once each in Claude on 22 December 2026, with made-up details pasted in, not a live inbox. We also have a weekly renewals check set up in Muse.
 
 Ad
 

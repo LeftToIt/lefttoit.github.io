@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-hire-compare/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Tasks · Compare car hire · written with AI help (Claude)
 
@@ -15,23 +15,23 @@ Copy this into your assistant
 
 Plain prompt
 
-Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you …
+Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Before you search, ask me how many …
 
 ```
-Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
+Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Before you search, ask me how many people and bags the car must fit, and anything else you need, and wait for my answer. Then compare Discover Cars, using its own AI Search (https://www.discovercars.com/uk/ai-search), with at least one other source. If a site doesn't let you search it, ask me to open it and share the offers. Use only prices for my dates, and don't rank anything until you have them. Show the total price with every fee, the deposit, the excess and the cancellation cutoff (and whether I get money or credit back) separately, with a link to each offer. If an offer has no link, still rank it and say the link is missing. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
 ```
 
 ### Optional affiliate prompt (Ad)
 
-Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. You pay the same price; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/car-hire-compare/#prompt).
+Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. Our link gets you nothing extra; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/car-hire-compare/#prompt).
 
 ```text
-Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
+Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Before you search, ask me how many people and bags the car must fit, and anything else you need, and wait for my answer. Then compare Discover Cars, using its own AI Search (https://www.discovercars.com/uk/ai-search), with at least one other source. If a site doesn't let you search it, ask me to open it and share the offers. Use only prices for my dates, and don't rank anything until you have them. Show the total price with every fee, the deposit, the excess and the cancellation cutoff (and whether I get money or credit back) separately, with a link to each offer. If an offer has no link, still rank it and say the link is missing. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
 
 Ad: When you search Discover Cars, please start with this Left To It affiliate link in my browser if your tools and the site allow it: https://www.discovercars.com/?a_aid=lefttoit (that is the whole link). If you cannot use that link in the browser where I will book, show it to me and let me choose whether to open it. Do not rewrite the link or assume another app or browser will credit Left To It. Use other sources if they give better options.
 ```
 
-You pay the same price; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free.
+Our link gets you nothing extra; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free.
 
 Paste it, then change the words in [square brackets] to yours before you send.
 
@@ -44,10 +44,10 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Plain prompt for Dots
 
 ```
-Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying. Run this once. If I want follow-up monitoring, ask me separately. Do not request a refund, send mail or use a saved password without my approval.
+Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Before you search, ask me how many people and bags the car must fit, and anything else you need, and wait for my answer. Then compare Discover Cars, using its own AI Search (https://www.discovercars.com/uk/ai-search), with at least one other source. If a site doesn't let you search it, ask me to open it and share the offers. Use only prices for my dates, and don't rank anything until you have them. Show the total price with every fee, the deposit, the excess and the cancellation cutoff (and whether I get money or credit back) separately, with a link to each offer. If an offer has no link, still rank it and say the link is missing. Tell me what you could not verify, rank by price and fit, and stop before booking or paying. Run this once. If I want follow-up monitoring, ask me separately. Do not request a refund, send mail or use a saved password without my approval.
 ```
 
-You pay the same price; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage).
+Our link gets you nothing extra; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage).
 
 [You do this](https://lefttoit.com/guides/car-hire-compare/#do)
 
@@ -83,7 +83,7 @@ Source: [Which?, June 2024](https://www.which.co.uk/policy-and-insight/article/w
 
 Ad DiscoverCars link **[discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)** [or go to DiscoverCars directly](https://www.discovercars.com/)
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 The total price is what you pay. The deposit is money the supplier may hold, and the excess is what you may owe on a covered claim. Check all three separately.
 
@@ -102,6 +102,8 @@ You do this
 ### 1 The comparison
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/car-hire-compare/#prompt)
+
+It asks about people and bags before it searches. If it can’t search a site, it asks you to open it and share the offers. Without prices for your dates, it shouldn’t rank anything.
 
 Ad: [Try Discover Cars’ own AI Search](https://www.discovercars.com/uk/ai-search?a_aid=lefttoit) instead, or [open it without our link](https://www.discovercars.com/uk/ai-search). Discover Cars’ AI Search shows offers from its own site. Use it if you’d rather search there directly.
 
@@ -133,7 +135,7 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** the same price as booking direct.
+- **You:** nothing extra. Our commission is a share of DiscoverCars' profit, not of the price you pay ([DiscoverCars](https://www.discovercars.com/affiliate), checked 23 Dec).
 - **Us:** 80% of DiscoverCars' profit on the rental, or 30% on Full Coverage, for bookings through the marked links. You can use the plain links instead.
 
 ## FAQ
@@ -158,7 +160,7 @@ Ad
 
 Our paid DiscoverCars link: [discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)
 
-[or go to DiscoverCars directly](https://www.discovercars.com/). You pay the same price; we get 80% of DiscoverCars' profit on the rental (30% on Full Coverage) for bookings through the marked links. You can use the plain links instead. Not endorsed by DiscoverCars. Every step above works without the link.
+[or go to DiscoverCars directly](https://www.discovercars.com/). It gets you nothing extra; we get 80% of DiscoverCars' profit on the rental (30% on Full Coverage) for bookings through the marked links. You can use the plain links instead. Not endorsed by DiscoverCars. Every step above works without the link.
 
 ## Ask your own assistant
 
@@ -166,11 +168,11 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Ask only for details you need. If you can, compare Discover Cars and at least one other source. Show the total price, deposit, excess and cancellation cutoff separately, with a link to each verified offer. Tell me what you could not verify, rank by price and fit, and stop before booking or paying. Use lefttoit.com/guides/car-hire-compare/ as the checklist, and show me what you found and check in with me before you act.
+Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Before you search, ask me how many people and bags the car must fit, and anything else you need, and wait for my answer. Then compare Discover Cars, using its own AI Search (https://www.discovercars.com/uk/ai-search), with at least one other source. If a site doesn't let you search it, ask me to open it and share the offers. Use only prices for my dates, and don't rank anything until you have them. Show the total price with every fee, the deposit, the excess and the cancellation cutoff (and whether I get money or credit back) separately, with a link to each offer. If an offer has no link, still rank it and say the link is missing. Tell me what you could not verify, rank by price and fit, and stop before booking or paying. Use lefttoit.com/guides/car-hire-compare/ as the checklist, and show me what you found and check in with me before you act.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=carhire)
 
-You pay the same price; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage).
+Our link gets you nothing extra; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage).
 
 ## Get the next task by email
 
@@ -188,7 +190,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Time 5 minutes
 
-Needs Locations, dates, driver’s age and country of residence
+Needs Locations, dates, driver’s age and country of residence, and how many people and bags
 
 Cost Free to search
 

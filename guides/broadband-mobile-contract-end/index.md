@@ -16,7 +16,7 @@ Copy this, then put your postcode in
 Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. My postcode is [your postcode]. For each one, …
 
 ```
-Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. My postcode is [your postcode]. For each one, show who it's with, when the contract ends, what I pay now and what I'll pay after. Then find three cheaper deals for the same speed or data, with links and any price rises written into the contract. Put the cheapest first and check with me before doing anything.
+Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. My postcode is [your postcode]. For each one, show who it's with, when the contract ends, what I pay now and what I'll pay after. Then find three cheaper deals for the same speed or data, with links and any price rises written into the contract. Use providers' own websites, not comparison sites. If a site doesn't allow AI assistants, give me its link instead. Put the cheapest first and check with me before doing anything.
 ```
 
 Paste it, then change the words in [square brackets] to yours before you send.
@@ -32,7 +32,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again each month. Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. My postcode is [your postcode]. For each one, show who it's with, when the contract ends, what I pay now and what I'll pay after. Then find three cheaper deals for the same speed or data, with links and any price rises written into the contract. Put the cheapest first and check with me before doing anything. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Make this an ongoing dot and run it now, then again each month. Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. My postcode is [your postcode]. For each one, show who it's with, when the contract ends, what I pay now and what I'll pay after. Then find three cheaper deals for the same speed or data, with links and any price rises written into the contract. Use providers' own websites, not comparison sites. If a site doesn't allow AI assistants, give me its link instead. Put the cheapest first and check with me before doing anything. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
 [The problem](https://lefttoit.com/guides/broadband-mobile-contract-end/#problem)
@@ -128,7 +128,7 @@ No notice, or your email is not connected? Use this one instead.
 Copy this, with your own details
 
 ```
-My postcode is [your postcode]. My [broadband or mobile] is with [provider]. I pay £[price] a month for [speed or data] and my contract ends on [date, or "it has ended"]. Find three cheaper deals for the same speed or data, with links and any price rises written into the contract. Put the cheapest first and check with me before doing anything.
+My postcode is [your postcode]. My [broadband or mobile] is with [provider]. I pay £[price] a month for [speed or data] and my contract ends on [date, or "it has ended"]. Find three cheaper deals for the same speed or data, with links and any price rises written into the contract. Use providers' own websites, not comparison sites. If a site doesn't allow AI assistants, give me its link instead. Put the cheapest first and check with me before doing anything.
 ```
 
 ### 2 Approve the deal and start the switch
@@ -156,7 +156,7 @@ This one needs an always-on assistant that can read your email, such as Meta's M
 Copy this into the same chat as step 1
 
 ```
-From now on, whenever a broadband or mobile end-of-contract email or annual best-deal notice arrives, tell me the end date and both prices, find three cheaper deals as above, and check in with me before switching anything. Tell me now that this is set up.
+From now on, whenever a broadband or mobile end-of-contract email or annual best-deal notice arrives, tell me the end date and both prices, find three cheaper deals on providers' own websites, not comparison sites, and check in with me before switching anything. Tell me now that this is set up.
 ```
 
 -
