@@ -21,6 +21,24 @@ Search my email for gift cards, e-vouchers and credit notes. List each one with 
 
 **Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
+**Rather not connect your email?** Type in the ones you have. Leave out card numbers, codes and PINs.
+
+No email needed
+
+```
+Here are my gift cards and vouchers: [shop, value, and the expiry date if you know it]. Put them in the order I should spend them. Where I don't know the expiry date, tell me how to check it on the shop's own website. Don't guess a date. If you can set reminders, remind me a month before each one runs out. If you can't, give me the dates for my calendar. Don't ask me for card numbers, codes or PINs.
+```
+
+**If you do connect it:** Muse can read your emails and write new ones. By default it asks before many important actions, such as sending an email. [Meta's help page](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/), checked 23 Dec.
+
+**If you do connect it:** ChatGPT Dots can work with the messages in your inbox, and may look through them without being asked. You can tell it to check with you before it sends anything. [OpenAI's help page](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), checked 23 Dec.
+
+**If you do connect it:** if your account offers it, ChatGPT can look things up in your email. Set it to Always ask, and it asks before it reads or changes anything. [OpenAI's help page](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt), checked 23 Dec.
+
+**If you do connect it:** Claude can search, read, draft and send from Gmail. It asks before it sends, unless you use Auto mode. [Claude's help page](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), checked 23 Dec.
+
+**If you do connect it:** Gemini can find and sum up your Gmail messages. It can't see pictures in them or count them, and it can get things wrong. [Google's help page](https://support.google.com/gemini/answer/15229592?hl=en-GB), checked 23 Dec.
+
 **Do Nectar points expire?** Not on a set date. But Nectar may close an account with no points earned or redeemed for 12 months in a row, and the points go with it. [How to keep your Nectar points](https://lefttoit.com/guides/nectar-points-expiry/)
 
 Know someone who needs this?
@@ -58,9 +76,9 @@ The problem
 ## Which assistant can do this?
 
 - **Muse,** Meta's assistant, is in the UK for people aged 18 and over, free for most everyday use (Meta's UK launch announcement, checked 22 Dec). You can connect your email, and [ask for reminders in the chat](https://www.meta.com/help/superintelligence/1484325780075655/).
-- **ChatGPT:** it can search your email if you connect Gmail, but [whether you can depends on your plan and region](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt) (checked 22 Dec), so look in Settings, then Plugins. On the free plan, [scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) work, but only 3 can be active (checked 22 Dec). Use the monthly check in Level 3 instead of one reminder per card.
+- **ChatGPT:** it can search your email if you connect Gmail, but [whether you can depends on your plan and region](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt) (checked 22 Dec), so look in Settings, then Plugins. On the free plan, [scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) work, but only 3 can be active (checked 22 Dec). Use the monthly check in step 3, Keep watching, instead of one reminder per card.
 - **Claude:** the free plan can [search Gmail](https://claude.com/docs/connectors/google/gmail), but [scheduled tasks](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) need a paid plan (checked 22 Dec). On free, put the dates in your phone's calendar yourself.
-- **Gemini:** on a personal account it can [search Gmail](https://support.google.com/gemini/answer/15229592?hl=en-GB) once Google Workspace is connected, with Keep Activity and Gmail's smart features on. Google is adding [schedules](https://support.google.com/gemini/answer/16316416?hl=en-GB) gradually, so yours may not have them yet. Neither page says whether you need a paid plan (checked 22 Dec).
+- **Gemini:** on a personal account it can [search Gmail](https://support.google.com/gemini/answer/15229592?hl=en-GB) once Google Workspace is connected, with Gemini's History setting and Gmail's smart features on. Google is adding [schedules](https://support.google.com/gemini/answer/16316416?hl=en-GB) gradually, so yours may not have them yet. Neither page says whether you need a paid plan (checked 22 Dec).
 
 An assistant that can't see your email can't find the cards. Type the list in yourself.
 
@@ -184,7 +202,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 72**
+**Show all 75**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -222,7 +240,7 @@ More guides
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
-[Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+[Guide Broadband or phone contract ending? Ask your AI to find three cheaper deals](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
 [Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
@@ -230,15 +248,15 @@ More guides
 
 [Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
-[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+[Guide Universal Credit, council tax, energy bills: check what help you could get](https://lefttoit.com/guides/benefits-grants-check/)
 
 [Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
 [Guide Your AI can claim up to £520 each if the airline made your flight 3+ hours late](https://lefttoit.com/guides/flight-delay-claim/)
 
-[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+[Guide Your AI assistant can do the restaurant research. You book the table](https://lefttoit.com/guides/book-a-table/)
 
-[Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
+[Guide Can AI claim your train refund? It can do all but send it](https://lefttoit.com/guides/delay-repay-monthly/)
 
 [Guide Myprotein referral code: £15 off your first order. Let your assistant check it beats today's offers](https://lefttoit.com/guides/myprotein-referral-code/)
 
@@ -260,7 +278,7 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
-[Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
+[Guide Turn a photo of your parking charge into an appeal you can send](https://lefttoit.com/guides/private-parking-charge-appeal/)
 
 [Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
 
@@ -278,7 +296,7 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+[Guide Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
 [Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
@@ -288,7 +306,7 @@ More guides
 
 [Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
-[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+[Guide Let AI read the prize draw rules, then enter yourself](https://lefttoit.com/guides/prize-draw-finder/)
 
 [Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 
@@ -296,11 +314,15 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
-[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+[Guide Find the price rises already sitting in your inbox](https://lefttoit.com/guides/april-bill-rises/)
+
+[Guide How much a month might HMRC ask for if you pay in instalments?](https://lefttoit.com/guides/cant-pay-tax-bill/)
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+
+[Guide Has your postcode triggered a £25 Cold Weather Payment?](https://lefttoit.com/guides/cold-weather-payment/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
@@ -315,6 +337,8 @@ More guides
 [Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
 
 [Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
+[Guide Don't pay £192 for a fast passport until you check your dates](https://lefttoit.com/guides/passport-renewal/)
 
 [Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
 

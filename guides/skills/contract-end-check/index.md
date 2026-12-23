@@ -154,6 +154,6 @@ Each email is one task, with the words to paste into your AI assistant. The firs
 
 Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
-**Next:**[Read the guide: When does my broadband or mobile contract end?](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+**Next:**[Read the guide: Broadband or phone contract ending? Ask your AI to find three cheaper deals](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
 [All skill files](https://lefttoit.com/guides/skills/)

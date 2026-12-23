@@ -41,13 +41,15 @@ Right now
 
 ## For this time of year
 
-- [This month ### Phone, energy, council tax Copy one prompt to list April 2027 price rises from your own emails.This month](https://lefttoit.com/guides/april-bill-rises/)
+- [This month ### Find the price rises already sitting in your inbox Copy one prompt to list April 2027 price rises from your own emails.This month](https://lefttoit.com/guides/april-bill-rises/)
+- [This month ### How much a month might HMRC ask for if you pay in instalments? Can't pay your Self Assessment bill by 31 January? HMRC usually asks for around half of what's left each month.This month](https://lefttoit.com/guides/cant-pay-tax-bill/)
 - [This month ### Christmas train delays Christmas 2026 train late or cancelled? What you can claim, and when each operator starts paying.This month](https://lefttoit.com/guides/christmas-train-delays/)
 - [This month ### You may not need court to challenge a refused refund Refund or complaint refused? Copy a prompt and your assistant finds the right ombudsman, the date you can take your case there and the deadline.This month](https://lefttoit.com/guides/claim-refused-ombudsman/)
+
+**Show all 18**
+
+- [This month ### Has your postcode triggered a £25 Cold Weather Payment? £25 for each very cold week, paid automatically with some benefits.This month](https://lefttoit.com/guides/cold-weather-payment/)
 - [This month ### Explain a letter or bill Photograph a confusing letter or bill and get it in plain English.This month](https://lefttoit.com/guides/confusing-letter-or-bill/)
-
-**Show all 15**
-
 - [This month ### Half-term day out Stuck for something to do at half-term? Copy a prompt and your assistant suggests days out that fit your budget, with sources.This month](https://lefttoit.com/guides/half-term-day-out/)
 - [This month ### Missed MOT, lapsed tax, school fine One prompt builds a list of your MOT, car tax, bin and school dates, with a warning date for each.This month](https://lefttoit.com/guides/household-dates-in-one-list/)
 - [This month ### Email access can mean sending too Is it safe to let AI read your email? What Muse, ChatGPT and Claude can see and do, the training settings and how to disconnect.This month](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
@@ -55,6 +57,7 @@ Right now
 - [This month ### Seven dinners, one shopping list Stuck on what's for dinner? Copy a prompt and your AI assistant drafts seven dinners and one shopping list around your household.This month](https://lefttoit.com/guides/meal-plan-shopping-list/)
 - [This month ### New subscription rules UK subscription rules apply from 1 January 2027, to new sign-ups only.This month](https://lefttoit.com/guides/new-subscription-rules/)
 - [This month ### Parcel not arrived Parcel not arrived? Copy a prompt and your assistant finds the order, checks when it was due and drafts the message to the shop.This month](https://lefttoit.com/guides/parcel-not-arrived/)
+- [This month ### Don't pay £192 for a fast passport until you check your dates Renewing a UK passport online costs £102 and usually takes up to 3 weeks. Check your trip dates before you pay £192 for the 1 week service.This month](https://lefttoit.com/guides/passport-renewal/)
 - [This month ### Your Christmas return window may close before Christmas Christmas present to return? Online orders give 14 days to cancel, faulty goods 30 days for a refund.This month](https://lefttoit.com/guides/return-refund-deadlines/)
 - [This month ### Selling an old phone Old phone in a drawer? Copy a prompt and your AI assistant makes a wipe checklist for your model and compares buyers' offers.This month](https://lefttoit.com/guides/sell-old-phone/)
 - [This month ### Let your AI assistant add up your sales before the tax deadline Sold things or did gigs for over £1,000 in a tax year? What counts, and the 31 January deadline.This month](https://lefttoit.com/guides/side-income-tax-return/)
@@ -107,13 +110,13 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Bills ### Let an AI assistant fill in your council tax discount form Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
 - [Bills ### Car insurance renewal Our Admiral link. Since 1 Jan 2022 your renewal can't cost more than a new customer pays (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
 
-**Show all 30**
+**Show all 33**
 
-- [Bills ### Am I missing a benefit? Check, plus the £150 Warm Home Discount The Warm Home Discount is £150 off your electricity bill this winter if you qualify (GOV.UK).Bills](https://lefttoit.com/guides/benefits-grants-check/)
+- [Bills ### Universal Credit, council tax, energy bills Your assistant asks a few questions, takes you through a free calculator GOV.UK lists, shows what you could get and waits.Bills](https://lefttoit.com/guides/benefits-grants-check/)
 - [Travel ### Can my AI assistant shortlist hotels rated 8+ under budget? Our Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
 - [Travel ### Flight delay claim Landed 3+ hours late and it was the airline's fault? UK law pays £220 to £520 per person.Travel](https://lefttoit.com/guides/flight-delay-claim/)
-- [Travel ### Can my AI assistant book a restaurant table for me? Yes Copy one prompt: your assistant finds three restaurants with menus, prices and free tables, books your pick.Travel](https://lefttoit.com/guides/book-a-table/)
-- [Money back ### Find missed Delay Repay claims hiding in your email Check train tickets in your email against operator rules and draft eligible Delay Repay claims.Money back](https://lefttoit.com/guides/delay-repay-monthly/)
+- [Travel ### Your AI assistant can do the restaurant research Your assistant finds three restaurants with menus, prices and how to book.Travel](https://lefttoit.com/guides/book-a-table/)
+- [Money back ### Can AI claim your train refund? It can do all but send it Check train tickets in your email against operator rules and draft eligible Delay Repay claims.Money back](https://lefttoit.com/guides/delay-repay-monthly/)
 - [Money back ### Turn a messy inbox into a list of vouchers left to spend Got gift cards for Christmas? Your assistant can find the emailed ones, list the expiry dates shown and remind you a month before.Money back](https://lefttoit.com/guides/expiring-points-vouchers/)
 - [Money back ### Myprotein referral code Our Myprotein referral code: £15 off a new customer's first order.Money back](https://lefttoit.com/guides/myprotein-referral-code/)
 - [Money back ### Quidco referral Our Quidco referral link. £10 bonus once you earn £5 confirmed cashback.Money back](https://lefttoit.com/guides/quidco-referral-code/)
@@ -125,7 +128,7 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Money back ### Check what your broadband provider owes you, in a minute Broadband down, engineer no-show or late start? Ofcom's scheme pays £10.34 a day, £32.31 a missed visit or £6.46 a day.Money back](https://lefttoit.com/guides/broadband-compensation/)
 - [Money back ### Energy supplier compensation Energy suppliers in England, Wales and Scotland owe £40 for each set deadline they miss, and £40 more if they pay late.Money back](https://lefttoit.com/guides/energy-supplier-compensation/)
 - [Bills ### Some water companies won't let you switch back from a meter Water meter switch-back rules, company by company for England and Wales, checked at source 22 Dec 2026.Bills](https://lefttoit.com/guides/water-meter-switch-back/)
-- [Bills ### Don't pay that private parking charge yet if you want to appeal You have 28 days to appeal a private parking charge to the firm. Copy a prompt to check your deadline and draft the appeal before you pay.Bills](https://lefttoit.com/guides/private-parking-charge-appeal/)
+- [Bills ### Turn a photo of your parking charge into an appeal you can send You have 28 days to appeal a private parking charge to the firm. Copy a prompt to check your deadline and draft the appeal before you pay.Bills](https://lefttoit.com/guides/private-parking-charge-appeal/)
 - [Travel ### Europe travel checks 2027 Going to Europe in 2027? Check your passport dates, the EES border checks and whether ETIAS has a start date.Travel](https://lefttoit.com/guides/europe-travel-checks-2027/)
 - [Travel ### Up to £56 to roam for a week Do you need an eSIM for Japan, Australia or Thailand? A week of roaming can cost up to £56, an Airalo 10GB eSIM £7.50 to £12.50.Travel](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
 - [Travel ### Hotel price drop Hotel price dropped after booking? Check your booking cancels free, book the lower rate, check the confirmation, then cancel the old one.Travel](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
@@ -135,6 +138,9 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Bills ### April 2027 price rise Mobile and broadband early exit fees, provider by provider, with April 2027 price rises and when leaving is free.Bills](https://lefttoit.com/guides/leaving-contract-fees/)
 - [Bills ### £100 energy payment England's £100 Household Energy Payment: who gets it, who is paid automatically.Bills](https://lefttoit.com/guides/household-energy-payment/)
 - [Money back ### 12 months without using Nectar could cost you all your points Nectar points have no expiry date. But Nectar can close an account unused for 12 months, and the points are lost.Money back](https://lefttoit.com/guides/nectar-points-expiry/)
+- [Bills ### How much a month might HMRC ask for if you pay in instalments? Can't pay your Self Assessment bill by 31 January? HMRC usually asks for around half of what's left each month.Bills](https://lefttoit.com/guides/cant-pay-tax-bill/)
+- [Money back ### Has your postcode triggered a £25 Cold Weather Payment? £25 for each very cold week, paid automatically with some benefits.Money back](https://lefttoit.com/guides/cold-weather-payment/)
+- [Travel ### Don't pay £192 for a fast passport until you check your dates Renewing a UK passport online costs £102 and usually takes up to 3 weeks. Check your trip dates before you pay £192 for the 1 week service.Travel](https://lefttoit.com/guides/passport-renewal/)
 
 Codes
 
@@ -169,17 +175,17 @@ Part 2
 
 What it can do but won't tell you. Each entry tested on our own Muse, with the result written down.
 
-- [9 tasks it won't suggest ### The full secret menu Tasks Muse, Meta's AI assistant, can do but won't suggest.Part 2: the whole secret menu](https://lefttoit.com/guides/secret-menu/)
-- [£54.96 in train delay pay, now paid ### Find money you're owed Copy one prompt and your AI assistant searches your email for refunds, cashback and delay pay you never collected.Secret menu 1](https://lefttoit.com/guides/find-money-owed/)
+- [9 tasks it rarely suggests ### The full secret menu Tasks Muse, Meta's AI assistant, can do but won't suggest.Part 2: the whole secret menu](https://lefttoit.com/guides/secret-menu/)
+- [£54.96 in train delay pay, now paid ### Our AI offered to look for money we were owed Copy one prompt and your AI assistant searches your email for refunds, cashback and delay pay you never collected.Secret menu 1](https://lefttoit.com/guides/find-money-owed/)
 - [£200 a year less on energy (Muse's estimate) ### Check gas and electricity separately Ask your AI assistant to treat gas and electricity as two decisions, not one bundle.Secret menu 2](https://lefttoit.com/guides/energy-review/)
 - [4 posts fixed before they went out ### Don't let your AI assistant mark its own homework We pair Muse, Meta's AI assistant, with Claude through a shared folder. Muse does the legwork; Claude checks every figure. How to set it up.Secret menu 3](https://lefttoit.com/guides/muse-and-claude/)
 
 **Show all 10**
 
-- [6 weeks early, on every renewal ### Muse starts on every renewal 6 weeks early A task for Muse, Meta's AI assistant: every contract from your email on one list, worked six weeks before renewal, with quotes and a drafted haggle you approve.Secret menu 4](https://lefttoit.com/guides/renewal-haggler/)
+- [6 weeks early, on every renewal ### Muse starts on every renewal 6 weeks early A task for Muse, Meta's AI assistant: every contract from your email on one list, worked six weeks before renewal, with quotes and a drafted haggle for you to check.Secret menu 4](https://lefttoit.com/guides/renewal-haggler/)
 - [Weekly sweep of mail you never open ### A weekly junk mail sweep that asks before it unsubscribes Your AI lists the marketing senders you leave unread and helps you unsubscribe from the ones you tick.Secret menu 5](https://lefttoit.com/guides/unsubscribe-sweep/)
 - [14 days to cancel most online orders ### Price-drop watch Online, you usually have 14 days after delivery to change your mind.Secret menu 6](https://lefttoit.com/guides/price-drop-watch/)
-- [46 free prize draws checked ### Not one says Muse may enter for you A daily task for Muse, Meta's AI assistant: find free UK prize draws, read the rules, list the ones you can enter.Secret menu 7](https://lefttoit.com/guides/prize-draw-finder/)
+- [37 sets of prize draw rules read ### Find free prize draws worth entering One prompt finds free UK prize draws, reads the rules and lists the ones you can enter.Secret menu 7](https://lefttoit.com/guides/prize-draw-finder/)
 - [1 note two assistants share ### Turn one Apple Note into a mailbox for your AI assistant The Muse Mac app can read your Apple Notes.Secret menu 8](https://lefttoit.com/guides/muse-mac-notes/)
 - [Your own connector, built safely ### Build a connector Muse, Meta's AI assistant, can guide you through a custom connector for a service it doesn't support.Secret menu 9](https://lefttoit.com/guides/build-a-connector/)
 

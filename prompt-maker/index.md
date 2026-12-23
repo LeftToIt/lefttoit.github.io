@@ -67,7 +67,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Read lefttoit.com/prompt-maker/, then ask me which task I want done and write me the prompt for it. Check in with me before you buy, switch or send anything.
 
-**Next:**[Tasks it won't suggest](https://lefttoit.com/guides/secret-menu/)
+**Next:**[Tasks it rarely suggests](https://lefttoit.com/guides/secret-menu/)
 
 [The 12 tasks Muse offers](https://lefttoit.com/guides/muse-menu/)
 

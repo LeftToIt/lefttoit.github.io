@@ -170,7 +170,7 @@ Ad [DiscoverCars AI Search with our link](https://www.discovercars.com/uk/ai-sea
 - **Old accounts**[Old accounts guide](https://lefttoit.com/guides/old-accounts-sweep/)
 - **Points and vouchers**[Points and vouchers guide](https://lefttoit.com/guides/expiring-points-vouchers/)
 - **Make it better at helping me**[Get Muse doing bigger tasks](https://lefttoit.com/guides/muse-upgraded/)
-- **Find tasks it can do for me**[Tasks it won't suggest](https://lefttoit.com/guides/secret-menu/)
+- **Find tasks it can do for me**[Tasks it rarely suggests](https://lefttoit.com/guides/secret-menu/)
 
 [The 12 tasks Muse offers](https://lefttoit.com/guides/muse-menu/)
 - **Check its own work**[Catch your assistant's mistakes](https://lefttoit.com/guides/muse-and-claude/)

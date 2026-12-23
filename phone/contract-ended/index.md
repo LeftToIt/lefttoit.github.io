@@ -64,11 +64,11 @@ Cheapest verified offers |
 
 Switching to Vodafone or Three? New customers can get cash with our referral links: Ad [Vodafone](https://aklam.io/ke1R4CuM) , up to £50 cash (or [go direct](https://www.vodafone.co.uk/)); Ad [Three](https://aklam.io/qg8821fc) , £20 cash on a 12 or 24-month SIM (or [go direct](https://www.three.co.uk/)). We get a reward too. It doesn’t change our ranking.
 
-**Check cashback too.** TopCashback lists [£42 to £82 on Three](https://www.topcashback.co.uk/three-sim-contracts/) 12 and 24-month SIMs and [£32 to £50 on Vodafone](https://www.topcashback.co.uk/vodafone-sim-only/) SIMs, for people new to them (checked 23 Dec 2026). Rates change, and it isn’t guaranteed. It pays us nothing. Use cashback or our link, not both.
+**Check cashback too.** TopCashback lists [£42 to £82 on Three](https://www.topcashback.co.uk/three-sim-contracts/) 12 and 24-month SIMs and [£32 to £50 on Vodafone](https://www.topcashback.co.uk/vodafone-sim-only/) SIMs, for people new to them (checked 23 Dec 2026). Rates change, and it isn’t guaranteed. It pays us nothing. Use cashback or our Vodafone or Three link, not both.
 
 **Switch in four steps**
 
-- Check you’re out of contract. Your provider must tell you 10 to 40 days before it ends.
+- Check you’re out of contract: text **INFO to 85075**. If you’re still in it, you may have to pay a charge to leave ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider)). Your provider must tell you 10 to 40 days before it ends.
 - Pick a SIM-only deal above with enough data. Start on a 30-day plan if you’re unsure.
 - Text **PAC to 65075** (free). The code comes back straight away and lasts 30 days. [How switching works (Ofcom)](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider)
 - Give the code to your new provider. Your number moves within one working day and the old plan ends then.

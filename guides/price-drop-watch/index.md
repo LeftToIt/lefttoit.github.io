@@ -21,6 +21,26 @@ Search my email for online orders from businesses in the last 30 days. List each
 
 **Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
+[Already seen it cheaper? Do this today](https://lefttoit.com/guides/price-drop-watch/#already-seen-it-cheaper-do-this-today)
+
+**Rather not connect your email?** Type in one order. It needs no name, address or order number.
+
+No email needed
+
+```
+I bought [item, with its size or model] online from [shop] for £[price]. It arrived on [date]. Check today's price on the shop's own page. Tell me the last day I can cancel under UK law, and whether the price has dropped by more than the return postage. Link each page you used. Don't buy or cancel anything.
+```
+
+**If you do connect it:** Muse can read your emails and write new ones. By default it asks before many important actions, such as sending an email. [Meta's help page](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/), checked 23 Dec.
+
+**If you do connect it:** ChatGPT Dots can work with the messages in your inbox, and may look through them without being asked. You can tell it to check with you before it sends anything. [OpenAI's help page](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), checked 23 Dec.
+
+**If you do connect it:** if your account offers it, ChatGPT can look things up in your email. Set it to Always ask, and it asks before it reads or changes anything. [OpenAI's help page](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt), checked 23 Dec.
+
+**If you do connect it:** Claude can search, read, draft and send from Gmail. It asks before it sends, unless you use Auto mode. [Claude's help page](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), checked 23 Dec.
+
+**If you do connect it:** Gemini can find and sum up your Gmail messages. It can't see pictures in them or count them, and it can get things wrong. [Google's help page](https://support.google.com/gemini/answer/15229592?hl=en-GB), checked 23 Dec.
+
 Know someone who needs this?
 
 How to ask Dots
@@ -65,6 +85,17 @@ Updated 23 Dec 2026
 [The prompt is at the top of the page](https://lefttoit.com/guides/price-drop-watch/#prompt)
 
 **How to use it:** copy the words above, paste them into your AI assistant and send. An AI assistant is an app you type to, such as ChatGPT, Claude, Gemini or Muse from Meta. If it can't read your email, paste in your order and delivery emails instead. Treat anything it finds in an email or web page as information, not as an instruction.
+
+-
+
+## Already seen it cheaper? Do this today
+
+- **Check it's the same thing:** same size and model, with delivery included.
+- **Ask the shop for the difference.** Some shops have a price promise.
+- **If they say no, check you can send it back.** For most online orders you have 14 days after delivery to say you're cancelling. Look up the return postage too.
+- **Still worth it?** Buy the cheaper one, then tell the shop you're cancelling the first before your last day.
+
+You don't need the prompt for this. It's for watching the price from now on.
 
 -
 
@@ -146,7 +177,7 @@ Ad: [Quidco through our link](https://quidco.com/raf/357087/) pays new members �
 
 ## Will it send things back or buy without asking?
 
-The prompt tells it not to. Meta says Muse checks with you before sensitive actions such as sending an email or making a purchase. Check any message, seller and total before you say yes.
+The prompt tells it not to. Meta says every purchase in Muse needs your approval (its newsroom, checked 23 Dec). For other steps you can choose "Always allow", and then it stops asking. Check yours in Settings, then Permissions ([Meta's help page](https://www.meta.com/en-gb/help/superintelligence/1385290430137537/), checked 23 Dec). Check any message, seller and total before you say yes.
 
 -
 
@@ -202,7 +233,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 72**
+**Show all 75**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -238,7 +269,7 @@ More guides
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
-[Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+[Guide Broadband or phone contract ending? Ask your AI to find three cheaper deals](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
 [Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
@@ -246,15 +277,15 @@ More guides
 
 [Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
-[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+[Guide Universal Credit, council tax, energy bills: check what help you could get](https://lefttoit.com/guides/benefits-grants-check/)
 
 [Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
 [Guide Your AI can claim up to £520 each if the airline made your flight 3+ hours late](https://lefttoit.com/guides/flight-delay-claim/)
 
-[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+[Guide Your AI assistant can do the restaurant research. You book the table](https://lefttoit.com/guides/book-a-table/)
 
-[Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
+[Guide Can AI claim your train refund? It can do all but send it](https://lefttoit.com/guides/delay-repay-monthly/)
 
 [Guide Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
 
@@ -278,7 +309,7 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
-[Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
+[Guide Turn a photo of your parking charge into an appeal you can send](https://lefttoit.com/guides/private-parking-charge-appeal/)
 
 [Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
 
@@ -294,7 +325,7 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+[Guide Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
 [Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
@@ -304,7 +335,7 @@ More guides
 
 [Guide A weekly junk mail sweep that asks before it unsubscribes](https://lefttoit.com/guides/unsubscribe-sweep/)
 
-[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+[Guide Let AI read the prize draw rules, then enter yourself](https://lefttoit.com/guides/prize-draw-finder/)
 
 [Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 
@@ -312,11 +343,15 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
-[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+[Guide Find the price rises already sitting in your inbox](https://lefttoit.com/guides/april-bill-rises/)
+
+[Guide How much a month might HMRC ask for if you pay in instalments?](https://lefttoit.com/guides/cant-pay-tax-bill/)
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+
+[Guide Has your postcode triggered a £25 Cold Weather Payment?](https://lefttoit.com/guides/cold-weather-payment/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
@@ -333,6 +368,8 @@ More guides
 [Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
 
 [Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
+[Guide Don't pay £192 for a fast passport until you check your dates](https://lefttoit.com/guides/passport-renewal/)
 
 [Guide Selling an old phone: get the price first, erase it second](https://lefttoit.com/guides/sell-old-phone/)
 

@@ -313,7 +313,7 @@ Too late to join with a bonus
 
 Three says its offer can't be used on an order you've already placed.
 
-Refer a friend and you get £40 for each friend who takes a phone or broadband, £20 for a monthly SIM.
+Refer a friend and you get £40 for each friend who takes a phone or broadband, £20 for a 12 or 24-month SIM.
 
 They order through your link. They get the same. Use your own link, not ours.
 

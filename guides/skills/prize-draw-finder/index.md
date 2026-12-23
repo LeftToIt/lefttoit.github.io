@@ -136,6 +136,6 @@ Each email is one task, with the words to paste into your AI assistant. The firs
 
 Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
-**Next:**[Read the guide: 46 free prize draws: none let Muse enter for you](https://lefttoit.com/guides/prize-draw-finder/)
+**Next:**[Read the guide: Let AI read the prize draw rules, then enter yourself](https://lefttoit.com/guides/prize-draw-finder/)
 
 [All skill files](https://lefttoit.com/guides/skills/)

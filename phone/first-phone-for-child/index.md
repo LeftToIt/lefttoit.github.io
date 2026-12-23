@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/phone/first-phone-for-child/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Checked 22 Dec 2026
 
@@ -65,7 +65,7 @@ Cheapest verified offers |
 - Take the plan in your name: contracts are for over-18s.
 - Pick 10 to 30GB on a 30-day plan, so you can change it once you see what they use.
 - Check the provider’s adult-content block is on. It may not work on wi-fi: [EE says its controls don’t](https://ee.co.uk/help/mobile/kids-phones-and-online-safety/parental-controls). Set controls on your home broadband too.
-- Turn on a spend cap or pick a plan you pay for up front, so extras can’t be charged to you.
+- Turn on a spend cap or pick a plan you pay for up front, and check what it leaves out. [Talkmobile’s](https://talkmobile.co.uk/spend-limit) doesn’t cover donations or other purchases charged to your bill.
 - Set up screen time on the phone too: Screen Time on iPhone, Family Link on Android.
 
 ## Questions
@@ -88,7 +88,7 @@ Messaging and some video: about 10GB. Lots of video and games away from wi-fi: 3
 
 **Which phone?**
 
-An older phone passed down or a basic Android is fine. Any unlocked phone works with any SIM.
+An older phone passed down or a basic Android is fine. Check that it’s unlocked, takes the SIM type you’re buying (plastic or eSIM) and works on 4G.
 
 **We don’t want your data**
 
@@ -98,7 +98,7 @@ This runs in your browser; nothing you type is sent to us. No cookies from us; w
 
 Paste this into your assistant, such as Muse (Meta’s free AI assistant):
 
-My child is getting their first phone. Use lefttoit.com/phone/first-phone-for-child to find a cheap 30-day SIM-only plan with about 15GB, and tell me how to turn on content blocks and a spend cap on that network. Check in with me before you order anything.
+My child is getting their first phone. Use lefttoit.com/phone/first-phone-for-child to find a cheap 30-day SIM-only plan with about 15GB, and tell me how to turn on content blocks and a spend cap on that network, and what the cap leaves out. Check in with me before you order or switch anything.
 
 Checked 22 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
 

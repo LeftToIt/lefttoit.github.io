@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/skills-advanced/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Free skills · Downloads · written with AI help
 
@@ -49,15 +49,17 @@ Take one answer that matters, have a different AI service check it without seein
 
 Know someone who needs this?
 
-Two assistants agreeing is not proof, because they can make the same mistake, so check the fact on the official page. These three free files ask an AI assistant to check its work and say what it could not verify. Two of them tell it to get your approval first. If you have already left, away-queue has it start anyway, only read and draft, and say so. Copy one into any chat, or download it for Claude or Codex.
+Two assistants can make the same mistake. These three free files ask Claude to check its work and say what it could not verify. Start with the second opinion:
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
-The three: a way to prepare a list of tasks while you are away, a way to get a second opinion on an answer that matters, and a way to split a big task into checked pieces. None of them is about one subject, so you can try them on money admin, planning or research. They sit alongside our [seven money skills](https://lefttoit.com/guides/skills/).
-
-Between them they teach four habits that are meant to stop an assistant guessing: get a plan you approve first, check each step before the next, settle facts on the official page, and finish with one honest report that says what is not verified.
+[The prompt is at the top of the page](https://lefttoit.com/guides/skills-advanced/#prompt)
 
 [Check an answer](https://lefttoit.com/guides/skills-advanced/#how-do-i-check-an-answer-that-matters)
+
+[What do I have](https://lefttoit.com/guides/skills-advanced/#what-do-i-have-to-do-myself)
+
+[What are the three](https://lefttoit.com/guides/skills-advanced/#what-are-the-three-files-for)
 
 [Work while I'm away](https://lefttoit.com/guides/skills-advanced/#how-can-my-assistant-work-through-a-list-while-i)
 
@@ -81,9 +83,29 @@ Between them they teach four habits that are meant to stop an assistant guessing
 
 The second-opinion file has a different AI service check the answer without seeing yours, then settles every key figure, date and rule on the official page. Two assistants agreeing is not confirmation, because they can make the same mistake. [Download second-opinion](https://lefttoit.com/guides/skills/second-opinion/second-opinion.zip) or [just the SKILL.md](https://lefttoit.com/guides/skills/second-opinion/SKILL.md)
 
-[The prompt is at the top of the page](https://lefttoit.com/guides/skills-advanced/#prompt)
+**Good to know:** this works best on facts you can look up, such as a deadline or a rate. It cannot settle an opinion.
 
-**Good to know:** this works best on facts you can look up, such as a deadline or a rate. It cannot settle an opinion. You may need to paste the question into the second assistant yourself.
+-
+
+## What do I have to do myself?
+
+In a plain chat, Claude cannot send your question to another AI. You open a different one, paste in the question Claude writes, and bring the answer back.
+
+- Paste the file above into Claude, then say "use this on" and the answer you want checked.
+- Claude writes a neutral question. Read it and take out anything private.
+- Open a different AI yourself, such as ChatGPT or Gemini, in a new chat. Paste in the question only, not Claude's answer.
+- Copy its reply back into Claude.
+- Open the official page for each key figure, date and rule. If Claude cannot open it, paste the wording in yourself.
+
+-
+
+## What are the three files for?
+
+All three ask an AI assistant to check its work and say what it could not verify. Two of them tell it to get your approval first. If you have already left, away-queue has it start anyway, only read and draft, and say so. Copy one into any chat, or download it for Claude or Codex.
+
+There is a way to prepare a list of tasks while you are away, a way to get a second opinion on an answer that matters, and a way to split a big task into checked pieces. None of them is about one subject, so you can try them on money admin, planning or research. They sit alongside our [seven money skills](https://lefttoit.com/guides/skills/).
+
+Between them they teach four habits that are meant to stop an assistant guessing: get a plan you approve first, check each step before the next, settle facts on the official page, and finish with one honest report that says what is not verified.
 
 -
 
@@ -107,7 +129,7 @@ From Left To It (lefttoit.com). Free to copy, share and change.
 
 Prepare an agreed list of tasks so the person comes back to finished drafts and one report. You only read, research and draft. You do not send, pay, delete or change anything while they are away. Those actions wait for their yes.
 
-Some assistant apps can keep working after the person leaves, or run a task on a schedule. Some chats only work while replying. It depends on the app, the plan and the settings, so do not guess. At the start, say which you can do here. If you cannot tell, say so, and do the list now in one reply (or a few) as drafts. Never promise to do something at a later time unless you have actually set that up and the person agreed to it.
+Some assistant apps, such as Claude or Muse from Meta, can keep working after the person leaves, or run a task on a schedule. Some chats only work while replying. It depends on the app, the plan and the settings, so do not guess. At the start, say which you can do here. If you cannot tell, say so, and do the list now in one reply (or a few) as drafts. Never promise to do something at a later time unless you have actually set that up and the person agreed to it.
 
 ## Steps
 
@@ -257,7 +279,7 @@ More guides
 
 [Related Skip writing AI prompts: tap three choices and copy one instead](https://lefttoit.com/guides/prompt-maker/)
 
-**Show all 72**
+**Show all 75**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -291,7 +313,7 @@ More guides
 
 [Guide Up to about £83 in UK sign-up bonuses could still be yours](https://lefttoit.com/guides/sign-up-bonuses/)
 
-[Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+[Guide Broadband or phone contract ending? Ask your AI to find three cheaper deals](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
 [Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
@@ -299,15 +321,15 @@ More guides
 
 [Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
-[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+[Guide Universal Credit, council tax, energy bills: check what help you could get](https://lefttoit.com/guides/benefits-grants-check/)
 
 [Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
 [Guide Your AI can claim up to £520 each if the airline made your flight 3+ hours late](https://lefttoit.com/guides/flight-delay-claim/)
 
-[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+[Guide Your AI assistant can do the restaurant research. You book the table](https://lefttoit.com/guides/book-a-table/)
 
-[Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
+[Guide Can AI claim your train refund? It can do all but send it](https://lefttoit.com/guides/delay-repay-monthly/)
 
 [Guide Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
 
@@ -331,7 +353,7 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
-[Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
+[Guide Turn a photo of your parking charge into an appeal you can send](https://lefttoit.com/guides/private-parking-charge-appeal/)
 
 [Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
 
@@ -349,7 +371,7 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+[Guide Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
 [Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
@@ -361,17 +383,21 @@ More guides
 
 [Guide Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
-[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+[Guide Let AI read the prize draw rules, then enter yourself](https://lefttoit.com/guides/prize-draw-finder/)
 
 [Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
-[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+[Guide Find the price rises already sitting in your inbox](https://lefttoit.com/guides/april-bill-rises/)
+
+[Guide How much a month might HMRC ask for if you pay in instalments?](https://lefttoit.com/guides/cant-pay-tax-bill/)
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+
+[Guide Has your postcode triggered a £25 Cold Weather Payment?](https://lefttoit.com/guides/cold-weather-payment/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
@@ -388,6 +414,8 @@ More guides
 [Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
 
 [Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
+[Guide Don't pay £192 for a fast passport until you check your dates](https://lefttoit.com/guides/passport-renewal/)
 
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 

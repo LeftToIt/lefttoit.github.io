@@ -997,6 +997,13 @@ html body main .lti-dots-ask{margin:0 0 20px}
 html body main .lti-dots-ask .lti-action-h{margin:0 0 4px}
 html body main .lti-dots-ask .lti-dots-note{font-size:14px;line-height:1.4;margin:0 0 6px}
 html body main .lti-dots-ask .copy{margin:0}
+html body main .lti-noemail{margin:18px 0 0;padding:14px 0 0;border-top:2px solid #111}html body main .lti-noemail p{font-size:15px;line-height:1.45;margin:0 0 10px}html body main .lti-noemail .copy{margin:0 0 10px}html body main .lti-action .lti-noemail .copy pre{display:block!important;max-height:none!important;padding:10px 16px 14px!important;font:500 14px/1.5 "Plus Jakarta Sans",system-ui,sans-serif!important;white-space:normal!important}
+html body main .lti-noemail .lti-can:not([data-can="muse"]){display:none}
+html body main .lti-ai:has(.lti-ai-chip[data-ai="muse"][aria-pressed="true"]) .lti-noemail .lti-can{display:none}html body main .lti-ai:has(.lti-ai-chip[data-ai="muse"][aria-pressed="true"]) .lti-noemail .lti-can[data-can="muse"]{display:block}
+html body main .lti-ai:has(.lti-ai-chip[data-ai="dots"][aria-pressed="true"]) .lti-noemail .lti-can{display:none}html body main .lti-ai:has(.lti-ai-chip[data-ai="dots"][aria-pressed="true"]) .lti-noemail .lti-can[data-can="dots"]{display:block}
+html body main .lti-ai:has(.lti-ai-chip[data-ai="chatgpt"][aria-pressed="true"]) .lti-noemail .lti-can{display:none}html body main .lti-ai:has(.lti-ai-chip[data-ai="chatgpt"][aria-pressed="true"]) .lti-noemail .lti-can[data-can="chatgpt"]{display:block}
+html body main .lti-ai:has(.lti-ai-chip[data-ai="claude"][aria-pressed="true"]) .lti-noemail .lti-can{display:none}html body main .lti-ai:has(.lti-ai-chip[data-ai="claude"][aria-pressed="true"]) .lti-noemail .lti-can[data-can="claude"]{display:block}
+html body main .lti-ai:has(.lti-ai-chip[data-ai="gemini"][aria-pressed="true"]) .lti-noemail .lti-can{display:none}html body main .lti-ai:has(.lti-ai-chip[data-ai="gemini"][aria-pressed="true"]) .lti-noemail .lti-can[data-can="gemini"]{display:block}
 html body main .lti-paste{font-size:15px;line-height:1.45;margin:12px 0 0}html body main .copy+.lti-paste{margin:12px 0 20px}
 @media(min-width:561px){html body main #prompt>.lti-dots-note{margin:12px 0 0}}   /* the line under the prompt: clear of the copy box when the "Read the whole prompt" button is hidden (22 Dec 2026) */
 

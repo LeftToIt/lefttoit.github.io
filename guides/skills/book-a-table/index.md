@@ -138,6 +138,6 @@ Each email is one task, with the words to paste into your AI assistant. The firs
 
 Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
-**Next:**[Read the guide: Your assistant finds three tables, books one and reminds you](https://lefttoit.com/guides/book-a-table/)
+**Next:**[Read the guide: Your AI assistant can do the restaurant research. You book the table](https://lefttoit.com/guides/book-a-table/)
 
 [All skill files](https://lefttoit.com/guides/skills/)

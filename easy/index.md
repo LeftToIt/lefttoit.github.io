@@ -13,7 +13,7 @@ Ad: pick what happened to you; each card says what you get. Marked links pay us.
 
 [Free stuff](https://lefttoit.com/easy/#free-stuff)
 
-[Money off with a code](https://lefttoit.com/easy/#money-off-with-a-code)
+[Money off: codes and links](https://lefttoit.com/easy/#money-off-codes-and-links)
 
 [Ask your own assistant](https://lefttoit.com/easy/#ask-your-own-assistant)
 
@@ -95,7 +95,7 @@ Your assistant finds them; you enter
 
 [Prize draw finder](https://lefttoit.com/guides/prize-draw-finder/)
 
-## Money off with a code
+## Money off: codes and links
 
 Ad
 
@@ -116,6 +116,18 @@ Ad
 Enter it at checkout on your first Airalo purchase. [How it works](https://lefttoit.com/guides/airalo-referral-code/)
 
 DANIEL67516 [Copy code and open Airalo travel eSIM](https://www.airalo.com/)
+
+Ad
+
+### Sim Local travel eSIM
+
+20% off your first eSIM
+
+New to Sim Local; it comes off at checkout through the link. Compare the final price with Airalo. We get €5 if you spend over €20.
+
+[Get it](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266)
+
+[or go to Sim Local directly](https://www.simlocal.com/)
 
 Ad
 

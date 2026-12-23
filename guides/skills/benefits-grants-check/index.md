@@ -154,6 +154,6 @@ Each email is one task, with the words to paste into your AI assistant. The firs
 
 Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
-**Next:**[Read the guide: Am I missing a benefit? Check it, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+**Next:**[Read the guide: Universal Credit, council tax, energy bills: check what help you could get](https://lefttoit.com/guides/benefits-grants-check/)
 
 [All skill files](https://lefttoit.com/guides/skills/)

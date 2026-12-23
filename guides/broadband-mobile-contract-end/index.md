@@ -1,23 +1,25 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/broadband-mobile-contract-end/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Tasks · Bills · Contract end · written with AI help (Claude)
 
-# Get a cheaper broadband or mobile deal before your contract ends
+# Broadband or phone contract ending? Ask your AI to find three cheaper deals
 
 Your assistant finds your end dates and three cheaper deals, then helps you switch when you say yes.
 
 Copy this into your assistant
 
-Copy this
+Copy this, then put your postcode in
 
-Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. For each one, show: who it's with, the date the …
+Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. My postcode is [your postcode]. For each one, …
 
 ```
-Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. For each one, show: who it's with, the date the minimum term ends, what I pay now, what I'll pay out of contract, and the email that proves it. Then find three cheaper deals for the same speed or data, with links. For every price, show any price rise written into the contract in pounds and pence, with its date. Put the cheapest first. Say which you'd pick and why, then check in with me.
+Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. My postcode is [your postcode]. For each one, show who it's with, when the contract ends, what I pay now and what I'll pay after. Then find three cheaper deals for the same speed or data, with links and any price rises written into the contract. Put the cheapest first and check with me before doing anything.
 ```
+
+Paste it, then change the words in [square brackets] to yours before you send.
 
 **Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
@@ -30,7 +32,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again each month. Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. For each one, show: who it's with, the date the minimum term ends, what I pay now, what I'll pay out of contract, and the email that proves it. Then find three cheaper deals for the same speed or data, with links. For every price, show any price rise written into the contract in pounds and pence, with its date. Put the cheapest first. Say which you'd pick and why, then check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Make this an ongoing dot and run it now, then again each month. Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. My postcode is [your postcode]. For each one, show who it's with, when the contract ends, what I pay now and what I'll pay after. Then find three cheaper deals for the same speed or data, with links and any price rises written into the contract. Put the cheapest first and check with me before doing anything. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
 [The problem](https://lefttoit.com/guides/broadband-mobile-contract-end/#problem)
@@ -43,21 +45,21 @@ Make this an ongoing dot and run it now, then again each month. Search my connec
 
 [Key facts](https://lefttoit.com/guides/broadband-mobile-contract-end/#facts)
 
-When does your broadband or mobile contract end? Look for your provider's end-of-contract email, text or letter: it must reach you 10 to 40 days before the end, with the price you will pay after (Ofcom, checked 13 Dec). To find out sooner, ask your provider.
+When does your broadband or mobile contract end? Look for your provider's end-of-contract email, text or letter: it must reach you 10 to 40 days before the end, with the price you will pay after (Ofcom, checked 22 Dec). To find out sooner, ask your provider. Nothing in your email? It may have come by text or letter: give your assistant your price and end date instead.
 
-Ad Vodafone link **[aklam.io/ke1R4CuM](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
+Ad **[Vodafone through our link](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
-Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out), checked 13 Dec.
+Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out), checked 22 Dec.
 
-Broadband moves with One Touch Switch: your new provider does it. Mobile moves in one working day with a free text ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider), checked 13 Dec).
+Broadband moves with One Touch Switch: your new provider does it. Mobile moves in one working day with a free text ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider), checked 22 Dec).
 
 -
 
 ## What must the end-of-contract email say?
 
-Ofcom's list (checked 13 Dec):
+Ofcom's list (checked 22 Dec):
 
 - When your contract ends, and any notice period.
 - What you pay now, and what you'll pay once it's up.
@@ -67,19 +69,47 @@ Out of contract already? Your provider must remind you every year, with its best
 
 -
 
-## Is there a local broadband firm at my address?
+## What should I check before I switch?
 
-Some broadband firms only serve one area, so ask your assistant to look for local ones too. In parts of the South East, including Eastbourne and Hastings, that could be [Lightning Fibre](https://www.lightningfibre.co.uk/). Check your postcode on the firm's own site, then compare the total contract cost with your renewal, including any setup fees.
+- **The live price** on the provider's own page. An assistant can quote an old or wrong one.
+- **Exit fees**, if you are still inside your minimum term.
+- **A phone you are still paying off.**
+- **An email address from your broadband provider.** Ask whether you keep it if you leave.
+- **Price rises written into the new contract**, in pounds and pence.
+
+Your assistant is not an Ofcom-accredited comparison site, and its search may miss deals. Ofcom lists [the accredited ones](https://www.ofcom.org.uk/phones-and-broadband/saving-money/digital-comparison-tools).
+
+-
+
+## What does staying out of contract cost?
+
+For broadband, customers in contract spend on average £7 to £9 a month less than those out of contract ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/new-ofcom-research-reveals-how-to-cut-phone-and-internet-bills), published 26 Feb 2026, checked 22 Dec). It is an average, not what you will save, and it is not a figure for mobiles.
 
 -
 
 The problem
 
+## Which AI can do this?
+
+- **An always-on assistant:** Muse, Meta's AI assistant, is free for UK adults, with optional paid plans, and can read your email if you connect it.
+- **A chat AI linked to your email:** Claude offers its Gmail connection on every plan, including free ([Claude](https://claude.com/docs/connectors/google/gmail), checked 22 Dec). Gemini can connect to Gmail on a personal Google account ([Google](https://support.google.com/gemini/table/17434654), checked 22 Dec). On ChatGPT Plus you can connect Gmail: open Settings, then Plugins. On Free or Go it may not be offered, so paste the emails in ([OpenAI](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt), checked 22 Dec).
+- **A chat AI without your email:** use the second prompt above, with your price and end date. It needs to be able to search the web.
+
+-
+
+## Can I get Lightning Fibre at my address?
+
+Lightning Fibre serves parts of the South East, including Eastbourne and Hastings. [Check your postcode with Lightning Fibre](https://www.lightningfibre.co.uk/) before comparing it with your renewal. Compare the total contract cost, including any setup fees. Lightning Fibre says it won't raise your package price during the agreed term unless you change your package.
+
+-
+
 ## Can I keep my phone and just change the SIM?
 
 Yes. If your phone is paid off, [compare SIMs for an ended contract](https://lefttoit.com/phone/contract-ended/). Ask your assistant for the actual bills, average monthly cost and minimum term. Sign in or place the order yourself if your provider needs you to.
 
-Ad: looking at Three for the SIM? [£20 each on a monthly SIM through our link](https://aklam.io/qg8821fc), or [go to Three directly](https://www.three.co.uk/). New customers; you need a PayPal or bank account for the cash, and it can't be added to an order you've already placed ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 22 Dec).
+**Taking a new SIM? Check cashback first. It can pay more than our Three link, and about the same as our Vodafone link.** TopCashback, a free cashback site, lists £42 to £82 on Three's 12 and 24-month SIMs ([rates](https://www.topcashback.co.uk/three-sim-contracts/)) and £32 to £50 on Vodafone SIMs ([rates](https://www.topcashback.co.uk/vodafone-sim-only/)) for people new to Three or Vodafone (checked 23 Dec). It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our link for an order, not both.
+
+Ad: looking at Three for the SIM? [£20 each on a 12 or 24-month SIM through our link](https://aklam.io/qg8821fc), or [go to Three directly](https://www.three.co.uk/). New customers; you need a PayPal or bank account for the cash, and it can't be added to an order you've already placed ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 22 Dec).
 
 -
 
@@ -91,11 +121,21 @@ You do this
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/broadband-mobile-contract-end/#prompt)
 
+Deals depend on your address, so swap in your own postcode before you send it. Your assistant may not find a cheaper deal.
+
+No notice, or your email is not connected? Use this one instead.
+
+Copy this, with your own details
+
+```
+My postcode is [your postcode]. My [broadband or mobile] is with [provider]. I pay £[price] a month for [speed or data] and my contract ends on [date, or "it has ended"]. Find three cheaper deals for the same speed or data, with links and any price rises written into the contract. Put the cheapest first and check with me before doing anything.
+```
+
 ### 2 Approve the deal and start the switch
 
 **Check the end date first.** If your minimum term hasn't ended, leaving can cost an early exit fee: [work out yours](https://lefttoit.com/guides/leaving-contract-fees/).
 
-**Broadband:** once you approve the deal, ask your assistant to place the order if it can use the provider’s checkout. One Touch Switch means the new provider moves you, so you don't call the old one. Your old service should stop by itself once the new one works ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-broadband-provider), checked 13 Dec).
+**Broadband:** once you approve the deal, ask your assistant to place the order if it can use the provider’s checkout. One Touch Switch means the new provider moves you, so you don't call the old one. Your old service should stop by itself once the new one works ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-broadband-provider), checked 22 Dec).
 
 **Mobile:** text PAC to 65075 to keep your number, or STAC to 75075 for a new one. The code comes within a minute and lasts 30 days.
 
@@ -109,10 +149,12 @@ Switching to Vodafone? Ad: [Vodafone through our link](https://aklam.io/ke1R4CuM
 
 ### 3 Every contract, every year
 
+This one needs an always-on assistant that can read your email, such as Muse. An ordinary chat only checks when you ask.
+
 Copy this
 
 ```
-From now on, whenever a broadband or mobile end-of-contract email or annual best-deal notice arrives, tell me the end date and both prices, find three cheaper deals as above, and check in with me before switching anything. Tell me now whether you can do this, and when you will next check.
+From now on, whenever a broadband or mobile end-of-contract email or annual best-deal notice arrives, tell me the end date and both prices, find three cheaper deals as above, and check in with me before switching anything. Tell me now that this is set up.
 ```
 
 -
@@ -121,7 +163,7 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** up to £50 when you order through our Vodafone link (Vodafone's page, checked 22 Dec), or £20 on a monthly SIM through our Three link (Three's terms, checked 22 Dec).
+- **You:** up to £50 when you order through our Vodafone link (Vodafone's page, checked 22 Dec), or £20 on a 12 or 24-month SIM through our Three link (Three's terms, checked 23 Dec).
 - **Us:** the same amount. That's why this is an ad.
 
 -
@@ -140,7 +182,7 @@ Not with One Touch Switch. Bundled TV may need cancelling with them.
 
 **Will I lose service while I switch?**
 
-Ofcom says any loss of broadband should last no longer than one working day.
+Any gap should be short. Ofcom says your provider must compensate you if you are without service for more than one working day.
 
 **Can my old mobile provider charge me after I leave?**
 
@@ -148,15 +190,15 @@ Not for any notice period after the switch date (Ofcom).
 
 **Does the assistant switch for me?**
 
-It can place the order if it has access and the provider supports it. Otherwise, it can get you to the right page and show what you need to finish. Either way, wait for the new provider’s confirmation.
+Not without your yes. It can place the order if it has access and the provider supports it. Otherwise, it can get you to the right page and show what you need to finish. Either way, wait for the new provider’s confirmation.
 
 **Do I need Muse for this?**
 
-No. We use Muse, Meta's AI assistant, free in the UK.
+No. Any assistant that can search the web can compare. To find your notice it also needs your email. We use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 
-Our Vodafone refer-a-friend link: [aklam.io/ke1R4CuM](https://aklam.io/ke1R4CuM), or go direct to [vodafone.co.uk](https://www.vodafone.co.uk). Vodafone's page says "Refer a friend and get up to £50 cash each." Not endorsed by Vodafone. Every step above works without the link.
+Refer-a-friend: [Vodafone through our link](https://aklam.io/ke1R4CuM), or go direct to [vodafone.co.uk](https://www.vodafone.co.uk). Vodafone's page says "Refer a friend and get up to £50 cash each." Also refer-a-friend: [Three through our link](https://aklam.io/qg8821fc), or go direct to [three.co.uk](https://www.three.co.uk/): £20 each on a 12 or 24-month SIM. Not endorsed by Vodafone or Three. Every step above works without the links.
 
 **Ad.**
 
@@ -184,7 +226,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Time 2 minutes to paste
 
-Needs Your email connected
+Needs Your email connected, or your price and end date
 
 Cost Your time
 
@@ -194,11 +236,11 @@ More guides
 
 [Related Check what your broadband provider owes you, in a minute](https://lefttoit.com/guides/broadband-compensation/)
 
-[Related Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+[Related Find the price rises already sitting in your inbox](https://lefttoit.com/guides/april-bill-rises/)
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 72**
+**Show all 75**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -242,15 +284,15 @@ More guides
 
 [Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
-[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+[Guide Universal Credit, council tax, energy bills: check what help you could get](https://lefttoit.com/guides/benefits-grants-check/)
 
 [Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
 [Guide Your AI can claim up to £520 each if the airline made your flight 3+ hours late](https://lefttoit.com/guides/flight-delay-claim/)
 
-[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+[Guide Your AI assistant can do the restaurant research. You book the table](https://lefttoit.com/guides/book-a-table/)
 
-[Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
+[Guide Can AI claim your train refund? It can do all but send it](https://lefttoit.com/guides/delay-repay-monthly/)
 
 [Guide Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
 
@@ -272,7 +314,7 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
-[Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
+[Guide Turn a photo of your parking charge into an appeal you can send](https://lefttoit.com/guides/private-parking-charge-appeal/)
 
 [Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
 
@@ -288,7 +330,7 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+[Guide Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
 [Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
@@ -300,7 +342,7 @@ More guides
 
 [Guide Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
-[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+[Guide Let AI read the prize draw rules, then enter yourself](https://lefttoit.com/guides/prize-draw-finder/)
 
 [Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 
@@ -308,9 +350,13 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
+[Guide How much a month might HMRC ask for if you pay in instalments?](https://lefttoit.com/guides/cant-pay-tax-bill/)
+
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+
+[Guide Has your postcode triggered a £25 Cold Weather Payment?](https://lefttoit.com/guides/cold-weather-payment/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
@@ -327,6 +373,8 @@ More guides
 [Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
 
 [Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
+[Guide Don't pay £192 for a fast passport until you check your dates](https://lefttoit.com/guides/passport-renewal/)
 
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 

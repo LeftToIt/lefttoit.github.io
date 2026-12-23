@@ -116,6 +116,6 @@ Each email is one task, with the words to paste into your AI assistant. The firs
 
 Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
-**Next:**[Read the guide: Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+**Next:**[Read the guide: Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
 [All skill files](https://lefttoit.com/guides/skills/)

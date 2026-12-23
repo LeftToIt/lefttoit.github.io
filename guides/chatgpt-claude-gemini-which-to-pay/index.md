@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Which AI? · The £20 plans · written with AI help
 
@@ -23,9 +23,9 @@ Know someone who needs this?
 
 This is for people who already know the free plans won't do and want to choose one £20 plan. Every week one of these three gets called the best AI in the world by somebody, usually on the strength of a benchmark most of us will never care about, and a fortnight later it's someone else's turn. They cost about the same here: £18.99 for Gemini, £20 for ChatGPT and $20 plus tax for Claude. What differs is what each one fits around.
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
-[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/), which is one of the three, so read the Claude section with that in mind. Prices and features checked on 22 December 2026. None of these companies pays us anything.
+[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/), which is one of the three, so read the Claude section with that in mind. Prices checked on 22 December 2026, features on 23 December. None of these companies pays us anything.
 
 [The short answer](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/#the-short-answer)
 
@@ -51,7 +51,7 @@ Updated 22 Dec 2026
 
 ## The short answer
 
-Claude, if it's the one you already like using and you want its stronger Opus model, more use each day or Claude Code for building software. Gemini, if your day runs on Gmail and Google Docs. ChatGPT, if you want one app that does a bit of everything and you like talking to it out loud.
+Claude, if it's the one you already like using and you want its stronger Opus model, more use or Claude Code for building software. Gemini, if your day runs on Gmail and Google Docs. ChatGPT, if you want one app that does a bit of everything and you like talking to it out loud.
 
 -
 
@@ -63,23 +63,23 @@ Claude, if it's the one you already like using and you want its stronger Opus mo
 | Google AI Pro (Gemini) | £18.99 | Google AI Ultra, from £79.99 |
 | Claude Pro | $20 ($17 billed yearly), plus tax | Claude Max, $100, and Claude Ultra, $200, plus tax |
 
-ChatGPT prices are from OpenAI's UK pricing page. Claude bills in dollars, and its $17 is the monthly price when you pay $200 up front for the year.
+ChatGPT prices are from OpenAI's UK pricing page. Claude bills in dollars, and its $17 is the monthly price when you pay $200 up front for the year. With 20% VAT that comes to about £19 a month, or £16 billed yearly, at the 22 December 2026 exchange rate. Your card's rate may differ.
 
 -
 
 ## Claude: a stronger model and more use
 
-Paying adds Opus, a stronger Claude model, and more use each day, plus Research mode, which searches the web and writes you a report, Claude Code for building software and Claude in Chrome, which can work inside your web browser for you. Its tools for making slides, documents and designs are free for everyone, so you don't need Pro for those. What Pro leaves out: it still has usage limits, and Anthropic's top model, Fable, costs extra. The heavier-use plans, Max ($100) and Ultra ($200), plus tax, cost far more than £20, per [Claude's pricing page](https://claude.com/pricing). [Five things to try with them on the free plan](https://lefttoit.com/guides/claude-free-design-slides/) are in our slides and designs guide.
+Paying adds Opus, a stronger Claude model, and more use, plus Research mode, which searches the web and writes you a report, Claude Code for building software and Claude in Chrome, which can work inside your web browser for you. Its tools for making slides, documents and designs are free for everyone, so you don't need Pro for those. What Pro leaves out: it still has usage limits, and Anthropic's top model, Fable, costs extra. The heavier-use plans, Max ($100) and Ultra ($200), plus tax, cost far more than £20, per [Claude's pricing page](https://claude.com/pricing). [Five things to try with them on the free plan](https://lefttoit.com/guides/claude-free-design-slides/) are in our slides and designs guide.
 
-The browser tool needs care, as do all assistants that can click around for you, because a web page can hide instructions that trick an assistant into doing something you didn't ask for. In Anthropic's own testing of its 2025 trial version, 11.2% of these attacks (about 1 in 9) still worked after its defences were added ([Anthropic](https://claude.com/resources/articles/claude-for-chrome)). So keep it away from banking and anything you can't undo.
+The browser tool needs care, as do all assistants that can click around for you, because a web page can hide instructions that trick an assistant into doing something you didn't ask for. In Anthropic's own testing of its 2025 trial version, 11.2% of these attacks (about 1 in 9) still worked after its defences were added ([Anthropic](https://claude.com/resources/articles/claude-for-chrome)). Its [August 2026 tests](https://claude.com/blog/claude-in-chrome-generally-available) were far better: with the latest safeguards on, none worked against Sonnet 5 or Opus 5, and 0.3% worked against Fable 5. Those are Anthropic's own tests, and no assistant is safe from every trick. So keep it away from banking and anything you can't undo.
 
 -
 
 ## Gemini: everything Google
 
-It sits inside Gmail, Docs, Drive and Android, which is either the whole point or no use to you at all. AI Pro adds Google's stronger model, four times the free plan's use, 5 TB of storage and YouTube Premium Lite. Deep Research reads dozens of pages and writes you a sourced report, and you get it on the free plan as well.
+It sits inside Gmail, Docs, Drive and Android, which is either the whole point or no use to you at all. AI Pro adds Google's stronger model, four times the free plan's use, 5 TB of storage and YouTube Premium Lite. Deep Research reads web pages and writes you a sourced report, and you get it on the free plan as well.
 
-The catch for UK users: some Gemini features, such as a Gemini summary of your Gmail inbox, are US-only for now.
+The catch for UK users: some Gemini features aren't here yet. AI Inbox, which picks out what matters in your Gmail, is US-only, and personal accounts in the UK can't get AI answers in Gmail search. Summaries of a single email conversation do work here ([Google](https://support.google.com/mail/answer/16831098?hl=en-GB)).
 
 -
 
@@ -89,7 +89,7 @@ A broad mix: chat, images, voice, web search and Codex for writing code. Its hea
 
 What Plus leaves out: it has a five-hour limit and a weekly limit on the heavier work, such as harder reasoning, voice and making images. Pro costs from £89, has more use and only the weekly limit ([OpenAI's Plus page](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus)).
 
-Not everything has reached the UK. A feature that lets ChatGPT control your Mac's screen isn't out in the UK yet, even on the £89 ChatGPT Pro plan, though Dots did reach UK Plus and Pro plans on 2 December.
+Not everything has reached the UK. Skydive, the new feature that lets ChatGPT work your computer as you talk, isn't on ChatGPT Plus or Pro here yet. It comes with a Premium seat on a Business plan ([OpenAI](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)). An older tool, Computer Use, has been in OpenAI's Codex app in the UK since June 2026 and can click and type on a Mac or Windows PC ([OpenAI](https://community.openai.com/t/now-in-europe-computer-use-the-codex-chrome-extension-personalized-memory-and-chronicle/1383925)). Dots reached UK Plus and Pro plans on 2 December.
 
 -
 
@@ -107,11 +107,11 @@ We'll update this comparison every month, and we're running the three plans side
 
 **Which £20 AI plan is best: ChatGPT, Claude or Gemini?**
 
-Claude if you already like using it and want its stronger Opus model, more daily use or Claude Code, Gemini if your day runs on Gmail and Google Docs, ChatGPT if you want one app that does a bit of everything.
+Claude if you already like using it and want its stronger Opus model, more use or Claude Code, Gemini if your day runs on Gmail and Google Docs, ChatGPT if you want one app that does a bit of everything.
 
 **How much is Claude Pro in the UK?**
 
-Claude bills in dollars: $20 a month, or $17 a month billed yearly, plus tax.
+Claude bills in dollars: $20 a month, or $17 a month billed yearly, plus tax. With VAT that's about £19 a month, or £16 billed yearly, at the 22 December 2026 exchange rate.
 
 **Do I need Claude Pro to make slides and documents?**
 
@@ -135,7 +135,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 ## Sources
 
-Sources, checked 22 Dec 2026: [ChatGPT pricing (OpenAI, UK)](https://chatgpt.com/pricing/), [Claude pricing](https://claude.com/pricing), [Claude Pro UK pricing guide](https://aitoolsreview.co.uk/insights/claude-pro-pricing-2026-uk-guide), [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [Kingy AI UK price check](https://kingy.ai/blog/chatgpt-claude-gemini-prices-uk/), [OpenAI release notes via Releasebot](https://releasebot.io/updates/openai/chatgpt), [ChatGPT Plus limits (OpenAI help)](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus), [Anthropic's browser attack testing](https://claude.com/resources/articles/claude-for-chrome).
+Sources, checked 22 and 23 Dec 2026: [ChatGPT pricing (OpenAI, UK)](https://chatgpt.com/pricing/), [Claude pricing](https://claude.com/pricing), [Claude Pro UK pricing guide](https://aitoolsreview.co.uk/insights/claude-pro-pricing-2026-uk-guide), [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [Kingy AI UK price check](https://kingy.ai/blog/chatgpt-claude-gemini-prices-uk/), [OpenAI release notes via Releasebot](https://releasebot.io/updates/openai/chatgpt), [ChatGPT Plus limits (OpenAI help)](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus), [Anthropic's browser attack testing](https://claude.com/resources/articles/claude-for-chrome), [Anthropic's August 2026 tests](https://claude.com/blog/claude-in-chrome-generally-available), [Skydive (OpenAI help)](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows), [Computer Use in the UK (OpenAI)](https://community.openai.com/t/now-in-europe-computer-use-the-codex-chrome-extension-personalized-memory-and-chronicle/1383925), [Gemini features in Gmail](https://support.google.com/mail/answer/16831098?hl=en-GB).
 
 More guides
 
@@ -145,7 +145,7 @@ More guides
 
 [Related Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 72**
+**Show all 75**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -177,7 +177,7 @@ More guides
 
 [Guide Two AIs agreeing isn't proof: three free files for checking bigger tasks](https://lefttoit.com/guides/skills-advanced/)
 
-[Guide When does my broadband or mobile contract end? Your provider must tell you 10 to 40 days before. Compare deals and ask your assistant to help you switch](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+[Guide Broadband or phone contract ending? Ask your AI to find three cheaper deals](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
 [Guide Let your AI assistant do the subscription hunt. You decide](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 
@@ -185,15 +185,15 @@ More guides
 
 [Guide Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
 
-[Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
+[Guide Universal Credit, council tax, energy bills: check what help you could get](https://lefttoit.com/guides/benefits-grants-check/)
 
 [Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
 [Guide Your AI can claim up to £520 each if the airline made your flight 3+ hours late](https://lefttoit.com/guides/flight-delay-claim/)
 
-[Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
+[Guide Your AI assistant can do the restaurant research. You book the table](https://lefttoit.com/guides/book-a-table/)
 
-[Guide Find missed Delay Repay claims hiding in your email](https://lefttoit.com/guides/delay-repay-monthly/)
+[Guide Can AI claim your train refund? It can do all but send it](https://lefttoit.com/guides/delay-repay-monthly/)
 
 [Guide Turn a messy inbox into a list of vouchers left to spend](https://lefttoit.com/guides/expiring-points-vouchers/)
 
@@ -217,7 +217,7 @@ More guides
 
 [Guide Some water companies won't let you switch back from a meter](https://lefttoit.com/guides/water-meter-switch-back/)
 
-[Guide Don't pay that private parking charge yet if you want to appeal](https://lefttoit.com/guides/private-parking-charge-appeal/)
+[Guide Turn a photo of your parking charge into an appeal you can send](https://lefttoit.com/guides/private-parking-charge-appeal/)
 
 [Guide Going to Europe in 2027? Your assistant checks your passport dates and the new border rules](https://lefttoit.com/guides/europe-travel-checks-2027/)
 
@@ -235,7 +235,7 @@ More guides
 
 [Guide Muse's secret menu: what it can do but won't tell you](https://lefttoit.com/guides/secret-menu/)
 
-[Guide Can an AI find money you're owed without claiming behind your back?](https://lefttoit.com/guides/find-money-owed/)
+[Guide Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
 [Guide Check gas and electricity separately: our estimated saving was £200 a year](https://lefttoit.com/guides/energy-review/)
 
@@ -247,7 +247,7 @@ More guides
 
 [Guide Price dropped after you bought it? Your AI can spot it in time to return it](https://lefttoit.com/guides/price-drop-watch/)
 
-[Guide 46 free prize draws checked. Not one says Muse may enter for you. Here's the task that's allowed](https://lefttoit.com/guides/prize-draw-finder/)
+[Guide Let AI read the prize draw rules, then enter yourself](https://lefttoit.com/guides/prize-draw-finder/)
 
 [Guide Turn one Apple Note into a mailbox for your AI assistant](https://lefttoit.com/guides/muse-mac-notes/)
 
@@ -255,11 +255,15 @@ More guides
 
 [Guide Muse, upgraded: 5 levels from phone app to Claude checking its work (and the task that ran 336 times a week)](https://lefttoit.com/guides/muse-upgraded/)
 
-[Guide Phone, energy, council tax: put your new prices in one list](https://lefttoit.com/guides/april-bill-rises/)
+[Guide Find the price rises already sitting in your inbox](https://lefttoit.com/guides/april-bill-rises/)
+
+[Guide How much a month might HMRC ask for if you pay in instalments?](https://lefttoit.com/guides/cant-pay-tax-bill/)
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
 [Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+
+[Guide Has your postcode triggered a £25 Cold Weather Payment?](https://lefttoit.com/guides/cold-weather-payment/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
 
@@ -276,6 +280,8 @@ More guides
 [Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
 
 [Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
+
+[Guide Don't pay £192 for a fast passport until you check your dates](https://lefttoit.com/guides/passport-renewal/)
 
 [Guide Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 

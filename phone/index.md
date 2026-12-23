@@ -166,7 +166,7 @@ Cheapest verified offers |
 
 Switching to Vodafone or Three? New customers can get cash with our referral links: Ad [Vodafone](https://aklam.io/ke1R4CuM) , up to £50 cash (or [go direct](https://www.vodafone.co.uk/)); Ad [Three](https://aklam.io/qg8821fc) , £20 cash on a 12 or 24-month SIM (or [go direct](https://www.three.co.uk/)). We get a reward too. It doesn’t change our ranking.
 
-**Check cashback too.** TopCashback lists [£42 to £82 on Three](https://www.topcashback.co.uk/three-sim-contracts/) 12 and 24-month SIMs and [£32 to £50 on Vodafone](https://www.topcashback.co.uk/vodafone-sim-only/) SIMs, for people new to them (checked 23 Dec 2026). Rates change, and it isn’t guaranteed. It pays us nothing. Use cashback or our link, not both.
+**Check cashback too.** TopCashback lists [£42 to £82 on Three](https://www.topcashback.co.uk/three-sim-contracts/) 12 and 24-month SIMs and [£32 to £50 on Vodafone](https://www.topcashback.co.uk/vodafone-sim-only/) SIMs, for people new to them (checked 23 Dec 2026). Rates change, and it isn’t guaranteed. It pays us nothing. Use cashback or our Vodafone or Three link, not both.
 
 ## Or start from your situation
 
