@@ -25,7 +25,7 @@ Know someone who needs this?
 
 How to ask Dots
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
 
 Copy for Dots
 
@@ -64,19 +64,19 @@ Per person, landing 3+ hours late. [CAA](https://www.caa.co.uk/air-passengers/tr
 | Over 3,500 km, 3 to 4 hours late | £260 |
 | Over 3,500 km, more than 4 hours late | £520 |
 
-Landed 3+ hours late on a flight UK law covers, and it was the airline's fault? You're owed £220 to £520 per person. Your assistant can find the flights in your email:
+Landed 3+ hours late on a flight UK law covers, and it was the airline's fault? You're owed £220 to £520 per person. Use this prompt and your assistant can find the flights in your email.
 
 Updated 23 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/flight-delay-claim/#prompt)
 
-Source: [CAA, Delays](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/), checked 22 Dec. Not linked to what you paid for the ticket.
+Source: [CAA, Delays](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/), checked 22 Dec 2026. Not linked to what you paid for the ticket.
 
 -
 
 ## How do I claim for a cancelled flight?
 
-The same way. If the airline cancelled with under 14 days' notice, you may be owed £110 to £520 each, if it was the airline's fault, depending on the new flight's times ([CAA, checked 22 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations/)). The first prompt on this page looks for cancelled flights too.
+The same way. If the airline cancelled with under 14 days' notice, you may be owed £110 to £520 each, if it was the airline's fault, depending on the new flight's times ([CAA, checked 22 Dec 2026](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations/)). The first prompt on this page looks for cancelled flights too.
 
 -
 
@@ -85,7 +85,7 @@ The problem
 ## Which AI can do this?
 
 - **Find the flights:** one that can read your email. Muse, Meta's AI assistant, does this free, up to a limit. Claude or Gemini with Gmail connected work too, and so does ChatGPT Plus.
-- **Fill in the airline's form:** one that can use websites. Muse can ([Meta](https://www.meta.com/en-gb/help/superintelligence/2124746764949121/), checked 22 Dec). So can ChatGPT Dots, on ChatGPT Plus, with its own cloud browser ([OpenAI](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), checked 22 Dec), and Claude in Chrome, on paid Claude plans ([Anthropic](https://claude.com/blog/claude-in-chrome-generally-available)).
+- **Fill in the airline's form:** one that can use websites. Muse can ([Meta](https://www.meta.com/en-gb/help/superintelligence/2124746764949121/), checked 22 Dec 2026). So can ChatGPT Dots, on ChatGPT Plus, with its own cloud browser ([OpenAI](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), checked 22 Dec 2026), and Claude in Chrome, on paid Claude plans ([Anthropic](https://claude.com/blog/claude-in-chrome-generally-available)).
 - **Watch for the reply:** an always-on assistant, such as Muse or ChatGPT Dots.
 
 **Yours can only chat?** Ask it to write the answers for the form. You paste them in and send it yourself.
@@ -94,7 +94,7 @@ The problem
 
 ## Which flights count?
 
-The CAA says UK law covers ([checked 22 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations/)):
+The CAA says UK law covers ([checked 22 Dec 2026](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations/)):
 
 - any flight leaving a UK airport, on any airline;
 - a flight landing in the UK on a UK or EU airline;
@@ -102,19 +102,19 @@ The CAA says UK law covers ([checked 22 Dec](https://www.caa.co.uk/air-passenger
 
 **A technical fault usually counts.** The CAA says technical problems are not "extraordinary", apart from rare cases such as a hidden manufacturing defect or sabotage (CAA, same source as below).
 
-**No pay for "extraordinary circumstances":** bad weather, air traffic control or airport staff strikes, security risks ([CAA, checked 22 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/am-i-entitled-to-compensation/)).
+**No pay for "extraordinary circumstances":** bad weather, air traffic control or airport staff strikes, security risks ([CAA, checked 22 Dec 2026](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/am-i-entitled-to-compensation/)).
 
 -
 
 ## Why not use a claims company?
 
-They typically charge a fee, which can often be a large share of your compensation, says the [CAA (checked 22 Dec)](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-to-make-a-complaint/). The airline's form is free. Some airlines won't deal with a claims company at all.
+They typically charge a fee, which can often be a large share of your compensation, says the [CAA (checked 22 Dec 2026)](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-to-make-a-complaint/). The airline's form is free. Some airlines won't deal with a claims company at all.
 
 -
 
 ## The catch
 
-Old flights run out of time. The free complaint schemes take the last six years, five if you live in Scotland, and need your complaint within 12 months of the airline's final reply ([CAA, ADR, checked 22 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/)). The CAA's own team won't take one with less than a year left to go to court ([CAA, checked 22 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-the-caa-can-help/)). Old emails may be gone, so older flights can be harder to prove.
+Old flights run out of time. The free complaint schemes take the last six years, five if you live in Scotland, and need your complaint within 12 months of the airline's final reply ([CAA, ADR, checked 22 Dec 2026](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/)). The CAA's own team won't take one with less than a year left to go to court ([CAA, checked 22 Dec 2026](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-the-caa-can-help/)). Old emails may be gone, so older flights can be harder to prove.
 
 -
 
@@ -122,7 +122,9 @@ You do this
 
 ## How do I get my assistant to claim?
 
-**Level 1: find every flight that might pay.** Use the words at the top of this page.
+### 1 Find every flight that might pay
+
+Use the words at the top of this page.
 
 **Connect your email** (Muse: ask "Connect my Gmail").
 
@@ -162,11 +164,11 @@ Use the airline's own claim form, with your booking reference and how late you l
 
 **Do I get anything for a 2-hour delay?**
 
-Not compensation: that needs you to land 3+ hours late. But the airline must give you food and drink, whatever caused the delay, once your flight is 2 hours late leaving (under 1,500 km), 3 hours (1,500 to 3,500 km) or 4 hours (over 3,500 km). No voucher? Ask the airline's staff. If you're delayed overnight, it must also provide a place to stay and transport to it ([CAA, checked 22 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/)).
+Not compensation: that needs you to land 3+ hours late. But the airline must give you food and drink, whatever caused the delay, once your flight is 2 hours late leaving (under 1,500 km), 3 hours (1,500 to 3,500 km) or 4 hours (over 3,500 km). No voucher? Ask the airline's staff. If you're delayed overnight, it must also provide a place to stay and transport to it ([CAA, checked 22 Dec 2026](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/)).
 
 **How far back can I claim?**
 
-Six years, or five if you live in Scotland ([CAA, checked 22 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/)). Don't leave it: the free complaint schemes need your complaint within 12 months of the airline's final reply.
+Six years, or five if you live in Scotland ([CAA, checked 22 Dec 2026](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/)). Don't leave it: the free complaint schemes need your complaint within 12 months of the airline's final reply.
 
 **Does the assistant send the claim for me?**
 
@@ -174,11 +176,11 @@ It can, if it can fill in web forms, as Muse can. The prompt tells it to show yo
 
 **What if the airline ignores me?**
 
-If you have no reply after 8 weeks, or you're unhappy with the answer, you can complain further. Many airlines belong to an ADR (alternative dispute resolution) scheme, an independent body that settles complaints. If yours doesn't, the CAA's own complaints team, called PACT, may be able to help ([CAA](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-the-caa-can-help/), checked 23 Dec).
+If you have no reply after 8 weeks, or you're unhappy with the answer, you can complain further. Many airlines belong to an ADR (alternative dispute resolution) scheme, an independent body that settles complaints. If yours doesn't, the CAA's own complaints team, called PACT, may be able to help ([CAA](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-the-caa-can-help/), checked 23 Dec 2026).
 
 **Do I need Muse?**
 
-No. The list near the top shows which AI can do each part. We use Muse, Meta's AI assistant, free in the UK.
+No. The section "Which AI can do this?" shows which AI can do each part. We use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 

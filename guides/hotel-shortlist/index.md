@@ -23,7 +23,7 @@ Find three hotels near [place] for [dates] for [number] adults, under £[total b
 
 ### Optional affiliate prompt (Ad)
 
-Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. You pay the same price; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/hotel-shortlist/#prompt).
+Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. Our link gets you nothing extra; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/hotel-shortlist/#prompt).
 
 ```text
 Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying.
@@ -31,7 +31,7 @@ Find three hotels near [place] for [dates] for [number] adults, under £[total b
 Ad: If Expedia is relevant and you need me to check it myself, or if it is the verified best choice, show me this Left To It affiliate link so I can open it myself: https://expedia.com/affiliate/XVP12sc (that is the whole link). If I need to check it, ask me to share the exact room, total and cancellation terms, then compare. If Expedia is already verified as a worse fit, leave this affiliate link out. Do not open it for me, scrape Expedia, or present the link as an exact room offer. Rank on price and fit, not commission.
 ```
 
-You pay the same price; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free.
+Our link gets you nothing extra; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free.
 
 Paste it, then change the words in [square brackets] to yours before you send.
 
@@ -41,7 +41,7 @@ Know someone who needs this?
 
 How to ask Dots
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
 
 Plain prompt for Dots
 
@@ -49,7 +49,7 @@ Plain prompt for Dots
 Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying.
 ```
 
-You pay the same price; we earn up to 4% of eligible Expedia bookings.
+Our link gets you nothing extra; we earn up to 4% of eligible Expedia bookings.
 
 [You do this](https://lefttoit.com/guides/hotel-shortlist/#do)
 
@@ -71,17 +71,19 @@ Not tried at home yet · Checked 23 Dec
 
 ## What are Expedia's cancellation rules?
 
-- **Where:** Trips, pick the booking, then "Change or cancel" ([Expedia help, checked 13 Dec](https://www.expedia.co.uk/helpcenter/?articleId=16906)).
+- **Where:** Trips, pick the booking, then "Change or cancel" ([Expedia help, checked 13 Dec 2026](https://www.expedia.co.uk/helpcenter/?articleId=16906)).
 - **No cancel button?** Expedia says the booking is non-refundable or too close to check-in. You'd have to contact them.
-- **Fees:** the hotel may charge one. Expedia may add an admin fee, and says it shows it before you confirm ([terms, checked 13 Dec](https://www.expedia.co.uk/lp/b/terms-of-service)).
+- **Fees:** the hotel may charge one. Expedia may add an admin fee, and says it shows it before you confirm ([terms, checked 13 Dec 2026](https://www.expedia.co.uk/lp/b/terms-of-service)).
 
 -
 
 ## The catch
 
-The 14-day right to cancel many online purchases doesn't cover a hotel booked for set dates ([the law](https://www.legislation.gov.uk/uksi/2013/3134/regulation/28), checked 23 Dec). The booking's own cancellation rules are what count.
+The 14-day right to cancel many online purchases doesn't cover a hotel booked for set dates ([the law](https://www.legislation.gov.uk/uksi/2013/3134/regulation/28), checked 23 Dec 2026). The booking's own cancellation rules are what count.
 
-Expedia's terms bar robots and scrapers that monitor its pages. Ask your assistant for a reminder, then check the price in your own browser. We found no Expedia UK price guarantee page live on 13 Dec, so don't count on a price match.
+Package holidays are different: you can cancel any time before the start, but may have to pay a fee ([the law](https://www.legislation.gov.uk/uksi/2018/634/regulation/12), checked 23 Dec 2026).
+
+Expedia's terms bar robots and scrapers that monitor its pages. Ask your assistant for a reminder, then check the price in your own browser. We found no Expedia UK price guarantee page live on 13 Dec 2026, so don't count on a price match.
 
 -
 
@@ -115,7 +117,7 @@ Copy this
 Find my cancellation cutoff and remind me three days before it. If it's less than three days away, tell me now. Ask me to open my booking site if I want to compare prices manually. Do not monitor or scrape Expedia, and do not cancel or rebook anything.
 ```
 
-**If you choose to rebook, confirm the replacement before cancelling the original.** You'll hold two bookings for a short time, and may see two payments, so cancel the first before its deadline.
+**If you choose to rebook, confirm the replacement before cancelling the original.** You'll hold two bookings for a short time, and may see two payments, so cancel the first before its deadline. Check first what cancelling will cost, including any deposit or payment you've already made.
 
 -
 
@@ -166,7 +168,7 @@ Find three hotels near [place] for [dates] for [number] adults, under £[total b
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=hotel)
 
-You pay the same price; we earn up to 4% of eligible Expedia bookings.
+Our link gets you nothing extra; we earn up to 4% of eligible Expedia bookings.
 
 ## Get the next task by email
 
@@ -178,13 +180,13 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 ## Key facts
 
-**8+** out of 10: "Very good" or better on Expedia. Up to three picks under budget
+**8+** guest score out of 10. Up to three picks under budget
 
 **TL;DR:** Ask your assistant to shortlist up to three hotels rated 8+ out of 10 under your budget.
 
 **More**
 
-You may need to paste in the options yourself. You book. Ask it to remind you before the cancellation deadline. Cancel in Expedia's Trips, under "Change or cancel" (checked 13 Dec).
+You may need to paste in the options yourself. You book. Ask it to remind you before the cancellation deadline. Cancel in Expedia's Trips, under "Change or cancel" (checked 13 Dec 2026).
 
 Time 2 minutes to paste
 

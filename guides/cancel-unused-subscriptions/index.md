@@ -25,7 +25,7 @@ Know someone who needs this?
 
 How to ask Dots
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
 
 Copy for Dots
 
@@ -49,7 +49,7 @@ Updated 23 Dec 2026
 
 Then send this as a follow-up: "Include free trials I haven't been charged for yet, and add any sign I've used each one."
 
-**How to use it:** copy the words above, paste them into your AI assistant and send. It needs to be able to read your email. Then you pick what goes.
+**How to use it:** copy the prompt at the top of the page, paste it into your AI assistant and send. Send the follow-up once you have the list. It needs to be able to read your email. Then you pick what goes.
 
 Emails don't show everything. Check your bank statement too, and tell your assistant about any you've already cancelled.
 
@@ -71,19 +71,19 @@ The problem
 
 The government estimates £1.6 billion a year goes on unwanted subscriptions, about 5.8% of active ones.
 
-Source: [GOV.UK](https://www.gov.uk/government/consultations/consultation-on-the-implementation-of-the-new-subscription-contracts-regime/outcome/government-response-to-consultation-on-the-implementation-of-the-new-subscription-contracts-regime-web-accessible-version), checked 13 Dec.
+Source: [GOV.UK](https://www.gov.uk/government/consultations/consultation-on-the-implementation-of-the-new-subscription-contracts-regime/outcome/government-response-to-consultation-on-the-implementation-of-the-new-subscription-contracts-regime-web-accessible-version), checked 13 Dec 2026.
 
 -
 
 ## What changes from 1 January 2027?
 
-New subscription rules apply from 1 January 2027 ([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2026/1275/regulation/1/made), checked 13 Dec). The government says that from then firms must:
+New subscription rules apply from 1 January 2027 ([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2026/1275/regulation/1/made), checked 13 Dec 2026). The government says that from then firms must:
 
 - send reminders, especially before a trial or a 12-month-plus contract renews;
 - make leaving straightforward, and online if you joined online;
 - give you 14 days to change your mind after a trial or a 12-month-plus renewal.
 
-**They only cover subscriptions you sign up to on or after 1 January 2027.** Ones you already have aren't covered, even if they renew after that date ([GOV.UK guidance](https://assets.publishing.service.gov.uk/media/6acf97da2de3184ccf8b814e/subscription-contracts-rules-guidance.pdf), checked 22 Dec). For those, set your own reminders, or ask an always-on assistant to watch them.
+**They only cover subscriptions you sign up to on or after 1 January 2027.** Ones you already have aren't covered, even if they renew after that date ([GOV.UK guidance](https://assets.publishing.service.gov.uk/media/6acf97da2de3184ccf8b814e/subscription-contracts-rules-guidance.pdf), checked 22 Dec 2026). For those, set your own reminders, or ask an always-on assistant to watch them.
 
 Some contracts are left out whenever you sign up, including phone and broadband, energy and water, insurance, and memberships of cultural and heritage charities (same guidance, section 3).
 

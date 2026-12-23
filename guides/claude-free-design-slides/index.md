@@ -105,7 +105,7 @@ The free plan uses Claude's everyday models, called Sonnet and Haiku, with usage
 
 ## How it compares
 
-ChatGPT and Gemini can also make images and documents, and Microsoft's November update for business users says Copilot can create and edit real Word, Excel and PowerPoint files. Claude lists Design, Slides and Docs on its free plan; we haven't yet checked what the others charge for the same thing. For the £20 plans side by side, see [ChatGPT vs Claude vs Gemini](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/).
+ChatGPT and Gemini can also make images and documents, and Microsoft's November 2026 update for business users says Copilot can create and edit real Word, Excel and PowerPoint files. Claude lists Design, Slides and Docs on its free plan; we haven't yet checked what the others charge for the same thing. For the £20 plans side by side, see [ChatGPT vs Claude vs Gemini](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/).
 
 -
 

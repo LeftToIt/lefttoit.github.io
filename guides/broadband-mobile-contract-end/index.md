@@ -27,7 +27,7 @@ Know someone who needs this?
 
 How to ask Dots
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
 
 Copy for Dots
 
@@ -137,7 +137,7 @@ My postcode is [your postcode]. My [broadband or mobile] is with [provider]. I p
 
 **Broadband:** once you approve the deal, ask your assistant to place the order if it can use the provider’s checkout. One Touch Switch means the new provider moves you, so you don't call the old one. Your old service should stop by itself once the new one works ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-broadband-provider), checked 22 Dec 2026).
 
-**Mobile:** text PAC to 65075 to keep your number, or STAC to 75075 for a new one. The code comes within a minute and lasts 30 days.
+**Mobile:** text PAC to 65075 to keep your number, or STAC to 75075 for a new one. The code comes within a minute and lasts 30 days. Give it to your new provider, which arranges the switch.
 
 **Copy this into the same chat,** so it knows which deal you picked:
 
@@ -165,7 +165,7 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** up to £50 when you order through our Vodafone link (Vodafone's page, checked 22 Dec 2026), or £20 on a 12 or 24-month SIM through our Three link (Three's terms, checked 23 Dec 2026).
+- **You:** up to £50 when you order through our Vodafone link (Vodafone's page, checked 22 Dec 2026), or £20 on a 12 or 24-month SIM through our Three link. Three's terms also list £40 each on home broadband, mobile broadband and pay monthly phones ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
 - **Us:** the same amount. That's why this is an ad.
 
 -

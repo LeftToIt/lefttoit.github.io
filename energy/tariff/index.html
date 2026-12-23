@@ -743,7 +743,7 @@ function switchPlan(rows,erows,imp,exp,bopt,sum,grows){
 }
 // Flux Export only comes with Flux import; every other import goes with the best non-Flux export.
 // Top 3 rows show; the rest go under a "Show all" drop-down (site-wide .lti-showall pattern).
-// every answer leads to an action: each tariff row links to its own Octopus page (plain link, no referral). Pages checked 13 Dec.
+// every answer leads to an action: each tariff row links to its own Octopus page (plain link, no referral). Pages checked 13 Dec 2026.
 function octoUrl(code){code=code||'';var m=[[/^AGILE/,'smart/agile/'],[/^INTELLI-FLUX|^FLUX/,'smart/flux/'],[/^INTELLI/,'smart/intelligent-octopus-go/'],[/^COSY/,'smart/cosy-octopus/'],[/^SILVER|TRACKER/,'smart/tracker/']];
 for(var i=0;i<m.length;i++)if(m[i][0].test(code))return 'https://octopus.energy/'+m[i][1];return 'https://octopus.energy/tariffs/'}
 function swLink(r){return '<br><a class="sw" href="'+octoUrl(r.code)+'" rel="noopener" target="_blank">Switch to this tariff \u2192</a>'}

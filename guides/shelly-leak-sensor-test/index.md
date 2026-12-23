@@ -29,19 +29,19 @@ Use only what I paste. Don’t open links, sign in, or change or control any dev
 
 Know someone who needs this?
 
-Use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs. First take out names, addresses, phone numbers, network names and device ID numbers.
+Run the test below first, then use the prompt with your own assistant, such as ChatGPT, and give it only the readings or notes the task needs. First take out names, addresses, phone numbers, network names and device ID numbers.
 
 A sensor that beeps under the sink has only told you about the sensor. It doesn’t tell you the message reached your phone. The test is one supervised alarm: someone is there, the sensing cable is made damp on purpose, and you watch for the notification to arrive. If it doesn’t, you’ve found the gap before a leak does.
 
-The [Shelly Flood Gen4](https://www.shelly.com/blogs/documentation/shelly-flood-gen4) has a sensing cable and an onboard alarm. We want to check the whole route, from the sensor under the sink to the notification we’d actually notice. **We haven’t run this test at our house yet.**
+The [Shelly Flood Gen4](https://www.shelly.com/blogs/documentation/shelly-flood-gen4) has a sensing cable and an onboard alarm. We want to check the whole route, from the sensor under the sink to the notification we’d actually notice. **We haven’t run this test at our house yet (December 2026).**
 
 -
 
 ## Check that the message arrives
 
-- **Set off the cable, not the box.** Shelly’s online guide has no test steps, so check the leaflet in the box first. If it has none either, our suggestion: unclip a short length of the sensing cable, keep the main unit well away and dry, and touch the cable to a damp cloth on a plate for at least five seconds, because the sensor checks every five. In the Shelly app, make sure the alarm is not set to Rain (no alarm) or Economic (buzzer off). Check State hold time too: it's zero by default, but if you've raised it, the alert can wait up to 60 seconds ([Shelly](https://www.shelly.com/blogs/documentation/shelly-flood-gen4), checked 23 Dec). Keep the cable damp for longer than that. Have someone there to witness it. Don’t pour water under the sink. Verify what happens at the sensor and whether the expected message arrives on your phone.
-- **Keep the alarm rule simple.** If your chosen connection exposes a leak state in Home Assistant, use it for a fixed notification like “Water detected under the kitchen sink. Check it now.” If Home Assistant doesn’t see a leak state, use the manufacturer’s supported alert route and test that instead. The alert should work without a language model. A local rule doesn’t make a phone notification internet-independent. Verify both parts on your own setup.
-- **Read battery, last contact and last successful test together.** Check what your connection exposes and how often it normally reports. No leak events is normal. An old battery reading or a gap in the history is a reason to investigate or retest, not proof it’s offline. [Shelly device settings guide](https://www.shelly.com/blogs/documentation/shelly-flood-gen4-device-smart-control)
+- **Set off the cable, not the box.** Shelly’s online guide has no test steps, so check the leaflet in the box first. If it has none either, our suggestion: unclip a short length of the sensing cable, keep the main unit well away and dry, and touch the cable to a damp cloth on a plate for at least five seconds, because the sensor checks every five. In the Shelly app, make sure the alarm is not set to Rain (no alarm) or Economic (buzzer off). Check State hold time too: it's zero by default, but if you've raised it, the alert can wait up to 60 seconds ([Shelly](https://www.shelly.com/blogs/documentation/shelly-flood-gen4), checked 23 Dec 2026). Keep the cable damp for longer than that. Have someone there to witness it. Don’t pour water under the sink. Verify what happens at the sensor and whether the expected message arrives on your phone.
+- **Keep the alarm rule simple.** Home Assistant is free software that runs smart home devices from a small computer at home. If you use it and it shows when the sensor finds a leak, set it to send you a fixed message, like “Water detected under the kitchen sink. Check it now.” If you don’t use it, or it doesn’t show leaks, use the Shelly app’s own alert and test that instead. The alert shouldn’t depend on an AI assistant. The message may still need the internet to reach your phone, so test that too.
+- **Read battery, last contact and last successful test together.** Check what your connection exposes and how often it normally reports. No leak events is normal. An old battery reading or a gap in the history is a reason to investigate or retest, not proof it’s offline. Shelly’s [device settings guide](https://www.shelly.com/blogs/documentation/shelly-flood-gen4-device-smart-control) shows where to look in its app.
 
 After the test, paste the sensor and notification records and your notes into your AI assistant. It checks them step by step: did the sensor detect water, was a notification sent, did your phone receive it. It also reads the battery and last-contact records. It checks the evidence you give it; the alert itself doesn't depend on it.
 
@@ -79,7 +79,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 ## What to do next
 
-Arrange one supervised test and check what reaches your phone. [Next: Go back to the smart-light plan](https://lefttoit.com/guides/shelly-keep-your-light-switches/).
+Arrange one supervised test and check what reaches your phone. [Next: Start with one light switch](https://lefttoit.com/guides/shelly-keep-your-light-switches/).
 
 Updated 23 Dec 2026
 

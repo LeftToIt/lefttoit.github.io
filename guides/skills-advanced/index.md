@@ -49,7 +49,7 @@ Take one answer that matters, have a different AI service check it without seein
 
 Know someone who needs this?
 
-Two assistants can make the same mistake. These three free files ask Claude to check its work and say what it could not verify. Start with the second opinion:
+Two assistants can make the same mistake. These three free files ask Claude to check its work and say what it could not verify. The first one is second-opinion.
 
 Updated 23 Dec 2026
 
@@ -69,7 +69,7 @@ Updated 23 Dec 2026
 
 [Use a skill file](https://lefttoit.com/guides/skills-advanced/#how-do-i-use-a-skill-file)
 
-[Money skills](https://lefttoit.com/guides/skills-advanced/#next-start-with-the-money-skills)
+[Everyday tasks](https://lefttoit.com/guides/skills-advanced/#next-free-files-for-everyday-tasks)
 
 [Ask your own assistant](https://lefttoit.com/guides/skills-advanced/#ask-your-own-assistant)
 
@@ -103,7 +103,7 @@ In a plain chat, Claude cannot send your question to another AI. You open a diff
 
 All three ask an AI assistant to check its work and say what it could not verify. Two of them tell it to get your approval first. If you have already left, away-queue has it start anyway, only read and draft, and say so. Copy one into any chat, or download it for Claude or Codex.
 
-There is a way to prepare a list of tasks while you are away, a way to get a second opinion on an answer that matters, and a way to split a big task into checked pieces. None of them is about one subject, so you can try them on money admin, planning or research. They sit alongside our [seven money skills](https://lefttoit.com/guides/skills/).
+There is a way to prepare a list of tasks while you are away, a way to get a second opinion on an answer that matters, and a way to split a big task into checked pieces. None of them is about one subject, so you can try them on money admin, planning or research. They sit alongside [our free skill files](https://lefttoit.com/guides/skills/).
 
 Between them they teach four habits that are meant to stop an assistant guessing: get a plan you approve first, check each step before the next, settle facts on the official page, and finish with one honest report that says what is not verified.
 
@@ -216,7 +216,7 @@ The clearest gain was split-and-check. Without the file, neither assistant waite
 
 Read the scores with care. We wrote the checks, and some of them look for habits the files ask for, so a file should score well on them. It is a small test on one made-up task per file, and a higher score does not prove a better answer.
 
-We ran earlier versions of these three files once each in OpenAI Codex, but we have not yet run the current versions there, so we make no claim for them. We have not run them in Gemini CLI or the ChatGPT app. If one does not load there, tell us.
+We ran earlier versions of these three files once each in OpenAI Codex, but we have not yet run the current versions there, so we make no claim for them. We have not run them in Gemini CLI or the ChatGPT app. If one does not load there, email [hello@lefttoit.com](mailto:hello@lefttoit.com).
 
 -
 
@@ -224,10 +224,10 @@ You do this
 
 ## How do I use a skill file?
 
-Download all three as one [zip](https://lefttoit.com/guides/skills/left-to-it-advanced-skills.zip), or copy the text of the one you want. The steps are the same as for our money skills, which we read from each maker's own documentation on 21 December 2026.
+Download all three as one [zip](https://lefttoit.com/guides/skills/left-to-it-advanced-skills.zip), or copy the text of the one you want. The steps are the same as for our other skill files, which we read from each maker's own documentation on 21 December 2026.
 
 - **Any chat:** copy the text, paste it in, then say "use this on" and your task.
-- **Claude (claude.ai):** download the zip for the one skill you want (the link beside each file above). In Settings, then Capabilities, switch on code execution. Then open Plugins, Add, Upload plugin, and choose the zip. If your menu says Customize instead, open Customize, Skills, +, Create skill, Upload a skill.
+- **Claude (claude.ai):** download the zip for the one skill you want (the link beside each file above). In Settings, then Capabilities, switch on "Code execution and file creation" (newer menus call it "Create and edit files"). Then open Plugins, Add, Upload plugin, and choose the zip. If your menu says Customize instead, open Customize, Skills, +, Create skill, Upload a skill.
 - **Claude Code:** put the folder in ~/.claude/skills/, then ask for the skill by name.
 - **OpenAI Codex:** put the folder in your project's skills folder ([OpenAI's Codex skills page](https://developers.openai.com/codex/skills) gives the exact place), then ask for the skill by name. That is how we ran the earlier versions.
 
@@ -235,9 +235,9 @@ Download all three as one [zip](https://lefttoit.com/guides/skills/left-to-it-ad
 
 You decide
 
-## Next: start with the money skills
+## Next: free files for everyday tasks
 
-All three files are free, carry no paid links, and can be copied or downloaded. The [seven money skills](https://lefttoit.com/guides/skills/) cover Delay Repay, flight claims, subscriptions, renewals, energy, money you are owed and expiring points and vouchers, each with its own Copy box.
+All three files are free, carry no paid links, and can be copied or downloaded. [Our free skill files](https://lefttoit.com/guides/skills/) cover everyday tasks, such as Delay Repay, flight claims, subscriptions, renewals and energy bills.
 
 Written with Claude, Anthropic's AI assistant. The test results are from our own runs.
 

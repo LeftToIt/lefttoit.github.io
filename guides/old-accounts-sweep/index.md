@@ -25,7 +25,7 @@ Know someone who needs this?
 
 How to ask Dots
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
 
 Copy for Dots
 
@@ -67,15 +67,13 @@ Copy this
 For these accounts: [names from the list], find each company's own delete-account or close-account page on its website (not a link from an email). Give me the link and the steps. Warn me what I could lose with each one, such as a balance, points, a live subscription, photos or receipts. If a site has no delete option, draft a short data deletion request under UK GDPR I can send from its contact page. Don't sign in, close anything or send anything. Check in with me when it's ready.
 ```
 
-You do the closing. Before you do, cancel any live subscription, spend or withdraw any balance, and save photos and receipts you need.
+You do the closing. Closing an account may not stop its payments, so cancel any live subscription first and check the payments have ended. Then spend or withdraw any balance, and save photos and receipts you need.
 
-If you send a deletion request, the firm has one calendar month to respond, and can take up to two more in some cases. It can refuse in some cases, such as when the law makes it keep records ([ICO](https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted/), checked 23 Dec).
+You can send a deletion request to any part of the firm. If you do, the firm has one calendar month to respond, and can take up to two more in some cases. It can refuse in some cases, such as when the law makes it keep records ([ICO](https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted/), checked 23 Dec 2026).
 
 ### 3 Keep your real address off the next one
 
-An email alias is a forwarding address you give a site instead of your own. If it starts getting spam or turns up in a breach, you switch that one alias off. Apple (Hide My Email, with iCloud+ or when you use Sign in with Apple), Firefox Relay and Proton Pass all do this. Proton Pass Plus gives unlimited aliases; its free plan has fewer (Ad: [our Proton link](https://pr.tn/ref/BMQHJP2E)
-
-[or go to Proton directly](https://proton.me/), prices on Proton's page).
+An email alias is a forwarding address you give a site instead of your own. If it starts getting spam or turns up in a breach, you switch that one alias off. Move any account you still use to another address first, because password resets sent to that alias stop too. Apple (Hide My Email, with iCloud+ or when you use Sign in with Apple), Firefox Relay and Proton Pass all do this. The free plans give you 5 with Firefox Relay ([Firefox](https://relay.firefox.com/), checked 23 Dec 2026) and 10 with Proton Pass ([Proton's prices](https://proton.me/pass/pricing), checked 23 Dec 2026). Proton Pass Plus gives unlimited aliases (Ad: [our Proton link](https://pr.tn/ref/BMQHJP2E)).
 
 -
 

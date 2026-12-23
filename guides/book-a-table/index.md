@@ -31,7 +31,7 @@ Updated 23 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/book-a-table/#prompt)
 
-**Short answer:** Use an assistant to shortlist restaurants, but book the table yourself. OpenTable's rules don't allow AI assistants to search or use its site unless it has agreed to it. We haven't checked other booking sites' terms, and we haven't tried these prompts yet.
+**Short answer:** Use an assistant to shortlist restaurants, but book the table yourself. OpenTable's rules don't allow AI assistants to search or use its site unless it has agreed to it. We haven't checked other booking sites' terms, and we haven't tried these prompts on real restaurants yet. We tested the first one once, in Claude, with made-up restaurant details pasted in.
 
 Source: [OpenTable UK terms of use](https://www.opentable.co.uk/c/legal/terms-and-conditions/), section 13, checked 22 Dec 2026.
 
@@ -76,7 +76,7 @@ Yes, if your assistant can read your calendar. If it can't, paste in the dates.
 Copy this
 
 ```
-Look through my calendar for the next two months for birthdays, anniversaries and nights out with no table booked. List them with their dates and ask me which ones need a restaurant. For each one I pick, find three places using the restaurants' own websites, not booking sites. Don't book or contact anyone: I'll do that.
+Look through my calendar, or the dates I paste below, for the next two months for birthdays, anniversaries and nights out with no table booked. List them with their dates and ask me which ones need a restaurant. For each one I pick, find three places using the restaurants' own websites, not booking sites. Don't book or contact anyone: I'll do that.
 ```
 
 -
@@ -115,7 +115,7 @@ OpenTable doesn't let AI assistants use its site without permission. The restaur
 
 **What if it can't find something, or can't use my calendar?**
 
-The prompts tell it to say so. Ring the restaurant for the missing fact, and add the booking to your calendar yourself.
+The first two prompts tell it to say so. Ring the restaurant for the missing fact, and add the booking to your calendar yourself.
 
 **Do I need Muse?**
 

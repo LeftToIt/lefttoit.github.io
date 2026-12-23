@@ -33,7 +33,7 @@ Use the prompt with your own assistant, such as ChatGPT, and give it only the re
 
 We’d like to know whether our bathroom clears quicker with the extractor running longer or the window open a crack. A steamy mirror tells us what’s happening now. It doesn’t tell us which option gets the room back to normal sooner.
 
-A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) can give you temperature and humidity readings to compare. **This is a test plan, not a result from our house.** The sensor does the measuring. Your AI assistant does the comparing: in the Shelly app, open the sensor’s humidity chart and tap Export .csv, then attach that file with your notes from each shower, and it works out which option got humidity back to normal sooner. **Check that file after the first shower:** if the readings are too far apart to compare, change the setting below before you go on. It reads only what you paste. It doesn't control the fan, the window or anything else.
+A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) can give you temperature and humidity readings to compare. **This is a test plan, not a result from our house.** The sensor does the measuring. Your AI assistant does the comparing: in the Shelly app, open the sensor’s humidity chart, choose the time interval and date above it, tap Export .csv, then attach that file with your notes from each shower, and it works out which option got humidity back to normal sooner. **Change the Humidity Threshold setting below before you start, then check the file after the first shower.** If the readings are still too far apart to compare, use the sensor’s Activity log in the app, or write down the reading on its screen every five minutes. Your assistant reads only what you paste or attach. It doesn't control the fan, the window or anything else.
 
 -
 
@@ -43,13 +43,13 @@ A [Shelly H&T Gen3](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3) 
 - **Record humidity before each shower.** Note the shower’s approximate length, when it ends and what you did afterwards. For one set of trials, run the extractor for longer using its existing controls, with the window shut. For another, keep the extractor on its normal run and open the window a crack, if that’s safe. Keep everything else the same, so the only difference is the fan or the window.
 - **Repeat each option.** Compare showers of roughly the same length in similar conditions. Use the same rule as the prompt: the time until humidity is back within five percentage points of its pre-shower level. The option that gets there sooner on repeat showers wins. If there was no observed return during the trial, say so rather than guessing.
 
-On batteries, the Shelly H&T Gen3 normally sends a reading only when humidity changes by 5%, the temperature changes by 0.5 °C or two hours have passed ([Shelly](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3), checked 23 Dec). That is too coarse for this test. Before you start, open the sensor’s settings in the Shelly app and set Humidity Threshold to 1. This may use the batteries faster. If the room still recovered between two readings, give a time range instead of an exact minute. This is a comparison of ventilation habits, not a diagnosis of damp or mould.
+On batteries, the Shelly H&T Gen3 normally sends a reading only when humidity changes by 5%, the temperature changes by 0.5 °C or two hours have passed ([Shelly](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3), checked 23 Dec 2026). That is too coarse for this test. Before you start, open the sensor’s settings in the Shelly app and set Humidity Threshold to 1, the lowest it goes ([Shelly app guide](https://www.shelly.com/blogs/documentation/shelly-h-t-gen3-device-smart-control), checked 23 Dec 2026). This may use the batteries faster. If the room still recovered between two readings, give a time range instead of an exact minute. This is a comparison of ventilation habits, not a diagnosis of damp or mould.
 
 ## FAQ
 
 **What clears bathroom steam fastest, the extractor or an open window?**
 
-Compare how long humidity takes to return to its pre-shower level across several similar showers with each option.
+It depends on your bathroom, so test both. Compare how long humidity takes to return to its pre-shower level across several similar showers with each option.
 
 **Where should the humidity sensor go?**
 

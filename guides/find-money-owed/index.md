@@ -25,7 +25,7 @@ Know someone who needs this?
 
 How to ask Dots
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
+ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
 
 Copy for Dots
 
@@ -45,7 +45,7 @@ Make this an ongoing dot and run it now, then again every week. Search my connec
 
 [Key facts](https://lefttoit.com/guides/find-money-owed/#facts)
 
-Muse, Meta's AI assistant, offered to search our email for money we were owed. It found £54.96 of train delay pay, now paid. Try yours:
+Muse, Meta's AI assistant, offered to search our email for money we were owed. It found £54.96 of train delay pay, now paid. Use this prompt to try yours.
 
 Updated 23 Dec 2026
 
@@ -65,7 +65,7 @@ Each line comes with the amount, the email that proves it and any deadline.
 | TopCashback | Cashback balance | £8.52 | Paid out to our bank (sent 10 Dec 2026) | Not on record |
 | Southern | Delay Repay | £5.00 | Paid into our bank | Not on record |
 
-Only the £54.96 is recorded as Muse's find. The other two are our own money back too. These are one person's results.
+Only the £54.96 is recorded as Muse's find. The other two are our own money back too. These are our own results; yours will differ.
 
 -
 
@@ -106,9 +106,11 @@ You do this
 
 ## How do I set it up to find money I'm owed?
 
-**Level 1: one search, right now.** Use the words at the top of this page.
+### 1 One search, right now
 
-**Connect your email** (Muse: ask "Connect my Gmail", or Settings, Connectors). Another assistant may manage the one-off search if it can read your email; we have only tested Muse.
+Use the words at the top of this page.
+
+**Connect your email** (Muse: ask "Connect my Gmail", or Settings, Connectors). Another assistant may manage the one-off search if it can read your email. We have only tested Muse on a real inbox. We also tried the prompt once in Claude, with made-up emails pasted in.
 
 **Pick what to chase.** Ask it to draft each claim, and read it before anything is sent.
 
@@ -152,6 +154,8 @@ Check it
 
 The prompts tell it to file and share nothing without your yes. You can disconnect your email any time.
 
+**Watch for fake refund emails.** Scammers send messages offering a refund to get your personal or card details. HMRC says not to open links in a text offering a tax refund ([HMRC](https://www.gov.uk/government/publications/phishing-and-bogus-emails-hm-revenue-and-customs-examples/phishing-emails-and-bogus-contact-hm-revenue-and-customs-examples), checked 23 Dec 2026). For any refund, go to the company's own website yourself and check there.
+
 -
 
 You decide
@@ -172,11 +176,11 @@ The prompts tell it not to without your approval. Read each claim first.
 
 **Do I need Muse?**
 
-Probably not for the one-off search, but we have only tested Muse, which is free in the UK.
+Probably not for the one-off search, but we have only tested Muse on a real inbox. It is free in the UK.
 
 **What if it finds nothing?**
 
-It found nothing in the email it searched. If you set up step 2, it checks trains again each week and the rest each month.
+It found nothing in the email it searched. If you set up Level 2, it checks trains again each week and the rest each month.
 
 **How far back should it look?**
 
