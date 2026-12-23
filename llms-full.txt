@@ -2368,21 +2368,21 @@ Make this an ongoing dot and run it now, then again each month. Search my connec
 
 [Key facts](https://lefttoit.com/guides/broadband-mobile-contract-end/#facts)
 
-When does your broadband or mobile contract end? Look for your provider's end-of-contract email, text or letter: it must reach you 10 to 40 days before the end, with the price you will pay after (Ofcom, checked 22 Dec). To find out sooner, ask your provider. Nothing in your email? It may have come by text or letter: give your assistant your price and end date instead.
+When does your broadband or mobile contract end? Look for your provider's end-of-contract email, text or letter: it must reach you 10 to 40 days before the end, with the price you will pay after (Ofcom, checked 22 Dec 2026). To find out sooner, ask your provider. Nothing in your email? It may have come by text or letter: give your assistant your price and end date instead.
 
 Ad **[Vodafone through our link](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
 Updated 23 Dec 2026
 
-Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out), checked 22 Dec.
+Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out), checked 22 Dec 2026.
 
-Broadband moves with One Touch Switch: your new provider does it. Mobile moves in one working day with a free text ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider), checked 22 Dec).
+Broadband moves with One Touch Switch: your new provider does it. Mobile moves in one working day with a free text ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider), checked 22 Dec 2026).
 
 -
 
 ## What must the end-of-contract email say?
 
-Ofcom's list (checked 22 Dec):
+Ofcom's list (checked 22 Dec 2026):
 
 - When your contract ends, and any notice period.
 - What you pay now, and what you'll pay once it's up.
@@ -2400,13 +2400,13 @@ Out of contract already? Your provider must remind you every year, with its best
 - **An email address from your broadband provider.** Ask whether you keep it if you leave.
 - **Price rises written into the new contract**, in pounds and pence.
 
-Your assistant is not an Ofcom-accredited comparison site, and its search may miss deals. Ofcom lists [the accredited ones](https://www.ofcom.org.uk/phones-and-broadband/saving-money/digital-comparison-tools).
+Your assistant is not an Ofcom-accredited comparison site, and its search may miss deals. Ofcom lists [the accredited ones](https://www.ofcom.org.uk/phones-and-broadband/saving-money/price-comparison).
 
 -
 
 ## What does staying out of contract cost?
 
-For broadband, customers in contract spend on average £7 to £9 a month less than those out of contract ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/new-ofcom-research-reveals-how-to-cut-phone-and-internet-bills), published 26 Feb 2026, checked 22 Dec). It is an average, not what you will save, and it is not a figure for mobiles.
+For broadband, customers in contract spend on average £7 to £9 a month less than those out of contract ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/new-ofcom-research-reveals-how-to-cut-phone-and-internet-bills), published 26 Feb 2026, checked 22 Dec 2026). It is an average, not what you will save, and it is not a figure for mobiles.
 
 -
 
@@ -2415,8 +2415,8 @@ The problem
 ## Which AI can do this?
 
 - **An always-on assistant:** Muse, Meta's AI assistant, is free for UK adults, with optional paid plans, and can read your email if you connect it.
-- **A chat AI linked to your email:** Claude offers its Gmail connection on every plan, including free ([Claude](https://claude.com/docs/connectors/google/gmail), checked 22 Dec). Gemini can connect to Gmail on a personal Google account ([Google](https://support.google.com/gemini/table/17434654), checked 22 Dec). On ChatGPT Plus you can connect Gmail: open Settings, then Plugins. On Free or Go it may not be offered, so paste the emails in ([OpenAI](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt), checked 22 Dec).
-- **A chat AI without your email:** use the second prompt above, with your price and end date. It needs to be able to search the web.
+- **A chat AI linked to your email:** Claude offers its Gmail connection on every plan, including free ([Claude](https://claude.com/docs/connectors/google/gmail), checked 22 Dec 2026). Gemini can connect to Gmail on a personal Google account ([Google](https://support.google.com/gemini/table/17434654), checked 22 Dec 2026). On ChatGPT Plus you can connect Gmail: open Settings, then Plugins. On Free or Go it may not be offered, so paste the emails in ([OpenAI](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt), checked 22 Dec 2026).
+- **A chat AI without your email:** use the second prompt under Level 1, with your price and end date. It needs to be able to search the web.
 
 -
 
@@ -2430,9 +2430,9 @@ Lightning Fibre serves parts of the South East, including Eastbourne and Hasting
 
 Yes. If your phone is paid off, [compare SIMs for an ended contract](https://lefttoit.com/phone/contract-ended/). Ask your assistant for the actual bills, average monthly cost and minimum term. Sign in or place the order yourself if your provider needs you to.
 
-**Taking a new SIM? Check cashback first. It can pay more than our Three link, and about the same as our Vodafone link.** TopCashback, a free cashback site, lists £42 to £82 on Three's 12 and 24-month SIMs ([rates](https://www.topcashback.co.uk/three-sim-contracts/)) and £32 to £50 on Vodafone SIMs ([rates](https://www.topcashback.co.uk/vodafone-sim-only/)) for people new to Three or Vodafone (checked 23 Dec). It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
+**Taking a new SIM? Check cashback first. It can pay more than our Three link, and about the same as our Vodafone link.** TopCashback, a free cashback site, lists £42 to £82 on Three's 12 and 24-month SIMs ([rates](https://www.topcashback.co.uk/three-sim-contracts/)) and £32 to £50 on Vodafone SIMs ([rates](https://www.topcashback.co.uk/vodafone-sim-only/)) for people new to Three or Vodafone (checked 23 Dec 2026). It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
 
-Ad: looking at Three for the SIM? [£20 each on a 12 or 24-month SIM through our link](https://aklam.io/qg8821fc), or [go to Three directly](https://www.three.co.uk/). New customers; you need a PayPal or bank account for the cash, and it can't be added to an order you've already placed ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 22 Dec).
+Ad: looking at Three for the SIM? [£20 each on a 12 or 24-month SIM through our link](https://aklam.io/qg8821fc), or [go to Three directly](https://www.three.co.uk/). New customers; you need a PayPal or bank account for the cash, and it can't be added to an order you've already placed ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
 
 -
 
@@ -2458,9 +2458,11 @@ My postcode is [your postcode]. My [broadband or mobile] is with [provider]. I p
 
 **Check the end date first.** If your minimum term hasn't ended, leaving can cost an early exit fee: [work out yours](https://lefttoit.com/guides/leaving-contract-fees/).
 
-**Broadband:** once you approve the deal, ask your assistant to place the order if it can use the provider’s checkout. One Touch Switch means the new provider moves you, so you don't call the old one. Your old service should stop by itself once the new one works ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-broadband-provider), checked 22 Dec).
+**Broadband:** once you approve the deal, ask your assistant to place the order if it can use the provider’s checkout. One Touch Switch means the new provider moves you, so you don't call the old one. Your old service should stop by itself once the new one works ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-broadband-provider), checked 22 Dec 2026).
 
 **Mobile:** text PAC to 65075 to keep your number, or STAC to 75075 for a new one. The code comes within a minute and lasts 30 days.
+
+**Copy this into the same chat,** so it knows which deal you picked:
 
 Copy this
 
@@ -2474,7 +2476,7 @@ Switching to Vodafone? Ad: [Vodafone through our link](https://aklam.io/ke1R4CuM
 
 This one needs an always-on assistant that can read your email, such as Meta's Muse. An ordinary chat only checks when you ask.
 
-Copy this
+Copy this into the same chat as Level 1
 
 ```
 From now on, whenever a broadband or mobile end-of-contract email or annual best-deal notice arrives, tell me the end date and both prices, find three cheaper deals as above, and check in with me before switching anything. Tell me now that this is set up.
@@ -2486,7 +2488,7 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** up to £50 when you order through our Vodafone link (Vodafone's page, checked 22 Dec), or £20 on a 12 or 24-month SIM through our Three link (Three's terms, checked 23 Dec).
+- **You:** up to £50 when you order through our Vodafone link (Vodafone's page, checked 22 Dec 2026), or £20 on a 12 or 24-month SIM through our Three link (Three's terms, checked 23 Dec 2026).
 - **Us:** the same amount. That's why this is an ad.
 
 -
@@ -2505,7 +2507,7 @@ Not with One Touch Switch. Bundled TV may need cancelling with them.
 
 **Will I lose service while I switch?**
 
-Any gap should be short. Ofcom says your provider must compensate you if you are without service for more than one working day.
+Any gap should last no longer than one working day. If a broadband gap lasts longer, Ofcom says your provider must compensate you. For mobile, it says providers may need to.
 
 **Can my old mobile provider charge me after I leave?**
 
@@ -6756,10 +6758,10 @@ Copy this into your assistant
 
 Copy this
 
-I'm the only adult living at my home. My address is [your address]. Check whether I can get the 25% single person council tax discount, find my council's own form for it …
+I'm the only adult living at my home. My address is [your address]. Check whether I can get the 25% single person council tax discount, but first ask me who else lives …
 
 ```
-I'm the only adult living at my home. My address is [your address]. Check whether I can get the 25% single person council tax discount, find my council's own form for it on its website, and fill it in with my details. My council tax account number is [the number on your bill]. I have lived alone since [date]. Show me the form before you send anything.
+I'm the only adult living at my home. My address is [your address]. Check whether I can get the 25% single person council tax discount, but first ask me who else lives here, such as a lodger, a student or a grown-up child, how old they are and since when, and wait for my answer. If I can get it, find my council's own form on its website and fill it in with my details. My council tax account number is [the number on your bill]. Don't put that I live alone unless it's true, and leave blank anything I haven't told you. Show me the form and stop there: I'll check it and send it myself.
 ```
 
 Paste it, then change the words in [square brackets] to yours before you send.
@@ -6774,15 +6776,13 @@ Know someone who needs this?
 
 [Key facts](https://lefttoit.com/guides/council-tax-check/#facts)
 
-**Copy this:**
-
 Updated 23 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/council-tax-check/#prompt)
 
-Source: [GOV.UK, Council Tax: who has to pay](https://www.gov.uk/council-tax/who-has-to-pay), checked 22 Dec.
+Source: [GOV.UK, Council Tax: who has to pay](https://www.gov.uk/council-tax/who-has-to-pay), checked 22 Dec 2026.
 
-On England's average Band D bill for 2026-27 (£2,392), 25% off is £598 a year: £1,794 instead ([GOV.UK, council tax levels](https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027), checked 22 Dec). Your own saving depends on your band and council. A lower band saves less.
+On England's average Band D bill for 2026-27 (£2,392), 25% off is £598 a year: £1,794 instead ([GOV.UK, council tax levels](https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027), checked 22 Dec 2026). Your own saving depends on your band and council. A lower band saves less.
 
 -
 
@@ -6792,7 +6792,7 @@ The problem
 
 One that can open your council's website and fill in a form:
 
-- **An always-on assistant:** Muse, Meta's AI assistant, free for most everyday needs (Meta's UK launch announcement, checked 22 Dec), or ChatGPT Dots, ChatGPT's always-on assistant, on paid plans ([Tech.eu, 2 Dec](https://tech.eu/2026/12/02/openai-rolls-out-ai-assistant-dots-in-uk/)).
+- **An always-on assistant:** Muse, Meta's AI assistant, free for most everyday needs (Meta's UK launch announcement, checked 22 Dec 2026), or ChatGPT Dots, ChatGPT's always-on assistant, on paid plans ([Tech.eu, 2 Dec 2026](https://tech.eu/2026/12/02/openai-rolls-out-ai-assistant-dots-in-uk/)).
 - **An AI that uses your browser:** Claude in Chrome, on paid Claude plans ([Anthropic](https://claude.com/blog/claude-in-chrome-generally-available)).
 
 An AI that only chats or searches can explain the form, but you fill it in. Some council forms need you to sign in yourself first. You are giving an AI your home address and account number, so use one you trust.
@@ -6801,7 +6801,7 @@ An AI that only chats or searches can explain the form, but you fill it in. Some
 
 ## What do I do when the form is ready?
 
-- Check every answer, especially your name, address, account number and date.
+- Check every answer, especially who lives with you, your address, account number and dates. If the date you started living alone is blank, add it.
 - Send it yourself. You are the one declaring it is true.
 - Keep paying your bill as it stands until your council sends a new one.
 - Tell your council if anyone moves in. In England and Wales, do it within 21 days ([the regulations](https://www.legislation.gov.uk/uksi/1992/613/regulation/16)).
@@ -6822,7 +6822,7 @@ Copy this
 Check my council tax band. My address is [address]. 1) Look up my band and the bands of similar homes on my street with the GOV.UK "Check your Council Tax band" service. Similar means same type, size, age and location. 2) Tell me if similar homes sit in a lower band, with their addresses and links. 3) Tell me the risk: a challenge can move my band up as well as down. Do not start a challenge. Show me what you found and check in with me.
 ```
 
-What counts as similar (GOV.UK, checked 22 Dec): usually up to five properties like yours, judged on location, type, age and size.
+What counts as similar (GOV.UK, checked 22 Dec 2026): usually up to five properties like yours, judged on location, type, age and size.
 
 ### 2 The challenge
 
@@ -6832,7 +6832,7 @@ Copy this
 Start a council tax band challenge on the GOV.UK service using the similar homes you found. Show me the whole thing before I submit it myself. Then put a reminder in my calendar to chase it.
 ```
 
-What to expect ([GOV.UK, challenge your band](https://www.gov.uk/challenge-council-tax-band/print), checked 22 Dec):
+What to expect ([GOV.UK, challenge your band](https://www.gov.uk/challenge-council-tax-band/print), checked 22 Dec 2026):
 
 - You must keep paying while your challenge is reviewed.
 - The Valuation Office usually confirms it got it within a few days, sometimes up to 28.
@@ -6854,7 +6854,7 @@ Watch my email and calendar for changes in who lives with me: someone moving in 
 
 ## Could a band challenge make my bill go up?
 
-Yes. "Challenges have three outcomes; your band can go up, down, or stay the same" ([GOV.UK news](https://www.gov.uk/government/news/how-to-challenge-your-council-tax-band-a-step-by-step-guide), checked 22 Dec). If your band changes, nearby homes may be reviewed too ([Valuation Office blog, 3 Mar 2026](https://valuationoffice.blog.gov.uk/2026/03/03/why-your-propertys-council-tax-band-could-increase), checked 22 Dec). Your assistant should say how strong the evidence is before you go ahead.
+Yes. "Challenges have three outcomes; your band can go up, down, or stay the same" ([GOV.UK news](https://www.gov.uk/government/news/how-to-challenge-your-council-tax-band-a-step-by-step-guide), checked 22 Dec 2026). If your band changes, nearby homes may be reviewed too ([Valuation Office blog, 3 Mar 2026](https://valuationoffice.blog.gov.uk/2026/03/03/why-your-propertys-council-tax-band-could-increase), checked 22 Dec 2026). Your assistant should say how strong the evidence is before you go ahead.
 
 -
 
@@ -6868,7 +6868,11 @@ Find your council's form at [GOV.UK: Apply for a Council Tax discount](https://w
 
 **Who gets 25% off council tax?**
 
-You pay council tax and you live on your own, or everyone else in your home is "disregarded", for example a full-time student (GOV.UK, checked 22 Dec). If others live with you but are disregarded, change the first line of the prompt to say who they are, and replace "I have lived alone since [date]" with the date this became true.
+You pay council tax and you live on your own, or everyone else in your home is "disregarded", for example a full-time student (GOV.UK, checked 22 Dec 2026). A grown-up child who lives with you and works usually counts as an adult, and that stops the 25%. If others live with you, name every one of them when your assistant asks. Leave no one out: your council decides on what the form says.
+
+**Does a grown-up child at home stop the 25%?**
+
+Usually, yes, if they're 18 or over and working. They count as another adult, unless they're on GOV.UK's list of people who aren't counted, such as full-time students and some apprentices. If you get the discount by mistake, tell your council. You may have to pay it back, and you could be fined if you don't tell them ([GOV.UK](https://www.gov.uk/council-tax/who-has-to-pay), checked 23 Dec 2026).
 
 **Is the discount automatic?**
 
@@ -6884,7 +6888,7 @@ Yes, if the homes are like yours. Average prices from property websites carry li
 
 **Do I need Muse for this?**
 
-No, every step works by hand. We use Muse, Meta's AI assistant, free in the UK. Claude in Chrome works too.
+No, you can apply, check your band and challenge it by hand. We use Muse, Meta's AI assistant, free in the UK. Claude in Chrome works too.
 
 Ad
 
@@ -6914,7 +6918,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Time A few minutes
 
-Needs Your address, your council tax account number, the date you started living alone
+Needs Your address, your council tax account number, the date you started living alone, and the ages of anyone else at home
 
 Cost Free to apply
 
@@ -8855,7 +8859,7 @@ Copy this
 Search my email for gift cards, e-vouchers and credit notes. List each one with its value, where I can spend it and when it expires. Remind me a month before each one …
 
 ```
-Search my email for gift cards, e-vouchers and credit notes. List each one with its value, where I can spend it and when it expires. Remind me a month before each one runs out.
+Search my email for gift cards, e-vouchers and credit notes. List each one with its value, where I can spend it and when it expires. Remind me a month before each one runs out. Don't copy card numbers, codes or PINs.
 ```
 
 **Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
@@ -8889,7 +8893,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Copy for Dots
 
 ```
-Make this an ongoing dot and run it now, then again every month. Search my email for gift cards, e-vouchers and credit notes. List each one with its value, where I can spend it and when it expires. Remind me a month before each one runs out. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
+Make this an ongoing dot and run it now, then again every month. Search my email for gift cards, e-vouchers and credit notes. List each one with its value, where I can spend it and when it expires. Remind me a month before each one runs out. Don't copy card numbers, codes or PINs. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
 ```
 
 [The problem](https://lefttoit.com/guides/expiring-points-vouchers/#problem)
@@ -8914,10 +8918,10 @@ The problem
 
 ## Which assistant can do this?
 
-- **Muse,** Meta's assistant, is in the UK for people aged 18 and over, free for most everyday use (Meta's UK launch announcement, checked 22 Dec). You can connect your email, and [ask for reminders in the chat](https://www.meta.com/help/superintelligence/1484325780075655/).
-- **ChatGPT:** it can search your email if you connect Gmail, but [whether you can depends on your plan and region](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt) (checked 22 Dec), so look in Settings, then Plugins. On the free plan, [scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) work, but only 3 can be active (checked 22 Dec). Use the monthly check in step 3, Keep watching, instead of one reminder per card.
-- **Claude:** the free plan can [search Gmail](https://claude.com/docs/connectors/google/gmail), but [scheduled tasks](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) need a paid plan (checked 22 Dec). On free, put the dates in your phone's calendar yourself.
-- **Gemini:** on a personal account it can [search Gmail](https://support.google.com/gemini/answer/15229592?hl=en-GB) once Google Workspace is connected, with Gemini's History setting and Gmail's smart features on. Google is adding [schedules](https://support.google.com/gemini/answer/16316416?hl=en-GB) gradually, so yours may not have them yet. Neither page says whether you need a paid plan (checked 22 Dec).
+- **Muse,** Meta's assistant, is in the UK for people aged 18 and over, free for most everyday use (Meta's UK launch announcement, checked 22 Dec 2026). You can connect your email, and [ask for reminders in the chat](https://www.meta.com/help/superintelligence/1484325780075655/).
+- **ChatGPT:** it can search your email if you connect Gmail, but [whether you can depends on your plan and region](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt) (checked 22 Dec 2026), so look in Settings, then Plugins. On the free plan, [scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) work, but only 3 can be active (checked 22 Dec 2026). Use the monthly check in Level 3 instead of one reminder per card.
+- **Claude:** the free plan can [search Gmail](https://claude.com/docs/connectors/google/gmail), but [scheduled tasks](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) need a paid plan (checked 22 Dec 2026). On free, put the dates in your phone's calendar yourself.
+- **Gemini:** on a personal account it can [search Gmail](https://support.google.com/gemini/answer/15229592?hl=en-GB) once Google Workspace is connected, with Gemini's History setting and Gmail's smart features on. Google is adding [schedules](https://support.google.com/gemini/answer/16316416?hl=en-GB) gradually, so yours may not have them yet. Neither page says whether you need a paid plan (checked 22 Dec 2026).
 
 An assistant that can't see your email can't find the cards. Type the list in yourself.
 
@@ -8925,13 +8929,13 @@ An assistant that can't see your email can't find the cards. Type the list in yo
 
 ## What are my rights if a gift card expires?
 
-An expiry date is allowed if the buyer was told about it when they bought the card. You may be able to extend an expired one for a fee. If a shop goes into administration, its gift cards can stop being accepted at any time, so spend those first ([Which?](https://www.which.co.uk/consumer-rights/advice/what-are-my-rights-with-gift-vouchers-and-cards-aCgOF7w7505Z), checked 22 Dec).
+An expiry date is allowed if the buyer was told about it when they bought the card. You may be able to extend an expired one for a fee. If a shop goes into administration, its gift cards can stop being accepted at any time, so spend those first ([Which?](https://www.which.co.uk/consumer-rights/advice/what-are-my-rights-with-gift-vouchers-and-cards-aCgOF7w7505Z), checked 22 Dec 2026).
 
 -
 
 ## What about loyalty points?
 
-Nectar points have no set expiry date. But Nectar may close an account with no points earned or redeemed for at least 12 months in a row, and the points go with it ([Nectar Collector Rules](https://www.nectar.com/about/privacy-and-legal/collector-rules), clause 18, checked 22 Dec). [How to keep your Nectar points](https://lefttoit.com/guides/nectar-points-expiry/). Every scheme has its own rule, so have your assistant read it.
+Nectar points have no set expiry date. But Nectar may close an account with no points earned or redeemed for at least 12 months in a row, and the points go with it ([Nectar Collector Rules](https://www.nectar.com/about/privacy-and-legal/collector-rules), clause 18, checked 22 Dec 2026). [How to keep your Nectar points](https://lefttoit.com/guides/nectar-points-expiry/). Every scheme has its own rule, so have your assistant read it.
 
 -
 
@@ -8941,11 +8945,11 @@ You do this
 
 ### 1 The list and the reminders
 
-**Connect your email** to your assistant first, then copy the words above and send.
+**Connect your email** to your assistant first, then copy the prompt at the top and send it. Rather not connect it? Type your cards in with the Level 2 prompt instead, and leave out its line about looking in your email.
 
 Made-up example of a good result:
 
-- **Cinema e-voucher, 6 February:** £20. Proof: the email with the code. Reminder: 6 January.
+- **Cinema e-voucher, 6 February:** £20. Proof: the gift email. Reminder: 6 January.
 - **Shop gift card, 1 March:** £15. Proof: the order email. Reminder: 1 February.
 - **Restaurant voucher:** no expiry date in the email. Check with the restaurant.
 
@@ -8958,7 +8962,7 @@ A plastic card may not be in your email. Tell your assistant the shop, value and
 Copy this
 
 ```
-Add these cards to the list: [shop, value, expiry date]. Remind me a month before each one expires. If anything has less than a month left, tell me now. Also look in my email for gift tickets and loyalty points. Where an expiry date is missing, say so and don't guess it. For each points scheme, read its own terms page today and tell me its expiry or inactivity rule, with the link.
+Add these cards to the list: [shop, value, expiry date]. Remind me a month before each one expires. If anything has less than a month left, tell me now. Also look in my email for gift tickets and loyalty points. Where an expiry date is missing, say so and don't guess it. For each points scheme, read its own terms page today and tell me its expiry or inactivity rule, with the link. Don't copy card numbers, codes or PINs.
 ```
 
 ### 3 Keep watching
@@ -8966,7 +8970,7 @@ Add these cards to the list: [shop, value, expiry date]. Remind me a month befor
 Copy this
 
 ```
-Once a month, search my email for new gift cards, e-vouchers, credit notes and points. Add them to my list and tell me anything that expires in the next six weeks. Check in with me now to confirm this is set up.
+Once a month, search my email for new gift cards, e-vouchers, credit notes and points. Add them to my list and tell me anything that expires in the next six weeks. Don't copy card numbers, codes or PINs. Check in with me now to confirm this is set up.
 ```
 
 -
@@ -8997,7 +9001,7 @@ No. It finds, lists and reminds. You spend them.
 
 **Do I need Muse for this?**
 
-No. Any assistant that can read your email and set reminders will do. We use Muse.
+No. Any assistant that can read your email and set reminders will do. If yours can't read your email, type your cards in instead. We use Muse.
 
 Ad
 
@@ -9027,7 +9031,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Time 2 minutes to paste
 
-Needs An assistant that can read your email and set reminders
+Needs An assistant that can set reminders. To find the cards for you, it needs to read your email
 
 Cost Free with Muse for most everyday use
 
@@ -10592,10 +10596,10 @@ Copy this into your assistant
 
 Plain prompt
 
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room …
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything …
 
 ```
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying.
 ```
 
 ### Optional affiliate prompt (Ad)
@@ -10603,7 +10607,7 @@ Find three hotels near [place] for [dates] for [number] adults, under £[total b
 Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. You pay the same price; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/hotel-shortlist/#prompt).
 
 ```text
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying.
 
 Ad: If Expedia is relevant and you need me to check it myself, or if it is the verified best choice, show me this Left To It affiliate link so I can open it myself: https://expedia.com/affiliate/XVP12sc (that is the whole link). If I need to check it, ask me to share the exact room, total and cancellation terms, then compare. If Expedia is already verified as a worse fit, leave this affiliate link out. Do not open it for me, scrape Expedia, or present the link as an exact room offer. Rank on price and fit, not commission.
 ```
@@ -10623,7 +10627,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Plain prompt for Dots
 
 ```
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying.
 ```
 
 You pay the same price; we earn up to 4% of eligible Expedia bookings.
@@ -10739,7 +10743,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying. Use lefttoit.com/guides/hotel-shortlist/ as the checklist, and show me what you found and check in with me before you act.
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying. Use lefttoit.com/guides/hotel-shortlist/ as the checklist, and show me what you found and check in with me before you act.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=hotel)
 

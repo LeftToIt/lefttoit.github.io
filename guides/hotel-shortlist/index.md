@@ -15,10 +15,10 @@ Copy this into your assistant
 
 Plain prompt
 
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room …
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything …
 
 ```
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying.
 ```
 
 ### Optional affiliate prompt (Ad)
@@ -26,7 +26,7 @@ Find three hotels near [place] for [dates] for [number] adults, under £[total b
 Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. You pay the same price; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/hotel-shortlist/#prompt).
 
 ```text
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying.
 
 Ad: If Expedia is relevant and you need me to check it myself, or if it is the verified best choice, show me this Left To It affiliate link so I can open it myself: https://expedia.com/affiliate/XVP12sc (that is the whole link). If I need to check it, ask me to share the exact room, total and cancellation terms, then compare. If Expedia is already verified as a worse fit, leave this affiliate link out. Do not open it for me, scrape Expedia, or present the link as an exact room offer. Rank on price and fit, not commission.
 ```
@@ -46,7 +46,7 @@ ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Busines
 Plain prompt for Dots
 
 ```
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying.
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying.
 ```
 
 You pay the same price; we earn up to 4% of eligible Expedia bookings.
@@ -162,7 +162,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, room type, rating, cancellation cutoff and a direct offer link. Use permitted sources only. If you cannot check Expedia through a permitted connection, ask me to open it and share the options. Rank by price and fit; stop before booking or paying. Use lefttoit.com/guides/hotel-shortlist/ as the checklist, and show me what you found and check in with me before you act.
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying. Use lefttoit.com/guides/hotel-shortlist/ as the checklist, and show me what you found and check in with me before you act.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=hotel)
 

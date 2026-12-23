@@ -45,21 +45,21 @@ Make this an ongoing dot and run it now, then again each month. Search my connec
 
 [Key facts](https://lefttoit.com/guides/broadband-mobile-contract-end/#facts)
 
-When does your broadband or mobile contract end? Look for your provider's end-of-contract email, text or letter: it must reach you 10 to 40 days before the end, with the price you will pay after (Ofcom, checked 22 Dec). To find out sooner, ask your provider. Nothing in your email? It may have come by text or letter: give your assistant your price and end date instead.
+When does your broadband or mobile contract end? Look for your provider's end-of-contract email, text or letter: it must reach you 10 to 40 days before the end, with the price you will pay after (Ofcom, checked 22 Dec 2026). To find out sooner, ask your provider. Nothing in your email? It may have come by text or letter: give your assistant your price and end date instead.
 
 Ad **[Vodafone through our link](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
 Updated 23 Dec 2026
 
-Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out), checked 22 Dec.
+Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out), checked 22 Dec 2026.
 
-Broadband moves with One Touch Switch: your new provider does it. Mobile moves in one working day with a free text ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider), checked 22 Dec).
+Broadband moves with One Touch Switch: your new provider does it. Mobile moves in one working day with a free text ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider), checked 22 Dec 2026).
 
 -
 
 ## What must the end-of-contract email say?
 
-Ofcom's list (checked 22 Dec):
+Ofcom's list (checked 22 Dec 2026):
 
 - When your contract ends, and any notice period.
 - What you pay now, and what you'll pay once it's up.
@@ -77,13 +77,13 @@ Out of contract already? Your provider must remind you every year, with its best
 - **An email address from your broadband provider.** Ask whether you keep it if you leave.
 - **Price rises written into the new contract**, in pounds and pence.
 
-Your assistant is not an Ofcom-accredited comparison site, and its search may miss deals. Ofcom lists [the accredited ones](https://www.ofcom.org.uk/phones-and-broadband/saving-money/digital-comparison-tools).
+Your assistant is not an Ofcom-accredited comparison site, and its search may miss deals. Ofcom lists [the accredited ones](https://www.ofcom.org.uk/phones-and-broadband/saving-money/price-comparison).
 
 -
 
 ## What does staying out of contract cost?
 
-For broadband, customers in contract spend on average £7 to £9 a month less than those out of contract ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/new-ofcom-research-reveals-how-to-cut-phone-and-internet-bills), published 26 Feb 2026, checked 22 Dec). It is an average, not what you will save, and it is not a figure for mobiles.
+For broadband, customers in contract spend on average £7 to £9 a month less than those out of contract ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/new-ofcom-research-reveals-how-to-cut-phone-and-internet-bills), published 26 Feb 2026, checked 22 Dec 2026). It is an average, not what you will save, and it is not a figure for mobiles.
 
 -
 
@@ -92,8 +92,8 @@ The problem
 ## Which AI can do this?
 
 - **An always-on assistant:** Muse, Meta's AI assistant, is free for UK adults, with optional paid plans, and can read your email if you connect it.
-- **A chat AI linked to your email:** Claude offers its Gmail connection on every plan, including free ([Claude](https://claude.com/docs/connectors/google/gmail), checked 22 Dec). Gemini can connect to Gmail on a personal Google account ([Google](https://support.google.com/gemini/table/17434654), checked 22 Dec). On ChatGPT Plus you can connect Gmail: open Settings, then Plugins. On Free or Go it may not be offered, so paste the emails in ([OpenAI](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt), checked 22 Dec).
-- **A chat AI without your email:** use the second prompt above, with your price and end date. It needs to be able to search the web.
+- **A chat AI linked to your email:** Claude offers its Gmail connection on every plan, including free ([Claude](https://claude.com/docs/connectors/google/gmail), checked 22 Dec 2026). Gemini can connect to Gmail on a personal Google account ([Google](https://support.google.com/gemini/table/17434654), checked 22 Dec 2026). On ChatGPT Plus you can connect Gmail: open Settings, then Plugins. On Free or Go it may not be offered, so paste the emails in ([OpenAI](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt), checked 22 Dec 2026).
+- **A chat AI without your email:** use the second prompt under Level 1, with your price and end date. It needs to be able to search the web.
 
 -
 
@@ -107,9 +107,9 @@ Lightning Fibre serves parts of the South East, including Eastbourne and Hasting
 
 Yes. If your phone is paid off, [compare SIMs for an ended contract](https://lefttoit.com/phone/contract-ended/). Ask your assistant for the actual bills, average monthly cost and minimum term. Sign in or place the order yourself if your provider needs you to.
 
-**Taking a new SIM? Check cashback first. It can pay more than our Three link, and about the same as our Vodafone link.** TopCashback, a free cashback site, lists £42 to £82 on Three's 12 and 24-month SIMs ([rates](https://www.topcashback.co.uk/three-sim-contracts/)) and £32 to £50 on Vodafone SIMs ([rates](https://www.topcashback.co.uk/vodafone-sim-only/)) for people new to Three or Vodafone (checked 23 Dec). It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
+**Taking a new SIM? Check cashback first. It can pay more than our Three link, and about the same as our Vodafone link.** TopCashback, a free cashback site, lists £42 to £82 on Three's 12 and 24-month SIMs ([rates](https://www.topcashback.co.uk/three-sim-contracts/)) and £32 to £50 on Vodafone SIMs ([rates](https://www.topcashback.co.uk/vodafone-sim-only/)) for people new to Three or Vodafone (checked 23 Dec 2026). It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
 
-Ad: looking at Three for the SIM? [£20 each on a 12 or 24-month SIM through our link](https://aklam.io/qg8821fc), or [go to Three directly](https://www.three.co.uk/). New customers; you need a PayPal or bank account for the cash, and it can't be added to an order you've already placed ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 22 Dec).
+Ad: looking at Three for the SIM? [£20 each on a 12 or 24-month SIM through our link](https://aklam.io/qg8821fc), or [go to Three directly](https://www.three.co.uk/). New customers; you need a PayPal or bank account for the cash, and it can't be added to an order you've already placed ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
 
 -
 
@@ -135,9 +135,11 @@ My postcode is [your postcode]. My [broadband or mobile] is with [provider]. I p
 
 **Check the end date first.** If your minimum term hasn't ended, leaving can cost an early exit fee: [work out yours](https://lefttoit.com/guides/leaving-contract-fees/).
 
-**Broadband:** once you approve the deal, ask your assistant to place the order if it can use the provider’s checkout. One Touch Switch means the new provider moves you, so you don't call the old one. Your old service should stop by itself once the new one works ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-broadband-provider), checked 22 Dec).
+**Broadband:** once you approve the deal, ask your assistant to place the order if it can use the provider’s checkout. One Touch Switch means the new provider moves you, so you don't call the old one. Your old service should stop by itself once the new one works ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-broadband-provider), checked 22 Dec 2026).
 
 **Mobile:** text PAC to 65075 to keep your number, or STAC to 75075 for a new one. The code comes within a minute and lasts 30 days.
+
+**Copy this into the same chat,** so it knows which deal you picked:
 
 Copy this
 
@@ -151,7 +153,7 @@ Switching to Vodafone? Ad: [Vodafone through our link](https://aklam.io/ke1R4CuM
 
 This one needs an always-on assistant that can read your email, such as Meta's Muse. An ordinary chat only checks when you ask.
 
-Copy this
+Copy this into the same chat as Level 1
 
 ```
 From now on, whenever a broadband or mobile end-of-contract email or annual best-deal notice arrives, tell me the end date and both prices, find three cheaper deals as above, and check in with me before switching anything. Tell me now that this is set up.
@@ -163,7 +165,7 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** up to £50 when you order through our Vodafone link (Vodafone's page, checked 22 Dec), or £20 on a 12 or 24-month SIM through our Three link (Three's terms, checked 23 Dec).
+- **You:** up to £50 when you order through our Vodafone link (Vodafone's page, checked 22 Dec 2026), or £20 on a 12 or 24-month SIM through our Three link (Three's terms, checked 23 Dec 2026).
 - **Us:** the same amount. That's why this is an ad.
 
 -
@@ -182,7 +184,7 @@ Not with One Touch Switch. Bundled TV may need cancelling with them.
 
 **Will I lose service while I switch?**
 
-Any gap should be short. Ofcom says your provider must compensate you if you are without service for more than one working day.
+Any gap should last no longer than one working day. If a broadband gap lasts longer, Ofcom says your provider must compensate you. For mobile, it says providers may need to.
 
 **Can my old mobile provider charge me after I leave?**
 

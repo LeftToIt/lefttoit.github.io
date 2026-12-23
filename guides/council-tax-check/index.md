@@ -13,10 +13,10 @@ Copy this into your assistant
 
 Copy this
 
-I'm the only adult living at my home. My address is [your address]. Check whether I can get the 25% single person council tax discount, find my council's own form for it …
+I'm the only adult living at my home. My address is [your address]. Check whether I can get the 25% single person council tax discount, but first ask me who else lives …
 
 ```
-I'm the only adult living at my home. My address is [your address]. Check whether I can get the 25% single person council tax discount, find my council's own form for it on its website, and fill it in with my details. My council tax account number is [the number on your bill]. I have lived alone since [date]. Show me the form before you send anything.
+I'm the only adult living at my home. My address is [your address]. Check whether I can get the 25% single person council tax discount, but first ask me who else lives here, such as a lodger, a student or a grown-up child, how old they are and since when, and wait for my answer. If I can get it, find my council's own form on its website and fill it in with my details. My council tax account number is [the number on your bill]. Don't put that I live alone unless it's true, and leave blank anything I haven't told you. Show me the form and stop there: I'll check it and send it myself.
 ```
 
 Paste it, then change the words in [square brackets] to yours before you send.
@@ -31,15 +31,13 @@ Know someone who needs this?
 
 [Key facts](https://lefttoit.com/guides/council-tax-check/#facts)
 
-**Copy this:**
-
 Updated 23 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/council-tax-check/#prompt)
 
-Source: [GOV.UK, Council Tax: who has to pay](https://www.gov.uk/council-tax/who-has-to-pay), checked 22 Dec.
+Source: [GOV.UK, Council Tax: who has to pay](https://www.gov.uk/council-tax/who-has-to-pay), checked 22 Dec 2026.
 
-On England's average Band D bill for 2026-27 (£2,392), 25% off is £598 a year: £1,794 instead ([GOV.UK, council tax levels](https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027), checked 22 Dec). Your own saving depends on your band and council. A lower band saves less.
+On England's average Band D bill for 2026-27 (£2,392), 25% off is £598 a year: £1,794 instead ([GOV.UK, council tax levels](https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027), checked 22 Dec 2026). Your own saving depends on your band and council. A lower band saves less.
 
 -
 
@@ -49,7 +47,7 @@ The problem
 
 One that can open your council's website and fill in a form:
 
-- **An always-on assistant:** Muse, Meta's AI assistant, free for most everyday needs (Meta's UK launch announcement, checked 22 Dec), or ChatGPT Dots, ChatGPT's always-on assistant, on paid plans ([Tech.eu, 2 Dec](https://tech.eu/2026/12/02/openai-rolls-out-ai-assistant-dots-in-uk/)).
+- **An always-on assistant:** Muse, Meta's AI assistant, free for most everyday needs (Meta's UK launch announcement, checked 22 Dec 2026), or ChatGPT Dots, ChatGPT's always-on assistant, on paid plans ([Tech.eu, 2 Dec 2026](https://tech.eu/2026/12/02/openai-rolls-out-ai-assistant-dots-in-uk/)).
 - **An AI that uses your browser:** Claude in Chrome, on paid Claude plans ([Anthropic](https://claude.com/blog/claude-in-chrome-generally-available)).
 
 An AI that only chats or searches can explain the form, but you fill it in. Some council forms need you to sign in yourself first. You are giving an AI your home address and account number, so use one you trust.
@@ -58,7 +56,7 @@ An AI that only chats or searches can explain the form, but you fill it in. Some
 
 ## What do I do when the form is ready?
 
-- Check every answer, especially your name, address, account number and date.
+- Check every answer, especially who lives with you, your address, account number and dates. If the date you started living alone is blank, add it.
 - Send it yourself. You are the one declaring it is true.
 - Keep paying your bill as it stands until your council sends a new one.
 - Tell your council if anyone moves in. In England and Wales, do it within 21 days ([the regulations](https://www.legislation.gov.uk/uksi/1992/613/regulation/16)).
@@ -79,7 +77,7 @@ Copy this
 Check my council tax band. My address is [address]. 1) Look up my band and the bands of similar homes on my street with the GOV.UK "Check your Council Tax band" service. Similar means same type, size, age and location. 2) Tell me if similar homes sit in a lower band, with their addresses and links. 3) Tell me the risk: a challenge can move my band up as well as down. Do not start a challenge. Show me what you found and check in with me.
 ```
 
-What counts as similar (GOV.UK, checked 22 Dec): usually up to five properties like yours, judged on location, type, age and size.
+What counts as similar (GOV.UK, checked 22 Dec 2026): usually up to five properties like yours, judged on location, type, age and size.
 
 ### 2 The challenge
 
@@ -89,7 +87,7 @@ Copy this
 Start a council tax band challenge on the GOV.UK service using the similar homes you found. Show me the whole thing before I submit it myself. Then put a reminder in my calendar to chase it.
 ```
 
-What to expect ([GOV.UK, challenge your band](https://www.gov.uk/challenge-council-tax-band/print), checked 22 Dec):
+What to expect ([GOV.UK, challenge your band](https://www.gov.uk/challenge-council-tax-band/print), checked 22 Dec 2026):
 
 - You must keep paying while your challenge is reviewed.
 - The Valuation Office usually confirms it got it within a few days, sometimes up to 28.
@@ -111,7 +109,7 @@ Watch my email and calendar for changes in who lives with me: someone moving in 
 
 ## Could a band challenge make my bill go up?
 
-Yes. "Challenges have three outcomes; your band can go up, down, or stay the same" ([GOV.UK news](https://www.gov.uk/government/news/how-to-challenge-your-council-tax-band-a-step-by-step-guide), checked 22 Dec). If your band changes, nearby homes may be reviewed too ([Valuation Office blog, 3 Mar 2026](https://valuationoffice.blog.gov.uk/2026/03/03/why-your-propertys-council-tax-band-could-increase), checked 22 Dec). Your assistant should say how strong the evidence is before you go ahead.
+Yes. "Challenges have three outcomes; your band can go up, down, or stay the same" ([GOV.UK news](https://www.gov.uk/government/news/how-to-challenge-your-council-tax-band-a-step-by-step-guide), checked 22 Dec 2026). If your band changes, nearby homes may be reviewed too ([Valuation Office blog, 3 Mar 2026](https://valuationoffice.blog.gov.uk/2026/03/03/why-your-propertys-council-tax-band-could-increase), checked 22 Dec 2026). Your assistant should say how strong the evidence is before you go ahead.
 
 -
 
@@ -125,7 +123,11 @@ Find your council's form at [GOV.UK: Apply for a Council Tax discount](https://w
 
 **Who gets 25% off council tax?**
 
-You pay council tax and you live on your own, or everyone else in your home is "disregarded", for example a full-time student (GOV.UK, checked 22 Dec). If others live with you but are disregarded, change the first line of the prompt to say who they are, and replace "I have lived alone since [date]" with the date this became true.
+You pay council tax and you live on your own, or everyone else in your home is "disregarded", for example a full-time student (GOV.UK, checked 22 Dec 2026). A grown-up child who lives with you and works usually counts as an adult, and that stops the 25%. If others live with you, name every one of them when your assistant asks. Leave no one out: your council decides on what the form says.
+
+**Does a grown-up child at home stop the 25%?**
+
+Usually, yes, if they're 18 or over and working. They count as another adult, unless they're on GOV.UK's list of people who aren't counted, such as full-time students and some apprentices. If you get the discount by mistake, tell your council. You may have to pay it back, and you could be fined if you don't tell them ([GOV.UK](https://www.gov.uk/council-tax/who-has-to-pay), checked 23 Dec 2026).
 
 **Is the discount automatic?**
 
@@ -141,7 +143,7 @@ Yes, if the homes are like yours. Average prices from property websites carry li
 
 **Do I need Muse for this?**
 
-No, every step works by hand. We use Muse, Meta's AI assistant, free in the UK. Claude in Chrome works too.
+No, you can apply, check your band and challenge it by hand. We use Muse, Meta's AI assistant, free in the UK. Claude in Chrome works too.
 
 Ad
 
@@ -171,7 +173,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Time A few minutes
 
-Needs Your address, your council tax account number, the date you started living alone
+Needs Your address, your council tax account number, the date you started living alone, and the ages of anyone else at home
 
 Cost Free to apply
 
