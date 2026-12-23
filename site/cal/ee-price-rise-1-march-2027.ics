@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Left To It//lefttoit.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee-price-rise-1-march-2027@lefttoit.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:EE price rise starts if your minimum term is over
+DESCRIPTION:EE's rise is on 1 March 2027 once your minimum term is over: 
+ £2.50 a month on SIM-only\, £4 on handset plans. Check EE's letter\, th
+ en compare SIM-only deals. https://lefttoit.com/phone/april-price-rise/
+URL:https://lefttoit.com/phone/april-price-rise/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EE price rise starts if your minimum term is over
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

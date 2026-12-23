@@ -159,6 +159,9 @@ EE yearly rise by sign-up date. Read 22 Dec 2026.
 - [EE: annual price changes](https://ee.co.uk/help/billing-payments/guide-to-bill/about-annual-prices-changes)
 
 4G and 5G home broadband bands; 1 March out of contract. Read 22 Dec 2026.
+- [EE: price change explained](https://ee.co.uk/help/billing-payments/guide-to-bill/price-change-explained)
+
+minimum term over or a 30-day plan: £2.50 SIM only, £4 handset, £4 broadband, whenever you joined. Read 23 Dec 2026.
 - [O2: prices](https://www.o2.co.uk/prices)
 
 £2.50 voice, 75p data-only and smartwatch, from April 2027. Read 22 Dec 2026.

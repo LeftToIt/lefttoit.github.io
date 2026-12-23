@@ -5,7 +5,7 @@ Checked 23 Dec 2026
 
 # First phone for my child: which plan?
 
-A 30-day plan in your name, about 15GB, £5.95/month for the verified rolling pick. Check the provider’s adult-content block before handing over the phone.
+A 30-day plan in your name, about 15GB, £5.95/month for the verified rolling pick (offer ends 27 Jan 2027). Check the provider’s adult-content block before handing over the phone.
 
 [Deals](https://lefttoit.com/phone/first-phone-for-child/#compare)
 
@@ -35,13 +35,13 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data and contract length. 34 deals from 10 providers checked 23 Dec 2026.
+Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 23 Dec 2026.
 
 **How we compare prices**
 
 We add upfront costs and actual bills, including introductory prices and known rises. Fixed plans use the full contract. Rolling plans compare 12 months at today’s terms, with no 12-month commitment. Cashback paid later and gift cards do not reduce the main price.
 
-Cheapest deals we verified for your data and contract length. 34 deals from 10 providers checked 23 Dec 2026.
+Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 23 Dec 2026.
 
 Cheapest verified offers |
 
@@ -51,7 +51,7 @@ Cheapest verified offers |
 
 30-day plan | **£5.95/month**
 
-£5.95/mo; No set rise | £71.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals)
+£5.95/mo; No set rise; offer ends 27 Jan 2027 | £71.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals)
 
 ## Your switch plan
 
@@ -72,7 +72,7 @@ Cheapest verified offers |
 
 **What is the best phone plan for a child in the UK?**
 
-A 30-day SIM-only plan in a parent’s name with 10 to 30GB of data. You can stop it any month. O2 and Three say they block adult content by default; with any other network, check. The block may not work on wi-fi.
+A 30-day SIM-only plan in a parent’s name with 10 to 30GB of data. You can stop it when you like, but check the notice: Talkmobile asks for 30 days. O2 and Three say they block adult content by default; with any other network, check. The block may not work on wi-fi.
 
 **Can a child have a phone contract?**
 
@@ -80,7 +80,7 @@ No, contracts are for over-18s. A parent takes the plan and gives the SIM to the
 
 ## More help
 
-**Turn on controls:** [EE](https://ee.co.uk/help/mobile/kids-phones-and-online-safety/parental-controls) · [O2](https://www.o2.co.uk/help/safety-and-security/keeping-safe-online/my-childs-first-phone) · [Vodafone](https://www.vodafone.co.uk/help/account/content-control) · [Three](https://www.three.co.uk/support/internet-and-apps/accessing-and-blocking-adult-content) · [giffgaff](https://help.giffgaff.com/en) · [Internet Matters guides](https://www.internetmatters.org/parental-controls/)
+**Turn on controls:** [EE](https://ee.co.uk/help/mobile/kids-phones-and-online-safety/parental-controls) · [O2](https://www.o2.co.uk/help/safety-and-security/keeping-safe-online/my-childs-first-phone) · [Vodafone](https://www.vodafone.co.uk/help/account/content-control) · [Three](https://www.three.co.uk/support/internet-and-apps/accessing-and-blocking-adult-content) · [giffgaff](https://help.giffgaff.com/en/articles/243842-managing-your-adult-content-block) · [Internet Matters guides](https://www.internetmatters.org/parental-controls/)
 
 **How much data does a child need?**
 

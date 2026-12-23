@@ -392,12 +392,32 @@
      }
     },
     {
+     "id": "talk-30",
+     "label": "30GB",
+     "sub": "£6.95 a month · 30-day",
+     "values": {
+      "need": 30,
+      "now": 6.95,
+      "months": 1
+     }
+    },
+    {
      "id": "talk-60w",
      "label": "60GB",
      "sub": "£6.95 a month · 30-day",
      "values": {
       "need": 60,
       "now": 6.95,
+      "months": 1
+     }
+    },
+    {
+     "id": "talk-60",
+     "label": "60GB",
+     "sub": "£7.95 a month · 30-day",
+     "values": {
+      "need": 60,
+      "now": 7.95,
       "months": 1
      }
     },
@@ -409,6 +429,16 @@
       "need": 100,
       "now": 9.95,
       "months": 12
+     }
+    },
+    {
+     "id": "talk-100",
+     "label": "100GB",
+     "sub": "£9.95 a month · 30-day",
+     "values": {
+      "need": 100,
+      "now": 9.95,
+      "months": 1
      }
     },
     {
@@ -442,6 +472,16 @@
      }
     },
     {
+     "id": "talk-150",
+     "label": "150GB",
+     "sub": "£11.95 a month · 30-day",
+     "values": {
+      "need": 150,
+      "now": 11.95,
+      "months": 1
+     }
+    },
+    {
      "id": "talk-200w",
      "label": "200GB",
      "sub": "£11.95 a month · 30-day",
@@ -468,6 +508,16 @@
      "values": {
       "need": 9999,
       "now": 15.0,
+      "months": 1
+     }
+    },
+    {
+     "id": "talk-unl",
+     "label": "Unlimited",
+     "sub": "£16.95 a month · 30-day",
+     "values": {
+      "need": 9999,
+      "now": 16.95,
       "months": 1
      }
     }

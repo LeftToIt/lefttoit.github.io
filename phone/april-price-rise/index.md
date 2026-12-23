@@ -7,7 +7,7 @@ Checked 23 Dec 2026
 
 # How much will my phone bill go up in April?
 
-Newer plans: **+£2.50 a month** on EE SIM-only, O2 and Vodafone; **+£1.80 to £2.30** on Three. If you joined earlier, your rise is often lower, but EE handset plans rise £4.
+Newer plans: **+£2.50 a month** on EE SIM-only, O2 and Vodafone; **+£1.80 to £2.30** on Three. If you joined earlier, your rise is often lower, but EE handset plans rise £4. **EE minimum term over?** You get its latest amount, from 1 March.
 
 [Deals](https://lefttoit.com/phone/april-price-rise/#compare)
 
@@ -43,13 +43,13 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data and contract length. 34 deals from 10 providers checked 23 Dec 2026.
+Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 23 Dec 2026.
 
 **How we compare prices**
 
 We add upfront costs and actual bills, including introductory prices and known rises. Fixed plans use the full contract. Rolling plans compare 12 months at today’s terms, with no 12-month commitment. Cashback paid later and gift cards do not reduce the main price.
 
-Cheapest deals we verified for your data and contract length. 34 deals from 10 providers checked 23 Dec 2026.
+Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 23 Dec 2026.
 
 Cheapest verified offers |
 
@@ -59,7 +59,7 @@ Cheapest verified offers |
 
 30-day plan | **£5.95/month**
 
-£5.95/mo; No set rise | £71.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals)
+£5.95/mo; No set rise; offer ends 27 Jan 2027 | £71.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals)
 
 ## Your switch plan
 
@@ -76,7 +76,7 @@ Switching to Vodafone or Three? New customers can get cash with our referral lin
 
 **How much will my phone bill go up in April 2027?**
 
-It depends on your network and when you joined. EE SIM-only: £2.50 a month if taken out from 31 July 2025, £1.50 from 10 April 2024 to 30 July 2025. EE handset plans: £4 from 10 September 2024. O2: £2.50 on airtime plans with calls. Vodafone: £2.50 from 12 November 2025, £1.80 from 2 July 2024 to 11 November 2025, and less on Basics. Three: £1.80 to £2.30 from 9 November 2025, £1.00 to £1.50 from 8 September 2024 to 8 November 2025. Most 30-day plans have no set rise.
+It depends on your network and when you joined. EE SIM-only: £2.50 a month if taken out from 31 July 2025, £1.50 from 10 April 2024 to 30 July 2025 while you’re in your minimum term. EE handset plans: £4 from 10 September 2024. Once your EE minimum term is over, or on an EE 30-day plan, it’s the latest amount: £2.50 on SIM-only, £4 on handset plans. O2: £2.50 on airtime plans with calls. Vodafone: £2.50 from 12 November 2025, £1.80 from 2 July 2024 to 11 November 2025, and less on Basics. Three: £1.80 to £2.30 from 9 November 2025, £1.00 to £1.50 from 8 September 2024 to 8 November 2025. giffgaff, SMARTY, Lebara, VOXI, Lyca and iD Mobile 30-day plans have no set rise.
 
 **When does the April 2027 rise start?**
 
@@ -92,7 +92,7 @@ Usually not if the rise was set out in pounds in your contract. Since January 20
 
 | Network | April 2027 rise |
 | --- | --- |
-| EE | SIM-only and airtime plans from 31 Jul 2025: +£2.50 a monthSIM-only and airtime plans, 10 Apr 2024 to 30 Jul 2025: +£1.50 a monthHandset plans from 10 Sep 2024: +£4 a monthHandset plans, 10 Apr to 9 Sep 2024: +£1.50 a monthTablet, laptop, watch and mobile broadband plans from 10 Apr 2024: +£1.50 a monthAny plan from before 10 Apr 2024: no figure yet |
+| EE | SIM-only and airtime plans from 31 Jul 2025: +£2.50 a monthSIM-only and airtime plans, 10 Apr 2024 to 30 Jul 2025, still in minimum term: +£1.50 a monthHandset plans from 10 Sep 2024: +£4 a monthHandset plans, 10 Apr to 9 Sep 2024, still in minimum term: +£1.50 a monthTablet, laptop, watch and mobile broadband plans from 10 Apr 2024: +£1.50 a monthMinimum term over, or a 30-day plan: SIM-only and airtime: +£2.50 a monthMinimum term over: handset plans: +£4 a monthAny plan from before 10 Apr 2024, still in contract in March 2026: no figure yet |
 | O2 | Airtime plans with calls: +£2.50 a monthData-only and smartwatch plans: +£0.75 a month |
 | Vodafone | Airtime and data plans from 12 Nov 2025: +£2.50 a monthAirtime and data plans, 2 Jul 2024 to 11 Nov 2025: +£1.80 a monthBasics plans from 12 Nov 2025: +£1.50 a monthBasics plans, 2 Jul 2024 to 11 Nov 2025: +£1 a monthAny plan from before 2 Jul 2024: no figure yet |
 | Three | 4GB or less: joined from 9 Nov 2025, or before 8 Sep 2024 and out of contract on 31 Mar 2026: +£1.80 a month5GB to 99GB: joined from 9 Nov 2025, or before 8 Sep 2024 and out of contract on 31 Mar 2026: +£1.90 a month100GB or more: joined from 9 Nov 2025, or before 8 Sep 2024 and out of contract on 31 Mar 2026: +£2.30 a month4GB or less: joined 8 Sep 2024 to 8 Nov 2025: +£1 a month5GB to 99GB: joined 8 Sep 2024 to 8 Nov 2025: +£1.25 a month100GB or more: joined 8 Sep 2024 to 8 Nov 2025: +£1.50 a monthJoined 1 Nov 2022 to 7 Sep 2024 and still in contract on 31 Mar 2026: no figure yet |
@@ -108,7 +108,7 @@ Your contract summary and the letter or email your provider sends before April. 
 
 **How sure are these amounts?**
 
-They come from each network’s own price pages and contract terms, checked 22 Dec 2026: [EE](https://ee.co.uk/help/billing-payments/guide-to-bill/about-annual-prices-changes), [O2](https://www.o2.co.uk/prices), [Vodafone terms, Nov 2025](https://binaries.vodafone.co.uk/gbnnsauqav4t/21BGUpysMSvIyiRSsAZio4/ccdd5360f0e49a3743ce5b135fec8b39/Pay_Monthly_Airtime_Agreement___GigaCube_Terms_-_12_November_2025.pdf), [Vodafone terms, Jul 2024](https://binaries.vodafone.co.uk/gbnnsauqav4t/14NacfTq2oSQS6axxzkQFc/73bff7d6aeeca33e472ec9fe6a03bb44/evo-paym-direct.pdf), [Three, from Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25), [Three, Sep 2024 to Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase), [Three, older and out of contract](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-1apr26), [Tesco Mobile](https://www.tescomobile.com/help/pricing-and-charges/our-pricing), [Sky Mobile](https://www.sky.com/shop/mobile/plans), [iD Mobile](https://www.idmobile.co.uk/price-increases), [iD Mobile, older contracts](https://www.idmobile.co.uk/cpi). For older plans marked “no figure yet”, the big networks agreed in the [Telecoms Consumer Charter](https://www.gov.uk/government/publications/telecoms-consumer-charter/telecoms-consumer-charter) that April 2026 would be the last rise tied to inflation. Your own letter wins.
+They come from each network’s own price pages and contract terms, checked 22 Dec 2026: [EE](https://ee.co.uk/help/billing-payments/guide-to-bill/about-annual-prices-changes), [EE, once your minimum term is over](https://ee.co.uk/help/billing-payments/guide-to-bill/price-change-explained), [O2](https://www.o2.co.uk/prices), [Vodafone terms, Nov 2025](https://binaries.vodafone.co.uk/gbnnsauqav4t/21BGUpysMSvIyiRSsAZio4/ccdd5360f0e49a3743ce5b135fec8b39/Pay_Monthly_Airtime_Agreement___GigaCube_Terms_-_12_November_2025.pdf), [Vodafone terms, Jul 2024](https://binaries.vodafone.co.uk/gbnnsauqav4t/14NacfTq2oSQS6axxzkQFc/73bff7d6aeeca33e472ec9fe6a03bb44/evo-paym-direct.pdf), [Three, from Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25), [Three, Sep 2024 to Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase), [Three, older and out of contract](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-1apr26), [Tesco Mobile](https://www.tescomobile.com/help/pricing-and-charges/our-pricing), [Sky Mobile](https://www.sky.com/shop/mobile/plans), [iD Mobile](https://www.idmobile.co.uk/price-increases), [iD Mobile, older contracts](https://www.idmobile.co.uk/cpi). For older plans marked “no figure yet”, the big networks agreed in the [Telecoms Consumer Charter](https://www.gov.uk/government/publications/telecoms-consumer-charter/telecoms-consumer-charter) that April 2026 would be the last rise tied to inflation. Your own letter wins.
 
 **We don’t want your data**
 

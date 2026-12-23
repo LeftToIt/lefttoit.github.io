@@ -1,4 +1,4 @@
-window.LOS={"vodafone": [2.5, 1.8], "basics": [1.5, 1.0], "ee": [2.5, 1.5], "eePhone": [4.0, 1.5], "o2": [2.5, 0.75], "three": [1.8, 1.9, 2.3, 1.0, 1.25, 1.5]};
+window.LOS={"vodafone": [2.5, 1.8], "basics": [1.5, 1.0], "ee": [2.5, 1.5], "eePhone": [4.0, 1.5], "eeOver": [2.5, 4.0], "o2": [2.5, 0.75], "three": [1.8, 1.9, 2.3, 1.0, 1.25, 1.5]};
 /* Leave now or wait? Runs in the browser only; nothing typed is sent or stored.
    Built by build_leave.py, which puts window.LOS (every mobile rise figure for EE, O2, Vodafone and Three, read from phone-checker/src/rises.json) in front. */
 (function () {
@@ -70,12 +70,17 @@ window.LOS={"vodafone": [2.5, 1.8], "basics": [1.5, 1.0], "ee": [2.5, 1.5], "eeP
     /* EE and BT mobile: 31 March during the minimum term, 1 March once it has ended (EE’s annual price changes page) */
     var over = m === 0 || termEnd(m) < new Date(2027, 2, 1);
     function R(amt, month, day, note, why) { return { amt: amt, month: month, day: day, note: note || '', why: why || '' }; }
+    /* EE, term over by 1 March or a 30-day plan: its latest amount, whenever you signed up (price-change-explained page, read 23 Dec 2026).
+       Signed before 10 Apr 2024: only if the term is over today, because EE gives no figure for one still running at the March 2026 change. */
+    function eeOver(latest, own) {
+      if (!from('2024-04-10')) return m === 0 ? R(latest, 2, 1, 'EE’s latest amount. If you were still in contract in March 2026, yours may differ.') : R(null, 2, 1, '', NOFIG);
+      return R(latest, 2, 1, own === latest ? '' : 'Once your term is over, EE uses its latest amount.');
+    }
     if (service === 'mobile') {
       if (provider === 'ee') {
-        var phone = $('lf-eeplan').value === 'phone', d = over ? [2, 1] : [2, 31];
-        if (!from('2024-04-10')) return R(null, d[0], d[1], '', NOFIG);
-        if (phone) return R(D.eePhone[from('2024-09-10') ? 0 : 1], d[0], d[1]);
-        return R(from('2025-07-31') ? D.ee[0] : D.ee[1], d[0], d[1]);
+        var phone = $('lf-eeplan').value === 'phone', eeAmt = phone ? D.eePhone[from('2024-09-10') ? 0 : 1] : D.ee[from('2025-07-31') ? 0 : 1];
+        if (over) return eeOver(D.eeOver[phone ? 1 : 0], eeAmt);
+        return from('2024-04-10') ? R(eeAmt, 2, 31) : R(null, 2, 31, '', NOFIG);
       }
       if (provider === 'o2') return R(/^data/.test($('lf-o2plan').value) ? D.o2[1] : D.o2[0], 3, 1, 'O2 does not say which sign-up dates this covers: your contract wins.');
       if (provider === 'three') return threeRise(m, from, R, D.three[+$('lf-data').value], D.three[3 + +$('lf-data').value]);
@@ -84,10 +89,9 @@ window.LOS={"vodafone": [2.5, 1.8], "basics": [1.5, 1.0], "ee": [2.5, 1.5], "eeP
       return R(null, 3, 1, '', 'We found no confirmed 2027 figure for Sky.');
     }
     if (provider === 'ee') {
-      var day = over ? 1 : 31;
-      if (!from('2024-04-10')) return R(null, 2, day, '', NOFIG);
-      if ($('lf-eebb').value === 'mobile') return R(from('2025-07-31') ? 4 : from('2024-09-10') ? 3 : 1.5, 2, day);
-      return R(from('2025-08-06') ? 4 : 3, 2, day);
+      var bbAmt = $('lf-eebb').value === 'mobile' ? (from('2025-07-31') ? 4 : from('2024-09-10') ? 3 : 1.5) : from('2025-08-06') ? 4 : 3;
+      if (over) return eeOver(4, bbAmt);
+      return from('2024-04-10') ? R(bbAmt, 2, 31) : R(null, 2, 31, '', NOFIG);
     }
     if (provider === 'bt') return from('2024-04-10') ? R(4, 2, 31) : R(null, 2, 31, '', 'BT’s set amount is for products bought from 10 April 2024.');
     if (provider === 'sky') return R(null, 3, 1, '', 'We found no confirmed 2027 figure for Sky. Sky says prices may change.');

@@ -7,7 +7,7 @@ Checked 23 Dec 2026
 
 # My phone contract has ended. What now?
 
-Go SIM-only: verified rolling pick 30GB, £5.95/month. Text **PAC to 65075** to keep your number.
+Go SIM-only: verified rolling pick 30GB, £5.95/month (offer ends 27 Jan 2027). Text **PAC to 65075** to keep your number.
 
 [Deals](https://lefttoit.com/phone/contract-ended/#compare)
 
@@ -37,13 +37,13 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data and contract length. 34 deals from 10 providers checked 23 Dec 2026.
+Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 23 Dec 2026.
 
 **How we compare prices**
 
 We add upfront costs and actual bills, including introductory prices and known rises. Fixed plans use the full contract. Rolling plans compare 12 months at today’s terms, with no 12-month commitment. Cashback paid later and gift cards do not reduce the main price.
 
-Cheapest deals we verified for your data and contract length. 34 deals from 10 providers checked 23 Dec 2026.
+Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 23 Dec 2026.
 
 Cheapest verified offers |
 
@@ -53,7 +53,7 @@ Cheapest verified offers |
 
 30-day plan | **£5.95/month**
 
-£5.95/mo; No set rise | £71.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals)
+£5.95/mo; No set rise; offer ends 27 Jan 2027 | £71.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals)
 
 ## Your switch plan
 

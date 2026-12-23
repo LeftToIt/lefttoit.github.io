@@ -1,7 +1,7 @@
 {
  "checked": "2026-12-23",
  "schema_version": 2,
- "note": "Cheapest deals we verified for your data and contract length. 34 deals from 10 providers checked 23 Dec 2026.",
+ "note": "Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 23 Dec 2026.",
  "deals": [
   {
    "id": "spusu-5",
@@ -50,11 +50,12 @@
     "type": "none",
     "fixed_term": true
    },
-   "price_note": "£2.25 a month for the first 3 months (then £8.95 a month)",
+   "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
+   "can_change": true,
    "checked": "2026-12-23",
    "intro_price": 2.25,
    "intro_months": 3,
-   "price_after": "then £8.95/mo",
+   "price_after": "then £8.95/mo; can change with notice",
    "cost": {
     "months": 12,
     "total_pence": 8730,
@@ -126,7 +127,7 @@
    "rise": {
     "type": "none"
    },
-   "price_note": "Winter Sale price, to 27 January 2027",
+   "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
    "checked": "2026-12-23",
    "price_after": "No set rise",
@@ -196,7 +197,7 @@
    "rise": {
     "type": "none"
    },
-   "price_note": "Winter Sale price, to 27 January 2027",
+   "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
    "checked": "2026-12-23",
    "price_after": "No set rise",
@@ -233,7 +234,7 @@
    "rise": {
     "type": "none"
    },
-   "price_note": "Winter Sale price, to 27 January 2027",
+   "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
    "checked": "2026-12-23",
    "price_after": "No set rise",
@@ -270,7 +271,7 @@
    "rise": {
     "type": "none"
    },
-   "price_note": "Winter Sale price, to 27 January 2027",
+   "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
    "checked": "2026-12-23",
    "price_after": "No set rise",
@@ -437,11 +438,12 @@
      "type": "none",
      "fixed_term": true
     },
-    "price_note": "£2.25 a month for the first 3 months (then £8.95 a month)",
+    "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
+    "can_change": true,
     "checked": "2026-12-23",
     "intro_price": 2.25,
     "intro_months": 3,
-    "price_after": "then £8.95/mo",
+    "price_after": "then £8.95/mo; can change with notice",
     "cost": {
      "months": 12,
      "total_pence": 8730,
@@ -523,7 +525,7 @@
     "rise": {
      "type": "none"
     },
-    "price_note": "Winter Sale price, to 27 January 2027",
+    "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
     "checked": "2026-12-23",
     "price_after": "No set rise",
@@ -566,11 +568,12 @@
      "type": "none",
      "fixed_term": true
     },
-    "price_note": "£2.25 a month for the first 3 months (then £8.95 a month)",
+    "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
+    "can_change": true,
     "checked": "2026-12-23",
     "intro_price": 2.25,
     "intro_months": 3,
-    "price_after": "then £8.95/mo",
+    "price_after": "then £8.95/mo; can change with notice",
     "cost": {
      "months": 12,
      "total_pence": 8730,
@@ -652,7 +655,7 @@
     "rise": {
      "type": "none"
     },
-    "price_note": "Winter Sale price, to 27 January 2027",
+    "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
     "checked": "2026-12-23",
     "price_after": "No set rise",
@@ -695,11 +698,12 @@
      "type": "none",
      "fixed_term": true
     },
-    "price_note": "£2.25 a month for the first 3 months (then £8.95 a month)",
+    "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
+    "can_change": true,
     "checked": "2026-12-23",
     "intro_price": 2.25,
     "intro_months": 3,
-    "price_after": "then £8.95/mo",
+    "price_after": "then £8.95/mo; can change with notice",
     "cost": {
      "months": 12,
      "total_pence": 8730,
@@ -781,7 +785,7 @@
     "rise": {
      "type": "none"
     },
-    "price_note": "Winter Sale price, to 27 January 2027",
+    "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
     "checked": "2026-12-23",
     "price_after": "No set rise",
@@ -824,11 +828,12 @@
      "type": "none",
      "fixed_term": true
     },
-    "price_note": "£2.25 a month for the first 3 months (then £8.95 a month)",
+    "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
+    "can_change": true,
     "checked": "2026-12-23",
     "intro_price": 2.25,
     "intro_months": 3,
-    "price_after": "then £8.95/mo",
+    "price_after": "then £8.95/mo; can change with notice",
     "cost": {
      "months": 12,
      "total_pence": 8730,
@@ -910,7 +915,7 @@
     "rise": {
      "type": "none"
     },
-    "price_note": "Winter Sale price, to 27 January 2027",
+    "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
     "checked": "2026-12-23",
     "price_after": "No set rise",
@@ -953,11 +958,12 @@
      "type": "none",
      "fixed_term": true
     },
-    "price_note": "£2.25 a month for the first 3 months (then £8.95 a month)",
+    "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
+    "can_change": true,
     "checked": "2026-12-23",
     "intro_price": 2.25,
     "intro_months": 3,
-    "price_after": "then £8.95/mo",
+    "price_after": "then £8.95/mo; can change with notice",
     "cost": {
      "months": 12,
      "total_pence": 8730,
@@ -1039,7 +1045,7 @@
     "rise": {
      "type": "none"
     },
-    "price_note": "Winter Sale price, to 27 January 2027",
+    "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
     "checked": "2026-12-23",
     "price_after": "No set rise",

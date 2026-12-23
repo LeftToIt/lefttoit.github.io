@@ -40,6 +40,15 @@
       .replace(/(\d+GB) plan with an unlimited data boost for the (\d+) months; activate by ([^.]+)\. [Nn]o mid-contract price rises on .*/, 'Unlimited for $2 months (activate by $3). No mid-contract rises')
       .replace(/(\d+)GB plan with (\d+)GB of data for (£[\d.]+)/, '$2GB for $3');
   }
+  // Last day to order at this price, from the provider's own page: "Offer ends 27 Jan 2027". An ended offer is never shown, even on an old copy of the page.
+  function endsText(d) {
+    var m = /^(\d{4})-(\d\d)-(\d\d)/.exec(d.offer_ends || '');
+    return m ? 'Offer ends ' + (+m[3]) + ' ' + ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m[2] - 1] + ' ' + m[1] : '';
+  }
+  function ended(d) {
+    var m = /^(\d{4})-(\d\d)-(\d\d)/.exec(d.offer_ends || '');
+    return !!m && new Date() >= new Date(+m[1], m[2] - 1, +m[3] + 1);
+  }
   function notes(d) {
     return [d.data_note, d.price_note, /not shown/.test(d.upfront_note || '') ? '' : d.upfront_note]
       .filter(Boolean).map(function (t) { return t.charAt(0).toUpperCase() + t.slice(1); }).join('. ');
@@ -65,9 +74,9 @@
   }
   function futureLine(d) {
     var rise = riseSteps(d, new Date()).map(function (r, i) { return gbp(d.price + d.rise.amount * (i + 1)) + (i ? '' : '/mo') + ' from ' + r.label; }).join(', ');
-    if (d.intro_months) return 'then ' + gbp(d.price) + '/mo' + (rise ? ', ' + rise : '');
+    if (d.intro_months) return 'then ' + gbp(d.price) + '/mo' + (rise ? ', ' + rise : '') + (d.can_change ? '; can change with notice' : '');
     if (rise) return rise;
-    if (d.rise.type === 'variable') return 'No set rise; can change with notice';
+    if (d.rise.type === 'variable' || d.can_change) return 'No set rise; can change with notice';
     if (d.term_months === 1) return 'No set rise';
     return 'Fixed price';
   }
@@ -82,10 +91,13 @@
     for (var m = 0; m < 12; m++) { var d = new Date(start.getFullYear(), start.getMonth() + m, 1); if (d >= new Date(ay, 3, 1)) n++; }
     return n;
   }
+  // A 1 March rise is billed for one more of the next 12 months than an April one.
+  function riseMonths(c) { return monthsFromApril(new Date()) + (c.march ? 1 : 0); }
   function curRise(s, item) {
     var need = +s.need || 0, R = DATA.rises || {}, name = item ? item.name : 'your network';
     if (s.type === 'payg') return { amt: 0, text: 'Pay as you go has no April rise.' };
-    if (s.type === 'rolling' && !(item && (item.rise === 'check' || (R[item.rise] && R[item.rise].rolling)))) return { amt: 0, text: '30-day plans have no set April rise.' };
+    if (s.type === 'rolling' && item && ['Vodafone', 'Three', 'Tesco Mobile'].indexOf(item.rise) !== -1) return { amt: null, text: 'We haven’t confirmed whether ' + name + ' 30-day plans rise in April: check your price-rise letter.' };
+    if (s.type === 'rolling' && !(item && (item.rise === 'EE' || item.rise === 'O2' || item.rise === 'check' || (R[item.rise] && R[item.rise].rolling)))) return { amt: 0, text: '30-day plans have no set April rise.' };
     if (!item) return s.cur === 'unsure' ? { amt: 2.5, typical: true, text: 'Most big networks add £2.50 a month from April. We don’t know your network, so we’ve used that.' } : null;
     if (item.rise === 'none') return { amt: 0, text: name + ' has no set April rise.' };
     if (item.rise === 'check' || !R[item.rise]) return { amt: null, text: 'We haven’t checked ' + name + '’s April rise yet: your contract or price-rise letter has it.' };
@@ -96,11 +108,16 @@
       guess = !s.joined;   // not told: use the lower set amount, so a saving is never overstated by it
       b = r.bands[(need >= 100 ? 2 : need >= 5 ? 1 : 0) + (s.joined === 'new' || s.joined === 'oldout' ? 0 : 3)];
     }
+    if (item.rise === 'EE') {
+      // Minimum term over by 1 March, or a 30-day plan: EE's latest amounts, a month earlier (bands 5 and 6; its price-change-explained page, 23 Dec 2026).
+      var yr = r.from.slice(0, 4), over = s.type === 'rolling' || s.joined === 'oldout' || (s.joined === 'mid' && (s.type === 'contract' || s.type === 'phone') && /^\d{4}-\d{2}$/.test(s.end) && s.end < yr + '-03');
+      if (over) return { amt: r.bands[5][1], march: true, from: yr + '-03-01', text: 'EE adds ' + gbp(r.bands[5][1]) + ' a month from 1 Mar ' + yr + (s.type === 'rolling' ? ' to 30-day plans.' : ', its latest amount, as your minimum term is over.') + (s.type === 'phone' ? ' If your phone and airtime are one handset plan, it’s ' + gbp(r.bands[6][1]) + '.' : '') + (s.joined === 'oldout' ? ' ' + r.bands[5][2].split('. ').slice(1).join('. ') : '') };
+    }
     if (item.rise === 'EE' || item.rise === 'Vodafone') {
       // Bands 0 and 1: newer and earlier airtime plans. The last band: before the pounds figures began.
       if (s.joined === 'oldin') return { amt: null, old: true, text: r.bands[r.bands.length - 1][2] };
       guess = !s.joined; b = r.bands[s.joined === 'new' ? 0 : 1];
-      var when = ' a month from ' + (item.rise === 'EE' ? '31 Mar 2027 (1 Mar once your minimum term has ended)' : '1 Apr 2027') + '.';
+      var when = ' a month from ' + (item.rise === 'EE' ? '31 Mar 2027' + (s.joined === 'new' ? ' (1 Mar once your minimum term has ended)' : '') : '1 Apr 2027') + '.' + (item.rise === 'EE' && s.joined === 'mid' && !/^\d{4}-\d{2}$/.test(s.end) ? ' Minimum term over by 1 March? It’s ' + gbp(r.bands[5][1]) + '.' : '');
       if (item.rise === 'EE' && s.type === 'phone') return { amt: b[1], guess: guess, from: r.from, text: 'EE adds ' + gbp(b[1]) + when + ' If your phone and airtime are one handset plan from 10 Sep 2024 or later, it’s ' + gbp(r.bands[2][1]) + '.' };
       return { amt: b[1], guess: guess, from: r.from, text: name + ' adds ' + gbp(b[1]) + when + (item.rise === 'Vodafone' ? ' Basics plans: ' + gbp(r.bands[s.joined === 'new' ? 2 : 3][1]) + '.' + (s.joined === 'mid' ? ' ' + b[2] : '') : '') };
     }
@@ -111,7 +128,7 @@
     if (typeof b[1] === 'string') return { amt: null, text: r.note };
     if (b[1] === null) return { amt: null, text: name + ' has no set amount. ' + r.note };
     if (b[1] === 0) return { amt: 0, text: name + ' (' + b[0] + '): no rise. ' + r.note };
-    return { amt: b[1], guess: guess, from: r.from, text: name + ' adds ' + gbp(b[1]) + ' a month from ' + riseWhen(r.from) + (s.type === 'phone' ? ' (airtime part)' : '') + '.' };
+    return { amt: b[1], guess: guess, from: r.from, text: name + ' adds ' + gbp(b[1]) + ' a month from ' + riseWhen(r.from) + (item.rise === 'O2' && s.type === 'rolling' ? '. Its page gives no exception for 30-day plans' : '') + (s.type === 'phone' ? ' (airtime part)' : '') + '.' };
   }
   var OFCOM_SWITCH = 'https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider';
   function inContract(s, start) {
@@ -257,6 +274,7 @@
   }
   function shortlist(s,reward) {
     return DEALS.filter(function (d) {
+      if (ended(d)) return false;
       if ((d.ongoing_data_gb == null ? d.data_gb : d.ongoing_data_gb) < (+s.need || 0)) return false;
       if (s.net && s.net !== 'any' && nets(d).indexOf(s.net) === -1) return false;
       if (s.term !== 'any' && d.term_months !== (s.term === 'rolling' ? 1 : +s.term)) return false;
@@ -277,7 +295,7 @@
     if (!d) return '<div class="card"><h3>No verified match</h3><p>Try another contract length, less data or fewer filters.</p></div>';
     var p=d.summary;
     return '<div class="card simwinner"><span class="label">Cheapest verified match</span><h3>' + esc(d.brand + ' · ' + dataText(d.data_gb)) +
-      '</h3><p>' + esc(termText(d) + ' · ' + netText(d)) + '</p><p class="simprice">' + esc(displayPrice(d)) + '</p><p><b>' +
+      '</h3><p>' + esc(termText(d) + ' · ' + netText(d)) + '</p><p class="simprice">' + esc(displayPrice(d)) + '</p>' + (endsText(d) ? '<p><b>' + esc(endsText(d)) + '</b></p>' : '') + '<p><b>' +
       amount(p.total_pence) + ' total ' + scope(d) + '</b> · ' + amount(p.upfront_pence) + ' upfront</p><p>' + esc(bills(d)) + '</p>' +
       '<p>' + esc(futureLine(d)) + (d.rise.type === 'fixed' ? ' (scheduled rise)' : '') + '</p>' +
       (notes(d) ? '<p class="hint">' + esc(notes(d)) + '</p>' : '') +
@@ -327,7 +345,7 @@
     var s=this.s, d=shortlist(s,false)[0], best=this.$('.best'), cash=this.$('.cashback-result');
     this.cheapest=d || null;
     this.own=parseFloat(s.now)>0; this.now=this.own ? parseFloat(s.now) : 0;
-    var cr=curRise(s,this.net0), current=this.now*12+(cr && cr.amt ? cr.amt*monthsFromApril(new Date()) : 0);
+    var cr=curRise(s,this.net0), current=this.now*12+(cr && cr.amt ? cr.amt*riseMonths(cr) : 0);
     this.save=d && this.own ? Math.round((current-d.summary.first_year_pence/100)*100)/100 : 0;
     this.$$('[data-set]').forEach(function (b) {
       var v=b.dataset.set==='need' ? String(s.need) : s[b.dataset.set];
@@ -363,6 +381,7 @@
     if (sv) sv.textContent=!d ? 'No verified deal fits these settings.' : !this.own ? 'Add your current bill to compare first-year costs.' :
       (this.save>0 ? 'Estimated first-year saving: '+gbp(this.save)+'.' : 'This deal does not beat your estimated first-year cost.') +
       (cr && cr.amt === null ? (cr.old ? ' Your April rise is not included: we found no figure for it.' : ' Your current provider’s unverified rise is not included.') : '') +
+      (cr && cr.amt && s.type === 'rolling' ? ' ' + cr.text : '') +
       (cr && cr.guess ? ' We’ve used the lower April rise for ' + this.net0.name + ': pick when you joined for yours.' : '');
   };
   function cap(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
@@ -429,7 +448,7 @@
       if (b[1] === 0) { two('No rise'); note.textContent = r.note; return; }
       if (b[1] === null) { two(b[2] ? 'No figure yet' : 'No set amount'); note.textContent = chosen + (b[2] || r.note); return; }
       two('+' + gbp(b[1]) + ' a month', p > 0 ? gbp(p) + ' becomes ' + gbp(p + b[1]) : '');
-      note.textContent = chosen + (p > 0 ? 'That’s ' + gbp(b[1] * 12) + ' more a year. ' : '') + (b[2] ? b[2] + ' ' : '') + r.note;
+      note.textContent = chosen + (p > 0 ? 'That’s ' + gbp(b[1] * 12) + ' more a year. ' : '') + (b[2] ? b[2] + ' ' : '') + (b[3] || r.note);   // b[3]: this plan's own start date
       if (m.bad) note.textContent = NO_MINUS;
     };
     net.addEventListener('change', fill); band.addEventListener('change', run); pay.addEventListener('input', run); fill();
@@ -468,10 +487,10 @@
             var d=shortlist(s,false)[0], c=s.cashback ? shortlist(s,true)[0] : null;
             function fact(x) { return x ? {provider:x.brand,network:netText(x),data:dataText(x.data_gb),term_months:x.term_months,price_now:nowLine(x),
               after:futureLine(x),average_monthly:displayPrice(x),total:amount(x.summary.total_pence),total_12_months:amount(x.summary.first_year_pence),
-              cost:x.summary,actual_bills:bills(x),notes:notes(x),link:x.link,pays_us:!!x.paid,checked:x.checked || DATA.checked} : null; }
+              cost:x.summary,actual_bills:bills(x),notes:notes(x),offer_ends:x.offer_ends,link:x.link,pays_us:!!x.paid,checked:x.checked || DATA.checked} : null; }
             var result=fact(d), conditional=c ? Object.assign(fact(c),{cashback:c.cashback,net_total_if_claimed:amount(c.summary.total_pence-c.summary.cashback_pence)}) : null;
             if (result && a.current_monthly>0) {
-              var prior=a.current_monthly*12+(cur && cur.amt ? cur.amt*monthsFromApril(new Date()) : 0);
+              var prior=a.current_monthly*12+(cur && cur.amt ? cur.amt*riseMonths(cur) : 0);
               result.saving_12_months=prior>d.summary.first_year_pence/100 ? gbp(Math.round((prior-d.summary.first_year_pence/100)*100)/100) : 'none';
             }
             return {content:[{type:'text',text:JSON.stringify({checked:DATA.checked,scope:DATA.scope,deals:result ? [result] : [],conditional_cashback:conditional,cashback_note:s.cashback && s.term==='any' ? 'Pick one contract length to compare claim-based cashback.' : undefined,

@@ -7,7 +7,7 @@ Free · Checked 23 Dec 2026
 
 # Compare SIM-only deals by what you’ll pay
 
-Cheapest verified 30GB+ rolling deal of 34 checked, 23 Dec 2026: **Talkmobile 30GB £5.95/month**.
+Cheapest verified 30GB+ rolling deal of 39 checked, 23 Dec 2026: **Talkmobile 30GB £5.95/month** (offer ends 27 Jan 2027).
 
 [SIM-only deals](https://lefttoit.com/phone/#compare)
 
@@ -37,13 +37,13 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data and contract length. 34 deals from 10 providers checked 23 Dec 2026.
+Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 23 Dec 2026.
 
 **How we compare prices**
 
 We add upfront costs and actual bills, including introductory prices and known rises. Fixed plans use the full contract. Rolling plans compare 12 months at today’s terms, with no 12-month commitment. Cashback paid later and gift cards do not reduce the main price.
 
-Cheapest deals we verified for your data and contract length. 34 deals from 10 providers checked 23 Dec 2026.
+Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 23 Dec 2026.
 
 Cheapest verified offers |
 
@@ -59,7 +59,7 @@ Cheapest verified offers |
 
 12-month contract | **£7.28/month average**
 
-£2.25/mo for 3 months; then £8.95/mo | £87.30 over 12 months | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=5&term=12)
+£2.25/mo for 3 months; then £8.95/mo; can change with notice | £87.30 over 12 months | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=5&term=12)
 
 | 5GB | **Asda Mobile 10GB**
 
@@ -71,13 +71,13 @@ Cheapest verified offers |
 
 30-day plan | **£5.95/month**
 
-£5.95/mo; No set rise | £71.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=10&term=rolling)
+£5.95/mo; No set rise; offer ends 27 Jan 2027 | £71.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=10&term=rolling)
 
 | 10GB | **Talkmobile 120GB**
 
 12-month contract | **£7.28/month average**
 
-£2.25/mo for 3 months; then £8.95/mo | £87.30 over 12 months | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=10&term=12)
+£2.25/mo for 3 months; then £8.95/mo; can change with notice | £87.30 over 12 months | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=10&term=12)
 
 | 10GB | **Asda Mobile 10GB**
 
@@ -89,13 +89,13 @@ Cheapest verified offers |
 
 30-day plan | **£5.95/month**
 
-£5.95/mo; No set rise | £71.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=30&term=rolling)
+£5.95/mo; No set rise; offer ends 27 Jan 2027 | £71.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=30&term=rolling)
 
 | 30GB | **Talkmobile 120GB**
 
 12-month contract | **£7.28/month average**
 
-£2.25/mo for 3 months; then £8.95/mo | £87.30 over 12 months | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=30&term=12)
+£2.25/mo for 3 months; then £8.95/mo; can change with notice | £87.30 over 12 months | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=30&term=12)
 
 | 30GB | **iD Mobile 100GB**
 
@@ -107,13 +107,13 @@ Cheapest verified offers |
 
 30-day plan | **£6.95/month**
 
-£6.95/mo; No set rise | £83.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=50&term=rolling)
+£6.95/mo; No set rise; offer ends 27 Jan 2027 | £83.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=50&term=rolling)
 
 | 50GB | **Talkmobile 120GB**
 
 12-month contract | **£7.28/month average**
 
-£2.25/mo for 3 months; then £8.95/mo | £87.30 over 12 months | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=50&term=12)
+£2.25/mo for 3 months; then £8.95/mo; can change with notice | £87.30 over 12 months | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=50&term=12)
 
 | 50GB | **iD Mobile 100GB**
 
@@ -125,13 +125,13 @@ Cheapest verified offers |
 
 30-day plan | **£8.95/month**
 
-£8.95/mo; No set rise | £107.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=100&term=rolling)
+£8.95/mo; No set rise; offer ends 27 Jan 2027 | £107.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=100&term=rolling)
 
 | 100GB | **Talkmobile 120GB**
 
 12-month contract | **£7.28/month average**
 
-£2.25/mo for 3 months; then £8.95/mo | £87.30 over 12 months | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=100&term=12)
+£2.25/mo for 3 months; then £8.95/mo; can change with notice | £87.30 over 12 months | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=100&term=12)
 
 | 100GB | **iD Mobile 100GB**
 
@@ -143,7 +143,7 @@ Cheapest verified offers |
 
 30-day plan | **£15/month**
 
-£15/mo; No set rise | £180 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=9999&term=rolling)
+£15/mo; No set rise; offer ends 27 Jan 2027 | £180 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=9999&term=rolling)
 
 | Unlimited | **Rewild Mobile Unlimited**
 
@@ -194,11 +194,11 @@ Switching to Vodafone or Three? New customers can get cash with our referral lin
 
 **What is the cheapest 30GB SIM-only deal we found?**
 
-Of the 34 deals we check, Talkmobile: £5.95/mo, no set rise, on the Three and Vodafone networks. Checked 23 Dec 2026.
+Of the 39 deals we check, Talkmobile: £5.95/mo, no set rise, on the Three and Vodafone networks; offer ends 27 Jan 2027. Checked 23 Dec 2026.
 
 **Will my price go up in April 2027?**
 
-30-day plans here have no set April rise, though the provider can change the price with 30 days’ notice. Contracts that do rise show the new price in pounds.
+30-day plans here have no set April rise, though the provider can change the price with 30 days’ notice. Contracts that do rise show the new price in pounds. Talkmobile’s 12-month plans have no set rise, but its terms let it change charges; if a change leaves you worse off, you can usually leave without an exit fee.
 
 **How do I keep my number when I switch?**
 

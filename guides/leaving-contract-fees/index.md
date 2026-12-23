@@ -118,9 +118,9 @@ The date you signed up, or took a new contract, usually decides it. Amounts are 
 
 | [BT](https://www.bt.com/content/dam/bt/storefront/pdfs/BT_PhoneTariff_Residential.pdf) (31 March) | Signed from 31 Jul 2025: broadband £4, mobile £2.50. From 10 Apr 2024 to 30 Jul 2025: broadband £3, mobile £1.50. Fixed price broadband doesn't rise during the minimum term
 
-| [EE mobile](https://ee.co.uk/prices-explained) (31 March, or 1 March once your minimum term has ended) | SIM only: £2.50 from 31 Jul 2025, £1.50 from 10 Apr 2024 to 30 Jul 2025. Handset: £4 from 10 Sep 2024, £1.50 from 10 Apr to 9 Sep 2024
+| [EE mobile](https://ee.co.uk/prices-explained) (31 March, or 1 March once your minimum term has ended) | SIM only: £2.50 from 31 Jul 2025, £1.50 from 10 Apr 2024 to 30 Jul 2025. Handset: £4 from 10 Sep 2024, £1.50 from 10 Apr to 9 Sep 2024. [Minimum term over, or a 30-day plan](https://ee.co.uk/help/billing-payments/guide-to-bill/price-change-explained): £2.50 SIM only, £4 handset, whenever you joined
 
-| [EE broadband](https://ee.co.uk/prices-explained) (31 March) | £4 from 6 Aug 2025; £3 from 10 Apr 2024 to 5 Aug 2025. 4G and 5G home broadband has different dates
+| [EE broadband](https://ee.co.uk/prices-explained) (31 March, or 1 March once your minimum term has ended) | £4 from 6 Aug 2025; £3 from 10 Apr 2024 to 5 Aug 2025. [Minimum term over](https://ee.co.uk/help/billing-payments/guide-to-bill/price-change-explained): £4. 4G and 5G home broadband has different dates
 
 | [O2](https://www.o2.co.uk/prices) (April) | Airtime £2.50; data-only and watch 75p; device plan unchanged. The page gives no sign-up dates
 
