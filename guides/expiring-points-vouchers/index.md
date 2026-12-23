@@ -1,13 +1,13 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/expiring-points-vouchers/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Tasks · Money back · Points · written with AI help (Claude)
 
 # Turn a messy inbox into a list of vouchers left to spend
 
-Your assistant lists what you have left to spend and when it expires.
+Your assistant lists the gift cards and vouchers you have left, and when they expire.
 
 Copy this into your assistant
 
@@ -18,6 +18,10 @@ Search my email for gift cards, e-vouchers and credit notes. List each one with 
 ```
 Search my email for gift cards, e-vouchers and credit notes. List each one with its value, where I can spend it and when it expires. Remind me a month before each one runs out.
 ```
+
+**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+
+**Do Nectar points expire?** Not on a set date. But Nectar may close an account with no points earned or redeemed for 12 months in a row, and the points go with it. [How to keep your Nectar points](https://lefttoit.com/guides/nectar-points-expiry/)
 
 Know someone who needs this?
 
@@ -41,7 +45,7 @@ Make this an ongoing dot and run it now, then again every month. Search my email
 
 Got gift cards for Christmas? Your assistant can find the emailed ones, list when each expires and remind you a month before. You spend them.
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/expiring-points-vouchers/#prompt)
 
@@ -68,9 +72,9 @@ An expiry date is allowed if the buyer was told about it when they bought the ca
 
 -
 
-## Do Nectar points expire?
+## What about loyalty points?
 
-Not on a set date. But Nectar may close an account with no points earned or redeemed for at least 12 months in a row, and the points go with it ([Nectar Collector Rules](https://www.nectar.com/about/privacy-and-legal/collector-rules), clause 18, checked 22 Dec). Every scheme has its own rule, so have your assistant read it.
+Nectar points have no set expiry date. But Nectar may close an account with no points earned or redeemed for at least 12 months in a row, and the points go with it ([Nectar Collector Rules](https://www.nectar.com/about/privacy-and-legal/collector-rules), clause 18, checked 22 Dec). [How to keep your Nectar points](https://lefttoit.com/guides/nectar-points-expiry/). Every scheme has its own rule, so have your assistant read it.
 
 -
 
@@ -126,10 +130,6 @@ Have your assistant list each one with its date and remind you a month before. F
 
 No. It sees only what is in the email you connect, or what you tell it. Some balances show only in a shop's app.
 
-**Do Nectar points expire?**
-
-Not on a date. But Nectar may close an account with no points earned or redeemed for 12 months in a row, and the points are lost (Nectar rules, checked 22 Dec).
-
 **What about Clubcard vouchers and Avios?**
 
 Each has its own rule. Have your assistant read the scheme's own terms today.
@@ -184,7 +184,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 71**
+**Show all 72**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -234,7 +234,7 @@ More guides
 
 [Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
-[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+[Guide Your AI can claim up to £520 each if the airline made your flight 3+ hours late](https://lefttoit.com/guides/flight-delay-claim/)
 
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
@@ -271,6 +271,8 @@ More guides
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
+
+[Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

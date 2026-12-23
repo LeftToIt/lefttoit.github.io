@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/find-money-owed/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # What money am I owed that I never chased?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It finds missing refunds, cashback and credit, shows the proof and drafts the chase.
 

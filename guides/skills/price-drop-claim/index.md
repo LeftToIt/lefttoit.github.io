@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/price-drop-claim/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # The price dropped after I bought: can I claim?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It checks the shop price promise or cancel and rebuy, then drafts the request.
 

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/self-assessment-january-pack/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # What do I need for my January tax return?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It gathers the figures, the gaps and the dates, ready for you to file.
 

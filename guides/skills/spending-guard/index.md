@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/spending-guard/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # How do I stop my AI spending money without asking?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 Spending limits, a clear yes for each purchase and scam checks before paying.
 

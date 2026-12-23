@@ -6790,5 +6790,17 @@
  },
  "code_off": {
   "Airalo": 2.5
+ },
+ "own_codes": {
+  "Airalo": {
+   "code": "HAPPY50",
+   "pct": 50,
+   "cap": 7,
+   "cap_text": "US$10",
+   "from": "2026-12-21",
+   "until": "2026-12-28",
+   "until_text": "28 Dec",
+   "limit_text": "250,000"
+  }
  }
 }

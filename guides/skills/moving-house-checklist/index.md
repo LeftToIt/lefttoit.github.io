@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/moving-house-checklist/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Who do I tell when I move house?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It builds a dated to-do list and drafts the messages.
 

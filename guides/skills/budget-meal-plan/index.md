@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/budget-meal-plan/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # What can I cook this week on my budget?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It plans dinners from what you have and prices the shopping list.
 

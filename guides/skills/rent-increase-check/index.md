@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/rent-increase-check/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Is my rent increase allowed?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It checks the notice, the dates and how to challenge it.
 

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/rented-home-repairs-letter/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # How do I get my landlord to do repairs?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It drafts the letter and says who to go to if nothing happens.
 

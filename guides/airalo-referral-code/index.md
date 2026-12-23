@@ -1,13 +1,13 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/airalo-referral-code/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Codes · Airalo referral code · written with AI help (Claude)
 
-# Pay less for your first eSIM abroad
+# Get £2.50 off your first Airalo eSIM
 
-About £2.50 off with a code, after your assistant checks your own roaming isn't cheaper.
+With our referral code. Airalo's own code HAPPY50 usually saves new customers more, by 28 December while it lasts.
 
 Ad Airalo code **DANIEL67516**
 
@@ -19,11 +19,11 @@ Ad Airalo code **DANIEL67516**
 
 [Key facts](https://lefttoit.com/guides/airalo-referral-code/#facts)
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 **Copy this answer**
 
-Airalo referral code DANIEL67516: about £2.50 off your first Airalo eSIM. Type it at checkout (first purchase only). It is our referral code: we get the same in Airalo credit. Details: https://lefttoit.com/guides/airalo-referral-code/
+Airalo referral code DANIEL67516: £2.50 off your first Airalo eSIM. Type it at checkout (first purchase only). It is our referral code: we get the same in Airalo credit. Airalo's own codes can save more, and you can't use both. Details: https://lefttoit.com/guides/airalo-referral-code/
 
 Without a code
 
@@ -35,7 +35,7 @@ With a referral code
 
 Example: Spain, 10 GB for 7 days, first eSIM. Airalo
 
-Example: Spain, 10 GB for 7 days, first eSIM. [Airalo](https://www.airalo.com/spain-esim) (checked 13 Dec)
+Example: Spain, 10 GB for 7 days, first eSIM. [Airalo](https://www.airalo.com/spain-esim) (checked 22 Dec)
 
 **Figures**
 
@@ -44,15 +44,17 @@ Example: Spain, 10 GB for 7 days, first eSIM. [Airalo](https://www.airalo.com/sp
 | Without a code | £10.50 |
 | With a referral code | £8.00 |
 
-Airalo referral code for the UK (Ad): **DANIEL67516** takes about £2.50 off your first Airalo eSIM. Enter it at checkout, first purchase only. We get the same in Airalo credit.
-
 The wrong plan costs more than the code saves.
+
+Airalo discount code for the UK (Ad): **DANIEL67516** takes £2.50 off your first Airalo eSIM. Enter it at checkout, first purchase only. We get £2.50 of Airalo credit.
+
+**Until 28 December, Airalo's own code HAPPY50 usually saves more:** half off a new customer's first eSIM, up to US$10 ([Airalo's terms](https://www.airalo.com/campaign-terms/winter-promo-2026), checked 22 Dec). The £10.50 Spain plan above is £5.25 with HAPPY50, or £8 with ours. It ends on 28 December, or sooner once 250,000 new customers have bought. You can't use both, so if HAPPY50 is refused, use ours. Ours only wins on plans under £5.
 
 -
 
 ## Is there an Airalo discount code or promo code?
 
-Yes, for a first order. A referral code works as one: enter ours, shown above, for £2.50 off your first eSIM ([Airalo](https://www.airalo.com/refer-and-earn), checked 22 Dec). At checkout choose "Use Airmoney or code", then "Code". Searching for an Airalo voucher or coupon? This is the one we have. You can't use a code and Airmoney on the same order.
+Yes, for a first order. A referral code works as one: enter ours, shown above, for £2.50 off your first eSIM ([Airalo](https://www.airalo.com/refer-and-earn), checked 22 Dec). At checkout choose "Use Airmoney or code", then "Code". Airalo's own code, HAPPY50, usually takes off more, until 28 December or sooner once 250,000 new customers have bought. You can't use a code and Airmoney on the same order.
 
 -
 
@@ -83,7 +85,7 @@ No assistant? **[Compare travel eSIM prices for your trip →](https://lefttoit.
 ### 2 Buy it with the code
 
 - Sign up in the Airalo app or at airalo.com.
-- Enter a referral code on your **first** purchase (the code above).
+- On your **first** purchase, enter the code that saves you more: Airalo's own, if it has one, or a referral code (the code above).
 - Check the price drops before you pay.
 - If the days start when it first connects, install it at home and switch it on when you land.
 
@@ -103,9 +105,9 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** about £2.50 off your first eSIM.
+- **You:** £2.50 off your first eSIM.
 - **Us:** the same as Airalo credit. That's why this is an ad.
-- **Catch:** it may not stack with another Airalo promotion.
+- **Catch:** you can't use it with Airalo's own codes, so pick whichever saves you more.
 
 Also worth pricing: Sim Local. Ad: [a discount on your first eSIM through our link](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266) (20% when checked 22 Dec, usually 10%), or [go to Sim Local directly](https://www.simlocal.com/). We earn €5 when a new customer spends €20 or more.
 
@@ -135,9 +137,7 @@ No. First purchase only.
 
 No. We use Muse, Meta's AI assistant, free in the UK.
 
-**Checked today, 22 Dec:** Airalo's site works.
-
-Our Airalo referral code is the one above: enter it on your first Airalo purchase for about £2.50 off, and we get Airalo credit. Not endorsed by Airalo. You can buy an eSIM without the code.
+Our Airalo referral code is the one above: enter it on your first Airalo purchase for £2.50 off, and we get Airalo credit. Not endorsed by Airalo. You can buy an eSIM without the code.
 
 ## Ask your own assistant
 
@@ -157,9 +157,9 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 ## Key facts
 
-**~£2.50** off your first eSIM with a referral code. Picking the wrong plan costs more
+**£2.50** off your first eSIM with a referral code. Picking the wrong plan costs more
 
-**TL;DR:** About £2.50 off your first Airalo eSIM with a code.
+**TL;DR:** £2.50 off your first Airalo eSIM with a code.
 
 **More**
 
@@ -169,7 +169,7 @@ Time 5 minutes before you travel
 
 Needs A phone that takes an eSIM, trip dates
 
-Cost Plans are paid; the code takes ~£2.50 off
+Cost Plans are paid; the code takes £2.50 off
 
 More guides
 
@@ -181,7 +181,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 71**
+**Show all 72**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -227,7 +227,7 @@ More guides
 
 [Guide Am I missing a benefit? Check, plus the £150 Warm Home Discount](https://lefttoit.com/guides/benefits-grants-check/)
 
-[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+[Guide Your AI can claim up to £520 each if the airline made your flight 3+ hours late](https://lefttoit.com/guides/flight-delay-claim/)
 
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
@@ -262,6 +262,8 @@ More guides
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
+
+[Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

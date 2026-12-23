@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/unsubscribe-sweep/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # How do I get rid of email I never read?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It groups senders and unsubscribes only from the ones you approve.
 

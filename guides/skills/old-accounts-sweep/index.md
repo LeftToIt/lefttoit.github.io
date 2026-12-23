@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/old-accounts-sweep/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Which old accounts still hold my details?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It finds them from your emails and helps close the ones you choose.
 

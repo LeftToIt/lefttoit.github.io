@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/simple-assessment-check/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Is this Simple Assessment tax bill right?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It checks HMRC's sums against your papers and gives the date to query it.
 

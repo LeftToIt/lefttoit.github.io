@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/delay-repay-check/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Can I get money back for a late train?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It checks recent journeys against each train firm's rules and prepares the claims.
 

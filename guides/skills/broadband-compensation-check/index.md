@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/broadband-compensation-check/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Am I owed compensation for a broadband fault?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It works out what the automatic scheme should have paid and drafts the chase.
 

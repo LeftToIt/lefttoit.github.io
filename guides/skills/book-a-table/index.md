@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/book-a-table/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Can AI book a restaurant table for me?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It checks the booking terms and books only after your go.
 

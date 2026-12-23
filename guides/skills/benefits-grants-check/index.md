@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/benefits-grants-check/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # What benefits or help with bills am I missing?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It points you to the official free calculators and claim pages, and flags scams.
 

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/renewal-radar/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Which of my contracts renews soon?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It lists end dates and prices, then drafts the message asking for a better deal.
 

@@ -1,13 +1,13 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/phone/travel-esim/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Free · Oldest price check 22 Dec 2026
 
 # Travel eSIM finder
 
-For example, Spain for 7 days: **Simbye 10GB £10**. First Airalo order? £8 with our code.
+For example, Spain for 7 days: **Simbye 10GB £10**. First Airalo order? £5.25 with its code HAPPY50, by 28 Dec while it lasts.
 
 [Where](https://lefttoit.com/phone/travel-esim/#where)
 
@@ -49,7 +49,7 @@ Your cheapest eSIM
 £10 [Go to Simbye](https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-spain) Ad
 -
 
-**Airalo** 10GB, 7 days · checked 22 Dec 2026 **£8 with our code**, first order
+**Airalo** 10GB, 7 days · checked 22 Dec 2026 **£5.25 with code HAPPY50**, first order, while it lasts
 
 £10.50 [Go to Airalo](https://www.airalo.com/spain-esim)
 -
@@ -58,7 +58,7 @@ Your cheapest eSIM
 
 £12.99 [Go to Saily](https://saily.com/esim-spain/)
 
-Ad Simbye buttons pay us. [Or go to Simbye directly](https://simbye.com/products/esim-spain). Airalo code **DANIEL67516** takes £2.50 off your first eSIM; we get £2.50 of Airalo credit too.
+Ad Simbye buttons pay us. [Or go to Simbye directly](https://simbye.com/products/esim-spain). **HAPPY50** is Airalo’s own code: 50% off a new customer’s first order, up to US$10. It ends on 28 Dec, or sooner once 250,000 new customers have bought. It pays us nothing and can’t be used with ours. If it’s refused, use ours. Our Airalo code **DANIEL67516** takes £2.50 off your first eSIM; we get £2.50 of Airalo credit too.
 
 We don’t want your data: nothing you pick leaves this page. Visits are counted by Cloudflare, without cookies. The provider sees you once you tap through.
 
@@ -207,7 +207,7 @@ Simbye, Airalo and Saily sell travel eSIMs online: a data-only plan you add to y
 
 **What is the cheapest eSIM for a week in Spain?**
 
-Simbye: 10GB for 30 days, £10, read on Simbye’s own site 22 Dec 2026. First Airalo order? £8 with our code.
+Simbye: 10GB for 30 days, £10, read on Simbye’s own site 22 Dec 2026. First Airalo order? £5.25 with its code HAPPY50, by 28 Dec while it lasts.
 
 **Do I keep my UK number with a travel eSIM?**
 

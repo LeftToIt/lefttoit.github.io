@@ -19,6 +19,8 @@ Review my gas and electricity separately, not just as a combined deal: unit rate
 Review my gas and electricity separately, not just as a combined deal: unit rates, standing charges, usage, contract end dates, exit fees, and any solar export payments. Compare like-for-like and split-fuel options, show estimated yearly cost for each, and recommend one. Never switch or accept a tariff without my approval. Tell me what you'd do and why.
 ```
 
+**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+
 Know someone who needs this?
 
 How to ask Dots
@@ -169,8 +171,6 @@ As good as your figures. Give it your real usage.
 
 No. Step 1 works with any assistant that can read your bills; steps 2 and 3 need scheduling and email access. Muse is free in the UK.
 
-**Checked today, 22 Dec:** Octopus Energy's site and Muse's sign-up page work.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -219,7 +219,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 71**
+**Show all 72**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -267,7 +267,7 @@ More guides
 
 [Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
-[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+[Guide Your AI can claim up to £520 each if the airline made your flight 3+ hours late](https://lefttoit.com/guides/flight-delay-claim/)
 
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
@@ -302,6 +302,8 @@ More guides
 [Guide Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
 
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
+
+[Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

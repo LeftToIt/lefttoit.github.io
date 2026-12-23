@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/after-a-death-admin/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Who do I need to tell when someone dies?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It lists what to do first, who to tell and what can wait.
 

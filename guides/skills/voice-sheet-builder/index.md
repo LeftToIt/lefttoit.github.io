@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/voice-sheet-builder/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # How do I make AI write like me?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It turns samples of your writing into a short voice sheet.
 

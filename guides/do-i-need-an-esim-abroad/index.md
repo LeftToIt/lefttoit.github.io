@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/do-i-need-an-esim-abroad/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Left To It guide · written with AI help
 
@@ -9,7 +9,7 @@ Left To It guide · written with AI help
 
 A week's roaming cost £30 to £56, against £7.50 to £12.50 for a 10GB Airalo eSIM. Check your plan first: some already include roaming.
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 **Copy this and fill in the blanks:**
 
@@ -20,6 +20,8 @@ I'm going to [Japan / Australia / Thailand] for [number] days. My UK network is 
 ```
 
 Know someone who needs this?
+
+**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 We haven't tried this prompt yet, so check its prices on the pages it names.
 
@@ -90,7 +92,9 @@ Install the eSIM at home while you have a good connection, then switch it on whe
 
 ## Is there money off an eSIM?
 
-Ad: our code **DANIEL67516** takes £2.50 off your first Airalo purchase, and we get £2.50 of Airalo credit ([Airalo's referral page](https://www.airalo.com/refer-and-earn)). It may not work alongside another Airalo offer, so compare the totals. Or go [straight to Airalo](https://www.airalo.com/) without a code.
+Yes. Until 28 December, Airalo's own code HAPPY50 takes half off a new customer's first eSIM, up to US$10 ([Airalo's terms](https://www.airalo.com/campaign-terms/winter-promo-2026), checked 22 Dec). It ends sooner once 250,000 new customers have bought. It beats our code on every Airalo plan in the table above, but if it's refused, use ours.
+
+Ad: our code **DANIEL67516** takes £2.50 off your first Airalo purchase, and we get £2.50 of Airalo credit ([Airalo's referral page](https://www.airalo.com/refer-and-earn)). You can't use it with Airalo's own codes, so pick whichever saves you more. Here's [how to use an Airalo code at checkout](https://lefttoit.com/guides/airalo-referral-code/), or go [straight to Airalo](https://www.airalo.com/) without one.
 
 Also worth pricing: Sim Local. Ad: [a discount on your first eSIM through our link](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266) (20% when checked 22 Dec, usually 10%), or [go to Sim Local directly](https://www.simlocal.com/). We earn €5 when a new customer spends €20 or more. Compare the final totals, not the discounts.
 
@@ -146,7 +150,7 @@ More guides
 
 [Related Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
 
-**Show all 71**
+**Show all 72**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -196,7 +200,7 @@ More guides
 
 [Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
-[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+[Guide Your AI can claim up to £520 each if the airline made your flight 3+ hours late](https://lefttoit.com/guides/flight-delay-claim/)
 
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
@@ -229,6 +233,8 @@ More guides
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
+
+[Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

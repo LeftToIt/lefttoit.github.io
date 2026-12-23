@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/confusing-letter-or-bill/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Cover private numbers, photograph the letter, and an AI assistant can tell you what it says it wants and by when.
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 **Copy this into ChatGPT, Gemini or Claude, with your photo:**
 
@@ -19,7 +19,7 @@ This is a photo of a letter or bill I don't understand. I've covered some privat
 
 Know someone who needs this?
 
-An AI assistant is an app you type to, and a prompt is just the message you send. Before the photo, cover bank and card numbers, passwords and reference numbers. We haven't tried this one yet, so check the answer against the letter. Before you take the photo, see what to cover up below.
+An AI assistant is an app you type to, and a prompt is just the message you send. Before the photo, cover bank and card numbers, passwords and reference numbers. We've tried this prompt once, in Claude, with a picture of a made-up energy bill. It got every amount and date right, and said what it couldn't read. A photo of a real letter can be harder to read, so check the answer against the paper. Before you take the photo, see what to cover up below.
 
 [Step by step](https://lefttoit.com/guides/confusing-letter-or-bill/#how-do-i-take-it-step-by-step)
 
@@ -49,7 +49,7 @@ Use the prompt at the top. Then compare every amount and date in the answer with
 
 ### 2 Get ready to contact them
 
-We haven't tried this one either.
+We haven't tried this one yet.
 
 Copy this into the same chat
 
@@ -156,7 +156,7 @@ More guides
 
 [Related Your energy supplier owes you £40 for each of these missed deadlines](https://lefttoit.com/guides/energy-supplier-compensation/)
 
-**Show all 71**
+**Show all 72**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -206,7 +206,7 @@ More guides
 
 [Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
-[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+[Guide Your AI can claim up to £520 each if the airline made your flight 3+ hours late](https://lefttoit.com/guides/flight-delay-claim/)
 
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
@@ -241,6 +241,8 @@ More guides
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
+
+[Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

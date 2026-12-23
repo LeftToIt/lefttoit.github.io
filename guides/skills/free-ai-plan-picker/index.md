@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/free-ai-plan-picker/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Do I need to pay for an AI assistant?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It checks whether a free plan covers what you actually do.
 

@@ -19,6 +19,8 @@ Find my car insurance renewal date in my connected email. Thirty days before it,
 Find my car insurance renewal date in my connected email. Thirty days before it, remind me and get three like-for-like quotes: same cover, same excess, same drivers, same add-ons. Show each price with a link to the quote and what's different. Before you get quotes, ask me for my mileage, where the car is kept overnight, the drivers, my occupation and any claims. Check my renewal matches my answers and flag anything that's wrong. Put the cheapest like-for-like quote first, say which you'd pick and why, then check in with me.
 ```
 
+**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+
 Know someone who needs this?
 
 How to ask Dots
@@ -43,7 +45,7 @@ Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
 Updated 22 Dec 2026
 
-Not tried at home yet · Checked 22 Dec
+Not tried at home yet · Checked 23 Dec
 
 Can your car insurer charge you more to renew than a new customer? No. Since 1 January 2022 the FCA says the renewal price must be no higher than you would pay as a new customer. Another insurer can still be cheaper.
 
@@ -168,7 +170,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 71**
+**Show all 72**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -214,7 +216,7 @@ More guides
 
 [Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
-[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+[Guide Your AI can claim up to £520 each if the airline made your flight 3+ hours late](https://lefttoit.com/guides/flight-delay-claim/)
 
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
@@ -253,6 +255,8 @@ More guides
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
+
+[Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

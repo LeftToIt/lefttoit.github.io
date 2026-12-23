@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/car-insurance-renewal-brief/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # My car insurance has gone up: what now?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It makes a like-for-like quote checklist and drafts a haggle message.
 

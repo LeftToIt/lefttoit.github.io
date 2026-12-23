@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/is-this-a-scam/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Is this message a scam?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It shows the warning signs it can see and how to check safely.
 

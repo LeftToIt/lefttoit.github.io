@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Left To It guides · written with AI help (Claude)
 
@@ -35,7 +35,7 @@ Left To It guides · written with AI help (Claude)
 
 What Muse, Meta's AI assistant, offers, what it won't mention, and how to make it stronger. Exact prompts, real results.
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 Right now
 
@@ -107,11 +107,11 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Bills ### Let an AI assistant fill in your council tax discount form Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
 - [Bills ### Car insurance renewal Our Admiral link. Since 1 Jan 2022 your renewal can't cost more than a new customer pays (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
 
-**Show all 29**
+**Show all 30**
 
 - [Bills ### Am I missing a benefit? Check, plus the £150 Warm Home Discount The Warm Home Discount is £150 off your electricity bill this winter if you qualify (GOV.UK).Bills](https://lefttoit.com/guides/benefits-grants-check/)
 - [Travel ### Can my AI assistant shortlist hotels rated 8+ under budget? Our Expedia link. A copy-and-paste prompt: your assistant shortlists three hotels rated 8+ under budget.Travel](https://lefttoit.com/guides/hotel-shortlist/)
-- [Travel ### Flight delay claim Landed 3+ hours late? UK law pays £220 to £520 each.Travel](https://lefttoit.com/guides/flight-delay-claim/)
+- [Travel ### Flight delay claim Landed 3+ hours late and it was the airline's fault? UK law pays £220 to £520 per person.Travel](https://lefttoit.com/guides/flight-delay-claim/)
 - [Travel ### Can my AI assistant book a restaurant table for me? Yes Copy one prompt: your assistant finds three restaurants with menus, prices and free tables, books your pick.Travel](https://lefttoit.com/guides/book-a-table/)
 - [Money back ### Find missed Delay Repay claims hiding in your email Check train tickets in your email against operator rules and draft eligible Delay Repay claims.Money back](https://lefttoit.com/guides/delay-repay-monthly/)
 - [Money back ### Turn a messy inbox into a list of vouchers left to spend Got gift cards for Christmas? Your assistant can find the emailed ones, list the expiry dates shown and remind you a month before.Money back](https://lefttoit.com/guides/expiring-points-vouchers/)
@@ -134,6 +134,7 @@ Each one: it finds, shows you, checks in, then does it on your go. Bills, travel
 - [Bills ### Let your AI assistant add up your sales before the tax deadline Sold things or did gigs for over £1,000 in a tax year? What counts, and the 31 January deadline.Bills](https://lefttoit.com/guides/side-income-tax-return/)
 - [Bills ### April 2027 price rise Mobile and broadband early exit fees, provider by provider, with April 2027 price rises and when leaving is free.Bills](https://lefttoit.com/guides/leaving-contract-fees/)
 - [Bills ### £100 energy payment England's £100 Household Energy Payment: who gets it, who is paid automatically.Bills](https://lefttoit.com/guides/household-energy-payment/)
+- [Money back ### 12 months without using Nectar could cost you all your points Nectar points have no expiry date. But Nectar can close an account unused for 12 months, and the points are lost.Money back](https://lefttoit.com/guides/nectar-points-expiry/)
 
 Codes
 
@@ -141,7 +142,7 @@ Codes
 
 Each code page says what you get, what we get, and the task to give your assistant before you buy.
 
-- [£2.50 off your first eSIM ### Airalo referral code Airalo referral code for UK travellers: about £2.50 off your first eSIM.Airalo](https://lefttoit.com/guides/airalo-referral-code/)
+- [£2.50 off your first eSIM ### Airalo referral code Airalo referral code for UK travellers: £2.50 off your first eSIM.Airalo](https://lefttoit.com/guides/airalo-referral-code/)
 - [£5 off a first Tapo order ### Tapo referral code Tapo referral code UK: £5 off a first order of £40+ at uk.store.tapo.com.Tapo](https://lefttoit.com/guides/tapo-referral-code/)
 
 Start here

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/returns-window-check/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # What can I still return, and by when?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It lists recent buys with last return dates and drafts the message.
 

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/water-meter-check/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Would a water meter save me money?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It weighs up a meter, whether you can switch back, and drafts the request.
 

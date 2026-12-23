@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/flexible-working-request/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # How do I ask for flexible working?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It checks your right to ask and drafts the request.
 

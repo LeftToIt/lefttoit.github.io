@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/prescription-prepayment-check/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Would a prescription certificate save me money?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It compares paying per item with a prepayment certificate.
 

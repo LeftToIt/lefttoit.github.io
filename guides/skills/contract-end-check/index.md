@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/contract-end-check/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # When does my broadband or mobile contract end?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It finds end dates and price rises, then drafts a message to haggle or leave.
 

@@ -1,11 +1,11 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/flight-delay-claim/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Tasks · Travel · Flight delay · written with AI help (Claude)
 
-# Claim up to £520 for a late flight
+# Your AI can claim up to £520 each if the airline made your flight 3+ hours late
 
 Landed 3+ hours late? Your assistant checks what you're owed and drafts the claim.
 
@@ -18,6 +18,8 @@ Search my email for flight bookings, then for any delay or cancellation emails a
 ```
 Search my email for flight bookings, then for any delay or cancellation emails about them. For each flight, find the airline, route, date and how late I landed, and check it against the CAA's rules at caa.co.uk: does UK law cover it, was it 3+ hours late or cancelled under 14 days before, and did the airline blame extraordinary circumstances? Leave out flights more than six years old (five if I live in Scotland). Work out what I'm owed per person using the CAA's amounts, and link the airline's own claim form. List them, best first, then check in with me.
 ```
+
+**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 Know someone who needs this?
 
@@ -62,25 +64,45 @@ Per person, landing 3+ hours late. [CAA](https://www.caa.co.uk/air-passengers/tr
 | Over 3,500 km, 3 to 4 hours late | £260 |
 | Over 3,500 km, more than 4 hours late | £520 |
 
-Source: [CAA, Delays](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/), checked 13 Dec. Not linked to what you paid for the ticket.
+Landed 3+ hours late on a flight UK law covers, and it was the airline's fault? You're owed £220 to £520 per person. Your assistant can find the flights in your email:
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
+
+[The prompt is at the top of the page](https://lefttoit.com/guides/flight-delay-claim/#prompt)
+
+Source: [CAA, Delays](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/), checked 22 Dec. Not linked to what you paid for the ticket.
+
+-
+
+## How do I claim for a cancelled flight?
+
+The same way. If the airline cancelled with under 14 days' notice, you may be owed £110 to £520 each, if it was the airline's fault, depending on the new flight's times ([CAA, checked 22 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations/)). The first prompt on this page looks for cancelled flights too.
 
 -
 
 The problem
 
+## Which AI can do this?
+
+- **Find the flights:** one that can read your email. Muse, Meta's AI assistant, does this free, up to a limit. Claude or Gemini with Gmail connected work too, and so does ChatGPT Plus.
+- **Fill in the airline's form:** one that can use websites. Muse can ([Meta](https://www.meta.com/en-gb/help/superintelligence/2124746764949121/), checked 22 Dec). So can ChatGPT Dots, on ChatGPT Plus, with its own cloud browser ([OpenAI](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), checked 22 Dec), and Claude in Chrome, on paid Claude plans ([Anthropic](https://claude.com/blog/claude-in-chrome-generally-available)).
+- **Watch for the reply:** an always-on assistant, such as Muse or ChatGPT Dots.
+
+**Yours can only chat?** Ask it to write the answers for the form. You paste them in and send it yourself.
+
+-
+
 ## Which flights count?
 
-The CAA says UK law covers ([checked 13 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations/)):
+The CAA says UK law covers ([checked 22 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations/)):
 
 - any flight leaving a UK airport, on any airline;
 - a flight landing in the UK on a UK or EU airline;
 - a flight landing in the EU on a UK airline.
 
-**Cancelled with under 14 days' notice?** You may be owed £110 to £520 each, depending on the new flight's times (CAA, same page).
+**A technical fault usually counts.** The CAA says technical problems are not "extraordinary", apart from rare cases such as a hidden manufacturing defect or sabotage (CAA, same source as below).
 
-**No pay for "extraordinary circumstances":** bad weather, air traffic control or airport staff strikes, security risks ([CAA, checked 13 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/am-i-entitled-to-compensation/)).
+**No pay for "extraordinary circumstances":** bad weather, air traffic control or airport staff strikes, security risks ([CAA, checked 22 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/am-i-entitled-to-compensation/)).
 
 -
 
@@ -100,13 +122,13 @@ You do this
 
 ## How do I get my assistant to claim?
 
-### 1 Find every flight that might pay
+**Level 1: find every flight that might pay.** Use the words at the top of this page.
 
-**Connect your email** (Muse: ask "Connect my Gmail"). Gemini or Claude with Gmail work too.
-
-[The prompt is at the top of the page](https://lefttoit.com/guides/flight-delay-claim/#prompt)
+**Connect your email** (Muse: ask "Connect my Gmail").
 
 ### 2 You say go, it claims
+
+This needs an assistant that can fill in web forms. If the airline asks you to sign in, do that part yourself.
 
 Copy this
 
@@ -115,6 +137,8 @@ Go: claim [flight] on [airline]'s own claim form, for [names]. Use the booking r
 ```
 
 ### 3 It chases until it's paid
+
+This needs an always-on assistant. With any other, ask again when the airline replies.
 
 Copy this
 
@@ -132,17 +156,21 @@ Put in your flight and see what you're owed: **[lefttoit.com/flight-delay/ →](
 
 ## FAQ
 
-**How much is a late flight worth?**
+**How do I claim flight delay compensation myself?**
 
-£220 under 1,500 km, £350 for 1,500 to 3,500 km, and £520 over 3,500 km (£260 if 3 to 4 hours late). Per person.
+Use the airline's own claim form, with your booking reference and how late you landed. It's free. An assistant that can use websites can fill it in and wait for your yes. To see the amount for one flight, use our [flight delay check](https://lefttoit.com/flight-delay/).
+
+**Do I get anything for a 2-hour delay?**
+
+Not compensation: that needs you to land 3+ hours late. But the airline must give you food and drink, whatever caused the delay, once your flight is 2 hours late leaving (under 1,500 km), 3 hours (1,500 to 3,500 km) or 4 hours (over 3,500 km). No voucher? Ask the airline's staff. If you're delayed overnight, it must also provide a place to stay and transport to it ([CAA, checked 22 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/)).
 
 **How far back can I claim?**
 
-Six years in England and Wales, five in Scotland. Don't leave it: the free complaint schemes need your complaint within 12 months of the airline's final reply.
+Six years, or five if you live in Scotland ([CAA, checked 22 Dec](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/)). Don't leave it: the free complaint schemes need your complaint within 12 months of the airline's final reply.
 
 **Does the assistant send the claim for me?**
 
-Yes, when you say go. It shows you the form first.
+Yes, if it can fill in web forms, such as Muse, and only when you say go. It shows you the form first. If yours can't, it writes the answers and you send the form.
 
 **What if the airline ignores me?**
 
@@ -150,7 +178,7 @@ After 8 weeks you can go to its ADR scheme or the CAA's PACT team.
 
 **Do I need Muse?**
 
-No. Any assistant that reads your email works. We use Muse, Meta's AI assistant, free in the UK.
+No. The list near the top shows which AI can do each part. We use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 
@@ -194,7 +222,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 71**
+**Show all 72**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -279,6 +307,8 @@ More guides
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
+
+[Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

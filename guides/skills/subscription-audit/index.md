@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/subscription-audit/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # What subscriptions am I paying for and not using?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It lists what you pay for on repeat and helps cancel the ones you pick.
 

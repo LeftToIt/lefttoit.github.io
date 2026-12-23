@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/flight-claim-chaser/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # The airline won't pay my delay claim: what next?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It checks the reason they gave and drafts the free next step.
 
@@ -158,6 +158,6 @@ Each email is one task, with the words to paste into your AI assistant. The firs
 
 Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
-**Next:**[Read the guide: Your assistant can claim £220 to £520 for each late flight](https://lefttoit.com/guides/flight-delay-claim/)
+**Next:**[Read the guide: Your AI can claim up to £520 each if the airline made your flight 3+ hours late](https://lefttoit.com/guides/flight-delay-claim/)
 
 [All skill files](https://lefttoit.com/guides/skills/)

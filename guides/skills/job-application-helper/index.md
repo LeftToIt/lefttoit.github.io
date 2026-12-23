@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/job-application-helper/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # How do I make my CV fit this job?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It matches your real experience to the advert, with nothing made up.
 

@@ -19,6 +19,8 @@ Work out what it would cost me to leave my mobile or broadband contract early. F
 Work out what it would cost me to leave my mobile or broadband contract early. First check whether I can leave free, and show why or why not. Find my latest bill and contract email, or ask me for them. Show my provider, the date I signed up, when the minimum term ends, my monthly price, any discounts and any phone repayments. Then use the provider's own current exit fee rules and April 2027 price rise for my sign-up date, linking each page. Show the most it could cost, your sum line by line, whether a cheaper deal for the same speed or data would save more than that, and what only my provider can confirm. Quote the line each figure came from. Don't cancel, switch or contact anyone: check in with me first.
 ```
 
+**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+
 Know someone who needs this?
 
 How to ask Dots
@@ -41,7 +43,7 @@ Make this an ongoing dot and run it now, then again each month. Work out what it
 
 Updated 22 Dec 2026
 
-Not tried at home yet · Checked 22 Dec
+Not tried at home yet · Checked 23 Dec
 
 -
 
@@ -216,7 +218,7 @@ More guides
 
 [Related Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
-**Show all 71**
+**Show all 72**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -266,7 +268,7 @@ More guides
 
 [Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
-[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+[Guide Your AI can claim up to £520 each if the airline made your flight 3+ hours late](https://lefttoit.com/guides/flight-delay-claim/)
 
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
@@ -301,6 +303,8 @@ More guides
 [Guide Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
+
+[Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

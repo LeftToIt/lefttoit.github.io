@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/solar-battery-check/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Is my solar and battery actually paying off?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It looks for missed export payments, costly charging and faults.
 

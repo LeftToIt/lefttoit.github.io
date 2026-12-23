@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/flight-delay-claim-check/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Is my delayed flight owed compensation?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It checks past flights against UK rules and prepares the claim, with no claims firm.
 
@@ -130,6 +130,6 @@ Each email is one task, with the words to paste into your AI assistant. The firs
 
 Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
-**Next:**[Read the guide: Your assistant can claim £220 to £520 for each late flight](https://lefttoit.com/guides/flight-delay-claim/)
+**Next:**[Read the guide: Your AI can claim up to £520 each if the airline made your flight 3+ hours late](https://lefttoit.com/guides/flight-delay-claim/)
 
 [All skill files](https://lefttoit.com/guides/skills/)

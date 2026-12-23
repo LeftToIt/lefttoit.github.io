@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/redundancy-pay-check/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # How much redundancy pay should I get?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It works out the legal minimum, notice pay and the claim dates.
 

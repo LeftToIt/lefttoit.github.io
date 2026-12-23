@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Find refunds, cut bills and stay on top of renewals.
 
@@ -29,7 +29,7 @@ Free to use No sign-up Nothing to install
 
 ### 1 What do you want?
 
-Tap any. Their tasks open below.
+We ticked an example. Tap to add or remove.
 
 ### 2 Which of these fit you?
 
@@ -64,7 +64,7 @@ Hi. I'd like your help with 2 tasks.
    - Draft the claim or chase message for each one.
    Show me: A list with the amount, who owes it and the deadline, biggest first.
 
-2. Find missed Delay Repay claims in your email
+2. Find missed Delay Repay claims in my email
    - Find my train tickets and journeys from the last 28 days in my email.
    - Check each one against the train company's Delay Repay rules (15 or 30 minutes late, depending on the company).
    - Draft eligible claims for my review. Never submit them.
@@ -73,11 +73,17 @@ Hi. I'd like your help with 2 tasks.
 Do them one at a time, starting with the one worth the most to me. Show me what you found before moving on. Ask me before you send, buy or sign up to anything.
 ```
 
-Paste it into your assistant. It can only search your email if you've connected it.
+Open Muse. If the task needs your email, send “Connect my Gmail” first. Then paste this into the message box and send. [Start without your email](https://lefttoit.com/guides/new-to-ai/)
+
+Open ChatGPT, paste this into the message box and send. It can only search your email if you've connected it there. [Start without your email](https://lefttoit.com/guides/new-to-ai/)
+
+Open Claude, paste this into the message box and send. It can only search your email if you've connected it there. [Start without your email](https://lefttoit.com/guides/new-to-ai/)
+
+Open Gemini, paste this into the message box and send. It can only search your email if you've connected it there. [Start without your email](https://lefttoit.com/guides/new-to-ai/)
 
 [Open Muse](https://muse.ai/)
 
-New to Muse? Our code gets you 1 billion extra tokens. We get the same.
+New to Muse? Optional: our code gets you 1 billion extra tokens, which means more free use. We get the same.
 
 Ad 9XMS47
 
@@ -304,7 +310,7 @@ Free UK guides that hand money admin to the AI assistant on your phone. Each giv
 
 ### Which assistant do I need?
 
-Any that can read your email, for this one: Muse (Meta's AI assistant, free for UK adults 18+), Claude, Gemini or ChatGPT. What each can reach depends on your plan. If yours can't read email, paste the emails in.
+Any that can read your email, for this one: Muse (Meta's AI assistant, free for UK adults 18+), Claude, Gemini or ChatGPT. What each can reach depends on your plan and country. If yours can't read email, paste the emails in.
 
 ### Is it safe to let it read my email?
 
@@ -318,7 +324,7 @@ Then you know. You can ask it to check again every month.
 
 Some links and codes pay us a small fee, and each one is clearly labelled. Every task works without them.
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 ## Ask your own assistant
 

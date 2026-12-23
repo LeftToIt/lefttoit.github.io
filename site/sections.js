@@ -65,6 +65,7 @@
   var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   function setTop() { root.style.setProperty('--lti-hdr', (hdr ? Math.round(hdr.getBoundingClientRect().height) : 0) + 'px'); }
   setTop(); addEventListener('resize', setTop);
+  if (hdr && window.ResizeObserver) new ResizeObserver(setTop).observe(hdr);   // the header can change height after loading, which left a gap above these buttons on phones
 
   var links = [].slice.call(nav.querySelectorAll('a[href^="#"]'));
   function box(t) {   // a section laid out with display:contents has no box of its own: use its first child

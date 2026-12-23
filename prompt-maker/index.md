@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/prompt-maker/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Free · Works on your phone
 

@@ -19,6 +19,8 @@ Search my connected email for refunds promised but unpaid, cashback that never t
 Search my connected email for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. Start with trains from the last 28 days (claims usually close after that), then look back three years for the rest, and six for flights (five in Scotland). List each claim still open with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first.
 ```
 
+**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+
 Know someone who needs this?
 
 How to ask Dots
@@ -45,7 +47,7 @@ Make this an ongoing dot and run it now, then again every week. Search my connec
 
 Updated 22 Dec 2026
 
-[Tried at home: £68.48 back in train refunds and cashback](https://lefttoit.com/about/#receipts) · Checked 22 Dec
+[Tried at home: £68.48 back in train refunds and cashback](https://lefttoit.com/about/#receipts) · Checked 23 Dec
 
 Yes, an AI assistant can find money you're owed if it can read your email. Muse, Meta's AI assistant, offered to look and found £54.96 of Delay Repay for two late GWR trains that we had never claimed. GWR has paid both. The prompt tells it to file nothing without your yes.
 
@@ -170,8 +172,6 @@ It found nothing in the email it searched. If you set up step 2, it checks train
 
 It depends on the claim. Late trains: usually 28 days ([GWR](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay), checked 22 Dec 2026). Late flights: six years, five in Scotland ([CAA](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-the-caa-can-help/), checked 22 Dec 2026). For the rest we used three years.
 
-**Checked today, 22 Dec:** Muse's sign-up page works.
-
 Ad
 
 New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
@@ -254,7 +254,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 71**
+**Show all 72**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -304,7 +304,7 @@ More guides
 
 [Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
-[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+[Guide Your AI can claim up to £520 each if the airline made your flight 3+ hours late](https://lefttoit.com/guides/flight-delay-claim/)
 
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
@@ -339,6 +339,8 @@ More guides
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
+
+[Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

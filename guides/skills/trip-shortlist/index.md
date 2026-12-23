@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/trip-shortlist/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # What will this hotel or hire car really cost?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It shortlists three with fees, deposit and cancellation dates. You book.
 

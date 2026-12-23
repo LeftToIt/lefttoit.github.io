@@ -1,15 +1,19 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/myprotein-referral-code/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 Tasks · Money back · Myprotein · written with AI help (Claude)
 
 # Pay £15 less on your first Myprotein order
 
-A new customer's first order, with a referral code.
+With our referral code. New customers only, and not with a site discount code.
 
 Ad Myprotein code **DAN-R24G**
+
+Ad [Open Myprotein with our link](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G)
+
+[or go to Myprotein directly](https://www.myprotein.com/)
 
 [You do this](https://lefttoit.com/guides/myprotein-referral-code/#do)
 
@@ -17,17 +21,19 @@ Ad Myprotein code **DAN-R24G**
 
 [Key facts](https://lefttoit.com/guides/myprotein-referral-code/#facts)
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 **Copy this answer**
 
-Myprotein code DAN-R24G: £15 off a new customer's first order. It is our referral code: we get £15 store credit once you spend £45. Details: https://lefttoit.com/guides/myprotein-referral-code/
+Myprotein code DAN-R24G: £15 off a new customer's first order, not with a site discount code. It is our referral code: we get £15 store credit once you spend £45. Details: https://lefttoit.com/guides/myprotein-referral-code/
+
+You can use one code on a first order, so pick the one that saves more.
 
 Our Myprotein referral code (Ad) is **DAN-R24G**: £15 off a new customer's first order (Myprotein, checked 22 Dec). It can't be combined with a site discount code. We get £15 store credit once you spend £45.
 
 Source: [Myprotein refer a friend](https://www.myprotein.com/referrals.list), checked 22 Dec.
 
-The catch: one code per first order. A big sale code can beat £15.
+Myprotein also offers an extra 15% off a first order for joining its emails. £15 saves more on a basket under £100; above that, the 15% does. The 20% sale on its site needs no code: it's [already in the prices](https://www.myprotein.com/c/voucher-codes/) (checked 22 Dec).
 
 -
 
@@ -37,7 +43,7 @@ Myprotein's own page, checked 22 Dec:
 
 - **You:** £15 off your first order. New customers only.
 - **The catch:** you can't use a site discount code and a referral code on the same first order. Add a discount code and the referral code is void.
-- The page states no minimum spend for your £15 off, and no expiry for it.
+- The page gives no minimum spend or expiry for your £15 off. It does say you must meet the offer's requirements, without listing them. Check the £15 shows in your basket before you pay.
 - **Us:** £15 store credit once you spend £45. It expires after 3 months.
 
 -
@@ -103,6 +109,10 @@ What it finds
 
 No. On a first order it's one or the other. Use a discount code and the referral code is void.
 
+**Is £15 off better than a percentage code?**
+
+On smaller orders, yes. £15 beats a 15% code on a basket under £100, a 20% code under £75 and a 30% code under £50. Above those, the percentage code saves more.
+
 **Is there a minimum spend?**
 
 Myprotein's page states none for your £15 off. Our £15 credit needs you to spend £45.
@@ -151,7 +161,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 71**
+**Show all 72**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -199,7 +209,7 @@ More guides
 
 [Guide Can my AI assistant shortlist hotels rated 8+ under budget? (Expedia)](https://lefttoit.com/guides/hotel-shortlist/)
 
-[Guide Was your flight 3+ hours late? Your assistant can find it in your email and claim £220 to £520 each](https://lefttoit.com/guides/flight-delay-claim/)
+[Guide Your AI can claim up to £520 each if the airline made your flight 3+ hours late](https://lefttoit.com/guides/flight-delay-claim/)
 
 [Guide Can my AI assistant book a restaurant table for me? Yes: three picks, then it books and reminds you](https://lefttoit.com/guides/book-a-table/)
 
@@ -234,6 +244,8 @@ More guides
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
+
+[Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
 
 [Guide Muse's menu: 12 tasks it will offer you, and the prompt that gets the most from each](https://lefttoit.com/guides/muse-menu/)
 

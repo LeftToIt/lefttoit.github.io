@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/sign-up-bonus-finder/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Which sign-up bonuses can I still get?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It checks offer terms. Bank, card, investing and insurance offers are left out.
 

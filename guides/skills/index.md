@@ -1,15 +1,13 @@
 Source: https://lefttoit.com/guides/skills/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Train delays, forgotten refunds, expiring vouchers: seven free AI files do the legwork
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 Those seven, plus 61 more free files. Copy one into any chat, or download it. Each asks before it sends or pays.
 
 68 files
-
-Know someone who needs this?
 
 [Money back](https://lefttoit.com/guides/skills/#g-owed)
 
@@ -526,6 +524,8 @@ It turns a household task into a prompt with clear limits.
 For Claude, or ChatGPT where it offers Add ZIP file. For other assistants, take a group's text file instead.
 
 [Download pack](https://lefttoit.com/guides/skills/left-to-it-all-files.zip)
+
+Know someone who needs this?
 
 ## How do I add one to my assistant?
 

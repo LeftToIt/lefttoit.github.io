@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/energy-tariff-brief/
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 # Is my energy tariff still any good?
 
-Updated 22 Dec 2026
+Updated 23 Dec 2026
 
 It compares gas and electricity separately from your own bills, with every sum shown.
 
