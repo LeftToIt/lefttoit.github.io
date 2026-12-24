@@ -309,6 +309,26 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&sh&&sh.clas
     }
   }
   window.__ltiTaps=taps;run();
+  /* Native Show all: closing remains possible and the summary retains keyboard focus.
+     Energy's calculator replaces its summary count on recalculation; retain the newest
+     count and restore it on close, without interfering with other content or calculations. */
+  document.querySelectorAll('details.lti-showall').forEach(function(d){
+    var summary=d.querySelector(':scope > summary');
+    if(!summary||summary.children.length)return;
+    var closed=summary.textContent.trim(),known=/^(Show all(?: \d+)?|Tasks \d+ to \d+)$/;
+    if(!known.test(closed))return;
+    function label(){
+      var actual=summary.textContent.trim();
+      if(known.test(actual))closed=actual;
+      var next=d.open?(/^Show all/.test(closed)?'Show fewer':'Hide '+closed.toLowerCase()):closed;
+      if(actual!==next)summary.textContent=next;
+    }
+    d.addEventListener('toggle',label);
+    if(d.id==='ways-all'){
+      new MutationObserver(function(){if(d.hidden&&d.open)d.open=false;label();}).observe(summary,{childList:true,characterData:true,subtree:true});
+    }
+    label();
+  });
   // Results can arrive after the initial paint or the input event.
   var results=document.querySelector('main'),refreshFrame;
   if(results && location.pathname.indexOf('/energy/tariff/')===0){

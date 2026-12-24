@@ -277,7 +277,11 @@ main.lti-guide .strip span{display:inline;margin:0 8px 0 0;font-size:11px}
 .lti-showall{margin-top:14px}
 .lti-showall>summary{display:inline-block;cursor:pointer;list-style:none;font-weight:700;border:2px solid #111;border-radius:999px;padding:10px 20px;background:#fff}
 .lti-showall>summary::-webkit-details-marker{display:none}
-.lti-showall[open]>summary{display:none}
+/* Keep the native disclosure control visible when expanded so keyboard focus stays put.
+   Draw (not announce) the indicator; native details exposes the actual expanded state. */
+html body main details.lti-showall[open]>summary{display:inline-flex;margin-bottom:16px}
+.lti-showall>summary::after{content:"";width:.7em;height:.7em;flex:none;margin-left:.45em;display:inline-block;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat}
+.lti-showall[open]>summary::after{background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat}
 .lti-showall>.lti-jobs{margin-top:0}
 @media(max-width:600px){
  .lti-fcol>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #333;padding:12px 0}
