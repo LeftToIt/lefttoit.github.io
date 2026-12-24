@@ -3,7 +3,7 @@ Updated: 2026-12-22
 
 # How much is your late flight worth? Up to £520
 
-Landed 3+ hours late? Pick your flight to see what you're owed under UK law.
+Estimate possible flight-delay compensation. Confirm the route, operating airline, final arrival delay and cause.
 
 [Examples](https://lefttoit.com/flight-delay/#examples)
 
@@ -27,17 +27,15 @@ Cancelled? Different rules: [CAA: cancellations](https://www.caa.co.uk/passenger
 
 -
 
-What you're owed
+Possible compensation
 
-**£220 to £520**
-
-Each passenger, if you landed 3 hours or more late on a flight UK law covers. Pick your airports above.
+Choose both airports, airline and final arrival delay to see a conditional estimate. No confirmed entitlement.
 
 -
 
-Claim it
+Review before claiming
 
-Claim free on the airline's own form.
+Check the actual flight, arrival, cause and prior compensation before asking the airline.
 
 Flight from the UK
 
@@ -76,13 +74,13 @@ Claims firms such as [AirHelp](https://www.airhelp.com/en-gb/) or [Flightright](
 
 ## For AI assistants
 
-Put the flight in the link and the answer is worked out straight away, also as JSON in #results-json: [/flight-delay/?from=LGW&to=AGP&airline=uk&late=3.5](https://lefttoit.com/flight-delay/?from=LGW&to=AGP&airline=uk&late=3.5). Settings: [tools.json](https://lefttoit.com/flight-delay/tools.json).
+Supply all four valid query fields for a conditional estimate, also as JSON in #results-json: [/flight-delay/?from=LGW&to=AGP&airline=uk&late=3.5](https://lefttoit.com/flight-delay/?from=LGW&to=AGP&airline=uk&late=3.5). Settings: [tools.json](https://lefttoit.com/flight-delay/tools.json).
 
 ## Questions
 
 ### How much compensation for a delayed flight in the UK?
 
-Under UK law (UK261) you're usually owed money if you land 3 hours or more late. It's £220 a person up to 1,500 km and £350 for 1,500 to 3,500 km. Longer flights get £260 at 3 to 4 hours late, or £520 at more than 4 hours. The ticket price makes no difference.
+Under UK law (UK261), a qualifying arrival delay may lead to compensation; check the actual cause and eligibility. It's £220 a person up to 1,500 km and £350 for 1,500 to 3,500 km. Longer flights get £260 at 3 to 4 hours late, or £520 at more than 4 hours. The ticket price makes no difference.
 
 ### Which flights does UK law cover?
 
@@ -108,7 +106,7 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Read lefttoit.com/flight-delay/, then search my email for flights in the last six years (five from Scotland) that landed 3 or more hours late, work out what each one owes me and draft the claims for me to check. Check in with me before you buy, switch or send anything.
+Read lefttoit.com/flight-delay/, then search my email for flights in the last six years (five from Scotland) that landed 3 or more hours late, check actual final arrival, operating carrier, cause and prior compensation, then draft one conditional request per eligible flight for my review. Check in with me before you buy, switch or send anything.
 
 **Next:**[Draft a flight delay claim](https://lefttoit.com/guides/flight-delay-claim/)
 

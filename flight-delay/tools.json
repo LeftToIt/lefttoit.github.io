@@ -2,7 +2,14 @@
  "name": "Flight delay money checker",
  "url": "https://lefttoit.com/flight-delay/",
  "rules_read": "2026-12-13",
- "how": "Add ?from=LGW&to=AGP&airline=uk&late=3.5 (IATA codes; airline uk, eu or other; late = hours late on arrival). The answer appears on the page and as JSON in #results-json.",
+ "how": "Add ?from=LGW&to=AGP&airline=uk&late=3.5 (IATA codes; airline uk, eu or other; late = hours late on arrival). The conditional estimate appears on the page and as JSON in #results-json. All four query fields must be explicit and valid; duplicate values are rejected. A blank URL opens an example, not a real claim. No confirmed entitlement.",
+ "result_schema_version": 2,
+ "result_contract": {
+  "status": "Read eligibility_status, example, inputs_complete, input_source, valid_route, cause_status and action first. entitlement_confirmed is always false. possible_amounts_each are conditional alternatives, not additive; claim_once true. arrival_delay_band is a bucket, never exact hours. Legacy owed_each empty and hours_late null: do not infer £0; migrate to version 2. Invalid/missing inputs clear prior results. No claim submission.",
+  "input_source": "query/user/example/missing/invalid",
+  "cause": "unknown/possible_extraordinary/possible_airline_fault (user-reported, not verified)",
+  "actions": "none/ask_airline_for_evidence/review_with_airline"
+ },
  "rules": {
   "uk261_gbp": {
    "up_to_1500km": 220,

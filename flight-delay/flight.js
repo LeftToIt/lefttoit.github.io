@@ -2,7 +2,7 @@
    Rules: UK261 (CAA delays page and CAA "which flights" table), EU261 (EU Your Europe page), read 13 Dec 2026.
    Must match owed() in build_flight.py. */
 (function () {
-  var A = {}, from = null, to = null, EX = false;
+  var A = {}, from = null, to = null, EX = false, dataUnavailable = false, provenance = {from:'missing',to:'missing',airline:'missing',delay:'missing',cause:'missing'};
   function $(id) { return document.getElementById(id); }
   function km(a, b) {
     var r = Math.PI / 180, la1 = a.lat * r, la2 = b.lat * r, dl = (b.lat - a.lat) * r, dn = (b.lon - a.lon) * r;
@@ -21,10 +21,10 @@
   function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function letter(r, dep, arr) {
-    var o = r.owed[0];
-    return 'To the airline\'s claims team,\n\nFlight [flight number] from ' + dep.name + ' to ' + arr.name + ' on [date] landed more than 3 hours late. ' +
-      'Booking reference: [reference]. Passengers: [names].\n\nUnder ' + o.law + ' I am owed ' + o.cur + o.n + ' for each passenger, as the flight is ' +
-      fmt(r.km) + ' km. Please pay within 28 days, or tell me in writing what extraordinary circumstances you say caused the delay.\n\n[Your name]';
+    var options = r.owed.map(function(o){return o.law + ': ' + o.cur + o.n;}).join(' OR ');
+    return "To the airline's claims team,\n\nPlease review my potential delay compensation for flight [flight number], " + dep.name + ' to ' + arr.name + ', on [date]. Booking reference: [reference]. Passengers: [names].\n' +
+      'My verified final arrival delay was [actual delay]. The checker estimates possible compensation per passenger, subject to eligibility: ' + options +
+      '. These are alternative regimes, not cumulative. I am asking for one compensation assessment only and will disclose any prior compensation or claim. Please explain the cause and any extraordinary circumstances and measures taken.\n\n[Your name]';
   }
   // The airlines' own claim pages, by the group picked (read 22 Dec 2026; BA's is linked from its delays page).
   var FORMS = {
@@ -36,39 +36,41 @@
     if (!f) return 'use the "delay compensation" form on your airline\'s own site.';
     return f.map(function (x) { return '<a href="' + x[1] + '" rel="noopener">' + x[0] + '</a>'; }).join(' · ') + ' · others: the "delay compensation" form on its site.';
   }
-  // "Send to them": each passenger can claim. Only for a flight the visitor picked, 3+ hours late, and not for a cause
-  // that likely pays nothing. The link holds the two airports, airline group and delay: no names, dates or booking.
-  function send(o, late, why, al) {
-    if (EX || why === 'no') return '';
-    var a = from.id.toUpperCase(), b = to.id.toUpperCase();
-    var url = 'https://lefttoit.com/flight-delay/?from=' + a + '&to=' + b + '&airline=' + al + '&late=' + late;
-    var text = a + ' to ' + b + ', landed 3+ hours late: ' + o.cur + o.n + ' each under ' + (o.cur === '£' ? 'UK' : 'EU') +
-      ' law, unless the airline shows it wasn\'t at fault. Worth checking:';
-    return '<p class="lti-sendline"><b>Flying with others? Each passenger can claim.</b><button type="button" class="lti-share lti-send" data-share-url="' +
-      esc(url) + '" data-share-text="' + esc(text) + '"><span>Send to them</span></button></p>';
-  }
   function step(t) { var s = $('fd-step'); if (s) s.textContent = t; }
   function show() {
-    var out = $('fd-out'), late = +$('fd-late').value, why = $('fd-why').value, al = $('fd-airline').value;
-    if (!from || !to) return;
-    var r = owed(from, to, al, late), res = { from: from.id.toUpperCase(), to: to.id.toUpperCase(), airline: al, hours_late: late, km: r.km, uk261: r.uk, eu261: r.eu, owed_each: r.owed };
+    var out = $('fd-out'), lateRaw = $('fd-late').value, late = +lateRaw, why = $('fd-why').value, al = $('fd-airline').value;
+    var explicit = function(k){return /^(query|user)$/.test(provenance[k]);};
+    var route = !!(from && to && from.id !== to.id && isFinite(from.lat) && isFinite(from.lon) && isFinite(to.lat) && isFinite(to.lon));
+    var choices = /^(2|3|4)$/.test(lateRaw) && /^(uk|eu|other)$/.test(al);
+    var complete = route && choices && !EX && ['from','to','airline','delay'].every(explicit);
+    var band = choices ? (late===2?'under_3_hours':late===3?'3_to_under_4_hours':'4_hours_or_more') : null;
+    var cause = why==='no'?'possible_extraordinary':why==='pay'?'possible_airline_fault':'unknown';
+    var r = route && choices && (complete || EX) ? owed(from,to,al,late) : null;
+    var status = dataUnavailable?'data_unavailable':!route ? (from && to?'invalid_route':'incomplete_inputs') : !complete && !EX?'incomplete_inputs':EX?'example':!r.uk&&!r.eu?'outside_calculator_scope':late<3?'below_delay_threshold':why==='no'?'needs_cause_review':'needs_cause_review';
+    var action = !complete||!r||!r.owed.length?'none':why==='no'?'ask_airline_for_evidence':'review_with_airline';
+    var res = {schema_version:2,from:from?from.id.toUpperCase():null,to:to?to.id.toUpperCase():null,airline:/^(uk|eu|other)$/.test(al)?al:null,
+      km:r?r.km:null,uk261:r?r.uk:null,eu261:r?r.eu:null,valid_route:route,example:EX,inputs_complete:complete,input_source:Object.assign({},provenance),
+      arrival_delay_band:band,cause_status:cause,eligibility_status:status,entitlement_confirmed:false,possible_amounts_each:r?r.owed:[],
+      claim_once:true,amounts_are_alternatives:true,requires_review:['actual_final_arrival','operating_carrier','booking_and_travel_evidence','delay_cause','prior_compensation'],action:action,owed_each:[],hours_late:null};
     $('results-json').textContent = JSON.stringify(res);
-    step(from.id !== to.id && r.owed.length ? 'Claim free on the airline\'s own form. Your answer above says where.' : 'Nothing to claim on the flight picked above.');
-    if (from.id === to.id) { out.innerHTML = '<p>Pick two different airports.</p>'; return; }
-    if (!r.uk && !r.eu) { out.innerHTML = '<b class="big">Not covered</b><p>Neither UK nor EU law covers this flight with this airline (' + fmt(r.km) + ' km). Check the rules where you flew from.</p>'; return; }
-    if (late < 3) { out.innerHTML = '<b class="big">£0</b><p>Under 3 hours late: no money, but the airline must give food and drink while you wait. ' + fmt(r.km) + ' km.</p>'; return; }
-    var o = r.owed, main = o[0].cur + o[0].n + ' each';
-    var both = o.length > 1 ? '<p>Both UK and EU law cover this flight: claim once, under one (' + o.map(function (x) { return x.cur + x.n; }).join(' or ') + ').</p>' : '';
-    var warn = why === 'no' ? '<p><b>Likely £0 for this cause.</b> Weather, air traffic control and airport strikes count as extraordinary. Ask the airline to show it.</p>' : '';
-    var prompt = 'Find my booking for my ' + from.name + ' to ' + to.name + ' flight in my email. Fill in this claim letter with the flight number, date, booking reference and names, find the airline\'s claim form, and show me before you send anything.';
-    out.innerHTML = (EX ? '<p class="fd-ex">Example: London Gatwick to Malaga, landed 4 hours late, UK airline. UK261 rates (CAA). Change the flight to yours.</p>' : '') +
-      '<b class="big">' + esc(main) + '</b><p>' + esc(o[0].law) + ', ' + fmt(r.km) + ' km. Per passenger with a ticket.</p>' + both + warn +
-      '<p><b>Claim it free from the airline:</b> ' + forms(al) + '</p>' +
-      send(o[0], late, why, al) +
-      '<p>Or a claims firm does it: <a href="https://www.airhelp.com/en-gb/" rel="noopener">AirHelp</a>, <a href="https://www.flightright.co.uk/" rel="noopener">Flightright</a>. No win, no fee; they keep a share.</p>' +
-      '<details><summary>Claim it: letter to copy</summary><div class="fd-letter" id="fd-letter">' + esc(letter(r, from, to)) + '</div>' +
-      '<button type="button" class="fd-copy" data-copy="fd-letter">Copy letter</button>' +
-      '<p>Or let your assistant do it. Copy this into Muse, Claude, ChatGPT or Gemini:</p><div class="fd-letter" id="fd-prompt">' + esc(prompt) + '</div>' +
+    step('Check actual final arrival, carrier, cause and prior compensation before asking the airline.');
+    if (dataUnavailable) {out.innerHTML='<p>Airport data unavailable. No estimate yet. Try reloading.</p>';return;}
+    if (!route) { out.innerHTML = from && to ? '<p>Pick two different airports.</p>' : '<p>Choose both airports. No estimate yet.</p>'; return; }
+    if (!complete && !EX || !r) { out.innerHTML='<p>Confirm both airports, the operating airline and your arrival delay. No estimate yet.</p>'; return; }
+    var demo=EX?'<p class="fd-ex">Example only: London Gatwick to Malaga. Choose both airports, airline and arrival delay for your own flight.</p>':'';
+    if (!r.uk && !r.eu) { out.innerHTML=demo+'<b class="big">Outside this checker</b><p>Check the rules where you flew from.</p>'; return; }
+    if (late<3) {out.innerHTML=demo+'<b class="big">No estimated delay compensation in this band</b><p>Other care or expense rights may still apply.</p>';return;}
+    var both=r.owed.length>1?'<p>Possible alternatives: claim once, under one ('+r.owed.map(function(x){return esc(x.cur+x.n);}).join(' or ')+'). Do not add them together.</p>':'';
+    var amounts=r.owed.map(function(o){return esc(o.cur+o.n);}).join(' or ');
+    out.innerHTML=demo+'<b class="big">Possible '+amounts+' each</b><p>Conditional estimate, not confirmed entitlement. '+fmt(r.km)+' km. Confirm the actual final arrival, operating airline and cause.</p>'+both;
+    if (EX) return;
+    if (why==='no') {out.innerHTML='<p><b>Likely no compensation if extraordinary circumstances are proven.</b> Ask the airline to explain the cause and reasonable measures taken.</p><p>Hypothetical amount if eligible: '+amounts+' each. Conditional estimate, not confirmed entitlement.</p>'+both;step('Ask the airline for evidence before deciding whether to claim.');return;}
+    var prompt='Find my booking in my email. Check actual final arrival delay, operating carrier, booking and travel evidence, the cause and any previous compensation or claim. Draft one conditional request for review under one applicable regime. Show me before you send anything.';
+    step('Review the evidence and draft one request to the airline if appropriate.');
+    out.innerHTML+='<p><b>Review first, then use the airline’s own form:</b> '+forms(al)+'</p>'+
+      '<details><summary>Draft an enquiry: letter to copy</summary><div class="fd-letter" id="fd-letter">'+esc(letter(r,from,to))+'</div>'+
+      '<button type="button" class="fd-copy" data-copy="fd-letter">Copy letter</button>'+
+      '<p>Or ask your assistant to draft it for your review:</p><div class="fd-letter" id="fd-prompt">'+esc(prompt)+'</div>'+
       '<button type="button" class="fd-copy" data-copy="fd-prompt">Copy prompt</button></details>';
   }
   document.addEventListener('click', function (e) {
@@ -76,26 +78,45 @@
     var t = $(b.getAttribute('data-copy')).textContent;
     if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { b.textContent = 'Copied'; });
   });
-  function q(k) { var m = location.search.match(new RegExp('[?&]' + k + '=([^&]+)')); if (!m) return ''; try { return decodeURIComponent(m[1]); } catch (e) { return ''; } }
-  var NONE = 'Airport not found. Try the city name or 3-letter code. Still missing? Claim on the airline\u2019s own delay form: it works out what you\u2019re owed.';
+  function query() {
+    var fields=Object.create(null), invalid=Object.create(null);
+    (location.search||'').replace(/^\?/,'').split('&').filter(Boolean).forEach(function(part){
+      var i=part.indexOf('='), k='', v='';
+      try {k=decodeURIComponent(i<0?part:part.slice(0,i));} catch(e) {return;}
+      try {v=decodeURIComponent(i<0?'':part.slice(i+1));} catch(e) {invalid[k]=true;return;}
+      if (Object.prototype.hasOwnProperty.call(fields,k)) invalid[k]=true;
+      else fields[k]=v;
+    });
+    return {fields:fields,invalid:invalid};
+  }
+  var NONE = 'Airport not found. Try the city name or 3-letter code.';
   function start(items) {
-    items.forEach(function (i) { A[i.id] = i; });
-    var lt = parseFloat(q('late')); if (lt) $('fd-late').value = lt >= 4 ? '4' : lt >= 3 ? '3' : '2';
-    var al = q('airline'); if (/^(uk|eu|other)$/.test(al)) $('fd-airline').value = al;
-    var f0 = q('from').toLowerCase(), t0 = q('to').toLowerCase();
-    // B10: no flight in the link, so open on an example: London Gatwick to Malaga, 4 hours late, UK airline (13 Dec 2026)
-    if (!f0 && !t0) { EX = true; f0 = 'lgw'; t0 = 'agp'; if (!q('late')) $('fd-late').value = '4'; }
-    LTIPicker.mount($('fd-from'), { items: items, label: 'Flying from', notFound: NONE, topTiles: ['lhr', 'lgw', 'man', 'stn', 'bhx', 'edi'], notSure: false,
-      initial: A[f0] ? { id: f0 } : undefined, onPick: function (it, c, how) { from = it || null; if (how !== 'initial') EX = false; show(); } });
-    LTIPicker.mount($('fd-to'), { items: items, label: 'Flying to', notFound: NONE, topTiles: ['agp', 'pmi', 'tfs', 'alc', 'fao', 'dub'], notSure: false,
-      initial: A[t0] ? { id: t0 } : undefined, onPick: function (it, c, how) { to = it || null; if (how !== 'initial') EX = false; show(); } });
-    if (A[f0]) from = A[f0]; if (A[t0]) to = A[t0];
-    ['fd-late', 'fd-why', 'fd-airline'].forEach(function (id) { $(id).addEventListener('change', function () { EX = false; show(); }); });
+    items.forEach(function(i){A[i.id]=i;});
+    var q=query(), f=q.fields, bad=q.invalid;
+    function set(key,valid){var qkey=key==='delay'?'late':key;provenance[key]=bad[qkey]||Object.prototype.hasOwnProperty.call(f,qkey)&&!valid?'invalid':valid?'query':'missing';}
+    var al=!bad.airline&&/^(uk|eu|other)$/.test(f.airline||'')?f.airline:'';
+    var h=typeof f.late==='string'&&/^\d+(?:\.\d+)?$/.test(f.late)&&!bad.late?Number(f.late):NaN;
+    var lt=isFinite(h)&&h>=0?(h>=4?'4':h>=3?'3':'2'):'';
+    var f0=!bad.from&&/^[a-z]{3}$/i.test(f.from||'')?(f.from||'').toLowerCase():'',t0=!bad.to&&/^[a-z]{3}$/i.test(f.to||'')?(f.to||'').toLowerCase():'';
+    set('from',!!A[f0]);set('to',!!A[t0]);set('airline',!!al);set('delay',!!lt);
+    if (!location.search || location.search==='?') {EX=true;f0='lgw';t0='agp';al='uk';lt='4';['from','to','airline','delay'].forEach(function(k){provenance[k]='example';});}
+    $('fd-airline').value=al;$('fd-late').value=lt;
+    function select(k,it,how) {
+      if(k==='from')from=it||null;else to=it||null;
+      if(how!=='initial'){
+        if(EX){EX=false;['airline','delay'].forEach(function(v){if(provenance[v]==='example'){provenance[v]='missing';$(v==='airline'?'fd-airline':'fd-late').value='';}});}
+        provenance[k]=it?'user':'missing';
+      }
+      show();
+    }
+    LTIPicker.mount($('fd-from'),{items:items,label:'Flying from',notFound:NONE,topTiles:['lhr','lgw','man','stn','bhx','edi'],notSure:false,initial:A[f0]?{id:f0}:undefined,onPick:function(it,c,how){select('from',it,how);}});
+    LTIPicker.mount($('fd-to'),{items:items,label:'Flying to',notFound:NONE,topTiles:['agp','pmi','tfs','alc','fao','dub'],notSure:false,initial:A[t0]?{id:t0}:undefined,onPick:function(it,c,how){select('to',it,how);}});
+    ['fd-late','fd-why','fd-airline'].forEach(function(id){$(id).addEventListener('change',function(){var k=id==='fd-late'?'delay':id==='fd-airline'?'airline':'cause';provenance[k]=$(id).value?'user':'missing';show();});});
     show();
   }
   function go() {
     var x = new XMLHttpRequest(); x.open('GET', '/flight-delay/airports.json');
-    x.onload = function () { try { start(JSON.parse(x.responseText).items); } catch (e) {} }; x.send();
+    x.onload = function () { try { if(x.status && x.status!==200) throw Error('Unavailable');var items=JSON.parse(x.responseText).items;if(!Array.isArray(items)||!items.length)throw Error('Unavailable');start(items); } catch (e) { dataUnavailable=true;from=to=null;show(); } }; x.onerror=function(){dataUnavailable=true;from=to=null;show();}; x.send();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();
