@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/sale-price-check/
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 # Is this sale price a real discount?
 
-Updated 23 Dec 2026
+Updated 24 Dec 2026
 
 It checks price history you have, then says buy, wait, skip or can't tell.
 
@@ -140,4 +140,6 @@ Each email is one task, with the words to paste into your AI assistant. The firs
 
 Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
-**Next:**[All skill files](https://lefttoit.com/guides/skills/)
+**Next:**[Read the guide: Is that sale price real? Check it before you buy](https://lefttoit.com/guides/january-sales/)
+
+[All skill files](https://lefttoit.com/guides/skills/)

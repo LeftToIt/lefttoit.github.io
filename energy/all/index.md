@@ -1,11 +1,11 @@
 Source: https://lefttoit.com/energy/all/
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 # Free energy tools
 
 Your numbers in, the answer out. Nothing leaves your device.
 
-Updated 23 Dec 2026
+Updated 24 Dec 2026
 
 - [Cheapest Octopus tariff for your use ### Which Octopus tariff would cost you least? Your smart meter readings, priced on each Octopus electricity tariff.Free, on your device](https://lefttoit.com/energy/tariff/)
 - [Your bill and how to cut it ### Free energy bill checker Put in your usage, your monthly payment or your smart meter file.Free, on your device](https://lefttoit.com/energy/)
@@ -14,7 +14,7 @@ Updated 23 Dec 2026
 - [Payback years for solar to pay back ### Solar payback Put in your system size, quote and export rate and see yearly generation.Free, on your device](https://lefttoit.com/energy/solar/)
 - [Per mile to charge your car at home ### Electric car charging costs Put in your miles and car's efficiency and see the yearly cost.Free, on your device](https://lefttoit.com/energy/ev/)
 - [Quotes sheet details ready ### Get quotes: your details sheet One sheet with your details, ready to get quotes from suppliers.Free, on your device](https://lefttoit.com/energy/compare/)
-- [Today half-hourly Agile prices ### Agile prices today Octopus Agile today, 23 Dec 2026: cheapest two hours 21:00 to 23:00 at 9.8p in Eastern England.Free, on your device](https://lefttoit.com/energy/agile-today/)
+- [Today half-hourly Agile prices ### Agile prices today Octopus Agile today, 24 Dec 2026: cheapest two hours 01:30 to 03:30 at 0.6p in Eastern England.Free, on your device](https://lefttoit.com/energy/agile-today/)
 
 For AI assistants such as Muse (Meta's AI assistant) or Claude: every checker is described in [tools.json](https://lefttoit.com/energy/tools.json).
 

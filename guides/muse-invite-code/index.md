@@ -130,7 +130,7 @@ No.
 
 Meta's personal AI assistant, free for UK adults 18+ at muse.ai, with optional paid plans. It does the legwork; you make the call.
 
-**Checked today, 23 Dec:** Muse's sign-up page works.
+**Checked today, 24 Dec:** Muse's sign-up page works.
 
 New to Muse, Meta's AI assistant (free for UK adults 18+ at muse.ai, optional paid plans)? Our Muse invite code is the one above: add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. The tasks in steps 2 and 3 work without the code.
 
@@ -174,7 +174,7 @@ More guides
 
 [Related Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
-**Show all 77**
+**Show all 78**
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
@@ -301,6 +301,8 @@ More guides
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
 [Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
+
+[Guide Is that sale price real? Your AI assistant checks before you buy (UK January sales)](https://lefttoit.com/guides/january-sales/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 

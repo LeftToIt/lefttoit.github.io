@@ -41,7 +41,7 @@ Make this an ongoing dot and run it now, then again each month. Search my email 
 
 Updated 22 Dec 2026
 
-Not tried at home yet · Checked 23 Dec
+Not tried at home yet · Checked 24 Dec
 
 Sources: [GOV.UK, income from online platforms](https://www.gov.uk/guidance/check-if-you-need-to-tell-hmrc-about-your-income-from-online-platforms) and [deadlines](https://www.gov.uk/self-assessment-tax-returns/deadlines), checked 22 Dec 2026. This isn't tax advice.
 
@@ -158,7 +158,7 @@ More guides
 
 [Related Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
-**Show all 77**
+**Show all 78**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -291,6 +291,8 @@ More guides
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
 [Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
+
+[Guide Is that sale price real? Your AI assistant checks before you buy (UK January sales)](https://lefttoit.com/guides/january-sales/)
 
 [Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
 

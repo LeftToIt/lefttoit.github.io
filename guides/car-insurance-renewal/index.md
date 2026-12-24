@@ -45,7 +45,7 @@ Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
 Updated 22 Dec 2026
 
-Not tried at home yet · Checked 23 Dec
+Not tried at home yet · Checked 24 Dec
 
 Can your car insurer charge you more to renew than a new customer? No. Since 1 January 2022 the FCA says the renewal price must be no higher than you would pay as a new customer. Another insurer can still be cheaper.
 
@@ -168,7 +168,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 77**
+**Show all 78**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -293,6 +293,8 @@ More guides
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 
 [Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
+
+[Guide Is that sale price real? Your AI assistant checks before you buy (UK January sales)](https://lefttoit.com/guides/january-sales/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 

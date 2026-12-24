@@ -159,7 +159,7 @@ It shouldn't: both sets of words tell it not to delete.
 
 No. An AI that can read your email can make the list. Muse ran our real sweep. We also tried the first prompt once in Claude, on 22 December 2026, with a made-up mailbox. It listed the right senders, warned us off a scam one and gave us the unsubscribe links to open ourselves, because it had no browser.
 
-**Checked today, 23 Dec:** Muse's sign-up page works.
+**Checked today, 24 Dec:** Muse's sign-up page works.
 
 Ad
 
@@ -209,7 +209,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 77**
+**Show all 78**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -334,6 +334,8 @@ More guides
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
 [Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
+
+[Guide Is that sale price real? Your AI assistant checks before you buy (UK January sales)](https://lefttoit.com/guides/january-sales/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 

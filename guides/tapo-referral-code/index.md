@@ -115,7 +115,7 @@ No. That's why step 1 checks other shops first.
 
 No. Every step works by hand. We use Muse, Meta's AI assistant, free in the UK.
 
-**Checked today, 23 Dec:** Our Tapo referral link works.
+**Checked today, 24 Dec:** Our Tapo referral link works.
 
 Our Tapo referral code is the one above: enter it on your first Tapo UK order of £40 or more for £5 off, and we each get 1,000 Tapo reward points (we get 1,000 more on our first referral). The same code is on [our Tapo link (Ad)](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
 
@@ -157,7 +157,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 77**
+**Show all 78**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -282,6 +282,8 @@ More guides
 [Guide Missed MOT, lapsed tax, school fine: warn yourself in time](https://lefttoit.com/guides/household-dates-in-one-list/)
 
 [Guide Email access can mean sending too: set AI's limits before connecting](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
+
+[Guide Is that sale price real? Your AI assistant checks before you buy (UK January sales)](https://lefttoit.com/guides/january-sales/)
 
 [Guide Let your AI assistant check your payslips for three tax issues](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 

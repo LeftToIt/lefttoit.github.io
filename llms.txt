@@ -132,6 +132,7 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [Hotel shortlist](https://lefttoit.com/guides/hotel-shortlist/): Ad, with an optional Expedia link. Compare up to three hotels under budget, then review the exact room and book it yourself.
 - [Household dates list](https://lefttoit.com/guides/household-dates-in-one-list/): One prompt lists your MOT, car tax, bin and school dates with a warning date for each. Check them and add alerts to your calendar.
 - [Is AI safe with my email?](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/): What Muse, ChatGPT and Claude can see and do in your email, the training settings and how to disconnect. Checked 22 December 2026.
+- [Is the sale price real?](https://lefttoit.com/guides/january-sales/): Only 22% of Black Friday deals were the year's lowest price. One prompt checks a sale price and adds cashback.
 - [Leave a contract early](https://lefttoit.com/guides/leaving-contract-fees/): How much to leave a mobile or broadband contract early? Each provider's sum, April 2027 rises and when it's free. Checked 22 Dec 2026.
 - [Make AI write in your voice](https://lefttoit.com/guides/make-ai-write-in-your-voice/): Stop AI writing sounding like a chatbot: a step-by-step method with the exact prompts and real before-and-after examples.
 - [Marriage Allowance check](https://lefttoit.com/guides/marriage-allowance-tax-code-check/): One AI prompt for three tax checks: Marriage Allowance, tax code and uniform relief. Claim for 2022 to 2023 by 5 April 2027.

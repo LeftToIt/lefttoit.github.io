@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 Left To It guides · written with AI help (Claude)
 
@@ -35,7 +35,7 @@ Left To It guides · written with AI help (Claude)
 
 What Muse, Meta's AI assistant, can do, what it rarely suggests, and how to make it stronger. Exact prompts, real results.
 
-Updated 23 Dec 2026
+Updated 24 Dec 2026
 
 Right now
 
@@ -46,13 +46,14 @@ Right now
 - [This month ### Christmas train delays Christmas 2026 train late or cancelled? What you can claim, and when each operator starts paying.This month](https://lefttoit.com/guides/christmas-train-delays/)
 - [This month ### You may not need court to challenge a refused refund Refund or complaint refused? Copy a prompt and your assistant finds the right ombudsman, the date you can take your case there and the deadline.This month](https://lefttoit.com/guides/claim-refused-ombudsman/)
 
-**Show all 20**
+**Show all 21**
 
 - [This month ### Has your postcode triggered a £25 Cold Weather Payment? £25 for each very cold week, paid automatically with some benefits.This month](https://lefttoit.com/guides/cold-weather-payment/)
 - [This month ### Explain a letter or bill Photograph a confusing letter or bill and get it in plain English.This month](https://lefttoit.com/guides/confusing-letter-or-bill/)
 - [This month ### Half-term day out Stuck for something to do at half-term? Copy a prompt and your assistant suggests days out that fit your budget, with sources.This month](https://lefttoit.com/guides/half-term-day-out/)
 - [This month ### Missed MOT, lapsed tax, school fine One prompt builds a list of your MOT, car tax, bin and school dates, with a warning date for each.This month](https://lefttoit.com/guides/household-dates-in-one-list/)
 - [This month ### Email access can mean sending too Is it safe to let AI read your email? What Muse, ChatGPT and Claude can see and do, the training settings and how to disconnect.This month](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
+- [This month ### Is that sale price real? Your AI assistant checks before you buy Our Quidco referral link. A copy-and-paste prompt that has your AI assistant check a Boxing Day or January sale price against the last six.This month](https://lefttoit.com/guides/january-sales/)
 - [This month ### Let your AI assistant check your payslips for three tax issues Three checks for money HMRC may owe you: Marriage Allowance, your tax code and uniform or work clothing relief.This month](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 - [This month ### Seven dinners, one shopping list Stuck on what's for dinner? Copy a prompt and your AI assistant drafts seven dinners and one shopping list around your household.This month](https://lefttoit.com/guides/meal-plan-shopping-list/)
 - [This month ### New subscription rules UK subscription rules apply from 1 January 2027, to new sign-ups only.This month](https://lefttoit.com/guides/new-subscription-rules/)
