@@ -1311,3 +1311,20 @@ html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="false"]:foc
 html body main .lti-madeby{max-width:600px;width:calc(100% - 40px);margin:28px auto 32px;padding:18px 0 0;border-top:2px solid var(--lti-ink)}
 html body main .lti-madeby p{margin:0;font:500 15px/1.55 var(--lti-sans)}
 html body main .lti-madeby a{display:inline-block;padding:11px 0;color:inherit;font-weight:700}
+
+/* Guide directory: legacy fragment compatibility is invisible during normal browsing. */
+html body main .lti-guide-legacy-link{display:none}
+html body main .lti-guide-legacy-link:target{display:block;scroll-margin-top:calc(var(--lti-hdr,64px) + 76px);padding:12px}
+html body main .lti-gsec h2[id]{scroll-margin-top:calc(var(--lti-hdr,64px) + 76px)}
+
+/* The open mobile menu is a dark modal; its keyboard ring must contrast. */
+.lti-sheet :focus-visible{outline:3px solid var(--lti-y);outline-offset:-3px}
+.lti-sheet .lti-sheet-close:focus-visible{outline:3px solid var(--lti-ink);outline-offset:-5px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.lti-sheet{transition:none!important}}
+
+/* Compact code rows keep the existing Ad, description and Copy in view. */
+@media(max-width:359px){
+ html body main .l.codebox{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center}
+ html body main .l.codebox>.t{min-width:0;overflow-wrap:anywhere}
+ html body main .l.codebox>.lti-copycode{grid-column:2;justify-self:end;max-width:100%;margin:0}
+}

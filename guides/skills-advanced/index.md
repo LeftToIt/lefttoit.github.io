@@ -437,6 +437,10 @@ More guides
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
+Free AI files: [Second opinion](https://lefttoit.com/guides/skills/second-opinion/)
+
+[Split and check](https://lefttoit.com/guides/skills/split-and-check/)
+
 **Done? Next:**[Start with the free skill files](https://lefttoit.com/guides/skills/)
 
 [Find the rest of what you're owed](https://lefttoit.com/guides/find-money-owed/)

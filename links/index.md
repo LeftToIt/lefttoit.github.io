@@ -17,6 +17,14 @@ Looking for a phone plan? [Compare SIM-only deals](https://lefttoit.com/phone/) 
 
 Every link and code on this page may pay us a reward if you join or buy through it. Not financial advice or a recommendation. Independent: not endorsed by any company we name. Every task in the series works without them. Check each offer's own terms before you join.
 
+**How to use these codes**
+
+- [Airalo referral code](https://lefttoit.com/guides/airalo-referral-code/)
+- [Muse invite code](https://lefttoit.com/guides/muse-invite-code/)
+- [Myprotein referral code](https://lefttoit.com/guides/myprotein-referral-code/)
+- [Quidco referral code](https://lefttoit.com/guides/quidco-referral-code/)
+- [Tapo referral code](https://lefttoit.com/guides/tapo-referral-code/)
+
 Ad
 
 Muse, Meta's free AI assistant. Code:
