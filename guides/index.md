@@ -3,9 +3,9 @@ Updated: 2026-12-24
 
 Left To It guides · written with AI help (Claude)
 
-# Muse, in three parts: the menu, the secret menu, the upgrade
+# Save money and time with your AI assistant
 
-**What is Muse?** Meta's free AI assistant for UK adults, in an app, at muse.ai or in WhatsApp. It does tasks for you, not just chat.
+**Use your own AI assistant.** Try ChatGPT (including Dots), Claude, Gemini, Muse or another assistant that supports the task. Check what access it needs before sharing anything.
 
 [For this time of year](https://lefttoit.com/guides/#for-this-time-of-year)
 
@@ -33,7 +33,7 @@ Left To It guides · written with AI help (Claude)
 
 [Ask your own assistant](https://lefttoit.com/guides/#ask-your-own-assistant)
 
-What Muse, Meta's AI assistant, can do, what it rarely suggests, and how to make it stronger. Exact prompts, real results.
+Choose a task, copy the prompt and check the result before you act. Some sections and guides are specific to an assistant, such as Muse; use the instructions that fit your setup.
 
 Updated 24 Dec 2026
 
