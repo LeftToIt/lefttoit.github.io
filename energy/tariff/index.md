@@ -13,15 +13,17 @@ Updated: 2026-12-22
 
 [Ask your own assistant](https://lefttoit.com/energy/tariff/#ask-your-own-assistant)
 
-Your yearly kWh (the units on your bill) and postcode are enough. [Or let your assistant do it](https://lefttoit.com/energy/tariff/#p-ai).
+Your yearly kWh (the units on your bill) and electricity region are enough. [Or let your assistant do it](https://lefttoit.com/energy/tariff/#p-ai).
 
 -
 
 Your usage
 
+This checker needs JavaScript. If it does not start, reload or use the published rates and help below. Your private fields stay disabled until it is ready.
+
 [↺ Reset](https://lefttoit.com/energy/tariff/)
 
-**We don't want your data:** it runs in your browser. A postcode goes to Octopus.
+**We don't want your data:** Calculation inputs stay in this tab, not in the page address. Reloading or opening another checker starts a new check. Use a region or choose to send a postcode directly to Octopus for lookup.
 
 **More options: meter file, Octopus, gas, solar, car**
 
@@ -39,7 +41,7 @@ We work back from today's price cap, split like a typical home. It's rough: paym
 
 Typical home: 2,500 kWh a year (Ofgem's figure). Smaller and bigger are our rough figures. Without readings we shape a typical day from your answers below.
 
-Nothing is sent to Octopus until you press this.
+Your account details and API key are sent directly to Octopus only if you choose this account check.
 
 **On Octopus's API access page. ? More about this**
 
@@ -85,12 +87,12 @@ Copy this to your assistant. It can find your usage in your email or energy app,
 Check whether I'd pay less on an Octopus Energy tariff. Open https://lefttoit.com/energy/tariff/ .
 1. Get my usage the least sensitive way you can. Best: a half-hourly usage download (CSV) from my supplier's website or app, or the Bright app's website, dropped into "Meter file". That replays my real use against every tariff. Next best: my yearly electricity and gas kWh from a bill, in "Type it in" (a rough estimate on a typical daily pattern). Roughest: my monthly Direct Debit.
 2. Only if I want to use my Octopus account: ask me first. Say: "I'll see your Octopus API key. Whoever has it can read your account details and usage. Is that OK?" Never put the key in a link or in chat. Then press "Check with my Octopus account".
-3. Ask me only what you can't find, in this order: my postcode (use the postcode, not a region letter; region C is for London postcodes only); whether we have gas and its kWh a year; an electric car (miles a year, and whether the car or charger is on Octopus's Intelligent list); solar (how much we export a year, and what we're paid for it now); a battery and its size; a heat pump or electric heating, and whether the house can take it; and what I pay now per kWh and per day, for import and export. Tick only what we really have. If I'm on a time-of-use tariff like Flux, Go or Agile, a single price doesn't describe it: use the meter file or my account instead. Never pair an Agile import with a Flux export.
-4. Press "Check my tariffs", then read "Results as data". Tell me: the answer in one line, what I'd save a year, the cost to switch, any "Check this" warnings, which figures were typical rather than mine (anything listed under basedOn as typical is a default, not my number), any export earnings left out because no export figure was given, and the When to switch plan with its reminders.
+3. Ask me only what you can't find, in this order: my region (or postcode if I approve sending it directly to Octopus; region C is London only); whether we have gas and its kWh a year; an electric car (miles a year, and whether the car or charger is on Octopus's Intelligent list); solar (how much we export a year, and what we're paid for it now); a battery and its size; a heat pump or electric heating, and whether the house can take it; and what I pay now per kWh and per day, for import and export. Tick only what we really have. If I'm on a time-of-use tariff like Flux, Go or Agile, a single price doesn't describe it: use the meter file or my account instead. Never pair an Agile import with a Flux export.
+4. Choose my region or, with my approval, use "Find my region" to send my postcode directly to Octopus. Press "Check my tariffs", then read "Results as data". Tell me: the answer in one line, what I'd save a year, the cost to switch, any "Check this" warnings, which figures were typical rather than mine (anything listed under basedOn as typical is a default, not my number), any export earnings left out because no export figure was given, and the When to switch plan with its reminders.
 5. Ask me before switching anything. Don't regenerate or replace an Octopus API key to test this: a new key cancels the old one, and other apps I use (like Home Assistant) may need it. Never put a key or password in a link or in chat, and never ask me for a password.
 ```
 
-Assistants can also use a link with settings filled in (see "For AI assistants" below the checker).
+Assistants can fill the form or use its browser tool. Do not put personal values in links.
 
 2. What you have at home
 
@@ -190,7 +192,7 @@ Tap "Switch to this tariff" on your pick, or add its reminders to your calendar.
 
 Bring your usage the quickest way you can and tell us what you have at home. We price every Octopus tariff for electricity and gas on your use at today's live prices, and show what you pay now, what a typical home in your region pays, and the cheapest Octopus set-up for you. Octopus tariffs only: to compare every supplier, use a comparison site.
 
-Everything is worked out on your phone or computer. We don't store your readings, we can't see them, and nothing is sent to us. An Octopus API key goes straight from your browser to Octopus and is never saved. We never ask for a password.
+Everything is worked out on your phone or computer. Readings are processed in this tab, not placed in a page address. An older settings link may already have reached the site host. An Octopus API key goes straight from your browser to Octopus and is never saved. We never ask for a password.
 
 Updated 22 Dec 2026
 
@@ -204,9 +206,9 @@ Stays on your device. Octopus tariffs only.
 
 ****More**: is it safe, switching, the sums**
 
-**Live prices:** read from Octopus's own public price feed the moment you press the button. **Your data:** stays on your device. Nothing is sent to us or stored. **Not whole-market:** this checks Octopus tariffs only.
+**Live prices:** read from Octopus's own public price feed the moment you press the button. **Your data:** is processed in the tab. Explicit postcode and account lookups go directly to Octopus. **Not whole-market:** this checks Octopus tariffs only.
 
-**Is this safe?** The page is plain HTML and JavaScript you can read. It has no cookies, and no visit counting on this checker (our other pages count visits anonymously, with no cookies). No server of ours. Your readings or key are used inside your browser tab and are gone when you close it. The only places it talks to are Octopus's public price feed, plus Octopus when you choose your account. Your postcode goes to Octopus only to find your region.
+**Is this safe?** The page is plain HTML and JavaScript you can read. It has no cookies, and no visit counting on this checker (our other pages count visits anonymously, with no cookies). Your readings and key are used inside this tab. We do not add them to URLs or browser storage. The only places it talks to are Octopus's public price feed, plus Octopus when you choose your account. Your postcode goes to Octopus only to find your region.
 
 Switching
 
@@ -236,7 +238,7 @@ Only from your browser to api.octopus.energy. We never receive or store it.
 
 People can hand this whole check to their own AI assistant: see "Or let your assistant do it" at the top.
 
-For assistants: after a run, the results appear as JSON in the element #results-json, under "Results as data" (also on the Copy button). Settings that aren't private can go in the link, for example [?tab=none&annual=3000&miles=8000&ev=1&region=C&run=1](https://lefttoit.com/energy/tariff/?tab=none&annual=3000&miles=8000&ev=1&region=C&run=1). Options: tab (octopus, file, none for yearly kWh, or assistant; bright opens the file tab), region (A to H, J to N or P; there is no I or O) or postcode, annual (kWh of electricity bought a year), ev, solar, battery, heatpump, electricheat (1 to tick), cur and curs (current electricity p/kWh and p/day), gas (gas kWh a year; ticks Mains gas), curg and curgs (current gas p/kWh and p/day), run=1. With tab=none the ticks' follow-up answers also work: miles, mpk (miles per kWh), charge (0030-0430, 2330-0530, 0000-0700 or 1700-2200), evin=1 (yearly kWh already includes the car), kwp, face (1 south, 0.95, 0.82 east or west, 0.6 north), day (0.45 mostly out, 0.6, 0.75 mostly home) and yield (kWh per kWp), batt, bkw (battery kWh and inverter kW) and beff (round-trip %), intel (yes or no: car or charger on Octopus's Intelligent list), expnow (export p/kWh paid now), heat (heating kWh within the yearly figure) and htype (heatpump, storage or direct). The results JSON includes comparison (you now, typicalHome: Ofgem's typical home in your region, the best Octopus tariff for you, and move-or-keep advice per fuel; Agile only as annualRangeGBP), basedOn (every figure used, yours or a typical figure) couldSaveMore (solar, battery, heat pump, car) and switchPlan (which tariffs to be on in which months, gas fix-or-not, dated reminders and a sayToPerson line: offer to set the reminders). Never put an API key or password in a link.
+Open the checker, then enter the person’s values in the form or use its browser tool. Never put a postcode, household values, account details, key or readings in a URL. Read the result JSON from #results-json.
 
 **Results as data**
 
@@ -266,4 +268,4 @@ Use lefttoit.com/energy/tariff/ to check my energy costs. Find my usage and tari
 
 [How one household used Octopus Agile and Flux with Predbat](https://lefttoit.com/guides/solar-battery-predbat/)
 
-> This page is an interactive checker that works in the browser. Assistants can set it up by link: see https://lefttoit.com/energy/tools.json.
+> This page is an interactive checker that works in the browser. Assistants can enter values in the form or use the browser tool. Never put personal inputs in a URL. See https://lefttoit.com/energy/tools.json.

@@ -101,28 +101,12 @@
 
   // ---- In the page ----
   var state = { supplier: null, tariff: null, codeHit: null }, data = null, products = null, listeners = [];
-  // The choice goes in the page address as now=<supplier id>&nowt=<tariff id> ('unsure' for Not sure), never a cookie or
-  // storage, so a reload or a shared link brings it back (fresh-eyes fix, 13 Dec 2026).
-  var INIT = (function () { var o = {}; (location.search || '').replace(/^\?/, '').split('&').forEach(function (kv) { var i = kv.indexOf('='); if (i > 0) { var k = kv.slice(0, i); if (k === 'now' || k === 'nowt') { try { o[k] = decodeURIComponent(kv.slice(i + 1).replace(/\+/g, ' ')); } catch (e) {} } } }); return o; })();
-  var ORIG = { now: INIT.now, nowt: INIT.nowt }, picked = false;   // until the visitor picks, keep what the link said
-  api.urlParams = function () {
-    var q = [];
-    if (!picked && ORIG.now && (!state.supplier || !state.tariff) && !state.unsure) return ['now=' + encodeURIComponent(ORIG.now)].concat(ORIG.nowt ? ['nowt=' + encodeURIComponent(ORIG.nowt)] : []);
-    if (state.supplier) { q.push('now=' + encodeURIComponent(state.supplier.id)); if (state.tariff) q.push('nowt=' + encodeURIComponent(state.tariff.id || (state.tariff.price === 'unsure' ? 'unsure' : ''))); }
-    else if (state.unsure) q.push('now=unsure');
-    return q.filter(function (x) { return !/=$/.test(x); });
-  };
-  function saveURL() {
-    try {
-      if (!history.replaceState) return;
-      var keep = (location.search || '').replace(/^\?/, '').split('&').filter(function (kv) { return kv && !/^(now|nowt)=/.test(kv); });
-      var q = keep.concat(api.urlParams());
-      history.replaceState(history.state, '', location.pathname + (q.length ? '?' + q.join('&') : '') + location.hash);
-    } catch (e) {}
-  }
+  // Legacy chooser values were captured before the address was scrubbed by EnergyUI.
+  var QS=root.EnergyUI&&root.EnergyUI.QS||{}, INIT={now:QS.now,nowt:QS.nowt}, picked=false;
+  api.urlParams=function(){return [];}; // no private state in a link
   function getJSON(u) { return fetch(u, { credentials: 'omit' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
   function loadProducts() { return products ? Promise.resolve(products) : getJSON(BASE + 'octopus-products.json').then(function (d) { products = d; return d; }); }
-  function emit() { saveURL(); listeners.forEach(function (f) { try { f(api.current()); } catch (e) {} }); }
+  function emit() { listeners.forEach(function (f) { try { f(api.current()); } catch (e) {} }); }
   api.onChange = function (f) { listeners.push(f); };
   api.current = function () { return { supplier: state.supplier, tariff: state.tariff, picked: !!(state.supplier || state.tariff || state.unsure), unsure: !!state.unsure }; };
   api.resolve = function (region) {

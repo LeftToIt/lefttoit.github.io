@@ -19,6 +19,8 @@ Bring your quote. See the yearly saving and the payback.
 
 Your roof
 
+This checker needs JavaScript. If it does not start, reload or use the published rates and help below. Your private fields stay disabled until it is ready.
+
 Your system
 
 **Only used to find your region. ? More about this**
@@ -36,7 +38,7 @@ Blank use = 2,500 kWh. Use the export rate you'd actually get.
 
 **More settings**
 
-**We don't want your data:** it runs in your browser. A postcode goes to Octopus.
+**We don't want your data:** Calculation inputs stay in this tab, not in the page address. Reloading or opening another checker starts a new check. Use a region or choose to send a postcode directly to Octopus for lookup.
 
 kWh: the energy units on your bill. Standing charge: the daily fee.
 
@@ -62,9 +64,9 @@ Updated 22 Dec 2026
 
 ## For AI assistants
 
-Every setting can go in the link; the page works it out straight away and puts the results as JSON in #results-json (under "Results as data"). Example: [/energy/solar/?region=H&kwp=4.2&cost=6500&exportUnit=15&battery=0&run=1](https://lefttoit.com/energy/solar/?region=H&kwp=4.2&cost=6500&exportUnit=15&battery=0&run=1)
+Open the checker, then enter the person’s values in the form or use its browser tool. Never put a postcode, household values, account details, key or readings in a URL. Read the result JSON from #results-json.
 
-Options: region or postcode, kwp, cost (£), exportUnit and importUnit (p/kWh), elec (kWh a year), battery=1, yield, selfUse, run=1. Region is a letter A to P (A Eastern, B East Midlands, C London, D Merseyside and North Wales, E West Midlands, F North East, G North West, H Southern, J South East, K South Wales, L South West, M Yorkshire, N South Scotland, P North Scotland). All checkers: [/energy/tools.json](https://lefttoit.com/energy/tools.json).
+Form fields: region or postcode, kwp, cost (£), exportUnit and importUnit (p/kWh), elec (kWh a year), battery=1, yield, selfUse. Region is a letter A to P (A Eastern, B East Midlands, C London, D Merseyside and North Wales, E West Midlands, F North East, G North West, H Southern, J South East, K South Wales, L South West, M Yorkshire, N South Scotland, P North Scotland). All checkers: [/energy/tools.json](https://lefttoit.com/energy/tools.json).
 
 ## Questions
 
@@ -90,4 +92,4 @@ Use lefttoit.com/energy/solar/ to check my energy costs. Find my usage and tarif
 
 **Done? Next:**[See the numbers from a home with solar and a 23 kWh battery](https://lefttoit.com/guides/solar-battery-predbat/)
 
-> This page is an interactive checker that works in the browser. Assistants can set it up by link: see https://lefttoit.com/energy/tools.json.
+> This page is an interactive checker that works in the browser. Assistants can enter values in the form or use the browser tool. Never put personal inputs in a URL. See https://lefttoit.com/energy/tools.json.

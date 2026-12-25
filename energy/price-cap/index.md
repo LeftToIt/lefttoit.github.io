@@ -19,6 +19,8 @@ That is £443 (26%) more than October to December for the same use, paying by Di
 
 Your home
 
+This checker needs JavaScript. If it does not start, reload or use the published rates and help below. Your private fields stay disabled until it is ready.
+
 Your home
 
 **Only used to find your region. ? More about this**
@@ -33,7 +35,7 @@ From a bill or your supplier's app. No gas? Put 0. Blank = a typical home.
 
 - **Bill or annual statement:** look for "annual consumption" or "estimated annual usage" in kWh, one figure for each fuel.
 - **Your supplier's app or website:** the usage section shows the last 12 months.
-- **Only know what you pay?** Use the [monthly payment option on the energy bill checker](https://lefttoit.com/energy/?pay=150).
+- **Only know what you pay?** Use the [monthly payment option on the energy bill checker](https://lefttoit.com/energy/).
 - **Nothing to hand:** leave the boxes blank for a typical home.
 
 **Compare your own rates with the cap (optional)**
@@ -42,7 +44,7 @@ The cap here is for Direct Debit on a single-rate meter. Paying on receipt of a 
 
 On a fix? This shows if it is above or below the cap.
 
-**We don't want your data:** it runs in your browser. A postcode goes to Octopus.
+**We don't want your data:** Calculation inputs stay in this tab, not in the page address. Reloading or opening another checker starts a new check. Use a region or choose to send a postcode directly to Octopus for lookup.
 
 kWh: the energy units on your bill. Standing charge: the daily fee.
 
@@ -89,9 +91,9 @@ Energy price cap, typical home. [Ofgem](https://www.ofgem.gov.uk/press-release/e
 
 ## For AI assistants
 
-Every setting can go in the link; the page works it out straight away and puts the results as JSON in #results-json (under "Results as data"). Example: [/energy/price-cap/?region=C&elec=3100&gas=8000&run=1](https://lefttoit.com/energy/price-cap/?region=C&elec=3100&gas=8000&run=1)
+Open the checker, then enter the person’s values in the form or use its browser tool. Never put a postcode, household values, account details, key or readings in a URL. Read the result JSON from #results-json.
 
-Options: region or postcode, elec and gas (kWh a year), mineEu, mineEd, mineGu, mineGd (your own p/kWh and p/day), run=1. Region is a letter A to P (A Eastern, B East Midlands, C London, D Merseyside and North Wales, E West Midlands, F North East, G North West, H Southern, J South East, K South Wales, L South West, M Yorkshire, N South Scotland, P North Scotland). All checkers: [/energy/tools.json](https://lefttoit.com/energy/tools.json).
+Form fields: region or postcode, elec and gas (kWh a year), mineEu, mineEd, mineGu, mineGd (your own p/kWh and p/day). Region is a letter A to P (A Eastern, B East Midlands, C London, D Merseyside and North Wales, E West Midlands, F North East, G North West, H Southern, J South East, K South Wales, L South West, M Yorkshire, N South Scotland, P North Scotland). All checkers: [/energy/tools.json](https://lefttoit.com/energy/tools.json).
 
 ## Questions
 
@@ -134,4 +136,4 @@ Use lefttoit.com/energy/price-cap/ to check my energy costs. Find my usage and t
 
 [Check for benefits you could be missing](https://lefttoit.com/guides/benefits-grants-check/)
 
-> This page is an interactive checker that works in the browser. Assistants can set it up by link: see https://lefttoit.com/energy/tools.json.
+> This page is an interactive checker that works in the browser. Assistants can enter values in the form or use the browser tool. Never put personal inputs in a URL. See https://lefttoit.com/energy/tools.json.

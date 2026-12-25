@@ -19,6 +19,8 @@ Pence per mile at home: EV tariff and petrol.
 
 Your driving
 
+This checker needs JavaScript. If it does not start, reload or use the published rates and help below. Your private fields stay disabled until it is ready.
+
 Your driving
 
 **Only used to find your region. ? More about this**
@@ -29,7 +31,7 @@ Miles per kWh is in your car's app.
 
 **Compare with a petrol or diesel car**
 
-**We don't want your data:** it runs in your browser. A postcode goes to Octopus.
+**We don't want your data:** Calculation inputs stay in this tab, not in the page address. Reloading or opening another checker starts a new check. Use a region or choose to send a postcode directly to Octopus for lookup.
 
 kWh: the energy units on your bill. Standing charge: the daily fee.
 
@@ -55,9 +57,9 @@ Updated 15 Dec 2026
 
 ## For AI assistants
 
-Every setting can go in the link; the page works it out straight away and puts the results as JSON in #results-json (under "Results as data"). Example: [/energy/ev/?region=E&miles=9000&milesPerKwh=3.4&offPeak=7.5&mpg=48&fuelPence=135&run=1](https://lefttoit.com/energy/ev/?region=E&miles=9000&milesPerKwh=3.4&offPeak=7.5&mpg=48&fuelPence=135&run=1)
+Open the checker, then enter the person’s values in the form or use its browser tool. Never put a postcode, household values, account details, key or readings in a URL. Read the result JSON from #results-json.
 
-Options: region or postcode, miles, milesPerKwh, offPeak (p/kWh), mpg, fuelPence, run=1. Region is a letter A to P (A Eastern, B East Midlands, C London, D Merseyside and North Wales, E West Midlands, F North East, G North West, H Southern, J South East, K South Wales, L South West, M Yorkshire, N South Scotland, P North Scotland). All checkers: [/energy/tools.json](https://lefttoit.com/energy/tools.json).
+Form fields: region or postcode, miles, milesPerKwh, offPeak (p/kWh), mpg, fuelPence. Region is a letter A to P (A Eastern, B East Midlands, C London, D Merseyside and North Wales, E West Midlands, F North East, G North West, H Southern, J South East, K South Wales, L South West, M Yorkshire, N South Scotland, P North Scotland). All checkers: [/energy/tools.json](https://lefttoit.com/energy/tools.json).
 
 ## Questions
 
@@ -81,4 +83,4 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Use lefttoit.com/energy/ev/ to check my energy costs. Find my usage and tariff in my email or bills, run the numbers, and tell me in one line what it means for me. Check in with me before changing anything.
 
-> This page is an interactive checker that works in the browser. Assistants can set it up by link: see https://lefttoit.com/energy/tools.json.
+> This page is an interactive checker that works in the browser. Assistants can enter values in the form or use the browser tool. Never put personal inputs in a URL. See https://lefttoit.com/energy/tools.json.

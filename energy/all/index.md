@@ -3,7 +3,7 @@ Updated: 2026-12-25
 
 # Free energy tools
 
-Your numbers in, the answer out. Nothing leaves your device.
+Your calculations run in this tab. Choose your region, or explicitly look up your postcode with Octopus.
 
 Updated 25 Dec 2026
 

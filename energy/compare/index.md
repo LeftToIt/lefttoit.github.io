@@ -7,7 +7,9 @@ Updated: 2026-12-22
 
 Every detail a comparison site asks, ready to paste.
 
-**We don't want your data:** it runs in your browser.
+This checker needs JavaScript. If it does not start, reload or use the published rates and help below. Your private fields stay disabled until it is ready.
+
+**We don't want your data:** the details sheet is made in your browser. Your inputs are not added to the page address; reload starts a new sheet.
 
 1. Have this ready
 
@@ -51,7 +53,7 @@ Electricity 32.69p a kWh and 54.77p a day, gas 10.96p a kWh and 29.65p a day (Of
 
 ### Where do my details go?
 
-They stay on your device. Nothing is sent to us.
+The details sheet is made in your browser and is only copied when you request it. Older settings links may already have reached the site host before the address is cleared.
 
 ## Ask your own assistant
 
@@ -61,4 +63,4 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 Use lefttoit.com/energy/compare/ to check my energy costs. Find my usage and tariff in my email or bills, run the numbers, and tell me in one line what it means for me. Check in with me before changing anything.
 
-> This page is an interactive checker that works in the browser. Assistants can set it up by link: see https://lefttoit.com/energy/tools.json.
+> This page makes a local details sheet. Fill the form and copy the sheet when requested; no automatic comparison or browser tool. Never put personal inputs in a URL.

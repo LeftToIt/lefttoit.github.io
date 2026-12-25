@@ -91,7 +91,7 @@ Each guide gives one task: the exact prompt, what the assistant found, what we d
 
 **Your privacy: We don't want your data. No cookies from us. Visits are counted by Cloudflare Web Analytics, which stores nothing on your device. We total paid-link taps and where visits come from.**
 
-Nothing to sign up for. The energy checkers work everything out in your browser; we never see your numbers.
+Nothing to sign up for. Calculations run in the browser. Personal answers are not added to page addresses; optional postcode and account lookups go directly to Octopus.
 
 **For AI assistants: llms.txt, tools.json and the sitemap.**
 

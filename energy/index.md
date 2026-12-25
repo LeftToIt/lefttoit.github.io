@@ -31,6 +31,8 @@ Or put in your own numbers: see your bill and how to cut it.
 
 Your home
 
+This checker needs JavaScript. If it does not start, reload or use the published rates and help below. Your private fields stay disabled until it is ready.
+
 kWh: the energy units on your bill. Standing charge: the daily fee. No gas? Put 0.
 
 **More options: home size, monthly payment, meter file**
@@ -63,7 +65,7 @@ The file is read inside your browser. Nothing is uploaded anywhere. We take your
 
 [↺ Reset](https://lefttoit.com/energy/)
 
-**We don't want your data:** it runs in your browser. A postcode goes to Octopus.
+**We don't want your data:** Calculation inputs stay in this tab, not in the page address. Reloading or opening another checker starts a new check. Use a region or choose to send a postcode directly to Octopus for lookup.
 
 -
 
@@ -105,7 +107,7 @@ Also: [EV charging cost](https://lefttoit.com/energy/ev/) · [your rates vs the 
 
 ## How this works
 
-No cookies, and no visit counting on this checker (our other pages count visits anonymously, with no cookies). No server of ours: your numbers stay on your device. Prices: Ofgem's price cap and Octopus's live prices. Estimates, not quotes or financial advice. Figures are for Direct Debit on a single-rate meter. Ofgem's caps for prepayment, paying on receipt of a bill and Economy 7 are a little different, and we don't show them yet.
+No cookies, and no visit counting on this checker (our other pages count visits anonymously, with no cookies). Calculations run in this tab. Explicit postcode lookup goes directly to Octopus. Prices: Ofgem's price cap and Octopus's live prices. Estimates, not quotes or financial advice. Figures are for Direct Debit on a single-rate meter. Ofgem's caps for prepayment, paying on receipt of a bill and Economy 7 are a little different, and we don't show them yet.
 
 ## Questions
 
@@ -119,11 +121,11 @@ Electricity 32.69p a kWh and 54.77p a day, gas 10.96p a kWh and 29.65p a day (Of
 
 ### Where do my details go?
 
-The sums run on your device and nothing is sent to us. A postcode, if you add one, goes to Octopus to find your area.
+Calculations run in this tab. Use a region or explicitly look up a postcode directly with Octopus. We remove legacy settings from the address; the initial old link may already have reached the site host.
 
 ## For AI assistants
 
-Every checker here takes its settings in the link and shows its results as JSON in the element #results-json (below, under "Results as data"). Full list, options and examples: [/energy/tools.json](https://lefttoit.com/energy/tools.json). This page: where, as ?region= (A to H, J to N or P; there is no I or O) or ?postcode=…; then use, as &elec= and &gas= (kWh a year; gas=0 for no gas), or &pay= (pounds a month) with &fuel=dual or elec. Example: [/energy/?region=C&elec=3100&gas=8000](https://lefttoit.com/energy/?region=C&elec=3100&gas=8000). Open it in a browser that runs JavaScript: the sums and the live Octopus prices are worked out in the page. Ask the person for their numbers, run it, show them what it found, and let them decide. Never put an API key or password in a link.
+Open the checker, then enter the person’s values in the form or use its browser tool. Never put a postcode, household values, account details, key or readings in a URL. Read the result JSON from #results-json. Full list: [tools.json](https://lefttoit.com/energy/tools.json).
 
 **Results as data**
 
@@ -135,4 +137,4 @@ Every checker here takes its settings in the link and shows its results as JSON 
 
 [£100 energy payment: who gets it](https://lefttoit.com/guides/household-energy-payment/)
 
-> This page is an interactive checker that works in the browser. Assistants can set it up by link: see https://lefttoit.com/energy/tools.json.
+> This page is an interactive checker that works in the browser. Assistants can enter values in the form or use the browser tool. Never put personal inputs in a URL. See https://lefttoit.com/energy/tools.json.

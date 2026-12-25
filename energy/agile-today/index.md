@@ -106,4 +106,4 @@ Use lefttoit.com/energy/agile-today/ to check my energy costs. Find my usage and
 
 [Agile at Octopus](https://octopus.energy/smart/agile/)
 
-> This page is an interactive checker that works in the browser. Assistants can set it up by link: see https://lefttoit.com/energy/tools.json.
+> This page shows dated public Agile prices. Select a region or read today.json. No personal inputs or browser calculator tool are needed.
