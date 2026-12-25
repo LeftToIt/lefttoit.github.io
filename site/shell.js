@@ -126,10 +126,83 @@ d.addEventListener('click', function(e) {
   navigator.clipboard.writeText(code).catch(function() {});
 });
 // copy buttons
-d.querySelectorAll('[data-lti-copy]').forEach(function(b){b.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();b.click()}});b.addEventListener('click',function(e){if(e){e.preventDefault();e.stopPropagation()}var t=b.getAttribute('data-lti-copy'),old=b.textContent;
- function done(){b.setAttribute('aria-live','polite');b.textContent='Copied';b.classList.remove('lti-copied');void b.offsetWidth;b.classList.add('lti-copied');setTimeout(function(){b.textContent=old},1600)}
- if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fb)}else fb();
- function fb(){var a=d.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';d.body.appendChild(a);a.select();try{d.execCommand('copy');done()}catch(x){}d.body.removeChild(a)}})});
+// Separate status preserves original button labels (including dynamic prompt choices and icon-only links).
+var copyControls=d.querySelectorAll('[data-lti-copy]'),copyStatus=d.createElement('div'),copySerial=0,copyBusy=0,lastCopy=null,copyOwner=null;
+copyStatus.setAttribute('role','status');copyStatus.setAttribute('aria-live','polite');copyStatus.setAttribute('aria-atomic','true');
+Object.assign(copyStatus.style,{position:'fixed',bottom:'16px',left:'50%',transform:'translateX(-50%)',maxWidth:'calc(100% - 32px)',boxSizing:'border-box',padding:'10px 16px',borderRadius:'12px',background:'#111',color:'#FFD84A',font:'600 14px/1.4 system-ui,sans-serif',textAlign:'center',overflowWrap:'anywhere',zIndex:'10000',pointerEvents:'none',opacity:'0'});
+if(copyControls.length)d.body.appendChild(copyStatus);
+function copyNotice(text,id){
+ if(id!==copySerial)return;
+ copyStatus.textContent=text;copyStatus.style.opacity=text?'1':'0';
+ copyStatus.style.bottom='16px';copyStatus.style.top='auto';
+ // Keep the selected action visible; use the other edge if the toast would cover it.
+ if(text&&copyOwner&&copyOwner.getBoundingClientRect&&copyStatus.getBoundingClientRect){
+  var a=copyOwner.getBoundingClientRect(),s=copyStatus.getBoundingClientRect();
+  if(a.bottom>s.top-12&&a.top<s.bottom+12&&a.right>s.left&&a.left<s.right){copyStatus.style.bottom='auto';copyStatus.style.top='16px'}
+ }
+}
+// All callers supply the exact payload. Fallback is synchronous and restores the focus/selection it temporarily borrowed.
+function legacyCopy(t){
+ var a,active=d.activeElement,sel,ranges=[],start,end,direction,ok=false;
+ try{
+  sel=d.getSelection&&d.getSelection();
+  if(sel)for(var i=0;i<sel.rangeCount;i++)ranges.push(sel.getRangeAt(i).cloneRange());
+  if(active&&typeof active.selectionStart==='number'){start=active.selectionStart;end=active.selectionEnd;direction=active.selectionDirection}
+ }catch(x){}
+ try{
+  a=d.createElement('textarea');a.value=t;a.readOnly=true;a.setAttribute('aria-hidden','true');a.tabIndex=-1;
+  Object.assign(a.style,{position:'fixed',left:'0',top:'0',width:'1px',height:'1px',padding:'0',opacity:'0',fontSize:'16px',pointerEvents:'none'});
+  d.body.appendChild(a);a.focus({preventScroll:true});a.select();ok=d.execCommand('copy')===true;
+ }catch(x){}finally{
+  try{if(a&&a.parentNode)a.parentNode.removeChild(a)}catch(x){}
+  try{if(active&&active.isConnected&&d.activeElement!==active)active.focus({preventScroll:true})}catch(x){}
+  try{if(sel&&start===undefined){sel.removeAllRanges();ranges.forEach(function(r){sel.addRange(r)})}}catch(x){}
+  try{if(active&&start!==undefined&&active.setSelectionRange)active.setSelectionRange(start,end,direction)}catch(x){}
+ }
+ return ok
+}
+function exactCopy(t,id,valid,finish){
+ function fallback(){if(valid())finish(legacyCopy(t))}
+ function settled(ok){
+  if(copyBusy===id)copyBusy=0;
+  // Never queue or repeat a write without a fresh user gesture. The previous native
+  // request may have copied after the newer click, so don't claim the newer text.
+  if(id!==copySerial){var current=copySerial;copyNotice('Previous copy finished. Copy the text you want again.',current);setTimeout(function(){copyNotice('',current)},5000);return}
+  if(ok){if(valid())finish(true)}else fallback()
+ }
+ try{
+  if(navigator.clipboard&&window.isSecureContext&&typeof navigator.clipboard.writeText==='function'){
+   var pending=navigator.clipboard.writeText(t);
+   if(pending&&typeof pending.then==='function'){copyBusy=id;setTimeout(function(){if(copyBusy===id)copyNotice('Copy is still waiting. Try again when it finishes, or copy the original text manually if shown.',copySerial)},8000);Promise.resolve(pending).then(function(){settled(true)},function(){settled(false)})}else fallback();
+  }else fallback()
+ }catch(x){fallback()}
+}
+copyControls.forEach(function(b){
+ var revision=0;
+ // Native buttons already activate with Enter/Space. Only emulate on non-native role=button controls.
+ if(b.tagName!=='BUTTON')b.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();if(!e.repeat)b.click()}});
+ b.addEventListener('click',function(e){
+  if(e){e.preventDefault();e.stopPropagation()}
+  var t=b.getAttribute('data-lti-copy'),id=++copySerial,n=++revision;copyOwner=b;
+  if(lastCopy){lastCopy.classList.remove('lti-copied');lastCopy=null}
+  b.classList.remove('lti-copied');
+  if(copyBusy){copyNotice('Copy still in progress. Copy again when it finishes.',id);return}
+  copyNotice('Copying…',id);
+  function valid(){
+   if(n!==revision||id!==copySerial)return false;
+   if(b.getAttribute('data-lti-copy')!==t){copyNotice('Text changed. Copy again.',id);setTimeout(function(){copyNotice('',id)},5000);return false}
+   return true
+  }
+  function finish(ok){
+   if(!valid())return;
+   if(ok){if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches)b.classList.add('lti-copied');lastCopy=b;copyNotice('Copied',id)}
+   else copyNotice('Could not copy. Try again, or select and copy the original text if shown.',id);
+   setTimeout(function(){if(n===revision)b.classList.remove('lti-copied');if(id===copySerial)copyNotice('',id)},ok?1600:5000)
+  }
+  if(t===null||t===''){finish(false);return}
+  exactCopy(t,id,valid,finish)
+ })
+});
 })();
 
 // Footer link groups start folded on phones (12 Dec 2026)

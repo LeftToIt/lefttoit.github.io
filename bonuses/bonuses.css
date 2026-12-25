@@ -99,4 +99,4 @@ p.lv-checked{text-decoration:none}
 .lv-step .lv-pick{margin:0 -12px;padding:12px 12px 8px;border:0;border-top:2px solid var(--ink);border-radius:0;box-shadow:none}
 .lv-step .lv-pick:last-child{border-radius:0 0 20px 20px;margin-bottom:-6px}
 
-.lv-adline{font-size:14px;font-weight:600;margin:6px 0 0;opacity:.8}
+.lv-masthead .lv-adline{font-size:14px;font-weight:600;margin:6px 0 0;opacity:.8}
