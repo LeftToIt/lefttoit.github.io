@@ -141,7 +141,7 @@ No. Any assistant that can search the web can make the list. The daily check nee
 
 Nobody can promise that. Treat it as a hobby, not income.
 
-**Checked today, 24 Dec:** Muse's sign-up page works.
+**Checked today, 25 Dec:** Muse's sign-up page works.
 
 ## Ask your own assistant
 

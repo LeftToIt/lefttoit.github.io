@@ -157,7 +157,7 @@ No. Google's help page lists the UK as excluded.
 
 Yes, with X Subscription Premium: US$30 a month plus tax.
 
-**Checked today, 24 Dec:** Muse's sign-up page works.
+**Checked today, 25 Dec:** Muse's sign-up page works.
 
 Ad
 

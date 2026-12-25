@@ -144,7 +144,7 @@ It depends on what the key allows. Asking Muse only to read is not a lock. Use a
 
 For this feature, yes. Other assistants have their own ways.
 
-**Checked today, 24 Dec:** Muse's sign-up page works.
+**Checked today, 25 Dec:** Muse's sign-up page works.
 
 Ad
 

@@ -137,7 +137,7 @@ No. First purchase only.
 
 No. We use Muse, Meta's AI assistant, free in the UK.
 
-**Checked today, 24 Dec:** Airalo's site works.
+**Checked today, 25 Dec:** Airalo's site works.
 
 Our Airalo referral code is the one above: enter it on your first Airalo purchase for £2.50 off, and we get Airalo credit. Not endorsed by Airalo. You can buy an eSIM without the code.
 

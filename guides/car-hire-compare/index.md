@@ -156,7 +156,7 @@ This prompt stops at the shortlist. You check the terms and book.
 
 No. The prompt is for your own assistant, or you can use Discover Cars’ AI Search directly.
 
-**Checked today, 24 Dec:** Our DiscoverCars link and our Discover Cars AI Search link and Muse's sign-up page work.
+**Checked today, 25 Dec:** Our DiscoverCars link and our Discover Cars AI Search link and Muse's sign-up page work.
 
 Ad
 

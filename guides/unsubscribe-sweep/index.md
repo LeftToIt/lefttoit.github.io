@@ -159,7 +159,7 @@ It shouldn't: both sets of words tell it not to delete.
 
 No. An AI that can read your email can make the list. Muse ran our real sweep. We also tried the first prompt once in Claude, on 22 December 2026, with a made-up mailbox. It listed the right senders, warned us off a scam one and gave us the unsubscribe links to open ourselves, because it had no browser.
 
-**Checked today, 24 Dec:** Muse's sign-up page works.
+**Checked today, 25 Dec:** Muse's sign-up page works.
 
 Ad
 

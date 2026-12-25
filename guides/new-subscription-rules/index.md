@@ -35,7 +35,7 @@ Make this an ongoing dot and run it now, then again each month. Search my email 
 
 Updated 23 Dec 2026
 
-Not tried at home yet · Checked 24 Dec
+Not tried at home yet · Checked 25 Dec
 
 [The prompt](https://lefttoit.com/guides/new-subscription-rules/#what-do-i-paste-into-my-assistant)
 

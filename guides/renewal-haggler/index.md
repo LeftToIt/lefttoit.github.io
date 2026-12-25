@@ -143,7 +143,7 @@ No. It reads your connected email.
 
 No. Any assistant that can read your email and run a weekly task may manage it. We tried earlier versions of these prompts once each in Claude on 22 December 2026, with made-up details pasted in, not a live inbox. We also have a weekly renewals check set up in Muse.
 
-**Checked today, 24 Dec:** Muse's sign-up page works.
+**Checked today, 25 Dec:** Muse's sign-up page works.
 
 Ad
 

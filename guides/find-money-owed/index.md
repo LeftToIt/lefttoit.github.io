@@ -186,7 +186,7 @@ It found nothing in the email it searched. If you set up Level 2, it checks trai
 
 It depends on the claim. Late trains: usually 28 days ([GWR](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay), checked 22 Dec 2026). Late flights: six years, five in Scotland ([CAA](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-the-caa-can-help/), checked 22 Dec 2026). For the rest we used three years.
 
-**Checked today, 24 Dec:** Muse's sign-up page works.
+**Checked today, 25 Dec:** Muse's sign-up page works.
 
 Ad
 

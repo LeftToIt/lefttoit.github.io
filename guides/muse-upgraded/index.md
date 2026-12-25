@@ -186,7 +186,7 @@ Meta says every purchase needs your approval. A monthly limit you type is a requ
 
 No. Levels 0 and 1 cover most tasks.
 
-**Checked today, 24 Dec:** Muse's sign-up page works.
+**Checked today, 25 Dec:** Muse's sign-up page works.
 
 Ad
 

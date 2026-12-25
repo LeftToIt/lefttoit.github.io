@@ -367,6 +367,7 @@ summary::after,summary::marker{transition:transform var(--lti-med) var(--lti-eas
 .lti-ask h2{margin:0 0 6px;font:800 22px/1.15 var(--lti-sans);color:var(--lti-y)}
 .lti-ask p{margin:0 0 10px;font-size:15px;line-height:1.45;color:#ddd}
 .lti-ask blockquote{margin:0 0 14px;padding:12px 14px;border-left:4px solid var(--lti-y);background:#1d1d1d;border-radius:8px;font:500 15px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;color:#fff}
+.lti-ask blockquote{overflow-wrap:anywhere}
 .lti-ask .lti-copy{background:var(--lti-y);color:var(--lti-ink);border:0;border-radius:999px;padding:12px 18px;min-height:44px;font:700 15px/1 var(--lti-sans);cursor:pointer}
 @media(max-width:600px){.lti-ask{margin:32px 16px 20px;padding:18px}.lti-ask blockquote{font-size:15px}}
 

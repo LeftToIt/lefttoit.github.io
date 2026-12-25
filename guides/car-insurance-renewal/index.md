@@ -45,7 +45,7 @@ Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
 Updated 22 Dec 2026
 
-Not tried at home yet · Checked 24 Dec
+Not tried at home yet · Checked 25 Dec
 
 Can your car insurer charge you more to renew than a new customer? No. Since 1 January 2022 the FCA says the renewal price must be no higher than you would pay as a new customer. Another insurer can still be cheaper.
 

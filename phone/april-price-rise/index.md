@@ -3,7 +3,7 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/phone/april-price-rise/
 Updated: 2026-12-23
 
-Checked 24 Dec 2026
+Checked 25 Dec 2026
 
 # How much will my phone bill go up in April?
 
@@ -43,13 +43,13 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 24 Dec 2026.
+Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 25 Dec 2026.
 
 **How we compare prices**
 
 We add upfront costs and actual bills, including introductory prices and known rises. Fixed plans use the full contract. Rolling plans compare 12 months at today’s terms, with no 12-month commitment. Cashback paid later and gift cards do not reduce the main price.
 
-Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 24 Dec 2026.
+Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 25 Dec 2026.
 
 Cheapest verified offers |
 
@@ -120,6 +120,6 @@ Paste this into your assistant, such as Muse (Meta’s free AI assistant):
 
 Find my phone provider’s price change email or letter. Tell me what I’ll pay from April 2027. Then use lefttoit.com/phone/april-price-rise to check if a SIM-only deal with no rise would cost less. Check in with me before you order or switch anything.
 
-Checked 24 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
+Checked 25 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
 
 **Done? Next:**[Check your contract terms](https://lefttoit.com/guides/broadband-mobile-contract-end/)

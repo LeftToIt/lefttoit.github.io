@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/flight-delay/
-Updated: 2026-12-22
+Updated: 2026-12-25
 
 # How much is your late flight worth? Up to £520
 

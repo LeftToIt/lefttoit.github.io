@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/
-Updated: 2026-12-24
+Updated: 2026-12-25
 
 Left To It guides · written with AI help (Claude)
 
@@ -31,13 +31,12 @@ Left To It guides · written with AI help (Claude)
 
 Choose a task, copy the prompt and check the result before you act. Some sections and guides are specific to an assistant, such as Muse; use the instructions that fit your setup.
 
-Updated 24 Dec 2026
+Updated 25 Dec 2026
 
 Right now
 
 ## For this time of year
 
-- [Right now ### Your Christmas return window may close before Christmas Christmas present to return? Online orders give 14 days to cancel, faulty goods 30 days for a refund.Right now](https://lefttoit.com/guides/return-refund-deadlines/)
 - [Right now ### Is that sale price real? Your AI assistant checks before you buy Our Quidco referral link. A copy-and-paste prompt that has your AI assistant check a Boxing Day or January sale price against the last six.Right now](https://lefttoit.com/guides/january-sales/)
 - [Right now ### Christmas train delays Christmas 2026 train late or cancelled? What you can claim, and when each operator starts paying.Right now](https://lefttoit.com/guides/christmas-train-delays/)
 - [Money back ### Turn a messy inbox into a list of vouchers left to spend Got gift cards for Christmas? Your assistant can find the emailed ones, list the expiry dates shown and remind you a month before.Money back](https://lefttoit.com/guides/expiring-points-vouchers/)

@@ -170,6 +170,8 @@ details.how p{font-size:14px;margin-top:6px;max-width:60em}
 .calcnote{min-height:7.5em;line-height:1.5}
 @media (min-width:861px){.calcnote{min-height:4.5em}}
 .nextline a,main details.more p a{display:inline-block;padding:12px 4px;margin:-12px -4px;min-width:44px;text-align:center}
+/* Several links in one paragraph: the big tap padding stacked them on each other (D7), so they stay plain inline links */
+main details.more p:has(a ~ a) a,main details.more p:has(span > a) a{display:inline;padding:0;margin:0;min-width:0}
 /* Labels dead centre in every button (C7) */
 main .btn,main .opts button,main .lti-copy,main .copy{display:inline-flex;align-items:center;justify-content:center;min-height:44px;text-align:center}
 main .save .btn.next{display:flex}

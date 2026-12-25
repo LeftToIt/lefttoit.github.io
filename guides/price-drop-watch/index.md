@@ -203,7 +203,7 @@ Once a day is plenty.
 
 No. Any assistant in the table above can help.
 
-**Checked today, 24 Dec:** Muse's sign-up page works.
+**Checked today, 25 Dec:** Muse's sign-up page works.
 
 ## Ask your own assistant
 
