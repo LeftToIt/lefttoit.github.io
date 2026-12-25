@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/phone/
-Updated: 2026-12-23
+Updated: 2026-12-25
 
 Free · Checked 25 Dec 2026
 
@@ -188,7 +188,7 @@ Switching to Vodafone or Three? New customers can get cash with our referral lin
 
 ## Going abroad?
 
-[Travel eSIM finder Spain, 7 days: Simbye 10GB £10 →](https://lefttoit.com/phone/travel-esim/)
+[Travel eSIM finder Compare recently checked travel eSIMs for your trip →](https://lefttoit.com/phone/travel-esim/)
 
 ## Questions
 

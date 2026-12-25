@@ -7,6 +7,12 @@
   var D = JSON.parse(el.textContent), UNL = 9999, W = D.world || { regions: [], countries: [] };
   var RATE = { light: 0.3, normal: 0.75, heavy: 1.5 };          // GB a day
   var USE = { light: 1, normal: 1, heavy: 1, unlimited: 1 };
+  function has(o,k){return Object.prototype.hasOwnProperty.call(o,k);}
+  function validDays(v){return typeof v==='number'&&Number.isInteger(v)&&v>=1&&v<=90;}
+  function londonDay(){return new Date().toLocaleDateString('en-GB',{timeZone:'Europe/London'}).split('/').reverse().join('-');}
+  function validStamp(v){if(typeof v!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(v))return false;var d=new Date(v+'T00:00:00Z');return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===v;}
+  function checkThrough(v){return new Date(Date.parse(v+'T00:00:00Z')+7*86400000).toISOString().slice(0,10);}
+  function freshState(){return {to:null,days:7,use:'normal',gb:10,manual:false};}
   var AWIN = 'https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=';
   var REDUCED = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -56,12 +62,12 @@
     return out.sort(function (a, b) { return a.p.price - b.p.price; });
   }
   // every place: country code -> {c, n, r, ll, a, p}; plus the two plans that cover many countries
-  var BYCC = {}, BYNUM = {}; W.countries.forEach(function (w) { BYCC[w.c] = w; if (w.id) BYNUM[w.id] = w; });
-  var OURS = {}; W.countries.forEach(function (w) { if (w.p) OURS[w.p] = w; });
+  var BYCC = Object.create(null), BYNUM = Object.create(null); W.countries.forEach(function (w) { BYCC[w.c] = w; if (w.id) BYNUM[w.id] = w; });
+  var OURS = Object.create(null); W.countries.forEach(function (w) { if (w.p) OURS[w.p] = w; });
   var MULTI = { europe: { c: '', n: 'Europe (several countries)', p: 'europe', r: 'Europe' }, world: { c: '', n: 'Worldwide (several regions)', p: 'world', r: '' } };
   function place(key) {                  // an id after the # (spain, pe, europe) -> a place
     if (!key) return null; key = String(key).toLowerCase();
-    if (MULTI[key] && byId(key)) return MULTI[key];
+    if (has(MULTI,key) && byId(key)) return MULTI[key];
     if (OURS[key]) return OURS[key];
     return BYCC[key.toUpperCase()] || null;
   }
@@ -74,8 +80,7 @@
   window.LTITravel = { data: D, rank: rank, need: need, byId: byId, place: place };
 
   var root = document.querySelector('.tw'); if (!root) return;
-  document.documentElement.classList.add('js');
-  var s = { to: null, days: 7, use: 'normal', gb: 10, manual: false }, all = false;
+  var s = freshState(), all = false;
   var slider = root.querySelector('#tgb'), sval = root.querySelector('.tgbv');
   function tileGb() { s.gb = snap(need(s.use, s.days)); }
   function paintSlider() {
@@ -85,13 +90,19 @@
   }
   var out = root.querySelector('.tout'), ans = document.querySelector('.answer.tans'), picked = root.querySelector('.tpicked');
   var custom = root.querySelector('.tcustom input');
-  var ans0 = ans ? ans.innerHTML : '', out0 = out ? out.innerHTML : '';   // the page's own Spain example, put back by Reset (Gemini 13 Dec 04#15)
+  var chooserText='Choose a destination, then days and data to see recently checked plans.';
 
-  var cur = null;   // the place on screen, for the Share text and link
+  var exampleMode=false;
+  function showExample(){
+    var country=byId('spain'),rows=country?rank(country,7,10):[],b=rows[0];
+    var msg='Example: Spain, 7 days, at least 10GB. '+(b?'<b>'+esc(b.prov)+' '+esc(gbText(b.p.gb))+', '+b.p.days+'-day plan, '+gbp(b.p.price)+'</b> before codes. Checked on the provider’s site '+esc(ukDate(b.checked))+'; check window through '+esc(ukDate(checkThrough(b.checked)))+'. Historical checked price, not a live quote.':'No recent matching checked price; prices withheld.')+' Pick your own destination to compare.';
+    if(ans)ans.innerHTML=msg;if(out)out.innerHTML='<p>'+msg+'</p>';exampleMode=true;
+  }
+  var cur = null, receipt=null;   // the active comparison and optional historical receipt metadata
   function shareBtn(r) {
     if (!cur) return '';
     var t = cur.name + ' eSIM: ' + r.prov + ' ' + gbText(r.p.gb) + ', ' + r.p.days + ' days, ' + gbp(r.p.price) +
-      (r.first && r.first.own ? '. ' + r.prov + '’s own code ' + r.first.own.code + ' takes ' + r.first.own.pct + '% off a first order, up to ' + r.first.own.cap_text + ', by ' + r.first.own.until_text + ' while it lasts' : r.code ? '. Left To It’s code ' + r.code + ' takes £2.50 off a first Airalo eSIM (we get £2.50 of Airalo credit too)' : '') + '. Found on Left To It:';
+      (r.first && r.first.own ? '. ' + r.prov + '’s own code ' + r.first.own.code + ' takes ' + r.first.own.pct + '% off a first order, up to ' + r.first.own.cap_text + ', by ' + r.first.own.until_text + ' while it lasts' : r.code ? '. Left To It’s code ' + r.code + ' takes £2.50 off a first Airalo eSIM (we get £2.50 of Airalo credit too)' : '') + '. Checked '+ukDate(r.checked)+'; verify price and coverage before buying. Found on Left To It:';
     var q = 'days=' + s.days + '&use=' + s.use + (s.manual ? '&gb=' + (s.gb >= UNL ? 'unl' : s.gb) : '');
     var u = 'https://lefttoit.com/phone/travel-esim/' + (cur.page ? cur.page + '/#' + q : '#to=' + cur.key + '&' + q);
     return '<button type="button" class="lti-share" data-share-url="' + esc(u) + '" data-share-text="' + esc(t) + '" aria-label="Share this ' + esc(r.prov) + ' plan"><span>Share</span></button>';
@@ -114,12 +125,14 @@
     return b && b.first.price < rows[0].p.price ? ' First ' + b.prov + ' order? ' + b.first.text + ' with ' + (b.first.own ? 'its code ' + b.first.own.code + ', by ' + b.first.own.until_text + ' while it lasts' : 'our code') + '.' : '';
   }
   function row(r, i) {
-    return '<li class="trow' + (i === 0 ? ' top1' : '') + '"><div><b class="tprov">' + esc(r.prov) + '</b> <span class="tdata">' + esc(gbText(r.p.gb)) + ', ' + r.p.days + ' days · checked ' + esc(ukDate(r.checked)) + '</span>' +
+    return '<li class="trow' + (i === 0 ? ' top1' : '') + '"><div><b class="tprov">' + esc(r.prov) + '</b> <span class="tdata">' + esc(gbText(r.p.gb)) + ', ' + r.p.days + ' days · checked ' + esc(ukDate(r.checked)) + ' · check window through '+esc(ukDate(checkThrough(r.checked)))+'</span>' +
       (r.first ? '<small class="tfirst"><b>' + esc(r.first.text) + ' with ' + (r.first.own ? 'code ' + esc(r.first.own.code) : 'our code') + '</b>, first order' + (r.first.own ? ', while it lasts' : '') + '</small>' : '') + '</div>' +
       '<span class="tp">' + gbp(r.p.price) + '</span>' + go(r) + '</li>';
   }
-  function update() {
-    var w = place(s.to); if (!w) return;
+  function update(keepHash) {
+    var w = place(s.to); if(!w||w.c==='GB')return;
+    if(!validDays(s.days)){invalidateDuration();return;}
+
     root.querySelectorAll('[data-set]').forEach(function (b) { b.setAttribute('aria-pressed', String(String(s[b.getAttribute('data-set')]) === b.getAttribute('data-val'))); });
     if (!s.manual) tileGb(); else s.use = band(s.gb, s.days);
     root.querySelectorAll('[data-set=use]').forEach(function (b) { b.setAttribute('aria-pressed', String(s.use === b.getAttribute('data-val'))); });
@@ -127,10 +140,12 @@
     var pl = planFor(w), rows = pl ? rank(pl.c, s.days, s.gb) : [], n = s.gb;
     var nm = w.c ? w.n : w.n.replace(/ \(.*\)$/, '');
     cur = { rows: rows, name: nm, key: keyOf(w), page: pl && !pl.wide ? pl.c.id : null };
-    var note = '<p class="twide">' + (pl && pl.wide ? (pl.c.id === 'europe' ? 'Europe' : 'Worldwide') + ' plan. Check ' + 'it covers ' + esc(nm) + '.' : esc(nm) + ' plans, from ' + Object.keys((pl && pl.c.plans) || {}).length + ' providers.') + '</p>';
+    var note = '<p class="twide">' + (pl&&!w.c?esc(nm)+' plan. Check coverage of each country.':pl && pl.wide ? (pl.c.id === 'europe' ? 'Europe' : 'Worldwide') + ' plan. Check ' + 'it covers ' + esc(nm) + '.' : esc(nm) + ' plans, from ' + Object.keys((pl && pl.c.plans) || {}).length + ' providers.') + '</p>';
     picked.innerHTML = '<span class="tflag" aria-hidden="true">' + flag(w.c) + '</span><b class="tname' + (w.n.length > 13 ? ' tlong' : '') + '">' + esc(w.n) + '</b><button type="button" class="tchange">Change</button>';
     var partial = pl && (pl.c.withheld || Object.keys(pl.c.plans).some(function(p){ return !current(pl.c,p); }));
-    if (partial) note = '<p class="twide">Older prices are hidden. Only checks from the last seven days are shown.</p>';
+    if (partial) note += '<p class="twide">Older prices are hidden. Only checks from the last seven days are shown.</p>';
+    if(pl){var checkedCount=Object.keys(pl.c.plans||{}).filter(function(p){return current(pl.c,p)}).length;note+='<p class="hint">Recent prices from '+checkedCount+' of the 3 providers we check, not the whole market. Confirm the current price and coverage directly.</p>';}
+
     if (!rows.length && partial) {
       ans.textContent = 'No recent matching price for ' + nm + '.';
       out.innerHTML = note + '<p>Check the provider directly before buying.</p>';
@@ -149,31 +164,46 @@
         tcode(rows.slice(0, lim)) +
         (rows.length > 3 ? '<button type="button" class="showall">' + (all ? 'Show top 3' : 'Show all ' + rows.length) + '</button>' : '<button type="button" class="showall tghost" tabindex="-1" aria-hidden="true">Show all</button>');
     }
-    if (history.replaceState) history.replaceState(null, '', '#to=' + keyOf(w) + '&days=' + s.days + '&use=' + s.use + (s.manual ? '&gb=' + (s.gb >= UNL ? 'unl' : s.gb) : ''));
+    if(receipt&&(receipt.asof!==D.checked||(receipt.price&&(!cur.rows.length||+receipt.price!==Math.round(cur.rows[0].p.price*100))))){
+      var notice=document.createElement('p');notice.textContent='Check the latest price below. Offers may have changed since your comparison.';out.prepend(notice);
+    }
+    if (!keepHash && history.replaceState) history.replaceState(null, '', '#to=' + keyOf(w) + '&days=' + s.days + '&use=' + s.use + (s.manual ? '&gb=' + (s.gb >= UNL ? 'unl' : s.gb) : ''));
   }
-  if (slider) slider.addEventListener('input', function () { s.gb = GBS[+slider.value]; s.manual = true; all = false; update(); });
+  if (slider) slider.addEventListener('input', function () { if(!s.to||!GBS[+slider.value])return;receipt=null;s.gb = GBS[+slider.value]; s.manual = true; all = false; update(); });
   function choose(w, how) {               // a place was picked: move to step 2
-    if (!w) return;
-    if (w.c === 'GB') { showList('<p class="thome">You’re home: no eSIM needed. Going somewhere else?</p>'); return; }
-    s.to = keyOf(w); all = false;
+    if(!w){clearState('Choose a supported destination.',false);return;}
+    if(w.c==='GB'){clearState('You’re home: no travel eSIM needed. Going somewhere else?',false);showList('<p class="thome">You’re home: no eSIM needed. Going somewhere else?</p>');return;}
+    if(!validDays(s.days))s.days=7;if(how!=='load'&&how!=='hash')receipt=null;
+    exampleMode=false;s.to = keyOf(w); all = false;
     root.classList.add('picked'); picked.hidden = false;
     if (globe && w.ll) { globe.select(w.c); globe.fly(w.ll, how === 'load' ? 0 : 700); } else if (globe) globe.select(null);
     update();
     if (how !== 'load') { var f = root.querySelector('.ts2'); f.classList.remove('tin'); void f.offsetWidth; f.classList.add('tin'); f.querySelector('legend').scrollIntoView({ block: 'nearest', behavior: REDUCED ? 'auto' : 'smooth' }); }
   }
-  function back() { root.classList.remove('picked'); picked.hidden = true; var q = root.querySelector('#tq'); if (q) { q.value = ''; q.focus(); } }
+  function clearState(message,focus,clearHash){
+    exampleMode=false;s=freshState();cur=null;receipt=null;all=false;root.classList.remove('picked');picked.hidden=true;picked.innerHTML='';
+    if(ans)ans.innerHTML=esc(message||chooserText);
+    if(out)out.innerHTML='<p>'+esc(message||chooserText)+'</p>';
+    if(custom)custom.value='';paintSlider();
+    root.querySelectorAll('[data-set]').forEach(function(b){b.setAttribute('aria-pressed',String(String(s[b.getAttribute('data-set')])===b.getAttribute('data-val')));});
+    var q=root.querySelector('#tq');if(q){q.value='';if(focus)q.focus();}
+    if(globe){globe.select(null);}if(clearHash!==false&&history.replaceState)history.replaceState(null,'',location.pathname);
+  }
+  function back(){clearState(chooserText,true);}
+  function invalidateDuration(){cur=null;receipt=null;all=false;s.days=null;ans.innerHTML='Enter a whole number of days from 1 to 90.';out.innerHTML='<p>Correct the trip length to see matching plans.</p>';if(history.replaceState)history.replaceState(null,'',location.pathname);}
+
 
   root.addEventListener('click', function (e) {
     var t = e.target.closest ? e.target : null; if (!t) return;
     var b = t.closest('[data-set]');
-    if (b) { var k = b.getAttribute('data-set'), v = b.getAttribute('data-val'); s[k] = k === 'days' ? +v : v; if (k === 'use') s.manual = false; if (k === 'days' && custom) custom.value = ''; all = false; update(); return; }
+    if (b) { if(!s.to)return;var k = b.getAttribute('data-set'), v = b.getAttribute('data-val');if(k==='days'&&!validDays(+v)||k==='use'&&!has(USE,v))return;receipt=null;s[k] = k === 'days' ? +v : v; if (k === 'use') s.manual = false; if (k === 'days' && custom) custom.value = ''; all = false; update(); return; }
     if (t.closest('.tchange')) { back(); return; }
-    if (t.closest('.trs')) { s.days = 7; s.use = 'normal'; s.manual = false; s.gb = 10; paintSlider(); all = false; if (custom) custom.value = ''; root.querySelectorAll('.treg').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); }); showList(''); if (globe) { globe.region(null); globe.select(null); } if (history.replaceState) history.replaceState(null, '', location.pathname); if (ans) ans.innerHTML = ans0; if (out) out.innerHTML = out0; cur = null; back(); return; }
+    if (t.closest('.trs')) {root.querySelectorAll('.treg').forEach(function(x){x.setAttribute('aria-pressed','false');});showList('');if(globe)globe.region(null);clearState(chooserText,true);return;}
     if (t.closest('.showall')) { all = !all; update(); return; }
     var r = t.closest('.treg'); if (r) { region(r.getAttribute('data-reg'), r); return; }
-    var c = t.closest('button[data-cc]'); if (c) { var k2 = c.getAttribute('data-cc'); choose(MULTI[k2] || BYCC[k2], 'list'); }
+    var c = t.closest('button[data-cc]'); if (c) { var k2 = c.getAttribute('data-cc'); choose((has(MULTI,k2)?MULTI[k2]:BYCC[k2]), 'list'); }
   });
-  if (custom) custom.addEventListener('input', function () { var v = Math.round(+custom.value); if (v >= 1 && v <= 90) { s.days = v; all = false; update(); } });
+  if(custom)custom.addEventListener('input',function(){if(!s.to)return;var raw=String(custom.value).trim(),v=+raw;if(!/^[0-9]+$/.test(raw)||!validDays(v)){invalidateDuration();return;}receipt=null;s.days=v;all=false;update();});
   var sel = root.querySelector('select[name=to]');
   if (sel) sel.addEventListener('change', function () { choose(place(sel.value), 'list'); });
 
@@ -368,8 +398,8 @@
     var tip = document.createElement('div'); tip.className = 'ttip'; tip.setAttribute('aria-hidden', 'true'); tip.hidden = true; svg.parentNode.appendChild(tip);
     function tipFor(w, x, y) {
       if (!w) { tip.hidden = true; return; }
-      var pl = planFor(w), r = pl && !pl.wide ? rank(pl.c, s.days, s.gb) : [];
-      tip.innerHTML = '<b>' + esc(short(w.n)) + '</b><span>' + (r.length ? 'from ' + gbp(r[0].p.price) + ', ' + s.days + ' days' : (pl ? (w.r === 'Europe' ? 'Europe plan' : 'Worldwide plan') : '')) + '</span>';
+      var pl = planFor(w), r = pl && !pl.wide && validDays(s.days) ? rank(pl.c, s.days, s.gb) : [];
+      tip.innerHTML = '<b>' + esc(short(w.n)) + '</b><span>' + (r.length ? 'from ' + gbp(r[0].p.price) + ', ' + s.days + ' days · checked '+ukDate(r[0].checked) : (pl ? (w.r === 'Europe' ? 'Europe plan' : 'Worldwide plan') : '')) + '</span>';
       var box = svg.parentNode.getBoundingClientRect(), tw = 168;
       var lx = Math.max(0, Math.min(box.width - tw, x - box.left - tw / 2)), ly = y - box.top - 64; if (ly < 0) ly = y - box.top + 22;
       tip.style.transform = 'translate(' + Math.round(lx) + 'px,' + Math.round(ly) + 'px)'; tip.hidden = false;
@@ -449,19 +479,41 @@
   } else root.classList.add('noglobe');
 
   // ---------- start: from the address if it names a place, otherwise at step 1 ----------
-  function readHash() { var h = Object.create(null); location.hash.replace(/^#/, '').split('&').forEach(function (kv) { var p = kv.split('='); if (p[0]) try { h[p[0]] = decodeURIComponent(p[1] || ''); } catch (_) {} }); return h; }
-  function fromHash(how) { var h = readHash(); if (h.v === '1' && (!Number.isInteger(+h.days) || +h.days < 1 || +h.days > 90 || !(+h.gb > 0 && +h.gb <= UNL))) return; if (+h.days) s.days = Math.max(1, Math.min(90, Math.round(+h.days))); if (USE[h.use]) { s.use = h.use; s.manual = false; } if (h.gb) { var g = h.gb === 'unl' ? UNL : (+h.gb > 0 && +h.gb <= UNL ? +h.gb : 10); s.gb = g; s.manual = true; } if (h.to && /^[a-z0-9-]+$/i.test(h.to) && !Object.prototype.hasOwnProperty.call(Object.prototype,h.to.toLowerCase()) && place(h.to)) {
-      choose(place(h.to), how);
-      if (h.v === '1' && cur && (h.asof !== D.checked || (h.price && (!cur.rows || !cur.rows.length || +h.price !== Math.round(cur.rows[0].p.price*100))))) {
-        var notice = document.createElement('p');
-        notice.textContent = 'Check the latest price below. Offers may have changed since your comparison.';
-        out.prepend(notice);
-      }
-    } }
-  if (custom && [3, 7, 10, 14, 30].indexOf(s.days) < 0) custom.value = '';
-  fromHash('load');
-  if (custom && s.to && [3, 7, 10, 14, 30].indexOf(s.days) < 0) custom.value = s.days;
-  window.addEventListener('hashchange', function () { fromHash('hash'); });
+  function readHash(){
+    var raw=location.hash.replace(/^#/,'');if(!raw)return {empty:true};
+    if(raw.indexOf('=')<0&&raw.indexOf('&')<0){
+      var known=['where','days-data','results','your-network','every-place','how-we-rank','questions','other-discounts','t-q','main'];
+      if(known.indexOf(raw)>=0||document.getElementById(raw))return {anchor:true};
+      return {bad:true};
+    }
+    var h=Object.create(null),allowed=['to','days','use','gb','v','asof','price'];
+    for(var part of raw.split('&')){var i=part.indexOf('=');if(i<1)return {bad:true};try{var k=decodeURIComponent(part.slice(0,i)),v=decodeURIComponent(part.slice(i+1));if(allowed.indexOf(k)<0||has(h,k)||v.length>120)return {bad:true};h[k]=v;}catch(e){return {bad:true};}}
+    if(!h.to||!/^[a-z0-9-]+$/i.test(h.to)||!place(h.to))return {bad:true};
+    if(has(h,'days')&&(!/^\d+$/.test(h.days)||!validDays(+h.days)))return {bad:true};
+    if(has(h,'use')&&!has(USE,h.use))return {bad:true};
+    if(has(h,'gb')&&h.gb!=='unl'&&(!/^\d+(?:\.\d+)?$/.test(h.gb)||!(+h.gb>0&&+h.gb<=UNL)))return {bad:true};
+    if(has(h,'v')&&(h.v!=='1'||!has(h,'days')||!has(h,'gb')))return {bad:true};
+    if(has(h,'asof')&&!validStamp(h.asof)||has(h,'price')&&(!/^\d+$/.test(h.price)||!Number.isSafeInteger(+h.price)||+h.price<=0))return {bad:true};
+    return h;
+  }
+  function fromHash(how){
+    var h=readHash();if(h.anchor){if(how==='load')showExample();return;}
+    if(h.empty){clearState(chooserText,false,false);if(how==='load')showExample();return;}
+    if(h.bad){clearState('The trip link is invalid. Choose a destination and valid settings again.',false);return;}
+    s=freshState();receipt=h.v==='1'?{asof:h.asof,price:h.price}:null;if(has(h,'days'))s.days=+h.days;if(has(h,'use'))s.use=h.use;
+    if(has(h,'gb')){s.gb=h.gb==='unl'?UNL:+h.gb;s.manual=true;}
+    if(custom)custom.value=[3,7,10,14,30].indexOf(s.days)<0?s.days:'';
+    choose(place(h.to),how);
+  }
+  fromHash('load');window.addEventListener('hashchange',function(){fromHash('hash');});
+  // A long-open page must not retain an expired price or timed code when the London day rolls over.
+  var lastDay=londonDay();
+  function reconsider(){var now=londonDay();if(now!==lastDay){lastDay=now;var tip=root.querySelector('.ttip');if(tip)tip.hidden=true;if(s.to&&validDays(s.days))update(true);else if(exampleMode)showExample();}}
+  window.addEventListener('pageshow',reconsider);window.addEventListener('focus',reconsider);
+  if(typeof document.addEventListener==='function')document.addEventListener('visibilitychange',reconsider);
+  if(typeof setInterval==='function')setInterval(reconsider,60000);
+  document.documentElement.classList.add('js');
+  root.querySelectorAll('[data-travel-ready]').forEach(function(el){el.disabled=false;});
   root.classList.add('on');
 
   // WebMCP (draft standard): lets an assistant in the browser run the same comparison. Read-only.
@@ -477,12 +529,19 @@
           data_use: { type: 'string', enum: ['light', 'normal', 'heavy', 'unlimited'], description: 'light = maps and messages, normal = plus social media, heavy = video and hotspot' }
         }, required: ['destination'] },
         execute: function (a) {
-          var it = match(a.destination || '', 1)[0], w = it ? it.w : null, pl = w ? planFor(w.c ? w : { p: w.p, r: w.r }) : null;
-          var days = Math.max(1, Math.round(a.days || 7)), use = USE[a.data_use] ? a.data_use : 'normal';
+          function error(note){return {content:[{type:'text',text:JSON.stringify({plans:[],error:note})}]};}
+          a=a||{};if(typeof a.destination!=='string'||!a.destination.trim()||a.destination.length>120)return error('Choose a destination.');
+          var days=has(a,'days')?a.days:7,use=has(a,'data_use')?a.data_use:'normal';
+          if(!validDays(days))return error('Trip length must be a whole number from 1 to 90 days.');
+          if(!has(USE,use))return error('Choose light, normal, heavy or unlimited.');
+          var it=match(a.destination.trim(),1)[0], w=it?it.w:null;
+          if(!w)return error('Destination not matched. Choose a country or region.');
+          var pl=planFor(w.c?w:{p:w.p,r:w.r});
+
           if (w && w.c === 'GB') return { content: [{ type: 'text', text: JSON.stringify({ checked: D.checked, destination: w.n, plans: [], note: 'Home for a UK visitor: no travel eSIM needed, your own UK plan works here.' }) }] };
-          var rows = pl ? rank(pl.c, days, use).map(function (r) { return { provider: r.prov, checked: r.checked, data: gbText(r.p.gb), days: r.p.days, price: gbp(r.p.price), link: r.url, plain_link: r.plain, ad: r.ad || !!r.code, code: r.code, first_order_best: r.first ? { price: r.first.text, code: r.first.own ? r.first.own.code : r.code, whose: r.first.own ? r.prov : 'Left To It (referral)', until: r.first.own ? r.first.own.until : null, limit: r.first.own ? 'first ' + r.first.own.limit_text + ' new customers' : null } : null }; }) : [];
-          return { content: [{ type: 'text', text: JSON.stringify({ checked: D.checked, destination: w ? w.n : 'not matched', plan_type: pl ? (pl.wide ? (pl.c.id === 'europe' ? 'Europe plan: check the country is covered' : 'worldwide plan: check the country is covered') : 'country plan') : null,
-            days: days, data_use: use, plans: rows, note: rows.length ? 'Only prices checked within seven days.' : 'No recent match. Check the destination and verify prices directly.', page: 'https://lefttoit.com/phone/travel-esim/#to=' + (w ? keyOf(w) : '') + '&days=' + days + '&use=' + use }) }] };
+          var rows = pl ? rank(pl.c, days, use).map(function (r) { return { provider: r.prov, checked: r.checked, data: gbText(r.p.gb), days: r.p.days, check_window_through:checkThrough(r.checked), price: gbp(r.p.price), link: r.url, plain_link: r.plain, ad: r.ad || !!r.code, code: r.code, first_order_best: r.first ? { price: r.first.text, code: r.first.own ? r.first.own.code : r.code, whose: r.first.own ? r.prov : 'Left To It (referral)', until: r.first.own ? r.first.own.until : null, limit: r.first.own ? 'first ' + r.first.own.limit_text + ' new customers' : null } : null }; }) : [];
+          return { content: [{ type: 'text', text: JSON.stringify({ checked: D.checked, destination: w ? w.n : 'not matched', plan_type: pl ? ((pl.wide||!w.c) ? (pl.c.id === 'europe' ? 'Europe plan: check each country is covered' : 'worldwide plan: check each country is covered') : 'country plan') : null,
+            days: days, data_use: use, plans: rows, recent_checked_providers:pl?Object.keys(pl.c.plans||{}).filter(function(p){return current(pl.c,p)}):[], checked_scope:'Three providers, not the whole market', note: (pl&&(pl.wide||!w.c)?'Regional or worldwide plan: confirm coverage of each selected country. ':'')+(pl&&(pl.c.withheld||Object.keys(pl.c.plans).some(function(p){return !current(pl.c,p)}))?'Older prices are hidden. ':'')+(rows.length?'Only prices checked within seven days; verify current availability.':'No recent match. Verify directly.'), page: 'https://lefttoit.com/phone/travel-esim/#to=' + (w ? keyOf(w) : '') + '&days=' + days + '&use=' + use }) }] };
         }
       });
     } catch (e) {}

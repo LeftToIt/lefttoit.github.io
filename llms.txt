@@ -89,7 +89,7 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [My phone contract has ended](https://lefttoit.com/phone/contract-ended/): what to do, and the cheapest SIM-only deals for your data.
 - [How much will my phone bill go up in April?](https://lefttoit.com/phone/april-price-rise/): every big network's April 2027 rise, in pounds.
 - [A first phone for a child](https://lefttoit.com/phone/first-phone-for-child/): cheap plans with small data and no price rises.
-- [Travel eSIM checker](https://lefttoit.com/phone/travel-esim/): pick a country, days and data use; the cheapest travel eSIMs from Simbye, Airalo and Saily in pounds, read on each provider site weekly. Settings after the #: to, days, use. Data: [/phone/travel.json](https://lefttoit.com/phone/travel.json).
+- [Travel eSIM checker](https://lefttoit.com/phone/travel-esim/): pick a destination, whole trip length 1–90 days and data use. Compare recently checked prices from Simbye, Airalo and Saily in pounds; old checks are withheld. Raw snapshot: only accept provider check ages 0–7 London days inclusive, never future; verify regional plan coverage and current prices. Settings after the #: to, days, use. Data: [/phone/travel.json](https://lefttoit.com/phone/travel.json).
 
 ## More free tools
 

@@ -55,7 +55,7 @@
  "webmcp_tool": "compare_sim_only_deals",
  "travel_esim": {
   "page": "https://lefttoit.com/phone/travel-esim/",
-  "how": "Open with settings after the #: to = destination id from travel.json, days = trip length, use = light, normal, heavy or unlimited.",
+  "how": "Open with settings after the #: to = destination id from travel.json, days = whole trip length 1–90, use = light, normal, heavy or unlimited. Invalid/duplicate settings clear the comparison. Only recent stored checks are ranked. Raw travel.json is a dated snapshot: check each provider_checked stamp against today in Europe/London; accept ages 0–7 days inclusive only, reject missing, malformed or future dates. Timed codes must still be valid on the day. Verify coverage, current prices and terms before purchase.",
   "example": "https://lefttoit.com/phone/travel-esim/#to=spain&days=7&use=normal",
   "data": "https://lefttoit.com/phone/travel.json",
   "webmcp_tool": "compare_travel_esims"
