@@ -33,11 +33,13 @@ Your home
 
 This checker needs JavaScript. If it does not start, reload or use the published rates and help below. Your private fields stay disabled until it is ready.
 
+Don't know these? Pick a home size:
+
+[Or use your monthly payment](https://lefttoit.com/energy/#pay)
+
 kWh: the energy units on your bill. Standing charge: the daily fee. No gas? Put 0.
 
-**More options: home size, monthly payment, meter file**
-
-Not sure of your kWh? Pick a home size:
+**More options: monthly payment, meter file**
 
 Your kWh is on your bill as "annual consumption".
 

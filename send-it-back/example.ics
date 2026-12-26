@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Left To It//Send it back//EN
+BEGIN:VEVENT
+UID:send-it-back-jl-20270121@lefttoit.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Last day to return: John Lewis
+DESCRIPTION:Check the shop’s terms and keep proof of when you sent it.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left to return it
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

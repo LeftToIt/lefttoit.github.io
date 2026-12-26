@@ -102,6 +102,10 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [Tax money back](https://lefttoit.com/tax-money-back/): Marriage Allowance and uniform tax relief, roughly what you get.
 - [£100 energy payment check](https://lefttoit.com/energy-payment-check/): Does your £100 arrive by itself, or must you send bank details?
 - [Leave now or wait?](https://lefttoit.com/leave-or-stay/): What leaving your phone or broadband contract today would cost.
+- [Meter reading day](https://lefttoit.com/meter-reading-day/): Which day to read your meter before energy prices change.
+- [Last day to send it back](https://lefttoit.com/send-it-back/): Your last return day for each shop, with a calendar reminder.
+- [Cancel-by date](https://lefttoit.com/subscription-cancel-by/): Your last day to cancel a new subscription.
+- [Money dates](https://lefttoit.com/deadline-reminders/): Dated money deadlines, days left, in your calendar.
 
 ## More guides
 

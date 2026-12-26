@@ -1,5 +1,6 @@
 /* "How can we help?" on the home page, 19 Dec 2026. Left To It.
-   Tick what you want, get one prompt for all of it. Runs in the browser only: nothing ticked is sent or stored.
+   Tick what you want, get one prompt for all of it. Runs in the browser only: nothing ticked is sent or stored. The AI you
+   pick is remembered for this visit only, so the guides open on it too (same key as ai-picker.js).
    Links can open with tasks ticked: /?t=trains,energy */
 (function () {
   'use strict';
@@ -10,8 +11,9 @@
   function all(s) { return [].slice.call(box.querySelectorAll(s)); }
   function plural(n) { return n + (n === 1 ? ' task' : ' tasks'); }
 
+  function kept() { try { var k = sessionStorage.getItem('lti-ai'); return data.who[k] ? k : ''; } catch (e) { return ''; } }
   function start(ids) {
-    open = {}; picks = {}; who = 'muse';
+    open = {}; picks = {}; who = kept() || 'muse';
     ids.forEach(function (id) { picks[id] = 1; open[T[id].group] = 1; });
   }
   function isPage(t) { return !t.steps.length; }   // a pick that opens one of our pages and needs no prompt
@@ -83,8 +85,8 @@
       draw(n ? count(chosen()) + ' picked' : 'No tasks picked now', !n ? 'Tick one and your prompt appears' :
         T[k].chip + (picks[k] ? (pg ? ': link added below' : ' is in your prompt') : (pg ? ': link removed' : ' is out of your prompt')),
         picks[k] && pg ? '#hq-go' : '');
-    } else if (b.classList.contains('hq-who')) { who = b.getAttribute('data-who'); draw(false); }
-    else if (b.classList.contains('hq-reset')) { example = true; start(data.start); draw('Back to the example', 'Tap what you want to change it'); }
+    } else if (b.classList.contains('hq-who')) { who = b.getAttribute('data-who'); try { sessionStorage.setItem('lti-ai', who); } catch (e) {} draw(false); }
+    else if (b.classList.contains('hq-reset')) { example = true; try { sessionStorage.removeItem('lti-ai'); } catch (e) {} start(data.start); draw('Back to the example', 'Tap what you want to change it'); }
     else if (b.classList.contains('hq-share')) {
       var u = 'https://lefttoit.com/#t=' + chosen().map(function (t) { return t.id; }).join(',');   // after the #: never sent to the web host
       var done = function () { b.textContent = 'Link copied'; clearTimeout(timer); timer = setTimeout(function () { b.textContent = 'Share my picks'; }, 2000); };

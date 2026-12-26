@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/tools-directory/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Tools
 
@@ -14,6 +14,10 @@ Updated: 2026-12-23
 - [Tax money back Marriage Allowance and uniform tax relief, roughly what you get.](https://lefttoit.com/tax-money-back/)
 - [£100 energy payment check Does your £100 arrive by itself, or must you send bank details?](https://lefttoit.com/energy-payment-check/)
 - [Leave now or wait? What leaving your phone or broadband contract today would cost.](https://lefttoit.com/leave-or-stay/)
+- [Meter reading day Which day to read your meter before energy prices change.](https://lefttoit.com/meter-reading-day/)
+- [Last day to send it back Your last return day for each shop, with a calendar reminder.](https://lefttoit.com/send-it-back/)
+- [Cancel-by date Your last day to cancel a new subscription.](https://lefttoit.com/subscription-cancel-by/)
+- [Money dates Dated money deadlines, days left, in your calendar.](https://lefttoit.com/deadline-reminders/)
 
 ## Ask your own assistant
 

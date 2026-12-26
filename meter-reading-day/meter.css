@@ -1,0 +1,52 @@
+/* Meter reading day. The travel eSIM finder's look: white card, ink border, glossy chips. */
+html{-webkit-tap-highlight-color:transparent}
+body{background:#FFD84A;color:#111;font:500 17px/1.45 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:0}
+main.md:has(:is(input,select,textarea):focus){overflow-anchor:none}
+main.md{max-width:620px;margin:0 auto;padding:8px 16px 56px;box-sizing:border-box}
+.md h1{font:800 30px/1.08 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:4px 0 12px}
+.md h2{font:800 24px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:24px 0 8px}
+.md h3{font-size:19px;margin:0 0 4px}
+.md p{margin:0 0 8px}
+.md a{color:inherit}
+/* Strong enough to beat the page shell, which gives every button display:inline-flex!important. */
+html body main [hidden][hidden][hidden][hidden]{display:none!important}
+.md .md-err{color:#B3261A;font-size:14px;font-weight:800;margin:6px 0 0}
+.md-card{background:#fff;border:2px solid #111;border-radius:22px;box-shadow:6px 6px 0 #111;padding:10px 12px 14px;margin:0}
+.md-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.md-top .md-ex{flex:1;min-width:0;margin:0;font-size:14px;line-height:1.3;font-weight:700}
+.md .md-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:#1d1d1d linear-gradient(155deg,#5c5c5c,#1d1d1d 60%,#000);color:#FFD84A;font-size:22px;line-height:1;cursor:pointer}
+.md-ex span{display:block}
+.md-row{border:0;margin:10px 0 0;padding:0;min-width:0}
+.md-row legend,.md-fix label{display:block;font-weight:800;font-size:15px;padding:0;margin:0 0 6px}
+.md-opts{display:flex;flex-wrap:wrap;gap:12px 8px;padding-bottom:5px}
+.md-fix{margin:8px 0 0}
+.md-fix input{width:100%;min-height:48px;box-sizing:border-box;border:2px solid #111;border-radius:14px;padding:8px 12px;background:#fff;color:#111;font:600 16px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif)}
+html body main .md-chip,html body main .md-btn{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;padding:6px 8px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#111;text-decoration:none;cursor:pointer;background:#FFD84A linear-gradient(155deg,var(--c2),var(--c) 38%,var(--c) 70%,var(--c3));box-shadow:inset 0 2px 1px rgba(255,255,255,.35),0 4px 0 var(--c3)}
+html body main .md-chip{flex:1 1 0;min-width:0;padding-left:4px;padding-right:4px}
+html body main .md-s .md-chip{flex:1 1 40%}
+html body main .md-chip[aria-pressed=true],html body main .md-btn.dk{--c:#1d1d1d;--c2:#555;--c3:#000;background-color:#1d1d1d;color:#FFD84A}
+html body main :is(.md-chip,.md-btn,.lti-reset):active{transform:translateY(3px)}
+.md :is(button,a,input,summary):focus-visible{outline:3px solid #B3261A;outline-offset:3px}
+.md-res{background:#171717 linear-gradient(155deg,#3a3a3a,#171717 55%,#000);color:#fff;border-radius:18px;padding:14px 16px 16px;margin:0 0 14px}
+.md-res .md-lead{font-weight:700;margin:0;min-height:1.45em}
+.md-res .md-big{font:900 24px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#FFD84A;margin:0 0 6px;min-height:1.15em}
+#md-text{min-height:4.35em}
+#md-quote{font-size:14px;min-height:4.35em}
+@media(max-width:350px){.md-res .md-big{min-height:2.3em}#md-text{min-height:5.8em}#md-quote{min-height:5.8em}}
+/* The answer stays beside the choices while the box above is off screen (UI-RULES B13). */
+html body main .md-bar.stick{position:sticky;bottom:8px;z-index:5}
+html body main .md-bar{margin:20px 0 14px;padding:10px 8px;border-radius:14px;background:#151515;color:#FFD84A;font-weight:800;font-size:15px;line-height:1.3;text-align:center;font-variant-numeric:tabular-nums}
+.md-card :is(button,input){scroll-margin-bottom:72px}
+.md-res .md-acts{display:flex;gap:8px;margin:10px 0 0;padding-bottom:4px}
+html body main .md-acts .md-btn{flex:1 1 0;min-width:0}
+.md-res .md-calp{margin:12px 0 0;padding-bottom:4px;min-height:52px}
+html body main .md-calp .md-btn{width:100%}
+.md-said{font-size:14px;margin:6px 0 0!important;overflow-wrap:anywhere}
+.md-said:empty{display:none}
+.md-priv,.md-small{font-size:14px}
+.md-fold{border-top:2px solid #111;padding:4px 0}
+/* 40px as one margin: two would merge, and a step sits lower while it slides in. */
+html body main.md .lti-tl{margin-bottom:40px}
+.md-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
+.md-fold li{margin:0 0 8px}
+@media(prefers-reduced-motion:reduce){.md *{transition:none!important}}

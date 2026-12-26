@@ -75,6 +75,8 @@ Do them one at a time, starting with the one worth the most to me. Show me what 
 
 Open Muse. If the task needs your email, send “Connect my Gmail” first. Then paste this into the message box and send. [Start without your email](https://lefttoit.com/guides/new-to-ai/)
 
+Dots comes with ChatGPT Plus, Pro and Business. Open ChatGPT, ask Dots to do this and paste it in. It can only search your email if you've connected it there. [Start without your email](https://lefttoit.com/guides/new-to-ai/)
+
 Open ChatGPT, paste this into the message box and send. It can only search your email if you've connected it there. [Start without your email](https://lefttoit.com/guides/new-to-ai/)
 
 Open Claude, paste this into the message box and send. It can only search your email if you've connected it there. [Start without your email](https://lefttoit.com/guides/new-to-ai/)
