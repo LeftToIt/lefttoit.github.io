@@ -7,9 +7,17 @@ Which AI? · The £20 plans · written with AI help
 
 All three £20 AI plans handle the basics. The one worth paying for is the one that's best at what you do all day.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Here are the three things I use AI for most: [1], [2], [3]. My email and documents live in [Gmail and Google Docs / Outlook and Word / other]. Based only on that, tell …
 
@@ -17,9 +25,13 @@ Here are the three things I use AI for most: [1], [2], [3]. My email and documen
 Here are the three things I use AI for most: [1], [2], [3]. My email and documents live in [Gmail and Google Docs / Outlook and Word / other]. Based only on that, tell me whether ChatGPT Plus, Claude Pro or Google AI Pro fits me best, and why, in three sentences. Use lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/ as the source for what each plan adds. Show me your pick and check in with me before I pay for anything.
 ```
 
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+
+[Open Muse](https://muse.ai/)
+
 Paste it, then change the words in [square brackets] to yours before you send.
 
-Know someone who needs this?
+[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 This is for people who already know the free plans won't do and want to choose one £20 plan. Every week one of these three gets called the best AI in the world by somebody, usually on the strength of a benchmark most of us will never care about, and a fortnight later it's someone else's turn. They cost about the same here: £18.99 for Gemini, £20 for ChatGPT and $20 plus tax for Claude. What differs is what each one fits around.
 

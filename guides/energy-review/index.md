@@ -9,9 +9,17 @@ Part 2 · Secret menu, entry 2 · written with AI help (Claude)
 
 Your assistant prices gas and electricity separately. Ours: about £200 a year less.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Review my gas and electricity separately, not just as a combined deal: unit rates, standing charges, usage, contract end dates, exit fees, and any solar export payments. …
 
@@ -19,19 +27,11 @@ Review my gas and electricity separately, not just as a combined deal: unit rate
 Review my gas and electricity separately, not just as a combined deal: unit rates, standing charges, usage, contract end dates, exit fees, and any solar export payments. Compare like-for-like and split-fuel options, show estimated yearly cost for each, and recommend one. Never switch or accept a tariff without my approval. Tell me what you'd do and why.
 ```
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
 
-Know someone who needs this?
+[Open Muse](https://muse.ai/)
 
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each month. Review my gas and electricity separately, not just as a combined deal: unit rates, standing charges, usage, contract end dates, exit fees, and any solar export payments. Compare like-for-like and split-fuel options, show estimated yearly cost for each, and recommend one. Never switch or accept a tariff without my approval. Tell me what you'd do and why. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [The problem](https://lefttoit.com/guides/energy-review/#problem)
 
@@ -103,6 +103,8 @@ Set up a task called 'Energy review'. Review my gas and electricity separately, 
 
 ### 3 Always on
 
+★ **Best with always-on:** keeps going by itself.
+
 Copy this
 
 ```
@@ -171,7 +173,7 @@ As good as your figures. Give it your real usage.
 
 No. Step 1 works with any assistant that can read your bills; steps 2 and 3 need scheduling and email access. Muse is free in the UK.
 
-**Checked today, 25 Dec:** Octopus Energy's site and Muse's sign-up page work.
+**Checked today, 26 Dec:** Octopus Energy's site and Muse's sign-up page work.
 
 Ad
 

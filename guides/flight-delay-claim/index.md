@@ -9,9 +9,17 @@ Tasks · Travel · Flight delay · written with AI help (Claude)
 
 Landed 3+ hours late? Your assistant checks what you're owed and drafts the claim.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Search my email for flight bookings, then for any delay or cancellation emails about them. For each flight, find the airline, route, date and how late I landed, and …
 
@@ -19,19 +27,11 @@ Search my email for flight bookings, then for any delay or cancellation emails a
 Search my email for flight bookings, then for any delay or cancellation emails about them. For each flight, find the airline, route, date and how late I landed, and check it against the CAA's rules at caa.co.uk: does UK law cover it, was it 3+ hours late or cancelled under 14 days before, and did the airline blame extraordinary circumstances? Leave out flights more than six years old (five if I live in Scotland). Work out what I'm owed per person using the CAA's amounts, and link the airline's own claim form. List them, best first, then check in with me.
 ```
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
 
-Know someone who needs this?
+[Open Muse](https://muse.ai/)
 
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each month. Search my email for flight bookings, then for any delay or cancellation emails about them. For each flight, find the airline, route, date and how late I landed, and check it against the CAA's rules at caa.co.uk: does UK law cover it, was it 3+ hours late or cancelled under 14 days before, and did the airline blame extraordinary circumstances? Leave out flights more than six years old (five if I live in Scotland). Work out what I'm owed per person using the CAA's amounts, and link the airline's own claim form. List them, best first, then check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [The problem](https://lefttoit.com/guides/flight-delay-claim/#problem)
 
@@ -141,6 +141,8 @@ Go: claim [flight] on [airline]'s own claim form, for [names]. Use the booking r
 ### 3 It watches for the reply
 
 This needs an always-on assistant. With any other, ask again when the airline replies.
+
+★ **Best with always-on:** keeps going by itself.
 
 Copy this
 

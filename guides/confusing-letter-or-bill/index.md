@@ -9,15 +9,29 @@ Cover private numbers, photograph the letter, and an AI assistant can tell you w
 
 Updated 23 Dec 2026
 
-**Copy this into ChatGPT, Gemini or Claude, with your photo:**
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
+
+This is a photo of a letter or bill I don't understand. I've covered some private details on purpose. In plain English, tell me who it says it's from, what it wants me …
 
 ```
 This is a photo of a letter or bill I don't understand. I've covered some private details on purpose. In plain English, tell me who it says it's from, what it wants me to do, what money is involved, and every date or deadline. Quote the letter's own words for each amount and date. If you can't read something or aren't sure, say so and don't guess. Don't rely on any phone number, web address or QR code in the letter: tell me how to find the sender's official contact details myself, and what to ask them.
 ```
 
-Know someone who needs this?
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Add your photo with the prompt.
+
+[Open Muse](https://muse.ai/)
+
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 An AI assistant is an app you type to, and a prompt is just the message you send. Before the photo, cover bank and card numbers, passwords and reference numbers. We've tried this prompt once, in Claude, with a picture of a made-up energy bill. It got every amount and date right, and said what it couldn't read. A photo of a real letter can be harder to read, so check the answer against the paper. Before you take the photo, see what to cover up below.
 
@@ -56,6 +70,8 @@ Copy this into the same chat
 ```
 Using what you just told me, write a short list of questions to ask the sender, and a short message I could send instead. Leave gaps for my name and reference number. Don't send anything.
 ```
+
+Know someone who needs this?
 
 Fill in the gaps yourself, then ring or send it using the contact details you found.
 

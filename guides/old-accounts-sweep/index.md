@@ -9,9 +9,17 @@ Tasks · Privacy · written with AI help (Claude)
 
 Your assistant lists every account your inbox knows about, with how to delete each.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Search my email for welcome, verify-your-email, sign-up, password-reset, order-confirmation and "your account" emails from the last 10 years. List every company I seem …
 
@@ -19,19 +27,11 @@ Search my email for welcome, verify-your-email, sign-up, password-reset, order-c
 Search my email for welcome, verify-your-email, sign-up, password-reset, order-confirmation and "your account" emails from the last 10 years. List every company I seem to have an account with: name, the date of the first email, and the last time they emailed me. Put the ones I haven't heard from in over a year at the top. Put firms that only send marketing, or where I may have checked out as a guest, in a separate "maybe" list. Tell me which email address you searched. Don't open any links in the emails, don't log in anywhere, and don't send, delete or change anything. Check in with me when the list is ready.
 ```
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
 
-Know someone who needs this?
+[Open Muse](https://muse.ai/)
 
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each month. Search my email for welcome, verify-your-email, sign-up, password-reset, order-confirmation and "your account" emails from the last 10 years. List every company I seem to have an account with: name, the date of the first email, and the last time they emailed me. Put the ones I haven't heard from in over a year at the top. Put firms that only send marketing, or where I may have checked out as a guest, in a separate "maybe" list. Tell me which email address you searched. Don't open any links in the emails, don't log in anywhere, and don't send, delete or change anything. Check in with me when the list is ready. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [You do this](https://lefttoit.com/guides/old-accounts-sweep/#do)
 

@@ -9,9 +9,19 @@ Get one day out that suits your children, budget and travel, with things to chec
 
 Updated 22 Dec 2026
 
-**Copy this into your AI assistant (such as ChatGPT or Claude):**
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
+
+Help me plan a day out with the children in our household this half-term. We start from [town or first part of postcode]. The date: [date]. Children's ages: [ages]. …
 
 ```
 Help me plan a day out with the children in our household this half-term. We start from [town or first part of postcode]. The date: [date]. Children's ages: [ages]. Adults: [number]. Budget for the whole day, travel included: [amount]. We travel by [car / train / bus]. They like: [interests]. Access or food needs: [needs or none].
@@ -21,7 +31,13 @@ Suggest up to three days out that fit the budget. For each, open the venue's own
 Then pick one and write a rough plan with leaving time, travel, food and coming home, plus a wet-weather backup. End with a list headed "Check before you go": the things I still need to confirm myself. Don't book or pay for anything.
 ```
 
-Know someone who needs this?
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+
+[Open Muse](https://muse.ai/)
+
+Paste it, then change the words in [square brackets] to yours before you send.
+
+[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 An AI assistant is an app you type requests to in everyday words. Fill in the words in square brackets, then send it. We haven't tried this prompt yet.
 

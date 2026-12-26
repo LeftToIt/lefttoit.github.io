@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/price-cap/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 # See your energy bill under the January price cap
 
@@ -62,7 +62,7 @@ Pay less
 
 **Cut it:** [compare Octopus tariffs on your usage](https://lefttoit.com/energy/tariff/), or [switch supplier (Ofgem)](https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/switch-your-home-energy-supplier).
 
-Updated 22 Dec 2026
+Updated 26 Dec 2026
 
 Oct to Dec
 

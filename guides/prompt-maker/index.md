@@ -7,9 +7,17 @@ Tools · Prompt maker · written with AI help
 
 Pick a task, tap three rules, and copy a prompt shaped for Muse, ChatGPT, Claude or Gemini.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Look at https://lefttoit.com/prompt-maker/ and pick the one task that would save me the most money or time this month. Show me which task you picked, what you need from …
 
@@ -17,17 +25,11 @@ Look at https://lefttoit.com/prompt-maker/ and pick the one task that would save
 Look at https://lefttoit.com/prompt-maker/ and pick the one task that would save me the most money or time this month. Show me which task you picked, what you need from me and roughly what it could be worth. Check in with me before you buy, book, send, cancel or sign up to anything.
 ```
 
-Know someone who needs this?
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
 
-How to ask Dots
+[Open Muse](https://muse.ai/)
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each month. Look at https://lefttoit.com/prompt-maker/ and pick the one task that would save me the most money or time this month. Show me which task you picked, what you need from me and roughly what it could be worth. Check in with me before you buy, book, send, cancel or sign up to anything. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 Pick a task, then tap three choices (the rules) and copy a prompt for your assistant.
 

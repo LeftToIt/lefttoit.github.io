@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/phone/travel-esim/
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Free · Oldest price check 22 Dec 2026
 

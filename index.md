@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Find refunds, cut bills and stay on top of renewals.
 
@@ -85,7 +85,7 @@ Open Gemini, paste this into the message box and send. It can only search your e
 
 New to Muse? Optional: our code gets you 1 billion extra tokens, which means more free use. We get the same.
 
-Ad 9XMS47
+Ad 9XMS47 [or join at Meta without a code](https://muse.ai/join)
 
 Add it in Settings within 48 hours of joining.
 
@@ -145,7 +145,7 @@ Ad [Admiral with our link](https://r.admiral.com/danl-1165)
 - **Data for trips abroad**[Compare travel eSIMs](https://lefttoit.com/phone/travel-esim/)
 - **A hotel**[Hotel guide](https://lefttoit.com/guides/hotel-shortlist/)
 
-Same price either way.
+Using our link keeps this site free.
 
 Ad [Expedia with our link](https://expedia.com/affiliate/XVP12sc)
 
@@ -153,13 +153,13 @@ Ad [Expedia with our link](https://expedia.com/affiliate/XVP12sc)
 
 - **Car hire**[Car hire guide](https://lefttoit.com/guides/car-hire-compare/)
 
-Same price either way.
+Using our link keeps this site free.
 
 Ad [DiscoverCars with our link](https://www.discovercars.com/?a_aid=lefttoit)
 
 [or go to DiscoverCars directly](https://www.discovercars.com/)
 
-Same price either way.
+Using our link keeps this site free.
 
 Ad [DiscoverCars AI Search with our link](https://www.discovercars.com/uk/ai-search?a_aid=lefttoit)
 
@@ -324,7 +324,7 @@ Then you know. You can ask it to check again every month.
 
 Some links and codes pay us a small fee, and each one is clearly labelled. Every task works without them.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 ## Ask your own assistant
 

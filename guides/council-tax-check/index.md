@@ -9,9 +9,17 @@ Tasks · Bills · Council tax · written with AI help (Claude)
 
 Your assistant fills in your council's discount form. You check it and send it.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 I'm the only adult living at my home. My address is [your address]. Check whether I can get the 25% single person council tax discount, but first ask me who else lives …
 
@@ -19,11 +27,13 @@ I'm the only adult living at my home. My address is [your address]. Check whethe
 I'm the only adult living at my home. My address is [your address]. Check whether I can get the 25% single person council tax discount, but first ask me who else lives here, such as a lodger, a student or a grown-up child, how old they are and since when, and wait for my answer. If I can get it, find my council's own form on its website and fill it in with my details. My council tax account number is [the number on your bill]. Don't put that I live alone unless it's true, and leave blank anything I haven't told you. Show me the form and stop there: I'll check it and send it myself.
 ```
 
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+
+[Open Muse](https://muse.ai/)
+
 Paste it, then change the words in [square brackets] to yours before you send.
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
-
-Know someone who needs this?
+[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [The problem](https://lefttoit.com/guides/council-tax-check/#problem)
 
@@ -98,6 +108,8 @@ What to expect ([GOV.UK, challenge your band](https://www.gov.uk/challenge-counc
 ### 3 When life changes
 
 This one needs an always-on assistant connected to your email and calendar.
+
+★ **Best with always-on:** keeps going by itself.
 
 Copy this
 

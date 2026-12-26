@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-25",
+ "checked": "2026-12-26",
  "schema_version": 2,
- "note": "Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 25 Dec 2026.",
+ "note": "Cheapest deals we verified for your data and contract length. 36 deals from 9 providers checked 26 Dec 2026.",
  "deals": [
   {
    "id": "spusu-5",
@@ -14,7 +14,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -52,7 +52,7 @@
    },
    "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
    "can_change": true,
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "intro_price": 2.25,
    "intro_months": 3,
    "price_after": "then £8.95/mo; can change with notice",
@@ -92,7 +92,7 @@
     "fixed_term": true
    },
    "price_note": "Asda says no mid-contract price rises",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -129,7 +129,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -162,7 +162,7 @@
     "fixed_term": true
    },
    "price_note": "iD says no annual price rises",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -199,7 +199,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -236,7 +236,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -273,7 +273,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -309,7 +309,7 @@
     "join_year_after": true
    },
    "price_note": "Rewild does not name its host network",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "price_after": "£15.50/mo from Apr 2027",
    "cost": {
     "months": 12,
@@ -350,7 +350,7 @@
     "join_year_after": true
    },
    "price_note": "Rewild does not name its host network",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "price_after": "£14.99/mo from Apr 2027, £16.99 from Apr 2028",
    "cost": {
     "months": 24,
@@ -397,7 +397,7 @@
     "rise": {
      "type": "none"
     },
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -440,7 +440,7 @@
     },
     "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
     "can_change": true,
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "intro_price": 2.25,
     "intro_months": 3,
     "price_after": "then £8.95/mo; can change with notice",
@@ -485,7 +485,7 @@
      "fixed_term": true
     },
     "price_note": "Asda says no mid-contract price rises",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -527,7 +527,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -570,7 +570,7 @@
     },
     "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
     "can_change": true,
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "intro_price": 2.25,
     "intro_months": 3,
     "price_after": "then £8.95/mo; can change with notice",
@@ -615,7 +615,7 @@
      "fixed_term": true
     },
     "price_note": "Asda says no mid-contract price rises",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -657,7 +657,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -700,7 +700,7 @@
     },
     "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
     "can_change": true,
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "intro_price": 2.25,
     "intro_months": 3,
     "price_after": "then £8.95/mo; can change with notice",
@@ -745,7 +745,7 @@
      "fixed_term": true
     },
     "price_note": "iD says no annual price rises",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -787,7 +787,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -830,7 +830,7 @@
     },
     "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
     "can_change": true,
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "intro_price": 2.25,
     "intro_months": 3,
     "price_after": "then £8.95/mo; can change with notice",
@@ -875,7 +875,7 @@
      "fixed_term": true
     },
     "price_note": "iD says no annual price rises",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -917,7 +917,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -960,7 +960,7 @@
     },
     "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
     "can_change": true,
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "intro_price": 2.25,
     "intro_months": 3,
     "price_after": "then £8.95/mo; can change with notice",
@@ -1005,7 +1005,7 @@
      "fixed_term": true
     },
     "price_note": "iD says no annual price rises",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -1047,7 +1047,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -1088,7 +1088,7 @@
      "join_year_after": true
     },
     "price_note": "Rewild does not name its host network",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "price_after": "£15.50/mo from Apr 2027",
     "cost": {
      "months": 12,
@@ -1134,7 +1134,7 @@
      "join_year_after": true
     },
     "price_note": "Rewild does not name its host network",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "price_after": "£14.99/mo from Apr 2027, £16.99 from Apr 2028",
     "cost": {
      "months": 24,

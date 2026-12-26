@@ -9,9 +9,17 @@ Tasks · Bills · Subscriptions · written with AI help (Claude)
 
 Your assistant lists the subscriptions it finds in your email; you pick what to cancel.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Search my email for every subscription, membership and free trial I'm paying for. List each one with its price, how often it charges, when it renews and how to cancel …
 
@@ -19,19 +27,11 @@ Search my email for every subscription, membership and free trial I'm paying for
 Search my email for every subscription, membership and free trial I'm paying for. List each one with its price, how often it charges, when it renews and how to cancel it. Don't cancel anything: show me the list first.
 ```
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
 
-Know someone who needs this?
+[Open Muse](https://muse.ai/)
 
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each month. Search my email for every subscription, membership and free trial I'm paying for. List each one with its price, how often it charges, when it renews and how to cancel it. Don't cancel anything: show me the list first. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [The problem](https://lefttoit.com/guides/cancel-unused-subscriptions/#problem)
 
@@ -118,6 +118,8 @@ Cancel only these: [names from the list]. Use each firm's own cancel page or acc
 ### Before every renewal
 
 This needs an assistant that can keep watching your email. Otherwise, put the renewal dates in your calendar.
+
+★ **Best with always-on:** keeps going by itself.
 
 Copy this
 

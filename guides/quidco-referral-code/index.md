@@ -64,25 +64,35 @@ You do this
 
 **Join first.** To get the £10, open [our Quidco link](https://quidco.com/raf/357087/) (Ad) and make your account before you buy, or [go to Quidco directly](https://www.quidco.com/) without the £10. Quidco can't add the £10 later. Then stay signed in to Quidco and paste this into your assistant. We use Muse, Meta's AI assistant. Any assistant that can search the web can compare the rates. To buy for you, it must use the same browser you're signed in to, or the cashback won't reach your account. If yours can't, click through from the cashback site and buy it yourself.
 
-Copy this
+Copy this into your assistant Tap your AI for the right prompt and tips.
+
+★ **Best with always-on:** re-checks each week.
+
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 ```
-I'm about to buy [item] from [shop] for about £[price]. Check the cashback for [shop] on Quidco and on TopCashback today. Show me each rate, what it would pay on this order, how long it takes to become payable, and any conditions (new customers only, excluded items, codes that cancel it). Link both pages. Say which pays more and why. Before I buy, ask me whether I have an account with that site and am signed in. Don't make an account for me. When I say go, click through from that site, put the item in the basket and buy it, then keep the order confirmation and check the cashback tracks. Check in with me before you pay.
+I'm about to buy [item] from [shop] for about £[price]. Check the cashback for [shop] on Quidco and on TopCashback today. Show me each rate, what it would pay on this order, how long it takes to become payable, and any conditions (new customers only, excluded items, codes that cancel it). Link both pages. Say which pays more and why. Before I buy, ask me whether I have an account with that site and am signed in. Don't make an account for me. When I say go, click through from that site, put the item in the basket and buy it, then keep the order confirmation and check the cashback tracks. Check in with me before you pay. Then check again each week until I say stop and tell me only what changed.
 ```
 
-How to ask Dots
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. It keeps going by itself.
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
+[Open Muse](https://muse.ai/)
 
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each week until I say stop. I'm about to buy [item] from [shop] for about £[price]. Check the cashback for [shop] on Quidco and on TopCashback today. Show me each rate, what it would pay on this order, how long it takes to become payable, and any conditions (new customers only, excluded items, codes that cancel it). Link both pages. Say which pays more and why. Before I buy, ask me whether I have an account with that site and am signed in. Don't make an account for me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it, then change the words in [square brackets] to yours before you send.
 
 ### 2 Every online buy
 
 Needs your email connected (Muse: ask "Connect my Gmail").
+
+★ **Best with always-on:** keeps going by itself.
 
 Copy this
 
@@ -91,6 +101,8 @@ From now on, before I buy anything online, check Quidco and TopCashback for that
 ```
 
 ### 3 Chase what's owed
+
+★ **Best with always-on:** keeps going by itself.
 
 Copy this
 

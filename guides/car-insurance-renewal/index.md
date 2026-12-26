@@ -9,29 +9,31 @@ Tasks · Bills · Car insurance · written with AI help (Claude)
 
 Your assistant checks your renewal against new-customer prices and finds cheaper quotes.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+★ **Best with always-on:** re-checks every week.
+
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Find my car insurance renewal date in my connected email. Thirty days before it, remind me and get three like-for-like quotes: same cover, same excess, same drivers, …
 
 ```
-Find my car insurance renewal date in my connected email. Thirty days before it, remind me and get three like-for-like quotes: same cover, same excess, same drivers, same add-ons. Show each price with a link to the quote and what's different. Before you get quotes, ask me for my mileage, where the car is kept overnight, the drivers, my occupation and any claims. Check my renewal matches my answers and flag anything that's wrong. Put the cheapest like-for-like quote first, say which you'd pick and why, then check in with me.
+Find my car insurance renewal date in my connected email. Thirty days before it, remind me and get three like-for-like quotes: same cover, same excess, same drivers, same add-ons. Show each price with a link to the quote and what's different. Before you get quotes, ask me for my mileage, where the car is kept overnight, the drivers, my occupation and any claims. Check my renewal matches my answers and flag anything that's wrong. Put the cheapest like-for-like quote first, say which you'd pick and why, then check in with me. Then check again every week and tell me only what changed.
 ```
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”. It keeps going by itself.
 
-Know someone who needs this?
+[Open Muse](https://muse.ai/)
 
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again every week. Find my car insurance renewal date in my connected email. Thirty days before it, remind me and get three like-for-like quotes: same cover, same excess, same drivers, same add-ons. Show each price with a link to the quote and what's different. Before you get quotes, ask me for my mileage, where the car is kept overnight, the drivers, my occupation and any claims. Check my renewal matches my answers and flag anything that's wrong. Put the cheapest like-for-like quote first, say which you'd pick and why, then check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [You do this](https://lefttoit.com/guides/car-insurance-renewal/#do)
 
@@ -45,7 +47,7 @@ Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
 Updated 22 Dec 2026
 
-Not tried at home yet · Checked 25 Dec
+Not tried at home yet · Checked 26 Dec
 
 Can your car insurer charge you more to renew than a new customer? No. Since 1 January 2022 the FCA says the renewal price must be no higher than you would pay as a new customer. Another insurer can still be cheaper.
 

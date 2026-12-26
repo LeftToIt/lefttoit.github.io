@@ -9,17 +9,31 @@ Tasks · Money back · Points · written with AI help (Claude)
 
 Your assistant lists the gift cards and vouchers you have left, and when they expire.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+★ **Best with always-on:** re-checks every month.
+
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Search my email for gift cards, e-vouchers and credit notes. List each one with its value, where I can spend it and when it expires. Remind me a month before each one …
 
 ```
-Search my email for gift cards, e-vouchers and credit notes. List each one with its value, where I can spend it and when it expires. Remind me a month before each one runs out. Don't copy card numbers, codes or PINs.
+Search my email for gift cards, e-vouchers and credit notes. List each one with its value, where I can spend it and when it expires. Remind me a month before each one runs out. Don't copy card numbers, codes or PINs. Then check again every month and tell me only what changed.
 ```
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”. It keeps going by itself.
+
+[Open Muse](https://muse.ai/)
+
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 **Rather not connect your email?** Type in the ones you have. Leave out card numbers, codes and PINs.
 
@@ -40,18 +54,6 @@ Here are my gift cards and vouchers: [shop, value, and the expiry date if you kn
 **If you do connect it:** Gemini can find and sum up your Gmail messages. It can't see pictures in them or count them, and it can get things wrong. [Google's help page](https://support.google.com/gemini/answer/15229592?hl=en-GB), checked 23 Dec.
 
 **Do Nectar points expire?** Not on a set date. But Nectar may close an account with no points earned or redeemed for 12 months in a row, and the points go with it. [How to keep your Nectar points](https://lefttoit.com/guides/nectar-points-expiry/)
-
-Know someone who needs this?
-
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again every month. Search my email for gift cards, e-vouchers and credit notes. List each one with its value, where I can spend it and when it expires. Remind me a month before each one runs out. Don't copy card numbers, codes or PINs. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
 
 [The problem](https://lefttoit.com/guides/expiring-points-vouchers/#problem)
 
@@ -123,6 +125,8 @@ Add these cards to the list: [shop, value, expiry date]. Remind me a month befor
 ```
 
 ### 3 Keep watching
+
+★ **Best with always-on:** keeps going by itself.
 
 Copy this
 

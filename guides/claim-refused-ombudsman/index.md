@@ -9,9 +9,19 @@ Find the free ombudsman route first, without missing the date it opens to you or
 
 Updated 23 Dec 2026
 
-**Copy this:**
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
+
+A business has refused my complaint or hasn't answered it. The business: [name]. What it's about: [energy / phone, broadband or pay TV / rail / bank, card, insurance or …
 
 ```
 A business has refused my complaint or hasn't answered it. The business: [name]. What it's about: [energy / phone, broadband or pay TV / rail / bank, card, insurance or other money matter / something else]. I first complained on: [date]. Their final answer or deadlock letter, if any: [date, or none]. What I want: [refund or other fix].
@@ -23,9 +33,13 @@ Open the right body's own website and check its current rules: energyombudsman.o
 Then draft my case: what happened in date order, what the business said, what I want and which documents to attach. Don't invent any fact: mark gaps in [square brackets]. Don't send or submit anything.
 ```
 
-Know someone who needs this?
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It can search your email too, if you connect it: in Muse, send “Connect my Gmail”. If not, answer its questions. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[Open Muse](https://muse.ai/)
+
+Paste it, then change the words in [square brackets] to yours before you send.
+
+[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 **Count from the day you first complained. If you hear nothing, you can usually take a phone or broadband complaint to your provider's scheme (Communications Ombudsman or CISAS) after 6 weeks, or an energy complaint to the Energy Ombudsman after 8 weeks. For example, a complaint made on 22 December 2026 with no reply could go from 2 February 2027 (6 weeks) or 16 February 2027 (8 weeks).** A deadlock letter, the business's final "no", lets you go sooner.
 

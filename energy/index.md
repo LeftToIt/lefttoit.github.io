@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 # Pay less for your energy
 
@@ -77,13 +77,13 @@ From 1 January to 31 March 2027, Ofgem's price cap is 32.69p per kWh plus 54.77p
 
 Pay less
 
-Updated 22 Dec 2026
+Updated 26 Dec 2026
 
-**Today, 25 Dec:** Octopus Agile averages **21.2p** a kWh.
+**Today, 26 Dec:** Octopus Agile averages **10.2p** a kWh.
 
 **More**
 
-Eastern England. Range 13.9p to 37.4p. Cheapest two hours: 03:30 to 05:30. Prices from 00:00 to 23:00.
+Eastern England. Range -2.9p to 25.6p. Cheapest two hours: 20:30 to 22:30. Prices from 00:00 to 23:00.
 
 ## Ways you could pay less
 

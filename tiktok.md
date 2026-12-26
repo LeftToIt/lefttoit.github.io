@@ -5,7 +5,7 @@ Updated: 2026-12-23
 
 # Codes and links
 
-Ad: our codes and links. Each card shows your bonus. Same price either way.
+Ad: our codes and links. If our link gets you a bonus, its card says so.
 
 **How these pay us**
 
@@ -57,15 +57,15 @@ Ad [Sim Local travel eSIM, 20% off your first eSIM](https://www.simlocal.com/ref
 
 Ad [DiscoverCars AI car hire](https://www.discovercars.com/uk/ai-search?a_aid=lefttoit)
 
-[or go to Discover Cars AI Search directly](https://www.discovercars.com/uk/ai-search) **Same price either way.** Nothing extra for you; using ours keeps this site free. Describe your trip and it finds car hire on Discover Cars. No discount for you. We earn a commission on rentals. https://www.discovercars.com/uk/ai-search?a_aid=lefttoit
+[or go to Discover Cars AI Search directly](https://www.discovercars.com/uk/ai-search) Using ours keeps this site free. Describe your trip and it finds car hire on Discover Cars. No discount for you. We earn a commission on rentals. https://www.discovercars.com/uk/ai-search?a_aid=lefttoit
 
 Ad [DiscoverCars car hire (we earn a commission)](https://www.discovercars.com/?a_aid=lefttoit)
 
-[or go to DiscoverCars directly](https://www.discovercars.com/) **Same price either way.** Nothing extra for you; using ours keeps this site free. Car hire search. No discount for you. We earn a commission on rentals. https://www.discovercars.com/?a_aid=lefttoit
+[or go to DiscoverCars directly](https://www.discovercars.com/) Using ours keeps this site free. Car hire search. No discount for you. We earn a commission on rentals. https://www.discovercars.com/?a_aid=lefttoit
 
 Ad [Expedia hotels and trips (we earn a commission)](https://expedia.com/affiliate/XVP12sc)
 
-[or go to Expedia directly](https://www.expedia.co.uk/) **Same price either way.** Nothing extra for you; using ours keeps this site free. No discount for you. We earn a commission on eligible bookings. https://expedia.com/affiliate/XVP12sc
+[or go to Expedia directly](https://www.expedia.co.uk/) Using ours keeps this site free. No discount for you. We earn a commission on eligible bookings. https://expedia.com/affiliate/XVP12sc
 
 Ad [Airalo eSIM](https://lefttoit.com/guides/airalo-referral-code/), code DANIEL67516: about £2.50 off your first eSIM in the UK; we get £2.50 of Airalo credit (Airmoney), not cash. [airalo.com](https://www.airalo.com/)
 

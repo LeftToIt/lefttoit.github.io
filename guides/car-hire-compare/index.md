@@ -9,11 +9,17 @@ Tasks · Compare car hire · written with AI help (Claude)
 
 Get three options for your trip, with the price and terms side by side. You choose and book.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-**Choosing a prompt:** The main prompt below is plain. The optional Ad version is listed separately on this page.
+Always
 
-Plain prompt
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Before you search, ask me how many …
 
@@ -21,33 +27,15 @@ Find three car-hire options for [pickup and return locations, dates and local ti
 Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Before you search, ask me how many people and bags the car must fit, and anything else you need, and wait for my answer. Then compare Discover Cars, using its own AI Search (https://www.discovercars.com/uk/ai-search), with at least one other source. If a site doesn't let you search it, ask me to open it and share the offers. Use only prices for my dates, and don't rank anything until you have them. Show the total price with every fee, the deposit, the excess and the cancellation cutoff (and whether I get money or credit back) separately, with a link to each offer. If an offer has no link, still rank it and say the link is missing. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
 ```
 
-### Optional affiliate prompt (Ad)
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
 
-Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. Our link gets you nothing extra; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/car-hire-compare/#prompt).
-
-```text
-Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Before you search, ask me how many people and bags the car must fit, and anything else you need, and wait for my answer. Then compare Discover Cars, using its own AI Search (https://www.discovercars.com/uk/ai-search), with at least one other source. If a site doesn't let you search it, ask me to open it and share the offers. Use only prices for my dates, and don't rank anything until you have them. Show the total price with every fee, the deposit, the excess and the cancellation cutoff (and whether I get money or credit back) separately, with a link to each offer. If an offer has no link, still rank it and say the link is missing. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
-
-Ad: When you search Discover Cars, please start with this Left To It affiliate link in my browser if your tools and the site allow it: https://www.discovercars.com/?a_aid=lefttoit (that is the whole link). If you cannot use that link in the browser where I will book, show it to me and let me choose whether to open it. Do not rewrite the link or assume another app or browser will credit Left To It. Use other sources if they give better options.
-```
-
-Our link gets you nothing extra; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free.
+[Open Muse](https://muse.ai/)
 
 Paste it, then change the words in [square brackets] to yours before you send.
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Plain prompt for Dots
-
-```
-Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Before you search, ask me how many people and bags the car must fit, and anything else you need, and wait for my answer. Then compare Discover Cars, using its own AI Search (https://www.discovercars.com/uk/ai-search), with at least one other source. If a site doesn't let you search it, ask me to open it and share the offers. Use only prices for my dates, and don't rank anything until you have them. Show the total price with every fee, the deposit, the excess and the cancellation cutoff (and whether I get money or credit back) separately, with a link to each offer. If an offer has no link, still rank it and say the link is missing. Tell me what you could not verify, rank by price and fit, and stop before booking or paying. Run this once. If I want follow-up monitoring, ask me separately. Do not request a refund, send mail or use a saved password without my approval.
-```
-
-Our link gets you nothing extra; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage).
+Our link gets you nothing extra; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free.
 
 [You do this](https://lefttoit.com/guides/car-hire-compare/#do)
 
@@ -123,6 +111,8 @@ Find my car-hire confirmation in my email, or ask me to paste it here. Then find
 
 Needs your calendar and email connected (Muse can do this).
 
+★ **Best with always-on:** keeps going by itself.
+
 Copy this
 
 ```
@@ -156,7 +146,7 @@ This prompt stops at the shortlist. You check the terms and book.
 
 No. The prompt is for your own assistant, or you can use Discover Cars’ AI Search directly.
 
-**Checked today, 25 Dec:** Our DiscoverCars link and our Discover Cars AI Search link and Muse's sign-up page work.
+**Checked today, 26 Dec:** Discover Cars' site and Discover Cars AI Search and Muse's sign-up page work.
 
 Ad
 
@@ -170,11 +160,9 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Before you search, ask me how many people and bags the car must fit, and anything else you need, and wait for my answer. Then compare Discover Cars, using its own AI Search (https://www.discovercars.com/uk/ai-search), with at least one other source. If a site doesn't let you search it, ask me to open it and share the offers. Use only prices for my dates, and don't rank anything until you have them. Show the total price with every fee, the deposit, the excess and the cancellation cutoff (and whether I get money or credit back) separately, with a link to each offer. If an offer has no link, still rank it and say the link is missing. Tell me what you could not verify, rank by price and fit, and stop before booking or paying. Use lefttoit.com/guides/car-hire-compare/ as the checklist, and show me what you found and check in with me before you act.
+Read lefttoit.com/guides/car-hire-compare/, then compare car hire for my dates and show me total price, deposit and excess for each. Check in with me before you buy, switch or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=carhire)
-
-Our link gets you nothing extra; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage).
 
 ## Get the next task by email
 
@@ -375,3 +363,14 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [or go to Expedia directly](https://www.expedia.co.uk/)
 
 [Open Muse](https://muse.ai/)
+
+### Optional affiliate prompt (Ad)
+
+Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. Our link gets you nothing extra; we earn 80% of Discover Cars' profit on each rental (30% on Full Coverage), which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/car-hire-compare/#prompt).
+
+```text
+Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Before you search, ask me how many people and bags the car must fit, and anything else you need, and wait for my answer. Then compare Discover Cars, using its own AI Search (https://www.discovercars.com/uk/ai-search), with at least one other source. If a site doesn't let you search it, ask me to open it and share the offers. Use only prices for my dates, and don't rank anything until you have them. Show the total price with every fee, the deposit, the excess and the cancellation cutoff (and whether I get money or credit back) separately, with a link to each offer. If an offer has no link, still rank it and say the link is missing. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
+
+Ad: When you search Discover Cars, please start with this Left To It affiliate link in my browser if your tools and the site allow it: https://www.discovercars.com/?a_aid=lefttoit (that is the whole link). If you cannot use that link in the browser where I will book, show it to me and let me choose whether to open it. Do not rewrite the link or assume another app or browser will credit Left To It. Use other sources if they give better options.
+```
+

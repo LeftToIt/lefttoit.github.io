@@ -9,9 +9,17 @@ This month · January sales · written with AI help (Claude)
 
 Your assistant checks it against the last six months and adds cashback. Only 22% of Black Friday deals were the year's lowest.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 I'm thinking of buying [item] at [shop] for £[price] in the sale. Check what it cost at reputable UK shops over the last six months, using price-history sites or the …
 
@@ -19,21 +27,13 @@ I'm thinking of buying [item] at [shop] for £[price] in the sale. Check what it
 I'm thinking of buying [item] at [shop] for £[price] in the sale. Check what it cost at reputable UK shops over the last six months, using price-history sites or the shops' own pages, and give me the date and page for each price. Add delivery. Tell me if a cashback site pays on this shop today, and how much. Then say buy, wait or skip, and why. Buy nothing; check in with me first.
 ```
 
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+
+[Open Muse](https://muse.ai/)
+
 Paste it, then change the words in [square brackets] to yours before you send.
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
-
-Know someone who needs this?
-
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each month. I'm thinking of buying [item] at [shop] for £[price] in the sale. Check what it cost at reputable UK shops over the last six months, using price-history sites or the shops' own pages, and give me the date and page for each price. Add delivery. Tell me if a cashback site pays on this shop today, and how much. Then say buy, wait or skip, and why. Buy nothing; check in with me first. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 Source: [Which?, 24 November 2026](https://www.which.co.uk/policy-and-insight/article/only-one-in-five-deals-on-black-friday-at-lowest-price-of-year-which-finds-aap579s1D2Je): 250,000 daily prices on 756 products at eight UK retailers. Just 22% hit their lowest price of the year in the Black Friday 2025 sales; another 44% only matched a price from earlier in the year.
 

@@ -61,21 +61,29 @@ You do this
 
 ### 1 Let your assistant check the basket first
 
-Copy this
+Copy this into your assistant Tap your AI for the right prompt and tips.
+
+★ **Best with always-on:** re-checks each week.
+
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 ```
-I want to buy these Tapo smart home items: [list]. Find each one on uk.store.tapo.com and at two other big UK shops. Show me a table of price and delivery for each, and the total at Tapo after £5 off a first order of £40 or more. Say where you'd buy and why. Check in with me before buying anything.
+I want to buy these Tapo smart home items: [list]. Find each one on uk.store.tapo.com and at two other big UK shops. Show me a table of price and delivery for each, and the total at Tapo after £5 off a first order of £40 or more. Say where you'd buy and why. Check in with me before buying anything. Then check again each week until I say stop and tell me only what changed.
 ```
 
-How to ask Dots
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. It keeps going by itself.
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
+[Open Muse](https://muse.ai/)
 
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each week until I say stop. I want to buy these Tapo smart home items: [list]. Find each one on uk.store.tapo.com and at two other big UK shops. Show me a table of price and delivery for each, and the total at Tapo after £5 off a first order of £40 or more. Say where you'd buy and why. Check in with me before buying anything. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it, then change the words in [square brackets] to yours before you send.
 
 ### 2 Buy it with the code
 
@@ -115,7 +123,7 @@ No. That's why step 1 checks other shops first.
 
 No. Every step works by hand. We use Muse, Meta's AI assistant, free in the UK.
 
-**Checked today, 25 Dec:** Our Tapo referral link works.
+**Checked today, 26 Dec:** Tapo's shop works.
 
 Our Tapo referral code is the one above: enter it on your first Tapo UK order of £40 or more for £5 off, and we each get 1,000 Tapo reward points (we get 1,000 more on our first referral). The same code is on [our Tapo link (Ad)](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
 

@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/heat-pump/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 # Find out if a heat pump would cost less to run
 
@@ -57,7 +57,7 @@ Next step
 
 **Next:** check for a grant ([England and Wales](https://www.gov.uk/apply-boiler-upgrade-scheme), [Scotland](https://www.homeenergyscotland.org/home-energy-scotland-grant-loan)), get quotes from [MCS installers](https://mcscertified.com/find-an-installer/) or [Octopus](https://octopus.energy/heat-pump-explore/), and see [Cosy Octopus](https://octopus.energy/smart/cosy-octopus/), its heat pump tariff.
 
-Updated 22 Dec 2026
+Updated 26 Dec 2026
 
 ## How this works
 

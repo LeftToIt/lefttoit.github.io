@@ -11,17 +11,31 @@ A week's roaming cost £30 to £56, against £7.50 to £12.50 for a 10GB Airalo 
 
 Updated 23 Dec 2026
 
-**Copy this and fill in the blanks:**
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
+
+I'm going to [Japan / Australia / Thailand] for [number] days. My UK network is [network], my plan is [plan name], I joined or last upgraded in [month and year], and my …
 
 ```
 I'm going to [Japan / Australia / Thailand] for [number] days. My UK network is [network], my plan is [plan name], I joined or last upgraded in [month and year], and my phone is a [model]. I use about [number]GB of data in a week away. Using the networks' and eSIM sellers' own pages, tell me: does my plan already include roaming there, what would the whole trip cost on my network, what would an eSIM cost for the same days, and can my phone use one? Give me the page and the date for every price, say what you couldn't check, and don't buy anything.
 ```
 
-Know someone who needs this?
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[Open Muse](https://muse.ai/)
+
+Paste it, then change the words in [square brackets] to yours before you send.
+
+[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 We haven't tried this prompt yet, so check its prices on the pages it names.
 

@@ -9,29 +9,31 @@ Part 2 · Secret menu, entry 7 · written with AI help (Claude)
 
 Your assistant finds them and checks the rules; you enter yourself.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+★ **Best with always-on:** re-checks every week.
+
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Find free UK prize draws closing in the next 14 days. Read each one's rules and keep only the ones I can enter: free, no purchase, open to UK adults. Don't enter any for …
 
 ```
-Find free UK prize draws closing in the next 14 days. Read each one's rules and keep only the ones I can enter: free, no purchase, open to UK adults. Don't enter any for me: many draws ban entries made by someone else, by bots or by AI. Give me a short list with the link, the prize, the closing date and what the form asks. Check in with me when the list is ready.
+Find free UK prize draws closing in the next 14 days. Read each one's rules and keep only the ones I can enter: free, no purchase, open to UK adults. Don't enter any for me: many draws ban entries made by someone else, by bots or by AI. Give me a short list with the link, the prize, the closing date and what the form asks. Check in with me when the list is ready. Then check again every week and tell me only what changed.
 ```
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. It keeps going by itself.
 
-Know someone who needs this?
+[Open Muse](https://muse.ai/)
 
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again every week. Find free UK prize draws closing in the next 14 days. Read each one's rules and keep only the ones I can enter: free, no purchase, open to UK adults. Don't enter any for me: many draws ban entries made by someone else, by bots or by AI. Give me a short list with the link, the prize, the closing date and what the form asks. Check in with me when the list is ready. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [The problem](https://lefttoit.com/guides/prize-draw-finder/#problem)
 
@@ -95,6 +97,8 @@ The problem
 
 Yes, if your assistant can run a daily task. Muse, Meta's AI assistant, can.
 
+★ **Best with always-on:** keeps going by itself.
+
 Copy this
 
 ```
@@ -141,7 +145,7 @@ No. Any assistant that can search the web can make the list. The daily check nee
 
 Nobody can promise that. Treat it as a hobby, not income.
 
-**Checked today, 25 Dec:** Muse's sign-up page works.
+**Checked today, 26 Dec:** Muse's sign-up page works.
 
 ## Ask your own assistant
 

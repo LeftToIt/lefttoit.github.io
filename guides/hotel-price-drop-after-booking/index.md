@@ -11,17 +11,31 @@ You want the lower price without ever being left with no room.
 
 Updated 23 Dec 2026
 
-**Copy this:**
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+★ **Best with always-on:** keeps watching the price.
+
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
+
+I've already booked a hotel and want to know if I can safely move to a lower price. I'll paste my confirmation below, with the booking reference, PIN and card details …
 
 ```
 I've already booked a hotel and want to know if I can safely move to a lower price. I'll paste my confirmation below, with the booking reference, PIN and card details already removed. Tell me: can I cancel free, until what date and time (and in which time zone), and what would it cost after that? Then ask me to paste in the new offer I've found. Don't open booking sites yourself. Compare the hotel, dates, guests, room, meals and cancellation terms, and show each total with taxes and fees. Say what's missing or doesn't match, and what I should check on the page. If the new one is cheaper on the same terms, give me the steps in this order: book the new one, check its confirmation, then cancel the old one. Don't book, cancel or pay for anything. Check in with me first.
 ```
 
-Know someone who needs this?
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[Open Muse](https://muse.ai/)
+
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 You find the new offer and paste it in, because Booking.com's terms don't let AI assistants use its site without permission. If your booking still cancels free, book the lower rate, check it, then cancel the old one. The HotelMonitor price watch costs £0 (checked 22 Dec 2026). We haven't tried this prompt or the watcher, so we have no saving of our own to report.
 

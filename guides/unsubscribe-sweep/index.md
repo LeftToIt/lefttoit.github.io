@@ -9,9 +9,19 @@ Part 2 · Secret menu, entry 5 · written with AI help (Claude)
 
 Your assistant lists the marketing senders you leave unread. You tick the ones to go.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+★ **Best with always-on:** the weekly sweep further down.
+
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Search my email for marketing emails from the last 30 days. List the senders whose emails I leave unread, with roughly how many each sends a week. Leave out banks, …
 
@@ -19,21 +29,13 @@ Search my email for marketing emails from the last 30 days. List the senders who
 Search my email for marketing emails from the last 30 days. List the senders whose emails I leave unread, with roughly how many each sends a week. Leave out banks, bills, deliveries, security alerts and anyone I've emailed. Show me the list first. When I tick the ones to go, use the unsubscribe link only for brands I recognise. Don't click anything from unknown senders, and don't delete anything.
 ```
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+
+[Open Muse](https://muse.ai/)
+
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 **No AI?** Gmail, Outlook.com and iCloud Mail may have their own list of senders to stop. [Where to find it](https://lefttoit.com/guides/unsubscribe-sweep/#can-i-unsubscribe-without-an-ai)
-
-Know someone who needs this?
-
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again every week. Search my email for marketing emails from the last 30 days. List the senders whose emails I leave unread, with roughly how many each sends a week. Leave out banks, bills, deliveries, security alerts and anyone I've emailed. Show me the list first. When I tick the ones to go, use the unsubscribe link only for brands I recognise. Don't click anything from unknown senders, and don't delete anything. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
 
 [The problem](https://lefttoit.com/guides/unsubscribe-sweep/#problem)
 
@@ -107,6 +109,8 @@ When it has finished, ask which senders are still left for you to do, and why.
 
 This needs an assistant that can run a task on a schedule.
 
+★ **Best with always-on:** keeps going by itself.
+
 Copy this
 
 ```
@@ -159,7 +163,7 @@ It shouldn't: both sets of words tell it not to delete.
 
 No. An AI that can read your email can make the list. Muse ran our real sweep. We also tried the first prompt once in Claude, on 22 December 2026, with a made-up mailbox. It listed the right senders, warned us off a scam one and gave us the unsubscribe links to open ourselves, because it had no browser.
 
-**Checked today, 25 Dec:** Muse's sign-up page works.
+**Checked today, 26 Dec:** Muse's sign-up page works.
 
 Ad
 

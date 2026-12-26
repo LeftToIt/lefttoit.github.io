@@ -9,9 +9,17 @@ Builds · Solar, battery and Predbat · written with AI help (Claude)
 
 Predbat plans when to charge and discharge, so you don't have to.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Use lefttoit.com/energy/solar and lefttoit.com/energy/tariff to check whether solar or a smart tariff would pay for me. Ask me for my bills or meter readings, show me …
 
@@ -19,19 +27,11 @@ Use lefttoit.com/energy/solar and lefttoit.com/energy/tariff to check whether so
 Use lefttoit.com/energy/solar and lefttoit.com/energy/tariff to check whether solar or a smart tariff would pay for me. Ask me for my bills or meter readings, show me the sums, and check in with me before switching or buying anything.
 ```
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
 
-Know someone who needs this?
+[Open Muse](https://muse.ai/)
 
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each month. Use lefttoit.com/energy/solar and lefttoit.com/energy/tariff to check whether solar or a smart tariff would pay for me. Ask me for my bills or meter readings, show me the sums, and check in with me before switching or buying anything. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [The problem](https://lefttoit.com/guides/solar-battery-predbat/#problem)
 
@@ -170,7 +170,7 @@ On Agile, 19 of 60 complete days, 14 August to 13 October 2026, most of them in 
 
 Solar, a battery, a smart meter and an inverter you can control locally. Home Assistant and Predbat are free software; the hardware is not.
 
-**Checked today, 25 Dec:** Octopus Energy's site works.
+**Checked today, 26 Dec:** Octopus Energy's site works.
 
 Ad
 

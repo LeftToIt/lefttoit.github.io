@@ -1,6 +1,6 @@
 /* Sign-up bonuses (/bonuses/), 14 Dec 2026. Lovable's logic (bonuses/lovable/src/lib/bonuses.ts and routes/index.tsx)
    as plain JS for the Left To It shell. Runs in the browser only: nothing sent, nothing stored. The ticks live in the
-   page address (?have=a,b) so Back keeps them. Every card is in the page already (so the shell's Ad and
+   page address after a # (#have=a,b), which browsers never send to the web host, so Back keeps them. Every card is in the page already (so the shell's Ad and
    "use our link?" choice work on each); this hides the ones you already use and renumbers the rest. */
 (function () {
   var d = document, data = JSON.parse(d.getElementById('bn-data').textContent);
@@ -35,12 +35,12 @@
     return n + w + (total > 0 ? ', about £' + Math.round(total) : '');
   }
   function readUrl() {
-    var m = /[?&]have=([^&#]*)/.exec(location.search); used = {};
+    var m = /[?&#]have=([^&#]*)/.exec(location.hash) || /[?&]have=([^&#]*)/.exec(location.search); used = {};
     if (m) decodeURIComponent(m[1]).split(',').forEach(function (k) { if (k) used[k] = 1; });
   }
   function writeUrl() {
     var k = Object.keys(used).join(',');
-    try { history.replaceState(null, '', location.pathname + (k ? '?have=' + k : '') + location.hash); } catch (e) {}
+    try { history.replaceState(null, '', location.pathname + (k ? '#have=' + k : '')); } catch (e) {}
   }
   // what: the row just tapped. The bar stays on screen and says what that tap did, so nobody has to scroll to find out.
   function draw(what) {

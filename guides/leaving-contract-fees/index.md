@@ -9,9 +9,17 @@ Tasks · Bills · Exit fees · written with AI help (Claude)
 
 Your assistant works out what leaving your mobile or broadband contract would cost, so you know whether to go or wait.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Work out what it would cost me to leave my mobile or broadband contract early. First check whether I can leave free, and show why or why not. Find my latest bill and …
 
@@ -19,19 +27,11 @@ Work out what it would cost me to leave my mobile or broadband contract early. F
 Work out what it would cost me to leave my mobile or broadband contract early. First check whether I can leave free, and show why or why not. Find my latest bill and contract email, or ask me for them. Show my provider, the date I signed up, when the minimum term ends, my monthly price, any discounts and any phone repayments. Then use the provider's own current exit fee rules and April 2027 price rise for my sign-up date, linking each page. Show the most it could cost, your sum line by line, whether a cheaper deal for the same speed or data would save more than that, and what only my provider can confirm. Quote the line each figure came from. Don't cancel, switch or contact anyone: check in with me first.
 ```
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
 
-Know someone who needs this?
+[Open Muse](https://muse.ai/)
 
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each month. Work out what it would cost me to leave my mobile or broadband contract early. First check whether I can leave free, and show why or why not. Find my latest bill and contract email, or ask me for them. Show my provider, the date I signed up, when the minimum term ends, my monthly price, any discounts and any phone repayments. Then use the provider's own current exit fee rules and April 2027 price rise for my sign-up date, linking each page. Show the most it could cost, your sum line by line, whether a cheaper deal for the same speed or data would save more than that, and what only my provider can confirm. Quote the line each figure came from. Don't cancel, switch or contact anyone: check in with me first. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [The problem](https://lefttoit.com/guides/leaving-contract-fees/#problem)
 
@@ -43,7 +43,7 @@ Make this an ongoing dot and run it now, then again each month. Work out what it
 
 Updated 23 Dec 2026
 
-Not tried at home yet · Checked 25 Dec
+Not tried at home yet · Checked 26 Dec
 
 -
 

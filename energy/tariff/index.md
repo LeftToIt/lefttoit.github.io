@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/tariff/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 # Find the Octopus tariff that costs you least
 
@@ -194,13 +194,13 @@ Bring your usage the quickest way you can and tell us what you have at home. We 
 
 Everything is worked out on your phone or computer. Readings are processed in this tab, not placed in a page address. An older settings link may already have reached the site host. An Octopus API key goes straight from your browser to Octopus and is never saved. We never ask for a password.
 
-Updated 22 Dec 2026
+Updated 26 Dec 2026
 
-**Today, 25 Dec:** Octopus Agile averages **21.2p** a kWh.
+**Today, 26 Dec:** Octopus Agile averages **10.2p** a kWh.
 
 **More**
 
-Eastern England. Range 13.9p to 37.4p. Cheapest two hours: 03:30 to 05:30. Prices from 00:00 to 23:00.
+Eastern England. Range -2.9p to 25.6p. Cheapest two hours: 20:30 to 22:30. Prices from 00:00 to 23:00.
 
 Stays on your device. Octopus tariffs only.
 

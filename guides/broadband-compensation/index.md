@@ -9,9 +9,17 @@ Tasks · Money back · Broadband · written with AI help (Claude)
 
 Broadband down, engineer didn't show, or a new line started late? Your assistant looks for money you were never paid. Know the dates already? Use the checker below.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Search my email since 1 April 2026 for three things: broadband or landline faults I reported, engineer visits that were missed or cancelled, and new broadband that …
 
@@ -19,19 +27,11 @@ Search my email since 1 April 2026 for three things: broadband or landline fault
 Search my email since 1 April 2026 for three things: broadband or landline faults I reported, engineer visits that were missed or cancelled, and new broadband that started after the agreed date. For each one, note the provider, the dates and any reference. Read Ofcom's page "Automatic compensation: What you need to know" at ofcom.org.uk for the current amounts, the exceptions and which providers have signed up, then work out what each one should have paid. For a dead line, count one payment if it still wasn't fixed at the end of the second full working day after I reported it, then one for each full day after that, weekends included, but not the day it was fixed. If I reported it when the provider's fault line was closed, treat it as reported on the next working day. List the dates you counted. Check my bills from the 60 days after for a credit. List anything that looks unpaid, biggest first, with the email that shows it, and tell me what you couldn't check. Don't contact anyone: check in with me first.
 ```
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
 
-Know someone who needs this?
+[Open Muse](https://muse.ai/)
 
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each month. Search my email since 1 April 2026 for three things: broadband or landline faults I reported, engineer visits that were missed or cancelled, and new broadband that started after the agreed date. For each one, note the provider, the dates and any reference. Read Ofcom's page "Automatic compensation: What you need to know" at ofcom.org.uk for the current amounts, the exceptions and which providers have signed up, then work out what each one should have paid. For a dead line, count one payment if it still wasn't fixed at the end of the second full working day after I reported it, then one for each full day after that, weekends included, but not the day it was fixed. If I reported it when the provider's fault line was closed, treat it as reported on the next working day. List the dates you counted. Check my bills from the 60 days after for a credit. List anything that looks unpaid, biggest first, with the email that shows it, and tell me what you couldn't check. Don't contact anyone: check in with me first. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [The problem](https://lefttoit.com/guides/broadband-compensation/#problem)
 
@@ -116,6 +116,8 @@ Go: write a short message to [provider] about [the fault, missed visit or late s
 ```
 
 ### 3 It watches for the answer
+
+★ **Best with always-on:** keeps going by itself.
 
 Copy this
 

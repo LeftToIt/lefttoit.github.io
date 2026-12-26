@@ -7,9 +7,17 @@ Tools · Sign-up bonuses · written with AI help (Claude)
 
 Tick what you already use, or your assistant checks your email, and you see what's left: up to about £83.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Open https://lefttoit.com/bonuses/ and check each firm against my connected email to see which ones I already use. List only the bonuses for firms I don't appear to use, …
 
@@ -17,17 +25,11 @@ Open https://lefttoit.com/bonuses/ and check each firm against my connected emai
 Open https://lefttoit.com/bonuses/ and check each firm against my connected email to see which ones I already use. List only the bonuses for firms I don't appear to use, ranked biggest first, with the conditions and both our referral link and the plain Go direct link. Sign up for nothing and open no checkout without my approval. Show me the short list and check in with me.
 ```
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
 
-How to ask Dots
+[Open Muse](https://muse.ai/)
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each month. Open https://lefttoit.com/bonuses/ and check each firm against my connected email to see which ones I already use. List only the bonuses for firms I don't appear to use, ranked biggest first, with the conditions and both our referral link and the plain Go direct link. Sign up for nothing and open no checkout without my approval. Show me the short list and check in with me. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [The problem](https://lefttoit.com/guides/sign-up-bonuses/#problem)
 

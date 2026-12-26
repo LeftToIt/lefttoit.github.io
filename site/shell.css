@@ -1329,3 +1329,70 @@ html body main .lti-gsec h2[id]{scroll-margin-top:calc(var(--lti-hdr,64px) + 76p
  html body main .l.codebox>.t{min-width:0;overflow-wrap:anywhere}
  html body main .l.codebox>.lti-copycode{grid-column:2;justify-self:end;max-width:100%;margin:0}
 }
+
+/* AI picker, 26 Dec 2026 build (tray, Reset, star badge, car hire and hotels) */
+/* Pick your AI (22 Dec 2026): chips above the one prompt box on every guide. Append to site/shell/shell.css. */
+html body main .lti-ai .lti-ai-flag{margin:0 0 6px;font:600 14px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:#111}
+html body main .lti-ai .lti-ai-rows{display:grid;gap:10px;margin:0 0 12px}
+html body main .lti-ai .lti-ai-row{display:flex;align-items:center;gap:10px 8px;flex-wrap:wrap;min-height:44px;min-width:0}
+html body main .lti-ai .lti-ai-k{flex:0 0 50px;font:800 14px/1.1 "Plus Jakarta Sans",system-ui,sans-serif;color:#111}
+/* Chips and the Open pill carry the shell's own classes (lti-btn lti-bk): the finder's glossy black pill, its shine, raised edge and yellow ring when chosen. Only size and spacing are set here. */
+html body main .lti-ai button.lti-ai-chip{min-height:44px;padding:0 11px;margin:0;font:800 15px/1 "Plus Jakarta Sans",system-ui,sans-serif;white-space:nowrap;gap:0;-webkit-tap-highlight-color:transparent}
+html body main .lti-ai button.lti-ai-chip:focus-visible{outline:2px dashed #fff;outline-offset:-5px}
+html body main .lti-ai .lti-ai-star{color:#FFD84A;font-size:13px;margin-right:5px}
+html body main .lti-ai .lti-ai-flag .lti-ai-star{color:#111;margin-right:2px}
+html body main .lti-ai .lti-ai-tip{margin:10px 0 0;font:600 14px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;color:#111}
+html body main .lti-ai a.lti-ai-open{min-height:48px;padding:0 18px;margin:10px 0 5px;font:800 15px/1 "Plus Jakarta Sans",system-ui,sans-serif}
+html body main .lti-ai .lti-dots-note{font-size:14px;line-height:1.4;margin:10px 0 0}
+@media(max-width:560px){html body main .lti-ai .lti-pv{min-height:108px}html body main .lti-ai .lti-ai-tip{min-height:59px}}
+html body main .lti-ai-data{display:none}
+/* Without JavaScript the chips could do nothing, so they stay hidden and the box reads as before */
+html body main .lti-ai:not(.lti-ai-on) :is(.lti-ai-rows,.lti-ai-tip,.lti-ai-js,.lti-ai-open){display:none}
+html body main .lti-ai.lti-ai-on .lti-ai-nojs{display:none}
+html body main p.lti-ai-flag{margin:0 0 8px;font:600 14px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:#111}
+html body main p.lti-ai-flag .lti-ai-star{color:#111;font-size:13px;margin-right:2px}
+
+/* batch 2: guides that open title, one line, prompt keep that one line on phones once the picker wraps the prompt */
+@media(max-width:600px){html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{display:block}}
+
+/* batch 2: on phones the one-line intro takes the size of the goal line, and the date sits tight, so Copy stays on the first screen */
+@media(max-width:600px){html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{font:700 16px/1.28 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 4px}
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>.lti-mf{margin:0}
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>.lti-mf .lti-upd-m{margin:0 0 4px}}
+
+/* 22 Dec, rule C6: the label beside Copy never wraps, whichever AI is picked */
+html body main .lti-ai .copy .bar .lti-ai-lbl,html body main [data-lti-ai-more] .bar .lti-ai-lbl{white-space:nowrap}
+html body main [data-lti-ai-more] .bar .lti-ai-lbl{letter-spacing:1px}
+
+/* 22 Dec: on a white card (code guides) the shell takes the black class off, so every chip is the yellow pill. The picked one
+   then turns black with a yellow ring, the mirror of the picker on yellow, so exactly one chip always looks chosen. */
+html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="true"]{--c:#000!important;--c2:#333!important;--c3:#000!important;background:#000 linear-gradient(155deg,#3a3a3a 0%,#000 60%)!important;color:#FFD84A!important;
+  box-shadow:inset 0 0 0 3px #FFD84A,0 2px 0 #000,0 4px 8px rgba(0,0,0,.25)!important;transform:translateY(3px)}
+html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="false"] .lti-ai-star{color:#111}
+html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="false"]:focus-visible{outline-color:#111}
+
+/* 23 Dec: the home page box. Chips sit above the prompt card; the note under it gives way to the line for the picked AI. */
+html body main .lti-ai-home .lti-action-h{margin:0 0 8px}
+html body main .lti-ai-home.lti-ai-on .lti-v2row .lti-ai-nojs{display:none}
+html body main .lti-ai-home:not(.lti-ai-on) .lti-ai-js{display:none}
+html body main .lti-ai-home .lti-ai-tip{margin:0;flex:1 1 200px}
+/* Copy moves to the top of the card, as on the guides, so it is on the first phone screen under the chips */
+html body main .lti-ai-home.lti-ai-on .lti-v2card{display:flex;flex-direction:column}
+html body main .lti-ai-home.lti-ai-on .lti-v2row{display:contents}
+html body main .lti-ai-home.lti-ai-on .lti-v2row button.lti-copy{order:-1;align-self:stretch;margin:0 0 14px}
+html body main .lti-ai-home.lti-ai-on .lti-ai-tip{margin:12px 0 0;flex:none}
+
+/* 23 Dec: the chips sit on their own tray with the round Reset at the end of the first row (UI rules B7, S13), and a picked chip clears the row below by 8px (S14) */
+html body main .lti-ai .lti-ai-rows{gap:11px;padding:6px 8px;border-radius:16px;background:#FFE27A;box-shadow:inset 0 0 0 2px rgba(17,17,17,.12)}
+html body main .lti-ai .lti-ai-row{gap:11px 8px}
+html body main .lti-ai .lti-ai-reset{margin:0 0 0 auto;width:44px;height:44px;font-size:20px}
+html body main .lti-ai .lti-action-h{margin-bottom:4px}
+@media(max-width:560px){html body main .lti-ai.lti-ai .lti-ai-rows button.lti-ai-chip.lti-ai-chip.lti-btn{box-sizing:border-box!important;height:44px!important;min-height:44px!important;padding-top:0!important;padding-bottom:0!important}
+  html body main .lti-goal:has(+ .lti-ai){margin-bottom:8px}}
+/* the star rides on the chip's corner, so the Reset fits on the first row at 360px */
+html body main .lti-ai button.lti-ai-chip{position:relative;overflow:visible}
+html body main .lti-ai button.lti-ai-chip .lti-ai-star.lti-ai-star{display:none}
+html body main .lti-ai button.lti-ai-chip:has(.lti-ai-star)::after{content:"\2605";position:absolute;top:-7px;left:-5px;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;
+  font:800 11px/1 "Plus Jakarta Sans",system-ui,sans-serif;background:#FFD84A;color:#111;box-shadow:0 0 0 2px #111;z-index:1}
+/* car hire and hotels: the separate paid-link choice (Ad) under the picker */
+html body main .lti-ai-paid{margin:0 0 20px}html body main .lti-ai-paid p{margin:0 0 10px;font-size:15px;line-height:1.45}

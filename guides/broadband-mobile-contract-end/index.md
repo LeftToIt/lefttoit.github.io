@@ -9,9 +9,17 @@ Tasks · Bills · Contract end · written with AI help (Claude)
 
 Your assistant finds your end dates and three cheaper deals, then helps you switch when you say yes.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this, then put your postcode in
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. My postcode is [your postcode]. For each one, …
 
@@ -19,21 +27,13 @@ Search my connected email for end-of-contract notices, renewal emails and bills 
 Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. My postcode is [your postcode]. For each one, show who it's with, when the contract ends, what I pay now and what I'll pay after. Then find three cheaper deals for the same speed or data, with links and any price rises written into the contract. Use providers' own websites, not comparison sites. If a site doesn't allow AI assistants, give me its link instead. Put the cheapest first and check with me before doing anything.
 ```
 
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+
+[Open Muse](https://muse.ai/)
+
 Paste it, then change the words in [square brackets] to yours before you send.
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
-
-Know someone who needs this?
-
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each month. Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. My postcode is [your postcode]. For each one, show who it's with, when the contract ends, what I pay now and what I'll pay after. Then find three cheaper deals for the same speed or data, with links and any price rises written into the contract. Use providers' own websites, not comparison sites. If a site doesn't allow AI assistants, give me its link instead. Put the cheapest first and check with me before doing anything. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [The problem](https://lefttoit.com/guides/broadband-mobile-contract-end/#problem)
 
@@ -130,6 +130,8 @@ Copy this, with your own details
 ```
 My postcode is [your postcode]. My [broadband or mobile] is with [provider]. I pay £[price] a month for [speed or data] and my contract ends on [date, or "it has ended"]. Find three cheaper deals for the same speed or data, with links and any price rises written into the contract. Use providers' own websites, not comparison sites. If a site doesn't allow AI assistants, give me its link instead. Put the cheapest first and check with me before doing anything.
 ```
+
+Know someone who needs this?
 
 ### 2 Approve the deal and start the switch
 

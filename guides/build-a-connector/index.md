@@ -9,9 +9,17 @@ Part 2 · Secret menu, entry 9 · written with AI help (Claude)
 
 Give your assistant more to work with, without opening up your accounts.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 I want to connect [service] to you. First, check whether a ready-made connector exists. If not, tell me whether a custom connector is possible, and which supported way …
 
@@ -19,9 +27,13 @@ I want to connect [service] to you. First, check whether a ready-made connector 
 I want to connect [service] to you. First, check whether a ready-made connector exists. If not, tell me whether a custom connector is possible, and which supported way it would use: an API key or the service's own sign-in link. Never ask me for my password. Tell me exactly what you'd be able to read and what you'd be able to change, then check in with me before setting anything up.
 ```
 
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+
+[Open Muse](https://muse.ai/)
+
 Paste it, then change the words in [square brackets] to yours before you send.
 
-Know someone who needs this?
+[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [The problem](https://lefttoit.com/guides/build-a-connector/#problem)
 
@@ -144,7 +156,7 @@ It depends on what the key allows. Asking Muse only to read is not a lock. Use a
 
 For this feature, yes. Other assistants have their own ways.
 
-**Checked today, 25 Dec:** Muse's sign-up page works.
+**Checked today, 26 Dec:** Muse's sign-up page works.
 
 Ad
 

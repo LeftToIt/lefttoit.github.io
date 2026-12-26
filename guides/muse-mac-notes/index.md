@@ -148,7 +148,7 @@ You can. We used a note because it is easy to open and edit.
 
 No. You can write in the note yourself.
 
-**Checked today, 25 Dec:** Muse's sign-up page works.
+**Checked today, 26 Dec:** Muse's sign-up page works.
 
 Ad
 

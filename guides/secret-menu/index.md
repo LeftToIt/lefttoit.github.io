@@ -9,25 +9,29 @@ Part 2 of 3 · Muse's secret menu · written with AI help (Claude)
 
 Tasks found in real use, each with the exact prompt.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Choose a task
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
+
+Read https://lefttoit.com/guides/secret-menu/ and suggest three tasks that could save me time or money. Ask which one to explore before accessing my accounts or taking …
 
 ```
 Read https://lefttoit.com/guides/secret-menu/ and suggest three tasks that could save me time or money. Ask which one to explore before accessing my accounts or taking action.
 ```
 
-Know someone who needs this?
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
 
-How to ask Dots
+[Open Muse](https://muse.ai/)
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Read lefttoit.com/guides/secret-menu/. Pick the three of its tasks that would save me the most money or time this month. Then do the first one and show me what you found. Show me what you find and check in with me before you act. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [What it finds](https://lefttoit.com/guides/secret-menu/#finds)
 
@@ -111,7 +115,7 @@ They use Muse's ordinary tools. The tasks and prompts are ours.
 
 No. The Notes entry needs a Mac; some Claude features may need a paid Claude plan.
 
-**Checked today, 25 Dec:** Muse's sign-up page works.
+**Checked today, 26 Dec:** Muse's sign-up page works.
 
 Ad
 

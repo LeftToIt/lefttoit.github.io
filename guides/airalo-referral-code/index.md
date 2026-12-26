@@ -64,21 +64,29 @@ You do this
 
 ### 1 Let your assistant check the trip first
 
-Copy this
+Copy this into your assistant Tap your AI for the right prompt and tips.
+
+★ **Best with always-on:** re-checks each week.
+
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 ```
-I'm going to [country] from [date] to [date]. My phone is a [phone model] on [network and plan]. Check whether it supports eSIM, what my network charges for roaming there, and the Airalo plans that would cover the trip. Show me the total for each option side by side and say which you'd pick and why. Check in with me before buying anything.
+I'm going to [country] from [date] to [date]. My phone is a [phone model] on [network and plan]. Check whether it supports eSIM, what my network charges for roaming there, and the Airalo plans that would cover the trip. Show me the total for each option side by side and say which you'd pick and why. Check in with me before buying anything. Then check again each week until I say stop and tell me only what changed.
 ```
 
-How to ask Dots
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. It keeps going by itself.
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
+[Open Muse](https://muse.ai/)
 
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each week until I say stop. I'm going to [country] from [date] to [date]. My phone is a [phone model] on [network and plan]. Check whether it supports eSIM, what my network charges for roaming there, and the Airalo plans that would cover the trip. Show me the total for each option side by side and say which you'd pick and why. Check in with me before buying anything. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it, then change the words in [square brackets] to yours before you send.
 
 No assistant? **[Compare travel eSIM prices for your trip →](https://lefttoit.com/phone/travel-esim/)** Free.
 
@@ -92,6 +100,8 @@ No assistant? **[Compare travel eSIM prices for your trip →](https://lefttoit.
 ### 3 Make it automatic for every trip
 
 Needs your calendar and email connected (Muse can do this).
+
+★ **Best with always-on:** keeps going by itself.
 
 Copy this
 
@@ -137,7 +147,7 @@ No. First purchase only.
 
 No. We use Muse, Meta's AI assistant, free in the UK.
 
-**Checked today, 25 Dec:** Airalo's site works.
+**Checked today, 26 Dec:** Airalo's site works.
 
 Our Airalo referral code is the one above: enter it on your first Airalo purchase for £2.50 off, and we get Airalo credit. Not endorsed by Airalo. You can buy an eSIM without the code.
 

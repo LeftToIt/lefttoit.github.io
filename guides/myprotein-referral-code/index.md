@@ -56,21 +56,29 @@ You do this
 
 We use Muse, Meta's AI assistant, free in the UK. Claude or Gemini work too.
 
-Copy this
+Copy this into your assistant Tap your AI for the right prompt and tips.
+
+★ **Best with always-on:** re-checks each week.
+
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 ```
-Here's my usual protein order: [items, flavours, sizes]. Price it on myprotein.com today. Then check Myprotein's current offers and discount codes on its own site. Show me side by side: the basket price with £15 off for a new customer's referral code, and the basket price with the best site offer. They can't be combined. Link each page, say which is cheaper and by how much. If the referral code is cheaper, ask me for the code and don't look for another one. When I say go, help me set up my account (I'll type the password), apply the cheaper one, show me the final total and wait for my yes before you pay. Then keep the confirmation.
+Here's my usual protein order: [items, flavours, sizes]. Price it on myprotein.com today. Then check Myprotein's current offers and discount codes on its own site. Show me side by side: the basket price with £15 off for a new customer's referral code, and the basket price with the best site offer. They can't be combined. Link each page, say which is cheaper and by how much. If the referral code is cheaper, ask me for the code and don't look for another one. When I say go, help me set up my account (I'll type the password), apply the cheaper one, show me the final total and wait for my yes before you pay. Then keep the confirmation. Then check again each week until I say stop and tell me only what changed.
 ```
 
-How to ask Dots
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. It keeps going by itself.
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
+[Open Muse](https://muse.ai/)
 
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each week until I say stop. Here's my usual protein order: [items, flavours, sizes]. Price it on myprotein.com today. Then check Myprotein's current offers and discount codes on its own site. Show me side by side: the basket price with £15 off for a new customer's referral code, and the basket price with the best site offer. They can't be combined. Link each page, say which is cheaper and by how much. If the referral code is cheaper, ask me for the code and don't look for another one. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it, then change the words in [square brackets] to yours before you send.
 
 ### 2 You order, it keeps watch
 
@@ -83,6 +91,8 @@ Find my Myprotein order confirmation. Check the discount was applied and the tot
 ```
 
 ### 3 Restock without overpaying
+
+★ **Best with always-on:** keeps going by itself.
 
 Copy this
 

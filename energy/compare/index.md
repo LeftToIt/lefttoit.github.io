@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/compare/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 # Get quotes from every supplier: make your details sheet
 
@@ -17,7 +17,7 @@ This checker needs JavaScript. If it does not start, reload or use the published
 
 ```
 
-Updated 22 Dec 2026
+Updated 26 Dec 2026
 
 **Then:** paste it into a comparison site such as [Uswitch](https://www.uswitch.com/gas-electricity/) and switch there. [How switching works (Ofgem)](https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/switch-your-home-energy-supplier).
 

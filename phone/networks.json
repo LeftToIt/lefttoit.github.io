@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25",
+ "checked": "2026-12-26",
  "note": "Who people are with now: names, other spellings, host network, April rise rule and our checked plans. Used by /site/picker.js.",
  "top": [
   "ee",
@@ -153,38 +153,7 @@
    "rise": "Tesco Mobile",
    "acct": "https://www.tescomobile.com/app",
    "help": "Your plan: Tesco Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "tesco-30-24",
-     "label": "30GB",
-     "sub": "£10 a month · 24 months",
-     "values": {
-      "need": 30,
-      "now": 10.0,
-      "months": 24
-     }
-    },
-    {
-     "id": "tesco-100-24",
-     "label": "100GB",
-     "sub": "£12.50 a month · 24 months",
-     "values": {
-      "need": 100,
-      "now": 12.5,
-      "months": 24
-     }
-    },
-    {
-     "id": "tesco-250-12",
-     "label": "250GB",
-     "sub": "£16 a month · 12 months",
-     "values": {
-      "need": 250,
-      "now": 16.0,
-      "months": 12
-     }
-    }
-   ]
+   "children": []
   },
   {
    "id": "sky",

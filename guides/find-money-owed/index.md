@@ -9,29 +9,31 @@ Part 2 · Secret menu, entry 1 · written with AI help (Claude)
 
 Your assistant searches your email for unclaimed refunds, cashback and delay pay. Ours found £54.96.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+★ **Best with always-on:** re-checks every week.
+
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Search my connected email for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might …
 
 ```
-Search my connected email for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. Start with trains from the last 28 days (claims usually close after that), then look back three years for the rest, and six for flights (five in Scotland). List each claim still open with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first.
+Search my connected email for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. Start with trains from the last 28 days (claims usually close after that), then look back three years for the rest, and six for flights (five in Scotland). List each claim still open with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first. Then check again every week and tell me only what changed.
 ```
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It reads your email, so connect that first: in Muse, send “Connect my Gmail”. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”. It keeps going by itself.
 
-Know someone who needs this?
+[Open Muse](https://muse.ai/)
 
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again every week. Search my connected email for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. Start with trains from the last 28 days (claims usually close after that), then look back three years for the rest, and six for flights (five in Scotland). List each claim still open with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [The problem](https://lefttoit.com/guides/find-money-owed/#problem)
 
@@ -118,6 +120,8 @@ Use the words at the top of this page.
 
 Trains are checked weekly, because a monthly check can miss a 28-day deadline.
 
+★ **Best with always-on:** keeps going by itself.
+
 Copy this
 
 ```
@@ -127,6 +131,8 @@ Set up a task called 'Find money owed'. Search my connected email for refunds pr
 **Ask for proof it's scheduled.** Assistants sometimes say "done" when it isn't.
 
 ### 3 Always on
+
+★ **Best with always-on:** keeps going by itself.
 
 Copy this
 
@@ -186,7 +192,7 @@ It found nothing in the email it searched. If you set up Level 2, it checks trai
 
 It depends on the claim. Late trains: usually 28 days ([GWR](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay), checked 22 Dec 2026). Late flights: six years, five in Scotland ([CAA](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-the-caa-can-help/), checked 22 Dec 2026). For the rest we used three years.
 
-**Checked today, 25 Dec:** Muse's sign-up page works.
+**Checked today, 26 Dec:** Muse's sign-up page works.
 
 Ad
 

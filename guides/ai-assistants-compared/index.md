@@ -9,9 +9,17 @@ Start here · Personal AI assistants compared · written with AI help (Claude)
 
 13 assistants side by side: which work here, what they cost, and what yours can really do.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Tell me exactly what you can do for me in the UK today, in five bullet points: which of my apps and accounts you can read, which you can act in, whether you can keep …
 
@@ -19,17 +27,11 @@ Tell me exactly what you can do for me in the UK today, in five bullet points: w
 Tell me exactly what you can do for me in the UK today, in five bullet points: which of my apps and accounts you can read, which you can act in, whether you can keep working when I close the app, whether you can run a task on a schedule, and whether you can buy anything. Say which need a paid plan. Then check in with me about the one task you'd start with.
 ```
 
-Know someone who needs this?
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
 
-How to ask Dots
+[Open Muse](https://muse.ai/)
 
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Copy for Dots
-
-```
-Make this an ongoing dot and run it now, then again each month. Tell me exactly what you can do for me in the UK today, in five bullet points: which of my apps and accounts you can read, which you can act in, whether you can keep working when I close the app, whether you can run a task on a schedule, and whether you can buy anything. Say which need a paid plan. Then check in with me about the one task you'd start with. Ask me before you request a refund, send an email or use a saved password. Don't pay for anything: stop at the link or basket and I'll pay myself. Each time, tell me what changed since last time.
-```
+Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [The problem](https://lefttoit.com/guides/ai-assistants-compared/#problem)
 
@@ -157,7 +159,7 @@ No. Google's help page lists the UK as excluded.
 
 Yes, with X Subscription Premium: US$30 a month plus tax.
 
-**Checked today, 25 Dec:** Muse's sign-up page works.
+**Checked today, 26 Dec:** Muse's sign-up page works.
 
 Ad
 

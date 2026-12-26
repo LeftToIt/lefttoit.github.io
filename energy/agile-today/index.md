@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/energy/agile-today/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 # Use electricity in today's cheapest Agile hours
 
-Cheapest today, 25 Dec, Eastern England: **03:30 to 05:30** at 14.4p a kWh. Pick your region to change it.
+Cheapest today, 26 Dec, Eastern England: **20:30 to 22:30** at -0.6p a kWh. Pick your region to change it.
 
 [Every region today](https://lefttoit.com/energy/agile-today/#every-region-today)
 
@@ -19,13 +19,13 @@ Cheapest today, 25 Dec, Eastern England: **03:30 to 05:30** at 14.4p a kWh. Pick
 
 Today's cheapest hours
 
-Cheapest today: **03:30 to 05:30**, 14.4p a kWh.
+Cheapest today: **20:30 to 22:30**, -0.6p a kWh.
 
 Cheapest two hours. Dashed line: the price cap now (GB average). Prices so far run 00:00 to 23:00.
 
 Agile is Octopus's tariff whose price changes every half hour. **We don't want your data:** it runs in your browser.
 
-**21.2p** average **13.9p** lowest **37.4p** highest
+**10.2p** average **-2.9p** lowest **25.6p** highest
 
 -
 
@@ -41,9 +41,9 @@ Use them
 
 Every morning at 7am, read lefttoit.com/energy/agile-today/?region=A and tell me today's cheapest two hours. Remind me 10 minutes before they start. When Octopus emails me a Saving Session invite, tell me the time and the points, and check with me before you opt me in.
 
-Updated 22 Dec 2026
+Updated 26 Dec 2026
 
-25 Dec 2026. Prices a kWh, including VAT, from Octopus Energy's public prices, read 06:53 UK time. Ofgem cap: 1 October to 31 December 2026.
+26 Dec 2026. Prices a kWh, including VAT, from Octopus Energy's public prices, read 10:58 UK time. Ofgem cap: 1 October to 31 December 2026.
 
 [Would Agile cost you less? Check on your usage](https://lefttoit.com/energy/tariff/)
 
@@ -51,20 +51,20 @@ Updated 22 Dec 2026
 
 | Region | Cheapest 2 hours | Then | Average |
 | --- | --- | --- | --- |
-| East Midlands | 03:30 to 05:30 | 13.5p | 20.2p |
-| Eastern England | 03:30 to 05:30 | 14.4p | 21.2p |
-| London | 03:30 to 05:30 | 13.5p | 20.0p |
-| Merseyside and North Wales | 03:30 to 05:30 | 15.2p | 22.3p |
-| North East England | 03:30 to 05:30 | 14.4p | 21.0p |
-| North Scotland | 03:30 to 05:30 | 16.9p | 24.3p |
-| North West England | 03:30 to 05:30 | 14.4p | 21.0p |
-| South East England | 03:30 to 05:30 | 15.2p | 22.1p |
-| South Scotland | 03:30 to 05:30 | 14.4p | 21.2p |
-| South Wales | 03:30 to 05:30 | 15.2p | 22.1p |
-| South West England | 03:30 to 05:30 | 16.1p | 23.1p |
-| Southern England | 03:30 to 05:30 | 14.4p | 21.0p |
-| West Midlands | 03:30 to 05:30 | 14.4p | 21.0p |
-| Yorkshire | 03:30 to 05:30 | 13.5p | 20.1p |
+| East Midlands | 20:30 to 22:30 | -0.7p | 9.8p |
+| Eastern England | 20:30 to 22:30 | -0.6p | 10.2p |
+| London | 20:30 to 22:30 | -0.7p | 9.5p |
+| Merseyside and North Wales | 20:30 to 22:30 | -0.5p | 10.8p |
+| North East England | 20:30 to 22:30 | -0.6p | 10.1p |
+| North Scotland | 20:30 to 22:30 | -0.2p | 11.8p |
+| North West England | 20:30 to 22:30 | -0.6p | 10.1p |
+| South East England | 20:30 to 22:30 | -0.5p | 10.6p |
+| South Scotland | 20:30 to 22:30 | -0.6p | 10.2p |
+| South Wales | 20:30 to 22:30 | -0.5p | 10.6p |
+| South West England | 20:30 to 22:30 | -0.4p | 11.1p |
+| Southern England | 20:30 to 22:30 | -0.6p | 10.1p |
+| West Midlands | 20:30 to 22:30 | -0.6p | 10.1p |
+| Yorkshire | 20:30 to 22:30 | -0.7p | 9.6p |
 
 ## What is Agile?
 
@@ -78,11 +78,11 @@ Today's figures for every region as plain data: [today.json](https://lefttoit.co
 
 ### When is Octopus Agile cheapest today?
 
-In Eastern England, 03:30 to 05:30 at 14.4p a kWh on average (25 Dec). Every region is in the table below.
+In Eastern England, 20:30 to 22:30 at -0.6p a kWh on average (26 Dec). Every region is in the table below.
 
 ### What does Agile cost on average today?
 
-21.2p a kWh in Eastern England, against the 26.32p price cap (GB average, 1 October to 31 December 2026). Range 13.9p to 37.4p.
+10.2p a kWh in Eastern England, against the 26.32p price cap (GB average, 1 October to 31 December 2026). Range -2.9p to 25.6p.
 
 ### When are tomorrow's Agile prices out?
 

@@ -9,9 +9,17 @@ Tasks · Bills · Water meter · written with AI help (Claude)
 
 Your assistant checks your company's small print before you ask for a meter, so you know if you can change your mind.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
 
 I'm thinking about asking for a water meter. My water company is [company] and my postcode is [postcode]. Find that company's current household charges scheme on its own …
 
@@ -19,13 +27,13 @@ I'm thinking about asking for a water meter. My water company is [company] and m
 I'm thinking about asking for a water meter. My water company is [company] and my postcode is [postcode]. Find that company's current household charges scheme on its own website and tell me: can I switch back to unmetered charges, by what date would I have to ask, when does the clock start, what would stop me, and is there a money-back or lowest-bill promise. Quote the exact sentences and link them. Check whether my area has compulsory metering. Say what you couldn't confirm. Don't apply for anything or contact anyone: check in with me first.
 ```
 
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+
+[Open Muse](https://muse.ai/)
+
 Paste it, then change the words in [square brackets] to yours before you send.
 
-Already have a meter? [Use this prompt instead](https://lefttoit.com/guides/water-meter-switch-back/#ask-your-own-assistant).
-
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
-
-Know someone who needs this?
+[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [You do this](https://lefttoit.com/guides/water-meter-switch-back/#do)
 
@@ -35,7 +43,7 @@ Know someone who needs this?
 
 Updated 23 Dec 2026
 
-Not tried at home yet · Checked 25 Dec
+Not tried at home yet · Checked 26 Dec
 
 -
 

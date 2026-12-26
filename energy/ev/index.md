@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/ev/
-Updated: 2026-12-15
+Updated: 2026-12-26
 
 # Work out what charging your car at home costs
 
@@ -49,7 +49,7 @@ Next step
 
 **Next:** an EV tariff such as [Intelligent Octopus Go](https://octopus.energy/smart/intelligent-octopus-go/), or [compare them on your usage](https://lefttoit.com/energy/tariff/).
 
-Updated 15 Dec 2026
+Updated 26 Dec 2026
 
 ## How this works
 

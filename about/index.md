@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/about/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Hi, I'm Dan.
 
@@ -67,7 +67,7 @@ A guide is marked "Tried at home" only when I have run the task myself and the r
 
 **Money: what our links have earned, and the costs.**
 
-**What our links have earned so far: £0.00 in cash, plus £17.50 of app credit, not cash (7 sign-ups through Airalo). Deals we posted on hotukdeals also won £15.00 of Amazon gift credit.** Costs so far: £17.24 (lefttoit.com domain). Read from our ledger at every update. Same price for you either way, and a go-direct link sits beside every paid link. The full list is on [Codes and links](https://lefttoit.com/links/).
+**What our links have earned so far: £0.00 in cash, plus £17.50 of app credit, not cash (7 sign-ups through Airalo). Deals we posted on hotukdeals also won £15.00 of Amazon gift credit.** Costs so far: £17.24 (lefttoit.com domain). Read from our ledger at every update. A go-direct link sits beside every paid link. The full list is on [Codes and links](https://lefttoit.com/links/).
 
 **See the receipts.**
 
@@ -89,9 +89,25 @@ First name only: judge the receipts, not the name. Ask me anything: [hello@leftt
 
 Each guide gives one task: the exact prompt, what the assistant found, what we did and what went wrong. It started with Muse, Meta's free AI assistant in the UK, and covers Claude and free tools too.
 
-**Your privacy: We don't want your data. No cookies from us. Visits are counted by Cloudflare Web Analytics, which stores nothing on your device. We total paid-link taps and where visits come from.**
+**Privacy and cookies: we don't want your data, and we set no cookies.**
 
-Nothing to sign up for. Calculations run in the browser. Personal answers are not added to page addresses; optional postcode and account lookups go directly to Octopus.
+**Who we are.** Left To It, lefttoit.com. Email [hello@lefttoit.com](mailto:hello@lefttoit.com).
+
+**Cookies.** We set none, so there's no banner. Your browser can keep three small notes for us. The AI you picked and how many times you've answered our link question go when you close the tab. Your link choice stays for 6 months, only if you tick the box, and "Forget my link choice" above clears it.
+
+**Links to other companies.** We label every paid link. The company you go to may set its own cookies, including one that records you came from us. For most paid links we ask first, and "No, go direct" opens its site without our link. Links to financial firms don't ask. Each company's own privacy and cookie policies apply on its site.
+
+**What gets recorded when you visit.** GitHub hosts this site and logs visitors' IP addresses for security. Cloudflare counts visits, without cookies. We keep daily totals of taps on paid links, and of which site or post sent people here. That counter uses your IP address for a moment to stop abuse, and doesn't save it. Our reason is to keep the site safe and see which pages help. The law calls that "legitimate interests".
+
+**Checkers and buttons.** Checkers work in your browser, and we never see what you type. Some energy checkers ask Octopus Energy for prices or your usage, so your postcode or key goes from your browser straight to Octopus. Share opens your phone's own share menu or copies the link. Calendar buttons download a small file. Neither tells us who you are.
+
+**Newsletter and email.** You sign up on beehiiv's page, because you asked for the emails. An older sign-up page uses Kit. They hold your address for us and can record which emails you open and which links you tap. Every newsletter has an unsubscribe link. If you email us, it reaches us through Cloudflare and Gmail, and we use it to reply. We keep your address until you ask us to delete it.
+
+Those companies are based in the US, so your details may be handled there.
+
+**Your rights.** Ask what we hold about you, or ask us to correct it, delete it or stop using it. If you're not happy with our answer, you can [complain to the ICO](https://ico.org.uk/make-a-complaint/), the UK's data regulator.
+
+Updated 26 December 2026.
 
 **For AI assistants: llms.txt, tools.json and the sitemap.**
 

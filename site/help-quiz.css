@@ -58,7 +58,8 @@ html body main .lti-v2 .hq .hq-copy,.lti-v2 .hq a.hq-open{display:flex;align-ite
 .hq-links li b{flex:0 0 100%;font-size:16px;font-weight:800}
 .hq-links a{display:inline-flex;align-items:center;min-height:48px;color:var(--ink);font-size:16px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .hq-links li[hidden],.hq-code[hidden]{display:none}
-.hq-coderow{display:flex;align-items:center;gap:10px;min-height:48px;margin-top:8px}
+.hq-coderow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;min-height:48px;margin-top:8px}
+html body main .hq a.hq-nocode{display:inline-flex;align-items:center;min-height:44px;font-size:14px;color:inherit!important;-webkit-text-fill-color:currentColor;text-decoration:underline}
 .lti-v2 .hq .hq-coderow+.hq-note{margin-top:14px}
 html body main .lti-v2 .hq .hq-coderow button.lti-copycode{color:var(--ink)!important;-webkit-text-fill-color:var(--ink)}
 .lti-v2 .hq .hq-offer a.lti-direct{margin-left:0;font-size:15px}

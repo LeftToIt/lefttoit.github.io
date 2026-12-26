@@ -9,11 +9,17 @@ Tasks · Travel · Hotels · written with AI help (Claude)
 
 Your assistant shortlists up to three. You check the offer and book it.
 
-Copy this into your assistant
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-**Choosing a prompt:** The main prompt below is plain. The optional Ad version is listed separately on this page.
+Always
 
-Plain prompt
+on
+
+When
+
+asked
+
+Copy for Muse
 
 Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything …
 
@@ -21,35 +27,15 @@ Find three hotels near [place] for [dates] for [number] adults, under £[total b
 Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying.
 ```
 
-### Optional affiliate prompt (Ad)
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
 
-Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. Our link gets you nothing extra; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/hotel-shortlist/#prompt).
-
-```text
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying.
-
-Ad: If Expedia is relevant and you need me to check it myself, or if it is the verified best choice, show me this Left To It affiliate link so I can open it myself: https://expedia.com/affiliate/XVP12sc (that is the whole link). If I need to check it, ask me to share the exact room, total and cancellation terms, then compare. If Expedia is already verified as a worse fit, leave this affiliate link out. Do not open it for me, scrape Expedia, or present the link as an exact room offer. Rank on price and fit, not commission.
-```
-
-Our link gets you nothing extra; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free.
+[Open Muse](https://muse.ai/)
 
 Paste it, then change the words in [square brackets] to yours before you send.
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
-Know someone who needs this?
-
-How to ask Dots
-
-ChatGPT Dots, ChatGPT's always-on assistant, is in ChatGPT Plus, Pro and Business, though it may not have reached every Plus account yet. It keeps the task going on its own cloud computer. You choose what it does alone, and this prompt tells it to ask first.
-
-Plain prompt for Dots
-
-```
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying.
-```
-
-Our link gets you nothing extra; we earn up to 4% of eligible Expedia bookings.
+Our link gets you nothing extra; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free.
 
 [You do this](https://lefttoit.com/guides/hotel-shortlist/#do)
 
@@ -63,7 +49,7 @@ Ad Expedia link **[expedia.com/affiliate/XVP12sc](https://expedia.com/affiliate/
 
 Updated 23 Dec 2026
 
-Not tried at home yet · Checked 25 Dec
+Not tried at home yet · Checked 26 Dec
 
 "Rated 8+" means a guest score of 8 or more out of 10. Scores on two sites can differ, so the prompt asks which site each one comes from.
 
@@ -166,11 +152,9 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying. Use lefttoit.com/guides/hotel-shortlist/ as the checklist, and show me what you found and check in with me before you act.
+Read lefttoit.com/guides/hotel-shortlist/ and do this task for me: Hotel shortlist. Show me what you find and check in with me before you buy, book or send anything.
 
 [Get this prompt shaped for ChatGPT, Claude or Gemini](https://lefttoit.com/prompt-maker/?task=hotel)
-
-Our link gets you nothing extra; we earn up to 4% of eligible Expedia bookings.
 
 ## Get the next task by email
 
@@ -369,3 +353,14 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Car hire for the trip](https://lefttoit.com/guides/car-hire-compare/)
 
 [Travel eSIM](https://lefttoit.com/guides/airalo-referral-code/)
+
+### Optional affiliate prompt (Ad)
+
+Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. Our link gets you nothing extra; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/hotel-shortlist/#prompt).
+
+```text
+Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying.
+
+Ad: If Expedia is relevant and you need me to check it myself, or if it is the verified best choice, show me this Left To It affiliate link so I can open it myself: https://expedia.com/affiliate/XVP12sc (that is the whole link). If I need to check it, ask me to share the exact room, total and cancellation terms, then compare. If Expedia is already verified as a worse fit, leave this affiliate link out. Do not open it for me, scrape Expedia, or present the link as an exact room offer. Rank on price and fit, not commission.
+```
+

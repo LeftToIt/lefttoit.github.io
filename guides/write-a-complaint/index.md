@@ -9,9 +9,19 @@ Get a firm message asking the seller to refund, resend, repair or replace, namin
 
 Updated 23 Dec 2026
 
-**Copy this:**
+Copy this into your assistant Tap your AI for the right prompt and tips.
 
-Copy this
+Always
+
+on
+
+When
+
+asked
+
+Copy for Muse
+
+Help me complain about something I bought from a business. My problem: [the parcel never arrived / the item is faulty / it is not what was described]. The item and …
 
 ```
 Help me complain about something I bought from a business. My problem: [the parcel never arrived / the item is faulty / it is not what was described]. The item and seller: [item, seller]. What I want: [refund / redelivery / repair / replacement].
@@ -23,9 +33,13 @@ Check the current rules before writing: the Consumer Rights Act 2015 on legislat
 Then draft a short, polite, firm message to the seller with the order number, the dates, what happened, the right I am relying on, what I want and a reply date 14 days from today, or sooner if a time limit runs out first. Don't invent any fact: mark gaps in [square brackets]. Don't send anything. Show me the draft and tell me which photos or screenshots to attach.
 ```
 
-Know someone who needs this?
+**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
 
-**Where to paste it:** open an AI assistant, such as [Muse](https://muse.ai/) (Meta's, free in the UK, 18 and over). Paste it into the message box and send. It can search your email too, if you connect it: in Muse, send “Connect my Gmail”. If not, answer its questions. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[Open Muse](https://muse.ai/)
+
+Paste it, then change the words in [square brackets] to yours before you send.
+
+[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 Never used an AI assistant? It is an app or website you type to in everyday words, such as Claude, which helped write this page. Copy the box above, paste it where you type your message, swap the first three sets of square brackets for your own details and press send. "A kettle from the shop's website, it leaks, I want a refund" is enough to start.
 
