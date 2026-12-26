@@ -18,6 +18,12 @@ Updated: 2026-12-26
 - [Last day to send it back Your last return day for each shop, with a calendar reminder.](https://lefttoit.com/send-it-back/)
 - [Cancel-by date Your last day to cancel a new subscription.](https://lefttoit.com/subscription-cancel-by/)
 - [Money dates Dated money deadlines, days left, in your calendar.](https://lefttoit.com/deadline-reminders/)
+- [Delay Repay amount What a late train owes you, and the last day to claim.](https://lefttoit.com/delay-repay/)
+- [Last day to claim The last day to claim for a train, flight, parcel or fault.](https://lefttoit.com/claim-deadline/)
+- [Sales by tax year Do your Vinted, eBay and Etsy sales pass £1,000?](https://lefttoit.com/side-sales-tax-year/)
+- [Water meter: switch back? Whether, and until when, you can go back to unmetered water.](https://lefttoit.com/water-meter-switch-back/)
+- [Which network at home Which network works at home, then what it costs.](https://lefttoit.com/which-network/)
+- [Roaming or eSIM? Holiday data: your network's roaming against a travel eSIM.](https://lefttoit.com/roaming-or-esim/)
 
 ## Ask your own assistant
 

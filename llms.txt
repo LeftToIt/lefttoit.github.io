@@ -106,6 +106,12 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [Last day to send it back](https://lefttoit.com/send-it-back/): Your last return day for each shop, with a calendar reminder.
 - [Cancel-by date](https://lefttoit.com/subscription-cancel-by/): Your last day to cancel a new subscription.
 - [Money dates](https://lefttoit.com/deadline-reminders/): Dated money deadlines, days left, in your calendar.
+- [Delay Repay amount](https://lefttoit.com/delay-repay/): What a late train owes you, and the last day to claim.
+- [Last day to claim](https://lefttoit.com/claim-deadline/): The last day to claim for a train, flight, parcel or fault.
+- [Sales by tax year](https://lefttoit.com/side-sales-tax-year/): Do your Vinted, eBay and Etsy sales pass £1,000?
+- [Water meter: switch back?](https://lefttoit.com/water-meter-switch-back/): Whether, and until when, you can go back to unmetered water.
+- [Which network at home](https://lefttoit.com/which-network/): Which network works at home, then what it costs.
+- [Roaming or eSIM?](https://lefttoit.com/roaming-or-esim/): Holiday data: your network's roaming against a travel eSIM.
 
 ## More guides
 

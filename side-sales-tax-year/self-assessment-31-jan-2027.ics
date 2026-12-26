@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Left To It//Side sales tax year//EN
+BEGIN:VEVENT
+UID:self-assessment-2027-01-31@lefttoit.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Self Assessment: pay and file online (tax year 2025 to 2026)
+DESCRIPTION:Any tax due by 11:59pm. Online return too\, unless you registered after 5 October 2026 and HMRC gave you a later date to file. Check on GOV.UK: https://www.gov.uk/self-assessment-tax-returns/deadlines
+BEGIN:VALARM
+TRIGGER:-P14D
+ACTION:DISPLAY
+DESCRIPTION:Self Assessment is due in two weeks
+END:VALARM
+END:VEVENT
+END:VCALENDAR

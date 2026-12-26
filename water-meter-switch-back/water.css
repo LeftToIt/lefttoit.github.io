@@ -1,0 +1,57 @@
+/* Water meter switch-back. The travel eSIM finder's look: white card, ink border, glossy chips. */
+html{-webkit-tap-highlight-color:transparent}
+body{background:#FFD84A;color:#111;font:500 17px/1.45 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);margin:0}
+main.wm:has(:is(input,select,textarea):focus){overflow-anchor:none}
+main.wm{max-width:620px;margin:0 auto;padding:8px 16px 56px;box-sizing:border-box}
+.wm h1{font:800 clamp(30px,8vw,52px)/1.08 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);margin:4px 0 12px}
+.wm h2{font:800 24px/1.15 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);margin:24px 0 8px}
+.wm p{margin:0 0 8px}
+.wm a{color:inherit}
+/* Strong enough to beat the page shell, which gives every button display:inline-flex!important. */
+html body main [hidden][hidden][hidden][hidden]{display:none!important}
+.wm .wm-err{color:#B3261A;font-size:14px;font-weight:800;margin:6px 0 0}
+.wm-res{background:#171717 linear-gradient(155deg,#3a3a3a,#171717 55%,#000);color:#fff;border-radius:16px;padding:10px 16px 12px;margin:0 0 16px;position:sticky;top:calc(var(--wm-hdr,0px) + 6px);z-index:3}
+.wm .wm-small{font-size:14px;line-height:1.35;min-height:2.7em;margin:0 0 4px;display:flex;align-items:center}
+.wm .wm-big{font:900 clamp(17px,5.4vw,27px)/1.2 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);color:#FFD84A;margin:0;white-space:nowrap}
+.wm .wm-more .wm-basis{font-size:14px;line-height:1.35;margin:12px 0}
+.wm .wm-hint{font-size:14px;line-height:1.35;min-height:2.7em;margin:8px 0 0}
+.wm-card :is(input,select,button){scroll-margin-top:calc(var(--wm-hdr,0px) + 32px)}
+.wm td small{display:block;font-size:14px;margin-top:4px}
+.wm-acts{display:flex;gap:8px;padding-bottom:4px}
+.wm-srcs{flex-direction:column;gap:12px}
+.wm .wm-more .wm-srcs{margin:12px 0 0}
+html body main .wm-chip,html body main .wm-btn{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;padding:6px 8px;border:0;border-radius:999px;font:800 15px/1.2 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);color:#111;text-decoration:none;cursor:pointer;background:#FFD84A linear-gradient(155deg,var(--c2),var(--c) 38%,var(--c) 70%,var(--c3));box-shadow:inset 0 2px 1px rgba(255,255,255,.35),0 4px 0 var(--c3)}
+html body main .wm-acts .wm-btn{flex:1 1 0;min-width:0}
+html body main .wm-srcs .wm-btn{flex:1 1 auto}
+html body main .wm-chip[aria-pressed=true],html body main :is(#wm-copy,#wm-help){--c:#1d1d1d;--c2:#555;--c3:#000;background-color:#1d1d1d;color:#FFD84A}
+html body main :is(.wm-chip,.wm-btn,.lti-reset):active{transform:translateY(3px)}
+.wm :is(button,a,summary,input,select):focus-visible{outline:3px solid #B3261A;outline-offset:3px}
+.wm-card{background:#fff;border:2px solid #111;border-radius:24px;box-shadow:6px 6px 0 #111;padding:12px 12px 16px;margin:0 0 16px}
+.wm-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.wm .wm-top p{margin:0;font-size:14px;font-weight:700}
+.wm .wm-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:#1d1d1d linear-gradient(155deg,#5c5c5c,#1d1d1d 60%,#000);color:#FFD84A;font-size:22px;line-height:1;cursor:pointer}
+.wm label,.wm legend{display:block;font-weight:800;font-size:15px;padding:0;margin:12px 0 8px}
+.wm fieldset{border:0;margin:0;padding:0;min-width:0}
+html body main .wm-card :is(input,select){display:block;width:100%;min-width:0;height:48px;box-sizing:border-box;border:2px solid #111;border-radius:14px;background:#fff;color:#111;padding:0 12px;font:700 16px var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);-webkit-appearance:none;appearance:none;text-align:left}
+html body main .wm-card select{padding-right:32px;background-image:linear-gradient(45deg,transparent 50%,#111 50%),linear-gradient(135deg,#111 50%,transparent 50%);background-position:right 18px center,right 12px center;background-size:6px 6px;background-repeat:no-repeat}
+.wm fieldset{margin-top:14px}
+.wm legend{margin-top:0}
+.wm-opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-bottom:4px}
+.wm .wm-priv,.wm .wm-src,.wm .wm-said{font-size:14px}
+.wm .wm-priv{margin:12px 0 0}
+.wm-said:empty{display:none}
+.wm-next{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:24px 0 8px}
+.wm-next b{font-size:15px}
+html body main #wm-help{padding:6px 16px;border-radius:999px}
+.wm-more{background:#FFF7D1;border:2px solid #111;border-radius:14px;padding:12px;margin:0 0 16px;font-size:15px}
+.wm .wm-more p:last-child{margin:0}
+.wm .wm-msg{margin:0 0 14px}
+.wm-msg{background:#FFFEF7;border:2px solid #111;border-radius:14px;padding:12px;font:500 14px/1.45 "Plus Jakarta Sans",system-ui,sans-serif}
+.wm-fold{border-top:2px solid #111;padding:4px 0}
+.wm-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
+.wm table{width:100%;border-collapse:collapse;font-size:15px}
+.wm th,.wm td{border-bottom:1px solid #111;padding:12px 4px;text-align:left;vertical-align:top}
+.wm td{width:42%}
+@media(max-width:359px){.wm :is(.wm-small,.wm-hint){min-height:4.05em}}
+@media(min-width:600px){.wm :is(.wm-small,.wm-hint){min-height:1.35em}.wm-srcs{flex-direction:row}}
+@media(prefers-reduced-motion:reduce){.wm *{transition:none!important}}

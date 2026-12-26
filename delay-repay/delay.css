@@ -1,0 +1,64 @@
+/* Delay Repay. The travel eSIM finder's look: white card, ink border, glossy pills. */
+html{-webkit-tap-highlight-color:transparent}
+body{background:#FFD84A;color:#111;font:500 17px/1.45 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:0}
+main.dr:has(:is(input,select,textarea):focus){overflow-anchor:none}
+main.dr{max-width:620px;margin:0 auto;padding:8px 16px 56px;box-sizing:border-box}
+.dr h1{font:800 30px/1.08 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:4px 0 12px}
+.dr h2{font:800 24px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:24px 0 8px}
+.dr h3{font-size:19px;margin:0 0 4px}
+.dr p{margin:0 0 8px}
+.dr a{color:inherit}
+/* Strong enough to beat the page shell, which gives every button display:inline-flex!important. */
+html body main [hidden][hidden][hidden][hidden]{display:none!important}
+.dr .dr-err{color:#B3261A;font-size:14px;font-weight:800;margin:6px 0 0}
+.dr-res{background:#171717 linear-gradient(155deg,#3a3a3a,#171717 55%,#000);color:#fff;border-radius:18px;padding:12px 16px 14px;margin:0 0 14px}
+.dr-res p{margin:0 0 4px}
+.dr-res .dr-small{font-size:14px;line-height:1.35}
+.dr-res .dr-lead{font-weight:800}
+.dr-res .dr-big{font:900 34px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#FFD84A;margin:0 0 6px;min-height:1.15em}
+/* Words, not an amount: smaller, same height, one line on a 320px phone. */
+.dr-res .dr-big[data-words=true]{font-size:24px;line-height:39.1px}
+#dr-text{font-size:16px;line-height:1.4;min-height:2.8em}
+#dr-by{font-weight:800;min-height:2.9em}
+#dr-for{min-height:2.7em}
+/* Under the controls, so a long note never pushes them down. */
+.dr .dr-note{background:#FFF7D1;border:2px solid #111;border-radius:14px;padding:8px 12px;margin:12px 0 0;font-size:15px}
+.dr .dr-note:empty{display:none}
+.dr-acts{display:flex;gap:8px;margin:8px 0 0;padding-bottom:4px}
+html body main .dr-btn{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;padding:6px 8px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#111;text-decoration:none;cursor:pointer;background:#FFD84A linear-gradient(155deg,var(--c2),var(--c) 38%,var(--c) 70%,var(--c3));box-shadow:inset 0 2px 1px rgba(255,255,255,.35),0 4px 0 var(--c3)}
+html body main .dr-acts .dr-btn{flex:1 1 0;min-width:0}
+html body main .dr-btn.dk{--c:#1d1d1d;--c2:#555;--c3:#000;background-color:#1d1d1d;color:#FFD84A}
+html body main :is(.dr-btn,.lti-reset):active{transform:translateY(3px)}
+.dr :is(button,a,summary,input,select):focus-visible{outline:3px solid #B3261A;outline-offset:3px}
+.dr-said{font-size:14px;margin:8px 0 0!important;overflow-wrap:anywhere}
+.dr-said:empty{display:none}
+.dr-card{background:#fff;border:2px solid #111;border-radius:22px;box-shadow:6px 6px 0 #111;padding:10px 12px 14px;margin:0 0 14px}
+/* Sticks under the header while the boxes are used. The hint and the short answer share one place, so nothing moves. */
+.dr-top{position:sticky;top:var(--dr-hdr,0px);z-index:3;display:flex;align-items:center;gap:8px;margin:0 -8px 4px;padding:4px 68px 4px 8px;background:#fff}
+/* The shell takes Reset out of the row and floats it, which would narrow the row: pin it to the card's corner instead. */
+.dr-card{position:relative}
+html body main .dr-card #dr-reset{float:none;position:absolute;top:16px;right:12px;margin:0!important;z-index:4}
+.dr-swap{flex:1 1 0;min-width:0;display:grid;align-items:center}
+.dr-swap>*{grid-area:1/1}
+.dr-top .dr-live{visibility:hidden;height:52px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;background:#171717 linear-gradient(155deg,#3a3a3a,#171717 55%,#000);color:#fff;border-radius:16px;padding:0 12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.dr-live b{color:#FFD84A;font-size:19px;font-weight:900}
+.dr-live span{display:block}
+.dr-live span span{display:inline}
+.dr-top.live .dr-live{visibility:visible}
+.dr-top.live .dr-hint{visibility:hidden}
+html body main .dr-field :is(input,select){scroll-margin-top:calc(var(--dr-hdr,0px) + 96px)}
+.dr .dr-top p{margin:0;font-size:14px;font-weight:700;line-height:1.3}
+.dr .dr-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:#1d1d1d linear-gradient(155deg,#5c5c5c,#1d1d1d 60%,#000);color:#FFD84A;font-size:22px;line-height:1;cursor:pointer}
+.dr label{display:block;font-weight:800;font-size:15px;margin:0 0 6px}
+.dr-field{margin:12px 0 0;min-width:0}
+.dr-two{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}
+html body main .dr-field :is(input,select){display:block;width:100%;min-width:0;height:48px;box-sizing:border-box;border:2px solid #111;border-radius:14px;background-color:#fff;color:#111;padding:0 12px;font:700 17px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);-webkit-appearance:none;appearance:none;text-align:left}
+html body main .dr-field select{padding-right:34px;text-overflow:ellipsis;background-image:linear-gradient(45deg,transparent 50%,#111 50%),linear-gradient(135deg,#111 50%,transparent 50%);background-position:right 18px center,right 12px center;background-size:6px 6px;background-repeat:no-repeat}
+.dr .dr-priv,.dr .dr-src{font-size:14px}
+.lti-tl+.dr-fold{margin-top:32px}
+.dr-fold{border-top:2px solid #111;padding:4px 0}
+.dr-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
+.dr-fold li{margin:0 0 8px}
+@media(max-width:340px){html body main .dr-acts .dr-btn{font-size:14px;padding:6px 2px}}
+@media(min-width:620px){#dr-for,#dr-text,#dr-by{min-height:0}}
+@media(prefers-reduced-motion:reduce){.dr *{transition:none!important}}
