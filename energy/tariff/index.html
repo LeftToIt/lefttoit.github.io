@@ -179,7 +179,7 @@ ul.whatif li{border:2px solid #111;border-radius:12px;background:#fff;padding:10
 <div class="pane on" id="p-none">
 <p class="hint" style="margin:0">Not sure of your kWh? Pick the nearest:</p>
 <div class="sizes" role="group" aria-label="Not sure? Pick your home size">
-<button type="button" class="pick" data-e="1700" data-g="6500">Smaller home<small>flat, 1 to 2 bedrooms</small></button>
+<button type="button" class="pick" data-e="1600" data-g="6000">Smaller home<small>flat, 1 to 2 bedrooms</small></button>
 <button type="button" class="pick" data-e="2500" data-g="9500">Typical home<small>2 to 3 bedrooms</small></button>
 <button type="button" class="pick" data-e="3800" data-g="14000">Bigger home<small>4 bedrooms or more</small></button>
 </div>
@@ -303,7 +303,7 @@ ul.whatif li{border:2px solid #111;border-radius:12px;background:#fff;padding:10
 <li class="lti-step lti-stepwide"><p class="lti-steplbl">Switch or set a reminder</p><p class="small" style="margin:0 0 6px">Tap "Switch to this tariff" on your pick, or add its reminders to your calendar.</p></li>
 </ol></div>
 <details class="adv howit"><summary>How it works</summary><p class="small">Bring your usage the quickest way you can and tell us what you have at home. We price every Octopus tariff for electricity and gas on your use at today's live prices, and show what you pay now, what a typical home in your region pays, and the cheapest Octopus set-up for you. Octopus tariffs only: to compare every supplier, use a comparison site.</p><p class="small">Everything is worked out on your phone or computer. Readings are processed in this tab, not placed in a page address. An older settings link may already have reached the site host. An Octopus API key goes straight from your browser to Octopus and is never saved. We never ask for a password.</p></details>
-</section><div class="lti-mf"><p class="lti-upd-m">Updated <time datetime="2026-12-26">26 Dec 2026</time></p><div class="lti lti-today"><p><b>Today, 26 Dec:</b> Octopus Agile averages <b>10.2p</b> a kWh.</p><details><summary>More</summary><p>Eastern England. Range -2.9p to 25.6p. Cheapest two hours: 20:30 to 22:30. Prices from 00:00 to 23:00.</p></details></div></div>
+</section><div class="lti-mf"><p class="lti-upd-m">Updated <time datetime="2026-12-26">26 Dec 2026</time></p><div class="lti lti-today"><p><b>Today, 26 Dec:</b> Octopus Agile averages <b>10.2p</b> a kWh, 00:00 to 23:00.</p><details><summary>More</summary><p>Eastern England. Range -2.9p to 25.6p. Cheapest two hours: 20:30 to 22:30. Octopus adds the last hour in the afternoon.</p></details></div></div>
 <div class="below">
 <p class="safe">Stays on your device. Octopus tariffs only.</p>
 <details class="more-all"><summary><b>More</b>: is it safe, switching, the sums</summary>
@@ -726,7 +726,7 @@ $('run').onclick=async function(){
 
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 var NAMES={A:'Eastern England',B:'East Midlands',C:'London',D:'Merseyside and North Wales',E:'West Midlands',F:'North East England',G:'North West England',H:'Southern England',J:'South East England',K:'South Wales',L:'South West England',M:'Yorkshire',N:'South Scotland',P:'North Scotland'};
-var BANDS={elec:[['a smaller home',1700],['a typical home',2500],['a bigger home',3800]],gas:[['a smaller home',6500],['a typical home',9500],['a bigger home',14000]]};
+var BANDS={elec:[['a smaller home',1600],['a typical home',2500],['a bigger home',3800]],gas:[['a smaller home',6000],['a typical home',9500],['a bigger home',14000]]};
 function pct(a,b){var d=Math.round((a/b-1)*100);return d===0?'about the same as':Math.abs(d)+'% '+(d>0?'more than':'less than')}
 function nearestI(v,list){var b=0;list.forEach(function(x,i){if(Math.abs(Math.log(v/x[1]))<Math.abs(Math.log(v/list[b][1])))b=i});return b}
 function usebar(label,v,fuel){var L=BANDS[fuel],typ=L[1][1],mx=Math.max(v,L[2][1])*1.12;

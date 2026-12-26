@@ -148,6 +148,6 @@ Each email is one task, with the words to paste into your AI assistant. The firs
 
 Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
-**Next:**[Read the guide: Can my car insurance renewal cost more than a new customer pays?](https://lefttoit.com/guides/car-insurance-renewal/)
+**Next:**[Read the guide: Can three quotes beat your car insurance renewal? Find out before you pay](https://lefttoit.com/guides/car-insurance-renewal/)
 
 [All skill files](https://lefttoit.com/guides/skills/)

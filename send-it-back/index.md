@@ -71,6 +71,6 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Look at lefttoit.com/send-it-back/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
+Read lefttoit.com/send-it-back/, then ask me for the shop, whether I bought online, the order date and the delivery date, then tell me the last day I can send it back under the shop's own rule and under UK law. Check in with me before you buy, switch or send anything.
 
 **Next:**[Have your AI find the order and draft it](https://lefttoit.com/guides/return-refund-deadlines/)

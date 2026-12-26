@@ -35,13 +35,13 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data and contract length. 36 deals from 9 providers checked 26 Dec 2026.
+Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 26 Dec 2026.
 
 **How we compare prices**
 
 We add upfront costs and actual bills, including introductory prices and known rises. Fixed plans use the full contract. Rolling plans compare 12 months at today’s terms, with no 12-month commitment. Cashback paid later and gift cards do not reduce the main price.
 
-Cheapest deals we verified for your data and contract length. 36 deals from 9 providers checked 26 Dec 2026.
+Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 26 Dec 2026.
 
 Cheapest verified offers |
 

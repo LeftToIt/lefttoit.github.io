@@ -87,4 +87,4 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Look at lefttoit.com/meter-reading-day/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
+Read lefttoit.com/meter-reading-day/, then ask me who supplies my energy, whether my meter is smart and whether my price is fixed, then tell me if I need to read my meter before prices change, on which day, and how to send the reading. Check in with me before you buy, switch or send anything.

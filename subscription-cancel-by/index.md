@@ -101,6 +101,6 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Look at lefttoit.com/subscription-cancel-by/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
+Read lefttoit.com/subscription-cancel-by/, then ask me what I signed up for, when, and whether it is new, a trial that ended or a renewal, then tell me the last day I can cancel and what to send. Check in with me before you buy, switch or send anything.
 
 **Done? Next:**[Find subscriptions you forgot](https://lefttoit.com/guides/cancel-unused-subscriptions/)

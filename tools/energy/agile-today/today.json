@@ -1,10 +1,11 @@
 {
 "date": "2026-12-26",
+"run": "20261226-142538-78921",
 "product": "AGILE-24-10-01",
 "cap_p": 26.32,
 "cap_until": "2026-12-31",
 "cap_label": "1 October to 31 December 2026",
-"read": "2026-12-26 10:58",
+"read": "2026-12-26 14:25",
 "source": "Octopus Energy public prices (api.octopus.energy), including VAT",
 "regions": {
 "A": {

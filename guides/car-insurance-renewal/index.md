@@ -5,7 +5,7 @@ Updated: 2026-12-26
 
 Tasks · Bills · Car insurance · written with AI help (Claude)
 
-# Ad: Can three quotes beat your car insurance renewal? Find out before you pay
+# Can three quotes beat your car insurance renewal? Find out before you pay
 
 Your assistant gives you a quote checklist, then compares your quotes with your renewal price.
 

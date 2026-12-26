@@ -124,6 +124,6 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 
 **See the prompt**
 
-Look at lefttoit.com/deadline-reminders/ and pick the one task that would save me the most money or time this month. Do it, show me what you found, and check in with me before anything is bought or sent.
+Read lefttoit.com/deadline-reminders/, then ask me which of its money dates apply to me, then list them with the days left and what to do for each. Check in with me before you buy, switch or send anything.
 
 **Done? Next:**[Put your own dates in one list](https://lefttoit.com/guides/household-dates-in-one-list/)
