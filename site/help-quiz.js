@@ -86,7 +86,7 @@
     } else if (b.classList.contains('hq-who')) { who = b.getAttribute('data-who'); draw(false); }
     else if (b.classList.contains('hq-reset')) { example = true; start(data.start); draw('Back to the example', 'Tap what you want to change it'); }
     else if (b.classList.contains('hq-share')) {
-      var u = 'https://lefttoit.com/?t=' + chosen().map(function (t) { return t.id; }).join(',') + '#quiz';
+      var u = 'https://lefttoit.com/#t=' + chosen().map(function (t) { return t.id; }).join(',');   // after the #: never sent to the web host
       var done = function () { b.textContent = 'Link copied'; clearTimeout(timer); timer = setTimeout(function () { b.textContent = 'Share my picks'; }, 2000); };
       if (navigator.share) navigator.share({ title: 'Left To It', text: 'One prompt for all of this', url: u }).catch(function () {});
       else if (navigator.clipboard) navigator.clipboard.writeText(u).then(done, function () { byHand(u); done(); });
@@ -95,8 +95,8 @@
   });
 
   all('.hq-group').forEach(function (g) { g.id = 'hq-g-' + g.getAttribute('data-group'); });
-  var m = /[?&]t=([a-z,%C0-9]+)/i.exec(location.search), ids = m ? decodeURIComponent(m[1]).split(',').filter(function (id, i, a) { return T[id] && a.indexOf(id) === i; }) : [];
+  var m = /^#t=([a-z,%C0-9]+)/i.exec(location.hash) || /[?&]t=([a-z,%C0-9]+)/i.exec(location.search), ids = m ? decodeURIComponent(m[1]).split(',').filter(function (id, i, a) { return T[id] && a.indexOf(id) === i; }) : [];
   example = !ids.length; start(ids.length ? ids : data.start);
   d.documentElement.classList.add('hqjs'); draw();
-  if (ids.length && !location.hash) box.scrollIntoView();
+  if (ids.length && (!location.hash || /^#t=/.test(location.hash))) box.scrollIntoView();
 })();

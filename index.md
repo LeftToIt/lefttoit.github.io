@@ -176,7 +176,7 @@ Ad [DiscoverCars AI Search with our link](https://www.discovercars.com/uk/ai-sea
 - **Check its own work**[Catch your assistant's mistakes](https://lefttoit.com/guides/muse-and-claude/)
 - **Which AI assistant to use**[AI assistants compared](https://lefttoit.com/guides/ai-assistants-compared/)
 
-We don't want your data: nothing you tick leaves this page.
+We don't want your data: nothing you tick leaves this page, unless you share your picks.
 
 ## What does it actually do?
 

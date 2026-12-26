@@ -34,7 +34,7 @@
   }
 
   function make(g, o, who, affiliate) {
-    var steps = g.steps, r = rules(g, o, affiliate), i, out = [];
+    var steps = affiliate && g.paidSteps ? g.paidSteps : g.steps, r = rules(g, o, affiliate), i, out = [];
     if (who === 'muse') {
       out.push('Hi Muse. I want to ' + lc(g.title) + '.', '');
       for (i = 0; i < steps.length; i++) out.push((i + 1) + '. ' + steps[i]);

@@ -923,6 +923,12 @@ html body main button.lti-prompt-all{display:none}
   html body main button.lti-prompt-all{display:inline-flex;margin-top:10px;min-height:40px;padding:8px 14px;font-size:14px}
   html body main .lti-action.open button.lti-prompt-all{display:none}
 }
+/* Scripts off (26 Dec 2026, Dot R01): show the whole prompt, and hide the buttons that can't work */
+@media (scripting:none){
+  html body main .lti-action:has(.lti-prompt-all) .copy pre{display:block}
+  html body main .lti-action:has(.lti-prompt-all) .lti-pv{display:none!important}
+  html body main :is(button.lti-prompt-all,.copy .bar button,button[data-lti-copy]):not(#_){display:none!important}
+}
 html body main button.lti-prompt-all{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;align-items:center;justify-content:center;border:0;border-radius:14px;font-weight:800;cursor:pointer;color:#111;
   background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%);
   box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 4px 0 var(--c3),0 7px 12px rgba(0,0,0,.18)}
