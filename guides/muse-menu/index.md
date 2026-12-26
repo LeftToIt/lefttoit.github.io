@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-menu/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Part 1 of 3 · Muse's menu · written with AI help (Claude)
 
@@ -43,7 +43,7 @@ Muse is Meta's free AI assistant in the UK.
 
 This is Part 1. **Part 2 is the secret menu:** tasks Muse can do but rarely suggests.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 -
 
@@ -223,7 +223,7 @@ Time 1 minute a prompt
 
 Needs Muse; some tasks need email, calendar or Instagram connected
 
-Cost Muse is free for UK adults 18+, with a usage limit and optional paid plans
+Cost Muse is free for UK adults 18+. You don't need a paid plan
 
 More guides
 

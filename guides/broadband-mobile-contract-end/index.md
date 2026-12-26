@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/broadband-mobile-contract-end/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Tasks · Bills · Contract end · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ Search my connected email for end-of-contract notices, renewal emails and bills 
 Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. My postcode is [your postcode]. For each one, show who it's with, when the contract ends, what I pay now and what I'll pay after. Then find three cheaper deals for the same speed or data, with links and any price rises written into the contract. Use providers' own websites, not comparison sites. If a site doesn't allow AI assistants, give me its link instead. Put the cheapest first and check with me before doing anything.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
 
 [Open Muse](https://muse.ai/)
 
@@ -49,7 +49,7 @@ When does your broadband or mobile contract end? Look for your provider's end-of
 
 Ad **[Vodafone through our link](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out), checked 22 Dec 2026.
 

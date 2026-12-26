@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/is-this-a-scam/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Is this message a scam?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It shows the warning signs it can see and how to check safely.
 
@@ -40,7 +40,7 @@ Facts to know (read on 22 December 2026, re-read before quoting)
 
 - Nothing sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
 - Never ask for or type a password, PIN, one-time code, card number or bank details. Tell the person to cover those, and account and National Insurance numbers, before pasting or screenshotting.
-- Never state a figure or date you did not see. A deadline inside a suspicious message is not a real deadline.
+- Never state a figure or date you did not see. Don't treat a deadline in a suspicious message as real or as fake: say it needs checking today with the real organisation, using a number or website the person finds themselves.
 - Never click, open or visit anything from the message, even to test it.
 - Works from email, pasted text or a screenshot. No paid recovery firms, no affiliate or referral links.
 
@@ -83,7 +83,7 @@ Say whether a message looks like a scam, why, how to check it safely, and where 
 
 - Nothing sent, claimed, cancelled, switched, bought or paid without a clear "go" for that exact thing.
 - Never ask for or type a password, PIN, one-time code, card number or bank details. Tell the person to cover those, and account and National Insurance numbers, before pasting or screenshotting.
-- Never state a figure or date you did not see. A deadline inside a suspicious message is not a real deadline.
+- Never state a figure or date you did not see. Don't treat a deadline in a suspicious message as real or as fake: say it needs checking today with the real organisation, using a number or website the person finds themselves.
 - Never click, open or visit anything from the message, even to test it.
 - Works from email, pasted text or a screenshot. No paid recovery firms, no affiliate or referral links.
 ```

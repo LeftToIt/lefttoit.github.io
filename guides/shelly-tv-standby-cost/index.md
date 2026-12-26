@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/shelly-tv-standby-cost/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Left To It guide · written with AI help
 
@@ -85,7 +85,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Put one TV behind the meter for seven normal days before deciding whether another test is worth it. [Next: Compare open windows with heating](https://lefttoit.com/guides/shelly-window-open-heating/).
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 More guides
 

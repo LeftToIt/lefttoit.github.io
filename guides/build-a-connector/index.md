@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/build-a-connector/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Part 2 · Secret menu, entry 9 · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ I want to connect [service] to you. First, check whether a ready-made connector 
 I want to connect [service] to you. First, check whether a ready-made connector exists. If not, tell me whether a custom connector is possible, and which supported way it would use: an API key or the service's own sign-in link. Never ask me for my password. Tell me exactly what you'd be able to read and what you'd be able to change, then check in with me before setting anything up.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 
@@ -51,7 +51,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Nobody at Meta checks custom connectors, so build them the safe way.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 -
 

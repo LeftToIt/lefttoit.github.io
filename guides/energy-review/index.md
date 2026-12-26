@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/energy-review/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Part 2 · Secret menu, entry 2 · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ Review my gas and electricity separately, not just as a combined deal: unit rate
 Review my gas and electricity separately, not just as a combined deal: unit rates, standing charges, usage, contract end dates, exit fees, and any solar export payments. Compare like-for-like and split-fuel options, show estimated yearly cost for each, and recommend one. Never switch or accept a tariff without my approval. Tell me what you'd do and why.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 
@@ -61,7 +61,7 @@ Price cap a year for homes paying by Direct Debit, on Ofgem's typical use since 
 
 You get your options side by side, a pick and the sums behind it.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 -
 

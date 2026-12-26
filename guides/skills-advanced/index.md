@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/skills-advanced/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Free skills · Downloads · written with AI help
 
@@ -51,7 +51,7 @@ Know someone who needs this?
 
 Two assistants can make the same mistake. These three free files ask Claude to check its work and say what it could not verify. The first one is second-opinion.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/skills-advanced/#prompt)
 

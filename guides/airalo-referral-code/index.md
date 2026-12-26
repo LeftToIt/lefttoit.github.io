@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/airalo-referral-code/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Codes · Airalo referral code · written with AI help (Claude)
 
@@ -19,7 +19,7 @@ Ad Airalo code **DANIEL67516**
 
 [Key facts](https://lefttoit.com/guides/airalo-referral-code/#facts)
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 **Copy this answer**
 
@@ -82,7 +82,7 @@ Copy for Muse
 I'm going to [country] from [date] to [date]. My phone is a [phone model] on [network and plan]. Check whether it supports eSIM, what my network charges for roaming there, and the Airalo plans that would cover the trip. Show me the total for each option side by side and say which you'd pick and why. Check in with me before buying anything. Then check again each week until I say stop and tell me only what changed.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. It keeps going by itself.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. It keeps going by itself.
 
 [Open Muse](https://muse.ai/)
 

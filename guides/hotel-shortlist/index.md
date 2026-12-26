@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/hotel-shortlist/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Tasks · Travel · Hotels · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ Find three hotels near [place] for [dates] for [number] adults, under £[total b
 Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 
@@ -47,7 +47,7 @@ Our link gets you nothing extra; we earn up to 4% of eligible Expedia bookings, 
 
 Ad Expedia link **[expedia.com/affiliate/XVP12sc](https://expedia.com/affiliate/XVP12sc)** [or go to Expedia directly](https://www.expedia.co.uk/)
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 Not tried at home yet · Checked 26 Dec
 

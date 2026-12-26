@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/shelly-window-open-heating/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 Left To It guide · written with AI help
 
@@ -81,7 +81,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Choose one window and check Home Assistant can see both opening and closing before measuring. [Next: Compare bathroom ventilation](https://lefttoit.com/guides/shelly-bathroom-drying/).
 
-Updated 22 Dec 2026
+Updated 26 Dec 2026
 
 More guides
 

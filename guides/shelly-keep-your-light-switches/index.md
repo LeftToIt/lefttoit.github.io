@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/shelly-keep-your-light-switches/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Left To It guide · written with AI help
 
@@ -91,7 +91,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 [Check which light-switch options an electrician should look at](https://lefttoit.com/guides/shelly-keep-your-light-switches/#what-we-d-do-differently), then pick one light to test. [Next: Check your TV standby cost](https://lefttoit.com/guides/shelly-tv-standby-cost/).
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 More guides
 

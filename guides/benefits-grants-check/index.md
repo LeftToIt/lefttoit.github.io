@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/benefits-grants-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Tasks · Bills · Benefits · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ Help me check what benefits and help I may be entitled to. Use only GOV.UK and t
 Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators listed at gov.uk/benefits-calculators, plus mygov.scot, gov.wales, nidirect.gov.uk and my council's website. First ask whether I live in England, Wales, Scotland or Northern Ireland, whether I already get any benefit, and whether I've had a Migration Notice letter. Then name one calculator for me to use, but don't open it or fill it in: I'll do that. Explain what it asks, one question at a time. When I give you the result, list each benefit I may get, the calculator's estimate and the official page to claim. Never guess an amount. Don't start or send any claim.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 
@@ -39,7 +39,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 [Key facts](https://lefttoit.com/guides/benefits-grants-check/#facts)
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 Not tried at home yet · Checked 26 Dec
 

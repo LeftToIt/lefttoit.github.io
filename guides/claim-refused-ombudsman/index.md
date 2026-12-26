@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/claim-refused-ombudsman/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Find the free ombudsman route first, without missing the date it opens to you or the date it closes.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 Copy this into your assistant Tap your AI for the right prompt and tips.
 
@@ -33,7 +33,7 @@ Open the right body's own website and check its current rules: energyombudsman.o
 Then draft my case: what happened in date order, what the business said, what I want and which documents to attach. Don't invent any fact: mark gaps in [square brackets]. Don't send or submit anything.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
 
 [Open Muse](https://muse.ai/)
 

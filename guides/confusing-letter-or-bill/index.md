@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/confusing-letter-or-bill/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Cover private numbers, photograph the letter, and an AI assistant can tell you what it says it wants and by when.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 Copy this into your assistant Tap your AI for the right prompt and tips.
 
@@ -27,7 +27,7 @@ This is a photo of a letter or bill I don't understand. I've covered some privat
 This is a photo of a letter or bill I don't understand. I've covered some private details on purpose. In plain English, tell me who it says it's from, what it wants me to do, what money is involved, and every date or deadline. Quote the letter's own words for each amount and date. If you can't read something or aren't sure, say so and don't guess. Don't rely on any phone number, web address or QR code in the letter: tell me how to find the sender's official contact details myself, and what to ask them.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Add your photo with the prompt.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Add your photo with the prompt.
 
 [Open Muse](https://muse.ai/)
 

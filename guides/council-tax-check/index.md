@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/council-tax-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Tasks · Bills · Council tax · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ I'm the only adult living at my home. My address is [your address]. Check whethe
 I'm the only adult living at my home. My address is [your address]. Check whether I can get the 25% single person council tax discount, but first ask me who else lives here, such as a lodger, a student or a grown-up child, how old they are and since when, and wait for my answer. If I can get it, find my council's own form on its website and fill it in with my details. My council tax account number is [the number on your bill]. Don't put that I live alone unless it's true, and leave blank anything I haven't told you. Show me the form and stop there: I'll check it and send it myself.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 
@@ -41,7 +41,7 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 [Key facts](https://lefttoit.com/guides/council-tax-check/#facts)
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/council-tax-check/#prompt)
 

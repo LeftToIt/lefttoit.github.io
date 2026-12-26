@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Connecting your email can let an assistant send as well as read. Check what Meta's Muse, ChatGPT or Claude can do, and set the limits, before you say yes.
 
-Updated 22 Dec 2026
+Updated 26 Dec 2026
 
 **Copy this to your assistant:**
 

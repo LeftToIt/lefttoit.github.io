@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/shelly-leak-sensor-test/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Left To It guide · written with AI help
 
@@ -81,7 +81,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Arrange one supervised test and check what reaches your phone. [Next: Start with one light switch](https://lefttoit.com/guides/shelly-keep-your-light-switches/).
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 More guides
 

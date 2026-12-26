@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/expiring-points-vouchers/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Tasks · Money back · Points · written with AI help (Claude)
 
@@ -29,7 +29,7 @@ Search my email for gift cards, e-vouchers and credit notes. List each one with 
 Search my email for gift cards, e-vouchers and credit notes. List each one with its value, where I can spend it and when it expires. Remind me a month before each one runs out. Don't copy card numbers, codes or PINs. Then check again every month and tell me only what changed.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”. It keeps going by itself.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”. It keeps going by itself.
 
 [Open Muse](https://muse.ai/)
 
@@ -65,7 +65,7 @@ Here are my gift cards and vouchers: [shop, value, and the expiry date if you kn
 
 Got gift cards for Christmas? Your assistant can find the emailed ones, list when each expires and remind you a month before. You spend them.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/expiring-points-vouchers/#prompt)
 

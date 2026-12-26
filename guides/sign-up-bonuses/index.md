@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/sign-up-bonuses/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Tools · Sign-up bonuses · written with AI help (Claude)
 
@@ -25,7 +25,7 @@ Open https://lefttoit.com/bonuses/ and check each firm against my connected emai
 Open https://lefttoit.com/bonuses/ and check each firm against my connected email to see which ones I already use. List only the bonuses for firms I don't appear to use, ranked biggest first, with the conditions and both our referral link and the plain Go direct link. Sign up for nothing and open no checkout without my approval. Show me the short list and check in with me.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
 
 [Open Muse](https://muse.ai/)
 
@@ -39,7 +39,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 See which UK sign-up bonuses are still open to you, biggest first.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 -
 
@@ -47,7 +47,7 @@ Updated 23 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/sign-up-bonuses/#prompt)
 
-Use the prompt with Muse, Meta's free AI assistant (free for UK adults 18+ at [muse.ai](https://muse.ai/), with usage limits), or with Claude or Gemini connected to your email.
+Use the prompt with Muse, Meta's free AI assistant (free for UK adults 18+ at [muse.ai](https://muse.ai/)), or with Claude or Gemini connected to your email.
 
 -
 

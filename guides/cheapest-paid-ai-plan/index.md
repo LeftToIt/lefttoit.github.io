@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/cheapest-paid-ai-plan/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Which AI? · The £4.49 plan · written with AI help
 
@@ -25,7 +25,7 @@ I hit a limit on my free AI plan [number] times in the last two weeks. Tell me w
 I hit a limit on my free AI plan [number] times in the last two weeks. Tell me whether Google AI Plus at £4.49 a month or ChatGPT Go at £7 fits how I use AI, or whether I should stay free. The prices are Google AI Plus £4.49 and ChatGPT Go £7 a month. Ask me what you need to know about how I use it, and check in with me before I pay for anything.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 
@@ -35,7 +35,7 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 If you've outgrown free AI but don't want to pay £20 a month, pick the plan that fits your day. Google AI Plus costs £4.49 a month and gives you double the free use of Gemini, plus extras in Gmail. If you already use ChatGPT every day, ChatGPT Go costs £7 a month and includes everything on the free plan, your chat history too, with more room for uploads and images and a longer memory (it may show ads).
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 [Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Google's prices are from its UK plans page, and ChatGPT's are from OpenAI's UK pricing page, both checked on 22 December 2026.
 

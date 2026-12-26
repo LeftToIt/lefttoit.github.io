@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-mac-notes/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 Part 2 · Secret menu, entry 8 · written with AI help (Claude)
 
@@ -49,7 +49,7 @@ Muse is Meta's free AI assistant in the UK.
 
 No copy and paste.
 
-Updated 22 Dec 2026
+Updated 26 Dec 2026
 
 -
 

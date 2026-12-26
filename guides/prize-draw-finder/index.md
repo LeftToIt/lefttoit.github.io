@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/prize-draw-finder/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Part 2 · Secret menu, entry 7 · written with AI help (Claude)
 
@@ -29,7 +29,7 @@ Find free UK prize draws closing in the next 14 days. Read each one's rules and 
 Find free UK prize draws closing in the next 14 days. Read each one's rules and keep only the ones I can enter: free, no purchase, open to UK adults. Don't enter any for me: many draws ban entries made by someone else, by bots or by AI. Give me a short list with the link, the prize, the closing date and what the form asks. Check in with me when the list is ready. Then check again every week and tell me only what changed.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. It keeps going by itself.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. It keeps going by itself.
 
 [Open Muse](https://muse.ai/)
 
@@ -43,7 +43,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Paste this into an AI assistant that can search the web. It checks the rules and gives you a short list. You enter yourself.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/prize-draw-finder/#prompt)
 

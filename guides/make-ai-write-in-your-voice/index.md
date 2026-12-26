@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/make-ai-write-in-your-voice/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Which AI? · Writing in your voice · written with AI help
 
@@ -21,7 +21,7 @@ Know someone who needs this?
 
 If you use an AI assistant to help you write (emails, posts, a newsletter, articles like this one), you've probably noticed it all comes out sounding the same, and readers notice too. We write our articles with Claude, Anthropic's AI assistant, so we had the same problem. This is the method we built to fix it, step by step, with the exact prompts and real before-and-after examples from our own drafts.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 Written with Claude, Anthropic's AI assistant, using the method it describes.
 

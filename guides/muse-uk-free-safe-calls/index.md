@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/muse-uk-free-safe-calls/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Thinking of trying Muse, Meta's AI assistant that does tasks for you? Make this your first message to it, before you connect your email or any other app.
 
-Updated 22 Dec 2026
+Updated 26 Dec 2026
 
 Copy this
 
@@ -17,7 +17,7 @@ Before I connect anything, tell me plainly: what my free usage limit is and how 
 
 Know someone who needs this?
 
-**Short answer: Muse is free to UK adults up to a usage limit, it can't phone UK numbers, and it can make mistakes (checked 22 December 2026).** Whether to try it depends on how much access you're comfortable giving it. Paid plans start at US$20 a month. We have not tried this prompt or Muse's calls.
+**Short answer: Muse is free to UK adults, with a usage limit. It can't phone UK numbers, and it can make mistakes (checked 22 December 2026).** Whether to try it depends on how much access you're comfortable giving it. Paid plans start at US$20 a month. We have not tried this prompt or Muse's calls.
 
 [Is Muse free in](https://lefttoit.com/guides/muse-uk-free-safe-calls/#is-muse-free-in-the-uk)
 
@@ -39,13 +39,13 @@ Know someone who needs this?
 
 ## Is Muse free in the UK?
 
-Yes, up to a point. Anyone aged 18 or over in the UK can use it on iPhone, Android, muse.ai or WhatsApp, according to Meta's UK launch post of 23 November 2026.
+Yes, "for most of what people need", says Meta. Anyone aged 18 or over in the UK can use it on iPhone, Android, muse.ai or WhatsApp, according to Meta's UK launch post of 23 November 2026.
 
 The first limit is how much you can use. Once your free allowance runs out, you either wait for it to refresh or pay for more. Meta's [subscription page](https://www.meta.com/en-gb/help/subscriptions/1021145227643680/) lists two monthly plans:
 
 | Plan | Price | Weekly allowance in tokens (units of use) |
 | --- | --- | --- |
-| Free | £0 | Limited |
+| Free | £0 | Refills; Meta gives no figure |
 | Power | US$20 a month | 500 million |
 | Max | US$100 a month | 3 billion |
 
@@ -115,7 +115,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 **Is there a catch with the free version?**
 
-Yes, the usage limit. When you reach it, you can either wait for your free allowance to refresh or take a paid plan.
+There's a usage limit. If you reach it, wait for your free allowance to refill or take a paid plan.
 
 **Can Muse phone a UK shop or my GP?**
 

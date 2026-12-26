@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/tapo-referral-code/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Codes · Tapo referral code · written with AI help (Claude)
 
@@ -19,7 +19,7 @@ Ad Tapo code **FRIEND-UU53UU7QYPGN**
 
 [Key facts](https://lefttoit.com/guides/tapo-referral-code/#facts)
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 **Copy this answer**
 
@@ -79,7 +79,7 @@ Copy for Muse
 I want to buy these Tapo smart home items: [list]. Find each one on uk.store.tapo.com and at two other big UK shops. Show me a table of price and delivery for each, and the total at Tapo after £5 off a first order of £40 or more. Say where you'd buy and why. Check in with me before buying anything. Then check again each week until I say stop and tell me only what changed.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. It keeps going by itself.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. It keeps going by itself.
 
 [Open Muse](https://muse.ai/)
 

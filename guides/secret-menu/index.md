@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/secret-menu/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Part 2 of 3 · Muse's secret menu · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ Read https://lefttoit.com/guides/secret-menu/ and suggest three tasks that could
 Read https://lefttoit.com/guides/secret-menu/ and suggest three tasks that could save me time or money. Ask which one to explore before accessing my accounts or taking action.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 
@@ -43,7 +43,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Each entry is one real task from our set-up, "nothing yet" included.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 -
 
@@ -153,7 +153,7 @@ Time 1 to 10 minutes an entry
 
 Needs Muse, plus whatever each entry names (usually your email connected)
 
-Cost Muse is free for UK adults 18+, with a usage limit and optional paid plans
+Cost Muse is free for UK adults 18+. You don't need a paid plan
 
 More guides
 

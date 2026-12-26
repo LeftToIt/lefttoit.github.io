@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/muse-shopping-rules/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Which AI? · Muse shopping · written with AI help
 
@@ -21,7 +21,7 @@ Know someone who needs this?
 
 Meta's free AI assistant, Muse, arrived in the UK in November, in its own app and in WhatsApp, and unlike most chatbots it doesn't stop at answering your question. It can book and buy. That's useful, and it's also exactly why you should set some ground rules before you let it near your card. This article covers what Muse is, where it can shop, and the rules we'd give it on day one.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 [Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Facts checked on 22 December 2026.
 
@@ -49,7 +49,7 @@ Updated 23 Dec 2026
 
 ## What Muse is
 
-Muse is Meta's personal assistant that does tasks for you, rather than just chatting. It can send emails, book travel and shop with partner retailers, and it does the work on Meta's computers rather than on your phone, so it keeps going after you close the app. It's for anyone aged 18 and over in the UK, says Meta's launch announcement, and it's [free up to a usage limit](https://www.meta.com/en-gb/help/subscriptions/1021145227643680/), with paid plans if you want more. You get it in the Muse app (separate from the Meta AI app), at muse.ai or inside WhatsApp.
+Muse is Meta's personal assistant that does tasks for you, rather than just chatting. It can send emails, book travel and shop with partner retailers, and it does the work on Meta's computers rather than on your phone, so it keeps going after you close the app. It's for anyone aged 18 and over in the UK, says Meta's launch announcement, and it's [free, with an allowance that refills](https://www.meta.com/en-gb/help/subscriptions/1021145227643680/), and optional paid plans if you want more. You get it in the Muse app (separate from the Meta AI app), at muse.ai or inside WhatsApp.
 
 At UK launch Meta named Marks & Spencer, ASOS, Currys, Debenhams Group, easyJet and Jet2 among its partners. Meta says Muse can pay with Onelink, a wallet built by Stripe, which makes a digital version of your card for the assistant to use. You may also see it called Link: Stripe changed the name to Onelink in the UK on 30 May 2026, and says only the name changed. Muse can also pay with Shop Pay at shops that support it.
 
@@ -111,7 +111,7 @@ A rule you type is a request, not a lock, so use a low-limit card and check your
 
 **Is Muse free in the UK?**
 
-Yes, up to a usage limit, with [paid plans for more use](https://www.meta.com/en-gb/help/subscriptions/1021145227643680/). It's for anyone aged 18 and over, in the Muse app, at muse.ai and inside WhatsApp.
+Yes. If you use up the free allowance, wait for it to refill or choose one of the [paid plans for more use](https://www.meta.com/en-gb/help/subscriptions/1021145227643680/). It's for anyone aged 18 and over, in the Muse app, at muse.ai and inside WhatsApp.
 
 ## Ask your own assistant
 

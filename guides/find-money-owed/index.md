@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/find-money-owed/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Part 2 · Secret menu, entry 1 · written with AI help (Claude)
 
@@ -29,7 +29,7 @@ Search my connected email for refunds promised but unpaid, cashback that never t
 Search my connected email for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. Start with trains from the last 28 days (claims usually close after that), then look back three years for the rest, and six for flights (five in Scotland). List each claim still open with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first. Then check again every week and tell me only what changed.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”. It keeps going by itself.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”. It keeps going by itself.
 
 [Open Muse](https://muse.ai/)
 
@@ -49,7 +49,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Muse, Meta's AI assistant, offered to search our email for money we were owed. It found £54.96 of train delay pay, now paid. Use this prompt to try yours.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/find-money-owed/#prompt)
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-and-claude/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Part 2 · Secret menu, entry 3 · written with AI help (Claude)
 
@@ -45,7 +45,7 @@ Muse is Meta's free AI assistant in the UK.
 
 A second pair of eyes on every figure. You still give the only yes.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 Our own set-up, not a Meta or Anthropic feature.
 

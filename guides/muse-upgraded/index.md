@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-upgraded/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Part 3 of 3 · Muse, upgraded · written with AI help (Claude)
 
@@ -45,7 +45,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Stop on any rung. Each level has one prompt to try.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 -
 
@@ -218,7 +218,7 @@ Time 5 to 20 minutes a level
 
 Needs Muse; then email or calendar, Chrome, a Mac, or Claude
 
-Cost Muse is free for UK adults 18+, with a usage limit and optional paid plans. Some Claude features may need a paid Claude plan
+Cost Muse is free for UK adults 18+. You don't need a paid plan. Some Claude features may need a paid Claude plan
 
 More guides
 

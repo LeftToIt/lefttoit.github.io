@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/claude-free-design-slides/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Which AI? · Claude design · written with AI help
 
@@ -23,7 +23,7 @@ Know someone who needs this?
 
 Until recently, asking an AI assistant for a flyer meant getting a block of text back and then spending twenty minutes in Word or Canva making it look like a flyer, which rather defeated the point. Anthropic, the company behind the Claude assistant, now lists its Design, Slides and Docs tools on the free plan. This article explains what they do and gives you five prompts to try them on everyday tasks.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 [Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/), so yes, it's describing itself. Features checked on Claude's pricing page on 22 December 2026.
 

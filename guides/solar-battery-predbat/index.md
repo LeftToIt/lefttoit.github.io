@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/solar-battery-predbat/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 Builds · Solar, battery and Predbat · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ Use lefttoit.com/energy/solar and lefttoit.com/energy/tariff to check whether so
 Use lefttoit.com/energy/solar and lefttoit.com/energy/tariff to check whether solar or a smart tariff would pay for me. Ask me for my bills or meter readings, show me the sums, and check in with me before switching or buying anything.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 
@@ -65,7 +65,7 @@ Does a home battery keep you in credit all year? Ours did not. On Octopus Agile,
 
 Ad Octopus link **[share.octopus.energy/clean-bison-919](https://share.octopus.energy/clean-bison-919)** [or go to Octopus Energy directly](https://octopus.energy/)
 
-Updated 22 Dec 2026
+Updated 26 Dec 2026
 
 **Not a standard setup.** The panels, battery and inverter are an ordinary install; the clever part (Home Assistant, Predbat) we added and look after ourselves.
 

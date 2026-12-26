@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/new-to-ai/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 Start here · New to AI · written with AI help
 
@@ -43,7 +43,7 @@ I'm new to this and I don't code. Ask me three questions about my week, wait for
 
 Know someone who needs this?
 
-Updated 22 Dec 2026
+Updated 26 Dec 2026
 
 **New to this? Three steps**
 
@@ -195,9 +195,9 @@ Make me a family planner showing this week's school dates, bin day, dinners and 
 
 ## Is it free?
 
-All four are free to start. Use one a lot and it may tell you to wait before asking more. You can wait, or pay. Don't pay on day one.
+All four are free to start. Use one a lot and it may tell you to wait, though ChatGPT says everyday text messages are unlimited. You can wait, or pay. Don't pay on day one.
 
-Meta launched Muse in the UK for over-18s (Meta's UK launch announcement, November 2026). Meta says its Muse assistant is free with a usage limit, and that if you reach it you can wait for it to refresh or pay for more. To subscribe you need to be 18 or over ([Meta's help page](https://www.meta.com/help/subscriptions/1021145227643680/)). You can use it in its own app, on [muse.ai](https://muse.ai/) or in WhatsApp ([Meta](https://ai.meta.com/muse/)).
+Meta launched Muse in the UK for over-18s (Meta's UK launch announcement, November 2026). Muse is free, and the free plan can do tasks for you, not only answer. Meta calls it free "for most of what people need" (its UK launch post, 23 November 2026, checked 26 December 2026). If you use up the free allowance, you can wait for it to refill or pay for more. To subscribe you need to be 18 or over ([Meta's help page](https://www.meta.com/help/subscriptions/1021145227643680/)). You can use it in its own app, on [muse.ai](https://muse.ai/) or in WhatsApp ([Meta](https://ai.meta.com/muse/)).
 
 Paid plans also add features, so read [what the free plans do](https://lefttoit.com/guides/ai-free-plans-enough/) before you decide. Monthly prices, read on each firm's page on 22 December 2026. Muse and Claude list theirs in US dollars, so the pounds on your card may differ.
 
@@ -205,9 +205,9 @@ Paid plans also add features, so read [what the free plans do](https://lefttoit.
 
 | Assistant | Free plan | If you choose to pay, a month
 
-| Muse | Yes, with a usage limit | $20 or $100 ([Meta](https://www.meta.com/help/subscriptions/1021145227643680/))
+| Muse | Yes, and it does tasks for you. The allowance refills | $20 or $100 ([Meta](https://www.meta.com/help/subscriptions/1021145227643680/))
 
-| ChatGPT | Yes, with limits | Go £7, Plus £20 ([OpenAI](https://chatgpt.com/pricing/))
+| ChatGPT | Yes. Everyday text messages are unlimited; images, files and data analysis have limits ([OpenAI](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq)) | Go £7, Plus £20 ([OpenAI](https://chatgpt.com/pricing/))
 
 | Claude | Yes, with limits | Pro $20 plus tax, and you may be shown a pound price instead ([Anthropic](https://claude.com/pricing))
 

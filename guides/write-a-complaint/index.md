@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/write-a-complaint/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Get a firm message asking the seller to refund, resend, repair or replace, naming the rule you rely on.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 Copy this into your assistant Tap your AI for the right prompt and tips.
 
@@ -33,7 +33,7 @@ Check the current rules before writing: the Consumer Rights Act 2015 on legislat
 Then draft a short, polite, firm message to the seller with the order number, the dates, what happened, the right I am relying on, what I want and a reply date 14 days from today, or sooner if a time limit runs out first. Don't invent any fact: mark gaps in [square brackets]. Don't send anything. Show me the draft and tell me which photos or screenshots to attach.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
 
 [Open Muse](https://muse.ai/)
 

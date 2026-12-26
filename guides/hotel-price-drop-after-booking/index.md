@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/hotel-price-drop-after-booking/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Left To It guide · written with AI help
 
@@ -9,7 +9,7 @@ Left To It guide · written with AI help
 
 You want the lower price without ever being left with no room.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 Copy this into your assistant Tap your AI for the right prompt and tips.
 
@@ -31,7 +31,7 @@ I've already booked a hotel and want to know if I can safely move to a lower pri
 I've already booked a hotel and want to know if I can safely move to a lower price. I'll paste my confirmation below, with the booking reference, PIN and card details already removed. Tell me: can I cancel free, until what date and time (and in which time zone), and what would it cost after that? Then ask me to paste in the new offer I've found. Don't open booking sites yourself. Compare the hotel, dates, guests, room, meals and cancellation terms, and show each total with taxes and fees. Say what's missing or doesn't match, and what I should check on the page. If the new one is cheaper on the same terms, give me the steps in this order: book the new one, check its confirmation, then cancel the old one. Don't book, cancel or pay for anything. Check in with me first.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 

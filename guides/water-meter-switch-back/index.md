@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/water-meter-switch-back/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Tasks · Bills · Water meter · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ I'm thinking about asking for a water meter. My water company is [company] and m
 I'm thinking about asking for a water meter. My water company is [company] and my postcode is [postcode]. Find that company's current household charges scheme on its own website and tell me: can I switch back to unmetered charges, by what date would I have to ask, when does the clock start, what would stop me, and is there a money-back or lowest-bill promise. Quote the exact sentences and link them. Check whether my area has compulsory metering. Say what you couldn't confirm. Don't apply for anything or contact anyone: check in with me first.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 
@@ -41,7 +41,7 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 [Key facts](https://lefttoit.com/guides/water-meter-switch-back/#facts)
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 Not tried at home yet · Checked 26 Dec
 

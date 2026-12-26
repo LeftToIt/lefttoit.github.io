@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/cancel-unused-subscriptions/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Tasks · Bills · Subscriptions · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ Search my email for every subscription, membership and free trial I'm paying for
 Search my email for every subscription, membership and free trial I'm paying for. List each one with its price, how often it charges, when it renews and how to cancel it. Don't cancel anything: show me the list first.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
 
 [Open Muse](https://muse.ai/)
 
@@ -43,7 +43,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Your AI assistant can find the subscriptions in your email, show what each costs and how to cancel, then stop so you pick.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/cancel-unused-subscriptions/#prompt)
 

@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Left To It guides · written with AI help (Claude)
 
@@ -31,14 +31,13 @@ Left To It guides · written with AI help (Claude)
 
 Choose a task, copy the prompt and check the result before you act. Some sections and guides are specific to an assistant, such as Muse; use the instructions that fit your setup.
 
-Updated 25 Dec 2026
+Updated 26 Dec 2026
 
 Right now
 
 ## For this time of year
 
 - [Right now ### Is that sale price real? Your AI assistant checks before you buy Our Quidco referral link. A copy-and-paste prompt that has your AI assistant check a Boxing Day or January sale price against the last six.Right now](https://lefttoit.com/guides/january-sales/)
-- [Right now ### Christmas train delays Christmas 2026 train late or cancelled? What you can claim, and when each operator starts paying.Right now](https://lefttoit.com/guides/christmas-train-delays/)
 - [Money back ### Turn a messy inbox into a list of vouchers left to spend Got gift cards for Christmas? Your assistant can find the emailed ones, list the expiry dates shown and remind you a month before.Money back](https://lefttoit.com/guides/expiring-points-vouchers/)
 
 ## Getting started with AI
@@ -54,7 +53,7 @@ Right now
 - [Which AI? ### ChatGPT, Claude or Gemini ChatGPT Plus, Claude Pro and Google AI Pro compared for UK users, December 2026: prices, what each adds, and which fits your day.Which AI?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 - [Which AI? ### Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan Google AI Plus is £4.49 a month in the UK. What it adds over free, what it doesn't, and how it compares with ChatGPT Go at £7.Which AI?](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 - [Which AI? ### Skip the Canva fiddling Claude's free plan now makes slides, documents and designs. What the tools do, five prompts to try, and what free doesn't cover.Which AI?](https://lefttoit.com/guides/claude-free-design-slides/)
-- [Which AI? ### Meta's free Muse assistant Muse is free for UK adults up to a usage limit and can't phone UK numbers.Which AI?](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
+- [Which AI? ### Meta's free Muse assistant Muse is free for UK adults, but it can't phone UK numbers. What it can see in your email, its safety checks and the settings to change.Which AI?](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
 - [Which AI? ### How to Make AI Write in Your Voice Stop AI writing sounding like a chatbot: a step-by-step method with the exact prompts and real before-and-after examples.Which AI?](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 - [1 note two assistants share ### Turn one Apple Note into a mailbox for your AI assistant The Muse Mac app can read your Apple Notes.Secret menu 8](https://lefttoit.com/guides/muse-mac-notes/)
 - [4 posts fixed before they went out ### Don't let your AI assistant mark its own homework We pair Muse, Meta's AI assistant, with Claude through a shared folder. Muse does the legwork; Claude checks every figure. How to set it up.Secret menu 3](https://lefttoit.com/guides/muse-and-claude/)

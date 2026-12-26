@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/old-accounts-sweep/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Tasks · Privacy · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ Search my email for welcome, verify-your-email, sign-up, password-reset, order-c
 Search my email for welcome, verify-your-email, sign-up, password-reset, order-confirmation and "your account" emails from the last 10 years. List every company I seem to have an account with: name, the date of the first email, and the last time they emailed me. Put the ones I haven't heard from in over a year at the top. Put firms that only send marketing, or where I may have checked out as a guest, in a separate "maybe" list. Tell me which email address you searched. Don't open any links in the emails, don't log in anywhere, and don't send, delete or change anything. Check in with me when the list is ready.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
 
 [Open Muse](https://muse.ai/)
 
@@ -43,7 +43,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Ad **[Proton through our link](https://pr.tn/ref/BMQHJP2E)** [or go to Proton directly](https://proton.me/)
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 -
 

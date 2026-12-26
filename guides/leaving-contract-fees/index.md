@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/leaving-contract-fees/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Tasks · Bills · Exit fees · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ Work out what it would cost me to leave my mobile or broadband contract early. F
 Work out what it would cost me to leave my mobile or broadband contract early. First check whether I can leave free, and show why or why not. Find my latest bill and contract email, or ask me for them. Show my provider, the date I signed up, when the minimum term ends, my monthly price, any discounts and any phone repayments. Then use the provider's own current exit fee rules and April 2027 price rise for my sign-up date, linking each page. Show the most it could cost, your sum line by line, whether a cheaper deal for the same speed or data would save more than that, and what only my provider can confirm. Quote the line each figure came from. Don't cancel, switch or contact anyone: check in with me first.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 
@@ -41,7 +41,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 [Key facts](https://lefttoit.com/guides/leaving-contract-fees/#facts)
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 Not tried at home yet · Checked 26 Dec
 

@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/shelly-bathroom-drying/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Left To It guide · written with AI help
 
@@ -79,7 +79,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Choose one dry spot, then log a few similar showers before changing your usual routine. [Next: Test your leak alert](https://lefttoit.com/guides/shelly-leak-sensor-test/).
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 More guides
 

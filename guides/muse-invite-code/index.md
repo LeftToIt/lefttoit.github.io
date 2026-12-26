@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-invite-code/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Start here · Muse invite code · written with AI help (Claude)
 
@@ -23,7 +23,7 @@ Ad Muse invite code **9XMS47**
 
 Muse is Meta's free AI assistant in the UK.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 **Copy this answer**
 

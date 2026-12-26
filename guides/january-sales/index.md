@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/january-sales/
-Updated: 2026-12-13
+Updated: 2026-12-26
 
 This month · January sales · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ I'm thinking of buying [item] at [shop] for £[price] in the sale. Check what it
 I'm thinking of buying [item] at [shop] for £[price] in the sale. Check what it cost at reputable UK shops over the last six months, using price-history sites or the shops' own pages, and give me the date and page for each price. Add delivery. Tell me if a cashback site pays on this shop today, and how much. Then say buy, wait or skip, and why. Buy nothing; check in with me first.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 
@@ -37,7 +37,7 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 Source: [Which?, 24 November 2026](https://www.which.co.uk/policy-and-insight/article/only-one-in-five-deals-on-black-friday-at-lowest-price-of-year-which-finds-aap579s1D2Je): 250,000 daily prices on 756 products at eight UK retailers. Just 22% hit their lowest price of the year in the Black Friday 2025 sales; another 44% only matched a price from earlier in the year.
 
-Updated 13 Dec 2026
+Updated 26 Dec 2026
 
 [How do I check](https://lefttoit.com/guides/january-sales/#how-do-i-check-a-sale-price)
 

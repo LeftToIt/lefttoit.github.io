@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/quidco-referral-code/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Tasks · Money back · Quidco · written with AI help (Claude)
 
@@ -19,7 +19,7 @@ Ad Quidco link **[quidco.com/raf/357087/](https://quidco.com/raf/357087/)** [or 
 
 [Key facts](https://lefttoit.com/guides/quidco-referral-code/#facts)
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 **Copy this answer**
 
@@ -82,7 +82,7 @@ Copy for Muse
 I'm about to buy [item] from [shop] for about £[price]. Check the cashback for [shop] on Quidco and on TopCashback today. Show me each rate, what it would pay on this order, how long it takes to become payable, and any conditions (new customers only, excluded items, codes that cancel it). Link both pages. Say which pays more and why. Before I buy, ask me whether I have an account with that site and am signed in. Don't make an account for me. When I say go, click through from that site, put the item in the basket and buy it, then keep the order confirmation and check the cashback tracks. Check in with me before you pay. Then check again each week until I say stop and tell me only what changed.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. It keeps going by itself.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. It keeps going by itself.
 
 [Open Muse](https://muse.ai/)
 

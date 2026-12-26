@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/flight-delay-claim/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Tasks · Travel · Flight delay · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ Search my email for flight bookings, then for any delay or cancellation emails a
 Search my email for flight bookings, then for any delay or cancellation emails about them. For each flight, find the airline, route, date and how late I landed, and check it against the CAA's rules at caa.co.uk: does UK law cover it, was it 3+ hours late or cancelled under 14 days before, and did the airline blame extraordinary circumstances? Leave out flights more than six years old (five if I live in Scotland). Work out what I'm owed per person using the CAA's amounts, and link the airline's own claim form. List them, best first, then check in with me.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
 
 [Open Muse](https://muse.ai/)
 
@@ -66,7 +66,7 @@ Per person, landing 3+ hours late. [CAA](https://www.caa.co.uk/air-passengers/tr
 
 Landed 3+ hours late on a flight UK law covers, and it was the airline's fault? You're owed £220 to £520 per person. Use this prompt and your assistant can find the flights in your email.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/flight-delay-claim/#prompt)
 
@@ -84,7 +84,7 @@ The problem
 
 ## Which AI can do this?
 
-- **Find the flights:** one that can read your email. Muse, Meta's AI assistant, does this free, up to a limit. Claude or Gemini with Gmail connected work too, and so does ChatGPT Plus.
+- **Find the flights:** one that can read your email. Muse, Meta's AI assistant, does this free. Claude or Gemini with Gmail connected work too, and so does ChatGPT Plus.
 - **Fill in the airline's form:** one that can use websites. Muse can ([Meta](https://www.meta.com/en-gb/help/superintelligence/2124746764949121/), checked 22 Dec 2026). So can ChatGPT Dots, on ChatGPT Plus, with its own cloud browser ([OpenAI](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), checked 22 Dec 2026), and Claude in Chrome, on paid Claude plans ([Anthropic](https://claude.com/blog/claude-in-chrome-generally-available)).
 - **Watch for the reply:** an always-on assistant, such as Muse or ChatGPT Dots.
 

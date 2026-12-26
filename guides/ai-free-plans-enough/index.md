@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/ai-free-plans-enough/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Which AI? · Free plans · written with AI help
 
@@ -25,7 +25,7 @@ I use an AI assistant for [what you use it for], about [how often]. Tell me whet
 I use an AI assistant for [what you use it for], about [how often]. Tell me whether the free plans of ChatGPT, Claude or Gemini in the UK would cover that, and which limit I'd hit first. Only suggest paying if the free plans clearly can't do it. Use lefttoit.com/guides/ai-free-plans-enough/ as the source for what each free plan includes, then show me what you found and check in with me before you act.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 
@@ -35,7 +35,7 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 If you've been wondering whether to pay for ChatGPT, Claude or Gemini, this is the place to start, because the free plans now do a lot. Making a slide deck, getting a sourced research report, having an assistant remember you between chats: each of those is now free on at least one of them. What you pay for, mostly, is using them more. One free assistant, Meta's Muse, will even book and shop for you inside WhatsApp (more below).
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 [Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Claude, Gemini and ChatGPT details checked on their own pricing pages on 22 December 2026. Plans change often, so check before you pay.
 
@@ -87,7 +87,7 @@ When you keep hitting the free plan's limit. That's the honest test.
 
 A few other reasons hold up. You build software, or you use an assistant for work every single day, in which case £20 is small if it saves you an hour a week. Or you want one that carries tasks on for you rather than just answering: ChatGPT's Dots and Claude's handed-off and scheduled tasks are on paid plans.
 
-There's one big exception to that last point. Meta's Muse, the assistant in WhatsApp and its own Muse app, is free in the UK up to a usage limit (18 and over only) and can book and shop with partner retailers. We've written separately about [the rules to give it before you let it pay](https://lefttoit.com/guides/muse-shopping-rules/).
+There's one big exception to that last point. Meta's Muse, the assistant in WhatsApp and its own Muse app, is free in the UK (18 and over only), and can book and shop with partner retailers without a paid plan. The free allowance refills if you use it up. We've written separately about [the rules to give it before you let it pay](https://lefttoit.com/guides/muse-shopping-rules/).
 
 ## FAQ
 
@@ -101,7 +101,7 @@ Yes. Anthropic lists Claude Design, Slides and Docs on the free plan, along with
 
 **Which free AI assistant can shop for me in the UK?**
 
-Meta's Muse. It's free in the UK up to a usage limit, for people aged 18 and over, and can book and shop with partner retailers.
+Meta's Muse. It's free in the UK for people aged 18 and over, and can book and shop with partner retailers without a paid plan.
 
 ## What to do next
 

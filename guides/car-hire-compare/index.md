@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-hire-compare/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Tasks · Compare car hire · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ Find three car-hire options for [pickup and return locations, dates and local ti
 Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Before you search, ask me how many people and bags the car must fit, and anything else you need, and wait for my answer. Then compare Discover Cars, using its own AI Search (https://www.discovercars.com/uk/ai-search), with at least one other source. If a site doesn't let you search it, ask me to open it and share the offers. Use only prices for my dates, and don't rank anything until you have them. Show the total price with every fee, the deposit, the excess and the cancellation cutoff (and whether I get money or credit back) separately, with a link to each offer. If an offer has no link, still rank it and say the link is missing. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 
@@ -71,7 +71,7 @@ Source: [Which?, June 2024](https://www.which.co.uk/policy-and-insight/article/w
 
 Ad DiscoverCars link **[discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)** [or go to DiscoverCars directly](https://www.discovercars.com/)
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 The total price is what you pay. The deposit is money the supplier may hold, and the excess is what you may owe on a covered claim. Check all three separately.
 

@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/prompt-maker/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 Tools · Prompt maker · written with AI help
 
@@ -25,7 +25,7 @@ Look at https://lefttoit.com/prompt-maker/ and pick the one task that would save
 Look at https://lefttoit.com/prompt-maker/ and pick the one task that would save me the most money or time this month. Show me which task you picked, what you need from me and roughly what it could be worth. Check in with me before you buy, book, send, cancel or sign up to anything.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 
@@ -57,7 +57,7 @@ A shortcut first: this one prompt asks your assistant to choose the task for you
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/prompt-maker/#prompt)
 
-Paste that into Muse, Meta's AI assistant ([muse.ai](https://muse.ai/); [free up to a usage limit](https://www.meta.com/en-gb/help/subscriptions/1021145227643680/), with optional paid plans, for UK adults aged 18 and over, per Meta's UK launch announcement of 23 November 2026), ChatGPT ([chatgpt.com](https://chatgpt.com/)), Claude ([claude.ai](https://claude.ai/new)) or Gemini ([gemini.google.com](https://gemini.google.com/app)). Or build your own prompt for one task on **[lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/)**.
+Paste that into Muse, Meta's AI assistant ([muse.ai](https://muse.ai/); [free, with an allowance that refills](https://www.meta.com/en-gb/help/subscriptions/1021145227643680/), with optional paid plans, for UK adults aged 18 and over, per Meta's UK launch announcement of 23 November 2026), ChatGPT ([chatgpt.com](https://chatgpt.com/)), Claude ([claude.ai](https://claude.ai/new)) or Gemini ([gemini.google.com](https://gemini.google.com/app)). Or build your own prompt for one task on **[lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/)**.
 
 -
 
@@ -138,13 +138,13 @@ No. It only covers the 19 tasks Left To It has a guide for (plus a link to five 
 
 **Do I need a paid assistant?**
 
-No. Muse is [free up to a usage limit](https://www.meta.com/en-gb/help/subscriptions/1021145227643680/), with optional paid plans, for UK adults aged 18 and over (Meta's UK launch announcement of 23 November 2026), and the prompt maker also formats prompts for ChatGPT, Claude and Gemini.
+No. Muse is [free, with an allowance that refills](https://www.meta.com/en-gb/help/subscriptions/1021145227643680/), with optional paid plans, for UK adults aged 18 and over (Meta's UK launch announcement of 23 November 2026), and the prompt maker also formats prompts for ChatGPT, Claude and Gemini.
 
 **Will the assistant buy or send anything without asking?**
 
 Every generated prompt tells the assistant to check in with you before it buys, books, sends, cancels or signs up to anything. That is an instruction, not a guarantee, so read what it plans before you say yes.
 
-Updated 22 Dec 2026
+Updated 26 Dec 2026
 
 More guides
 

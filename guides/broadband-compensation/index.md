@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/broadband-compensation/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Tasks · Money back · Broadband · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ Search my email since 1 April 2026 for three things: broadband or landline fault
 Search my email since 1 April 2026 for three things: broadband or landline faults I reported, engineer visits that were missed or cancelled, and new broadband that started after the agreed date. For each one, note the provider, the dates and any reference. Read Ofcom's page "Automatic compensation: What you need to know" at ofcom.org.uk for the current amounts, the exceptions and which providers have signed up, then work out what each one should have paid. For a dead line, count one payment if it still wasn't fixed at the end of the second full working day after I reported it, then one for each full day after that, weekends included, but not the day it was fixed. If I reported it when the provider's fault line was closed, treat it as reported on the next working day. List the dates you counted. Check my bills from the 60 days after for a credit. List anything that looks unpaid, biggest first, with the email that shows it, and tell me what you couldn't check. Don't contact anyone: check in with me first.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
 
 [Open Muse](https://muse.ai/)
 
@@ -41,7 +41,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 [Key facts](https://lefttoit.com/guides/broadband-compensation/#facts)
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 -
 

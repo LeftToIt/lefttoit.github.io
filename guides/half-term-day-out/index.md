@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/half-term-day-out/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Get one day out that suits your children, budget and travel, with things to check before you leave.
 
-Updated 22 Dec 2026
+Updated 26 Dec 2026
 
 Copy this into your assistant Tap your AI for the right prompt and tips.
 
@@ -31,7 +31,7 @@ Suggest up to three days out that fit the budget. For each, open the venue's own
 Then pick one and write a rough plan with leaving time, travel, food and coming home, plus a wet-weather backup. End with a list headed "Check before you go": the things I still need to confirm myself. Don't book or pay for anything.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-insurance-renewal/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 Tasks · Bills · Car insurance · written with AI help (Claude)
 
@@ -29,7 +29,7 @@ Find my car insurance renewal date in my connected email. Thirty days before it,
 Find my car insurance renewal date in my connected email. Thirty days before it, remind me and get three like-for-like quotes: same cover, same excess, same drivers, same add-ons. Show each price with a link to the quote and what's different. Before you get quotes, ask me for my mileage, where the car is kept overnight, the drivers, my occupation and any claims. Check my renewal matches my answers and flag anything that's wrong. Put the cheapest like-for-like quote first, say which you'd pick and why, then check in with me. Then check again every week and tell me only what changed.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”. It keeps going by itself.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”. It keeps going by itself.
 
 [Open Muse](https://muse.ai/)
 
@@ -45,7 +45,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
-Updated 22 Dec 2026
+Updated 26 Dec 2026
 
 Not tried at home yet · Checked 26 Dec
 

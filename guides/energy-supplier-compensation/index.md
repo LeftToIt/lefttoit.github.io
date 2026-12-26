@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/energy-supplier-compensation/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Tasks · Money back · Energy supplier · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ Search my email since 2 January 2025 (when the payment became £40) for messages
 Search my email since 2 January 2025 (when the payment became £40) for messages from my gas and electricity suppliers, old and new. Look for: switches, final bills, credit refunds, smart meter requests, meter or display faults I reported, engineer visits, prepayment meter problems and reconnections. For each one, note the supplier, the date it started and the date it was sorted. Then check the dates against the deadlines at lefttoit.com/guides/energy-supplier-compensation/ and the law it links to, including the exceptions. List each deadline that looks missed, the £40 due, whether I was paid, and the emails that show it. Say what you're unsure of. Don't contact anyone: check in with me first.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
 
 [Open Muse](https://muse.ai/)
 
@@ -41,7 +41,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 [Key facts](https://lefttoit.com/guides/energy-supplier-compensation/#facts)
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 -
 
@@ -59,6 +59,7 @@ These cover homes in England, Wales and Scotland. Northern Ireland isn't covered
 | Send your final bill | 6 weeks after you switch. If you left without switching, such as by moving out, 6 weeks from when you left or when the supplier was told, whichever is later |
 | Refund the credit on your account | 10 working days after the final bill |
 | Tell you what it's doing about a switch you never agreed to | 20 working days |
+| Agree with the other supplier whether that switch was a mistake (if they miss it, each one owes you £40) | 20 working days |
 | Move you back, once both suppliers agree the switch was a mistake | 21 working days |
 
 **When the switching clock starts.** If you asked to start before your cooling-off period ends, the 5 working days run from when the new supplier has the details it needs. If you didn't, they also wait for 14 days to pass from when you signed up. Signed up after 5pm on a working day? It's 6 working days. If you asked for a later date, that date is the deadline. Moving a prepayment meter debt takes longer ([the law](https://www.legislation.gov.uk/uksi/2015/1544), checked 22 Dec).

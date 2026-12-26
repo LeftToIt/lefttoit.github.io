@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/ai-assistants-compared/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 Start here · Personal AI assistants compared · written with AI help (Claude)
 
@@ -27,7 +27,7 @@ Tell me exactly what you can do for me in the UK today, in five bullet points: w
 Tell me exactly what you can do for me in the UK today, in five bullet points: which of my apps and accounts you can read, which you can act in, whether you can keep working when I close the app, whether you can run a task on a schedule, and whether you can buy anything. Say which need a paid plan. Then check in with me about the one task you'd start with.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 
@@ -41,7 +41,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Muse is Meta's free AI assistant in the UK.
 
-MuseMeta. Free to a limit
+MuseMeta. Free plan
 
 £0
 
@@ -75,9 +75,9 @@ Cost a month in the UK, cheapest first. [Meta, Amazon, Microsoft, OpenAI and xAI
 | ChatGPT | £20 |
 | Grok Bot | $30 |
 
-These are assistants that do tasks for you, not just chat: they check, book, buy and follow up, asking you first. Checked 22 December 2026.
+These are assistants that do tasks for you, not just chat: between them they check, book, buy and follow up. Checked 22 December 2026.
 
-Updated 22 Dec 2026
+Updated 26 Dec 2026
 
 -
 
@@ -87,7 +87,7 @@ The problem
 
 | Assistant | In the UK? | Cost a month | What it does for you |
 | --- | --- | --- | --- |
-| Muse (Meta) | Yes | Free up to a limit; paid from $20 | Keeps working after you close it: browses, emails, books and buys, asking first |
+| Muse (Meta) | Yes | £0, and the allowance refills. Optional paid plans from $20 | Keeps working after you close it: browses, emails, books and buys, asking first |
 | Alexa+ (Amazon) | Yes, since March 2026 | Free with Prime (£8.99), or £19.99 | Books tables, orders from Amazon, runs your smart home |
 | Copilot (Microsoft) | Yes. Copilot Tasks is becoming Cowork, in preview | Free with limits; Cowork with 365 Premium, £18.99 | Drafts and sends email, manages your calendar and files, asking before sensitive actions |
 | ChatGPT Dots (OpenAI) | Yes, since 2 Dec | With Plus, £20 | Always-on assistant that carries tasks on in the background and chases goals like price-match refunds |
@@ -137,7 +137,7 @@ Then give it a first task: **[find money you're owed →](https://lefttoit.com/g
 
 **Which personal AI assistant is free in the UK?**
 
-Muse, from Meta: free for UK adults up to a usage limit, just a Meta account. Manus has a free plan with daily credits. OpenClaw is free too, but you run it yourself and pay for the AI model.
+Muse, from Meta. UK adults can use it for £0 with a Meta account, and Meta says that's free "for most of what people need" (its UK launch post, 23 November 2026, checked 26 December 2026). If you use up the free allowance, wait for it to refill or pay for more. Manus has a free plan with daily credits. OpenClaw is free too, but you run it yourself and pay for the AI model.
 
 **Is Alexa+ free in the UK?**
 
@@ -183,7 +183,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 ## Key facts
 
-**TL;DR:** Ten of these 13 work in the UK, and Muse is free up to a usage limit (Manus has a free plan too, with daily limits).
+**TL;DR:** Ten of these 13 work in the UK, and Muse does tasks for you on its free plan (Manus has a free plan too, with daily credits).
 
 **More**
 

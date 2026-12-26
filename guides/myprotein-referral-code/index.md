@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/myprotein-referral-code/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Tasks · Money back · Myprotein · written with AI help (Claude)
 
@@ -21,7 +21,7 @@ Ad [Open Myprotein with our link](https://www.myprotein.com/referrals.list?apply
 
 [Key facts](https://lefttoit.com/guides/myprotein-referral-code/#facts)
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 **Copy this answer**
 
@@ -74,7 +74,7 @@ Copy for Muse
 Here's my usual protein order: [items, flavours, sizes]. Price it on myprotein.com today. Then check Myprotein's current offers and discount codes on its own site. Show me side by side: the basket price with £15 off for a new customer's referral code, and the basket price with the best site offer. They can't be combined. Link each page, say which is cheaper and by how much. If the referral code is cheaper, ask me for the code and don't look for another one. When I say go, help me set up my account (I'll type the password), apply the cheaper one, show me the final total and wait for my yes before you pay. Then keep the confirmation. Then check again each week until I say stop and tell me only what changed.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant. It keeps going by itself.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. It keeps going by itself.
 
 [Open Muse](https://muse.ai/)
 

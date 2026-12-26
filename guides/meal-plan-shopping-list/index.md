@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/meal-plan-shopping-list/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Get a draft of seven dinners for your household and one list to shop from, built around what you already have.
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 Copy this into your assistant Tap your AI for the right prompt and tips.
 
@@ -27,7 +27,7 @@ Plan my dinners for the next 7 days and write one shopping list. First ask me, a
 Plan my dinners for the next 7 days and write one shopping list. First ask me, all in one message: how many people are eating and roughly their ages; any allergies, intolerances or foods we won't eat; how long I have to cook on busy nights and quiet nights; my budget for the week; what kit I cook with; and what's already in my fridge, freezer and cupboards, with any use-by dates. Stick to my answers, including my budget as far as you can estimate it. Then show the plan as a short table: day, dinner, minutes to cook. Use what I already have first, soonest use-by date first, and never use anything past its use-by date. Then give one shopping list grouped by supermarket aisle, with rough amounts, leaving out what I have. Don't quote prices as fact; if you estimate the total, say it's a guess. Ask which dinners I want swapped, and after each swap show the whole updated list. Don't order or buy anything.
 ```
 
-**Can Muse do it?** Yes, free for most tasks. Muse is Meta's AI assistant.
+**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
 
 [Open Muse](https://muse.ai/)
 
@@ -78,7 +78,7 @@ Say so in the same chat. In the message below, put your own days in place of [da
 Copy this
 
 ```
-Swap the dinners for [days] with something [quicker / cheaper / without meat / the children will eat]. Keep the rest. Show the new plan and the whole shopping list again.
+Swap the dinners for [days] with something [quicker / cheaper / without meat / the children will eat]. Keep the rest. Check every new dinner against the allergies, foods we won't eat, budget and use-by dates I gave you, and tell me which labels to read for allergens. Show the new plan and the whole shopping list again.
 ```
 
 -
