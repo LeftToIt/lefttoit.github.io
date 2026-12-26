@@ -744,10 +744,13 @@ html body main button.chg,html body main .ltp-change,html body main a.go-reset,h
 html body main button.chg:active,html body main .ltp-change:active,html body main a.go-reset:active,
 html body main .apps a.o:active{transform:translateY(3px);box-shadow:0 1px 0 #111!important}
 /* stacked table cards: label and value never touch (O1) */
+/* phones only: without this the rules also hit computers, where columns ran together (26 Dec 2026) */
+@media(max-width:600px){
 main table[data-lti-stack=stack] td{align-items:flex-start!important;gap:14px!important;line-height:1.4!important;padding:6px 0!important}
 main table[data-lti-stack=stack] td::before{line-height:1.4;padding-right:2px}
 main table[data-lti-stack=stack] td>*{margin:0}
 main table[data-lti-stack=stack]>thead th{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+}
 
 /* ===== Chat replay: the prompt goes in, the assistant works, the result comes back (13 Dec) ===== */
 .lti-chat{margin:8px 0 22px;background:#fff;border:3px solid #111;border-radius:22px;box-shadow:0 6px 0 #111;padding:14px 14px 16px;max-width:560px}
@@ -971,8 +974,14 @@ html body main .card.next .lti-promptup a,html body main .lti-promptup a.lti-onD
 /* Free (zero) bar: a green glossy dot. Stacked table cards: the last, longer cell
    reads label above value, left aligned, full width (13 Dec 2026). */
 html body figure.ltc-fig .ltc-br .row.zero .bar{background:linear-gradient(180deg,#7fe39a 0%,#1f9d45 50%,#11692c 100%)!important}
+@media(max-width:600px){
 main table[data-lti-stack=stack] td:last-child:not(:first-child){display:block!important;text-align:left}
 main table[data-lti-stack=stack] td:last-child:not(:first-child)::before{display:block;max-width:none;margin-bottom:2px}
+/* words and links in a cell stay one line of text: as a flex row, each link became its own squashed column (26 Dec 2026) */
+main table[data-lti-stack=stack] td:not(:first-child):not(:last-child){display:flow-root!important}
+main table[data-lti-stack=stack] td:not(:first-child):not(:last-child)::before{float:left;margin-right:14px}
+main table[data-lti-stack=stack] td:last-child:not(:first-child)::before{float:none}
+}
 
 /* Key facts block at the bottom of each guide (13 Dec 2026) */
 html body main .lti-facts{margin:28px 0 8px}

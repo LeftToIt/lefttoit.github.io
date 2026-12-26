@@ -93,7 +93,10 @@ function openFind(e){if(!dlg||dlg.open)return;findOpener=e&&e.currentTarget?e.cu
 function closeFind(restoreFocus){if(dlg.close)dlg.close();else dlg.removeAttribute('open');if(restoreFocus!==false&&findOpener&&findOpener.isConnected)findOpener.focus({preventScroll:true});findOpener=null}
 d.querySelectorAll('[data-lti-find]').forEach(function(b){b.addEventListener('click',openFind)});
 // a link to a part of a page: open any folded section around it, close the find box (14 Dec 2026)
-function showHash(){var id=decodeURIComponent(location.hash.slice(1));if(!id)return;var t=d.getElementById(id);if(!t)return;if(dlg&&dlg.open)closeFind(false);for(var e=t.parentElement;e;e=e.parentElement){if(e.tagName==='DETAILS')e.open=true}t.scrollIntoView()}
+// Pages open with every section closed (26 Dec 2026): open the section a link points at, and any section around it
+function openAt(t){for(var e=t;e;e=e.parentElement){if(e.tagName==='DETAILS')e.open=true}var c=t.firstElementChild;if(c&&c.tagName==='DETAILS')c.open=true}
+window.__ltiOpenAt=openAt;
+function showHash(){var id=decodeURIComponent(location.hash.slice(1));if(!id)return;var t=d.getElementById(id);if(!t)return;if(dlg&&dlg.open)closeFind(false);openAt(t);t.scrollIntoView()}
 window.addEventListener('hashchange',showHash);if(location.hash)setTimeout(showHash,0);
 // desktop drop-downs and the keyboard: the panel stays open while focus is on its link or inside it; Escape closes it
 var nav=$('.lti-nav');function ddFor(el){if(!el||!el.closest)return null;var p=el.closest('.lti-dd');if(p)return p;var n=el.nextElementSibling;return el.parentNode===nav&&n&&n.classList.contains('lti-dd')?n:null}

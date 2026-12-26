@@ -11,7 +11,8 @@
  *  - the chip for the section on screen is marked aria-current="true" (IntersectionObserver), and the row scrolls sideways
  *    on its own to keep that chip in view (the page itself never scrolls sideways);
  *  - tapping a chip opens its section if it is folded, then scrolls to it (smoothly, unless the visitor asked for less motion);
- *  - sections fold to their title with the shell's shared drop-down style (details.more): open by default, nothing remembered.
+ *  - sections fold to their title with the shell's shared drop-down style (details.more): closed until tapped or linked to
+ *    (26 Dec 2026), nothing remembered.
  * Nothing is stored or sent anywhere. Pages without a .lti-onpage nav are left alone.
  *
  * Share buttons (any page that loads this file):
@@ -102,6 +103,7 @@
     a.addEventListener('click', function (e) {
       var t = targets[i]; if (!t) return;
       e.preventDefault();
+      if (window.__ltiOpenAt) window.__ltiOpenAt(document.getElementById(a.getAttribute('href').slice(1)) || t);
       if (t.tagName === 'DETAILS') t.open = true;
       var p = t.closest('details:not([open])'); if (p) p.open = true;
       if (t.parentElement && t.parentElement.tagName === 'DETAILS' && t.tagName === 'SUMMARY') t.parentElement.open = true;
