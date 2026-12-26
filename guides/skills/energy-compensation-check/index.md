@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/energy-compensation-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Does my energy supplier owe me compensation?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It looks for missed supplier deadlines and drafts the request.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/energy-compensation-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Ofgem: Switching delays and compensation](https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/switch-your-home-energy-supplier)
 
 ## What will my assistant do?
 

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/job-application-helper/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I make my CV fit this job?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It matches your real experience to the advert, with nothing made up.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/job-application-helper/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [National Careers Service: CV sections](https://nationalcareers.service.gov.uk/careers-advice/cv-sections)
 
 ## What will my assistant do?
 

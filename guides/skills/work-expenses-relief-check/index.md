@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/work-expenses-relief-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Can I claim tax relief on work costs?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It finds costs worth claiming and prepares the free GOV.UK claim.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/work-expenses-relief-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Claim uniform and tool relief](https://www.gov.uk/tax-relief-for-employees/uniforms-work-clothing-and-tools)
 
 ## What will my assistant do?
 

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/unsubscribe-sweep/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I get rid of email I never read?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It groups senders and unsubscribes only from the ones you approve.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/unsubscribe-sweep/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [ICO: Stop unwanted marketing emails](https://ico.org.uk/for-the-public/online/spam-emails/)
 
 ## What will my assistant do?
 

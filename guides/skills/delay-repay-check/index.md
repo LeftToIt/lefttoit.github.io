@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/delay-repay-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Can I get money back for a late train?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks recent journeys against each train firm's rules and prepares the claims.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/delay-repay-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [National Rail: Delay Repay and refunds](https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/)
 
 ## What will my assistant do?
 

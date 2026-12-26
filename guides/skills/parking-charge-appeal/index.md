@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/parking-charge-appeal/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Do I have to pay this private parking charge?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks the notice against the rules and drafts the free appeal.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/parking-charge-appeal/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Private Parking Code of Practice](https://www.gov.uk/government/publications/private-parking-code-of-practice/private-parking-code-of-practice)
 
 ## What will my assistant do?
 

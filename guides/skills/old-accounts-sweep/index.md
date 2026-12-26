@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/old-accounts-sweep/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Which old accounts still hold my details?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It finds them from your emails and helps close the ones you choose.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/old-accounts-sweep/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [ICO: Your right to deletion](https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted/)
 
 ## What will my assistant do?
 

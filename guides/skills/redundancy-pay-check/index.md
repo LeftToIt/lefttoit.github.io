@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/redundancy-pay-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How much redundancy pay should I get?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It works out the legal minimum, notice pay and the claim dates.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/redundancy-pay-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Statutory redundancy pay](https://www.gov.uk/redundancy-your-rights/redundancy-pay)
 
 ## What will my assistant do?
 

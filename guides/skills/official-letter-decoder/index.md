@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/official-letter-decoder/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # What does this official letter want from me?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It says what the letter means, what to do and the last day to do it.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/official-letter-decoder/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Challenge a benefit decision](https://www.gov.uk/mandatory-reconsideration)
 
 ## What will my assistant do?
 

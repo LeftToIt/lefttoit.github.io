@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/find-money-owed/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # What money am I owed that I never chased?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It finds missed refunds and credit, drafts the chase, and names the free finders for old pensions and accounts.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/find-money-owed/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Find a lost pension](https://www.gov.uk/find-pension-contact-details)
 
 ## What will my assistant do?
 

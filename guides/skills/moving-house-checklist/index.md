@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/moving-house-checklist/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Who do I tell when I move house?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It builds a dated to-do list and drafts the messages.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/moving-house-checklist/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Change driving licence address](https://www.gov.uk/change-address-driving-licence)
 
 ## What will my assistant do?
 

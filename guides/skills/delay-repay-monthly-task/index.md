@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/delay-repay-monthly-task/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I stop missing Delay Repay claims?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It sets up a repeating check for late trains and drafts claims for you to approve.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/delay-repay-monthly-task/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [National Rail: Delay Repay and refunds](https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/)
 
 ## What will my assistant do?
 
@@ -51,7 +53,7 @@ Facts to know (Left To It read these on 22 December 2026, re-read before quoting
 - LNER (lner.co.uk): 30 minutes or more; claim within 28 days of travel. 30 to 59 minutes pays 50% of a single, or 50% of the delayed part (outward or return) of a return ticket. 60 to 119 minutes pays 100% of a single, or 100% of the delayed part of a return. 120 minutes or more on a return: read LNER's page, as its pages word it differently.
 - A return ticket with any other company: read that company's return rate. Do not ask them for a single fare they never bought, and give no amount until you have read the rate.
 - Train cancelled or delayed and they did not travel: that is a refund from whoever sold the ticket, with no admin fee, not Delay Repay (nationalrail.co.uk).
-- Scheduling: ChatGPT's free plan can create up to 3 active scheduled tasks, at most daily (help.openai.com). Claude's need a paid plan (support.claude.com). Gemini's need History on and were still rolling out (support.google.com). Meta says Muse keeps working after you close the app (Meta's own news site).
+- Scheduling: OpenAI's help page says ChatGPT's free plan can create up to 3 active scheduled tasks, at most daily, but its pricing table says it cannot (both read 26 December 2026), so have them check that it lets them create one. Claude's need a paid plan (support.claude.com). Gemini's need History on and were still rolling out (support.google.com). Meta says Muse keeps working after you close the app (Meta's own news site).
 
 ## Will it act without asking me?
 
@@ -109,7 +111,7 @@ Every Monday, look for train journeys in my email from the last 28 days. Skip an
 - LNER (lner.co.uk): 30 minutes or more; claim within 28 days of travel. 30 to 59 minutes pays 50% of a single, or 50% of the delayed part (outward or return) of a return ticket. 60 to 119 minutes pays 100% of a single, or 100% of the delayed part of a return. 120 minutes or more on a return: read LNER's page, as its pages word it differently.
 - A return ticket with any other company: read that company's return rate. Do not ask them for a single fare they never bought, and give no amount until you have read the rate.
 - Train cancelled or delayed and they did not travel: that is a refund from whoever sold the ticket, with no admin fee, not Delay Repay (nationalrail.co.uk).
-- Scheduling: ChatGPT's free plan can create up to 3 active scheduled tasks, at most daily (help.openai.com). Claude's need a paid plan (support.claude.com). Gemini's need History on and were still rolling out (support.google.com). Meta says Muse keeps working after you close the app (Meta's own news site).
+- Scheduling: OpenAI's help page says ChatGPT's free plan can create up to 3 active scheduled tasks, at most daily, but its pricing table says it cannot (both read 26 December 2026), so have them check that it lets them create one. Claude's need a paid plan (support.claude.com). Gemini's need History on and were still rolling out (support.google.com). Meta says Muse keeps working after you close the app (Meta's own news site).
 
 ## Rules
 

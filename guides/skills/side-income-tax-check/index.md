@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/side-income-tax-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Do I need to tell HMRC about my side income?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It adds up sales and side income by tax year against the trading allowance.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/side-income-tax-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: £1,000 trading allowance](https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income)
 
 ## What will my assistant do?
 

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/warranty-tracker/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Is it still under warranty?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It lists guarantee and legal-rights dates and drafts fault claims.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/warranty-tracker/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Citizens Advice: Warranties and guarantees](https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/claim-using-a-warranty-or-guarantee/)
 
 ## What will my assistant do?
 

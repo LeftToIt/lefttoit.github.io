@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/pip-form-helper/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I fill in the PIP form?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It helps you describe your bad days clearly, using only what you tell it.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/pip-form-helper/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: How to claim PIP](https://www.gov.uk/pip/how-to-claim)
 
 ## What will my assistant do?
 

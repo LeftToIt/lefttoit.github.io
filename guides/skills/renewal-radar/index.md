@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/renewal-radar/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Which of my contracts renews soon?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It lists end dates and prices, then drafts the message asking for a better deal.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/renewal-radar/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Citizens Advice: Switching energy supplier](https://www.citizensadvice.org.uk/consumer/energy/energy-supply/get-a-better-energy-deal/switching-energy-supplier/)
 
 ## What will my assistant do?
 

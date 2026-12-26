@@ -43,7 +43,7 @@ Write one prompt the person can paste into their assistant. You write the prompt
 
 - Anthropic says XML-style tags help Claude read a complex prompt without confusion (platform.claude.com, prompting best practices).
 - Google says to type `@` and pick the service to use Gmail and other Google apps in Gemini, with History turned on (support.google.com/gemini).
-- ChatGPT's free plan can create scheduled tasks, up to 3 active, at most once a day each (help.openai.com). Claude's scheduled tasks need a paid plan (support.claude.com).
+- ChatGPT's free plan: OpenAI's help page says it can create scheduled tasks, up to 3 active, at most once a day each, but its pricing table says it cannot (both read 26 December 2026). Tell them to check that it lets them create one. Claude's scheduled tasks need a paid plan (support.claude.com).
 - Meta says Muse is free to use in the UK for people aged 18 and over, with paid plans for more use, and asks before actions such as sending an email or buying (Meta's own news site).
 
 ## Rules

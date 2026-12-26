@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/flight-delay-claim-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Is my delayed flight owed compensation?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks past flights against UK rules and prepares the claim, with no claims firm.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/flight-delay-claim-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [CAA: Flight delay compensation](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/)
 
 ## What will my assistant do?
 

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/attendance-allowance-form/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I fill in the Attendance Allowance form?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It helps you put day and night care needs into plain words.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/attendance-allowance-form/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: How to claim Attendance Allowance](https://www.gov.uk/attendance-allowance/how-to-claim)
 
 ## What will my assistant do?
 

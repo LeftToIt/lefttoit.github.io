@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/sale-price-check/
-Updated: 2026-12-24
+Updated: 2026-12-26
 
 # Is this sale price a real discount?
 
-Updated 24 Dec 2026
+Updated 26 Dec 2026
 
 It checks price history you have, then says buy, wait, skip or can't tell.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/sale-price-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Trading Standards: Pricing practices guidance](https://www.businesscompanion.info/en/guidance-for-traders-on-pricing-practices)
 
 ## What will my assistant do?
 

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/sign-up-bonus-finder/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Which sign-up bonuses can I still get?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks offer terms. Bank, card, investing and insurance offers are left out.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/sign-up-bonus-finder/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [ASA: Promotion rules (CAP Code)](https://www.asa.org.uk/type/non_broadcast/code_section/08.html)
 
 ## What will my assistant do?
 

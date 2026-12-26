@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/standby-power-cost/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # What does standby cost me a year?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It turns plug or meter readings and your unit rate into a yearly cost.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/standby-power-cost/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Ofgem: Price cap unit rates](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges)
 
 ## What will my assistant do?
 

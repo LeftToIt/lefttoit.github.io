@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/broadband-compensation-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Am I owed compensation for a broadband fault?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It works out what the automatic scheme should have paid and drafts the chase.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/broadband-compensation-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Ofcom: Automatic compensation](https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know)
 
 ## What will my assistant do?
 

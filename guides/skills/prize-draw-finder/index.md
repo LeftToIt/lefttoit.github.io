@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/prize-draw-finder/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Where can I find free prize draws?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It lists free draws after reading the rules. You enter yourself.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/prize-draw-finder/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [ASA: CAP Code promotion rules](https://www.asa.org.uk/type/non_broadcast/code_section/08.html)
 
 ## What will my assistant do?
 

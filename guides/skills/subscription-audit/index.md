@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/subscription-audit/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # What subscriptions am I paying for and not using?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It lists what you pay for on repeat and helps cancel the ones you pick.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/subscription-audit/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: New subscription rules](https://www.gov.uk/government/publications/subscription-contracts)
 
 ## What will my assistant do?
 

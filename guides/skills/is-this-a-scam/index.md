@@ -15,6 +15,8 @@ Paste it into a chat, then add your details. [Or add the download to Claude or G
 
 Know someone who needs this?
 
+Official source, read 26 December 2026: [GOV.UK: Report suspicious emails and texts](https://www.gov.uk/report-suspicious-emails-websites-phishing)
+
 ## What will my assistant do?
 
 Say whether a message looks like a scam, why, how to check it safely, and where to report it. Read only.

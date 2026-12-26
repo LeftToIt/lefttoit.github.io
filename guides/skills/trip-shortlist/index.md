@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/trip-shortlist/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # What will this hotel or hire car really cost?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It shortlists three with fees, deposit and cancellation dates. You book.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/trip-shortlist/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: CMA price transparency rules](https://www.gov.uk/government/publications/price-transparency-cma209/providing-clear-and-accurate-information-about-prices-summary)
 
 ## What will my assistant do?
 

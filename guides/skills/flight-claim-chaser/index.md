@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/flight-claim-chaser/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # The airline won't pay my delay claim: what next?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks the reason they gave and drafts the free next step.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/flight-claim-chaser/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [CAA: Take your complaint to ADR](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/)
 
 ## What will my assistant do?
 

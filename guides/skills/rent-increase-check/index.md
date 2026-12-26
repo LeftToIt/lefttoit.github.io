@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/rent-increase-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Is my rent increase allowed?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks the notice, the dates and how to challenge it.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/rent-increase-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Challenge a rent increase (England)](https://www.gov.uk/guidance/apply-for-an-open-market-rent-determination)
 
 ## What will my assistant do?
 

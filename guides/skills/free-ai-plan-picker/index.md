@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/free-ai-plan-picker/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Do I need to pay for an AI assistant?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks whether a free plan covers what you actually do.
 
@@ -42,7 +42,7 @@ Facts to know (Left To It read these on 22 December 2026, re-read before quoting
 **ChatGPT** (chatgpt.com/pricing, help.openai.com)
 
 - Free (£0): unlimited everyday text chats; limits on uploads, images, voice, deep research, memory and Codex. Ads may appear in some countries.
-- Free and Go can create scheduled tasks: up to 3 active, at most once a day, in a rough time window. Tasks set off by a new email need Plus or above. Plus allows up to 5 active scheduled tasks.
+- **Scheduled tasks on Free: OpenAI's own pages disagree** (both read 26 December 2026). Its help page says Free and Go can create them: up to 3 active, at most once a day, in a rough time window. Its pricing table says no for Free and yes for Go. Say so, and have them check that Free lets them create one before relying on it or paying for Go. Tasks set off by a new email need Plus or above. Plus allows up to 5 active scheduled tasks.
 - Go £7 a month: more of the above. Plus £20 a month: Dots (a proactive assistant), expanded deep research, projects and scheduled tasks.
 
 **Gemini** (gemini.google/gb/subscriptions, support.google.com)
@@ -112,7 +112,7 @@ Match the person's real tasks to the free plans first. Suggest paying only when 
 
 **ChatGPT** (chatgpt.com/pricing, help.openai.com)
 - Free (£0): unlimited everyday text chats; limits on uploads, images, voice, deep research, memory and Codex. Ads may appear in some countries.
-- Free and Go can create scheduled tasks: up to 3 active, at most once a day, in a rough time window. Tasks set off by a new email need Plus or above. Plus allows up to 5 active scheduled tasks.
+- **Scheduled tasks on Free: OpenAI's own pages disagree** (both read 26 December 2026). Its help page says Free and Go can create them: up to 3 active, at most once a day, in a rough time window. Its pricing table says no for Free and yes for Go. Say so, and have them check that Free lets them create one before relying on it or paying for Go. Tasks set off by a new email need Plus or above. Plus allows up to 5 active scheduled tasks.
 - Go £7 a month: more of the above. Plus £20 a month: Dots (a proactive assistant), expanded deep research, projects and scheduled tasks.
 
 **Gemini** (gemini.google/gb/subscriptions, support.google.com)

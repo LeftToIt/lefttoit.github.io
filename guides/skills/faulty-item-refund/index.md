@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/faulty-item-refund/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Can I get a refund for a faulty item?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It works out your legal remedy and drafts the letter to the seller.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/faulty-item-refund/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Consumer Rights Act: 30-day rejection](https://www.legislation.gov.uk/ukpga/2015/15/section/22)
 
 ## What will my assistant do?
 

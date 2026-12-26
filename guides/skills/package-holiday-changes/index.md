@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/package-holiday-changes/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # My package holiday was changed: what are my rights?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It sets out your choices, what you can get back and drafts the reply.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/package-holiday-changes/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Citizens Advice: Cancelling a package holiday](https://www.citizensadvice.org.uk/consumer/holiday-cancellations-and-compensation/cancelling-a-package-holiday/)
 
 ## What will my assistant do?
 

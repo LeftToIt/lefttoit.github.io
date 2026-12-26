@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/small-claim-letter/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I write a letter before small claims?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It drafts the letter, with the sum, the proof and the reply date.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/small-claim-letter/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Citizens Advice: Making a small claim](https://www.citizensadvice.org.uk/law-and-courts/legal-system/small-claims/making-a-small-claim/)
 
 ## What will my assistant do?
 

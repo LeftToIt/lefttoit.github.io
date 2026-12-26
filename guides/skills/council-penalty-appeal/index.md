@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/council-penalty-appeal/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Can I fight this council parking or bus lane fine?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It works out the dates and the grounds, then drafts the free challenge.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/council-penalty-appeal/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Challenge a parking ticket](https://www.gov.uk/parking-tickets/challenging-a-ticket)
 
 ## What will my assistant do?
 

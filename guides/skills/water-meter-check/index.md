@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/water-meter-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Would a water meter save me money?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It weighs up a meter, whether you can switch back, and drafts the request.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/water-meter-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Citizens Advice: Changing to a water meter](https://www.citizensadvice.org.uk/consumer/water/paying-your-water-bill/changing-to-a-water-meter/)
 
 ## What will my assistant do?
 

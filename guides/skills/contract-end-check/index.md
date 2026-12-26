@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/contract-end-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # When does my broadband or mobile contract end?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It finds end dates and price rises, then drafts a message to haggle or leave.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/contract-end-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Ofcom: In or out of contract?](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out)
 
 ## What will my assistant do?
 

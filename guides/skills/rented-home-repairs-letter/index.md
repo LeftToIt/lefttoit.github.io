@@ -15,6 +15,8 @@ Paste it into a chat, then add your details. [Or add the download to Claude or G
 
 Know someone who needs this?
 
+Official source, read 26 December 2026: [GOV.UK: Private renting repairs (England)](https://www.gov.uk/private-renting/repairs)
+
 ## What will my assistant do?
 
 Turn what the person shows you into a short, factual repair letter, a dated log and a chase date. General information, not legal advice. Send nothing until they say "go".

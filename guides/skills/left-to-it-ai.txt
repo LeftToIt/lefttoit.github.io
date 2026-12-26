@@ -196,7 +196,7 @@ Match the person's real tasks to the free plans first. Suggest paying only when 
 
 **ChatGPT** (chatgpt.com/pricing, help.openai.com)
 - Free (£0): unlimited everyday text chats; limits on uploads, images, voice, deep research, memory and Codex. Ads may appear in some countries.
-- Free and Go can create scheduled tasks: up to 3 active, at most once a day, in a rough time window. Tasks set off by a new email need Plus or above. Plus allows up to 5 active scheduled tasks.
+- **Scheduled tasks on Free: OpenAI's own pages disagree** (both read 26 December 2026). Its help page says Free and Go can create them: up to 3 active, at most once a day, in a rough time window. Its pricing table says no for Free and yes for Go. Say so, and have them check that Free lets them create one before relying on it or paying for Go. Tasks set off by a new email need Plus or above. Plus allows up to 5 active scheduled tasks.
 - Go £7 a month: more of the above. Plus £20 a month: Dots (a proactive assistant), expanded deep research, projects and scheduled tasks.
 
 **Gemini** (gemini.google/gb/subscriptions, support.google.com)
@@ -272,7 +272,7 @@ Write one prompt the person can paste into their assistant. You write the prompt
 
 - Anthropic says XML-style tags help Claude read a complex prompt without confusion (platform.claude.com, prompting best practices).
 - Google says to type `@` and pick the service to use Gmail and other Google apps in Gemini, with History turned on (support.google.com/gemini).
-- ChatGPT's free plan can create scheduled tasks, up to 3 active, at most once a day each (help.openai.com). Claude's scheduled tasks need a paid plan (support.claude.com).
+- ChatGPT's free plan: OpenAI's help page says it can create scheduled tasks, up to 3 active, at most once a day each, but its pricing table says it cannot (both read 26 December 2026). Tell them to check that it lets them create one. Claude's scheduled tasks need a paid plan (support.claude.com).
 - Meta says Muse is free to use in the UK for people aged 18 and over, with paid plans for more use, and asks before actions such as sending an email or buying (Meta's own news site).
 
 ## Rules

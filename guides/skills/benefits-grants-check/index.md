@@ -15,6 +15,8 @@ Paste it into a chat, then add your details. [Or add the download to Claude or G
 
 Know someone who needs this?
 
+Official source, read 26 December 2026: [GOV.UK: Benefits calculators](https://www.gov.uk/benefits-calculators)
+
 ## What will my assistant do?
 
 Gather a few facts, list what the person **may** be able to get with the reason and what is still unknown, and point them to the official calculator and claim page. You never decide anyone is entitled. Claim nothing until they say "go".

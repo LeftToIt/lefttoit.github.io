@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/council-tax-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Am I paying too much council tax?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks for missing discounts and a high band, and explains the risk of challenging.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/council-tax-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Who pays Council Tax](https://www.gov.uk/council-tax/who-has-to-pay)
 
 ## What will my assistant do?
 

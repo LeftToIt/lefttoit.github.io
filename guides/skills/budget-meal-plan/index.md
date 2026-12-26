@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/budget-meal-plan/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # What can I cook this week on my budget?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It plans dinners from what you have and prices the shopping list.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/budget-meal-plan/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Use-by and best before dates](https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates)
 
 ## What will my assistant do?
 

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/complaint-chaser/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # When can I take a complaint to the ombudsman?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It works out the date and drafts the chase or escalation.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/complaint-chaser/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Financial Ombudsman: Complaint time limits](https://www.financial-ombudsman.org.uk/consumers/complaints-can-help/expect/time-limits)
 
 ## What will my assistant do?
 

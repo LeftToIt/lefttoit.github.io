@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/self-assessment-january-pack/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # What do I need for my January tax return?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It gathers the figures, the gaps and the dates, ready for you to file.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/self-assessment-january-pack/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Self Assessment deadlines](https://www.gov.uk/self-assessment-tax-returns/deadlines)
 
 ## What will my assistant do?
 

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/car-insurance-renewal-brief/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # My car insurance has gone up: what now?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It makes a like-for-like quote checklist and drafts a haggle message.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/car-insurance-renewal-brief/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [FCA: Home and motor renewal price rules](https://www.fca.org.uk/news/press-releases/fca-confirms-measures-protect-customers-loyalty-penalty-home-motor-insurance-markets)
 
 ## What will my assistant do?
 

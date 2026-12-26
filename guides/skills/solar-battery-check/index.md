@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/solar-battery-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Is my solar and battery actually paying off?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It looks for missed export payments, costly charging and faults.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/solar-battery-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Smart Export Guarantee](https://www.gov.uk/government/publications/smart-export-guarantee-seg-earn-money-for-exporting-the-renewable-electricity-you-have-generated)
 
 ## What will my assistant do?
 

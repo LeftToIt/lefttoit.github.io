@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/after-a-death-admin/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Who do I need to tell when someone dies?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It lists what to do first, who to tell and what can wait.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/after-a-death-admin/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: What to do when someone dies](https://www.gov.uk/when-someone-dies)
 
 ## What will my assistant do?
 

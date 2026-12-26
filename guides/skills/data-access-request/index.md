@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/data-access-request/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I get the data a company holds on me?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It drafts the free request and notes when the reply is due.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/data-access-request/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [ICO: Getting copies of your information](https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/)
 
 ## What will my assistant do?
 

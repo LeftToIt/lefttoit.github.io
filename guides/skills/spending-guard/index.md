@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/spending-guard/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I stop my AI spending money without asking?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 Spending limits, a clear yes for each purchase and scam checks before paying.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/spending-guard/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [PSR: Bank transfer scam refunds](https://www.psr.org.uk/information-for-consumers/app-fraud-reimbursement-protections/)
 
 ## What will my assistant do?
 

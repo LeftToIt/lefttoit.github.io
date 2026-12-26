@@ -9204,7 +9204,7 @@ The problem
 ## Which assistant can do this?
 
 - **Muse,** Meta's assistant, is in the UK for people aged 18 and over, free for most everyday use (Meta's UK launch announcement, checked 22 Dec 2026). You can connect your email, and [ask for reminders in the chat](https://www.meta.com/help/superintelligence/1484325780075655/).
-- **ChatGPT:** it can search your email if you connect Gmail, but [whether you can depends on your plan and region](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt) (checked 22 Dec 2026), so look in Settings, then Plugins. On the free plan, [scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) work, but only 3 can be active (checked 22 Dec 2026). Use the monthly check in step 3 instead of one reminder per card.
+- **ChatGPT:** it can search your email if you connect Gmail, but [whether you can depends on your plan and region](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt) (checked 22 Dec 2026), so look in Settings, then Plugins. OpenAI's own pages disagree on whether the free plan can set reminders: its [help page](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) says yes, up to 3 at once, and its [price page](https://chatgpt.com/pricing/) says no (checked 26 Dec 2026). Check that yours is really set. If not, put the dates in your phone's calendar.
 - **Claude:** the free plan can [search Gmail](https://claude.com/docs/connectors/google/gmail), but [scheduled tasks](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) need a paid plan (checked 22 Dec 2026). On free, put the dates in your phone's calendar yourself.
 - **Gemini:** on a personal account it can [search Gmail](https://support.google.com/gemini/answer/15229592?hl=en-GB) once Google Workspace is connected, with Gemini's History setting and Gmail's smart features on. Google is adding [schedules](https://support.google.com/gemini/answer/16316416?hl=en-GB) gradually, so yours may not have them yet. Neither page says whether you need a paid plan (checked 22 Dec 2026).
 
@@ -25154,11 +25154,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/after-a-death-admin/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Who do I need to tell when someone dies?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It lists what to do first, who to tell and what can wait.
 
@@ -25169,6 +25169,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/after-a-death-admin/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: What to do when someone dies](https://www.gov.uk/when-someone-dies)
 
 ## What will my assistant do?
 
@@ -25363,11 +25365,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/attendance-allowance-form/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I fill in the Attendance Allowance form?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It helps you put day and night care needs into plain words.
 
@@ -25378,6 +25380,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/attendance-allowance-form/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: How to claim Attendance Allowance](https://www.gov.uk/attendance-allowance/how-to-claim)
 
 ## What will my assistant do?
 
@@ -25673,11 +25677,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/benefit-decision-challenge/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I challenge a benefit decision?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It gives the last day to ask and drafts the reasons in your words.
 
@@ -25688,6 +25692,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/benefit-decision-challenge/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Challenge a benefit decision](https://www.gov.uk/mandatory-reconsideration)
 
 ## What will my assistant do?
 
@@ -25867,6 +25873,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/benefits-grants-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Benefits calculators](https://www.gov.uk/benefits-calculators)
 
 ## What will my assistant do?
 
@@ -26217,11 +26225,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/broadband-compensation-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Am I owed compensation for a broadband fault?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It works out what the automatic scheme should have paid and drafts the chase.
 
@@ -26232,6 +26240,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/broadband-compensation-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Ofcom: Automatic compensation](https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know)
 
 ## What will my assistant do?
 
@@ -26372,11 +26382,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/budget-meal-plan/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # What can I cook this week on my budget?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It plans dinners from what you have and prices the shopping list.
 
@@ -26387,6 +26397,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/budget-meal-plan/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Use-by and best before dates](https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates)
 
 ## What will my assistant do?
 
@@ -26533,11 +26545,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/car-insurance-renewal-brief/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # My car insurance has gone up: what now?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It makes a like-for-like quote checklist and drafts a haggle message.
 
@@ -26548,6 +26560,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/car-insurance-renewal-brief/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [FCA: Home and motor renewal price rules](https://www.fca.org.uk/news/press-releases/fca-confirms-measures-protect-customers-loyalty-penalty-home-motor-insurance-markets)
 
 ## What will my assistant do?
 
@@ -26688,11 +26702,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/carers-allowance-earnings-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Am I earning too much for Carer's Allowance?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It works out your weekly figure and warns you before you go over.
 
@@ -26703,6 +26717,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/carers-allowance-earnings-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Carer's Allowance eligibility](https://www.gov.uk/carers-allowance/eligibility)
 
 ## What will my assistant do?
 
@@ -26845,11 +26861,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/complaint-chaser/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # When can I take a complaint to the ombudsman?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It works out the date and drafts the chase or escalation.
 
@@ -26860,6 +26876,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/complaint-chaser/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Financial Ombudsman: Complaint time limits](https://www.financial-ombudsman.org.uk/consumers/complaints-can-help/expect/time-limits)
 
 ## What will my assistant do?
 
@@ -27013,11 +27031,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/contract-end-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # When does my broadband or mobile contract end?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It finds end dates and price rises, then drafts a message to haggle or leave.
 
@@ -27028,6 +27046,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/contract-end-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Ofcom: In or out of contract?](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out)
 
 ## What will my assistant do?
 
@@ -27176,11 +27196,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/council-penalty-appeal/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Can I fight this council parking or bus lane fine?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It works out the dates and the grounds, then drafts the free challenge.
 
@@ -27191,6 +27211,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/council-penalty-appeal/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Challenge a parking ticket](https://www.gov.uk/parking-tickets/challenging-a-ticket)
 
 ## What will my assistant do?
 
@@ -27364,11 +27386,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/council-tax-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Am I paying too much council tax?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks for missing discounts and a high band, and explains the risk of challenging.
 
@@ -27379,6 +27401,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/council-tax-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Who pays Council Tax](https://www.gov.uk/council-tax/who-has-to-pay)
 
 ## What will my assistant do?
 
@@ -27535,11 +27559,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/data-access-request/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I get the data a company holds on me?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It drafts the free request and notes when the reply is due.
 
@@ -27550,6 +27574,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/data-access-request/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [ICO: Getting copies of your information](https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/)
 
 ## What will my assistant do?
 
@@ -27678,11 +27704,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/delay-repay-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Can I get money back for a late train?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks recent journeys against each train firm's rules and prepares the claims.
 
@@ -27693,6 +27719,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/delay-repay-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [National Rail: Delay Repay and refunds](https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/)
 
 ## What will my assistant do?
 
@@ -27811,11 +27839,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/delay-repay-monthly-task/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I stop missing Delay Repay claims?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It sets up a repeating check for late trains and drafts claims for you to approve.
 
@@ -27826,6 +27854,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/delay-repay-monthly-task/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [National Rail: Delay Repay and refunds](https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/)
 
 ## What will my assistant do?
 
@@ -27863,7 +27893,7 @@ Facts to know (Left To It read these on 22 December 2026, re-read before quoting
 - LNER (lner.co.uk): 30 minutes or more; claim within 28 days of travel. 30 to 59 minutes pays 50% of a single, or 50% of the delayed part (outward or return) of a return ticket. 60 to 119 minutes pays 100% of a single, or 100% of the delayed part of a return. 120 minutes or more on a return: read LNER's page, as its pages word it differently.
 - A return ticket with any other company: read that company's return rate. Do not ask them for a single fare they never bought, and give no amount until you have read the rate.
 - Train cancelled or delayed and they did not travel: that is a refund from whoever sold the ticket, with no admin fee, not Delay Repay (nationalrail.co.uk).
-- Scheduling: ChatGPT's free plan can create up to 3 active scheduled tasks, at most daily (help.openai.com). Claude's need a paid plan (support.claude.com). Gemini's need History on and were still rolling out (support.google.com). Meta says Muse keeps working after you close the app (Meta's own news site).
+- Scheduling: OpenAI's help page says ChatGPT's free plan can create up to 3 active scheduled tasks, at most daily, but its pricing table says it cannot (both read 26 December 2026), so have them check that it lets them create one. Claude's need a paid plan (support.claude.com). Gemini's need History on and were still rolling out (support.google.com). Meta says Muse keeps working after you close the app (Meta's own news site).
 
 ## Will it act without asking me?
 
@@ -27921,7 +27951,7 @@ Every Monday, look for train journeys in my email from the last 28 days. Skip an
 - LNER (lner.co.uk): 30 minutes or more; claim within 28 days of travel. 30 to 59 minutes pays 50% of a single, or 50% of the delayed part (outward or return) of a return ticket. 60 to 119 minutes pays 100% of a single, or 100% of the delayed part of a return. 120 minutes or more on a return: read LNER's page, as its pages word it differently.
 - A return ticket with any other company: read that company's return rate. Do not ask them for a single fare they never bought, and give no amount until you have read the rate.
 - Train cancelled or delayed and they did not travel: that is a refund from whoever sold the ticket, with no admin fee, not Delay Repay (nationalrail.co.uk).
-- Scheduling: ChatGPT's free plan can create up to 3 active scheduled tasks, at most daily (help.openai.com). Claude's need a paid plan (support.claude.com). Gemini's need History on and were still rolling out (support.google.com). Meta says Muse keeps working after you close the app (Meta's own news site).
+- Scheduling: OpenAI's help page says ChatGPT's free plan can create up to 3 active scheduled tasks, at most daily, but its pricing table says it cannot (both read 26 December 2026), so have them check that it lets them create one. Claude's need a paid plan (support.claude.com). Gemini's need History on and were still rolling out (support.google.com). Meta says Muse keeps working after you close the app (Meta's own news site).
 
 ## Rules
 
@@ -27986,11 +28016,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/deposit-protection-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I get my rental deposit back?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks the deposit was protected and drafts the claim or dispute.
 
@@ -28001,6 +28031,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/deposit-protection-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Tenancy deposit protection](https://www.gov.uk/tenancy-deposit-protection)
 
 ## What will my assistant do?
 
@@ -28166,11 +28198,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/energy-catch-up-bill-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Do I have to pay this energy catch-up bill?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks the 12-month back-billing rule and drafts the complaint.
 
@@ -28181,6 +28213,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/energy-catch-up-bill-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Citizens Advice: Energy back-billing rules](https://www.citizensadvice.org.uk/consumer/energy/energy-supply/problems-with-your-energy-bill/you-havent-received-a-gas-or-electricity-bill-in-a-while/)
 
 ## What will my assistant do?
 
@@ -28337,11 +28371,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/energy-compensation-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Does my energy supplier owe me compensation?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It looks for missed supplier deadlines and drafts the request.
 
@@ -28352,6 +28386,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/energy-compensation-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Ofgem: Switching delays and compensation](https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/switch-your-home-energy-supplier)
 
 ## What will my assistant do?
 
@@ -28527,11 +28563,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/energy-tariff-brief/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Is my energy tariff still any good?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It compares gas and electricity separately from your own bills, with every sum shown.
 
@@ -28542,6 +28578,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/energy-tariff-brief/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Citizens Advice: Switching energy supplier](https://www.citizensadvice.org.uk/consumer/energy/energy-supply/get-a-better-energy-deal/switching-energy-supplier/)
 
 ## What will my assistant do?
 
@@ -28787,11 +28825,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/faulty-item-refund/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Can I get a refund for a faulty item?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It works out your legal remedy and drafts the letter to the seller.
 
@@ -28802,6 +28840,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/faulty-item-refund/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Consumer Rights Act: 30-day rejection](https://www.legislation.gov.uk/ukpga/2015/15/section/22)
 
 ## What will my assistant do?
 
@@ -28952,11 +28992,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/find-money-owed/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # What money am I owed that I never chased?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It finds missed refunds and credit, drafts the chase, and names the free finders for old pensions and accounts.
 
@@ -28967,6 +29007,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/find-money-owed/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Find a lost pension](https://www.gov.uk/find-pension-contact-details)
 
 ## What will my assistant do?
 
@@ -29077,11 +29119,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/flexible-working-request/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I ask for flexible working?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks your right to ask and drafts the request.
 
@@ -29092,6 +29134,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/flexible-working-request/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Flexible working](https://www.gov.uk/flexible-working)
 
 ## What will my assistant do?
 
@@ -29242,11 +29286,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/flight-claim-chaser/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # The airline won't pay my delay claim: what next?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks the reason they gave and drafts the free next step.
 
@@ -29257,6 +29301,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/flight-claim-chaser/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [CAA: Take your complaint to ADR](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/)
 
 ## What will my assistant do?
 
@@ -29409,11 +29455,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/flight-delay-claim-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Is my delayed flight owed compensation?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks past flights against UK rules and prepares the claim, with no claims firm.
 
@@ -29424,6 +29470,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/flight-delay-claim-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [CAA: Flight delay compensation](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/)
 
 ## What will my assistant do?
 
@@ -29548,11 +29596,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/free-ai-plan-picker/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Do I need to pay for an AI assistant?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks whether a free plan covers what you actually do.
 
@@ -29591,7 +29639,7 @@ Facts to know (Left To It read these on 22 December 2026, re-read before quoting
 **ChatGPT** (chatgpt.com/pricing, help.openai.com)
 
 - Free (£0): unlimited everyday text chats; limits on uploads, images, voice, deep research, memory and Codex. Ads may appear in some countries.
-- Free and Go can create scheduled tasks: up to 3 active, at most once a day, in a rough time window. Tasks set off by a new email need Plus or above. Plus allows up to 5 active scheduled tasks.
+- **Scheduled tasks on Free: OpenAI's own pages disagree** (both read 26 December 2026). Its help page says Free and Go can create them: up to 3 active, at most once a day, in a rough time window. Its pricing table says no for Free and yes for Go. Say so, and have them check that Free lets them create one before relying on it or paying for Go. Tasks set off by a new email need Plus or above. Plus allows up to 5 active scheduled tasks.
 - Go £7 a month: more of the above. Plus £20 a month: Dots (a proactive assistant), expanded deep research, projects and scheduled tasks.
 
 **Gemini** (gemini.google/gb/subscriptions, support.google.com)
@@ -29661,7 +29709,7 @@ Match the person's real tasks to the free plans first. Suggest paying only when 
 
 **ChatGPT** (chatgpt.com/pricing, help.openai.com)
 - Free (£0): unlimited everyday text chats; limits on uploads, images, voice, deep research, memory and Codex. Ads may appear in some countries.
-- Free and Go can create scheduled tasks: up to 3 active, at most once a day, in a rough time window. Tasks set off by a new email need Plus or above. Plus allows up to 5 active scheduled tasks.
+- **Scheduled tasks on Free: OpenAI's own pages disagree** (both read 26 December 2026). Its help page says Free and Go can create them: up to 3 active, at most once a day, in a rough time window. Its pricing table says no for Free and yes for Go. Say so, and have them check that Free lets them create one before relying on it or paying for Go. Tasks set off by a new email need Plus or above. Plus allows up to 5 active scheduled tasks.
 - Go £7 a month: more of the above. Plus £20 a month: Dots (a proactive assistant), expanded deep research, projects and scheduled tasks.
 
 **Gemini** (gemini.google/gb/subscriptions, support.google.com)
@@ -29744,11 +29792,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/household-renewals-calendar/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I stop missing renewal dates?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It builds one dated calendar with reminders early enough to act.
 
@@ -29759,6 +29807,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/household-renewals-calendar/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Getting an MOT](https://www.gov.uk/getting-an-mot)
 
 ## What will my assistant do?
 
@@ -29921,6 +29971,8 @@ Paste it into a chat, then add your details. [Or add the download to Claude or G
 
 Know someone who needs this?
 
+Official source, read 26 December 2026: [GOV.UK: Report suspicious emails and texts](https://www.gov.uk/report-suspicious-emails-websites-phishing)
+
 ## What will my assistant do?
 
 Say whether a message looks like a scam, why, how to check it safely, and where to report it. Read only.
@@ -30046,11 +30098,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/job-application-helper/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I make my CV fit this job?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It matches your real experience to the advert, with nothing made up.
 
@@ -30061,6 +30113,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/job-application-helper/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [National Careers Service: CV sections](https://nationalcareers.service.gov.uk/careers-advice/cv-sections)
 
 ## What will my assistant do?
 
@@ -30218,11 +30272,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/making-tax-digital-ready/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Do I have to do Making Tax Digital?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks your income against the limits and says from when.
 
@@ -30233,6 +30287,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/making-tax-digital-ready/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Check if Making Tax Digital applies](https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax)
 
 ## What will my assistant do?
 
@@ -30393,11 +30449,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/marriage-allowance-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Can we claim Marriage Allowance?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks who can claim, which years and how.
 
@@ -30408,6 +30464,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/marriage-allowance-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Marriage Allowance](https://www.gov.uk/marriage-allowance)
 
 ## What will my assistant do?
 
@@ -30554,11 +30612,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/moving-house-checklist/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Who do I tell when I move house?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It builds a dated to-do list and drafts the messages.
 
@@ -30569,6 +30627,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/moving-house-checklist/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Change driving licence address](https://www.gov.uk/change-address-driving-licence)
 
 ## What will my assistant do?
 
@@ -30713,11 +30773,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/official-letter-decoder/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # What does this official letter want from me?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It says what the letter means, what to do and the last day to do it.
 
@@ -30728,6 +30788,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/official-letter-decoder/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Challenge a benefit decision](https://www.gov.uk/mandatory-reconsideration)
 
 ## What will my assistant do?
 
@@ -30868,11 +30930,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/old-accounts-sweep/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Which old accounts still hold my details?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It finds them from your emails and helps close the ones you choose.
 
@@ -30883,6 +30945,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/old-accounts-sweep/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [ICO: Your right to deletion](https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted/)
 
 ## What will my assistant do?
 
@@ -31017,11 +31081,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/package-holiday-changes/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # My package holiday was changed: what are my rights?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It sets out your choices, what you can get back and drafts the reply.
 
@@ -31032,6 +31096,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/package-holiday-changes/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Citizens Advice: Cancelling a package holiday](https://www.citizensadvice.org.uk/consumer/holiday-cancellations-and-compensation/cancelling-a-package-holiday/)
 
 ## What will my assistant do?
 
@@ -31210,11 +31276,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/parcel-claim/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Who pays when a parcel goes missing?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It works out whether the shop or the courier owes you, and the last day to claim.
 
@@ -31225,6 +31291,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/parcel-claim/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Citizens Advice: Parcel not arrived](https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/if-something-you-ordered-hasnt-been-delivered/)
 
 ## What will my assistant do?
 
@@ -31409,11 +31477,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/parking-charge-appeal/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Do I have to pay this private parking charge?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks the notice against the rules and drafts the free appeal.
 
@@ -31424,6 +31492,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/parking-charge-appeal/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Private Parking Code of Practice](https://www.gov.uk/government/publications/private-parking-code-of-practice/private-parking-code-of-practice)
 
 ## What will my assistant do?
 
@@ -31610,11 +31680,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/pip-form-helper/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I fill in the PIP form?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It helps you describe your bad days clearly, using only what you tell it.
 
@@ -31625,6 +31695,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/pip-form-helper/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: How to claim PIP](https://www.gov.uk/pip/how-to-claim)
 
 ## What will my assistant do?
 
@@ -31781,11 +31853,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/prescription-prepayment-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Would a prescription certificate save me money?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It compares paying per item with a prepayment certificate.
 
@@ -31796,6 +31868,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/prescription-prepayment-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [NHSBSA: Prescription prepayment certificates](https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/nhs-prescription-prepayment-certificate-ppc)
 
 ## What will my assistant do?
 
@@ -31930,11 +32004,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/price-drop-claim/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # The price dropped after I bought: can I claim?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks the shop price promise or cancel and rebuy, then drafts the request.
 
@@ -31945,6 +32019,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/price-drop-claim/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Returns rules shops must follow](https://www.gov.uk/accepting-returns-and-giving-refunds)
 
 ## What will my assistant do?
 
@@ -32077,11 +32153,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/prize-draw-finder/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Where can I find free prize draws?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It lists free draws after reading the rules. You enter yourself.
 
@@ -32092,6 +32168,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/prize-draw-finder/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [ASA: CAP Code promotion rules](https://www.asa.org.uk/type/non_broadcast/code_section/08.html)
 
 ## What will my assistant do?
 
@@ -32222,11 +32300,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/prompt-maker/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # What should I ask my AI to do?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It turns a household task into a prompt with clear limits.
 
@@ -32280,7 +32358,7 @@ Facts to know (Left To It read these on 22 December 2026, re-read before quoting
 
 - Anthropic says XML-style tags help Claude read a complex prompt without confusion (platform.claude.com, prompting best practices).
 - Google says to type `@` and pick the service to use Gmail and other Google apps in Gemini, with History turned on (support.google.com/gemini).
-- ChatGPT's free plan can create scheduled tasks, up to 3 active, at most once a day each (help.openai.com). Claude's scheduled tasks need a paid plan (support.claude.com).
+- ChatGPT's free plan: OpenAI's help page says it can create scheduled tasks, up to 3 active, at most once a day each, but its pricing table says it cannot (both read 26 December 2026). Tell them to check that it lets them create one. Claude's scheduled tasks need a paid plan (support.claude.com).
 - Meta says Muse is free to use in the UK for people aged 18 and over, with paid plans for more use, and asks before actions such as sending an email or buying (Meta's own news site).
 
 ## Will it act without asking me?
@@ -32341,7 +32419,7 @@ Write one prompt the person can paste into their assistant. You write the prompt
 
 - Anthropic says XML-style tags help Claude read a complex prompt without confusion (platform.claude.com, prompting best practices).
 - Google says to type `@` and pick the service to use Gmail and other Google apps in Gemini, with History turned on (support.google.com/gemini).
-- ChatGPT's free plan can create scheduled tasks, up to 3 active, at most once a day each (help.openai.com). Claude's scheduled tasks need a paid plan (support.claude.com).
+- ChatGPT's free plan: OpenAI's help page says it can create scheduled tasks, up to 3 active, at most once a day each, but its pricing table says it cannot (both read 26 December 2026). Tell them to check that it lets them create one. Claude's scheduled tasks need a paid plan (support.claude.com).
 - Meta says Muse is free to use in the UK for people aged 18 and over, with paid plans for more use, and asks before actions such as sending an email or buying (Meta's own news site).
 
 ## Rules
@@ -32407,11 +32485,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/redundancy-pay-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How much redundancy pay should I get?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It works out the legal minimum, notice pay and the claim dates.
 
@@ -32422,6 +32500,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/redundancy-pay-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Statutory redundancy pay](https://www.gov.uk/redundancy-your-rights/redundancy-pay)
 
 ## What will my assistant do?
 
@@ -32596,11 +32676,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/renewal-radar/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Which of my contracts renews soon?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It lists end dates and prices, then drafts the message asking for a better deal.
 
@@ -32611,6 +32691,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/renewal-radar/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Citizens Advice: Switching energy supplier](https://www.citizensadvice.org.uk/consumer/energy/energy-supply/get-a-better-energy-deal/switching-energy-supplier/)
 
 ## What will my assistant do?
 
@@ -32721,11 +32803,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/rent-increase-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Is my rent increase allowed?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks the notice, the dates and how to challenge it.
 
@@ -32736,6 +32818,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/rent-increase-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Challenge a rent increase (England)](https://www.gov.uk/guidance/apply-for-an-open-market-rent-determination)
 
 ## What will my assistant do?
 
@@ -32912,6 +32996,8 @@ Paste it into a chat, then add your details. [Or add the download to Claude or G
 
 Know someone who needs this?
 
+Official source, read 26 December 2026: [GOV.UK: Private renting repairs (England)](https://www.gov.uk/private-renting/repairs)
+
 ## What will my assistant do?
 
 Turn what the person shows you into a short, factual repair letter, a dated log and a chase date. General information, not legal advice. Send nothing until they say "go".
@@ -33084,11 +33170,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/returns-window-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # What can I still return, and by when?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It lists recent buys with last return dates and drafts the message.
 
@@ -33099,6 +33185,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/returns-window-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Returns rules shops must follow](https://www.gov.uk/accepting-returns-and-giving-refunds)
 
 ## What will my assistant do?
 
@@ -33258,11 +33346,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/sale-price-check/
-Updated: 2026-12-24
+Updated: 2026-12-26
 
 # Is this sale price a real discount?
 
-Updated 24 Dec 2026
+Updated 26 Dec 2026
 
 It checks price history you have, then says buy, wait, skip or can't tell.
 
@@ -33273,6 +33361,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/sale-price-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Trading Standards: Pricing practices guidance](https://www.businesscompanion.info/en/guidance-for-traders-on-pricing-practices)
 
 ## What will my assistant do?
 
@@ -33532,11 +33622,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/self-assessment-january-pack/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # What do I need for my January tax return?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It gathers the figures, the gaps and the dates, ready for you to file.
 
@@ -33547,6 +33637,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/self-assessment-january-pack/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Self Assessment deadlines](https://www.gov.uk/self-assessment-tax-returns/deadlines)
 
 ## What will my assistant do?
 
@@ -33757,11 +33849,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/side-income-tax-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Do I need to tell HMRC about my side income?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It adds up sales and side income by tax year against the trading allowance.
 
@@ -33772,6 +33864,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/side-income-tax-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: £1,000 trading allowance](https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income)
 
 ## What will my assistant do?
 
@@ -33924,11 +34018,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/sign-up-bonus-finder/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Which sign-up bonuses can I still get?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks offer terms. Bank, card, investing and insurance offers are left out.
 
@@ -33939,6 +34033,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/sign-up-bonus-finder/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [ASA: Promotion rules (CAP Code)](https://www.asa.org.uk/type/non_broadcast/code_section/08.html)
 
 ## What will my assistant do?
 
@@ -34067,11 +34163,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/simple-assessment-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Is this Simple Assessment tax bill right?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It checks HMRC's sums against your papers and gives the date to query it.
 
@@ -34082,6 +34178,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/simple-assessment-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Simple Assessment bills](https://www.gov.uk/simple-assessment)
 
 ## What will my assistant do?
 
@@ -34244,11 +34342,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/small-claim-letter/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I write a letter before small claims?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It drafts the letter, with the sum, the proof and the reply date.
 
@@ -34259,6 +34357,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/small-claim-letter/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Citizens Advice: Making a small claim](https://www.citizensadvice.org.uk/law-and-courts/legal-system/small-claims/making-a-small-claim/)
 
 ## What will my assistant do?
 
@@ -34409,11 +34509,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/solar-battery-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Is my solar and battery actually paying off?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It looks for missed export payments, costly charging and faults.
 
@@ -34424,6 +34524,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/solar-battery-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Smart Export Guarantee](https://www.gov.uk/government/publications/smart-export-guarantee-seg-earn-money-for-exporting-the-renewable-electricity-you-have-generated)
 
 ## What will my assistant do?
 
@@ -34558,11 +34660,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/spending-guard/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I stop my AI spending money without asking?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 Spending limits, a clear yes for each purchase and scam checks before paying.
 
@@ -34573,6 +34675,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/spending-guard/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [PSR: Bank transfer scam refunds](https://www.psr.org.uk/information-for-consumers/app-fraud-reimbursement-protections/)
 
 ## What will my assistant do?
 
@@ -34836,11 +34940,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/standby-power-cost/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # What does standby cost me a year?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It turns plug or meter readings and your unit rate into a yearly cost.
 
@@ -34851,6 +34955,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/standby-power-cost/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Ofgem: Price cap unit rates](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges)
 
 ## What will my assistant do?
 
@@ -34981,11 +35087,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/subscription-audit/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # What subscriptions am I paying for and not using?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It lists what you pay for on repeat and helps cancel the ones you pick.
 
@@ -34996,6 +35102,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/subscription-audit/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: New subscription rules](https://www.gov.uk/government/publications/subscription-contracts)
 
 ## What will my assistant do?
 
@@ -35126,11 +35234,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/tax-code-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Is my tax code right?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It explains the code, flags problems and shows how to fix it on GOV.UK.
 
@@ -35141,6 +35249,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/tax-code-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: What your tax code means](https://www.gov.uk/tax-codes/what-your-tax-code-means)
 
 ## What will my assistant do?
 
@@ -35298,11 +35408,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/trip-shortlist/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # What will this hotel or hire car really cost?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It shortlists three with fees, deposit and cancellation dates. You book.
 
@@ -35313,6 +35423,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/trip-shortlist/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: CMA price transparency rules](https://www.gov.uk/government/publications/price-transparency-cma209/providing-clear-and-accurate-information-about-prices-summary)
 
 ## What will my assistant do?
 
@@ -35447,11 +35559,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/unsubscribe-sweep/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # How do I get rid of email I never read?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It groups senders and unsubscribes only from the ones you approve.
 
@@ -35462,6 +35574,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/unsubscribe-sweep/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [ICO: Stop unwanted marketing emails](https://ico.org.uk/for-the-public/online/spam-emails/)
 
 ## What will my assistant do?
 
@@ -35755,11 +35869,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/warranty-tracker/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Is it still under warranty?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It lists guarantee and legal-rights dates and drafts fault claims.
 
@@ -35770,6 +35884,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/warranty-tracker/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Citizens Advice: Warranties and guarantees](https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/claim-using-a-warranty-or-guarantee/)
 
 ## What will my assistant do?
 
@@ -35906,11 +36022,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/water-meter-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Would a water meter save me money?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It weighs up a meter, whether you can switch back, and drafts the request.
 
@@ -35921,6 +36037,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/water-meter-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [Citizens Advice: Changing to a water meter](https://www.citizensadvice.org.uk/consumer/water/paying-your-water-bill/changing-to-a-water-meter/)
 
 ## What will my assistant do?
 
@@ -36055,11 +36173,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/work-expenses-relief-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Can I claim tax relief on work costs?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It finds costs worth claiming and prepares the free GOV.UK claim.
 
@@ -36070,6 +36188,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/work-expenses-relief-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Claim uniform and tool relief](https://www.gov.uk/tax-relief-for-employees/uniforms-work-clothing-and-tools)
 
 ## What will my assistant do?
 

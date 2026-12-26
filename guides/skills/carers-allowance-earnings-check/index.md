@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/carers-allowance-earnings-check/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Am I earning too much for Carer's Allowance?
 
-Updated 23 Dec 2026
+Updated 26 Dec 2026
 
 It works out your weekly figure and warns you before you go over.
 
@@ -14,6 +14,8 @@ Copy this file into your assistant
 Paste it into a chat, then add your details. [Or add the download to Claude or Gemini](https://lefttoit.com/guides/skills/carers-allowance-earnings-check/#how).
 
 Know someone who needs this?
+
+Official source, read 26 December 2026: [GOV.UK: Carer's Allowance eligibility](https://www.gov.uk/carers-allowance/eligibility)
 
 ## What will my assistant do?
 
