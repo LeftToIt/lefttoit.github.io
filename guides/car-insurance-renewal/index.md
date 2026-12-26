@@ -5,13 +5,13 @@ Updated: 2026-12-26
 
 Tasks · Bills · Car insurance · written with AI help (Claude)
 
-# Pay less when your car insurance renews
+# Ad: Can three quotes beat your car insurance renewal? Find out before you pay
 
-Your assistant checks your renewal against new-customer prices and finds cheaper quotes.
+Your assistant gives you a quote checklist, then compares your quotes with your renewal price.
 
 Copy this into your assistant Tap your AI for the right prompt and tips.
 
-★ **Best with always-on:** re-checks every week.
+★ **Best with always-on:** re-checks every year.
 
 Always
 
@@ -23,10 +23,10 @@ asked
 
 Copy for Muse
 
-Find my car insurance renewal date in my connected email. Thirty days before it, remind me and get three like-for-like quotes: same cover, same excess, same drivers, …
+Find when my car insurance ends and renews in my connected email and remind me 30 days before it. Then ask me for my mileage, where the car is kept overnight, the …
 
 ```
-Find my car insurance renewal date in my connected email. Thirty days before it, remind me and get three like-for-like quotes: same cover, same excess, same drivers, same add-ons. Show each price with a link to the quote and what's different. Before you get quotes, ask me for my mileage, where the car is kept overnight, the drivers, my occupation and any claims. Check my renewal matches my answers and flag anything that's wrong. Put the cheapest like-for-like quote first, say which you'd pick and why, then check in with me. Then check again every week and tell me only what changed.
+Find when my car insurance ends and renews in my connected email and remind me 30 days before it. Then ask me for my mileage, where the car is kept overnight, the drivers and who drives most, each driver's occupation, any work use, my no-claims years, and any claims or convictions. Never guess an answer. Flag anything on my renewal that doesn't match. Turn my answers into one checklist, so I can get three like-for-like quotes myself: same cover, same excess, same drivers, same add-ons. Don't open quote sites or fill in quote forms. When I paste my quotes, put each one next to my renewal price, or say if that hasn't arrived yet. Show what's different, cheapest like-for-like quote first, then check in with me. Don't buy, renew or cancel anything. Then check again every year and tell me only what changed.
 ```
 
 **Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”. It keeps going by itself.
@@ -49,11 +49,11 @@ Updated 26 Dec 2026
 
 Not tried at home yet · Checked 26 Dec
 
-Can your car insurer charge you more to renew than a new customer? No. Since 1 January 2022 the FCA says the renewal price must be no higher than you would pay as a new customer. Another insurer can still be cheaper.
+Can your car insurer charge you more to renew than a new customer? Not for the same policy, bought the same way. Since 1 January 2022, the renewal price must be no higher than a new customer would pay. It's compared with a new customer using the route you first used, and each comparison site counts as a separate route. So the same insurer may show a different price elsewhere, and another insurer can still be cheaper.
 
-Source: [FCA](https://www.fca.org.uk/news/press-releases/fca-confirms-measures-protect-customers-loyalty-penalty-home-motor-insurance-markets), checked 13 Dec.
+Source: [FCA rules on renewal prices](https://handbook.fca.org.uk/handbook/icobs6b/icobs6bs2), checked 23 Dec.
 
-The same FCA rules give most people easier ways to cancel auto-renewal.
+You can turn off auto-renewal at any time, free of charge, by any method your insurer offers for buying a new policy ([FCA rules](https://handbook.fca.org.uk/handbook/icobs6a/icobs6as6), checked 23 Dec).
 
 -
 
@@ -61,19 +61,23 @@ You do this
 
 ## How do I get three car insurance quotes before renewal?
 
-### 1 A reminder and three quotes
+### 1 A reminder, a checklist and a fair comparison
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/car-insurance-renewal/#prompt)
 
+You get the quotes yourself because some comparison sites don't allow automated tools. Uswitch's terms ban them ([Uswitch](https://www.uswitch.com/about-us/terms-of-use/), checked 23 Dec).
+
 **Check your mileage.** GOV.UK's [MOT history](https://www.gov.uk/check-mot-history) shows the mileage at each test.
 
-### 2 You say go, it switches or renews
+### 2 Help with the one you pick
 
 Copy this
 
 ```
-Go with the quote I picked. If it's a new insurer, buy the policy with the exact details we checked, show me the confirmation and policy documents, then turn off auto-renewal with my current insurer and show me their confirmation. If I'm staying, renew at the price we agreed and show me the confirmation. Add the new renewal date to my calendar and check in with me when it's all done.
+Help me with the quote I picked. If it's a new insurer, give me a list of the details I've confirmed, to check against its form, and tell me to answer anything else myself. I'll fill in the form, read the terms and pay myself. The new policy must start when the old one ends, with no gap. Once I have the new documents, show me how to turn off auto-renewal with my current insurer. If I'm staying, show me how to renew at the price I was quoted. Then add the new renewal date to my calendar.
 ```
+
+**Don't leave a gap.** Get the new documents before you stop the old renewal.
 
 Thinking of Admiral? Ad: through our link, [r.admiral.com/danl-1165](https://r.admiral.com/danl-1165), or direct with Admiral. Buy online through the link: quotes from a price comparison site, renewals and saved quotes don't count (Admiral's page, checked 13 Dec).
 
@@ -82,7 +86,7 @@ Thinking of Admiral? Ad: through our link, [r.admiral.com/danl-1165](https://r.a
 Copy this
 
 ```
-Every year, 30 days before my car insurance renews, run the steps above: three like-for-like quotes, a check of my details, then check in with me before buying or renewing anything. Tell me now that this is set up.
+Every year, 30 days before my car insurance renews, ask me whether my mileage, address, drivers, occupation or claims have changed. Then give me an updated checklist so I can get three like-for-like quotes myself. When I paste them, show them next to my renewal price and check in with me. Don't open quote sites, buy, renew or cancel anything. Show me the reminder first, and set it up when I say yes.
 ```
 
 -
@@ -91,10 +95,10 @@ What it finds
 
 ## What do I get, and what do you get?
 
-As Admiral's refer-a-friend page says today (checked 13 Dec):
+From Admiral's refer-a-friend page, checked 23 Dec:
 
 - **You:** the page lists no reward for the person who buys.
-- **Us:** £60 for a single car policy, £75 for MultiCar, paid within 120 days of your purchase. That's why this is an ad.
+- **Us:** £60 for a single car policy, £75 for MultiCar. That's why this is an ad.
 
 -
 
@@ -108,7 +112,7 @@ The [renewal haggler](https://lefttoit.com/guides/renewal-haggler/) keeps every 
 
 **Can my insurer charge me more for renewing than a new customer?**
 
-No. Since 1 January 2022, the FCA says the renewal price must be no higher.
+Not for the same policy, bought the same way. The FCA compares your renewal with a new customer using the route you first used, such as the same comparison site.
 
 **So is renewing always cheapest?**
 
@@ -116,13 +120,13 @@ No. The rule compares your insurer with itself. Other insurers can be cheaper.
 
 **Why check my details?**
 
-Wrong details, like mileage, can affect your policy. Your assistant flags them; you confirm.
+If a wrong answer means you were charged too little, your insurer can pay out less on a claim, and in some cases can refuse it ([the law](https://www.legislation.gov.uk/ukpga/2012/6/schedule/1), checked 23 Dec). Your assistant flags them; you confirm.
 
 **Does the assistant buy the policy for me?**
 
-Some can, if they can use websites, once you say go. You may need to answer the insurer's questions, sign in and pay yourself.
+No. The prompts tell it not to. You fill in the form, read the terms and pay.
 
-**Do I need Muse for this?**
+**Do I need Meta's Muse for this?**
 
 No. We use Muse, Meta's AI assistant, free in the UK.
 
@@ -152,7 +156,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 **1 Jan 2022** since then a renewal can't cost more than a new customer pays (FCA)
 
-**TL;DR:** Another insurer can still be cheaper, so get three quotes 30 days before renewal. Your assistant fetches them; you pick.
+**TL;DR:** They can, because another insurer may be cheaper.
+
+**More**
+
+Get three like-for-like quotes 30 days before renewal. Your assistant gives you a checklist and compares the quotes you get. You pick and buy.
 
 Time 2 minutes to paste
 

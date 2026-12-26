@@ -166,7 +166,7 @@ More guides
 
 [Related You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
 
-[Related Can my car insurance renewal cost more than a new customer pays? No, since 1 Jan 2022. Your assistant gets three quotes 30 days ahead anyway](https://lefttoit.com/guides/car-insurance-renewal/)
+[Related Can three quotes beat your car insurance renewal? Find out before you pay](https://lefttoit.com/guides/car-insurance-renewal/)
 
 **Show all 78**
 
