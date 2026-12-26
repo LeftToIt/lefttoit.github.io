@@ -149,7 +149,7 @@ Not yet. Anthropic opened it in more than 150 countries on 10 December 2026 and 
 
 **Can I use ChatGPT Dots in the UK?**
 
-Yes. OpenAI added the UK on 2 December 2026, on Plus and higher plans. It is rolling out, so some accounts don't have it yet.
+Yes, since 2 December 2026, if you're 18 or over and have ChatGPT Plus or Pro. Some Business and Enterprise accounts have it too. It's reaching Plus gradually, so yours may not have it yet ([OpenAI](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), checked 26 December 2026).
 
 **Is Gemini Task (was Spark) in the UK?**
 

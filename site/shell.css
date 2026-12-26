@@ -1028,6 +1028,7 @@ html body main .lti-paste{font-size:15px;line-height:1.45;margin:12px 0 0}html b
  .lti-dd{position:absolute;left:var(--lti-pad,20px);right:var(--lti-pad,20px);top:100%;z-index:70;background:#fff;color:var(--lti-ink);border:2.5px solid var(--lti-ink);border-radius:18px;box-shadow:6px 6px 0 var(--lti-ink);padding:14px 16px}
  .lti-dd::before{content:"";position:absolute;left:0;right:0;top:-26px;height:26px}
  .lti-nav>a:hover+.lti-dd,.lti-dd.lti-open,.lti-dd:hover{display:block}
+ .lti-nav.lti-esc .lti-dd:not(.lti-open),.lti-nav.lti-esc>a:hover+.lti-dd:not(.lti-open){display:none}
  .lti-dd ul{list-style:none;margin:0;padding:0;columns:3 240px;column-gap:12px}
  .lti-dd li{margin:0;break-inside:avoid}
  .lti-nav .lti-dd a{display:flex;align-items:center;min-height:44px;padding:8px 12px;border-radius:12px;font:600 15px/1.25 var(--lti-sans);white-space:normal}

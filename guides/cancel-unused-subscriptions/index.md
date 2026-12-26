@@ -61,7 +61,7 @@ The problem
 
 | Your assistant | What happens |
 | --- | --- |
-| Always-on: Muse, or ChatGPT Dots on a paid ChatGPT plan | If it can read your email, it can find them and, if you ask, keep watching for new ones and renewals |
+| Always-on: Muse, or ChatGPT Dots on ChatGPT Plus or Pro | If it can read your email, it can find them and, if you ask, keep watching for new ones and renewals |
 | A chat with your email connected: Claude or Gemini, or ChatGPT if your account offers it (look in Settings, then Plugins) | It finds them when you ask. Whether you can connect email depends on the app, your plan and where you live |
 | A chat without your email | It can't see your receipts. Paste them in instead |
 

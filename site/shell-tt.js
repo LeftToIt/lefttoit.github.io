@@ -100,6 +100,8 @@ function showHash(){var id=decodeURIComponent(location.hash.slice(1));if(!id)ret
 window.addEventListener('hashchange',showHash);if(location.hash)setTimeout(showHash,0);
 // desktop drop-downs and the keyboard: the panel stays open while focus is on its link or inside it; Escape closes it
 var nav=$('.lti-nav');function ddFor(el){if(!el||!el.closest)return null;var p=el.closest('.lti-dd');if(p)return p;var n=el.nextElementSibling;return el.parentNode===nav&&n&&n.classList.contains('lti-dd')?n:null}
+// Escape also closes a panel that is only open because the mouse rests on it; it works again once the mouse moves to another menu or away (26 Dec 2026)
+if(nav){d.addEventListener('keydown',function(e){if(e.key==='Escape')nav.classList.add('lti-esc')});nav.addEventListener('mouseleave',function(){nav.classList.remove('lti-esc')});nav.addEventListener('mouseover',function(e){var l=e.target.closest('a');if(l&&l.parentNode===nav&&e.relatedTarget&&!l.contains(e.relatedTarget))nav.classList.remove('lti-esc')})}
 function ddShow(p){d.querySelectorAll('.lti-dd.lti-open').forEach(function(x){if(x!==p)x.classList.remove('lti-open')});p&&p.classList.add('lti-open')}
 var ddHush=false;if(nav){nav.addEventListener('focusin',function(e){if(ddHush){ddHush=false;return}ddShow(ddFor(e.target))});nav.addEventListener('focusout',function(e){if(!nav.contains(e.relatedTarget))ddShow(null)});
  nav.addEventListener('keydown',function(e){if(e.key==='Escape'){var p=ddFor(d.activeElement);ddShow(null);if(p&&p.previousElementSibling){ddHush=true;p.previousElementSibling.focus();ddHush=false}e.stopPropagation()}});

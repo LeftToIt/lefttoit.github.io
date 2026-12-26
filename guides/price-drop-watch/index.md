@@ -107,11 +107,11 @@ The problem
 
 | Your assistant | What happens |
 | --- | --- |
-| Always-on: Muse, or ChatGPT Dots on a paid ChatGPT plan | It can check again every day by itself, once you've let it read your email or pasted your orders in |
+| Always-on: Muse, or ChatGPT Dots on ChatGPT Plus or Pro | It can check again every day by itself, once you've let it read your email or pasted your orders in |
 | A chat that can read your email, such as Claude with Gmail connected | It finds your orders and checks prices when you ask. Ask again every few days |
 | A chat without your email | Paste in your orders and product links, and ask it to check them |
 
-Muse is free for most things for UK adults aged 18 and over, with paid plans for more use. ChatGPT Dots, ChatGPT's always-on assistant, needs a paid ChatGPT plan. On ChatGPT Plus you can connect Gmail: open Settings, then Plugins. On Free or Go it may not be offered, so paste the emails in. With other chats, it depends on the app, your plan and where you live.
+Muse is free for most things for UK adults aged 18 and over, with paid plans for more use. ChatGPT Dots, ChatGPT's always-on assistant, needs ChatGPT Plus or Pro. On ChatGPT Plus you can connect Gmail: open Settings, then Plugins. On Free or Go it may not be offered, so paste the emails in. With other chats, it depends on the app, your plan and where you live.
 
 It can miss a price, or read the wrong size, seller or members-only price. Open the link and check it yourself before you send anything back.
 

@@ -165,7 +165,7 @@ Not yet. Anthropic opened it in more than 150 countries on 10 December 2026 and 
 
 **Can I use ChatGPT Dots in the UK?**
 
-Yes. OpenAI added the UK on 2 December 2026, on Plus and higher plans. It is rolling out, so some accounts don't have it yet.
+Yes, since 2 December 2026, if you're 18 or over and have ChatGPT Plus or Pro. Some Business and Enterprise accounts have it too. It's reaching Plus gradually, so yours may not have it yet ([OpenAI](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), checked 26 December 2026).
 
 **Is Gemini Task (was Spark) in the UK?**
 
@@ -3250,7 +3250,7 @@ The problem
 
 | Your assistant | What happens |
 | --- | --- |
-| Always-on: Muse, or ChatGPT Dots on a paid ChatGPT plan | If it can read your email, it can find them and, if you ask, keep watching for new ones and renewals |
+| Always-on: Muse, or ChatGPT Dots on ChatGPT Plus or Pro | If it can read your email, it can find them and, if you ask, keep watching for new ones and renewals |
 | A chat with your email connected: Claude or Gemini, or ChatGPT if your account offers it (look in Settings, then Plugins) | It finds them when you ask. Whether you can connect email depends on the app, your plan and where you live |
 | A chat without your email | It can't see your receipts. Paste them in instead |
 
@@ -7021,7 +7021,7 @@ The problem
 
 One that can open your council's website and fill in a form:
 
-- **An always-on assistant:** Muse, Meta's AI assistant, free for most everyday needs (Meta's UK launch announcement, checked 22 Dec 2026), or ChatGPT Dots, ChatGPT's always-on assistant, for Plus, Pro and eligible business customers aged over 18 ([Tech.eu, 2 Dec 2026](https://tech.eu/2026/12/02/openai-rolls-out-ai-assistant-dots-in-uk/)).
+- **An always-on assistant:** Muse, Meta's AI assistant, free for most everyday needs (Meta's UK launch announcement, checked 22 Dec 2026), or ChatGPT Dots, ChatGPT's always-on assistant, on ChatGPT Plus, Pro and some Business accounts, for people aged 18 and over ([OpenAI](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), checked 26 Dec 2026).
 - **An AI that uses your browser:** Claude in Chrome, on paid Claude plans ([Anthropic](https://claude.com/blog/claude-in-chrome-generally-available)).
 
 An AI that only chats or searches can explain the form, but you fill it in. Some council forms need you to sign in yourself first. You are giving an AI your home address and account number, so use one you trust.
@@ -17505,7 +17505,7 @@ Only connect what you're happy for it to read. Meta says Muse can connect to you
 
 ### 5 Find money you're owed
 
-Needs your email connected. More help in [finding money you're owed](https://lefttoit.com/guides/find-money-owed/).
+Connect your email, or paste the messages in. More help in [finding money you're owed](https://lefttoit.com/guides/find-money-owed/).
 
 Copy this
 
@@ -17515,7 +17515,7 @@ Search my email for refunds, cashback and delay money I haven't received, show m
 
 ### 6 List your subscriptions
 
-Needs your email connected. See [cancelling unused subscriptions](https://lefttoit.com/guides/cancel-unused-subscriptions/).
+Connect your email, or paste the messages in. See [cancelling unused subscriptions](https://lefttoit.com/guides/cancel-unused-subscriptions/).
 
 Copy this
 
@@ -17525,7 +17525,7 @@ Search my email for every subscription I pay for, show me the price and next ren
 
 ### 7 Check for train delay refunds
 
-Money back for a late train is called Delay Repay. This needs your email, and tickets bought by email or app. Our [Delay Repay guide](https://lefttoit.com/guides/delay-repay-monthly/) covers the claim deadlines.
+Money back for a late train is called Delay Repay. Connect your email, or paste in the emails about your tickets. Our [Delay Repay guide](https://lefttoit.com/guides/delay-repay-monthly/) covers the claim deadlines.
 
 Copy this
 
@@ -17535,11 +17535,11 @@ Find my train tickets from the last 28 days, ask which journeys I took, check ea
 
 ## Email, diary and recipes
 
-These need your email or another app connected.
+These work best with your email or another app connected.
 
 ### 8 Sort your email
 
-Needs your email connected. It comes from [Muse's menu of tasks](https://lefttoit.com/guides/muse-menu/).
+Connect your email, or paste the messages in. It comes from [Muse's menu of tasks](https://lefttoit.com/guides/muse-menu/).
 
 Copy this
 
@@ -17549,7 +17549,7 @@ Read my unread email from the last seven days and list what needs a reply, what 
 
 ### 9 Catch dates for the family diary
 
-Needs your email and calendar connected. Also on [Muse's menu](https://lefttoit.com/guides/muse-menu/).
+Connect your email and calendar, or paste in the messages and your diary dates. Also on [Muse's menu](https://lefttoit.com/guides/muse-menu/).
 
 Copy this
 
@@ -19203,11 +19203,11 @@ The problem
 
 | Your assistant | What happens |
 | --- | --- |
-| Always-on: Muse, or ChatGPT Dots on a paid ChatGPT plan | It can check again every day by itself, once you've let it read your email or pasted your orders in |
+| Always-on: Muse, or ChatGPT Dots on ChatGPT Plus or Pro | It can check again every day by itself, once you've let it read your email or pasted your orders in |
 | A chat that can read your email, such as Claude with Gmail connected | It finds your orders and checks prices when you ask. Ask again every few days |
 | A chat without your email | Paste in your orders and product links, and ask it to check them |
 
-Muse is free for most things for UK adults aged 18 and over, with paid plans for more use. ChatGPT Dots, ChatGPT's always-on assistant, needs a paid ChatGPT plan. On ChatGPT Plus you can connect Gmail: open Settings, then Plugins. On Free or Go it may not be offered, so paste the emails in. With other chats, it depends on the app, your plan and where you live.
+Muse is free for most things for UK adults aged 18 and over, with paid plans for more use. ChatGPT Dots, ChatGPT's always-on assistant, needs ChatGPT Plus or Pro. On ChatGPT Plus you can connect Gmail: open Settings, then Plugins. On Free or Go it may not be offered, so paste the emails in. With other chats, it depends on the app, your plan and where you live.
 
 It can miss a price, or read the wrong size, seller or members-only price. Open the link and check it yourself before you send anything back.
 

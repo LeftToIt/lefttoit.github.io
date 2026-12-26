@@ -121,7 +121,7 @@ Only connect what you're happy for it to read. Meta says Muse can connect to you
 
 ### 5 Find money you're owed
 
-Needs your email connected. More help in [finding money you're owed](https://lefttoit.com/guides/find-money-owed/).
+Connect your email, or paste the messages in. More help in [finding money you're owed](https://lefttoit.com/guides/find-money-owed/).
 
 Copy this
 
@@ -131,7 +131,7 @@ Search my email for refunds, cashback and delay money I haven't received, show m
 
 ### 6 List your subscriptions
 
-Needs your email connected. See [cancelling unused subscriptions](https://lefttoit.com/guides/cancel-unused-subscriptions/).
+Connect your email, or paste the messages in. See [cancelling unused subscriptions](https://lefttoit.com/guides/cancel-unused-subscriptions/).
 
 Copy this
 
@@ -141,7 +141,7 @@ Search my email for every subscription I pay for, show me the price and next ren
 
 ### 7 Check for train delay refunds
 
-Money back for a late train is called Delay Repay. This needs your email, and tickets bought by email or app. Our [Delay Repay guide](https://lefttoit.com/guides/delay-repay-monthly/) covers the claim deadlines.
+Money back for a late train is called Delay Repay. Connect your email, or paste in the emails about your tickets. Our [Delay Repay guide](https://lefttoit.com/guides/delay-repay-monthly/) covers the claim deadlines.
 
 Copy this
 
@@ -151,11 +151,11 @@ Find my train tickets from the last 28 days, ask which journeys I took, check ea
 
 ## Email, diary and recipes
 
-These need your email or another app connected.
+These work best with your email or another app connected.
 
 ### 8 Sort your email
 
-Needs your email connected. It comes from [Muse's menu of tasks](https://lefttoit.com/guides/muse-menu/).
+Connect your email, or paste the messages in. It comes from [Muse's menu of tasks](https://lefttoit.com/guides/muse-menu/).
 
 Copy this
 
@@ -165,7 +165,7 @@ Read my unread email from the last seven days and list what needs a reply, what 
 
 ### 9 Catch dates for the family diary
 
-Needs your email and calendar connected. Also on [Muse's menu](https://lefttoit.com/guides/muse-menu/).
+Connect your email and calendar, or paste in the messages and your diary dates. Also on [Muse's menu](https://lefttoit.com/guides/muse-menu/).
 
 Copy this
 
