@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/leave-or-stay/
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 # Leave now or wait?
 
@@ -9,9 +9,15 @@ Free. We don’t want your data. Prices read 22 Dec 2026.
 
 Example: change to yours
 
-Leave now costs about £177.
+Best: stay
 
-Waiting saves you £53.
+Staying saves you about £53. Switch when your contract ends.
+
+Leave now £237.12 £53 more
+
+Stay £184.50 ✓ Best
+
+Cost to contract end. Exit fee now: about £177.
 
 -
 
@@ -41,15 +47,15 @@ Your last month is then counted by days.
 
 A percentage or inflation rise written into a contract from before 17 January 2025 does not count.
 
-Leave now: about £177 Waiting saves £53
+Best: stay Saves about £53
 
 -
 
 2. What it finds
 
-Switch now **£237.12**
+Leave now **£237.12**
 
-Stay to the end **£184.50**
+Stay to the end **£184.50** ✓ Best
 
 2027 rise: £1.50 a month from 31 March 2027. It adds £4.50 to staying.
 
@@ -61,7 +67,7 @@ Break-even: not before your term ends.
 - Less EE’s 4% early payment discount: −£7.38.
 - Estimated exit fee: £177.12.
 - New deal: £10.00 × 6 months = £60.00.
-- Switch now: £177.12 + £60.00 = £237.12.
+- Leave now: £177.12 + £60.00 = £237.12.
 - Stay: £30.00 × 6 + £4.50 rise = £184.50.
 
 An estimate for home contracts, not business ones: your contract and your provider’s figure win.
@@ -71,6 +77,8 @@ Your term end date shows here.
 -
 
 3. Your next step
+
+Best: stay. Add your end date to your calendar, then switch.
 
 Text **INFO** to **85075**. It is free and shows any leaving fee.
 

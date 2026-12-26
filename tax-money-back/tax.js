@@ -8,15 +8,18 @@
 
   function label(y) { return y + '/' + String(y + 1).slice(2); }
   function money(n) { return '£' + Math.round(n).toLocaleString('en-GB'); }
+  var MOST = 10000000;   // £10 million: more than that is a slip, and no sum here can run to infinity
   function amount(t) {   // pounds, or thousands as 25k; '' is 0, anything odd is null. '9.' is 9: more may follow
-    t = String(t == null ? '' : t).replace(/[£,\s]/g, '');
+    t = String(t == null ? '' : t).replace(/^\s+|\s+$/g, '').replace(/^£\s*/, '');
     if (!t) return 0;
-    if (/^\d+(\.\d{1,3})?k$/i.test(t)) return Math.round(parseFloat(t) * 1000);
-    return /^\d+(\.\d{0,2})?$/.test(t) ? parseFloat(t) : null;
+    if (/^\d{1,3}([, ]\d{3})+(\.\d{0,2})?$/.test(t)) t = t.replace(/[, ]/g, '');   // 25,000 or 25 000, never "1,2" read as 12
+    var n = /^\d+(\.\d{1,3})?\s?k$/i.test(t) ? Math.round(parseFloat(t) * 1000) : /^\d+(\.\d{0,2})?$/.test(t) ? parseFloat(t) : null;
+    return n !== null && n <= MOST ? n : null;
   }
   /* One tax year of Marriage Allowance for the couple, net of any extra tax the lower earner pays. */
   function marriage(where, low, high) {
     if (low === null || high === null) return { net: 0, why: 'Marriage Allowance not counted: an income above needs fixing.' };
+    if (low === undefined) return { net: 0, why: 'Marriage Allowance not counted: add the lower earner\u2019s income, or 0 if none.' };
     if (high === undefined) return { net: 0, why: 'Marriage Allowance not counted: add the higher earner\u2019s income.' };
     if (low >= PA) return { net: 0, why: 'No Marriage Allowance: the lower earner must usually have income below £12,570.' };
     if (high <= PA) return { net: 0, why: 'No Marriage Allowance: the higher earner pays no tax to reduce.' };
@@ -68,7 +71,7 @@
     var tax = Math.max(0, income - free) * r - (m && worker === 'high' ? m.saved : 0);
     return Math.max(0, Math.round(tax * 100) / 100);
   }
-  /* s: {where, married, low, high (undefined = left blank), example ('low', 'high' or 'both' = that income is still the example, '' = neither), worker ('low' or 'high', if married), income (if not married),
+  /* s: {where, married, low, high (undefined = left blank, null = cannot be read), example ('low', 'high' or 'both' = that income is still the example, '' = neither), worker ('low' or 'high', if married), income (if not married; null = left blank), badIncome (it is there but cannot be read),
          mYears:{}, flat (null = no work costs), spent, paid, band, wYears:{}} */
   function calc(s) {
     // Typed the wrong way round: the larger income is the higher earner's. "Who had the costs" still means what it says.
@@ -83,11 +86,15 @@
     var worker = s.worker === 'low' ? 'low' : 'high';
     var income = waiting ? undefined : s.married ? (worker === 'low' ? low : high) : s.income;
     var capped = false;
+    // The tax that person paid limits the refund. A couple's income is asked for, so with it missing or wrong nothing is counted.
+    var held = s.flat !== null && (s.married ? !waiting && (income === null || income === undefined) : !!s.badIncome);
+    var unread = s.flat !== null && (s.spent === null || s.paid === null);
+    var missing = !!s.married && (s.low === null || s.low === undefined || s.high === null || s.high === undefined);
     var workYears = YEARS.filter(function (y) { return s.wYears[y]; });
     var clash = s.flat !== null ? rateClash(s.where, income, s.band, workYears, s.married && worker === 'low' && m.net ? PA - TRANSFER : PA) : '';
     var rows = YEARS.map(function (y) {
       var a = s.mYears[y] ? m.net : 0, w = 0;
-      if (s.wYears[y]) {
+      if (s.wYears[y] && !held) {
         var relief = Math.round(base * rate(s.band, y) * 100) / 100;
         w = Math.min(relief, taxPaid(s.where, income, s.married ? worker : null, a ? m : null));
         if (w < relief) capped = true;
@@ -97,7 +104,8 @@
     function sum(k) { return rows.reduce(function (t, r) { return t + r[k]; }, 0); }
     return { rows: rows, marriage: sum('marriage'), work: sum('work'), total: sum('total'), why: m.why, base: base,
       swapped: swapped, low: low, high: high, income: income, clash: clash, clashYear: workYears[workYears.length - 1],
-      capped: capped, actual: base > 0 && s.spent > s.flat, selfAssessment: base > SA_OVER };
+      capped: capped, held: held, unread: unread, missing: missing, unfinished: missing || held || unread,
+      unchecked: !s.married && s.flat !== null && !held && base > 0 && (s.income === null || s.income === undefined), actual: base > 0 && s.spent > s.flat, selfAssessment: base > SA_OVER };
   }
   if (typeof module !== 'undefined' && module.exports) { module.exports = { calc: calc, marriage: marriage, rate: rate, amount: amount, bandFor: bandFor }; return; }
 
@@ -146,28 +154,31 @@
   /* Says which parts of the answer are still the example, so its figures are never taken for the visitor's own. */
   function tag(r) {
     if (!touched) return 'Example: nurse £25k, partner £10k';
+    if (r.unfinished) return blank('tm-low') || blank('tm-high') ? 'Not finished: add an income' : 'Not finished: check a box';
     var left = [], pay = married ? !mine['tm-low'] + !mine['tm-high'] : 0;
     if (r.work && !r.actual && !mine.job) left.push('nurse job');
     if (pay) left.push(pay === 2 ? 'incomes' : 'income');
-    return left.length ? 'Part example: ' + left.join(', ') : 'Your estimate';
+    return left.length ? 'Part example: ' + left.join(', ') : r.unchecked ? 'Estimate: income not checked' : 'Your estimate';
   }
+  function blank(id) { return married && !$(id).value.trim(); }
   function pct(band, year) { return Math.round(rate(band, year) * 100) + '%'; }
   function render() {
     clearTimeout(timer); timer = 0; late = false;
     var low = amount($('tm-low').value), high = amount($('tm-high').value);
     var spent = amount($('tm-spent').value), paid = amount($('tm-paid').value);
-    if (!$('tm-high').value.trim()) high = undefined;   // left blank is not known, not £0
+    if (blank('tm-low')) low = undefined;   // left blank is not known, not £0
+    if (blank('tm-high')) high = undefined;
     var income = $('tm-income').value.trim() ? amount($('tm-income').value) : null;
     var badIncome = !married && $('tm-income').value.trim() !== '' && income === null;
     [['tm-low', low, 'Type pounds only, such as 9500.'], ['tm-high', high, 'Type pounds only, such as 25000.'],
-      ['tm-income', badIncome ? null : 0, 'Income not checked: type pounds only, such as 14000.'],
+      ['tm-income', badIncome ? null : 0, 'Work costs not counted: type pounds only, such as 14000.'],
       ['tm-paid', paid, 'Work costs not counted: type pounds only, such as 20.'],
       ['tm-spent', spent, 'Work costs not counted: type pounds only, such as 180.']].forEach(function (p) {
       if (p[1] === null) $(p[0]).setAttribute('aria-invalid', 'true'); else $(p[0]).removeAttribute('aria-invalid');
       $(p[0] + '-err').textContent = p[1] === null ? p[2] : '';   // right under the box that is wrong
     });
     var f = flat();
-    var r = last = calc({ where: where, married: married, low: low, high: high, example: mine['tm-low'] ? (mine['tm-high'] ? '' : 'high') : mine['tm-high'] ? 'low' : 'both', worker: worker, income: income, mYears: mYears, flat: f, spent: spent, paid: paid, band: $('tm-band').value, wYears: wYears });
+    var r = last = calc({ where: where, married: married, low: low, high: high, example: mine['tm-low'] ? (mine['tm-high'] ? '' : 'high') : mine['tm-high'] ? 'low' : 'both', worker: worker, income: income, badIncome: badIncome, mYears: mYears, flat: f, spent: spent, paid: paid, band: $('tm-band').value, wYears: wYears });
     $('tm-pay').hidden = !married;
     $('tm-who').hidden = !married;
     $('tm-own').hidden = married;
@@ -179,7 +190,8 @@
     // Below both boxes it depends on, so neither moves while it is being typed in.
     $('tm-used').textContent = f === null || !spent || paid === null ? '' : paid >= spent ? 'Your employer paid back all you spent, so there is nothing to claim.' :
       spent > f ? 'Your own ' + money(spent) + ' is used, not the ' + money(f) + ' flat rate.' : 'Your own ' + money(spent) + ' is not more than the flat rate, so ' + money(f) + ' is used.';
-    $('tm-cap').textContent = r.capped ? 'Work costs relief is limited to the tax paid that year, after any Marriage Allowance.' : '';
+    $('tm-cap').textContent = r.held && married ? 'Work costs not counted: add the income of whoever had them.' : r.unchecked ? 'You can only get back tax you paid. Add your income above to check.' :
+      r.capped ? 'Work costs relief is limited to the tax paid that year, after any Marriage Allowance.' : '';
     $('tm-swap').textContent = r.swapped ? 'These look the wrong way round, so we used ' + money(r.high) + ' as the higher income and ' + money(r.low) + ' as the lower.' : '';
     $('tm-rate').textContent = r.clash ? 'On ' + money(r.income) + ' a year the highest rate is usually ' + pct(r.clash, r.clashYear) + '. ' +
       ($('tm-band').value === 'none' ? 'You picked no tax, so work costs show £0.' : 'The estimate uses the ' + pct($('tm-band').value, r.clashYear) + ' you picked.') : '';
@@ -192,14 +204,17 @@
     $('tm-sa').hidden = !r.selfAssessment;
     $('tm-why').textContent = r.why;
     $('tm-tag').textContent = tag(r);
-    $('tm-big').textContent = money(r.total);
-    $('tm-split').textContent = 'Marriage Allowance: ' + money(r.marriage);
-    $('tm-split2').textContent = 'Work costs: ' + money(r.work);
-    r.rows.forEach(function (row) { $('tm-y' + row.year).textContent = money(row.total); });
-    $('tm-bar').textContent = (!touched ? 'Example: ' : tag(r) === 'Your estimate' ? 'Your estimate: ' : 'Part example: ') + money(r.total);
+    // No £0 and no "nothing to claim" while a needed box is empty or wrong: a dash, and which part is waiting.
+    var none = r.unfinished && !r.total;
+    $('tm-big').textContent = none ? '\u2013' : money(r.total);
+    $('tm-split').textContent = 'Marriage Allowance: ' + (r.missing ? 'not counted' : money(r.marriage));
+    $('tm-split2').textContent = 'Work costs: ' + (r.held || r.unread ? 'not counted' : money(r.work));
+    r.rows.forEach(function (row) { $('tm-y' + row.year).textContent = none ? '\u2013' : money(row.total); });
+    $('tm-bar').textContent = none ? tag(r) : (!touched ? 'Example: ' : r.unfinished ? 'So far: ' : /^Estimate:/.test(tag(r)) ? 'Estimate, income not checked: ' : tag(r) === 'Your estimate' ? 'Your estimate: ' : 'Part example: ') + money(r.total);
     $('tm-go-m').hidden = !r.marriage;
     $('tm-go-w').hidden = !r.work;
     $('tm-go-none').hidden = !!(r.marriage || r.work);
+    $('tm-none').textContent = r.unfinished ? 'Not finished: fill in the box above first' : 'Nothing to claim on these answers';
   }
   function start() {
     where = 'uk'; married = true; worker = 'high'; mYears = {}; wYears = {}; touched = false; mine = {};
@@ -252,7 +267,7 @@
   $('tm-copy').addEventListener('click', function () { copy($('tm-prompt').textContent, this); });
   $('tm-record').addEventListener('click', function () {
     settle();
-    copy([$('tm-tag').textContent, 'Estimate: ' + money(last.total) + ' (' + $('tm-split').textContent + ', ' + $('tm-split2').textContent + ')']
+    copy([$('tm-tag').textContent, 'Estimate: ' + $('tm-big').textContent + ' (' + $('tm-split').textContent + ', ' + $('tm-split2').textContent + ')']
       .concat(last.rows.map(function (r) { return label(r.year) + ': ' + money(r.total) + ' (marriage ' + money(r.marriage) + ', work ' + money(r.work) + ')'; }),
         ['An estimate, not a decision by HMRC.']).join('\n'), this);
   });

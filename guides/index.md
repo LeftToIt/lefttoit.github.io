@@ -38,6 +38,7 @@ Right now
 ## For this time of year
 
 - [Right now ### Is that sale price real? Your AI assistant checks before you buy Our Quidco referral link. A copy-and-paste prompt that has your AI assistant check a Boxing Day or January sale price against the last six.Right now](https://lefttoit.com/guides/january-sales/)
+- [Right now ### Christmas train delays Christmas 2026 train late or cancelled? What you can claim, and when each operator starts paying.Right now](https://lefttoit.com/guides/christmas-train-delays/)
 - [Money back ### Turn a messy inbox into a list of vouchers left to spend Got gift cards for Christmas? Your assistant can find the emailed ones, list the expiry dates shown and remind you a month before.Money back](https://lefttoit.com/guides/expiring-points-vouchers/)
 
 ## Getting started with AI

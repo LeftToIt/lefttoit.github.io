@@ -378,7 +378,8 @@ function follow(){
 document.querySelectorAll('.pick').forEach(function(b){b.onclick=function(){$('ann').value=b.dataset.e;$('gas').value=b.dataset.g;$('ev-in').checked=false;MONTHLY=null;
   document.querySelectorAll('.pick').forEach(function(x){x.setAttribute('aria-pressed',x===b)});rerun()}});
 // Monthly payment: work back from the price cap, split like a typical home.
-$('paygo').onclick=function(){var C=window.EnergyCalc,pay=+$('pay').value;if(!C||!(pay>0))return;
+$('paygo').onclick=function(){var C=window.EnergyCalc,pay=+$('pay').value;if(!C)return;if(!(pay>0&&pay<=3000)){$('pay').setAttribute('aria-invalid','true');var pm=$('pay-msg');if(!pm){pm=document.createElement('p');pm.id='pay-msg';pm.setAttribute('role','alert');pm.style.cssText='margin:8px 0 0;font-weight:700;color:#B00020';$('paygo').parentNode.appendChild(pm)}pm.textContent='Enter what you pay a month in pounds, up to £3,000, like 120.';$('pay').focus();return}
+  $('pay').removeAttribute('aria-invalid');if($('pay-msg'))$('pay-msg').textContent='';
   var gasOn=$('paycov').value==='dual'; $('h-gas').checked=gasOn; follow(); $('ev-in').checked=true; var r=C.rates(C.capOn(new Date().toISOString().slice(0,10)),null);
   var base=C.yearCost(r,C.TYPICAL.elec,gasOn?C.TYPICAL.gas:0,{gasMeter:gasOn}), stand=base.elec.standing+base.gas.standing, k=Math.max(0.1,(pay*12-stand)/(base.total-stand));
   $('ann').value=Math.round(C.TYPICAL.elec*k/10)*10; if(gasOn)$('gas').value=Math.round(C.TYPICAL.gas*k/10)*10; MONTHLY=pay; rerun()};
@@ -592,6 +593,7 @@ $('run').onclick=async function(){
       var a=E.parseUsageText(t1);src.imp=a.points;src.step=a.stepMin;if(a.exportPoints){src.exp=a.exportPoints;src.stepE=a.exportStepMin;B('Solar exports','from the export column in your file',true,null)}var t2=await readFile($('file2'));if(t2){var b=E.parseUsageText(t2);src.exp=b.points;src.stepE=b.stepMin}srcName='your file';
       var mono=src.imp.length>20&&src.imp.every(function(p,i){return !i||p.kwh>=src.imp[i-1].kwh})&&src.imp[src.imp.length-1].kwh>src.imp[0].kwh;if(mono)warns.push('These look like meter readings that keep counting up, not usage per half hour. Use the usage (consumption) download instead.')}
     else {var ann=+$('ann').value; if(!(ann>0))throw new Error('Enter your yearly electricity use in kWh, as a number above 0 (a typical home is 2,500), or pick a home size.');
+      if(ann>100000)throw new Error('That is far more electricity than a home uses. Enter up to 100,000 kWh a year, or pick a home size.');
       var cw=$('chg').value.split('-'), o={annualKwh:ann,chargeFrom:+cw[0],chargeTo:+cw[1],evIncluded:$('ev-in').checked,heatType:$('htype').value};
       var annYou=!!MONTHLY||QS.annual!==undefined||TOUCHED.has('ann'), picked=document.querySelector('.pick[aria-pressed=true]');B('Electricity you buy',nf(ann)+' kWh a year'+(MONTHLY?' (worked out from £'+MONTHLY+' a month)':annYou?'':picked?' (typical for the home size you picked)':' (typical home: change it to yours)'),annYou,'ann');if(hv.ev)B('Car charging',$('ev-in').checked?'already in that yearly figure':'added on top of that yearly figure',QS.evin!==undefined||TOUCHED.has('ev-in'),'ev-in');
       if(hv.ev){var mi=val('miles',7000),mk=val('mpk',3.5);o.evMiles=mi.v;o.milesPerKwh=mk.v;

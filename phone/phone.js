@@ -15,9 +15,12 @@
   function money(t) {
     t = String(t || '');
     if (/[-\u2212]/.test(t)) return { v: '', bad: true };
-    return { v: t.replace(/,(?=\d{3}(\D|$))/g, '').replace(/,/g, '.').replace(/[^0-9.]/g, ''), bad: false };
+    var v = t.replace(/,(?=\d{3}(\D|$))/g, '').replace(/,/g, '.').replace(/[^0-9.]/g, '');
+    if (parseFloat(v) > 1000) return { v: '', bad: true, high: true };   // a slip such as 2500 for 25.00, and no sum can run to infinity
+    return { v: v, bad: false };
   }
   var NO_MINUS = 'Enter a price of £0 or more, without a minus sign.';
+  var TOO_HIGH = 'That looks too high. Enter a monthly price up to £1,000.';
   var SHORT = { 'Community Fibre Mobile': 'Community Fibre' };
   function nets(d) { return d.networks || [d.network]; }
   function netText(d) { var n = nets(d); return n.length ? n.join(' and ') + (n.length > 1 ? ' networks' : ' network') : 'host network not named'; }
@@ -225,7 +228,7 @@
       var bad = document.createElement('p');
       bad.className = 'hint nowbad'; bad.setAttribute('role', 'alert'); bad.hidden = true; bad.textContent = NO_MINUS;
       nowIn.parentNode.insertBefore(bad, nowIn.nextSibling);
-      this.readNow = function (text) { var m = money(text); self.s.now = m.v; bad.hidden = !m.bad; };
+      this.readNow = function (text) { var m = money(text); self.s.now = m.v; bad.textContent = m.high ? TOO_HIGH : NO_MINUS; bad.hidden = !m.bad; };
       nowIn.value = this.s.now; this.readNow(this.s.now);
       nowIn.addEventListener('input', function () { self.readNow(nowIn.value); self.update(); });
     }
@@ -449,7 +452,7 @@
       if (b[1] === null) { two(b[2] ? 'No figure yet' : 'No set amount'); note.textContent = chosen + (b[2] || r.note); return; }
       two('+' + gbp(b[1]) + ' a month', p > 0 ? gbp(p) + ' becomes ' + gbp(p + b[1]) : '');
       note.textContent = chosen + (p > 0 ? 'That’s ' + gbp(b[1] * 12) + ' more a year. ' : '') + (b[2] ? b[2] + ' ' : '') + (b[3] || r.note);   // b[3]: this plan's own start date
-      if (m.bad) note.textContent = NO_MINUS;
+      if (m.bad) note.textContent = m.high ? TOO_HIGH : NO_MINUS;
     };
     net.addEventListener('change', fill); band.addEventListener('change', run); pay.addEventListener('input', run); fill();
   }
@@ -479,7 +482,7 @@
         execute: function (a) {
           var s={need:String(a.need_gb == null ? 30 : a.need_gb),net:a.network || 'any',term:normalizeTerm(a.contract),
             norise:a.contract==='norise' || !!a.no_scheduled_rise,intro:!!a.intro_only,esim:!!a.esim,roaming:!!a.eu_roaming,
-            cashback:!!a.include_claim_cashback,now:a.current_monthly || '',type:a.plan_type || '',end:a.contract_end || '',joined:a.joined || ''};
+            cashback:!!a.include_claim_cashback,now:a.current_monthly>0 && a.current_monthly<=1000 ? a.current_monthly : '',type:a.plan_type || '',end:a.contract_end || '',joined:a.joined || ''};
           var finish=function(items){
             var it=a.current_provider && window.LTIPicker ? (LTIPicker.match(items,a.current_provider,1)[0] || null) : null;
             s.cur=it ? it.id : a.current_provider ? 'unsure' : '';
@@ -489,7 +492,7 @@
               after:futureLine(x),average_monthly:displayPrice(x),total:amount(x.summary.total_pence),total_12_months:amount(x.summary.first_year_pence),
               cost:x.summary,actual_bills:bills(x),notes:notes(x),offer_ends:x.offer_ends,link:x.link,pays_us:!!x.paid,checked:x.checked || DATA.checked} : null; }
             var result=fact(d), conditional=c ? Object.assign(fact(c),{cashback:c.cashback,net_total_if_claimed:amount(c.summary.total_pence-c.summary.cashback_pence)}) : null;
-            if (result && a.current_monthly>0) {
+            if (result && a.current_monthly>0 && a.current_monthly<=1000) {
               var prior=a.current_monthly*12+(cur && cur.amt ? cur.amt*riseMonths(cur) : 0);
               result.saving_12_months=prior>d.summary.first_year_pence/100 ? gbp(Math.round((prior-d.summary.first_year_pence/100)*100)/100) : 'none';
             }

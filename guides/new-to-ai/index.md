@@ -195,7 +195,7 @@ Make me a family planner showing this week's school dates, bin day, dinners and 
 
 ## Is it free?
 
-All four are free to start. Use one a lot and it may tell you to wait, though ChatGPT says everyday text messages are unlimited. You can wait, or pay. Don't pay on day one.
+All four are free to start. Use one a lot and it may tell you to wait, though OpenAI says everyday text messages are unlimited on free ChatGPT, with separate limits on images, files and data analysis ([OpenAI](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq)). You can wait, or pay. Don't pay on day one.
 
 Meta launched Muse in the UK for over-18s (Meta's UK launch announcement, November 2026). Muse is free, and the free plan can do tasks for you, not only answer. Meta calls it free "for most of what people need" (its UK launch post, 23 November 2026, checked 26 December 2026). If you use up the free allowance, you can wait for it to refill or pay for more. To subscribe you need to be 18 or over ([Meta's help page](https://www.meta.com/help/subscriptions/1021145227643680/)). You can use it in its own app, on [muse.ai](https://muse.ai/) or in WhatsApp ([Meta](https://ai.meta.com/muse/)).
 
@@ -207,7 +207,7 @@ Paid plans also add features, so read [what the free plans do](https://lefttoit.
 
 | Muse | Yes, and it does tasks for you. The allowance refills | $20 or $100 ([Meta](https://www.meta.com/help/subscriptions/1021145227643680/))
 
-| ChatGPT | Yes. Everyday text messages are unlimited; images, files and data analysis have limits ([OpenAI](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq)) | Go £7, Plus £20 ([OpenAI](https://chatgpt.com/pricing/))
+| ChatGPT | Yes. Everyday text messages are unlimited; other tools have limits | Go £7, Plus £20 ([OpenAI](https://chatgpt.com/pricing/))
 
 | Claude | Yes, with limits | Pro $20 plus tax, and you may be shown a pound price instead ([Anthropic](https://claude.com/pricing))
 
