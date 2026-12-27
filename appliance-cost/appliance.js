@@ -104,7 +104,8 @@
 
   function hash() {
     var h = '#a=' + id;
-    keys().forEach(function (k) { if (typed[k] !== undefined) h += '&' + k + '=' + encodeURIComponent(typed[k]); });
+    // Only a figure that passes the box's own check goes in the address, never half-typed or stray text.
+    keys().forEach(function (k) { if (typed[k] !== undefined && !fault(k)) h += '&' + k + '=' + encodeURIComponent(typed[k]); });
     return h;
   }
   function save() { history.replaceState(null, '', hash()); }
