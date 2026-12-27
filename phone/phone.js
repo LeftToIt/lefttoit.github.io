@@ -21,9 +21,10 @@
   }
   var NO_MINUS = 'Enter a price of £0 or more, without a minus sign.';
   var TOO_HIGH = 'That looks too high. Enter a monthly price up to £1,000.';
-  var SHORT = { 'Community Fibre Mobile': 'Community Fibre' };
+  var SHORT = { 'Community Fibre Mobile': 'Community Fibre', 'Carphone Warehouse': 'Carphone', 'Mobiles.co.uk': 'Mobiles' };
   function nets(d) { return d.networks || [d.network]; }
   function netText(d) { var n = nets(d); return n.length ? n.join(' and ') + (n.length > 1 ? ' networks' : ' network') : 'host network not named'; }
+  function soldBy(d) { return d.seller ? ' · sold by ' + d.seller : ''; }
   function termText(d) { return d.term_months === 1 ? '30-day plan' : d.term_months + '-month contract'; }
 
   // Every set April rise that falls inside the term: one for plans up to 12 months.
@@ -54,7 +55,7 @@
   }
   function notes(d) {
     return [d.data_note, d.price_note, /not shown/.test(d.upfront_note || '') ? '' : d.upfront_note]
-      .filter(Boolean).map(function (t) { return t.charAt(0).toUpperCase() + t.slice(1); }).join('. ');
+      .filter(Boolean).map(function (t) { return /^iD /.test(t) ? t : t.charAt(0).toUpperCase() + t.slice(1); }).join('. ');
   }
 
   // Price in month m (0 = this month), counting intro offers and set April rises.
@@ -161,18 +162,17 @@
       (d.intro_months ? gbp(d.intro_price) + '/mo for ' + d.intro_months + (d.intro_months === 1 ? ' month' : ' months') : gbp(d.price) + '/mo');
   }
   function goBtn(d, cls) {
-    var nm = SHORT[d.brand] || d.brand, lbl = d.deal_page ? 'Go to ' + d.brand + ': opens this deal' : 'Go to ' + d.brand + ': pick ' + pickText(d);
+    var who = d.seller || d.brand, nm = SHORT[who] || who, lbl = d.deal_page ? 'Go to ' + who + ': opens this deal' : 'Go to ' + who + ': pick ' + (d.seller ? d.brand + ', ' : '') + pickText(d);
     var a = '<a class="btn' + (cls ? ' ' + cls : '') + (d.paid ? ' ad' : '') + '" href="' + esc(d.link) + '" rel="' + (d.paid ? 'sponsored noopener' : 'noopener noreferrer') + '" target="_blank" aria-label="' + esc(lbl) + '"' +
       (d.paid ? ' data-lti-name="' + esc(d.brand) + '"' + (d.plain ? ' data-lti-plain="' + esc(d.plain) + '"' : '') : '') + '>Go to ' + esc(nm) + '</a>';
     var sh = '<button type="button" class="lti-share" data-share-url="https://lefttoit.com/phone/" data-share-hash="need,net,term,norise,intro,esim,roaming,cashback,type" data-share-text="' +
-      esc(d.brand + ' SIM-only: ' + pickShort(d) + '. Found on Left To It:') + '" aria-label="Share this ' + esc(d.brand) + ' deal"><span>Share</span></button>';
-    return '<span class="gowrap"><span class="pgo">' + a + sh + (d.paid ? '<span class="adq">Ad</span>' : '<span class="adslot" aria-hidden="true"></span>') + '</span><span class="pick l1" aria-hidden="true" data-ui-free>' +
-      (d.deal_page ? 'Opens this deal’s own page' : 'Then pick: ' + esc(pickShort(d))) + '</span></span>';
+      esc(d.brand + (d.seller ? ' from ' + d.seller : '') + ' SIM-only: ' + pickShort(d) + '. Found on Left To It:') + '" aria-label="Share this ' + esc(d.brand) + ' deal"><span>Share</span></button>';
+    return '<span class="gowrap"><span class="pgo">' + a + sh + (d.paid ? '<span class="adq">Ad</span>' : '<span class="adslot" aria-hidden="true"></span>') + '</span></span>';
   }
   // Vodafone and Three refer-a-friend: a quiet Ad line beside their own deals; the Go button stays the plain provider link (13 Dec 2026)
   var REF = {Vodafone: ['https://aklam.io/ke1R4CuM', 'up to £50 each', 'you get up to £50 cash once Vodafone confirms your order; going direct gets you nothing extra. We get up to £50'], Three: ['https://aklam.io/qg8821fc', '£20 each on a 12 or 24-month SIM, £40 each on a phone or broadband (in a shop or by phone, give code WXCJARUN)', 'you get £20 on a 12 or 24-month SIM, £40 on a phone or broadband; going direct gets you nothing extra. We get the same']};
   function refLine(d) {
-    var r = REF[d.brand]; if (!r) return '';
+    var r = REF[d.brand]; if (!r || d.seller) return '';
     return '<p class="refline l1"><span class="adq">Ad</span> New to ' + esc(d.brand) + '? <a href="' + r[0] + '" rel="sponsored noopener" target="_blank" data-lti-name="' + esc(d.brand) + ' referral" data-lti-gets="' + esc(r[2]) + '" data-lti-plain="' + esc(d.link) + '">Order through our referral link</a>: ' + esc(r[1]) + '. Same price. Or use the plain button.</p>';
   }
   function Checker(root) {
@@ -252,7 +252,7 @@
       input.addEventListener('change', function () { self.s[input.dataset.filter] = input.checked; self.update(); });
     });
     var optBox = this.$('details.opt');
-    if (optBox && root.hasAttribute('data-hash') && (this.s.net !== 'any' || this.s.norise || this.s.cashback || this.s.esim || this.s.roaming || this.s.intro)) optBox.open = true;
+    if (optBox && root.hasAttribute('data-hash') && (this.s.net !== 'any' || this.s.norise || this.s.esim || this.s.roaming || this.s.intro)) optBox.open = true;
     var form = this.$('form');
     if (form) form.addEventListener('submit', function (e) { e.preventDefault(); self.update(); var r = self.$('.results'); if (r && r.scrollIntoView) r.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
     this.update();
@@ -283,7 +283,7 @@
       if (s.term !== 'any' && d.term_months !== (s.term === 'rolling' ? 1 : +s.term)) return false;
       if (s.norise && d.rise.type !== 'none') return false;
       if (s.intro && !d.intro_months || s.esim && !d.esim || s.roaming && !d.eu_roaming) return false;
-      if (reward) return s.term !== 'any' && d.summary.cashback_pence !== null;
+      if (reward) return s.term !== 'any' && d.summary.cashback_pence > 0;
       return !d.cashback || d.cashback.kind !== 'redemption';
     }).sort(function (a,b) { return score(a,s,reward)-score(b,s,reward) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0); });
   }
@@ -294,27 +294,119 @@
     });
     return parts.length ? '#' + parts.join('&') : '';
   }
-  function resultCard(d,s) {
-    if (!d) return '<div class="card"><h3>No verified match</h3><p>Try another contract length, less data or fewer filters.</p></div>';
-    var p=d.summary;
-    return '<div class="card simwinner"><span class="label">Cheapest verified match</span><h3>' + esc(d.brand + ' · ' + dataText(d.data_gb)) +
-      '</h3><p>' + esc(termText(d) + ' · ' + netText(d)) + '</p><p class="simprice">' + esc(displayPrice(d)) + '</p>' + (endsText(d) ? '<p><b>' + esc(endsText(d)) + '</b></p>' : '') + '<p><b>' +
-      amount(p.total_pence) + ' total ' + scope(d) + '</b> · ' + amount(p.upfront_pence) + ' upfront</p><p>' + esc(bills(d)) + '</p>' +
-      '<p>' + esc(futureLine(d)) + (d.rise.type === 'fixed' ? ' (scheduled rise)' : '') + '</p>' +
-      (notes(d) ? '<p class="hint">' + esc(notes(d)) + '</p>' : '') +
-      (s.term === 'any' ? '<p class="hint">Mixed terms ranked by first-year cost. Fixed plans still show their full commitment.</p>' : '') +
-      '<details class="more shareq"><summary>Copy or explain this price</summary><p>' + amount(p.total_pence) + ' divided by ' + p.months + ' months, rounded to the nearest penny.</p><p class="quoteline"></p></details>' + goBtn(d) + refLine(d) + '</div>';
+  // What to compare: the cheapest plan from each of up to three providers. If fewer than three fit, the closest others fill up, each saying how it differs.
+  function nearWhy(d,s) {
+    var gb=d.ongoing_data_gb == null ? d.data_gb : d.ongoing_data_gb, need=+s.need || 0, w=[];
+    if (s.term !== 'any' && d.term_months !== (s.term === 'rolling' ? 1 : +s.term)) w.push(d.term_months === 1 ? 'a 30-day plan, not ' + s.term + ' months' : d.term_months + '-month contract, not ' + (s.term === 'rolling' ? '30-day' : s.term + ' months'));
+    if (gb < need) w.push(gb + 'GB, ' + (need - gb) + 'GB less than you asked for');
+    return w.join(' and ');
   }
-  function cashbackCard(d) {
-    if (!d) return '<div class="card"><h3>Claimed cashback</h3><p>No verified claim-based offers match.</p></div>';
-    var p=d.summary, net=p.total_pence-p.cashback_pence, reward=d.cashback;
-    var steps=reward.claims.map(function (c) { return '<li>Month ' + c.month + ': claim ' + gbp(c.amount) + ' within ' + c.deadline_days + ' days of that bill.</li>'; }).join('');
-    return '<div class="card simwinner"><span class="label">Best if you claim cashback</span><h3>' + esc(d.brand + ' · ' + dataText(d.data_gb)) +
-      '</h3><p class="simprice">' + gbp(Math.round(net/p.months)/100) + '/month average if you claim all cashback</p><p><b>' +
-      amount(p.total_pence) + ' total without cashback ' + scope(d) + '</b> · ' + amount(p.upfront_pence) + ' upfront</p><p>' +
-      esc(bills(d)) + ' · ' + esc(futureLine(d)) + '</p><p>Claim ' + amount(p.cashback_pence) + ' separately. You still pay the full bills.</p><ul>' +
-      steps + '</ul>' + (reward.eligibility ? '<p>' + esc(reward.eligibility) + '</p>' : '') +
-      '<p><a href="' + esc(reward.terms_url) + '">Claim terms</a></p>' + goBtn(d) + '</div>';
+  // A 12 or 24-month search also gets the cheapest shorter plan, if it costs less a month than the best match.
+  function shorter(s,d) {
+    if (!d || (s.term !== '12' && s.term !== '24')) return null;
+    var t={}; Object.keys(s).forEach(function (x) { t[x]=s[x]; }); t.term='any';
+    return shortlist(t,false).filter(function (x) { return x.term_months < d.term_months && x.summary.average_pence < d.summary.average_pence; })
+      .sort(function (a,b) { return a.summary.average_pence-b.summary.average_pence || a.term_months-b.term_months; })[0] || null;
+  }
+  // Cashback deals that end up cheaper than the best match: one that is sent to you, and one you have to claim if that saves more again.
+  // Money you have to claim, or a cheque you have to bank, is left out unless the visitor turns it on (27 Dec 2026).
+  // Only cashback marked as paid straight to a bank account or off the bill counts as automatic. Anything unmarked stays off.
+  function handsFree(c) { return !!c && c.kind === 'automatic' && (c.paid_by === 'bank' || c.paid_by === 'bill'); }
+  function cashOn(d,s) { return !!d.cashback && d.summary.cashback_pence > 0 && (!!s.cashback || handsFree(d.cashback)); }
+  function byCheque(c) { return handsFree(c) ? ', paid automatically' : ' by cheque'; }
+  function afterCash(d) { return d.summary.total_pence-d.summary.cashback_pence; }
+  function cashDeals(s,d) {
+    if (s.term === 'any') return [];
+    var all=shortlist(s,true).filter(function (x) { return cashOn(x,s); }).sort(function (a,b) { return afterCash(a)-afterCash(b) || b.data_gb-a.data_gb; }), low=d ? d.summary.total_pence-(cashOn(d,s) ? d.summary.cashback_pence : 0) : Infinity;
+    var sent=all.filter(function (x) { return x.cashback.kind === 'automatic' && afterCash(x) < low; })[0];
+    var claim=all.filter(function (x) { return x.cashback.kind === 'redemption' && afterCash(x) < (sent ? afterCash(sent) : low); })[0];
+    return [sent,claim].filter(Boolean);
+  }
+  function choices(s) {
+    var all=shortlist(s,false), seen={}, first=function (d) { if (seen[d.brand]) return false; seen[d.brand]=1; return true; };
+    var top=all.filter(first).slice(0,3), near=[], free=shorter(s,top[0]);
+    if (top.length < 3) {
+      seen={}; top.forEach(function (d) { seen[d.brand]=1; });
+      var other=function (k,v) { var t={}; Object.keys(s).forEach(function (x) { t[x]=s[x]; }); t[k]=v; return t; };
+      var less=+s.need < 9999 ? shortlist(other('need',Math.ceil(+s.need * 0.8)),false) : [];   // at most a fifth less data, same contract length
+      var terms=s.term === 'any' ? [] : shortlist(other('term','any'),false).sort(function (a,b) { return a.summary.average_pence-b.summary.average_pence; });
+      near=less.concat(terms).filter(function (d) { return d !== free && all.indexOf(d) === -1; }).filter(first).slice(0,3-top.length);
+    }
+    return {all:all, top:top, near:near, free:free, cash:cashDeals(s,top[0]), rest:all.filter(function (d) { return top.indexOf(d) === -1; })};
+  }
+  // A card lists the bills month by month, so it leaves out the words that would only say the same prices again.
+  function rowPrice(d) {
+    if (d.summary.bills.length < 2) return futureLine(d);
+    return bills(d) + (d.rise.type === 'fixed' ? '. Includes the set April rise' : d.can_change ? '. Can change with notice' : '');
+  }
+  function rowNotes(d) { return cap(notes(d).replace(/^(£[\d.]+ a month for the first|Half price for the first) (\d+ )?months?,? \(?then £[\d.]+( a month)?\)?[;.]? ?/,'')); }
+  function cashNote(d,s) {   // on a deal ranked by its full bills
+    var c=d.cashback; if (!c || c.kind !== 'automatic' || !d.summary.cashback_pence) return '';
+    return cashOn(d,s) ? '<p>The ' + amount(d.summary.cashback_pence) + ' cashback is not taken off the price above.</p>' + cashTerms(c) : '<p>It also comes with ' + amount(d.summary.cashback_pence) + ' cashback by cheque. We don’t count that.</p>';
+  }
+  function cashTerms(c) {
+    var when=c.kind !== 'automatic' || /payment date clear/.test(c.how) ? '' : c.timing === 'unclear' ? ' The shop’s pages don’t make the payment date clear.' : c.within_days ? ' Sent within ' + c.within_days + ' days.' : '';
+    return '<p>' + esc(c.how) + when + ' <a href="' + esc(c.terms_url) + '" rel="noopener noreferrer" target="_blank">Cashback terms</a></p>';
+  }
+  function upfrontToo(d) { return d.summary.upfront_pence ? '. Includes ' + amount(d.summary.upfront_pence) + ' to pay at the start' : ''; }
+  // Every card shows four things: the deal, the price, one line on what you commit to, and the button (27 Dec 2026: no wall of text).
+  // Anything that changes what you really pay, or who can have it, stays in sight. The rest folds under "Details".
+  function cardPrice(d) { return amount(d.summary.average_pence) + ' a month' + (d.summary.bills.length === 1 && !d.summary.upfront_pence ? '' : ' average'); }
+  function steps(d) {
+    var b=d.summary.bills; if (b.length < 2) return '';
+    return b.map(function (x,i) { var n=x.through_month-x.from_month+1; return (i ? 'then ' : '') + amount(x.monthly_pence) + (i === b.length-1 ? '' : n > 1 ? ' for ' + n + ' months' : i ? ' for a month' : ' the first month'); }).join(', ');
+  }
+  function mustKnow(d,s) {
+    var n=d.price_note || '', c=d.cashback;
+    return [steps(d), d.summary.upfront_pence ? amount(d.summary.upfront_pence) + ' to pay at the start' : '', /new customers only/i.test(n) ? 'New customers only' : '', /needs a free Tesco Clubcard/i.test(n) ? 'Needs a free Clubcard' : '',
+      d.term_months > 1 && (d.can_change || d.rise.type === 'variable') ? 'Price can change' : '', c && c.kind === 'automatic' && cashOn(d,s) ? 'Then ' + amount(d.summary.cashback_pence) + ' cashback' + byCheque(c) : ''].filter(Boolean).join(' · ');
+  }
+  function card(d,o) {
+    return '<' + o.tag + ' class="card simwinner' + (o.other ? ' simother' : '') + '">' + (o.label ? '<span class="label' + (o.other ? ' simnear' : '') + '">' + esc(o.label) + '</span>' : '') +
+      '<h3>' + esc(d.brand + ' · ' + gbText(d.data_gb)) + '</h3><p class="simprice">' + esc(o.price) + '</p><p class="simline">' + esc(o.line) + '</p>' +
+      (o.key ? '<p class="simkey">' + esc(o.key) + '</p>' : '') + standout(d) + goBtn(d) +
+      '<details class="more simd"><summary>Details</summary>' + o.more + '<p>' + esc(cap(netText(d))) + (d.seller ? '. Sold by ' + esc(d.seller) : '') + '.</p>' + (endsText(d) ? '<p>' + esc(endsText(d)) + '.</p>' : '') +
+      (rowNotes(d) ? '<p>' + esc(rowNotes(d)) + '.</p>' : '') + (d.deal_page ? '' : '<p>On their page, pick ' + esc(pickText(d) + (o.cash ? ', ' + amount(d.summary.cashback_pence) + ' cashback' : '')) + '.</p>') + refLine(d) + '</details></' + o.tag + '>';
+  }
+  // One small line when a cashback site is paying unusually well on this exact deal (the owner's yes, 27 Dec 2026).
+  // It never changes a price or the order, and hides itself after its last day, UK time. The list is standouts.json, empty most weeks.
+  var JOIN={Quidco:{ad:'https://quidco.com/raf/357087/',plain:'https://www.quidco.com/',bonus:'with a bonus once your first £5 of cashback is confirmed',gets:'you get a bonus once your first £5 of cashback is confirmed; going direct gets you nothing extra. We get a bonus too'},TopCashback:{plain:'https://www.topcashback.co.uk/'}};
+  function standout(d) {
+    var t=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/London'});
+    var o=(DATA.standouts || []).filter(function (x) { return x.deal === d.id && x.checked <= t && t <= x.until && JOIN[x.site]; })[0]; if (!o) return '';
+    var j=JOIN[o.site], shop=esc(o.shop), c=o.checked.split('-');
+    return '<details class="standout"><summary>' + o.site + ': claim up to ' + gbp(o.amount) + ' back</summary><p>It isn’t automatic. Join ' + o.site + ' free, search for ' + shop + ' there, then buy in one go. It pays weeks or months later, only if ' + shop + ' approves it.</p>' +
+      (o.our_bonus ? '<p>Choose this or our ' + shop + ' bonus. Don’t count on getting both.</p>' : '') + '<p>' + (j.ad ? '<span class="adq">Ad</span> <a href="' + j.ad + '" rel="sponsored noopener" target="_blank" data-lti-name="' + o.site + ' referral" data-lti-gets="' + esc(j.gets) + '" data-lti-plain="' + j.plain + '">Join ' + o.site + '</a>, ' + j.bonus + ', or ' : '') +
+      '<a href="' + j.plain + '" rel="noopener noreferrer" target="_blank">go to ' + o.site + (j.ad ? ' directly' : '') + '</a></p><p class="hint">Seen ' + (+c[2]) + ' ' + MON[c[1]-1] + '. Rates change often, so check before you buy.</p></details>';
+  }
+  function dealLine(d) { return d.term_months === 1 ? '30-day plan' : d.term_months + ' months · ' + amount(d.summary.total_pence) + ' in total'; }
+  function costs(d) { return '<p>' + amount(d.summary.total_pence) + ' total ' + scope(d) + upfrontToo(d) + '. ' + esc(rowPrice(d)) + '.</p>'; }
+  function dealRow(d,s,first,why,label) {
+    return card(d,{tag:'article',other:true,cash:cashOn(d,s),label:label || (why ? 'Close match: ' + why : ''),price:cardPrice(d),line:dealLine(d),key:mustKnow(d,s),more:costs(d) + cashNote(d,s)});
+  }
+  function othersHtml(c,s,shown) {
+    var first=c.top[0], more=c.rest.slice(0,shown), left=c.rest.length-more.length;
+    return c.top.slice(1).map(function (d) { return dealRow(d,s,first); }).join('') + c.near.map(function (d) { return dealRow(d,s,first,nearWhy(d,s)); }).join('') +
+      more.map(function (d) { return dealRow(d,s,first); }).join('') +
+      (left > 0 ? '<button type="button" class="btn simmore">Show ' + (more.length ? Math.min(10,left) + ' more' : left === 1 ? '1 more deal' : left > 10 ? '10 more of ' + left + ' deals' : left + ' more deals') + '</button>' : '');
+  }
+  function resultCard(d,s,near,claim,off) {
+    if (!d && claim) return '<div class="card"><h3>No match without a claim</h3><p>The deal below fits, but you have to claim its cashback yourself.' + (near ? ' The closest deals without a claim are below too.' : '') + '</p></div>';
+    if (!d) return '<div class="card"><h3>No verified match</h3><p>' + (off ? 'One fits if you switch on cashback you claim or bank.' : 'Try another contract length, less data or fewer filters.') + (near ? ' The closest deals are below.' : '') + '</p></div>';
+    var big=+s.need > 0 && +s.need < 9999 && d.data_gb >= 2 * +s.need;
+    return card(d,{tag:'div',cash:cashOn(d,s),label:'Cheapest verified',price:cardPrice(d),line:dealLine(d),key:mustKnow(d,s),
+      more:(big ? '<p>More data than you asked for, and still the cheapest ' + (s.term === 'any' ? 'plan' : d.term_months === 1 ? '30-day plan' : d.term_months + '-month plan') + ' we checked.</p>' : '') + costs(d) + cashNote(d,s) +
+        (s.term === 'any' ? '<p>Mixed terms ranked by first-year cost. Fixed plans still show their full commitment.</p>' : '')});
+  }
+  // What it costs once the cashback has come. The bills come first and in full, because that is what leaves the bank.
+  // "only": nothing matches at full price, so there is no other price to call it cheaper than.
+  function cashbackCard(d,only) {
+    var p=d.summary, c=d.cashback, sent=c.kind === 'automatic', back=amount(p.cashback_pence), length=d.term_months === 12 ? 'for the year' : 'for ' + d.term_months + ' months', n=d.price_note || '';
+    return card(d,{tag:'article',other:true,cash:true,label:only ? 'Only match, ' + (sent ? 'with cashback sent to you' : 'with cashback you claim') : sent ? 'Cheaper after cashback, sent to you' : 'Cheaper if you claim the cashback',
+      price:amount(afterCash(d)) + ' ' + length + (sent ? ' after cashback' : ' if every claim is paid'),
+      line:'You pay ' + amount(p.total_pence) + ' first, then ' + (sent ? 'get ' + back + ' back' + byCheque(c) : 'claim ' + back + ' back'),
+      key:[p.upfront_pence ? amount(p.upfront_pence) + ' to pay at the start' : '', /new customers only/i.test(n) ? 'New customers only' : '', d.can_change || d.rise.type === 'variable' ? 'Price can change' : ''].filter(Boolean).join(' · '),
+      more:'<p>' + esc(bills(d)) + upfrontToo(d) + '. After the cashback it works out at ' + amount(Math.round(afterCash(d)/p.months)) + ' a month.</p>' + cashTerms(c)});
   }
   // Step 3, "Your switch plan": the saving, the PAC code, when to switch, and a reminder for when the new deal's price changes.
   Checker.prototype.planFill = function () {
@@ -323,7 +415,7 @@
       : (this.save > 0 ? (this.own ? 'You’d save <b>' : 'Against a typical bill you’d save <b>') + gbp(this.save) + ' a year</b>' : 'Your price is already good') + ' with ' + esc(d.brand) + ' ' + gbText(d.data_gb) + ', ' + esc(nowLine(d)) + '.';
     var ends = inContract(s, start);
     if (wh) wh.innerHTML = ends ? 'Switch date: your contract ends in ' + esc(ends) + '. Order the new SIM that month and give them the code; leaving sooner costs an exit fee (text INFO to 85075 to see it).'
-      : 'Order your new SIM and give them the code. Your number moves within one working day, and your old plan ends then.';
+      : 'Order your new SIM and give them the code. Your old plan then ends.';
     var r = this.remindPlan(), n = this.$('.remindnote');
     if (n) n.textContent = r.note;
   };
@@ -345,7 +437,8 @@
     return { d: t, what: 'Check SIM-only deals again', note: 'A reminder on ' + on(t) + ' to check prices again.' };
   };
   Checker.prototype.update = function () {
-    var s=this.s, d=shortlist(s,false)[0], best=this.$('.best'), cash=this.$('.cashback-result');
+    var self=this;
+    var s=this.s, c=choices(s), d=c.top[0], more=this.$('.more-deals'), key=settingsHash(s), best=this.$('.best'), cash=this.$('.cashback-result');
     this.cheapest=d || null;
     this.own=parseFloat(s.now)>0; this.now=this.own ? parseFloat(s.now) : 0;
     var cr=curRise(s,this.net0), current=this.now*12+(cr && cr.amt ? cr.amt*riseMonths(cr) : 0);
@@ -355,7 +448,16 @@
       b.setAttribute('aria-pressed', String(v === b.dataset.val));
     });
     this.$$('[data-filter]').forEach(function (i) { i.checked=!!s[i.dataset.filter]; });
-    if (best) best.innerHTML=resultCard(d,s);
+    if (best) best.innerHTML=resultCard(d,s,c.near.length,c.cash.length,!d && !s.cashback && s.term !== 'any' && shortlist(s,true).length);
+    if (more) {
+      if (key !== this.shownFor) { this.shownFor=key; this.shown=0; }   // a new search starts from the top three again
+      more.innerHTML=othersHtml(c,s,this.shown);
+      var mb=more.querySelector('.simmore');
+      if (mb) mb.addEventListener('click',function () {
+        var at=more.querySelectorAll('.simother').length; self.shown+=10; self.update();
+        var next=more.querySelectorAll('.simother')[at]; if (next) { next.tabIndex=-1; next.focus({preventScroll:true}); }
+      });
+    }
     if (best && this.root.hasAttribute('data-hash')) {
       var incoming = readHash();
       if (incoming.v === '1' && incoming.price && (!d || +incoming.price !== d.summary.total_pence)) {
@@ -364,30 +466,30 @@
         best.prepend(note);
       }
     }
-    if (cash) cash.innerHTML=!s.cashback ? '' : s.term==='any' ? '<div class="card"><h3>Claimed cashback</h3><p>Pick one contract length to compare cashback on the same number of bills.</p></div>' : cashbackCard(shortlist(s,true)[0]);
-    var hash=settingsHash(s), quote=this.$('.quoteline');
+    if (cash) cash.innerHTML=(c.free ? dealRow(c.free,s,d,'',c.free.term_months === 1 ? 'Cheaper with no long contract' : 'Cheaper on a shorter contract') : '') + c.cash.map(function (x) { return cashbackCard(x,!d); }).join('');
+    var hash=settingsHash(s);
     if (this.root.hasAttribute('data-hash') && history.replaceState) history.replaceState(null,'',location.pathname+location.search+hash);
     var share=document.getElementById('share-link');
     if (share) share.textContent='lefttoit.com'+location.pathname+hash;
-    if (quote && d) quote.textContent=d.brand+' '+dataText(d.data_gb)+', '+displayPrice(d)+', '+amount(d.summary.total_pence)+' total '+scope(d)+'. '+bills(d)+'. '+DATA.scope+' https://lefttoit.com/phone/'+hash;
     var el=this.root.hasAttribute('data-hash') && document.querySelector('p.answer.live');
     if (el) {
       var headline=document.createElement('span');
       headline.className='comparison-headline';
-      headline.textContent=d ? 'Cheapest verified match: '+d.brand+' '+dataText(d.data_gb)+' · '+displayPrice(d)+' · '+termText(d)+'.' : 'No verified match for these settings.';
-      el.replaceChildren(headline,document.createTextNode(' '+DATA.scope));
+      headline.textContent=d ? 'Cheapest '+(s.term === 'any' ? '' : d.term_months === 1 ? '30-day ' : d.term_months+'-month ')+'deal: '+d.brand+' '+gbText(d.data_gb)+', '+cardPrice(d)+'.' : c.cash.length ? 'The only match is a deal with cashback you claim.' : 'No verified match for these settings.';
+      el.replaceChildren(headline);
     }
     this.planFill();
     // the pick shows its effect right under the buttons, not only further down the page
     this.$$('.joinnote').forEach(function (jn) { jn.textContent=jn.parentNode.hidden ? '' : !s.joined ? 'Pick one to see your April rise.' : cr ? cr.text : ''; });
     var sv=this.$('.p-save');
+    if (sv) sv.hidden=!!d && !this.own;
     if (sv) sv.textContent=!d ? 'No verified deal fits these settings.' : !this.own ? 'Add your current bill to compare first-year costs.' :
       (this.save>0 ? 'Estimated first-year saving: '+gbp(this.save)+'.' : 'This deal does not beat your estimated first-year cost.') +
       (cr && cr.amt === null ? (cr.old ? ' Your April rise is not included: we found no figure for it.' : ' Your current provider’s unverified rise is not included.') : '') +
       (cr && cr.amt && s.type === 'rolling' ? ' ' + cr.text : '') +
       (cr && cr.guess ? ' We’ve used the lower April rise for ' + this.net0.name + ': pick when you joined for yours.' : '');
   };
-  function cap(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
+  function cap(t) { return /^iD /.test(t) ? t : t.charAt(0).toUpperCase() + t.slice(1); }
   function esc(t) { return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
 
   var checkers = Array.prototype.slice.call(document.querySelectorAll('.checker')).map(function (el) { return new Checker(el); });
@@ -471,32 +573,32 @@
     try {
       mc.registerTool({
         name: 'compare_sim_only_deals',
-        description: 'Find the cheapest verified SIM-only match for the requested data and commitment. Reports actual bills, averages, full costs and a Left To It result link. Claim-based cashback is a separate opt-in.',
+        description: 'Compare verified SIM-only deals for the requested data and commitment: the cheapest from up to three providers, cheapest first, then labelled close matches if fewer than three fit, a cheaper shorter plan if there is one. Cashback the buyer must claim or bank as a cheque is left out unless include_cashback is true. Reports actual bills, averages, full costs and a Left To It result link. Main prices never include cashback.',
         inputSchema: { type: 'object', properties: {
           need_gb:{type:'number',minimum:0,maximum:9999,description:'Minimum data per month; 9999 = unlimited'},
           contract:{type:'string',enum:['rolling','12','24','any','norise'],description:'30-day rolling by default. Any is a legacy mixed-term first-year comparison.'},
           network:{type:'string',enum:['any','EE','O2','Three','Vodafone']},
-          no_scheduled_rise:{type:'boolean'}, intro_only:{type:'boolean'}, esim:{type:'boolean'}, eu_roaming:{type:'boolean'},
-          include_claim_cashback:{type:'boolean'}, current_monthly:{type:'number'}, current_provider:{type:'string'}, plan_type:{type:'string'}, joined:{type:'string',enum:['new','mid','oldout','oldin'],description:'EE, Vodafone and Three customers only: when they joined or last upgraded. The dates for each are in /phone/tools.json'}, contract_end:{type:'string'}
+          no_scheduled_rise:{type:'boolean'}, intro_only:{type:'boolean'}, esim:{type:'boolean'}, eu_roaming:{type:'boolean'}, include_cashback:{type:'boolean',description:'Also return deals that cost less only after cashback the buyer claims or banks. Off by default.'},
+          current_monthly:{type:'number'}, current_provider:{type:'string'}, plan_type:{type:'string'}, joined:{type:'string',enum:['new','mid','oldout','oldin'],description:'EE, Vodafone and Three customers only: when they joined or last upgraded. The dates for each are in /phone/tools.json'}, contract_end:{type:'string'}
         }},
         execute: function (a) {
           var s={need:String(a.need_gb == null ? 30 : a.need_gb),net:a.network || 'any',term:normalizeTerm(a.contract),
-            norise:a.contract==='norise' || !!a.no_scheduled_rise,intro:!!a.intro_only,esim:!!a.esim,roaming:!!a.eu_roaming,
-            cashback:!!a.include_claim_cashback,now:a.current_monthly>0 && a.current_monthly<=1000 ? a.current_monthly : '',type:a.plan_type || '',end:a.contract_end || '',joined:a.joined || ''};
+            norise:a.contract==='norise' || !!a.no_scheduled_rise,intro:!!a.intro_only,esim:!!a.esim,roaming:!!a.eu_roaming,cashback:!!a.include_cashback,
+            now:a.current_monthly>0 && a.current_monthly<=1000 ? a.current_monthly : '',type:a.plan_type || '',end:a.contract_end || '',joined:a.joined || ''};
           var finish=function(items){
             var it=a.current_provider && window.LTIPicker ? (LTIPicker.match(items,a.current_provider,1)[0] || null) : null;
             s.cur=it ? it.id : a.current_provider ? 'unsure' : '';
             var cur=a.current_provider ? curRise(s,it) : null, ends=inContract(s,new Date());
-            var d=shortlist(s,false)[0], c=s.cashback ? shortlist(s,true)[0] : null;
-            function fact(x) { return x ? {provider:x.brand,network:netText(x),data:dataText(x.data_gb),term_months:x.term_months,price_now:nowLine(x),
+            var pick=choices(s), d=pick.top[0];
+            function fact(x) { return x ? {provider:x.brand,sold_by:x.seller,network:netText(x),data:dataText(x.data_gb),term_months:x.term_months,price_now:nowLine(x),
               after:futureLine(x),average_monthly:displayPrice(x),total:amount(x.summary.total_pence),total_12_months:amount(x.summary.first_year_pence),
-              cost:x.summary,actual_bills:bills(x),notes:notes(x),offer_ends:x.offer_ends,link:x.link,pays_us:!!x.paid,checked:x.checked || DATA.checked} : null; }
-            var result=fact(d), conditional=c ? Object.assign(fact(c),{cashback:c.cashback,net_total_if_claimed:amount(c.summary.total_pence-c.summary.cashback_pence)}) : null;
+              cost:cashOn(x,s) ? x.summary : Object.assign({},x.summary,{cashback_pence:undefined}),cashback:cashOn(x,s) ? x.cashback : undefined,actual_bills:bills(x),notes:notes(x),offer_ends:x.offer_ends,link:x.link,pays_us:!!x.paid,checked:x.checked || DATA.checked} : null; }
+            var result=fact(d);
             if (result && a.current_monthly>0 && a.current_monthly<=1000) {
               var prior=a.current_monthly*12+(cur && cur.amt ? cur.amt*riseMonths(cur) : 0);
               result.saving_12_months=prior>d.summary.first_year_pence/100 ? gbp(Math.round((prior-d.summary.first_year_pence/100)*100)/100) : 'none';
             }
-            return {content:[{type:'text',text:JSON.stringify({checked:DATA.checked,scope:DATA.scope,deals:result ? [result] : [],conditional_cashback:conditional,cashback_note:s.cashback && s.term==='any' ? 'Pick one contract length to compare claim-based cashback.' : undefined,
+            return {content:[{type:'text',text:JSON.stringify({checked:DATA.checked,scope:DATA.scope,deals:result ? [result].concat(pick.top.slice(1).map(fact)) : [],close_matches:pick.near.map(function(x){return Object.assign(fact(x),{differs:nearWhy(x,s)});}),cheaper_shorter_plan:fact(pick.free) || undefined,after_cashback:pick.cash.map(function(x){return Object.assign(fact(x),{total_after_cashback:amount(afterCash(x)),only_if:x.cashback.kind === 'redemption' ? 'every claim is made on time and paid' : 'the shop sends the cashback as its terms say',full_price_match:!!d});}),
               current:a.current_provider ? {matched:it ? it.name : 'not matched',host_network:it ? it.group : null,april:cur ? cur.text : null,in_contract_until:ends} : undefined,
               open_on_lefttoit:'https://lefttoit.com/phone/'+settingsHash(s)})}]};
           };

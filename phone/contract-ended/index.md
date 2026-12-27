@@ -37,13 +37,7 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data and contract length. 44 deals from 10 providers checked 27 Dec 2026.
-
-**How we compare prices**
-
-We add upfront costs and actual bills, including introductory prices and known rises. Fixed plans use the full contract. Rolling plans compare 12 months at today’s terms, with no 12-month commitment. Cashback paid later and gift cards do not reduce the main price.
-
-Cheapest deals we verified for your data and contract length. 44 deals from 10 providers checked 27 Dec 2026.
+Cheapest deals we verified for your data and contract length. 82 deals from 9 providers checked 27 Dec 2026.
 
 Cheapest verified offers |
 
@@ -53,18 +47,24 @@ Cheapest verified offers |
 
 30-day plan | **£5.95/month**
 
-£5.95/mo; No set rise; offer ends 27 Jan 2027 | £71.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals)
+£5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £71.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals)
+
+82 deals from 9 providers checked 27 Dec 2026.
+
+**How we compare prices**
+
+We add upfront costs and actual bills, including introductory prices and known rises. Fixed plans use the full contract. Rolling plans compare 12 months at today’s terms, with no 12-month commitment. Cashback and gift cards never reduce the main price. Deals where you must claim cashback, or bank a cheque, stay hidden unless you switch them on.
 
 ## Your switch plan
 
 -
-- Text **PAC to 65075** free to keep your number. The code lasts 30 days.
+- Text **PAC to 65075** (free) for the code that keeps your number.
 - Check your minimum term and any exit fee before switching.
 -
 
-Switching to Vodafone or Three? New customers can get cash with our referral links: Ad [Vodafone](https://aklam.io/ke1R4CuM) , up to £50 cash (or [go direct](https://www.vodafone.co.uk/)); Ad [Three](https://aklam.io/qg8821fc) , £20 cash on a 12 or 24-month SIM (or [go direct](https://www.three.co.uk/)). We get a reward too. It doesn’t change our ranking.
+**Extra cash for switching**
 
-**Check cashback too.** TopCashback lists [£42 to £82 on Three](https://www.topcashback.co.uk/three-sim-contracts/) 12 and 24-month SIMs and [£32 to £50 on Vodafone](https://www.topcashback.co.uk/vodafone-sim-only/) SIMs, for people new to them (checked 23 Dec 2026). Rates change, and it isn’t guaranteed. It pays us nothing. Use cashback or our Vodafone or Three link, not both.
+Switching to Vodafone or Three? New customers can get cash with our referral links: Ad [Vodafone](https://aklam.io/ke1R4CuM) , up to £50 cash (or [go direct](https://www.vodafone.co.uk/)); Ad [Three](https://aklam.io/qg8821fc) , £20 cash on a 12 or 24-month SIM (or [go direct](https://www.three.co.uk/)). We get a reward too. It doesn’t change our ranking.
 
 **Switch in four steps**
 

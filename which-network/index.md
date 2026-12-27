@@ -71,7 +71,7 @@ O2 signal · 20GB · 30-day plan
 
 £10 a month
 
-60GB for 6 months, then 20GB; activate by 22 January 2027. Checked 27 December 2026.
+60GB for 6 months, then 20GB. Offer ends 21 January 2027. Checked 27 December 2026.
 
 [See plan](https://www.giffgaff.com/sim-only/deals/monthly-rolling/10pound-golden-goodybag)
 

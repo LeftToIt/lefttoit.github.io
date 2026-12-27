@@ -43,7 +43,7 @@ Every morning at 7am, read lefttoit.com/energy/agile-today/?region=A and tell me
 
 Updated 26 Dec 2026
 
-27 Dec 2026. Prices a kWh, including VAT, from Octopus Energy's public prices, read 06:47 UK time. Ofgem cap: 1 October to 31 December 2026.
+27 Dec 2026. Prices a kWh, including VAT, from Octopus Energy's public prices, read 12:45 UK time. Ofgem cap: 1 October to 31 December 2026.
 
 [Would Agile cost you less? Check on your usage](https://lefttoit.com/energy/tariff/)
 

@@ -12,7 +12,6 @@
   "intro": "1 shows introductory offers only",
   "esim": "1 requires confirmed eSIM",
   "roaming": "1 requires confirmed EU roaming",
-  "cashback": "1 shows a separate conditional comparison, off by default",
   "cur": "who they are with now, an id from /phone/networks.json (e.g. vodafone, tesco, giffgaff) or unsure",
   "type": "their plan now: contract, rolling (30-day), payg or phone (paying off a phone)",
   "end": "when their contract ends, YYYY-MM",
@@ -20,7 +19,8 @@
  },
  "networks": "https://lefttoit.com/phone/networks.json",
  "verified_winners": "https://lefttoit.com/phone/deals.json",
- "scope": "Cheapest deals we verified for your data and contract length. 44 deals from 10 providers checked 27 Dec 2026.",
+ "scope": "Cheapest deals we verified for your data and contract length. 82 deals from 9 providers checked 27 Dec 2026.",
+ "cashback_note": "The deals listed here are ranked by full bills, before any cashback. Deals that cost less only after cashback, and those where the buyer must claim it, are not in this file: use the page or its compare_sim_only_deals tool, which lists them under after_cashback with the terms when include_cashback is true.",
  "example": "https://lefttoit.com/phone/#need=30&term=rolling",
  "questions": [
   {

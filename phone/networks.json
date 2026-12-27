@@ -59,6 +59,46 @@
    "help": "Your plan: Vodafone app or latest bill. End date and exit fee: text INFO to 85075.",
    "children": [
     {
+     "id": "cpw-voda-60-12",
+     "label": "60GB",
+     "sub": "£8 a month · 12 months, £9.50/mo from Apr 2027",
+     "values": {
+      "need": 60,
+      "now": 8.0,
+      "months": 12
+     }
+    },
+    {
+     "id": "cpw-voda-120-24",
+     "label": "120GB",
+     "sub": "£11 a month · 24 months, £13.50/mo from Apr 2027, £16 from Apr 2028",
+     "values": {
+      "need": 120,
+      "now": 11.0,
+      "months": 24
+     }
+    },
+    {
+     "id": "cpw-voda-200-24",
+     "label": "200GB",
+     "sub": "£13 a month · 24 months, £15.50/mo from Apr 2027, £18 from Apr 2028",
+     "values": {
+      "need": 200,
+      "now": 13.0,
+      "months": 24
+     }
+    },
+    {
+     "id": "cpw-voda-200-12",
+     "label": "200GB",
+     "sub": "£14 a month · 12 months, £16.50/mo from Apr 2027",
+     "values": {
+      "need": 200,
+      "now": 14.0,
+      "months": 12
+     }
+    },
+    {
      "id": "vodafone-unl-24",
      "label": "Unlimited",
      "sub": "£23 a month · 24 months, £25.50/mo from Apr 2027, £28 from Apr 2028",
@@ -120,6 +160,36 @@
      }
     },
     {
+     "id": "giffgaff-6-18",
+     "label": "6GB",
+     "sub": "£8 a month · 18 months",
+     "values": {
+      "need": 6,
+      "now": 8.0,
+      "months": 18
+     }
+    },
+    {
+     "id": "giffgaff-25-18",
+     "label": "25GB",
+     "sub": "£10 a month · 18 months",
+     "values": {
+      "need": 25,
+      "now": 10.0,
+      "months": 18
+     }
+    },
+    {
+     "id": "giffgaff-26",
+     "label": "26GB",
+     "sub": "£12 a month · 30-day",
+     "values": {
+      "need": 26,
+      "now": 12.0,
+      "months": 1
+     }
+    },
+    {
      "id": "giffgaff-50-18",
      "label": "50GB",
      "sub": "£12 a month · 18 months",
@@ -160,6 +230,26 @@
      }
     },
     {
+     "id": "giffgaff-200-18",
+     "label": "200GB",
+     "sub": "£20 a month · 18 months",
+     "values": {
+      "need": 200,
+      "now": 20.0,
+      "months": 18
+     }
+    },
+    {
+     "id": "giffgaff-200",
+     "label": "200GB",
+     "sub": "£25 a month · 30-day",
+     "values": {
+      "need": 200,
+      "now": 25.0,
+      "months": 1
+     }
+    },
+    {
      "id": "giffgaff-unl-18",
      "label": "Unlimited",
      "sub": "£15 a month · 18 months",
@@ -195,6 +285,26 @@
    "help": "Your plan: Tesco Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
    "children": [
     {
+     "id": "tesco-2-12",
+     "label": "2GB",
+     "sub": "£8 a month · 12 months, £8.48/mo from Apr 2027",
+     "values": {
+      "need": 2,
+      "now": 8.0,
+      "months": 12
+     }
+    },
+    {
+     "id": "tesco-12-12",
+     "label": "12GB",
+     "sub": "£11 a month · 12 months, £11.66/mo from Apr 2027",
+     "values": {
+      "need": 12,
+      "now": 11.0,
+      "months": 12
+     }
+    },
+    {
      "id": "tesco-30-24",
      "label": "30GB",
      "sub": "£10 a month · 24 months",
@@ -202,6 +312,36 @@
       "need": 30,
       "now": 10.0,
       "months": 24
+     }
+    },
+    {
+     "id": "tesco-30-12",
+     "label": "30GB",
+     "sub": "£15 a month · 12 months, £15.90/mo from Apr 2027",
+     "values": {
+      "need": 30,
+      "now": 15.0,
+      "months": 12
+     }
+    },
+    {
+     "id": "tesco-45-12",
+     "label": "45GB",
+     "sub": "£16.25 a month · 12 months, £17.22/mo from Apr 2027",
+     "values": {
+      "need": 45,
+      "now": 16.25,
+      "months": 12
+     }
+    },
+    {
+     "id": "tesco-60-12",
+     "label": "60GB",
+     "sub": "£17.50 a month · 12 months, £18.55/mo from Apr 2027",
+     "values": {
+      "need": 60,
+      "now": 17.5,
+      "months": 12
      }
     },
     {
@@ -215,12 +355,32 @@
      }
     },
     {
+     "id": "tesco-100-12",
+     "label": "100GB",
+     "sub": "£20 a month · 12 months, £21.20/mo from Apr 2027",
+     "values": {
+      "need": 100,
+      "now": 20.0,
+      "months": 12
+     }
+    },
+    {
      "id": "tesco-250-12",
      "label": "250GB",
      "sub": "£16 a month · 12 months",
      "values": {
       "need": 250,
       "now": 16.0,
+      "months": 12
+     }
+    },
+    {
+     "id": "tesco-unl-12",
+     "label": "Unlimited",
+     "sub": "£30 a month · 12 months, £31.80/mo from Apr 2027",
+     "values": {
+      "need": 9999,
+      "now": 30.0,
       "months": 12
      }
     }
@@ -262,18 +422,7 @@
    "rise": "none",
    "acct": "https://smarty.co.uk/app",
    "help": "Your plan: SMARTY app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "smarty-10",
-     "label": "10GB",
-     "sub": "£6 a month · 30-day",
-     "values": {
-      "need": 10,
-      "now": 6.0,
-      "months": 1
-     }
-    }
-   ]
+   "children": []
   },
   {
    "id": "id",
@@ -290,13 +439,33 @@
    "help": "Your plan: iD Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
    "children": [
     {
-     "id": "id-12",
-     "label": "12GB",
+     "id": "cpw-id-20-24",
+     "label": "20GB",
+     "sub": "£6 a month · 24 months",
+     "values": {
+      "need": 20,
+      "now": 6.0,
+      "months": 24
+     }
+    },
+    {
+     "id": "cpw-id-25-1",
+     "label": "25GB",
      "sub": "£6 a month · 30-day",
      "values": {
-      "need": 12,
+      "need": 25,
       "now": 6.0,
       "months": 1
+     }
+    },
+    {
+     "id": "cpw-id-25-12",
+     "label": "25GB",
+     "sub": "£6 a month · 12 months",
+     "values": {
+      "need": 25,
+      "now": 6.0,
+      "months": 12
      }
     },
     {
@@ -310,6 +479,46 @@
      }
     },
     {
+     "id": "id-30",
+     "label": "30GB",
+     "sub": "£8 a month · 30-day",
+     "values": {
+      "need": 30,
+      "now": 8.0,
+      "months": 1
+     }
+    },
+    {
+     "id": "cpw-id-50-12",
+     "label": "50GB",
+     "sub": "£7 a month · 12 months",
+     "values": {
+      "need": 50,
+      "now": 7.0,
+      "months": 12
+     }
+    },
+    {
+     "id": "id-50-24",
+     "label": "50GB",
+     "sub": "£8 a month · 24 months",
+     "values": {
+      "need": 50,
+      "now": 8.0,
+      "months": 24
+     }
+    },
+    {
+     "id": "cpw-id-60-12",
+     "label": "60GB",
+     "sub": "£8 a month · 12 months",
+     "values": {
+      "need": 60,
+      "now": 8.0,
+      "months": 12
+     }
+    },
+    {
      "id": "id-100-24",
      "label": "100GB",
      "sub": "£10 a month · 24 months",
@@ -320,12 +529,102 @@
      }
     },
     {
-     "id": "id-unl-24",
+     "id": "cpw-id-120-1",
+     "label": "120GB",
+     "sub": "£9 a month · 30-day",
+     "values": {
+      "need": 120,
+      "now": 9.0,
+      "months": 1
+     }
+    },
+    {
+     "id": "cpw-id-120-12",
+     "label": "120GB",
+     "sub": "£10 a month · 12 months",
+     "values": {
+      "need": 120,
+      "now": 10.0,
+      "months": 12
+     }
+    },
+    {
+     "id": "cpw-id-150-1",
+     "label": "150GB",
+     "sub": "£10 a month · 30-day",
+     "values": {
+      "need": 150,
+      "now": 10.0,
+      "months": 1
+     }
+    },
+    {
+     "id": "id-150-12",
+     "label": "150GB",
+     "sub": "£12 a month · 12 months",
+     "values": {
+      "need": 150,
+      "now": 12.0,
+      "months": 12
+     }
+    },
+    {
+     "id": "id-175-24",
+     "label": "175GB",
+     "sub": "£12 a month · 24 months",
+     "values": {
+      "need": 175,
+      "now": 12.0,
+      "months": 24
+     }
+    },
+    {
+     "id": "id-300-24",
+     "label": "300GB",
+     "sub": "£14 a month · 24 months",
+     "values": {
+      "need": 300,
+      "now": 14.0,
+      "months": 24
+     }
+    },
+    {
+     "id": "cpw-id-unl-1",
      "label": "Unlimited",
-     "sub": "£17 a month · 24 months",
+     "sub": "£14 a month · 30-day",
      "values": {
       "need": 9999,
-      "now": 17.0,
+      "now": 14.0,
+      "months": 1
+     }
+    },
+    {
+     "id": "cpw-id-unl-12",
+     "label": "Unlimited",
+     "sub": "£14 a month · 12 months",
+     "values": {
+      "need": 9999,
+      "now": 14.0,
+      "months": 12
+     }
+    },
+    {
+     "id": "cpw-id-unl-12c",
+     "label": "Unlimited",
+     "sub": "£15 a month · 12 months",
+     "values": {
+      "need": 9999,
+      "now": 15.0,
+      "months": 12
+     }
+    },
+    {
+     "id": "cpw-id-unl-24",
+     "label": "Unlimited",
+     "sub": "£15 a month · 24 months",
+     "values": {
+      "need": 9999,
+      "now": 15.0,
       "months": 24
      }
     }
@@ -358,6 +657,16 @@
    "help": "Your plan: Lyca Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
    "children": [
     {
+     "id": "lyca-10-12",
+     "label": "10GB",
+     "sub": "£3 then £6 a month · 12 months",
+     "values": {
+      "need": 10,
+      "now": 6.0,
+      "months": 12
+     }
+    },
+    {
      "id": "lyca-12-24",
      "label": "12GB",
      "sub": "£3 then £6 a month · 24 months",
@@ -368,13 +677,13 @@
      }
     },
     {
-     "id": "lyca-30",
-     "label": "30GB",
-     "sub": "£5 then £10 a month · 30-day",
+     "id": "lyca-40-12",
+     "label": "40GB",
+     "sub": "£4 then £8 a month · 12 months",
      "values": {
-      "need": 30,
-      "now": 10.0,
-      "months": 1
+      "need": 40,
+      "now": 8.0,
+      "months": 12
      }
     },
     {
@@ -388,6 +697,46 @@
      }
     },
     {
+     "id": "lyca-90-12",
+     "label": "90GB",
+     "sub": "£6 then £12 a month · 12 months",
+     "values": {
+      "need": 90,
+      "now": 12.0,
+      "months": 12
+     }
+    },
+    {
+     "id": "lyca-100-24",
+     "label": "100GB",
+     "sub": "£6 then £12 a month · 24 months",
+     "values": {
+      "need": 100,
+      "now": 12.0,
+      "months": 24
+     }
+    },
+    {
+     "id": "lyca-120-24",
+     "label": "120GB",
+     "sub": "£8 then £16 a month · 24 months",
+     "values": {
+      "need": 120,
+      "now": 16.0,
+      "months": 24
+     }
+    },
+    {
+     "id": "lyca-120-12",
+     "label": "120GB",
+     "sub": "£9 then £18 a month · 12 months",
+     "values": {
+      "need": 120,
+      "now": 18.0,
+      "months": 12
+     }
+    },
+    {
      "id": "lyca-unl-24",
      "label": "Unlimited",
      "sub": "£9 then £18 a month · 24 months",
@@ -398,13 +747,13 @@
      }
     },
     {
-     "id": "lyca-unl",
+     "id": "lyca-unl-12",
      "label": "Unlimited",
-     "sub": "£12.50 then £25 a month · 30-day",
+     "sub": "£11 then £22 a month · 12 months",
      "values": {
       "need": 9999,
-      "now": 25.0,
-      "months": 1
+      "now": 22.0,
+      "months": 12
      }
     }
    ]
@@ -457,6 +806,16 @@
      "sub": "£7.95 a month · 30-day",
      "values": {
       "need": 60,
+      "now": 7.95,
+      "months": 1
+     }
+    },
+    {
+     "id": "talk-90w",
+     "label": "90GB",
+     "sub": "£7.95 a month · 30-day",
+     "values": {
+      "need": 90,
       "now": 7.95,
       "months": 1
      }
@@ -564,6 +923,26 @@
    "acct": "https://mobile.asda.com/login",
    "help": "Your plan: Asda Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
    "children": [
+    {
+     "id": "asda-3-12",
+     "label": "3GB",
+     "sub": "£5 a month · 12 months",
+     "values": {
+      "need": 3,
+      "now": 5.0,
+      "months": 12
+     }
+    },
+    {
+     "id": "asda-3-24",
+     "label": "3GB",
+     "sub": "£5 a month · 24 months",
+     "values": {
+      "need": 3,
+      "now": 5.0,
+      "months": 24
+     }
+    },
     {
      "id": "asda-10-24",
      "label": "10GB",
