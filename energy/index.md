@@ -91,7 +91,7 @@ Eastern England. Range -1.7p to 26.6p. Cheapest two hours: 04:30 to 06:30. Octop
 
 **Show all**
 
-Also: [EV charging cost](https://lefttoit.com/energy/ev/) · [your rates vs the cap](https://lefttoit.com/energy/price-cap/)
+Also: [EV charging cost](https://lefttoit.com/energy/ev/) · [your rates vs the cap](https://lefttoit.com/energy/price-cap/) · [try solar or a battery on a house](https://lefttoit.com/energy/house/)
 
 ## Where to find your numbers
 
