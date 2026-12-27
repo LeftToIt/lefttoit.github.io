@@ -506,7 +506,7 @@
     function world() { hot = null; mark(); hideTip(); fly([-rot[0], -rot[1]], 600, 1); }
     var zb = svg.parentNode.querySelector('.tzoom');
     if (zb) zb.addEventListener('click', function (e) {
-      var b = e.target.closest('button'); if (!b) return;
+      var b = e.target.closest('button'); if (!b || b.hasAttribute('data-lti-pause')) return;
       if (b.classList.contains('tzin')) zoomBy(1.6);
       else if (b.classList.contains('tzout')) zoomBy(1 / 1.6);
       else { world(); root.querySelectorAll('.treg').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); }); showList(''); }
@@ -529,6 +529,17 @@
     svg.parentNode.insertBefore(front, svg.nextSibling);
     var gb = root.querySelector('.tgb');
     if (gb) { var lf = document.createElement('span'); lf.className = 'tgbl'; lf.setAttribute('aria-hidden', 'true'); lf.innerHTML = pals('lefty'); gb.insertBefore(lf, gb.querySelector('.tgbv')); }
+    if (!REDUCED && 'IntersectionObserver' in window) {   // the cartoon loops, but only on screen, and one button stops it all
+      var loops = [svg.parentNode].concat(lf ? [lf] : []), seen = [], stopped = false, zp = document.createElement('button');
+      var setLoops = function () { loops.forEach(function (l, i) { l.classList.toggle('on', !!seen[i] && !stopped); });
+        zp.setAttribute('aria-label', stopped ? 'Play the cartoon' : 'Pause the cartoon');
+        zp.innerHTML = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="' + (stopped ? 'M4 2l10 6-10 6Z' : 'M3 2h4v12H3ZM9 2h4v12H9Z') + '"/></svg>'; };
+      zp.type = 'button'; zp.className = 'tzpause'; zp.setAttribute('data-lti-pause', '');
+      zp.addEventListener('click', function () { stopped = !stopped; setLoops(); });
+      var tz = svg.parentNode.querySelector('.tzoom'); if (tz) { tz.appendChild(zp); setLoops();
+        var lio = new IntersectionObserver(function (es) { es.forEach(function (x) { seen[loops.indexOf(x.target)] = x.isIntersecting; }); setLoops(); });
+        loops.forEach(function (l) { l.classList.add('lti-loop'); lio.observe(l); }); }
+    }
   }
   var gs = document.querySelector('script[data-globe]');
   if (svg && window.d3 && d3.geoOrthographic && window.topojson && gs) {

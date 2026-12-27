@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Left To It guides · written with AI help (Claude)
 
@@ -31,7 +31,7 @@ Left To It guides · written with AI help (Claude)
 
 Choose a task, copy the prompt and check the result before you act. Some sections and guides are specific to an assistant, such as Muse; use the instructions that fit your setup.
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 Right now
 
@@ -65,7 +65,7 @@ Right now
 
 ## Bills, tax & renewals
 
-- [Bills ### Contract end date Our Vodafone and Three links. Check when your broadband or mobile contract ends, what you will pay next and how to switch.Bills](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+- [Bills ### Contract end date Our Vodafone, Three and Broadband Genie links. Check when your broadband or mobile contract ends, what you will pay next and how to switch.Bills](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 - [Bills ### Let your AI assistant do the subscription hunt Copy a prompt that finds the subscriptions in your email, lists what each costs and how to cancel it, then stops so you pick what goes.Bills](https://lefttoit.com/guides/cancel-unused-subscriptions/)
 - [Bills ### Car insurance renewal Our Admiral link. Since 1 Jan 2022 your insurer can't charge you more to renew than a new customer buying the same way (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
 - [Bills ### Let an AI assistant fill in your council tax discount form Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
