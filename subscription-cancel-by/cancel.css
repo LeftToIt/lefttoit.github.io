@@ -1,6 +1,6 @@
 /* Cancel-by date. The travel eSIM finder's look: white card, ink border, glossy chips. */
 html{-webkit-tap-highlight-color:transparent}
-body{background:#FFD84A;color:#111;font:500 17px/1.45 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:0}
+body{background:#FFD23F;color:#17161C;font:500 17px/1.45 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:0}
 main.sc:has(:is(input,select,textarea):focus){overflow-anchor:none}
 main.sc{max-width:620px;margin:0 auto;padding:8px 16px 56px;box-sizing:border-box}
 .sc h1{font:800 30px/1.08 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:4px 0 12px}
@@ -11,11 +11,11 @@ main.sc{max-width:620px;margin:0 auto;padding:8px 16px 56px;box-sizing:border-bo
 /* Strong enough to beat the page shell, which gives every button display:inline-flex!important. */
 html body main [hidden][hidden][hidden][hidden]{display:none!important}
 .sc .sc-err{color:#B3261A;font-size:14px;font-weight:800;margin:6px 0 0}
-.sc-res{background:#171717 linear-gradient(155deg,#3a3a3a,#171717 55%,#000);color:#fff;border-radius:18px;padding:12px 16px 14px;margin:0 0 14px}
+.sc-res{background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#fff;border-radius:18px;padding:12px 16px 14px;margin:0 0 14px}
 .sc-res p{margin:0 0 4px}
 .sc-res .sc-small{font-size:14px;line-height:1.35}
 .sc-res .sc-lead{font-weight:800}
-.sc-res .sc-big{font:900 27px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#FFD84A;margin:0 0 6px;min-height:2.3em;display:flex;align-items:center}
+.sc-res .sc-big{font:900 27px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#FFD23F;margin:0 0 6px;min-height:2.3em;display:flex;align-items:center}
 /* Text and note share one space, sized for the longest pick, so a new answer never moves the buttons below. */
 .sc-why{min-height:112px}
 #sc-text{font-size:16px;line-height:1.4}
@@ -26,29 +26,29 @@ html body main [hidden][hidden][hidden][hidden]{display:none!important}
 .sc .sc-acts{display:flex;gap:8px;margin:12px 0 0;padding-bottom:4px}
 /* The answer again in a few words: stays at the foot of the screen only while the answer itself is out of view. */
 html:has(main.sc){scroll-padding-bottom:88px}
-html body main .sc-bar{margin:16px 0 0;padding:8px 12px;border-radius:14px;background-color:#171717;color:#fff;font-size:14px;line-height:1.3;text-align:center}
+html body main .sc-bar{margin:16px 0 0;padding:8px 12px;border-radius:14px;background-color:#2E2B38;color:#fff;font-size:14px;line-height:1.3;text-align:center}
 html body main .sc-bar.stick{position:sticky;bottom:8px;z-index:5}
 .sc-bar :is(span,b){display:block}
-.sc-bar b{color:#FFD84A;font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
-html body main .sc-chip,html body main .sc-btn{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;padding:6px 8px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#111;text-decoration:none;cursor:pointer;background:#FFD84A linear-gradient(155deg,var(--c2),var(--c) 38%,var(--c) 70%,var(--c3));box-shadow:inset 0 2px 1px rgba(255,255,255,.35),0 4px 0 var(--c3)}
+.sc-bar b{color:#FFD23F;font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
+html body main .sc-chip,html body main .sc-btn{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;padding:6px 8px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#17161C;text-decoration:none;cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C}
 html body main .sc-acts .sc-btn{flex:1 1 0;min-width:0}
-html body main .sc-chip[aria-pressed=true],html body main .sc-btn.dk{--c:#1d1d1d;--c2:#555;--c3:#000;background-color:#1d1d1d;color:#FFD84A}
+html body main .sc-chip[aria-pressed=true],html body main .sc-btn.dk{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F}
 html body main :is(.sc-chip,.sc-btn,.lti-reset):active{transform:translateY(3px)}
 .sc :is(button,a,summary,input):focus-visible{outline:3px solid #B3261A;outline-offset:3px}
 .sc-said{font-size:14px;margin:8px 0 0!important;overflow-wrap:anywhere}
 .sc-said:empty{display:none}
-.sc-card{background:#fff;border:2px solid #111;border-radius:22px;box-shadow:6px 6px 0 #111;padding:10px 12px 14px;margin:0 0 14px}
+.sc-card{background:#fff;border:2px solid #17161C;border-radius:22px;box-shadow:0 5px 0 #17161C;padding:10px 12px 14px;margin:0 0 14px}
 .sc-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
 .sc .sc-top p{margin:0;font-size:14px;font-weight:700;line-height:1.3}
-.sc .sc-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:#1d1d1d linear-gradient(155deg,#5c5c5c,#1d1d1d 60%,#000);color:#FFD84A;font-size:22px;line-height:1;cursor:pointer}
+.sc .sc-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#FFD23F;font-size:22px;line-height:1;cursor:pointer}
 .sc fieldset{border:0;margin:12px 0 0;padding:0;min-width:0}
 .sc legend,.sc label{display:block;font-weight:800;font-size:15px;padding:0;margin:0 0 6px}
 .sc-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;padding-bottom:5px}
 .sc-field{margin:12px 0 0}
-html body main .sc-field input{display:block;width:100%;min-width:0;height:48px;box-sizing:border-box;border:2px solid #111;border-radius:14px;background:#fff;color:#111;padding:0 12px;font:700 17px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);-webkit-appearance:none;appearance:none;text-align:left}
+html body main .sc-field input{display:block;width:100%;min-width:0;height:48px;box-sizing:border-box;border:2px solid #17161C;border-radius:14px;background:#fff;color:#17161C;padding:0 12px;font:700 17px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);-webkit-appearance:none;appearance:none;text-align:left}
 html body main .sc-box .sc-chip{width:100%;margin-top:12px}
 .sc .sc-priv,.sc .sc-src{font-size:14px}
-.sc-fold{border-top:2px solid #111;padding:4px 0}
+.sc-fold{border-top:2px solid #17161C;padding:4px 0}
 .sc-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
 .sc-fold li{margin:0 0 8px}
 @media(prefers-reduced-motion:reduce){.sc *{transition:none!important}}

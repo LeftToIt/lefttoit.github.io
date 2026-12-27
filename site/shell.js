@@ -134,7 +134,7 @@ d.addEventListener('click', function(e) {
 // Separate status preserves original button labels (including dynamic prompt choices and icon-only links).
 var copyControls=d.querySelectorAll('[data-lti-copy]'),copyStatus=d.createElement('div'),copySerial=0,copyBusy=0,lastCopy=null,copyOwner=null;
 copyStatus.setAttribute('role','status');copyStatus.setAttribute('aria-live','polite');copyStatus.setAttribute('aria-atomic','true');
-Object.assign(copyStatus.style,{position:'fixed',bottom:'16px',left:'50%',transform:'translateX(-50%)',maxWidth:'calc(100% - 32px)',boxSizing:'border-box',padding:'10px 16px',borderRadius:'12px',background:'#111',color:'#FFD84A',font:'600 14px/1.4 system-ui,sans-serif',textAlign:'center',overflowWrap:'anywhere',zIndex:'10000',pointerEvents:'none',opacity:'0'});
+Object.assign(copyStatus.style,{position:'fixed',bottom:'16px',left:'50%',transform:'translateX(-50%)',maxWidth:'calc(100% - 32px)',boxSizing:'border-box',padding:'10px 16px',borderRadius:'12px',background:'#111',color:'#FFD23F',font:'600 14px/1.4 system-ui,sans-serif',textAlign:'center',overflowWrap:'anywhere',zIndex:'10000',pointerEvents:'none',opacity:'0'});
 if(copyControls.length)d.body.appendChild(copyStatus);
 function copyNotice(text,id){
  if(id!==copySerial)return;

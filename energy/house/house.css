@@ -173,6 +173,7 @@ html:has(#energy-house){scroll-padding-top:calc(20px + var(--eh-hdr,0px));scroll
 #energy-house .left{display:contents}
 #energy-house .gbox.spend{grid-template-columns:minmax(0,1fr);gap:2px;justify-items:stretch;margin:14px 2px 0;padding:8px 11px 5px}
 #energy-house .two{display:grid;grid-template-columns:auto auto;justify-content:space-between;gap:0 12px}
+#energy-house .est{font-size:13px;line-height:15px;color:var(--onsoft)}
 #energy-house .two p{display:grid;gap:3px;font-weight:700;font-size:15px;line-height:1.2}
 #energy-house .two p:last-child{justify-items:end}
 #energy-house .two output,#energy-house .two b{color:var(--sun);font-weight:800;font-size:clamp(25px,7.4vw,31px);line-height:1.05;letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -428,6 +429,7 @@ html:has(#energy-house){scroll-padding-top:calc(max(176px,27svh) + 26px + var(--
 #energy-house .two p:last-child{grid-area:1/3;min-width:150px}
 #energy-house .two output,#energy-house .two b{font-size:29px}
 #energy-house .slot{grid-area:1/2}
+#energy-house .est{grid-column:1/-1;margin-bottom:3px}
 #energy-house .spendsay{grid-column:1/-1;min-height:44px;gap:1px 18px;font-size:15px}
 #energy-house .cant{grid-column:1/-1;margin-top:4px}
 #energy-house .cants{grid-template-columns:repeat(4,minmax(0,1fr))}

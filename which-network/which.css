@@ -1,38 +1,38 @@
 /* Which network works at home. The travel eSIM finder's look: white card, ink border, glossy pills, black answer box. */
 html{-webkit-tap-highlight-color:transparent}
-body{background:#FFD84A;color:#111;font:500 17px/1.45 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);margin:0}
+body{background:#FFD23F;color:#17161C;font:500 17px/1.45 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);margin:0}
 main.wn{max-width:620px;margin:0 auto;padding:8px 16px 56px;box-sizing:border-box}
 .wn h1{font:800 30px/1.08 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);margin:4px 0 12px}
 .wn h2{font:800 24px/1.15 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);margin:24px 0 12px}
 .wn p{margin:0 0 8px}
 .wn a{color:inherit}
-.wn-res{background:#171717 linear-gradient(155deg,#3a3a3a,#171717 55%,#000);color:#fff;border-radius:16px;padding:12px 16px 14px;margin:0 0 16px}
+.wn-res{background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#fff;border-radius:16px;padding:12px 16px 14px;margin:0 0 16px}
 .wn-res p{margin:0}
 .wn-res .wn-for{font-size:14px;line-height:20px;min-height:20px}
-.wn-res .wn-big{font:900 26px/31px var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);color:#FFD84A;height:62px;display:flex;align-items:center}
+.wn-res .wn-big{font:900 26px/31px var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);color:#FFD23F;height:62px;display:flex;align-items:center}
 .wn-res .wn-what{font-size:15px;line-height:21px;height:42px}
 .wn-res .wn-what a{color:inherit;text-decoration:underline;padding:13px 0}
 /* Always holds a line: the warning, or where the price came from. Fixed height, so the steps below never move. */
 .wn-res .wn-tip{font-size:14px;line-height:20px;height:40px;margin-top:4px}
 @media(min-width:560px){.wn-res .wn-tip{height:20px}}
 .wn-res .wn-acts{margin:8px 0 0!important}
-.wn-card{background:#fff;border:2px solid #111;border-radius:22px;box-shadow:6px 6px 0 #111;padding:10px 12px 14px;margin:0 0 20px}
+.wn-card{background:#fff;border:2px solid #17161C;border-radius:22px;box-shadow:0 5px 0 #17161C;padding:10px 12px 14px;margin:0 0 20px}
 .wn-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .wn .wn-top p{margin:0;font-size:14px;font-weight:700}
-.wn .wn-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:#1d1d1d linear-gradient(155deg,#5c5c5c,#1d1d1d 60%,#000);color:#FFD84A;font-size:22px;line-height:1;cursor:pointer;margin:0}
+.wn .wn-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#FFD23F;font-size:22px;line-height:1;cursor:pointer;margin:0}
 .wn-card .lti-tl{margin:8px 0 4px}
 /* The answer again, in sight while the steps are tapped (UI-RULES B13). A link to the list. Three fixed lines, so nothing moves. */
 html body main .wn-card .wn-bar{display:block;margin:4px 0 14px;padding:8px 12px;border-radius:16px;color:#fff;text-align:center;text-decoration:none;cursor:pointer}
 .wn-card .wn-chip{scroll-margin-bottom:105px}   /* keyboard focus lands clear of the bar */
 html body main .wn-card .wn-bar.on{position:sticky;bottom:8px;z-index:5}   /* sticks only once the answer box is off screen */
 .wn-bar b,.wn-bar span{display:block;height:21px;font-size:15px;line-height:21px;white-space:nowrap}
-.wn-bar .wn-bar3{font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px;color:#FFD84A}
-.wn-bar b{font-size:17px;font-weight:800;color:#FFD84A}
+.wn-bar .wn-bar3{font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px;color:#FFD23F}
+.wn-bar b{font-size:17px;font-weight:800;color:#FFD23F}
 @media(max-width:345px){html body main .wn-card .wn-bar{padding:8px}.wn-bar span{font-size:14px}}   /* the longest line still fits at 320px */
 .wn-card a.wn-btn{padding-left:16px!important;padding-right:16px!important}
 .wn-small{font-size:14px;line-height:1.4}
-html body main .wn-chip,html body main .wn-btn{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;margin:0;padding:6px 8px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);color:#111;text-decoration:none;cursor:pointer;background:#FFD84A linear-gradient(155deg,var(--c2),var(--c) 38%,var(--c) 70%,var(--c3));box-shadow:inset 0 2px 1px rgba(255,255,255,.35),0 4px 0 var(--c3)}
-html body main .wn-chip[aria-pressed=true],html body main .wn-btn.dk{--c:#1d1d1d;--c2:#555;--c3:#000;background-color:#1d1d1d;color:#FFD84A}
+html body main .wn-chip,html body main .wn-btn{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;margin:0;padding:6px 8px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);color:#17161C;text-decoration:none;cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C}
+html body main .wn-chip[aria-pressed=true],html body main .wn-btn.dk{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F}
 html body main :is(.wn-chip,.wn-btn,.wn-bar,.lti-reset):active{transform:translateY(3px)}
 .wn :is(button,a,summary):focus-visible{outline:3px solid #B3261A;outline-offset:3px}
 .wn-opts{display:flex;flex-wrap:wrap;gap:12px 8px;padding-bottom:4px;margin:0 0 12px}
@@ -41,17 +41,17 @@ html body main :is(.wn-chip,.wn-btn,.wn-bar,.lti-reset):active{transform:transla
 .wn-opts.wn-gb{display:grid;grid-template-columns:repeat(3,1fr)}
 .wn-gb .wn-chip:last-child{grid-column:span 2}
 .wn-list{list-style:none;margin:0 0 12px;padding:0}
-.wn-row{background:#fff;border:2px solid #111;border-radius:20px;padding:12px 14px 14px;margin:0 0 14px}
+.wn-row{background:#fff;border:2px solid #17161C;border-radius:20px;padding:12px 14px 14px;margin:0 0 14px}
 .wn .wn-row .wn-line{display:flex;justify-content:space-between;gap:12px;font-weight:800;font-size:19px;margin:0 0 4px}
 .wn-p{white-space:nowrap}
 .wn .wn-row .wn-sub{font-size:15px;margin:0 0 2px}
 .wn .wn-row .wn-note{font-size:14px;color:#4D4000}
 .wn .wn-row .wn-warn{font-weight:700}
-.wn-empty{background:#fff;border:2px solid #111;border-radius:20px;padding:12px 14px;margin:0 0 14px}
+.wn-empty{background:#fff;border:2px solid #17161C;border-radius:20px;padding:12px 14px;margin:0 0 14px}
 .wn .wn-acts{display:flex;gap:8px;margin:12px 0 0;padding-bottom:4px}
 .wn-acts .wn-btn{flex:1 1 0;min-width:0}
 html body main .wn-row .wn-acts .lti-share{flex:1 1 0;width:auto;min-width:0;height:48px;margin:0}
 .wn .wn-next{margin-bottom:8px}
-.wn-fold{border-top:2px solid #111;padding:4px 0}
+.wn-fold{border-top:2px solid #17161C;padding:4px 0}
 .wn-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
 @media(prefers-reduced-motion:reduce){.wn *{transition:none!important}}

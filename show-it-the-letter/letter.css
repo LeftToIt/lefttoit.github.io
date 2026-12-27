@@ -1,40 +1,40 @@
 /* Show it the letter (/show-it-the-letter/), 22 Dec 2026. The travel eSIM finder's look (phone/travel.css):
    white panel, glossy yellow pills that sink when pressed and go black when chosen, a glossy black prompt box. */
 @font-face{ascent-override:100.25%;descent-override:25.75%;line-gap-override:0%;font-family:"Plus Jakarta Sans";src:url("/fonts/PlusJakartaSans-Variable.woff2") format("woff2");font-weight:200 800;font-display:swap}
-html{background:#FFD84A;-webkit-tap-highlight-color:transparent}
-body{margin:0;background:#FFD84A;color:#111;font:500 17px/1.5 "Plus Jakarta Sans",system-ui,sans-serif}
+html{background:#FFD23F;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#FFD23F;color:#17161C;font:500 17px/1.5 "Plus Jakarta Sans",system-ui,sans-serif}
 main:has(:is(input,select,textarea):focus){overflow-anchor:none}
 main{max-width:720px;margin:0 auto;padding:12px 14px 48px;box-sizing:border-box}
-main a{color:#111}
-main a:focus-visible,.sl-more summary:focus-visible{outline:3px solid #111;outline-offset:3px}
+main a{color:#17161C}
+main a:focus-visible,.sl-more summary:focus-visible{outline:3px solid #17161C;outline-offset:3px}
 .sl-h1{font:800 clamp(30px,8vw,52px)/1.05 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:-.5px;margin:0 0 4px}
 .sl-ans{font-weight:700;font-size:16px;line-height:1.35;margin:0 0 10px}
-.sl{background:#fff;border:2px solid #111;border-radius:22px;box-shadow:6px 6px 0 #111;padding:12px;margin:0 0 20px;position:relative}
+.sl{background:#fff;border:2px solid #17161C;border-radius:22px;box-shadow:0 5px 0 #17161C;padding:12px;margin:0 0 20px;position:relative}
 .sl .lti-tl{margin:0}
 .sl .lti-steps{list-style:none;margin:0;padding:0}
 .sl .lti-step{position:relative;margin:0 0 22px;padding-left:22px}
 .sl .lti-step:last-child{margin-bottom:0}
 /* the timeline: a line and a dot beside each step */
 .sl .lti-steps::before{display:none}
-.sl .lti-step::before{content:"";position:absolute;left:0;top:4px;width:12px;height:12px;box-sizing:border-box;border:3px solid #111;border-radius:50%;background:#FFD84A}
+.sl .lti-step::before{content:"";position:absolute;left:0;top:4px;width:12px;height:12px;box-sizing:border-box;border:3px solid #17161C;border-radius:50%;background:#FFD23F}
 .sl .lti-step::after{content:"";position:absolute;left:5px;top:20px;bottom:-22px;width:2px;background:rgba(0,0,0,.18)}
 .sl .lti-step:last-child::after{display:none}
 .sl .lti-steplbl{font:800 14px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;color:#4D4000;margin:0 0 6px}
 .sl-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px}
 .sl .sl-top .lti-steplbl{margin:0 0 4px}
 /* what is in the box now: a chip on its own line, so it never reads as part of the heading */
-.sl-state{display:inline-block;border-radius:999px;background:#FFF0A8;color:#111;padding:2px 10px;font:700 14px/1.4 "Plus Jakarta Sans",system-ui,sans-serif}
+.sl-state{display:inline-block;border-radius:999px;background:#FFF0A8;color:#17161C;padding:2px 10px;font:700 14px/1.4 "Plus Jakarta Sans",system-ui,sans-serif}
 
 /* one button style: the glossy 3D pill */
 .sl-btn,.sl .ltp-tile,.sl .ltp-change,.sl-code{position:relative;display:inline-flex;align-items:center;justify-content:center;text-align:center;white-space:nowrap;box-sizing:border-box;
-  min-height:44px;padding:10px 14px;border:0;border-radius:16px;cursor:pointer;color:#111;text-decoration:none;font:800 15px/1.15 "Plus Jakarta Sans",system-ui,sans-serif;
-  background-color:#FFD84A;background-image:linear-gradient(155deg,#FFF0A8 0%,#FFD84A 38%,#FFD84A 70%,#B58E12 100%);
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 4px 0 #B58E12,0 7px 12px rgba(0,0,0,.16);transition:transform .12s,box-shadow .12s}
-.sl-btn:active,.sl .ltp-tile:active,.sl .ltp-change:active,.sl-code:active{transform:translateY(3px);box-shadow:inset 0 2px 1px rgba(255,255,255,.35),0 1px 0 #B58E12}
-.sl-btn:focus-visible,.sl .ltp-tile:focus-visible,.sl .ltp-change:focus-visible,.sl-code:focus-visible{outline:3px solid #111;outline-offset:3px}
-.sl-btn[aria-pressed="true"],.sl .ltp-tile[aria-pressed="true"],.sl-dark{background-color:#1d1d1d;background-image:linear-gradient(155deg,#555 0%,#1d1d1d 38%,#1d1d1d 70%,#000 100%);color:#FFD84A;
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.3),0 4px 0 #000,0 7px 12px rgba(0,0,0,.16)}
-main a.sl-btn.sl-dark{color:#FFD84A}
+  min-height:44px;padding:10px 14px;border:0;border-radius:16px;cursor:pointer;color:#17161C;text-decoration:none;font:800 15px/1.15 "Plus Jakarta Sans",system-ui,sans-serif;
+  background-color:#FFD23F;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(#FFD23F,#FFD23F);
+  box-shadow:inset 0 0 0 3px #17161C,0 5px 0 #17161C;transition:transform .12s,box-shadow .12s}
+.sl-btn:active,.sl .ltp-tile:active,.sl .ltp-change:active,.sl-code:active{transform:translateY(3px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+.sl-btn:focus-visible,.sl .ltp-tile:focus-visible,.sl .ltp-change:focus-visible,.sl-code:focus-visible{outline:3px solid #17161C;outline-offset:3px}
+.sl-btn[aria-pressed="true"],.sl .ltp-tile[aria-pressed="true"],.sl-dark{background-color:#2E2B38;background-image:linear-gradient(#2E2B38,#2E2B38);color:#FFD23F;
+  box-shadow:inset 0 0 0 3px #17161C,0 5px 0 #17161C}
+main a.sl-btn.sl-dark{color:#FFD23F}
 .sl-rs{width:44px;height:44px;min-width:44px;padding:0;border-radius:50%;font-size:22px;line-height:1}
 
 /* the shared picker (/site/picker.js) in the same pills */
@@ -46,8 +46,8 @@ main a.sl-btn.sl-dark{color:#FFD84A}
 .sl .ltp-change{font-size:14px;min-height:48px}
 
 .sl label{display:block;font-weight:700;font-size:14px;margin:4px 0 4px}
-.sl textarea{display:block;width:100%;box-sizing:border-box;border:2px solid #111;border-radius:14px;background:#FFF7D1;color:#111;padding:10px 12px;font:500 16px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;resize:vertical}
-.sl textarea:focus-visible{outline:3px solid #111;outline-offset:2px}
+.sl textarea{display:block;width:100%;box-sizing:border-box;border:2px solid #17161C;border-radius:14px;background:#FFF5CF;color:#17161C;padding:10px 12px;font:500 16px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;resize:vertical}
+.sl textarea:focus-visible{outline:3px solid #17161C;outline-offset:2px}
 #sl-text{height:88px}
 #sl-extra{height:64px}
 .sl-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 0}
@@ -58,16 +58,16 @@ main a.sl-btn.sl-dark{color:#FFD84A}
 /* Strong enough to beat the page shell, which gives every button display:inline-flex!important. */
 html body main [hidden][hidden][hidden][hidden]{display:none!important}
 .sl-paper,.sl-out{margin:0;border-radius:16px;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere;max-height:300px;overflow-y:auto;font:500 14px/1.5 "Plus Jakarta Sans",system-ui,sans-serif,ui-monospace,monospace}
-.sl-paper{background:#FFF7D1;border:2px solid #111;color:#111}
-.sl-out{background-color:#111;background-image:linear-gradient(160deg,#2c2c2c,#111 30%);color:#FFF7D1;box-shadow:inset 0 2px 1px rgba(255,255,255,.2),0 4px 0 #000}
-.sl-paper:focus-visible,.sl-out:focus-visible{outline:3px solid #111;outline-offset:3px}
+.sl-paper{background:#FFF5CF;border:2px solid #17161C;color:#17161C}
+.sl-out{background-color:#2E2B38;background-image:linear-gradient(#2E2B38,#2E2B38);color:#FFF5CF;box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C}
+.sl-paper:focus-visible,.sl-out:focus-visible{outline:3px solid #17161C;outline-offset:3px}
 .sl-whos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
 .sl-whos .sl-btn{padding:8px 2px;font-size:14px}
 @media (max-width:480px){.sl-whos{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 8px}}
 .sl-tip{font-size:14px;color:#4D4000;margin:12px 0 0}
 
 /* Copy and Open ride along the bottom of the screen while the tool is in view, so the action is on the first phone screen */
-.sl-acts{position:sticky;bottom:8px;z-index:5;display:flex;gap:8px;margin:14px -4px 0;padding:8px 8px 12px;border-radius:20px;background:#fff;box-shadow:0 0 0 2px #111,0 6px 16px rgba(0,0,0,.18)}
+.sl-acts{position:sticky;bottom:8px;z-index:5;display:flex;gap:8px;margin:14px -4px 0;padding:8px 8px 12px;border-radius:20px;background:#fff;box-shadow:0 0 0 2px #17161C,0 6px 16px rgba(0,0,0,.18)}
 .sl-acts{flex-wrap:wrap}
 .sl-acts .sl-first{flex:1 1 100%;margin:0;padding:0 4px;font-weight:700;font-size:14px;line-height:1.3}
 .sl-paper{cursor:pointer}
@@ -77,13 +77,13 @@ html body main [hidden][hidden][hidden][hidden]{display:none!important}
 .sl-next{display:flex;flex-wrap:wrap;align-items:center;gap:10px 8px;margin:0 0 20px}
 .sl-next b{font-size:15px}
 .sl-next a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;box-sizing:border-box;padding:10px 16px;border-radius:999px;font-weight:800;font-size:15px;text-decoration:none;
-  background-color:#111;background-image:linear-gradient(155deg,#444,#111 40%);box-shadow:0 4px 0 #000}
-main .sl-next a{color:#FFD84A}
+  background-color:#2E2B38;background-image:linear-gradient(#2E2B38,#2E2B38);box-shadow:0 4px 0 #17161C}
+main .sl-next a{color:#FFD23F}
 
-.lti-codebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:#fff;border:2px solid #111;border-radius:18px;padding:12px;margin:0 0 20px}
+.lti-codebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:#fff;border:2px solid #17161C;border-radius:18px;padding:12px;margin:0 0 20px}
 .lti-codebar[hidden]{display:none}
 /* the shared shell makes this box near-black, so its focus ring is yellow, like the shell's own dark blocks */
-main .lti-codebar :is(a,button):focus-visible{outline-color:#FFD84A}
+main .lti-codebar :is(a,button):focus-visible{outline-color:#FFD23F}
 .lti-codebar p{margin:0;flex:1 1 220px;font-size:15px}
 .lti-ad{font-size:14px;color:#555}
 .lti-codebar code{font:600 16px "IBM Plex Mono",ui-monospace,monospace}
@@ -91,7 +91,7 @@ main .lti-codebar :is(a,button):focus-visible{outline-color:#FFD84A}
 .sl-code,.lti-codebar .sl-muse{flex:1 1 0;min-height:48px;padding:10px 6px;font-size:16px}
 
 .sl-more{margin:0 0 12px}
-.sl-more>details{border-top:2px solid #111}
+.sl-more>details{border-top:2px solid #17161C}
 .sl-more summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;font-weight:800;cursor:pointer;list-style:none}
 .sl-more summary::-webkit-details-marker{display:none}
 .sl-more summary::after{content:"+";font-size:22px}
@@ -111,8 +111,8 @@ main .lti-codebar :is(a,button):focus-visible{outline-color:#FFD84A}
 
 /* The letter as a sheet of words to tap. Covered pieces are black blocks; tap one to undo it. */
 .sl-w{padding:8px 1px;border-radius:6px}
-.sl-cov{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;box-sizing:border-box;min-height:44px;min-width:44px;margin:4px 2px;padding:2px 12px;border-radius:12px;background:#111;color:#FFF7D1;font-weight:700;font-size:14px;line-height:1.25}
-.sl-w:focus-visible,.sl-cov:focus-visible{outline:3px solid #111;outline-offset:2px}
+.sl-cov{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;box-sizing:border-box;min-height:44px;min-width:44px;margin:4px 2px;padding:2px 12px;border-radius:12px;background:#2E2B38;color:#FFF5CF;font-weight:700;font-size:14px;line-height:1.25}
+.sl-w:focus-visible,.sl-cov:focus-visible{outline:3px solid #17161C;outline-offset:2px}
 .sl-keys{display:none}
 @media (hover:hover) and (pointer:fine){.sl .sl-keys{display:block;margin:0 0 6px}}
 .sl .sl-paper{line-height:2.3;max-height:360px;font:500 16px/2.3 "Plus Jakarta Sans",system-ui,sans-serif}

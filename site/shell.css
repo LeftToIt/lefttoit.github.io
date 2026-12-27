@@ -7,11 +7,11 @@
 @font-face{ascent-override:100.25%;descent-override:25.75%;line-gap-override:0%;font-family:"Plus Jakarta Sans";src:url("/fonts/PlusJakartaSans-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"IBM Plex Mono";src:url("/fonts/IBMPlexMono-500.woff2") format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"IBM Plex Mono";src:url("/fonts/IBMPlexMono-600.woff2") format("woff2");font-weight:600;font-display:swap}
-:root{--lti-y:#FFD84A;--lti-ink:#111111;--lti-card:#FFFFFF;--lti-cream:#FFF7D1;--lti-dim:#EBC22F;--lti-soft:#4D4000;--lti-brake:#B3261A;
+:root{--lti-y:#FFD23F;--lti-ink:#17161C;--lti-card:#FFFFFF;--lti-cream:#FFF5CF;--lti-dim:#F5C22B;--lti-soft:#4D4000;--lti-brake:#B3261A;
  --lti-disp:"Plus Jakarta Sans","Arial Narrow",Impact,sans-serif;--lti-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--lti-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
  --lti-w:1180px;--lti-pad:clamp(16px,4vw,40px)}
 html{scroll-padding-top:84px}
-.lti-skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--lti-ink);color:var(--lti-y);font:600 14px/1 "Plus Jakarta Sans",system-ui,sans-serif;padding:12px 14px;border-radius:8px;text-decoration:none}
+.lti-skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--hl-slate,#2E2B38);color:var(--lti-y);font:600 14px/1 "Plus Jakarta Sans",system-ui,sans-serif;padding:12px 14px;border-radius:8px;text-decoration:none}
 .lti-skip:focus{top:12px}
 .lti *,.lti *::before,.lti *::after{box-sizing:border-box}
 .lti :focus-visible{outline:3px solid var(--lti-ink);outline-offset:3px;border-radius:6px}
@@ -27,15 +27,15 @@ html{scroll-padding-top:84px}
 .lti-nav a:hover{background:var(--lti-dim)}
 /* the signal dot: a solid dot marks where you are */
 .lti-nav a i{width:10px;height:10px;border-radius:50%;border:2.5px solid var(--lti-ink);display:none;flex:none}
-.lti-nav a[aria-current] i{display:block;background:var(--lti-ink)}
-.lti-btn-find{display:flex;align-items:center;gap:10px;background:var(--lti-ink);color:var(--lti-y);border:0;border-radius:999px;padding:11px 14px 11px 16px;font:600 14px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer;flex:none}
+.lti-nav a[aria-current] i{display:block;background:var(--hl-slate,#2E2B38)}
+.lti-btn-find{display:flex;align-items:center;gap:10px;background:var(--hl-slate,#2E2B38);color:var(--lti-y);border:0;border-radius:999px;padding:11px 14px 11px 16px;font:600 14px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer;flex:none}
 .lti-btn-find svg{width:16px;height:16px;flex:none}
 .lti-btn-find kbd{font:600 12px/1 var(--lti-mono);border:1.5px solid var(--lti-y);border-radius:5px;padding:3px 6px;color:var(--lti-y);background:none}
 .lti-btn-menu{display:none;background:none;border:2.5px solid var(--lti-ink);color:var(--lti-ink);border-radius:999px;padding:9px 14px;font:700 15px/1 var(--lti-sans);cursor:pointer}
 /* breadcrumbs, with the page's own Ad chip or extra link on the right */
 .lti-crumbs{max-width:var(--lti-cw,var(--lti-w));margin:0 auto;padding:14px var(--lti-pad) 0;font:600 13px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap}
 .lti-crumbs ol{flex:1 1 auto;min-width:0}
-.lti-pagechip{background:var(--lti-ink);color:var(--lti-y);font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;padding:6px 9px;border-radius:6px;white-space:nowrap}
+.lti-pagechip{background:var(--hl-slate,#2E2B38);color:var(--lti-y);font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;padding:6px 9px;border-radius:6px;white-space:nowrap}
 .lti-pagelink{color:var(--lti-ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;white-space:nowrap}
 .lti-crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 0}
 .lti-crumbs li{margin:0;display:flex;align-items:center;min-width:0}
@@ -51,13 +51,13 @@ html{scroll-padding-top:84px}
 }
 
 /* ---------- Phone menu: a full-height Night sheet with big condensed links ---------- */
-.lti-sheet{position:fixed;inset:0;z-index:80;background:var(--lti-ink);color:#fff;overflow-y:auto;padding:0 0 40px;transform:translateY(-100%);visibility:hidden;transition:transform .32s cubic-bezier(.2,.8,.2,1),visibility 0s .32s}
+.lti-sheet{position:fixed;inset:0;z-index:80;background:var(--hl-slate,#2E2B38);color:#fff;overflow-y:auto;padding:0 0 40px;transform:translateY(-100%);visibility:hidden;transition:transform .32s cubic-bezier(.2,.8,.2,1),visibility 0s .32s}
 .lti-sheet.lti-open{transform:none;visibility:visible;transition:transform .32s cubic-bezier(.2,.8,.2,1)}
 .lti-sheet-top{display:flex;align-items:center;justify-content:space-between;height:58px;padding:0 var(--lti-pad);border-bottom:3px solid var(--lti-y)}
 .lti-sheet-top svg{height:21px;width:auto;color:var(--lti-y)}
 .lti-sheet-close{background:var(--lti-y);color:var(--lti-ink);border:0;border-radius:999px;padding:10px 16px;font:700 15px/1 var(--lti-sans);cursor:pointer}
 .lti-sheet ul{list-style:none;margin:0;padding:8px var(--lti-pad) 0}
-.lti-sheet li{margin:0;border-bottom:1.5px solid #333}
+.lti-sheet li{margin:0;border-bottom:1.5px solid #17161C}
 .lti-sheet li a{display:block;padding:18px 0 16px;color:var(--lti-y);text-decoration:none}
 .lti-sheet li a b{display:flex;align-items:center;gap:12px;font:900 46px/.9 var(--lti-disp);text-transform:uppercase;letter-spacing:-1px}
 .lti-sheet li a b i{width:14px;height:14px;border-radius:50%;border:3px solid var(--lti-y);flex:none}
@@ -68,26 +68,26 @@ html{scroll-padding-top:84px}
 /* ---------- Find: a quick search over every page ---------- */
 .lti-find{border:0;padding:0;margin:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%}
 .lti-find::backdrop{background:rgba(17,17,17,.55)}
-.lti-find-box{max-width:640px;margin:10vh auto 0;background:var(--lti-card);border:3px solid var(--lti-ink);border-radius:20px;overflow:hidden;box-shadow:8px 8px 0 var(--lti-ink)}
+.lti-find-box{max-width:640px;margin:10vh auto 0;background:var(--lti-card);border:3px solid var(--lti-ink);border-radius:20px;overflow:hidden;box-shadow:0 5px 0 #17161C}
 .lti-find-top{display:flex;align-items:center;gap:12px;padding:6px 8px 6px 18px;border-bottom:3px solid var(--lti-ink)}
 .lti-find-top svg{width:20px;height:20px;flex:none}
 .lti-find-top input{flex:1;border:0;outline:0;font:600 20px/1.2 var(--lti-sans);padding:14px 0;background:none;color:var(--lti-ink);min-width:0}
-.lti-find-top button{background:var(--lti-ink);color:var(--lti-y);border:0;border-radius:999px;padding:9px 14px;font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
+.lti-find-top button{background:var(--hl-slate,#2E2B38);color:var(--lti-y);border:0;border-radius:999px;padding:9px 14px;font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
 .lti-find ul{list-style:none;margin:0;padding:8px;max-height:56vh;overflow-y:auto}
 .lti-find li{margin:0}
 .lti-find li a{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;padding:12px;border-radius:12px;color:var(--lti-ink);text-decoration:none}
 .lti-find li a[aria-selected="true"],.lti-find li a:hover{background:var(--lti-y)}
-.lti-find li em{grid-row:span 2;align-self:start;font:600 11px/1 "Plus Jakarta Sans",system-ui,sans-serif;font-style:normal;background:var(--lti-ink);color:var(--lti-y);border-radius:5px;padding:5px 7px;margin-top:2px;min-width:62px;text-align:center}
+.lti-find li em{grid-row:span 2;align-self:start;font:600 11px/1 "Plus Jakarta Sans",system-ui,sans-serif;font-style:normal;background:var(--hl-slate,#2E2B38);color:var(--lti-y);border-radius:5px;padding:5px 7px;margin-top:2px;min-width:62px;text-align:center}
 .lti-find li b{font:700 16px/1.3 var(--lti-sans)}
 .lti-find li small{font:500 14px/1.4 var(--lti-sans);color:#444}
 .lti-find-empty{padding:18px 20px;font:500 15px/1.5 var(--lti-sans)}
 @media(max-width:640px){.lti-find-box{margin:0;border-radius:0;border-width:0 0 3px;height:100%;box-shadow:none}.lti-find ul{max-height:none}}
 
 /* ---------- The Muse code bar (Ad), shared by home, menu and footer ---------- */
-.lti-codebar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--lti-ink);color:#fff;border-radius:16px;padding:14px 16px;font:500 15px/1.4 var(--lti-sans)}
+.lti-codebar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--hl-slate,#2E2B38);color:#fff;border-radius:16px;padding:14px 16px;font:500 15px/1.4 var(--lti-sans)}
 .lti-dark .lti-codebar,.lti-sheet .lti-codebar{background:var(--lti-y);color:var(--lti-ink)}
 .lti-ad{display:inline-block;background:var(--lti-y);color:var(--lti-ink);font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;padding:6px 9px;border-radius:6px;flex:none}
-.lti-sheet .lti-ad,.lti-dark .lti-ad{background:var(--lti-ink);color:var(--lti-y)}
+.lti-sheet .lti-ad,.lti-dark .lti-ad{background:var(--hl-slate,#2E2B38);color:var(--lti-y)}
 .lti-codebar code{font:600 22px/1 var(--lti-mono);letter-spacing:1px;color:var(--lti-y);background:none;padding:0;user-select:all}
 .lti-sheet .lti-codebar code,.lti-dark .lti-codebar code{color:var(--lti-ink)}
 .lti-codebar p{margin:0;flex:1 1 220px;color:inherit}
@@ -96,10 +96,10 @@ html{scroll-padding-top:84px}
 .lti-f .lti-codebar a{color:inherit;text-decoration-color:currentColor}
 .lti-codebar a{color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
 .lti-copy{background:var(--lti-y);color:var(--lti-ink);border:0;border-radius:999px;padding:9px 14px;font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer;flex:none}
-.lti-sheet .lti-copy,.lti-dark .lti-copy{background:var(--lti-ink);color:var(--lti-y)}
+.lti-sheet .lti-copy,.lti-dark .lti-copy{background:var(--hl-slate,#2E2B38);color:var(--lti-y)}
 
 /* ---------- Footer: Night, with the wordmark set across the full width ---------- */
-.lti-f{background:var(--lti-ink);color:#fff;margin:56px 0 0;padding:56px 0 0;font:500 15px/1.5 var(--lti-sans);border:0}
+.lti-f{background:var(--hl-slate,#2E2B38);color:#fff;margin:56px 0 0;padding:56px 0 0;font:500 15px/1.5 var(--lti-sans);border:0}
 .lti-f-in{max-width:var(--lti-w);margin:0 auto;padding:0 var(--lti-pad)}
 .lti-f-cols{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:32px}
 .lti-f h2{font:900 26px/1 var(--lti-disp);text-transform:uppercase;letter-spacing:-.3px;color:var(--lti-y);margin:0 0 14px;padding:0;border:0}
@@ -108,7 +108,7 @@ html{scroll-padding-top:84px}
 .lti-f li{margin:0 0 9px}
 .lti-f a{color:#fff;text-decoration:underline;text-decoration-color:#555;text-decoration-thickness:2px;text-underline-offset:4px}
 .lti-f a:hover{text-decoration-color:var(--lti-y)}
-.lti-f-fine{border-top:1.5px solid #333;margin-top:36px;padding:18px 0;font:500 13px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;color:#bbb;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+.lti-f-fine{border-top:1.5px solid #17161C;margin-top:36px;padding:18px 0;font:500 13px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;color:#bbb;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
 .lti-f a.lti-f-mark{display:block;color:var(--lti-y);text-decoration:none;padding:8px 0 0;line-height:0;overflow:hidden}
 .lti-f a.lti-f-mark svg{width:100%;height:auto;display:block;margin-bottom:-1.2%}
 @media(max-width:900px){.lti-f-cols{grid-template-columns:1fr 1fr}.lti-f-about{grid-column:1/-1}}
@@ -121,10 +121,10 @@ html{scroll-padding-top:84px}
 .lti-h2{font:900 clamp(38px,5vw,64px)/.9 var(--lti-disp);text-transform:uppercase;letter-spacing:-.015em;margin:0}
 .lti-lead{font:600 clamp(18px,1.6vw,21px)/1.45 var(--lti-sans);margin:0;max-width:34ch}
 .lti-label{font:600 13px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:2px;text-transform:uppercase;margin:0 0 12px}
-.lti-btn{display:inline-flex;align-items:center;gap:10px;background:var(--lti-ink);color:var(--lti-y);text-decoration:none;border-radius:999px;padding:15px 22px;font:700 17px/1 var(--lti-sans);border:2.5px solid var(--lti-ink)}
+.lti-btn{display:inline-flex;align-items:center;gap:10px;background:var(--hl-slate,#2E2B38);color:var(--lti-y);text-decoration:none;border-radius:999px;padding:15px 22px;font:700 17px/1 var(--lti-sans);border:2.5px solid var(--lti-ink)}
 .lti-btn.lti-ghost{background:none;color:var(--lti-ink)}
 .lti-btn:hover{background:var(--lti-card);color:var(--lti-ink)}
-.lti-btn.lti-ghost:hover{background:var(--lti-ink);color:var(--lti-y)}
+.lti-btn.lti-ghost:hover{background:var(--hl-slate,#2E2B38);color:var(--lti-y)}
 
 /* hero: the hook on the left, a working prompt card on the right */
 .lti-hero{display:grid;grid-template-columns:1fr 1.1fr;grid-template-areas:'hook hook' 'lead ticket';column-gap:clamp(28px,5vw,72px);row-gap:28px;align-items:start;padding:clamp(28px,5vw,64px) 0 clamp(28px,5vw,48px)}
@@ -132,11 +132,11 @@ html{scroll-padding-top:84px}
 .lti-hero-l{grid-area:lead;display:flex;flex-direction:column;gap:24px;padding-top:6px}
 .lti-hero .lti-ticket{grid-area:ticket;margin-top:-4px}
 .lti-ctas{display:flex;flex-wrap:wrap;gap:10px}
-.lti-ticket{background:var(--lti-card);border:3px solid var(--lti-ink);border-radius:22px;overflow:hidden;transform:rotate(1.2deg);box-shadow:8px 8px 0 var(--lti-ink)}
+.lti-ticket{background:var(--lti-card);border:3px solid var(--lti-ink);border-radius:22px;overflow:hidden;transform:rotate(1.2deg);box-shadow:0 5px 0 #17161C}
 .lti-ticket-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:3px solid var(--lti-ink);font:600 13px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:1.5px;text-transform:uppercase}
 .lti-ticket-top .lti-dots{display:flex;gap:6px}
 .lti-dots i{width:12px;height:12px;border-radius:50%;border:2.5px solid var(--lti-ink);display:block}
-.lti-dots i.on{background:var(--lti-ink)}
+.lti-dots i.on{background:var(--hl-slate,#2E2B38)}
 .lti-ticket pre{margin:0;padding:18px 20px 6px;font:500 15px/1.6 var(--lti-mono);white-space:pre-wrap;color:var(--lti-ink);background:none}
 .lti-ticket mark{background:linear-gradient(var(--lti-y),var(--lti-y)) no-repeat 0 0/100% 100%;color:var(--lti-ink);padding:0;border-radius:2px;box-shadow:0 0 0 2px var(--lti-y)}
 .lti-ticket-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 12px;padding:14px 18px 18px}
@@ -144,13 +144,13 @@ html{scroll-padding-top:84px}
 .lti-result b{font:900 clamp(40px,11vw,54px)/.9 var(--lti-disp);letter-spacing:-.02em;white-space:nowrap}
 .lti-result span{font:600 13px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;max-width:20ch}
 .lti-ticket-foot .lti-copy{align-self:center;margin-left:auto}   /* wide site font: the button drops under the figure on phones instead of squeezing it (13 Dec 14:17) */
-.lti-ticket .lti-copy{background:var(--lti-ink);color:var(--lti-y)}
+.lti-ticket .lti-copy{background:var(--hl-slate,#2E2B38);color:var(--lti-y)}
 @media (prefers-reduced-motion:no-preference){
  .lti-ticket mark{animation:lti-mark .5s cubic-bezier(.2,.8,.2,1) both}
  .lti-ticket mark:nth-of-type(1){animation-delay:.45s}.lti-ticket mark:nth-of-type(2){animation-delay:.75s}.lti-ticket mark:nth-of-type(3){animation-delay:1.05s}.lti-ticket mark:nth-of-type(4){animation-delay:1.35s}
  @keyframes lti-mark{from{background-size:0 100%}to{background-size:100% 100%}}
 }
-@media(max-width:900px){.lti-hero{grid-template-columns:1fr;grid-template-areas:'hook' 'lead' 'ticket'}.lti-ticket{transform:none;box-shadow:6px 6px 0 var(--lti-ink);margin-right:6px}}
+@media(max-width:900px){.lti-hero{grid-template-columns:1fr;grid-template-areas:'hook' 'lead' 'ticket'}.lti-ticket{transform:none;box-shadow:0 5px 0 #17161C;margin-right:6px}}
 
 /* section heads */
 .lti-sec{padding:clamp(40px,6vw,80px) 0 0}
@@ -162,13 +162,13 @@ html{scroll-padding-top:84px}
 .lti-jobs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;margin:0;padding:0}
 .lti-jobs li{margin:0;display:flex}
 .lti-job{flex:1;display:flex;flex-direction:column;gap:10px;background:var(--lti-card);border:2.5px solid var(--lti-ink);border-radius:18px;padding:18px 18px 16px;color:var(--lti-ink);text-decoration:none;transition:transform .15s,box-shadow .15s}
-.lti-job:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--lti-ink)}
+.lti-job:hover{transform:translate(-3px,-3px);box-shadow:0 5px 0 #17161C}
 .lti-job .lti-stamp{align-self:flex-start;font:900 40px/.9 var(--lti-disp);letter-spacing:-.01em;text-transform:uppercase}
 .lti-job .lti-stamp small{display:block;font:600 12px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.5px;text-transform:none;margin-top:6px;color:var(--lti-soft)}
 .lti-job h3{font:800 19px/1.25 var(--lti-sans);margin:0}
-.lti-job p{margin:0;font-size:15px;line-height:1.45;color:#333}
+.lti-job p{margin:0;font-size:15px;line-height:1.45;color:#17161C}
 .lti-job .lti-meta{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;align-items:center;font:600 12px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:1px;text-transform:uppercase}
-.lti-job.lti-feature{background:var(--lti-ink);color:#fff}
+.lti-job.lti-feature{background:var(--hl-slate,#2E2B38);color:#fff}
 .lti-job.lti-feature p{color:#ddd}.lti-job.lti-feature .lti-dots i{border-color:var(--lti-y)}.lti-job.lti-feature .lti-dots i.on{background:var(--lti-y)}.lti-job.lti-feature .lti-stamp{color:var(--lti-y)}.lti-job.lti-feature .lti-stamp small{color:#ccc}
 @media(max-width:900px){.lti-jobs{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.lti-jobs{grid-template-columns:1fr}}
@@ -185,7 +185,7 @@ html{scroll-padding-top:84px}
 @media(max-width:800px){.lti-parts{grid-template-columns:1fr}.lti-parts li{border-left:0;border-top:3px solid var(--lti-ink)}.lti-parts li:first-child{border-top:0}}
 
 /* energy band: Night */
-.lti-band{background:var(--lti-ink);color:#fff;border-radius:28px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(24px,4vw,56px)}
+.lti-band{background:var(--hl-slate,#2E2B38);color:#fff;border-radius:28px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(24px,4vw,56px)}
 .lti-band .lti-h2{color:var(--lti-y)}
 .lti-band p{color:#ddd;margin:14px 0 22px}
 .lti-band .lti-btn{background:var(--lti-y);color:var(--lti-ink);border-color:var(--lti-y)}
@@ -225,14 +225,14 @@ html{scroll-padding-top:84px}
 .lti-find-top input::-webkit-search-cancel-button{display:none}
 
 /* the page's Ad chip, first in the header (brand kicker row: chip, wordmark, label) */
-.lti-hchip{flex:none;background:var(--lti-ink);color:var(--lti-y);font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;padding:7px 9px;border-radius:6px;white-space:nowrap;order:-1}
+.lti-hchip{flex:none;background:var(--hl-slate,#2E2B38);color:var(--lti-y);font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;padding:7px 9px;border-radius:6px;white-space:nowrap;order:-1}
 .lti-h-in .lti-hchip+.lti-skip+.lti-logo{margin-left:-14px}
 @media(max-width:1099px){.lti-hchip-more{display:none}.lti-h-in .lti-hchip+.lti-skip+.lti-logo{margin-left:0}}
 .lti-codebar:not(:has(code)) {font-size:15px}
 
 .lti-f-follow{margin-top:32px;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 24px}.lti-f-follow h2{margin:0}.lti-f-follow ul{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0;padding:0;list-style:none}
 /* phone first screen: show the real result (the ticket) sooner, like the best money apps do */
-@media(max-width:600px){.lti-hero{row-gap:18px;padding-top:22px}.lti-hero-l{gap:16px}.lti-hero-l .lti-lead,.lti-hero-l p{font-size:17px;line-height:1.45}.lti-ctas{flex-wrap:nowrap;gap:8px}.lti-ctas .lti-btn{padding:13px 15px;font-size:15px;white-space:nowrap}.lti-hero .lti-ticket pre{max-height:7.6em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}}
+@media(max-width:600px){.lti-hero{row-gap:18px;padding-top:22px}.lti-hero-l{gap:16px}.lti-hero-l .lti-lead,.lti-hero-l p{font-size:17px;line-height:1.45}.lti-ctas{flex-wrap:nowrap;gap:8px}.lti-ctas .lti-btn{padding:13px 15px;font-size:15px;white-space:nowrap}.lti-hero .lti-ticket pre{max-height:7.6em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#17161C 55%,transparent)}}
 /* Q&A drop-downs: the answer is in the line you see; the detail opens under it */
 .lti-qa details{border-top:2.5px solid var(--lti-ink);padding:16px 0}.lti-qa details:last-child{border-bottom:2.5px solid var(--lti-ink)}
 .lti-qa summary{cursor:pointer;list-style:none;font:800 19px/1.35 var(--lti-sans);display:flex;justify-content:space-between;gap:16px}
@@ -246,7 +246,7 @@ main.lti-gwide>h1,main.lti-gwide>.lead,main.lti-gwide>.kicker,main.lti-gwide>.ad
 .lti-gsec-head .kicker{margin:0 0 6px}.lti-gsec-head h2{font:900 clamp(30px,4.4vw,44px)/1 var(--lti-disp);text-transform:uppercase;margin:0 0 8px}.lti-gsec-head p{margin:0}
 main.lti-gwide>.btn{margin-top:40px}
 /* laptops: the find button reads as a search box (Wirecutter, The Pudding) */
-@media(min-width:1100px){.lti-btn-find{min-width:250px;background:var(--lti-card);color:var(--lti-soft);border:2.5px solid var(--lti-ink);padding:9px 10px 9px 14px;font-weight:500}.lti-btn-find svg{color:var(--lti-ink)}.lti-btn-find kbd{margin-left:auto;border-color:var(--lti-ink);color:var(--lti-ink)}.lti-btn-find:hover{box-shadow:4px 4px 0 var(--lti-ink)}}
+@media(min-width:1100px){.lti-btn-find{min-width:250px;background:var(--lti-card);color:var(--lti-soft);border:2.5px solid var(--lti-ink);padding:9px 10px 9px 14px;font-weight:500}.lti-btn-find svg{color:var(--lti-ink)}.lti-btn-find kbd{margin-left:auto;border-color:var(--lti-ink);color:var(--lti-ink)}.lti-btn-find:hover{box-shadow:0 5px 0 #17161C}}
 @media(max-width:600px){.lti-crumbs .lti-pagelink{display:none}}
 
 /* 'Updated' date in the breadcrumb row (12 Dec 2026) */
@@ -256,11 +256,11 @@ main.lti-gwide>.btn{margin-top:40px}
 
 /* Energy pages: today's Agile line (12 Dec 2026) */
 .lti-today{max-width:var(--lti-cw,1132px);margin:0 auto;padding:0 16px}
-.lti-today p{margin:6px 0 10px;padding:8px 12px;border:2px solid #111;border-radius:10px;background:#fff;font-size:14px;line-height:1.4}
+.lti-today p{margin:6px 0 10px;padding:8px 12px;border:2px solid #17161C;border-radius:10px;background:#fff;font-size:14px;line-height:1.4}
 
 /* calm (12 Dec 2026): progressive disclosure */
 .lti-check{max-width:var(--lti-cw,1132px);margin:0 auto;padding:0 16px}
-.lti-check p{margin:2px 0 8px;font-size:13px;line-height:1.35;color:#333}
+.lti-check p{margin:2px 0 8px;font-size:13px;line-height:1.35;color:#17161C}
 main.lti-guide .lti-fold{padding-top:0;padding-bottom:0}
 main.lti-guide .lti-fold>details>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
 main.lti-guide .lti-fold>details>summary::-webkit-details-marker{display:none}
@@ -268,14 +268,14 @@ main.lti-guide .lti-fold>details>summary h2{margin:0}
 main.lti-guide .lti-fold>details>summary::after{content:"+";font:700 28px/1 var(--lti-disp,sans-serif);flex:none}
 main.lti-guide .lti-fold>details[open]>summary::after{content:"\2212"}
 main.lti-guide .lti-fold>details[open]{padding-bottom:18px}
-main.lti-guide .strip{display:block;background:#fff;border:2px solid #111;border-radius:14px;padding:2px 14px}
+main.lti-guide .strip{display:block;background:#fff;border:2px solid #17161C;border-radius:14px;padding:2px 14px}
 main.lti-guide .strip div{border:0;border-radius:0;background:none;padding:8px 0;font-size:14px}
 main.lti-guide .strip div+div{border-top:1px solid #e3e3e3}
 main.lti-guide .strip span{display:inline;margin:0 8px 0 0;font-size:11px}
 @media(max-width:600px){main.lti-guide h1{font-size:clamp(32px,9vw,40px)}}
 .lti-after{margin:18px 0 0}
 .lti-showall{margin-top:14px}
-.lti-showall>summary{display:inline-block;cursor:pointer;list-style:none;font-weight:700;border:2px solid #111;border-radius:999px;padding:10px 20px;background:#fff}
+.lti-showall>summary{display:inline-block;cursor:pointer;list-style:none;font-weight:700;border:2px solid #17161C;border-radius:999px;padding:10px 20px;background:#fff}
 .lti-showall>summary::-webkit-details-marker{display:none}
 /* Keep the native disclosure control visible when expanded so keyboard focus stays put.
    Draw (not announce) the indicator; native details exposes the actual expanded state. */
@@ -284,7 +284,7 @@ html body main details.lti-showall[open]>summary{display:inline-flex;margin-bott
 .lti-showall[open]>summary::after{background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat}
 .lti-showall>.lti-jobs{margin-top:0}
 @media(max-width:600px){
- .lti-fcol>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #333;padding:12px 0}
+ .lti-fcol>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #17161C;padding:12px 0}
  .lti-fcol>summary::-webkit-details-marker{display:none}
  .lti-fcol>summary h2{margin:0!important}
  .lti-fcol>summary::after{content:"+";color:var(--lti-y);font-size:24px}
@@ -294,8 +294,8 @@ html body main details.lti-showall[open]>summary{display:inline-flex;margin-bott
 @media(min-width:601px){.lti-fcol>summary{list-style:none;pointer-events:none}.lti-fcol>summary::-webkit-details-marker{display:none}}
 
 /* Copy code buttons on Codes and links (12 Dec 2026) */
-.lti-copycode{display:inline-block;margin-top:10px;font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;background:#111;color:#FFD84A;border-radius:999px;padding:9px 14px;cursor:pointer;min-height:20px}
-.lti-copycode:focus-visible{outline:3px solid #111;outline-offset:2px}
+.lti-copycode{display:inline-block;margin-top:10px;font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;background:#2E2B38;color:#FFD23F;border-radius:999px;padding:9px 14px;cursor:pointer;min-height:20px}
+.lti-copycode:focus-visible{outline:3px solid #17161C;outline-offset:2px}
 
 /* ---------- 12 Dec 2026 UX research pass ---------- */
 /* Phones and tablets: the four sections stay visible as a row under the logo, not only behind "Menu"
@@ -351,7 +351,7 @@ details[open]::details-content{block-size:auto}
 summary::after,summary::marker{transition:transform var(--lti-med) var(--lti-ease)}
 
 /* 5. Leaving the page: a slim yellow bar at the top shows the next page is coming (shell.js adds .lti-going) */
-.lti-going-bar{position:fixed;top:0;left:0;height:3px;width:100%;z-index:200;background:var(--lti-ink);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+.lti-going-bar{position:fixed;top:0;left:0;height:3px;width:100%;z-index:200;background:var(--hl-slate,#2E2B38);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
 .lti-going .lti-going-bar{transform:scaleX(.8);transition:transform 1.6s var(--lti-ease)}
 
 /* 6. Keyboard users: the focus ring glides in rather than snapping */
@@ -363,10 +363,10 @@ summary::after,summary::marker{transition:transform var(--lti-med) var(--lti-eas
 }
 
 /* ---------- 12 Dec 2026: "Ask your own assistant" box (every page) ---------- */
-.lti-ask{max-width:760px;margin:40px auto 24px;padding:20px 22px 22px;background:var(--lti-ink);color:#fff;border-radius:18px;box-sizing:border-box}
+.lti-ask{max-width:760px;margin:40px auto 24px;padding:20px 22px 22px;background:var(--hl-slate,#2E2B38);color:#fff;border-radius:18px;box-sizing:border-box}
 .lti-ask h2{margin:0 0 6px;font:800 22px/1.15 var(--lti-sans);color:var(--lti-y)}
 .lti-ask p{margin:0 0 10px;font-size:15px;line-height:1.45;color:#ddd}
-.lti-ask blockquote{margin:0 0 14px;padding:12px 14px;border-left:4px solid var(--lti-y);background:#1d1d1d;border-radius:8px;font:500 15px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;color:#fff}
+.lti-ask blockquote{margin:0 0 14px;padding:12px 14px;border-left:4px solid var(--lti-y);background:#2E2B38;border-radius:8px;font:500 15px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;color:#fff}
 .lti-ask blockquote{overflow-wrap:anywhere}
 .lti-ask .lti-copy{background:var(--lti-y);color:var(--lti-ink);border:0;border-radius:999px;padding:12px 18px;min-height:44px;font:700 15px/1 var(--lti-sans);cursor:pointer}
 @media(max-width:600px){.lti-ask{margin:32px 16px 20px;padding:18px}.lti-ask blockquote{font-size:15px}}
@@ -391,29 +391,29 @@ html.lti-dm .lti-job p,html.lti-dm .lti-parts p,html.lti-dm .lti-sec-head p,html
 html.lti-dm main a:not([class]),html.lti-dm .lti-prose a{color:var(--dm-tx)}
 /* guides (shared guide template) */
 html.lti-dm .stat,html.lti-dm .strip div,html.lti-dm .card,html.lti-dm .btn,html.lti-dm .g,html.lti-dm .lvl{background:var(--dm-card)!important;color:var(--dm-tx)!important;border-color:var(--dm-line)!important}
-html.lti-dm .stat{box-shadow:6px 6px 0 var(--lti-y)}
-html.lti-dm .tldr,html.lti-dm .copy,html.lti-dm .next{background:#000!important;border:2px solid var(--dm-line)}
+html.lti-dm .stat{box-shadow:0 5px 0 #17161C}
+html.lti-dm .tldr,html.lti-dm .copy,html.lti-dm .next{background:#2E2B38!important;border:2px solid var(--dm-line)}
 html.lti-dm .ad{background:var(--dm-cream)!important;border-color:var(--lti-y)!important}
-html.lti-dm .btn:hover,html.lti-dm .btn:active,html.lti-dm .g:hover,html.lti-dm .g:active{background:var(--lti-y)!important;color:#111!important}
+html.lti-dm .btn:hover,html.lti-dm .btn:active,html.lti-dm .g:hover,html.lti-dm .g:active{background:var(--lti-y)!important;color:#17161C!important}
 html.lti-dm main a{color:inherit}
 html.lti-dm code{background:var(--dm-cream);color:var(--lti-y)}
 html.lti-dm em{color:var(--dm-tx2)}
 html.lti-dm .fine{color:var(--dm-tx2)!important}
 html.lti-dm th,html.lti-dm td,html.lti-dm .faq details,html.lti-dm footer,html.lti-dm details.cat{border-color:var(--dm-line)!important}
-html.lti-dm .lvl h3 .n{color:#111;border-color:var(--lti-y)}
+html.lti-dm .lvl h3 .n{color:#17161C;border-color:var(--lti-y)}
 html.lti-dm .wm,html.lti-dm .top a{color:var(--dm-tx)}
 /* codes and links page */
 html.lti-dm a.l,html.lti-dm div.l,html.lti-dm .find{background:var(--dm-card)!important;color:var(--dm-tx)!important;border-color:var(--dm-line)!important}
-html.lti-dm a.l:hover,html.lti-dm a.l:active{background:var(--lti-y)!important;color:#111!important}
+html.lti-dm a.l:hover,html.lti-dm a.l:active{background:var(--lti-y)!important;color:#17161C!important}
 html.lti-dm .find input{color:var(--dm-tx)}
-html.lti-dm .code,html.lti-dm a.guides{background:#000!important;border:2px solid var(--dm-line)}
+html.lti-dm .code,html.lti-dm a.guides{background:#2E2B38!important;border:2px solid var(--dm-line)}
 html.lti-dm a.o:not(.y){color:var(--dm-tx);border-color:var(--dm-tx2)}
-html.lti-dm .chip{background:var(--lti-y);color:#111}
+html.lti-dm .chip{background:var(--lti-y);color:#17161C}
 }
-@media (prefers-color-scheme:dark){html.lti-dm .lti-hook{color:var(--lti-y)}html.lti-dm main small,html.lti-dm .lti-small{color:var(--dm-tx2)!important}html.lti-dm .lti-codebar p,html.lti-dm .lti-codebar a{color:var(--dm-tx)!important}html.lti-dm .lti-codebar code{color:var(--lti-y)!important;background:#000!important}}
-@media (prefers-color-scheme:dark){html.lti-dm .lti-ticket{color:#111}}
+@media (prefers-color-scheme:dark){html.lti-dm .lti-hook{color:var(--lti-y)}html.lti-dm main small,html.lti-dm .lti-small{color:var(--dm-tx2)!important}html.lti-dm .lti-codebar p,html.lti-dm .lti-codebar a{color:var(--dm-tx)!important}html.lti-dm .lti-codebar code{color:var(--lti-y)!important;background:#2E2B38!important}}
+@media (prefers-color-scheme:dark){html.lti-dm .lti-ticket{color:#17161C}}
 @media (prefers-color-scheme:dark){html.lti-dm .lti-ghost{color:var(--dm-tx);border-color:var(--dm-tx)}html.lti-dm .lti-dark .lti-ghost,html.lti-dm .lti-ticket .lti-ghost{color:inherit;border-color:currentColor}}
-@media (prefers-color-scheme:dark){html.lti-dm .lti-hero .lti-btn:not(.lti-ghost){background:var(--lti-y);color:#111;border-color:var(--lti-y)}}
+@media (prefers-color-scheme:dark){html.lti-dm .lti-hero .lti-btn:not(.lti-ghost){background:var(--lti-y);color:#17161C;border-color:var(--lti-y)}}
 /* five sections now (Phone added): tighter row on phones so all fit */
 @media(max-width:430px){.lti-nav a{font-size:14px;padding:9px 7px}.lti-nav a:first-child{margin-left:-7px}}
 @media (prefers-color-scheme:dark){html.lti-dm .lti-showall>summary{color:var(--dm-tx)!important;border-color:var(--dm-line)!important;background:var(--dm-card)!important}}
@@ -422,11 +422,11 @@ html.lti-dm .chip{background:var(--lti-y);color:#111}
 
 /* ---------- 12 Dec 2026: codes and links in plain view, one tap to copy ---------- */
 .lti-jobs>li{display:flex;flex-direction:column}
-.lti-cardcode{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:-6px 0 0;padding:16px 14px 12px;background:#111;color:#fff;border-radius:0 0 18px 18px;font:600 13px/1.3 "Plus Jakarta Sans",system-ui,sans-serif}
-.lti-cardcode .lti-ad{background:var(--lti-y);color:#111;padding:4px 7px;border-radius:5px}
+.lti-cardcode{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:-6px 0 0;padding:16px 14px 12px;background:#2E2B38;color:#fff;border-radius:0 0 18px 18px;font:600 13px/1.3 "Plus Jakarta Sans",system-ui,sans-serif}
+.lti-cardcode .lti-ad{background:var(--lti-y);color:#17161C;padding:4px 7px;border-radius:5px}
 .lti-cardcode .lti-cc-l{color:#ccc}
 .lti-cardcode b{color:var(--lti-y);font:600 16px/1.2 var(--lti-mono);letter-spacing:.5px;user-select:all;word-break:break-all}
-.lti-cardcode .lti-copycode{margin:0 0 0 auto;background:var(--lti-y);color:#111;border:0}
+.lti-cardcode .lti-copycode{margin:0 0 0 auto;background:var(--lti-y);color:#17161C;border:0}
 .lti-cardcode b a{color:inherit;text-decoration:underline}.lti-cardcode .lti-direct{color:#ccc;text-decoration:underline}   /* a paid link in the code box is tappable, plain link beside it (03#9) */
 button.lti-copycode{border:0;min-height:36px}
 .lti-cc-inline{margin:0 0 0 8px!important;vertical-align:middle;padding:8px 12px!important}
@@ -436,16 +436,16 @@ div.l.lr .t{min-width:0}
 .lr-name::after{content:"";position:absolute;inset:0;border-radius:16px}   /* tap anywhere on the card: straight to the provider */
 .lr-url{display:block;margin-top:6px;font:500 12.5px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;word-break:break-all;opacity:.8}
 .lr-code{position:relative;z-index:2;display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:8px}
-.lr-code b{font:600 18px/1.2 var(--lti-mono);background:#111;color:var(--lti-y);padding:6px 10px;border-radius:8px;user-select:all}
+.lr-code b{font:600 18px/1.2 var(--lti-mono);background:#2E2B38;color:var(--lti-y);padding:6px 10px;border-radius:8px;user-select:all}
 .lr-code .lti-copycode{margin-top:0}
-.lr-copy{position:absolute;top:10px;right:10px;z-index:2;min-width:42px;height:42px;padding:0 10px;border:0;border-radius:12px;background:#111;color:var(--lti-y);font:600 12px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
+.lr-copy{position:absolute;top:10px;right:10px;z-index:2;min-width:42px;height:42px;padding:0 10px;border:0;border-radius:12px;background:#2E2B38;color:var(--lti-y);font:600 12px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
 .lr-copy:empty::before,.lr-copy:empty::after{content:"";position:absolute;width:13px;height:15px;border:2px solid currentColor;border-radius:3px}
 .lr-copy:empty::before{left:12px;top:10px;opacity:.6}
 .lr-copy:empty::after{left:17px;top:15px;background:inherit}
-.lr-musecopy{background:var(--lti-y)!important;color:#111!important;margin:6px 0 4px!important}
+.lr-musecopy{background:var(--lti-y)!important;color:#17161C!important;margin:6px 0 4px!important}
 div.l.lr .t{flex:1;font-weight:700}div.l.lr .n{display:block;font-weight:500;font-size:14px;line-height:1.4;margin-top:4px}
 /* 12 Dec 2026: free checkers at the top of the codes and links page */
-.lti-freetools{margin:18px 0 8px}.lti-freetools a{display:block;background:#111;color:#fff;text-decoration:none;border-radius:16px;padding:14px 16px;margin-bottom:10px}.lti-freetools a b{display:block;color:var(--lti-y);font:900 22px/1.05 var(--lti-disp);text-transform:uppercase}.lti-freetools a span{display:block;font-size:14px;line-height:1.4;margin-top:4px;color:#ddd}
+.lti-freetools{margin:18px 0 8px}.lti-freetools a{display:block;background:#2E2B38;color:#fff;text-decoration:none;border-radius:16px;padding:14px 16px;margin-bottom:10px}.lti-freetools a b{display:block;color:var(--lti-y);font:900 22px/1.05 var(--lti-disp);text-transform:uppercase}.lti-freetools a span{display:block;font-size:14px;line-height:1.4;margin-top:4px;color:#ddd}
 
 /* Mobile first (12 Dec 2026 16:43): the first phone screen holds the useful thing; no table ever scrolls sideways */
 main .lti-mf .lti-today,main .lti-mf .lti-check{max-width:none;padding:0;margin:0}
@@ -466,7 +466,7 @@ main .lti-mf{margin:12px 0 4px}main .lti-mf .adtop{margin:10px 0}
  main table th,main table td{white-space:normal;overflow-wrap:anywhere}main table th{overflow-wrap:normal;word-break:keep-all}
  main table[data-lti-stack=stack],main table[data-lti-stack=stack]>tbody,main table[data-lti-stack=stack]>tbody>tr,main table[data-lti-stack=stack]>tbody>tr>td,main table[data-lti-stack=stack]>tr,main table[data-lti-stack=stack]>tr>td{display:block;width:auto}
  main table[data-lti-stack=stack]>thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
- main table[data-lti-stack=stack] tr{border:2px solid #111;border-radius:12px;padding:8px 12px;margin:0 0 10px;background:#fff;color:#111}
+ main table[data-lti-stack=stack] tr{border:2px solid #17161C;border-radius:12px;padding:8px 12px;margin:0 0 10px;background:#fff;color:#17161C}
  main table[data-lti-stack=stack] td{display:flex!important;justify-content:space-between;align-items:baseline;gap:12px;border:0!important;padding:4px 0!important;text-align:right;background:none}
  main table[data-lti-stack=stack] td::before{content:attr(data-label);font-weight:700;text-align:left;flex:0 0 auto;max-width:55%}
  main table[data-lti-stack=stack] td:first-child{display:block!important;text-align:left;font-weight:800;font-size:1.05em;padding-bottom:6px!important}
@@ -491,10 +491,10 @@ main:not(:has(.lti-goal)):has(>p.lead+.lti-mf+.copy,>p.lead+.lti-mf+p+.copy)>p.l
 /* Next step row (13 Dec 2026: every answer leads to an action) */
 .lti-next{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0 12px}
 .lti-next b{font:900 15px/1 var(--lti-disp);text-transform:uppercase;margin-right:2px}
-.lti-next a{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:2px solid #111;border-radius:999px;background:#111;color:#FFD84A;font-weight:700;font-size:15px;text-decoration:none}
-.lti-next a+a{background:#fff;color:#111}
-.lti-next a:focus-visible{outline:3px solid #111;outline-offset:2px}
-.lti-next-end{margin:24px 0 8px;padding-top:14px;border-top:2px solid #111}
+.lti-next a{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:2px solid #17161C;border-radius:999px;background:#2E2B38;color:#FFD23F;font-weight:700;font-size:15px;text-decoration:none}
+.lti-next a+a{background:#fff;color:#17161C}
+.lti-next a:focus-visible{outline:3px solid #17161C;outline-offset:2px}
+.lti-next-end{margin:24px 0 8px;padding-top:14px;border-top:2px solid #17161C}
 
 /* find box (13 Dec 2026): "Most asked" heading and the typo note */
 .lti-find .lti-find-h{padding:10px 12px 4px;font:700 13px/1.2 var(--lti-sans);color:#444}
@@ -517,7 +517,7 @@ main:not(:has(.lti-goal)):has(>p.lead+.lti-mf+.copy,>p.lead+.lti-mf+p+.copy)>p.l
 .lti-follow-box h2{margin:0 0 12px;font:800 22px/1.15 var(--lti-sans);color:var(--lti-ink)}
 .lti-follow-box ul{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;padding:0;list-style:none}
 .lti-follow-box a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:2px solid var(--lti-ink);border-radius:999px;background:#fff;color:var(--lti-ink);font:700 15px/1 var(--lti-sans);text-decoration:none;-webkit-tap-highlight-color:transparent;max-width:100%;box-sizing:border-box}
-.lti-follow-box li:first-child a[aria-label^="Get it"]{background:var(--lti-ink);color:var(--lti-y)}
+.lti-follow-box li:first-child a[aria-label^="Get it"]{background:var(--hl-slate,#2E2B38);color:var(--lti-y)}
 .lti-follow-box a:focus-visible{outline:3px solid var(--lti-ink);outline-offset:2px}
 .lti-follow-box p{margin:0;font-size:14px;line-height:1.45}
 .lti-follow-box .lti-mailbox-what{margin:0 0 14px;font-size:16px}
@@ -540,7 +540,7 @@ main .copy button{display:inline-flex;align-items:center;justify-content:center;
  .lti-sheet li a span{font-size:14px;margin-top:6px}
  .lti-f-in{padding-left:max(20px,var(--lti-pad));padding-right:max(20px,var(--lti-pad))}
 }
-.lti-nav.lti-more{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}
+.lti-nav.lti-more{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#17161C 82%,transparent)}
 
 /* Phone fixes, part 2 (13 Dec 2026): menu without scripts, nothing flush to the screen edge, no text cut off for good */
 .lti-h-in a.lti-mlink,.lti-sheet-top a.lti-mlink{display:none}
@@ -580,11 +580,11 @@ a.lti-direct{position:relative;z-index:3;font:500 14px/1.4 var(--lti-sans);color
 .lti-v2btns{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
 .lti-v2tag{font:800 17px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 8px}
 .lti-v2trust{display:flex;flex-wrap:wrap;gap:6px 14px;font:600 14px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;color:#4D4000;margin:0}
-.lti-v2trust span::before{content:"\2713  ";font-weight:800;color:#111}
+.lti-v2trust span::before{content:"\2713  ";font-weight:800;color:#17161C}
 .lti-v2 h2{font:800 28px/1.1 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:-.6px;margin:0 0 6px}
 .lti-v2story{margin:36px 0 10px}
 .lti-v2story>p,.lti-v2sec>p{margin:0 0 20px;color:#4D4000}
-.lti-v2card{background:#fff;border:2.5px solid #111;border-radius:20px;padding:16px;box-shadow:5px 5px 0 #111}
+.lti-v2card{background:#fff;border:2.5px solid #17161C;border-radius:20px;padding:16px;box-shadow:0 5px 0 #17161C}
 .lti-v2card pre{white-space:pre-wrap;font:500 14px/1.6 "IBM Plex Mono",ui-monospace,monospace;margin:0 0 12px}
 .lti-v2row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .lti-v2small{font:600 14px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;color:#4D4000;margin:0}
@@ -594,31 +594,31 @@ a.lti-direct{position:relative;z-index:3;font:500 14px/1.4 var(--lti-sans);color
 .lti-v2found b{font-weight:800;white-space:nowrap}
 .lti-v2found small{display:block;color:#4D4000;font-size:14px}
 .lti-v2ask{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
-.lti-v2ask span{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font:800 15px/1 "Plus Jakarta Sans",system-ui,sans-serif;border:2.5px solid #111;background:#fff}
+.lti-v2ask span{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font:800 15px/1 "Plus Jakarta Sans",system-ui,sans-serif;border:2.5px solid #17161C;background:#fff}
 .lti-v2ask .lti-v2yes{background:#1E7A45;border-color:#1E7A45;color:#fff}
 .lti-v2big{font:800 clamp(64px,20vw,96px)/.95 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:-3px;margin:0 0 6px}
 .lti-v2sec{margin:40px 0 0}
 .lti-v2diff,.lti-v2tasks{display:grid;gap:12px}
-.lti-v2diff>div,.lti-v2task{background:#fff;border:2.5px solid #111;border-radius:18px;padding:14px 16px}
+.lti-v2diff>div,.lti-v2task{background:#fff;border:2.5px solid #17161C;border-radius:18px;padding:14px 16px}
 .lti-v2diff b,.lti-v2task b{display:block;font:800 18px/1.25 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 4px}
 .lti-v2diff p,.lti-v2task span{margin:0;color:#4D4000;font-size:15px;display:block}
 .lti-v2diff details{margin-top:6px;font-size:15px;color:#4D4000}
-.lti-v2diff summary{display:inline-flex;align-items:center;min-height:44px;font-weight:800;color:#111;cursor:pointer}
+.lti-v2diff summary{display:inline-flex;align-items:center;min-height:44px;font-weight:800;color:#17161C;cursor:pointer}
 .lti-v2eg{margin-top:10px}
-.lti-v2task{text-decoration:none;color:#111}
-.lti-v2task em{font-style:normal;font-weight:800;color:#111}
+.lti-v2task{text-decoration:none;color:#17161C}
+.lti-v2task em{font-style:normal;font-weight:800;color:#17161C}
 .lti-v2tools{margin:16px 0 0;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
-.lti-v2tools a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:#111}
+.lti-v2tools a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:#17161C}
 
 /* steps on a line (13 Dec 2026, UI-RULES K12): problem, you do, it finds, you decide. Used by guides and the home story */
 .lti-tl{position:relative;margin:8px 0 24px}
 .lti-steps{list-style:none;margin:0;padding:0 0 0 30px;position:relative}
 .lti-steps::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:3px;border-radius:2px;background:rgba(0,0,0,.18)}
-.lti-tlfill{position:absolute;left:10px;top:8px;width:3px;border-radius:2px;background:#111;height:0;z-index:1;transition:height .4s cubic-bezier(.2,.8,.2,1)}
+.lti-tlfill{position:absolute;left:10px;top:8px;width:3px;border-radius:2px;background:#2E2B38;height:0;z-index:1;transition:height .4s cubic-bezier(.2,.8,.2,1)}
 html:not(.lti-tljs) .lti-tlfill{bottom:8px;height:auto}
 .lti-step{position:relative;margin:0 0 22px}
-.lti-step::before{content:"";position:absolute;box-sizing:border-box;left:-28px;top:6px;width:16px;height:16px;border-radius:50%;background:#FFD84A;border:3px solid #111;z-index:2}
-.lti-step.in::before,html:not(.lti-tljs) .lti-step::before{background:#111}
+.lti-step::before{content:"";position:absolute;box-sizing:border-box;left:-28px;top:6px;width:16px;height:16px;border-radius:50%;background:#FFD23F;border:3px solid #17161C;z-index:2}
+.lti-step.in::before,html:not(.lti-tljs) .lti-step::before{background:#2E2B38}
 .lti-tljs .lti-step{opacity:.15;transform:translateY(18px);transition:opacity .4s cubic-bezier(.2,.8,.2,1),transform .4s cubic-bezier(.2,.8,.2,1)}
 .lti-tljs .lti-step.in{opacity:1;transform:none}
 .lti-steplbl{font:800 14px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.5px;margin:0 0 8px;color:#4D4000}
@@ -630,7 +630,7 @@ html:not(.lti-tljs) .lti-tlfill{bottom:8px;height:auto}
 
 /* Why we're different: Fair. Private. Free. as three tap-to-open cards (13 Dec 2026) */
 .lti-why{display:grid;gap:12px}
-.lti-w{background:#fff;border:2.5px solid #111;border-radius:18px;padding:4px 16px}
+.lti-w{background:#fff;border:2.5px solid #17161C;border-radius:18px;padding:4px 16px}
 .lti-w summary{display:flex;align-items:center;justify-content:space-between;min-height:52px;cursor:pointer;list-style:none}
 .lti-w summary::-webkit-details-marker{display:none}
 .lti-w summary b{font:800 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif}
@@ -639,7 +639,7 @@ html:not(.lti-tljs) .lti-tlfill{bottom:8px;height:auto}
 .lti-w>p{margin:0 0 10px}
 .lti-w-small{font-size:14px;color:#4D4000}
 .lti-w-eg{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
-.lti-w-eg a:not(.lti-btn){display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:#111}
+.lti-w-eg a:not(.lti-btn){display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:#17161C}
 .lti-different{margin:0 0 24px}
 @media(prefers-reduced-motion:reduce){.lti-w summary span{transition:none}}
 .lti-different{background:none;border:0;box-shadow:none;padding:0}   /* the three cards carry the boxes */
@@ -647,17 +647,17 @@ html:not(.lti-tljs) .lti-tlfill{bottom:8px;height:auto}
 /* the choice on every paid link (13 Dec 2026, TRUST.md): "Use our link to X?" Yes, use ours / No, go direct */
 .lti-lc{position:fixed;inset:0;display:none;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.45);z-index:200}
 .lti-lc.open{display:flex}
-.lti-lc-box{background:#fff;color:#111;width:100%;max-width:520px;border-radius:24px 24px 0 0;border:2.5px solid #111;border-bottom:0;padding:22px 20px max(26px,env(safe-area-inset-bottom))}
+.lti-lc-box{background:#fff;color:#17161C;width:100%;max-width:520px;border-radius:24px 24px 0 0;border:2.5px solid #17161C;border-bottom:0;padding:22px 20px max(26px,env(safe-area-inset-bottom))}
 .lti-lc-box h3{font:800 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 6px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .lti-lc-box p{margin:0 0 16px;color:#4D4000}
 .lti-lc-two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.lti-lc-two a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 12px;border-radius:999px;border:2.5px solid #111;font:800 16px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;text-align:center;text-decoration:none}
-.lti-lc-two a:first-child{background:#111;color:#FFD84A}
-.lti-lc-two a:last-child{background:#fff;color:#111}
+.lti-lc-two a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 12px;border-radius:999px;border:2.5px solid #17161C;font:800 16px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;text-align:center;text-decoration:none}
+.lti-lc-two a:first-child{background:#2E2B38;color:#FFD23F}
+.lti-lc-two a:last-child{background:#fff;color:#17161C}
 .lti-lc label{display:flex;align-items:center;gap:10px;min-height:44px;margin:12px 0 0;font-weight:700}
-.lti-lc label input{width:22px;height:22px;accent-color:#111}
+.lti-lc label input{width:22px;height:22px;accent-color:#17161C}
 .lti-lc .lti-lc-note{font-size:14px;margin:4px 0 0}
-.lti-forget{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin:0 0 10px;border-radius:999px;border:2px solid #111;background:#fff;font:700 15px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;color:#111;cursor:pointer}
+.lti-forget{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin:0 0 10px;border-radius:999px;border:2px solid #17161C;background:#fff;font:700 15px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;color:#17161C;cursor:pointer}
 .lti-forget[hidden]{display:none}
 .lti-lc [hidden]{display:none}
 
@@ -670,30 +670,30 @@ html body main a.btn,html body main .lti-btn:not(.lti-ghost),html body main .lti
 html body main .copy .bar button,html body main button.lti-copycode,html body main span.lti-copycode,
 html body main button.lti-copy:not(.ez-btn),html body main .lr-copy,html body .lti-ask button,html body .lti-follow a.lti-fbtn,
 html body main .lti-v2 .lti-copy{
-  --c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;display:inline-flex;align-items:center;justify-content:center;text-align:center;
-  color:#111;text-decoration:none;font-family:Plus Jakarta Sans,system-ui,sans-serif;font-weight:800;border:0;border-radius:16px;min-height:44px;
+  --c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  color:#17161C;text-decoration:none;font-family:Plus Jakarta Sans,system-ui,sans-serif;font-weight:800;border:0;border-radius:16px;min-height:44px;
   padding:10px 16px;box-sizing:border-box;cursor:pointer;line-height:1.15;vertical-align:middle;
-  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%);
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18);
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
   transition:transform .12s,box-shadow .12s;margin-bottom:5px}
 html body main a.btn::after,html body main .lti-btn:not(.lti-ghost)::after,html body main .lti-next a:first-of-type::after,
 html body main .copy .bar button::after,html body main button.lti-copycode::after,html body main span.lti-copycode::after,
 html body main button.lti-copy:not(.ez-btn)::after,html body main .lr-copy::after,html body .lti-ask button::after{
   content:"";position:absolute;left:10%;right:10%;top:4px;height:40%;border-radius:999px;
-  background:linear-gradient(180deg,rgba(255,255,255,.45),rgba(255,255,255,0));pointer-events:none}
+  background:none;pointer-events:none}
 html body main a.btn:active,html body main .lti-btn:not(.lti-ghost):active,html body main .lti-next a:first-of-type:active,
 html body main .copy .bar button:active,html body main .lti-copycode:active,html body main button.lti-copy:not(.ez-btn):active,
 html body main .lr-copy:active,html body .lti-ask button:active{
-  transform:translateY(4px);box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 1px 0 var(--c3),0 3px 6px rgba(0,0,0,.2)}
+  transform:translateY(4px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
 /* the second action: same pill, outline */
 html body main .lti-btn.lti-ghost,html body main .lti-next a+a{
   display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border-radius:16px;box-sizing:border-box;
-  background:#fff;color:#111;border:2.5px solid #111;box-shadow:0 4px 0 #111;font-weight:800;text-decoration:none;margin-bottom:5px}
-html body main .lti-btn.lti-ghost:active,html body main .lti-next a+a:active{transform:translateY(3px);box-shadow:0 1px 0 #111}
+  background:#fff;color:#17161C;border:2.5px solid #17161C;box-shadow:0 4px 0 #17161C;font-weight:800;text-decoration:none;margin-bottom:5px}
+html body main .lti-btn.lti-ghost:active,html body main .lti-next a+a:active{transform:translateY(3px);box-shadow:0 1px 0 #17161C}
 /* a copy button inside a sentence stays small enough for the line */
 html body main .lti-copycode.lti-cc-inline{min-height:32px;padding:5px 12px;font-size:13px;border-radius:12px;margin:0 2px 4px}
 html body main .lr-copy{position:absolute;min-width:44px;height:44px;padding:0 10px;border-radius:14px}
-html body main .lr-copy svg{stroke:#111}
+html body main .lr-copy svg{stroke:#17161C}
 html body main .lti-next a{font-size:15px}
 @media (prefers-reduced-motion:reduce){html body main a,html body main button{transition:none}}
 /* folds with a heading inside: marker and heading on one line */
@@ -707,43 +707,43 @@ html body main .lti-copycode.lti-cc-inline{font-size:14px}
 
 /* ===== Travel finder top section on every guide (13 Dec): the answer as one line, its figure highlighted ===== */
 html body main.lti-guide>.stat{display:block;transform:none;border:0;background:none;box-shadow:none;padding:0;margin:6px 0 14px;border-radius:0}
-html body main.lti-guide>.stat b{display:inline-block;background:#111;color:#FFD84A;border-radius:10px;padding:3px 10px 5px;font:800 30px/1.1 Plus Jakarta Sans,system-ui,sans-serif;letter-spacing:-.5px;margin:0 6px 4px 0;white-space:nowrap;vertical-align:baseline}
-html body main.lti-guide>.stat span{font:700 19px/1.35 Plus Jakarta Sans,system-ui,sans-serif;color:#111}
+html body main.lti-guide>.stat b{display:inline-block;background:#2E2B38;color:#FFD23F;border-radius:10px;padding:3px 10px 5px;font:800 30px/1.1 Plus Jakarta Sans,system-ui,sans-serif;letter-spacing:-.5px;margin:0 6px 4px 0;white-space:nowrap;vertical-align:baseline}
+html body main.lti-guide>.stat span{font:700 19px/1.35 Plus Jakarta Sans,system-ui,sans-serif;color:#17161C}
 /* ===== Picker tiles and choice chips: the finder's glossy tiles; the chosen one goes dark ===== */
 html body main .ltp-tile,html body main button.pick,html body main button.size{
-  --c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;color:#111;border:0;border-radius:16px;min-height:44px;padding:10px 14px;
-  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%);
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18);
+  --c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C;border:0;border-radius:16px;min-height:44px;padding:10px 14px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
   font-weight:800;margin-bottom:6px;transition:transform .12s,box-shadow .12s}
 html body main .ltp-tile:active,html body main button.pick:active,html body main button.size:active{transform:translateY(4px);
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 1px 0 var(--c3),0 3px 6px rgba(0,0,0,.2)}
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
 html body main .ltp-tile[aria-pressed="true"],html body main .ltp-tile[aria-expanded="true"],
 html body main button.pick[aria-pressed="true"],html body main button.size[aria-pressed="true"],html body main button.pick.on,html body main button.pick.sel{
-  --c:#1d1d1d;--c2:#555;--c3:#000;background-color:#1d1d1d;color:#FFD84A;
-  background-image:linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%)}   /* said again: a page's own .size[aria-pressed=true]{background} wipes it (27 Dec 2026) */
-html body main .ltp-tile.ltp-soft{--c:#fff;--c2:#fff;--c3:#999;background:#fff;border:2px dashed #111;box-shadow:0 4px 0 #111}
+  --c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c))}   /* said again: a page's own .size[aria-pressed=true]{background} wipes it (27 Dec 2026) */
+html body main .ltp-tile.ltp-soft{--c:#fff;--c2:#fff;--c3:#999;background:#fff;border:2px dashed #17161C;box-shadow:0 4px 0 #17161C}
 html body main button.pick small{color:inherit;opacity:.8}
 
 /* ===== The last flat buttons (13 Dec sweep): tools, flight delay, Easy wins, Codes and links ===== */
 html body main form.card>button:not([class]),html body main button.copy,html body main button.mini,html body main button.try,
 html body main .ag-btn,html body main .fd-copy,html body main button.ez-btn.lti-copy,html body main button.lr-musecopy,
 html body main .how>button[role=tab]{
-  --c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;color:#111!important;border:0!important;border-radius:16px!important;min-height:44px;
+  --c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;
   padding:10px 16px;font-weight:800;cursor:pointer;
-  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%)!important;
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18)!important;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
   margin-bottom:6px;transition:transform .12s,box-shadow .12s}
 html body main form.card>button:not([class]):active,html body main button.copy:active,html body main button.mini:active,html body main button.try:active,
 html body main .ag-btn:active,html body main .fd-copy:active,html body main button.ez-btn.lti-copy:active,html body main button.lr-musecopy:active,
 html body main .how>button[role=tab]:active{transform:translateY(4px);
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 1px 0 var(--c3),0 3px 6px rgba(0,0,0,.2)!important}
-html body main .how>button[role=tab][aria-selected="true"]{--c:#1d1d1d;--c2:#555;--c3:#000;background-color:#1d1d1d!important;color:#FFD84A!important}
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
+html body main .how>button[role=tab][aria-selected="true"]{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
 /* second actions: the outline pill with its raised edge */
 html body main button.chg,html body main .ltp-change,html body main a.go-reset,html body main .apps a.o{
-  border:2.5px solid #111!important;border-radius:16px!important;background:#fff!important;color:#111!important;box-shadow:0 4px 0 #111!important;
+  border:2.5px solid #17161C!important;border-radius:16px!important;background:#fff!important;color:#17161C!important;box-shadow:0 4px 0 #17161C!important;
   min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:8px 14px;font-weight:800;text-decoration:none;margin-bottom:6px}
 html body main button.chg:active,html body main .ltp-change:active,html body main a.go-reset:active,
-html body main .apps a.o:active{transform:translateY(3px);box-shadow:0 1px 0 #111!important}
+html body main .apps a.o:active{transform:translateY(3px);box-shadow:0 1px 0 #17161C!important}
 /* stacked table cards: label and value never touch (O1) */
 /* phones only: without this the rules also hit computers, where columns ran together (26 Dec 2026) */
 @media(max-width:600px){
@@ -754,31 +754,31 @@ main table[data-lti-stack=stack]>thead th{position:absolute;width:1px;height:1px
 }
 
 /* ===== Chat replay: the prompt goes in, the assistant works, the result comes back (13 Dec) ===== */
-.lti-chat{margin:8px 0 22px;background:#fff;border:3px solid #111;border-radius:22px;box-shadow:0 6px 0 #111;padding:14px 14px 16px;max-width:560px}
+.lti-chat{margin:8px 0 22px;background:#fff;border:3px solid #17161C;border-radius:22px;box-shadow:0 6px 0 #17161C;padding:14px 14px 16px;max-width:560px}
 .lti-chat-cap{display:flex;align-items:center;gap:8px;font:700 13px/1.3 Plus Jakarta Sans,system-ui,sans-serif;color:#444;margin:0 0 10px;min-height:28px}
 .lti-chat-dot{width:10px;height:10px;border-radius:50%;background:#1fa463;flex:0 0 auto;box-shadow:0 0 0 3px rgba(31,164,99,.2)}
-.lti-chat-again{margin-left:auto;border:2px solid #111;background:#fff;border-radius:999px;font:800 13px/1 Plus Jakarta Sans,system-ui,sans-serif;min-height:32px;padding:6px 12px;cursor:pointer;box-shadow:0 3px 0 #111}
+.lti-chat-again{margin-left:auto;border:2px solid #17161C;background:#fff;border-radius:999px;font:800 13px/1 Plus Jakarta Sans,system-ui,sans-serif;min-height:32px;padding:6px 12px;cursor:pointer;box-shadow:0 3px 0 #17161C}
 .lti-chat-log{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
 .lti-msg{max-width:86%;border-radius:18px;padding:10px 13px 11px;font:500 15px/1.35 Plus Jakarta Sans,system-ui,sans-serif;position:relative}
 .lti-msg p{margin:0}
 .lti-msg .lti-who{display:block;font:800 11px/1 Plus Jakarta Sans,system-ui,sans-serif;letter-spacing:.02em;margin:0 0 5px;opacity:.75}
-.lti-msg.me{align-self:flex-end;background:#111;color:#fff;border-bottom-right-radius:6px}
-.lti-msg.me .lti-who{color:#FFD84A;opacity:1}
-.lti-msg.ai{align-self:flex-start;background:#FFF3C4;color:#111;border:2px solid #111;border-bottom-left-radius:6px}
+.lti-msg.me{align-self:flex-end;background:#2E2B38;color:#fff;border-bottom-right-radius:6px}
+.lti-msg.me .lti-who{color:#FFD23F;opacity:1}
+.lti-msg.ai{align-self:flex-start;background:#FFF5CF;color:#17161C;border:2px solid #17161C;border-bottom-left-radius:6px}
 .lti-found ul{list-style:none;margin:8px 0;padding:0;border-top:1.5px solid rgba(0,0,0,.2)}
 .lti-found li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1.5px solid rgba(0,0,0,.2)}
 .lti-found li span{display:flex;flex-direction:column;font-weight:700}
 .lti-found li small{font-weight:500;font-size:12px;color:#555}
-.lti-found li b{font:800 18px/1 Plus Jakarta Sans,system-ui,sans-serif;background:#111;color:#FFD84A;border-radius:8px;padding:4px 8px;white-space:nowrap}
+.lti-found li b{font:800 18px/1 Plus Jakarta Sans,system-ui,sans-serif;background:#2E2B38;color:#FFD23F;border-radius:8px;padding:4px 8px;white-space:nowrap}
 .lti-chat-result{align-self:center;display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:4px}
-.lti-chat-result b{font:800 42px/1 Plus Jakarta Sans,system-ui,sans-serif;background:#111;color:#FFD84A;border-radius:14px;padding:6px 14px 8px}
+.lti-chat-result b{font:800 42px/1 Plus Jakarta Sans,system-ui,sans-serif;background:#2E2B38;color:#FFD23F;border-radius:14px;padding:6px 14px 8px}
 .lti-chat-result span{font:700 14px/1.3 Plus Jakarta Sans,system-ui,sans-serif}
 .lti-dots{display:inline-flex;gap:3px;margin-left:6px;vertical-align:middle}
-.lti-dots i{width:6px;height:6px;border-radius:50%;background:#111;opacity:.3}
+.lti-dots i{width:6px;height:6px;border-radius:50%;background:#2E2B38;opacity:.3}
 /* playing: steps wait their turn but keep their space, so nothing below jumps */
 .lti-chat.is-play [data-step]{visibility:hidden;opacity:0;transform:translateY(8px)}
 .lti-chat.is-play [data-step].on{visibility:visible;opacity:1;transform:none;transition:opacity .35s,transform .35s}
-.lti-chat.is-play .lti-typed.typing::after{content:"";display:inline-block;width:2px;height:1em;background:#FFD84A;margin-left:2px;vertical-align:-2px;animation:lti-blink .8s steps(1) 5}
+.lti-chat.is-play .lti-typed.typing::after{content:"";display:inline-block;width:2px;height:1em;background:#FFD23F;margin-left:2px;vertical-align:-2px;animation:lti-blink .8s steps(1) 5}
 .lti-chat.is-play [data-step="think"].on .lti-dots i{animation:lti-dot 1s 3}
 .lti-chat.is-play [data-step="think"].on .lti-dots i:nth-child(2){animation-delay:.15s}
 .lti-chat.is-play [data-step="think"].on .lti-dots i:nth-child(3){animation-delay:.3s}
@@ -794,7 +794,7 @@ main table[data-lti-stack=stack]>thead th{position:absolute;width:1px;height:1px
 /* fresh-eyes fixes (13 Dec 2026): what you get with our link, on each card; what our links have earned */
 .lr-gets{display:block;margin-top:8px;font-size:14px;line-height:1.45;font-weight:500}
 .lr-gets b{font-weight:700}
-.lti-earned{background:#111;color:#fff;border-radius:16px;padding:14px 16px;margin:14px 0;font-size:15px;line-height:1.5}
+.lti-earned{background:#2E2B38;color:#fff;border-radius:16px;padding:14px 16px;margin:14px 0;font-size:15px;line-height:1.5}
 .lti-earned b{color:var(--lti-y)}
 .lead-tools{font-size:16px;line-height:1.5;margin:6px 0 12px}
 .lead-tools a{color:inherit;font-weight:700;text-underline-offset:3px}
@@ -803,7 +803,7 @@ main table[data-lti-stack=stack]>thead th{position:absolute;width:1px;height:1px
 .lti-tljs .lti-step:not(.in){opacity:0}
 .lti-v2 .lti-codebar p,.lti-v2 .lti-codebar a{color:#fff}
 .hp-whole summary{display:inline-flex;align-items:center;min-height:44px;font-weight:800;cursor:pointer}
-.hp-faq details{background:#fff;border:2.5px solid #111;border-radius:18px;padding:4px 16px;margin:0 0 10px}
+.hp-faq details{background:#fff;border:2.5px solid #17161C;border-radius:18px;padding:4px 16px;margin:0 0 10px}
 .hp-faq summary{display:flex;align-items:center;min-height:52px;cursor:pointer}
 .hp-faq summary h3{font:800 17px/1.3 var(--lti-sans);margin:0;padding:6px 0}
 .hp-faq details p{margin:0 0 12px}
@@ -814,31 +814,31 @@ main table[data-lti-stack=stack]>thead th{position:absolute;width:1px;height:1px
    No white, outline or dashed buttons. shell.js adds .lti-bk to a button that sits on yellow. ===== */
 html body main .lti-btn.lti-ghost,html body main .lti-next a+a,html body main button.chg,html body main .ltp-change,html body main a.go-reset,
 html body main .apps a.o,html body main .ltp-tile.ltp-soft,html body main details.lti-showall>summary{
-  --c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;display:inline-flex;align-items:center;justify-content:center;
-  color:#111!important;border:0!important;border-radius:16px!important;min-height:44px;padding:10px 16px;font-weight:800;text-decoration:none;cursor:pointer;
-  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%)!important;
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18)!important;
+  --c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;display:inline-flex;align-items:center;justify-content:center;
+  color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;padding:10px 16px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
   margin-bottom:6px;list-style:none;transition:transform .12s,box-shadow .12s}
 html body main details.lti-showall>summary::-webkit-details-marker{display:none}
 html body main .lti-btn.lti-ghost:active,html body main .lti-next a+a:active,html body main button.chg:active,html body main .ltp-change:active,
 html body main a.go-reset:active,html body main .apps a.o:active,html body main details.lti-showall>summary:active{transform:translateY(4px);
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 1px 0 var(--c3),0 3px 6px rgba(0,0,0,.2)!important}
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
 /* the black version, for a button on yellow */
-html body .lti-bk,html body main .lti-bk{--c:#2b2b2b!important;--c2:#5c5c5c!important;--c3:#000!important;background-color:#1d1d1d!important;color:#FFD84A!important}
-html body main .lti-bk svg{stroke:#FFD84A}
+html body .lti-bk,html body main .lti-bk{--c:#2E2B38!important;--c2:#5c5c5c!important;--c3:#17161C!important;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main .lti-bk svg{stroke:#FFD23F}
 html body main .lti-bk small,html body main .lti-bk span{color:inherit}
 /* a chosen tile on yellow turns yellow, so it still stands out */
-html body main .lti-bk[aria-pressed="true"],html body main .lti-bk.on,html body main .lti-bk.sel{--c:#FFD84A!important;--c2:#FFF0A8!important;--c3:#B58E12!important;background-color:#FFD84A!important;color:#111!important}
+html body main .lti-bk[aria-pressed="true"],html body main .lti-bk.on,html body main .lti-bk.sel{--c:#FFD23F!important;--c2:#FFF0A8!important;--c3:#17161C!important;background-color:#FFD23F!important;color:#17161C!important}
 
 /* ===== One look for every drop-down: black on yellow between ruled lines, one +/− on the right (like the guides' folds) ===== */
 html body main details.fold,html body main details.more:not(.aifoot),html body main .hp-faq details,html body main details.lti-w{
-  background:none!important;border:0!important;border-top:2.5px solid #111!important;border-radius:0!important;box-shadow:none!important;
+  background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;
   padding:0!important;margin:0!important}
 html body main details.fold:last-of-type,html body main details.more:not(.aifoot):last-of-type,html body main .hp-faq details:last-of-type,
-html body main details.lti-w:last-of-type{border-bottom:2.5px solid #111!important}
+html body main details.lti-w:last-of-type{border-bottom:2.5px solid #17161C!important}
 html body main details.fold>summary,html body main details.more:not(.aifoot)>summary,html body main .hp-faq details>summary,html body main details.lti-w>summary{
   display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;
-  list-style:none;cursor:pointer;font-weight:800;color:#111;background:none!important;border:0!important}
+  list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
 html body main details.fold>summary::-webkit-details-marker,html body main details.more:not(.aifoot)>summary::-webkit-details-marker,
 html body main .hp-faq details>summary::-webkit-details-marker,html body main details.lti-w>summary::-webkit-details-marker{display:none}
 html body main details.fold>summary::before,html body main details.fold>summary h2::after,html body main details.fold>summary h2::before,
@@ -854,39 +854,39 @@ html body main details.lti-w>summary b{font-size:20px}
 
 /* phone and travel finders: sort chips, Show all, "start from your situation" rows get the same pill */
 html body main button.showall:not(.ghost):not(.tghost),html body main button[data-set],html body main .qs a{
-  --c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;color:#111!important;border:0!important;border-radius:16px!important;min-height:44px;font-weight:800;text-decoration:none;cursor:pointer;
-  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%)!important;
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18)!important;margin-bottom:8px}
-html body main button[data-set][aria-pressed="true"]{--c:#2b2b2b;--c2:#5c5c5c;--c3:#000;background-color:#1d1d1d!important;color:#FFD84A!important}
+  --c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;margin-bottom:8px}
+html body main button[data-set][aria-pressed="true"]{--c:#2E2B38;--c2:#5c5c5c;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
 html body main .qs a{display:flex!important;justify-content:space-between}
 /* the black pill wins over every older colour rule */
-html body main .lti-bk.lti-bk.lti-bk,html body .lti-bk.lti-bk.lti-bk{--c:#2b2b2b!important;--c2:#5c5c5c!important;--c3:#000!important;background-color:#1d1d1d!important;color:#FFD84A!important}
-html body main .lti-bk.lti-bk.lti-bk[aria-pressed="true"]{--c:#FFD84A!important;--c2:#FFF0A8!important;--c3:#B58E12!important;background-color:#FFD84A!important;color:#111!important}
+html body main .lti-bk.lti-bk.lti-bk,html body .lti-bk.lti-bk.lti-bk{--c:#2E2B38!important;--c2:#5c5c5c!important;--c3:#17161C!important;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main .lti-bk.lti-bk.lti-bk[aria-pressed="true"]{--c:#FFD23F!important;--c2:#FFF0A8!important;--c3:#17161C!important;background-color:#FFD23F!important;color:#17161C!important}
 
 /* follow buttons and the free-checker links get the pill too (black on yellow via .lti-bk) */
 html body .lti-follow-box li>a,html body main .lti-freetools a{
-  --c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;color:#111!important;border:0!important;
-  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%)!important;
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18)!important;
+  --c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
   border-radius:16px!important;font-weight:800;margin-bottom:8px}
 html body .lti-follow-box li>a{padding:0 16px}
-html body main .lti-freetools a.lti-bk b{color:#FFD84A}
-html body main .lti-freetools a:not(.lti-bk) b{color:#111}
+html body main .lti-freetools a.lti-bk b{color:#FFD23F}
+html body main .lti-freetools a:not(.lti-bk) b{color:#17161C}
 html body main .lti-freetools a.lti-bk span{color:#fff}
 
 /* the black pill must beat every older rule, including :not() ones */
-html body main .lti-bk.lti-bk.lti-bk.lti-bk.lti-bk,html body .lti-bk.lti-bk.lti-bk.lti-bk.lti-bk{--c:#2b2b2b!important;--c2:#5c5c5c!important;--c3:#000!important;background-color:#1d1d1d!important;color:#FFD84A!important}
+html body main .lti-bk.lti-bk.lti-bk.lti-bk.lti-bk,html body .lti-bk.lti-bk.lti-bk.lti-bk.lti-bk{--c:#2E2B38!important;--c2:#5c5c5c!important;--c3:#17161C!important;background-color:#2E2B38!important;color:#FFD23F!important}
 /* a chosen chip on yellow stays black, with a yellow ring and a tick, so nothing yellow sits on yellow */
 html body main .lti-bk.lti-bk.lti-bk.lti-bk.lti-bk[aria-pressed="true"],html body main .lti-bk.lti-bk.lti-bk.lti-bk.lti-bk.on,html body main .lti-bk.lti-bk.lti-bk.lti-bk.lti-bk.sel{
-  --c:#000!important;--c2:#333!important;--c3:#000!important;background-color:#000!important;color:#FFD84A!important;
-  box-shadow:inset 0 0 0 3px #FFD84A,0 2px 0 #000,0 4px 8px rgba(0,0,0,.25)!important;transform:translateY(3px)}
-html body main button.tchange{--c:#FFD84A!important;--c2:#FFF0A8!important;--c3:#B58E12!important;background-color:#FFD84A!important;
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18)!important}
-html body main .checker button.showall:not(.ghost){--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12}
+  --c:#2E2B38!important;--c2:#2E2B38!important;--c3:#17161C!important;background-color:#2E2B38!important;color:#FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,inset 0 0 0 5px #FFD23F,0 2px 0 #17161C!important;transform:translateY(3px)}
+html body main button.tchange{--c:#FFD23F!important;--c2:#FFF0A8!important;--c3:#17161C!important;background-color:#FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important}
+html body main .checker button.showall:not(.ghost){--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C}
 
 /* energy tool: its help drop-down joins the one drop-down style; tabs and home-size tiles stack on phones (no squeezed columns) */
-html body main details.help{background:none!important;border:0!important;border-top:2.5px solid #111!important;border-bottom:2.5px solid #111!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:10px 0!important}
-html body main details.help>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;list-style:none;cursor:pointer;font-weight:800;color:#111;background:none!important;border:0!important}
+html body main details.help{background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-bottom:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:10px 0!important}
+html body main details.help>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
 html body main details.help>summary::-webkit-details-marker{display:none}
 html body main details.help>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
 html body main details.help[open]>summary::after{content:"\2212"}
@@ -898,23 +898,23 @@ html body main details.help[open]{padding-bottom:14px!important}
   html body main .checks>button.size{width:100%!important;max-width:none!important;text-align:left}
 }
 /* who runs this + receipts (13 Dec 2026) */
-.lti-tried{display:inline-block;margin:10px 0 4px;padding:6px 12px;border-radius:999px;background:#111;color:#fff;font-size:14px;font-weight:600}
+.lti-tried{display:inline-block;margin:10px 0 4px;padding:6px 12px;border-radius:999px;background:#2E2B38;color:#fff;font-size:14px;font-weight:600}
 .lti-tried a{color:#fff;text-decoration:underline}
-.lti-tried-no{background:transparent;color:#111;border:1.5px solid #111}
-.lti-receipt{margin:14px 0;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 2px 0 #111}
+.lti-tried-no{background:transparent;color:#17161C;border:1.5px solid #17161C}
+.lti-receipt{margin:14px 0;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 2px 0 #17161C}
 .lti-receipt img{display:block;width:100%;height:auto}
-.lti-receipt figcaption{font-size:14px;padding:8px 12px;color:#111}
+.lti-receipt figcaption{font-size:14px;padding:8px 12px;color:#17161C}
 
 /* narrow phones and large text: the main menu wraps instead of cutting off the last item */
 @media (max-width:480px){html body .lti-nav,html body .lti-nav.lti-more{flex-wrap:wrap!important;overflow:visible!important;-webkit-mask-image:none!important;mask-image:none!important;row-gap:0!important}}
 
 /* ===== First screen (13 Dec 19:30): goal title, one line on how it helps, then the action ===== */
-html body main .lti-goal{font:700 19px/1.35 Plus Jakarta Sans,system-ui,sans-serif;color:#111;margin:6px 0 12px}
+html body main .lti-goal{font:700 19px/1.35 Plus Jakarta Sans,system-ui,sans-serif;color:#17161C;margin:6px 0 12px}
 html body main .lti-action{margin:0 0 20px}
-html body main .lti-action-h{font:800 15px/1.2 Plus Jakarta Sans,system-ui,sans-serif;margin:0 0 6px;color:#111}
+html body main .lti-action-h{font:800 15px/1.2 Plus Jakarta Sans,system-ui,sans-serif;margin:0 0 6px;color:#17161C}
 html body main .lti-action .copy{margin:0}
 html body main .lti-promptup{margin:6px 0}
-html body main .lti-promptup a{font-weight:800;color:#111}
+html body main .lti-promptup a{font-weight:800;color:#17161C}
 html body main button.lti-prompt-all{display:none}
 @media (max-width:560px){
   html body main .lti-action:has(.lti-prompt-all) .copy pre{display:none}
@@ -930,46 +930,46 @@ html body main button.lti-prompt-all{display:none}
   html body main .lti-action:has(.lti-prompt-all) .lti-pv{display:none!important}
   html body main :is(button.lti-prompt-all,.copy .bar button,button[data-lti-copy]):not(#_){display:none!important}
 }
-html body main button.lti-prompt-all{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;align-items:center;justify-content:center;border:0;border-radius:14px;font-weight:800;cursor:pointer;color:#111;
-  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%);
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 4px 0 var(--c3),0 7px 12px rgba(0,0,0,.18)}
+html body main button.lti-prompt-all{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;align-items:center;justify-content:center;border:0;border-radius:14px;font-weight:800;cursor:pointer;color:#17161C;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C}
 /* Next row: one main pill, the plain "go direct" link as small text, the rest compact */
 html body main nav.lti-next{display:flex;flex-wrap:wrap;align-items:center;gap:8px 8px}
 html body main nav.lti-next a+a:not(.lti-direct){min-height:36px!important;padding:6px 12px!important;font-size:14px!important;border-radius:12px!important;margin-bottom:4px!important}
-html body main nav.lti-next a.lti-direct.lti-direct{background:none!important;box-shadow:none!important;color:#111!important;text-decoration:underline!important;
+html body main nav.lti-next a.lti-direct.lti-direct{background:none!important;box-shadow:none!important;color:#17161C!important;text-decoration:underline!important;
   font-weight:600!important;font-size:14px!important;min-height:44px!important;padding:0 2px!important;border:0!important;display:inline-flex;align-items:center}
 html body main nav.lti-next a.lti-direct::after{content:none!important}
 
 /* home task cards and the chat Replay button: the glossy style too (C9) */
-html body main a.lti-v2task,html body main button.lti-chat-again{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;border:0!important;color:#111!important;text-decoration:none;
-  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%)!important;
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18)!important;border-radius:18px!important}
+html body main a.lti-v2task,html body main button.lti-chat-again{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;border:0!important;color:#17161C!important;text-decoration:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;border-radius:18px!important}
 html body main a.lti-v2task{margin-bottom:6px}
 html body main a.lti-v2task.lti-bk span{color:#fff!important}
-html body main a.lti-v2task.lti-bk em,html body main a.lti-v2task.lti-bk b{color:#FFD84A!important}
+html body main a.lti-v2task.lti-bk em,html body main a.lti-v2task.lti-bk b{color:#FFD23F!important}
 html body main button.lti-chat-again{padding:6px 14px;font-weight:800}
 
 /* "More guides" cards at the end of each guide: glossy too (C9) */
-html body main a.g{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;position:relative;border:0!important;color:#111!important;text-decoration:none;
-  background:#FFD84A linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%)!important;
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.18)!important;border-radius:18px!important;margin-bottom:10px}
+html body main a.g{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;border:0!important;color:#17161C!important;text-decoration:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;border-radius:18px!important;margin-bottom:10px}
 html body main a.g.lti-bk,html body main a.g.lti-bk *{color:#fff!important}
-html body main a.g.lti-bk b,html body main a.g.lti-bk strong,html body main a.g.lti-bk h2,html body main a.g.lti-bk h3,html body main a.g.lti-bk .t{color:#FFD84A!important}
-html body main a.g.lti-bk>span:first-child{background:#FFD84A!important;color:#111!important}
+html body main a.g.lti-bk b,html body main a.g.lti-bk strong,html body main a.g.lti-bk h2,html body main a.g.lti-bk h3,html body main a.g.lti-bk .t{color:#FFD23F!important}
+html body main a.g.lti-bk>span:first-child{background:#FFD23F!important;color:#17161C!important}
 
 html body main .lti-pv{display:none;margin:0;padding:10px 16px 14px;color:#fff;font:500 14px/1.5 "Plus Jakarta Sans",system-ui,sans-serif,ui-monospace,monospace;white-space:normal}
 
 /* Glossy 3D bars (UI-RULES F1, 13 Dec 2026): pill ends, top shine, soft shadow.
    On phones each row stacks: name above, bar and figure below. */
 html body figure.ltc-fig .ltc-br .bar{position:relative;border-radius:999px;
-  background:linear-gradient(180deg,#5c5c5c 0%,#262626 42%,#000 100%);
+  background:linear-gradient(#2E2B38,#2E2B38);
   box-shadow:0 6px 14px rgba(0,0,0,.28),inset 0 -3px 0 rgba(0,0,0,.35)}
 html body figure.ltc-fig .ltc-br .bar::after{content:"";position:absolute;left:10px;right:10px;top:3px;height:38%;
-  border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0))}
+  border-radius:999px;background:none}
 html body figure.ltc-fig .ltc-br .row.zero .bar{border-left:0;width:max(26px,calc(var(--u)*72))!important;min-width:26px;
   aspect-ratio:1;border-radius:50%}
 html body figure.ltc-fig .ltc-br .row.zero .bar::after{left:5px;right:5px}
-html body figure.ltc-fig .ltc-br .row.mark .bar{background:linear-gradient(180deg,#e0574b 0%,#B3261A 45%,#7a160e 100%)}
+html body figure.ltc-fig .ltc-br .row.mark .bar{background:linear-gradient(#B3261A,#B3261A)}
 html body figure.ltc-fig .ltc-br .row{margin-bottom:6px}
 @media (max-width:480px){
   html body figure.ltc-fig .ltc-br .row{grid-template-columns:1fr;gap:4px;margin-bottom:10px}
@@ -980,7 +980,7 @@ html body main .card.next .lti-promptup a,html body main .lti-promptup a.lti-onD
 
 /* Free (zero) bar: a green glossy dot. Stacked table cards: the last, longer cell
    reads label above value, left aligned, full width (13 Dec 2026). */
-html body figure.ltc-fig .ltc-br .row.zero .bar{background:linear-gradient(180deg,#7fe39a 0%,#1f9d45 50%,#11692c 100%)!important}
+html body figure.ltc-fig .ltc-br .row.zero .bar{background:linear-gradient(#1f9d45,#1f9d45)!important}
 @media(max-width:600px){
 main table[data-lti-stack=stack] td:last-child:not(:first-child){display:block!important;text-align:left}
 main table[data-lti-stack=stack] td:last-child:not(:first-child)::before{display:block;max-width:none;margin-bottom:2px}
@@ -1000,17 +1000,17 @@ html body main .lti-facts>div{margin:0 0 12px}
 
 /* One finish for every black box (13 Dec 2026): the glossy dark card of the guides "Start here" tile.
    shell.js adds .lti-gbox to any flat near-black box in main (code boxes, answer lines, TL;DR, panels, cards). */
-html body main .lti-gbox{background-image:linear-gradient(160deg,#5a5a5a 0%,#2e2e2e 36%,#151515 70%,#000 100%)!important;
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.16),0 5px 0 #000,0 10px 18px rgba(0,0,0,.25)!important}
-html body main .lti-gbox.lti-gbox-s{box-shadow:inset 0 1px 1px rgba(255,255,255,.18),0 3px 0 #000,0 6px 10px rgba(0,0,0,.22)!important}
+html body main .lti-gbox{background-image:linear-gradient(#2E2B38,#2E2B38)!important;
+  box-shadow:inset 0 0 0 3px #17161C,0 5px 0 #17161C!important}
+html body main .lti-gbox.lti-gbox-s{box-shadow:inset 0 0 0 2.5px #17161C,0 3px 0 #17161C!important}
 html body main .lti-gbox.lti-gbox-r{border-radius:16px!important}
 html body main .lti-gbox.lti-gbox-s.lti-gbox-r{border-radius:10px!important}
 
 /* Section chips stay black even when current. A gold inset ring identifies selection. */
 html body main nav.lti-onpage a,
-html body main nav.lti-onpage a.lti-bk{background:#171717 linear-gradient(155deg,#464646,#171717 65%,#000)!important;color:#FFD84A!important;box-shadow:inset 0 2px 1px rgba(255,255,255,.2),0 4px 0 #000!important}
+html body main nav.lti-onpage a.lti-bk{background:linear-gradient(#2E2B38,#2E2B38) #2E2B38!important;color:#FFD23F!important;box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important}
 html body main nav.lti-onpage a[aria-current="true"],
-html body main nav.lti-onpage a.lti-bk[aria-current="true"]{box-shadow:inset 0 0 0 2px #FFD84A,0 4px 0 #000!important}
+html body main nav.lti-onpage a.lti-bk[aria-current="true"]{box-shadow:inset 0 0 0 2.5px #17161C,inset 0 0 0 5px #FFD23F,0 2px 0 #17161C!important}
 html body main nav.lti-onpage a:focus-visible{outline:2px dashed #fff!important;outline-offset:-5px}
 
 /* How to ask Dots (14 Dec 2026): sits under the Muse prompt, same box, its own Copy */
@@ -1018,7 +1018,7 @@ html body main .lti-dots-ask{margin:0 0 20px}
 html body main .lti-dots-ask .lti-action-h{margin:0 0 4px}
 html body main .lti-dots-ask .lti-dots-note{font-size:14px;line-height:1.4;margin:0 0 6px}
 html body main .lti-dots-ask .copy{margin:0}
-html body main .lti-noemail{margin:18px 0 0;padding:14px 0 0;border-top:2px solid #111}html body main .lti-noemail p{font-size:15px;line-height:1.45;margin:0 0 10px}html body main .lti-noemail .copy{margin:0 0 10px}html body main .lti-action .lti-noemail .copy pre{display:block!important;max-height:none!important;padding:10px 16px 14px!important;font:500 14px/1.5 "Plus Jakarta Sans",system-ui,sans-serif!important;white-space:normal!important}
+html body main .lti-noemail{margin:18px 0 0;padding:14px 0 0;border-top:2px solid #17161C}html body main .lti-noemail p{font-size:15px;line-height:1.45;margin:0 0 10px}html body main .lti-noemail .copy{margin:0 0 10px}html body main .lti-action .lti-noemail .copy pre{display:block!important;max-height:none!important;padding:10px 16px 14px!important;font:500 14px/1.5 "Plus Jakarta Sans",system-ui,sans-serif!important;white-space:normal!important}
 html body main .lti-noemail .lti-can:not([data-can="muse"]){display:none}
 html body main .lti-ai:has(.lti-ai-chip[data-ai="muse"][aria-pressed="true"]) .lti-noemail .lti-can{display:none}html body main .lti-ai:has(.lti-ai-chip[data-ai="muse"][aria-pressed="true"]) .lti-noemail .lti-can[data-can="muse"]{display:block}
 html body main .lti-ai:has(.lti-ai-chip[data-ai="dots"][aria-pressed="true"]) .lti-noemail .lti-can{display:none}html body main .lti-ai:has(.lti-ai-chip[data-ai="dots"][aria-pressed="true"]) .lti-noemail .lti-can[data-can="dots"]{display:block}
@@ -1032,7 +1032,7 @@ html body main .lti-paste{font-size:15px;line-height:1.45;margin:12px 0 0}html b
 .lti-dd{display:none}
 @media(min-width:901px){
  .lti-h-in{position:relative}
- .lti-dd{position:absolute;left:var(--lti-pad,20px);right:var(--lti-pad,20px);top:100%;z-index:70;background:#fff;color:var(--lti-ink);border:2.5px solid var(--lti-ink);border-radius:18px;box-shadow:6px 6px 0 var(--lti-ink);padding:14px 16px}
+ .lti-dd{position:absolute;left:var(--lti-pad,20px);right:var(--lti-pad,20px);top:100%;z-index:70;background:#fff;color:var(--lti-ink);border:2.5px solid var(--lti-ink);border-radius:18px;box-shadow:0 5px 0 #17161C;padding:14px 16px}
  .lti-dd::before{content:"";position:absolute;left:0;right:0;top:-26px;height:26px}
  .lti-nav>a:hover+.lti-dd,.lti-dd.lti-open,.lti-dd:hover{display:block}
  .lti-nav.lti-esc .lti-dd:not(.lti-open),.lti-nav.lti-esc>a:hover+.lti-dd:not(.lti-open){display:none}
@@ -1064,7 +1064,7 @@ details[open]>summary.lti-sumarrow::after{content:"\2212"}
 .lti-sheet .lti-msub li a{display:flex;align-items:center;min-height:44px;padding:6px 0;color:#fff;font:600 16px/1.3 var(--lti-sans);text-decoration:none}
 .lti-sheet .lti-msub li a:active{opacity:.6}
 /* loading placeholders are black boxes too: glossy from the first frame (14 Dec 2026, C12 on /energy/tariff/ while prices load) */
-html body main .skel{background-image:linear-gradient(160deg,#5a5a5a 0%,#2e2e2e 36%,#151515 70%,#000 100%);box-shadow:inset 0 2px 1px rgba(255,255,255,.16),0 5px 0 #000,0 10px 18px rgba(0,0,0,.25)}
+html body main .skel{background-image:linear-gradient(#2E2B38,#2E2B38);box-shadow:inset 0 0 0 3px #17161C,0 5px 0 #17161C}
 
 /* ===== One site, one look (14 Dec 2026). Request: "make sure that everything done on one place, is everywhere else. I don't want it to feel
    strange with different UX rules for different pages." Each block is the ONE shared version of a part that pages used to draw their own
@@ -1099,47 +1099,47 @@ html body .lti-adl.lti-adl.lti-adl{display:inline-block!important;position:stati
 /* S6 one field style: the finder's 2px ink border and 14px corners, Plus Jakarta Sans, 48px tall; never a browser-default drop-down.
    Pill fields (the finder's place search and day stepper, the prompt maker's line) keep their pill ends. */
 html body main select,html body main input:is([type=text],[type=number],[type=email],[type=tel],[type=month],:not([type])):not([role=combobox]):not(#pmx):not([inputmode=numeric][min="1"][max="90"]){
-  -webkit-appearance:none!important;appearance:none!important;border:2px solid #111!important;border-radius:14px!important;color:#111!important;
+  -webkit-appearance:none!important;appearance:none!important;border:2px solid #17161C!important;border-radius:14px!important;color:#17161C!important;
   font:600 17px/1.2 var(--lti-sans)!important;min-height:48px;padding:10px 12px!important;box-sizing:border-box}
-html body main select{padding-right:42px!important;background:#FFF7D1 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 9l7 7 7-7' fill='none' stroke='%23111' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center/16px!important;cursor:pointer}
+html body main select{padding-right:42px!important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 9l7 7 7-7' fill='none' stroke='%23111' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center/16px #FFF5CF!important;cursor:pointer}
 
 /* S7 one tappable card: dark glossy cards on the yellow page. */
 /* Solid dark shared cards on the yellow ground. Keep accent and text contrast explicit. */
 html body main a.lti-job,html body main a.lti-v2task,html body main a.g{
- --c:#242424!important;--c2:#464646!important;--c3:#000!important;
- background:#171717 linear-gradient(155deg,#464646 0%,#242424 38%,#171717 70%,#000 100%)!important;
- color:#FFD84A!important;border:0!important;border-radius:18px!important;
- box-shadow:inset 0 2px 1px rgba(255,255,255,.22),0 5px 0 #000,0 9px 14px rgba(0,0,0,.18)!important}
+ --c:#2E2B38!important;--c2:#2E2B38!important;--c3:#17161C!important;
+ background:linear-gradient(#2E2B38,#2E2B38) #2E2B38!important;
+ color:#FFD23F!important;border:0!important;border-radius:18px!important;
+ box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important}
 html body main a.lti-job p,html body main a.lti-job .lti-stamp small,html body main a.lti-job .lti-meta,
 html body main a.lti-v2task span,html body main a.g span:not(.chip){color:#f2f2f2!important}
 html body main a.lti-job h3,html body main a.lti-job .lti-stamp,html body main a.lti-v2task b,html body main a.lti-v2task em,
-html body main a.g b,html body main a.g strong,html body main a.g h2,html body main a.g h3{color:#FFD84A!important}
-html body main a.lti-job .lti-dots i{border-color:#FFD84A}
-html body main a.lti-job .lti-dots i.on{background:#FFD84A}
+html body main a.g b,html body main a.g strong,html body main a.g h2,html body main a.g h3{color:#FFD23F!important}
+html body main a.lti-job .lti-dots i{border-color:#FFD23F}
+html body main a.lti-job .lti-dots i.on{background:#FFD23F}
 html body main a.lti-job:focus-visible,html body main a.lti-v2task:focus-visible,html body main a.g:focus-visible{
- outline:3px solid #111!important;outline-offset:3px}
+ outline:3px solid #17161C!important;outline-offset:3px}
 html body main section.lti-panel.lti-cream:is(#smart-home,#smart-home-series,#smart-home-prompts){
- background:#171717 linear-gradient(155deg,#464646,#171717 62%,#000)!important;color:#f2f2f2!important;
- border-color:#111!important;box-shadow:inset 0 2px 1px rgba(255,255,255,.2),0 5px 0 #000}
-html body main section.lti-panel.lti-cream:is(#smart-home,#smart-home-series,#smart-home-prompts) :is(h2,a){color:#FFD84A!important}
+ background:linear-gradient(#2E2B38,#2E2B38) #2E2B38!important;color:#f2f2f2!important;
+ border-color:#17161C!important;box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C}
+html body main section.lti-panel.lti-cream:is(#smart-home,#smart-home-series,#smart-home-prompts) :is(h2,a){color:#FFD23F!important}
 html body main section.lti-panel.lti-cream:is(#smart-home,#smart-home-series,#smart-home-prompts) a:focus-visible{
  outline:2px dashed #fff!important;outline-offset:3px}
 
 /* S8 one Reset: the finder's round glossy ↺ (48px), the same on every tool (UI-RULES B7). The link keeps its words for screen readers. */
 html body main a.go-reset.go-reset{position:relative;width:48px!important;height:48px!important;min-height:48px!important;padding:0!important;border-radius:50%!important;
   overflow:hidden;white-space:nowrap;color:transparent!important;font-size:15px!important;line-height:48px!important;flex:none}
-html body main a.go-reset.go-reset::before{content:"\21BA";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 22px/1 var(--lti-sans);color:#111}
+html body main a.go-reset.go-reset::before{content:"\21BA";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 22px/1 var(--lti-sans);color:#17161C}
 
 /* S8 one Copy pill, code boxes too (the first-screen code box's Copy had lost its gloss) */
-html body main button.lti-copycode.lti-copycode{background:#FFD84A linear-gradient(155deg,#FFF0A8 0%,#FFD84A 38%,#FFD84A 70%,#B58E12 100%)!important;
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 #B58E12,0 9px 14px rgba(0,0,0,.18)!important;color:#111!important;border:0!important}
+html body main button.lti-copycode.lti-copycode{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(#FFD23F,#FFD23F) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;color:#17161C!important;border:0!important}
 /* the shell's Reset (tools that had none): the finder's round glossy ↺, right under the answer line; black because it sits on yellow (C9) */
 html body main .lti-resetrow{display:flex;justify-content:flex-end;margin:-4px 0 8px}
-html body main .lti-reset{margin:0;width:48px;height:48px;border:0;border-radius:50%;cursor:pointer;color:#FFD84A;flex:none;
+html body main .lti-reset{margin:0;width:48px;height:48px;border:0;border-radius:50%;cursor:pointer;color:#FFD23F;flex:none;
   display:inline-flex;align-items:center;justify-content:center;font:800 22px/1 var(--lti-sans);padding:0;
-  background:#1d1d1d linear-gradient(155deg,#5c5c5c 0%,#2b2b2b 38%,#1d1d1d 70%,#000 100%);
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.2),0 4px 0 #000,0 8px 12px rgba(0,0,0,.22);-webkit-tap-highlight-color:transparent}
-html body main .lti-reset:active{transform:translateY(3px);box-shadow:inset 0 2px 1px rgba(255,255,255,.2),0 1px 0 #000}
+  background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;-webkit-tap-highlight-color:transparent}
+html body main .lti-reset:active{transform:translateY(3px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
 
 /* S10 one text link: ink and underlined, never the browser's blue (on dark boxes it takes the box's own text colour) */
 :where(main a:not([class])){color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}   /* zero weight: a page's own link colour still wins */
@@ -1164,9 +1164,9 @@ html body main :is(.ez-act,.bar,.lti-next,.lr-row,.lti-codebar){align-items:cent
 html body main .lti-reset-fl.lti-reset-fl{float:right;margin:0 0 8px 12px!important;position:relative;z-index:2}
 html body main .lti-reset-abs.lti-reset-abs{position:absolute!important;top:12px;right:12px;margin:0!important;z-index:2}
 /* footer: the glossy black box too: rounded corners, raised edge, same finish as every black box on the page */
-html body .lti-f{background-color:#111!important;background-image:linear-gradient(160deg,#4a4a4a 0%,#262626 30%,#141414 65%,#000 100%)!important;
+html body .lti-f{background-color:#2E2B38!important;background-image:linear-gradient(#2E2B38,#2E2B38)!important;
   border-radius:24px!important;margin:56px 10px 12px!important;overflow:hidden;
-  box-shadow:inset 0 2px 1px rgba(255,255,255,.16),0 5px 0 #000,0 10px 18px rgba(0,0,0,.25)!important}
+  box-shadow:inset 0 0 0 3px #17161C,0 5px 0 #17161C!important}
 html body .lti-f h2{text-transform:none!important}
 /* S14 buttons never touch what comes below them: the raised edge needs room */
 html body main :is(a.btn,.lti-btn,button.lti-prompt-all,button.lti-copy,.ez-btn,.pmbtn,button.showall,button.btn,a.go:not(.go-reset),button.go,.lti-share,.lv-pill:not(.lv-round),button.lti-copycode,button.lr-musecopy,.apps a.o){margin-bottom:20px}
@@ -1291,16 +1291,16 @@ html.lti-top:not(.lti-used) body :is(a.hq-bar,a.peek,div.pmacts,div.lv-bar){visi
 
 /* AI-PICKER START: from site/shell build, 23 Dec 2026 */
 /* Pick your AI (22 Dec 2026): chips above the one prompt box on every guide. Append to site/shell/shell.css. */
-html body main .lti-ai .lti-ai-flag{margin:0 0 6px;font:600 14px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:#111}
+html body main .lti-ai .lti-ai-flag{margin:0 0 6px;font:600 14px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:#17161C}
 html body main .lti-ai .lti-ai-rows{display:grid;gap:10px;margin:0 0 12px}
 html body main .lti-ai .lti-ai-row{display:flex;align-items:center;gap:10px 8px;flex-wrap:wrap;min-height:44px;min-width:0}
-html body main .lti-ai .lti-ai-k{flex:0 0 50px;font:800 14px/1.1 "Plus Jakarta Sans",system-ui,sans-serif;color:#111}
+html body main .lti-ai .lti-ai-k{flex:0 0 50px;font:800 14px/1.1 "Plus Jakarta Sans",system-ui,sans-serif;color:#17161C}
 /* Chips and the Open pill carry the shell's own classes (lti-btn lti-bk): the finder's glossy black pill, its shine, raised edge and yellow ring when chosen. Only size and spacing are set here. */
 html body main .lti-ai button.lti-ai-chip{min-height:44px;padding:0 11px;margin:0;font:800 15px/1 "Plus Jakarta Sans",system-ui,sans-serif;white-space:nowrap;gap:0;-webkit-tap-highlight-color:transparent}
 html body main .lti-ai button.lti-ai-chip:focus-visible{outline:2px dashed #fff;outline-offset:-5px}
-html body main .lti-ai .lti-ai-star{color:#FFD84A;font-size:13px;margin-right:5px}
-html body main .lti-ai .lti-ai-flag .lti-ai-star{color:#111;margin-right:2px}
-html body main .lti-ai .lti-ai-tip{margin:10px 0 0;font:600 14px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;color:#111}
+html body main .lti-ai .lti-ai-star{color:#FFD23F;font-size:13px;margin-right:5px}
+html body main .lti-ai .lti-ai-flag .lti-ai-star{color:#17161C;margin-right:2px}
+html body main .lti-ai .lti-ai-tip{margin:10px 0 0;font:600 14px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;color:#17161C}
 html body main .lti-ai a.lti-ai-open{min-height:48px;padding:0 18px;margin:10px 0 5px;font:800 15px/1 "Plus Jakarta Sans",system-ui,sans-serif}
 html body main .lti-ai .lti-dots-note{font-size:14px;line-height:1.4;margin:10px 0 0}
 @media(max-width:560px){html body main .lti-ai .lti-pv{min-height:108px}html body main .lti-ai .lti-ai-tip{min-height:59px}}
@@ -1308,8 +1308,8 @@ html body main .lti-ai-data{display:none}
 /* Without JavaScript the chips could do nothing, so they stay hidden and the box reads as before */
 html body main .lti-ai:not(.lti-ai-on) :is(.lti-ai-rows,.lti-ai-tip,.lti-ai-js,.lti-ai-open){display:none}
 html body main .lti-ai.lti-ai-on .lti-ai-nojs{display:none}
-html body main p.lti-ai-flag{margin:0 0 8px;font:600 14px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:#111}
-html body main p.lti-ai-flag .lti-ai-star{color:#111;font-size:13px;margin-right:2px}
+html body main p.lti-ai-flag{margin:0 0 8px;font:600 14px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:#17161C}
+html body main p.lti-ai-flag .lti-ai-star{color:#17161C;font-size:13px;margin-right:2px}
 
 /* batch 2: guides that open title, one line, prompt keep that one line on phones once the picker wraps the prompt */
 @media(max-width:600px){html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{display:block}}
@@ -1325,10 +1325,10 @@ html body main [data-lti-ai-more] .bar .lti-ai-lbl{letter-spacing:1px}
 
 /* 22 Dec: on a white card (code guides) the shell takes the black class off, so every chip is the yellow pill. The picked one
    then turns black with a yellow ring, the mirror of the picker on yellow, so exactly one chip always looks chosen. */
-html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="true"]{--c:#000!important;--c2:#333!important;--c3:#000!important;background:#000 linear-gradient(155deg,#3a3a3a 0%,#000 60%)!important;color:#FFD84A!important;
-  box-shadow:inset 0 0 0 3px #FFD84A,0 2px 0 #000,0 4px 8px rgba(0,0,0,.25)!important;transform:translateY(3px)}
-html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="false"] .lti-ai-star{color:#111}
-html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="false"]:focus-visible{outline-color:#111}
+html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="true"]{--c:#2E2B38!important;--c2:#2E2B38!important;--c3:#17161C!important;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38!important;color:#FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,inset 0 0 0 5px #FFD23F,0 2px 0 #17161C!important;transform:translateY(3px)}
+html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="false"] .lti-ai-star{color:#17161C}
+html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="false"]:focus-visible{outline-color:#17161C}
 /* AI-PICKER END */
 
 /* Small intro, last thing on the home page (23 Dec 2026) */
@@ -1355,16 +1355,16 @@ html body main .lti-gsec h2[id]{scroll-margin-top:calc(var(--lti-hdr,64px) + 76p
 
 /* AI picker, 26 Dec 2026 build (tray, Reset, star badge, car hire and hotels) */
 /* Pick your AI (22 Dec 2026): chips above the one prompt box on every guide. Append to site/shell/shell.css. */
-html body main .lti-ai .lti-ai-flag{margin:0 0 6px;font:600 14px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:#111}
+html body main .lti-ai .lti-ai-flag{margin:0 0 6px;font:600 14px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:#17161C}
 html body main .lti-ai .lti-ai-rows{display:grid;gap:10px;margin:0 0 12px}
 html body main .lti-ai .lti-ai-row{display:flex;align-items:center;gap:10px 8px;flex-wrap:wrap;min-height:44px;min-width:0}
-html body main .lti-ai .lti-ai-k{flex:0 0 50px;font:800 14px/1.1 "Plus Jakarta Sans",system-ui,sans-serif;color:#111}
+html body main .lti-ai .lti-ai-k{flex:0 0 50px;font:800 14px/1.1 "Plus Jakarta Sans",system-ui,sans-serif;color:#17161C}
 /* Chips and the Open pill carry the shell's own classes (lti-btn lti-bk): the finder's glossy black pill, its shine, raised edge and yellow ring when chosen. Only size and spacing are set here. */
 html body main .lti-ai button.lti-ai-chip{min-height:44px;padding:0 11px;margin:0;font:800 15px/1 "Plus Jakarta Sans",system-ui,sans-serif;white-space:nowrap;gap:0;-webkit-tap-highlight-color:transparent}
 html body main .lti-ai button.lti-ai-chip:focus-visible{outline:2px dashed #fff;outline-offset:-5px}
-html body main .lti-ai .lti-ai-star{color:#FFD84A;font-size:13px;margin-right:5px}
-html body main .lti-ai .lti-ai-flag .lti-ai-star{color:#111;margin-right:2px}
-html body main .lti-ai .lti-ai-tip{margin:10px 0 0;font:600 14px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;color:#111}
+html body main .lti-ai .lti-ai-star{color:#FFD23F;font-size:13px;margin-right:5px}
+html body main .lti-ai .lti-ai-flag .lti-ai-star{color:#17161C;margin-right:2px}
+html body main .lti-ai .lti-ai-tip{margin:10px 0 0;font:600 14px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;color:#17161C}
 html body main .lti-ai a.lti-ai-open{min-height:48px;padding:0 18px;margin:10px 0 5px;font:800 15px/1 "Plus Jakarta Sans",system-ui,sans-serif}
 html body main .lti-ai .lti-dots-note{font-size:14px;line-height:1.4;margin:10px 0 0}
 @media(max-width:560px){html body main .lti-ai .lti-pv{min-height:108px}html body main .lti-ai .lti-ai-tip{min-height:59px}}
@@ -1372,8 +1372,8 @@ html body main .lti-ai-data{display:none}
 /* Without JavaScript the chips could do nothing, so they stay hidden and the box reads as before */
 html body main .lti-ai:not(.lti-ai-on) :is(.lti-ai-rows,.lti-ai-tip,.lti-ai-js,.lti-ai-open){display:none}
 html body main .lti-ai.lti-ai-on .lti-ai-nojs{display:none}
-html body main p.lti-ai-flag{margin:0 0 8px;font:600 14px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:#111}
-html body main p.lti-ai-flag .lti-ai-star{color:#111;font-size:13px;margin-right:2px}
+html body main p.lti-ai-flag{margin:0 0 8px;font:600 14px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:#17161C}
+html body main p.lti-ai-flag .lti-ai-star{color:#17161C;font-size:13px;margin-right:2px}
 
 /* batch 2: guides that open title, one line, prompt keep that one line on phones once the picker wraps the prompt */
 @media(max-width:600px){html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{display:block}}
@@ -1389,10 +1389,10 @@ html body main [data-lti-ai-more] .bar .lti-ai-lbl{letter-spacing:1px}
 
 /* 22 Dec: on a white card (code guides) the shell takes the black class off, so every chip is the yellow pill. The picked one
    then turns black with a yellow ring, the mirror of the picker on yellow, so exactly one chip always looks chosen. */
-html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="true"]{--c:#000!important;--c2:#333!important;--c3:#000!important;background:#000 linear-gradient(155deg,#3a3a3a 0%,#000 60%)!important;color:#FFD84A!important;
-  box-shadow:inset 0 0 0 3px #FFD84A,0 2px 0 #000,0 4px 8px rgba(0,0,0,.25)!important;transform:translateY(3px)}
-html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="false"] .lti-ai-star{color:#111}
-html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="false"]:focus-visible{outline-color:#111}
+html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="true"]{--c:#2E2B38!important;--c2:#2E2B38!important;--c3:#17161C!important;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38!important;color:#FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,inset 0 0 0 5px #FFD23F,0 2px 0 #17161C!important;transform:translateY(3px)}
+html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="false"] .lti-ai-star{color:#17161C}
+html body main .lti-ai button.lti-ai-chip:not(.lti-bk)[aria-pressed="false"]:focus-visible{outline-color:#17161C}
 
 /* 23 Dec: the home page box. Chips sit above the prompt card; the note under it gives way to the line for the picked AI. */
 html body main .lti-ai-home .lti-action-h{margin:0 0 8px}
@@ -1406,7 +1406,7 @@ html body main .lti-ai-home.lti-ai-on .lti-v2row button.lti-copy{order:-1;align-
 html body main .lti-ai-home.lti-ai-on .lti-ai-tip{margin:12px 0 0;flex:none}
 
 /* 23 Dec: the chips sit on their own tray with the round Reset at the end of the first row (UI rules B7, S13), and a picked chip clears the row below by 8px (S14) */
-html body main .lti-ai .lti-ai-rows{gap:11px;padding:6px 8px;border-radius:16px;background:#FFE27A;box-shadow:inset 0 0 0 2px rgba(17,17,17,.12)}
+html body main .lti-ai .lti-ai-rows{gap:11px;padding:6px 8px;border-radius:16px;background:#FFDF70;box-shadow:inset 0 0 0 2px rgba(17,17,17,.12)}
 html body main .lti-ai .lti-ai-row{gap:11px 8px}
 html body main .lti-ai .lti-ai-reset{margin:0 0 0 auto;width:44px;height:44px;font-size:20px}
 html body main .lti-ai .lti-action-h{margin-bottom:4px}
@@ -1416,7 +1416,7 @@ html body main .lti-ai .lti-action-h{margin-bottom:4px}
 html body main .lti-ai button.lti-ai-chip{position:relative;overflow:visible}
 html body main .lti-ai button.lti-ai-chip .lti-ai-star.lti-ai-star{display:none}
 html body main .lti-ai button.lti-ai-chip:has(.lti-ai-star)::after{content:"\2605";position:absolute;top:-7px;left:-5px;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;
-  font:800 11px/1 "Plus Jakarta Sans",system-ui,sans-serif;background:#FFD84A;color:#111;box-shadow:0 0 0 2px #111;z-index:1}
+  font:800 11px/1 "Plus Jakarta Sans",system-ui,sans-serif;background:#FFD23F;color:#17161C;box-shadow:0 0 0 2px #17161C;z-index:1}
 /* car hire and hotels: the separate paid-link choice (Ad) under the picker */
 html body main .lti-ai-paid{margin:0 0 20px}html body main .lti-ai-paid p{margin:0 0 10px;font-size:15px;line-height:1.45}
 

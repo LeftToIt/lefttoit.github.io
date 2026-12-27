@@ -1,6 +1,6 @@
 /* Money dates and reminders. The travel eSIM finder's look: white card, ink border, glossy chips. */
 html{-webkit-tap-highlight-color:transparent}
-body{background:#FFD84A;color:#111;font:500 17px/1.45 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:0}
+body{background:#FFD23F;color:#17161C;font:500 17px/1.45 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:0}
 main.dr{max-width:620px;margin:0 auto;padding:8px 16px 56px;box-sizing:border-box}
 /* Strong enough to beat the page shell, which gives every button display:inline-flex!important. */
 html body main [hidden][hidden][hidden][hidden]{display:none!important}
@@ -9,10 +9,10 @@ html body main [hidden][hidden][hidden][hidden]{display:none!important}
 .dr h3{font-size:19px;margin:0 0 4px}
 .dr p{margin:0 0 8px}
 .dr a{color:inherit}
-.dr-card{background:#fff;border:2px solid #111;border-radius:22px;box-shadow:6px 6px 0 #111;padding:8px 10px 12px;margin:0 0 14px}
+.dr-card{background:#fff;border:2px solid #17161C;border-radius:22px;box-shadow:0 5px 0 #17161C;padding:8px 10px 12px;margin:0 0 14px}
 .dr-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px}
 .dr-top .dr-note{margin:0;font-size:14px;font-weight:700}
-.dr .dr-top .lti-reset{width:48px;height:48px;flex:none;margin:0;border:0;border-radius:50%;background:#1d1d1d linear-gradient(155deg,#5c5c5c,#1d1d1d 60%,#000);color:#FFD84A;font-size:22px;line-height:1;cursor:pointer}
+.dr .dr-top .lti-reset{width:48px;height:48px;flex:none;margin:0;border:0;border-radius:50%;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#FFD23F;font-size:22px;line-height:1;cursor:pointer}
 .dr-row{display:grid;gap:8px;margin:0 0 8px;padding-bottom:4px}
 .dr-two{grid-template-columns:1fr 1fr}
 .dr-four{grid-template-columns:repeat(4,1fr)}
@@ -22,7 +22,7 @@ html body main [hidden][hidden][hidden][hidden]{display:none!important}
 /* 320px screens: “Subscriptions” needs half a row. */
 @media(max-width:350px){.dr-grid>*{grid-column:span 6}}
 .dr-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px;margin:0 0 10px;padding-bottom:4px}
-html body main .dr-chip,html body main .dr-btn{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-width:0;min-height:48px;margin:0;padding:4px 6px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#111;text-decoration:none;cursor:pointer;background:#FFD84A linear-gradient(155deg,var(--c2),var(--c) 38%,var(--c) 70%,var(--c3));box-shadow:inset 0 2px 1px rgba(255,255,255,.35),0 4px 0 var(--c3)}
+html body main .dr-chip,html body main .dr-btn{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-width:0;min-height:48px;margin:0;padding:4px 6px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#17161C;text-decoration:none;cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C}
 /* On phones “£100 form” takes two lines: four to a row leaves about 58px for words. */
 html body main .dr-d{flex-direction:column;padding:4px 6px}
 .dr-d span{white-space:nowrap}
@@ -30,24 +30,24 @@ html body main .dr-d{flex-direction:column;padding:4px 6px}
 html body main .dr-four .dr-chip{font-size:14px;white-space:nowrap;padding:4px 1px}
 /* 320px screens: "3 months" is 2px too wide at 14px with 8px gaps. */
 @media(max-width:350px){.dr-four{gap:6px}html body main .dr-four .dr-chip{padding:4px 0;letter-spacing:-.02em}}
-html body main .dr-chip[aria-pressed=true]{--c:#1d1d1d;--c2:#555;--c3:#000;background-color:#1d1d1d;color:#FFD84A}
+html body main .dr-chip[aria-pressed=true]{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F}
 html body main :is(.dr-chip,.dr-btn,.lti-reset):active{transform:translateY(3px)}
 .dr :is(button,a,summary,input):focus-visible{outline:3px solid #B3261A;outline-offset:3px}
 .dr label,.dr-lbl{display:block;font-weight:800;font-size:15px;margin:8px 0 4px}
-.dr input[type=date],.dr input[type=number],.dr input[type=text]{-webkit-appearance:none;appearance:none;display:block;width:100%;min-width:0;min-height:48px;box-sizing:border-box;margin:0 0 6px;padding:8px 12px;font:600 16px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#111;background:#FFF7D1;border:2px solid #111;border-radius:14px}
+.dr input[type=date],.dr input[type=number],.dr input[type=text]{-webkit-appearance:none;appearance:none;display:block;width:100%;min-width:0;min-height:48px;box-sizing:border-box;margin:0 0 6px;padding:8px 12px;font:600 16px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#17161C;background:#FFF5CF;border:2px solid #17161C;border-radius:14px}
 /* Sits just under the site header, whose height deadlines.js measures. */
-.dr-short{position:sticky;top:calc(var(--dr-hdr,0px) + 6px);z-index:3;height:62px;box-sizing:border-box;background:#171717 linear-gradient(155deg,#3a3a3a,#171717 55%,#000);color:#fff;border-radius:16px;padding:7px 14px;margin:0 0 10px}
+.dr-short{position:sticky;top:calc(var(--dr-hdr,0px) + 6px);z-index:3;height:62px;box-sizing:border-box;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#fff;border-radius:16px;padding:7px 14px;margin:0 0 10px}
 .dr .dr-short p{margin:0;white-space:nowrap;overflow:hidden}
-.dr .dr-sbig{font:900 24px/28px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#FFD84A}
+.dr .dr-sbig{font:900 24px/28px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#FFD23F}
 .dr .dr-ssub{font-size:14px;line-height:20px;font-weight:700}
 .dr .dr-err{font-size:14px;font-weight:800;color:#B3261A;margin:0 0 6px}
 .dr .dr-says{font-size:14px;font-weight:800;margin:0 0 6px}
 .dr .dr-says:empty{margin:0}
 /* Below: room for the line under a box, so a phone keyboard does not hide it. */
 .dr input{scroll-margin-top:calc(var(--dr-hdr,0px) + 104px);scroll-margin-bottom:64px}
-.dr-res{background:#171717 linear-gradient(155deg,#3a3a3a,#171717 55%,#000);color:#fff;border-radius:18px;padding:12px 14px 6px;margin:4px 0 10px}
-.dr-res .dr-ex{font-size:14px;font-weight:700;color:#FFD84A;margin:0}
-.dr-res .dr-big{font:900 36px/1.1 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#FFD84A;margin:0 0 4px}
+.dr-res{background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#fff;border-radius:18px;padding:12px 14px 6px;margin:4px 0 10px}
+.dr-res .dr-ex{font-size:14px;font-weight:700;color:#FFD23F;margin:0}
+.dr-res .dr-big{font:900 36px/1.1 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#FFD23F;margin:0 0 4px}
 .dr-res .dr-title{font-weight:800;overflow-wrap:anywhere}
 .dr-res .dr-date{font-size:15px}
 .dr-acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;padding-bottom:4px}
@@ -55,10 +55,10 @@ html body main :is(.dr-chip,.dr-btn,.lti-reset):active{transform:translateY(3px)
 html body main #dr-cal .dr-btn{font-size:14px}
 .dr-small{font-size:14px}
 .dr #dr-when{min-height:1.45em;font-weight:700}
-html body main .dr-next a{display:inline-flex;align-items:center;min-height:44px;font-weight:800;color:#FFD84A;text-decoration:underline}
+html body main .dr-next a{display:inline-flex;align-items:center;min-height:44px;font-weight:800;color:#FFD23F;text-decoration:underline}
 .dr .dr-oplink a{display:inline-flex;align-items:center;min-height:44px;font-weight:800;font-size:15px;text-decoration:underline}
-.dr-letter{background:#FFF7D1;border:2px solid #111;border-radius:14px;padding:10px 12px;font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere}
-.dr-fold{border-top:2px solid #111;padding:4px 0}
+.dr-letter{background:#FFF5CF;border:2px solid #17161C;border-radius:14px;padding:10px 12px;font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere}
+.dr-fold{border-top:2px solid #17161C;padding:4px 0}
 .dr-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
 .dr-fold li{margin:0 0 10px}
 .dr-fold li a{display:inline-block;padding:12px 0;min-width:44px}

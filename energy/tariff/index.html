@@ -15,115 +15,115 @@
 @font-face{font-family:"IBM Plex Mono";src:url("/fonts/IBMPlexMono-500.woff2") format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"IBM Plex Mono";src:url("/fonts/IBMPlexMono-600.woff2") format("woff2");font-weight:600;font-display:swap}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#FFD84A;color:#111;font:500 17px/1.55 var(--lti-sans,"Plus Jakarta Sans",sans-serif);-webkit-text-size-adjust:100%}
+body{background:#FFD23F;color:#17161C;font:500 17px/1.55 var(--lti-sans,"Plus Jakarta Sans",sans-serif);-webkit-text-size-adjust:100%}
 main{max-width:720px;margin:0 auto;padding:22px 16px 64px}
-a{color:#111;overflow-wrap:anywhere}
+a{color:#17161C;overflow-wrap:anywhere}
 .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;font:600 14px/1 "Plus Jakarta Sans",system-ui,sans-serif}
-.chip{background:#111;color:#FFD84A;padding:6px 9px;border-radius:6px;text-decoration:none}
+.chip{background:#2E2B38;color:#FFD23F;padding:6px 9px;border-radius:6px;text-decoration:none}
 .kicker{font:600 13px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
 h1{font:900 44px/.93 var(--lti-disp,"Plus Jakarta Sans",sans-serif);text-transform:uppercase;letter-spacing:-1px;margin-bottom:16px}
 h2{font:900 28px/1 var(--lti-disp,"Plus Jakarta Sans",sans-serif);text-transform:uppercase;margin:0 0 10px}
 .lead{font-weight:600;font-size:18px;margin-bottom:16px}
-.tldr{background:#111;color:#fff;border-radius:16px;padding:16px 18px;margin:0 0 18px;font-size:16px}
-.tldr b{color:#FFD84A}
-.safe{display:inline-block;background:#fff;border:2px solid #111;border-radius:999px;padding:6px 12px;font:600 14px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 14px}
-textarea{width:100%;min-height:90px;font:500 14px "IBM Plex Mono",monospace;padding:10px;border:2px solid #111;border-radius:10px}
+.tldr{background:#2E2B38;color:#fff;border-radius:16px;padding:16px 18px;margin:0 0 18px;font-size:16px}
+.tldr b{color:#FFD23F}
+.safe{display:inline-block;background:#fff;border:2px solid #17161C;border-radius:999px;padding:6px 12px;font:600 14px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 14px}
+textarea{width:100%;min-height:90px;font:500 14px "IBM Plex Mono",monospace;padding:10px;border:2px solid #17161C;border-radius:10px}
 pre{white-space:pre-wrap;word-break:break-word;font:500 12px/1.4 "IBM Plex Mono",monospace;background:#f6f6f6;border-radius:10px;padding:10px;margin-top:8px;max-height:320px;overflow:auto}
 .try{font:600 14px "Plus Jakarta Sans",system-ui,sans-serif;background:none;border:0;text-decoration:underline;cursor:pointer;margin-top:10px;display:block;min-height:44px;padding:0;text-align:left}
-.card{background:#fff;border:3px solid #111;border-radius:18px;padding:16px;margin:0 0 16px;box-shadow:6px 6px 0 #111}
+.card{background:#fff;border:3px solid #17161C;border-radius:18px;padding:16px;margin:0 0 16px;box-shadow:0 5px 0 #17161C}
 .step{font:600 12px/1 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px;display:block}
 .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
-.tabs button{font:600 14px/1 "Plus Jakarta Sans",system-ui,sans-serif;border:2px solid #111;background:#fff;border-radius:999px;padding:9px 12px;cursor:pointer}
-.tabs button[aria-selected=true]{background:#111;color:#FFD84A}
+.tabs button{font:600 14px/1 "Plus Jakarta Sans",system-ui,sans-serif;border:2px solid #17161C;background:#fff;border-radius:999px;padding:9px 12px;cursor:pointer}
+.tabs button[aria-selected=true]{background:#2E2B38;color:#FFD23F}
 .pane{display:none}.pane.on{display:block}
 label{display:block;font-weight:700;font-size:15px;margin:10px 0 4px}
-input[type=text],input[type=password],input[type=number],input[type=email],select{width:100%;font:500 16px var(--lti-sans,"Plus Jakarta Sans",sans-serif);padding:10px 12px;border:2px solid #111;border-radius:10px;background:#fff}
+input[type=text],input[type=password],input[type=number],input[type=email],select{width:100%;font:500 16px var(--lti-sans,"Plus Jakarta Sans",sans-serif);padding:10px 12px;border:2px solid #17161C;border-radius:10px;background:#fff}
 input[type=file]{font-size:15px;margin-top:4px}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .checks{display:flex;flex-wrap:wrap;gap:8px}
-.checks label{display:flex;gap:6px;align-items:center;font-weight:600;border:2px solid #111;border-radius:999px;padding:6px 12px;margin:0;cursor:pointer;background:#fff}
-.hint{font-size:14px;line-height:1.45;color:#333;margin-top:6px}
-.go{display:flex;align-items:center;justify-content:center;text-align:center;width:100%;font:800 20px/1.1 var(--lti-sans,"Plus Jakarta Sans",sans-serif);--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;color:#111;text-decoration:none;border:0;border-radius:16px;cursor:pointer;position:relative;background:linear-gradient(155deg,var(--c2) 0%,var(--c) 38%,var(--c) 70%,var(--c3) 100%);box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 5px 0 var(--c3),0 9px 14px rgba(0,0,0,.22);transition:transform .12s,box-shadow .12s;padding:14px 16px;min-height:52px;margin-top:6px}.go-reset{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;margin-top:10px;font:700 15px/1 var(--lti-sans,"Plus Jakarta Sans",sans-serif);text-decoration:none;background:#fff;color:#111;border:2.5px solid #111;border-radius:16px;box-shadow:none}.go:active,.go-reset:active{transform:translateY(4px);box-shadow:inset 0 2px 1px rgba(255,255,255,.35),inset 0 -4px 6px rgba(0,0,0,.18),0 1px 0 var(--c3),0 3px 6px rgba(0,0,0,.2)}
+.checks label{display:flex;gap:6px;align-items:center;font-weight:600;border:2px solid #17161C;border-radius:999px;padding:6px 12px;margin:0;cursor:pointer;background:#fff}
+.hint{font-size:14px;line-height:1.45;color:#17161C;margin-top:6px}
+.go{display:flex;align-items:center;justify-content:center;text-align:center;width:100%;font:800 20px/1.1 var(--lti-sans,"Plus Jakarta Sans",sans-serif);--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;color:#17161C;text-decoration:none;border:0;border-radius:16px;cursor:pointer;position:relative;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c));box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;transition:transform .12s,box-shadow .12s;padding:14px 16px;min-height:52px;margin-top:6px}.go-reset{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;margin-top:10px;font:700 15px/1 var(--lti-sans,"Plus Jakarta Sans",sans-serif);text-decoration:none;background:#fff;color:#17161C;border:2.5px solid #17161C;border-radius:16px;box-shadow:none}.go:active,.go-reset:active{transform:translateY(4px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
 .go:disabled{opacity:.5;cursor:wait}
 #status{font:600 14px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;margin:10px 0;white-space:pre-line}
 .err{color:#a00000}
 table{width:100%;border-collapse:collapse;font-size:15px}
-th,td{text-align:left;padding:8px 6px;border-bottom:2px solid #111;vertical-align:top}
+th,td{text-align:left;padding:8px 6px;border-bottom:2px solid #17161C;vertical-align:top}
 th{font:600 12px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;text-transform:uppercase;letter-spacing:1px}
 td.n{text-align:right;font:600 15px "Plus Jakarta Sans",system-ui,sans-serif;white-space:nowrap}
 tr.dim td{color:#666}
 tr.top1 td{background:#FFF3B8}
-.tag{display:inline-block;font:600 11px/1 "Plus Jakarta Sans",system-ui,sans-serif;background:#111;color:#FFD84A;border-radius:4px;padding:3px 5px;margin-left:4px}
+.tag{display:inline-block;font:600 11px/1 "Plus Jakarta Sans",system-ui,sans-serif;background:#2E2B38;color:#FFD23F;border-radius:4px;padding:3px 5px;margin-left:4px}
 .tag~.small{display:inline-block;margin-top:3px}   /* D8: words stay clear of the label above them on phones */
 .big{font:900 46px/.95 var(--lti-disp,"Plus Jakarta Sans",sans-serif);letter-spacing:-1px}
 details{margin-top:10px}summary{cursor:pointer;font-weight:700}
 .small{font-size:14px;line-height:1.5}
-.ok{border:2px solid #111;border-radius:14px;padding:12px 14px;margin:0 0 16px;background:#fff;font-size:15px}
-button.copy{font:600 14px "Plus Jakarta Sans",system-ui,sans-serif;border:2px solid #111;background:#fff;border-radius:10px;padding:8px 12px;cursor:pointer;margin-top:10px}
+.ok{border:2px solid #17161C;border-radius:14px;padding:12px 14px;margin:0 0 16px;background:#fff;font-size:15px}
+button.copy{font:600 14px "Plus Jakarta Sans",system-ui,sans-serif;border:2px solid #17161C;background:#fff;border-radius:10px;padding:8px 12px;cursor:pointer;margin-top:10px}
 footer{font-size:14px;margin-top:24px;line-height:1.5}
-.linknote{background:#fff4d6;border:2px solid #111;padding:10px 12px;margin:0 0 12px}
+.linknote{background:#fff4d6;border:2px solid #17161C;padding:10px 12px;margin:0 0 12px}
 .sub{font-size:18px;line-height:1.4;font-weight:600;margin:6px 0 12px;max-width:62ch}
 .quick{gap:10px}.quick>div{flex:1}
 p.private{font-size:13px;margin:8px 0 0}p.private b{margin-right:4px}
-details.more-opts{margin-top:14px;border-top:2px solid #111;padding-top:12px}details.more-opts>summary{cursor:pointer;font-weight:800;font-size:15px}details.more-opts>summary{margin-bottom:0}details.more-opts>summary+*{margin-top:10px}
+details.more-opts{margin-top:14px;border-top:2px solid #17161C;padding-top:12px}details.more-opts>summary{cursor:pointer;font-weight:800;font-size:15px}details.more-opts>summary{margin-bottom:0}details.more-opts>summary+*{margin-top:10px}
 body[data-tab=p-file] #q-ann,body[data-tab=p-oct] #q-ann{opacity:.35;pointer-events:none}
-.qh{margin:3px 0 0}.qh>summary{list-style:none;cursor:pointer;font-size:.92em;display:inline}.qh>summary::-webkit-details-marker{display:none}.qh-q{display:inline-grid;place-items:center;width:1.35em;height:1.35em;border:2px solid currentColor;border-radius:50%;font-weight:700;font-size:.78em;margin-left:6px;vertical-align:1px}.qh[open] .qh-q{background:#111;color:#fff}.qh>p.hint{margin:4px 0 0}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.more-res{margin-top:14px}.more-res>summary,.more-all>summary{cursor:pointer;padding:10px 0;font-size:1.05em}.foot-more{display:inline}.foot-more>summary{display:inline;cursor:pointer;text-decoration:underline}.foot-more[open]{display:block}a.sw{display:inline-flex;align-items:center;min-height:44px;margin-top:2px;font-weight:700;font-size:14px}</style>
+.qh{margin:3px 0 0}.qh>summary{list-style:none;cursor:pointer;font-size:.92em;display:inline}.qh>summary::-webkit-details-marker{display:none}.qh-q{display:inline-grid;place-items:center;width:1.35em;height:1.35em;border:2px solid currentColor;border-radius:50%;font-weight:700;font-size:.78em;margin-left:6px;vertical-align:1px}.qh[open] .qh-q{background:#2E2B38;color:#fff}.qh>p.hint{margin:4px 0 0}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.more-res{margin-top:14px}.more-res>summary,.more-all>summary{cursor:pointer;padding:10px 0;font-size:1.05em}.foot-more{display:inline}.foot-more>summary{display:inline;cursor:pointer;text-decoration:underline}.foot-more[open]{display:block}a.sw{display:inline-flex;align-items:center;min-height:44px;margin-top:2px;font-weight:700;font-size:14px}</style>
 <link rel="stylesheet" href="/energy/hub.css">
 <style>
-.follow{border:2px solid #111;border-radius:14px;background:#FFFBE6;padding:10px 14px 12px;margin-top:10px}
+.follow{border:2px solid #17161C;border-radius:14px;background:#FFFBE6;padding:10px 14px 12px;margin-top:10px}
 .fhead{font:900 18px/1.1 var(--lti-disp,"Plus Jakarta Sans",sans-serif);text-transform:uppercase;margin:2px 0 2px}
 .row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;align-items:end}
 .row{align-items:end}
 label.tick{display:flex;gap:8px;align-items:center;font-weight:600}
 body:not([data-tab=p-none]) .synth{display:none}
 body[data-tab=p-none] .real-note{display:none}
-.save{background:#111;color:#FFD84A;border-radius:14px;padding:14px 16px;margin:4px 0 12px}
+.save{background:#2E2B38;color:#FFD23F;border-radius:14px;padding:14px 16px;margin:4px 0 12px}
 .routes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .tabs.routes button{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;border-radius:12px;padding:10px 12px;font:500 13px/1.3 var(--lti-sans,"Plus Jakarta Sans",sans-serif)}
 .tabs.routes button b{font:800 16px/1.1 var(--lti-sans,"Plus Jakarta Sans",sans-serif)}
-.tabs.routes button .t{font:600 11px/1 "Plus Jakarta Sans",system-ui,sans-serif;background:#FFD84A;color:#111;border-radius:4px;padding:3px 5px}
+.tabs.routes button .t{font:600 11px/1 "Plus Jakarta Sans",system-ui,sans-serif;background:#FFD23F;color:#17161C;border-radius:4px;padding:3px 5px}
 .tabs.routes button small{font-size:13px;color:inherit;opacity:.85}
-.tabs.routes button[aria-selected=true] .t{background:#FFD84A}
+.tabs.routes button[aria-selected=true] .t{background:#FFD23F}
 .tabs.routes button:last-child{grid-column:1/-1}
 .sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0 4px}
-.pick{font:700 14px/1.2 var(--lti-sans,"Plus Jakarta Sans",sans-serif);border:2px solid #111;background:#fff;border-radius:10px;padding:7px 10px;cursor:pointer;text-align:left}
+.pick{font:700 14px/1.2 var(--lti-sans,"Plus Jakarta Sans",sans-serif);border:2px solid #17161C;background:#fff;border-radius:10px;padding:7px 10px;cursor:pointer;text-align:left}
 .pick small{display:block;font-weight:500;font-size:12px}
-.pick[aria-pressed=true]{background:#111;color:#FFD84A}
-.mini{font:700 15px var(--lti-sans,"Plus Jakarta Sans",sans-serif);border:2px solid #111;background:#fff;border-radius:10px;padding:10px 12px;cursor:pointer;width:100%}
+.pick[aria-pressed=true]{background:#2E2B38;color:#FFD23F}
+.mini{font:700 15px var(--lti-sans,"Plus Jakarta Sans",sans-serif);border:2px solid #17161C;background:#fff;border-radius:10px;padding:10px 12px;cursor:pointer;width:100%}
 details.adv{margin-top:8px}details.adv summary{font-size:14px}
-.save .sk{margin:0;color:#FFD84A;font:600 13px/1.2 "Plus Jakarta Sans",system-ui,sans-serif}
+.save .sk{margin:0;color:#FFD23F;font:600 13px/1.2 "Plus Jakarta Sans",system-ui,sans-serif}
 .three{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 4px}
 .three div{border:1px solid #444;border-radius:10px;padding:8px 10px}
 .three span{display:block;font:600 11px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;color:#ddd;text-transform:uppercase;letter-spacing:.5px}
 .three b{display:block;font:900 26px/1.1 var(--lti-disp,"Plus Jakarta Sans",sans-serif);color:#fff;margin-top:4px}
 .three small{display:block;font-size:11px;line-height:1.3;color:#bbb;margin-top:2px}
-.three .best{background:#FFD84A;border-color:#FFD84A}.three .best span,.three .best b,.three .best small{color:#111}
+.three .best{background:#FFD23F;border-color:#FFD23F}.three .best span,.three .best b,.three .best small{color:#17161C}
 @media(min-width:561px){.three div{display:flex;flex-direction:column;justify-content:center}}   /* tiles of unequal text stay vertically centred (C8, 13 Dec 2026) */
 .save .dim2{color:#ccc;font-size:14px}
-.basis{border:2px solid #111;border-radius:14px;background:#FFFBE6;padding:10px 14px;margin:0 0 12px}
+.basis{border:2px solid #17161C;border-radius:14px;background:#FFFBE6;padding:10px 14px;margin:0 0 12px}
 .basis ul{list-style:none;margin:6px 0}
 .basis li{display:grid;grid-template-columns:9.5em 1fr auto auto;grid-template-areas:'w v src chg';gap:4px 8px;align-items:baseline;padding:5px 0;border-bottom:1px dashed #bbb;font-size:14px}
 .basis .w{grid-area:w}.basis .v{grid-area:v}.basis .src{grid-area:src}.basis .chg{grid-area:chg}
 .basis .w{font-weight:700}
 .basis .src{font:600 10px/1 "Plus Jakarta Sans",system-ui,sans-serif;text-transform:uppercase;border-radius:4px;padding:3px 5px;white-space:nowrap}
-.basis .src.you{background:#111;color:#FFD84A}.basis .src.us{background:#fff;border:1px solid #111}
+.basis .src.you{background:#2E2B38;color:#FFD23F}.basis .src.us{background:#fff;border:1px solid #17161C}
 .basis .chg{font:600 14px "Plus Jakarta Sans",system-ui,sans-serif;background:none;border:0;text-decoration:underline;cursor:pointer;padding:0 4px;min-height:44px;min-width:44px}
 .ub{margin-top:6px}
 .vsn{font:600 12px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;white-space:nowrap}.vsn.cheap{color:#0a6b2a}.vsn.dear{color:#a00000}.vsn.same{color:#555}
 .headline{font-weight:800;font-size:17px;margin:6px 0 8px}
 ol.steps{margin:6px 0 6px 20px}ol.steps li{margin:3px 0}
-.verdict{font-weight:800;background:#111;color:#FFD84A;border-radius:10px;padding:8px 12px;margin:6px 0}
-.now{margin:4px 0}.worth{border:2px solid #111;border-radius:12px;background:#fff;padding:10px 12px;margin:8px 0}.verdict+.worth{margin-top:12px}.worth .m{display:flex;gap:4px;margin-bottom:6px}.worth .m i{flex:1;text-align:center;font-style:normal;font-size:12px;font-weight:700;padding:4px 2px;border-radius:6px;background:#eee;color:#666}.worth .m i.on.l0{background:#c62828;color:#fff}.worth .m i.on.l1{background:#FFD84A;color:#111}.worth .m i.on.l2{background:#1b7a3a;color:#fff}.worth p{margin:2px 0}.gasline{margin:8px 0}.yr{margin:8px 0}.yr .cols{display:grid;grid-template-columns:repeat(12,1fr);gap:2px;align-items:end}.yr .c{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-end;min-height:66px}.yr .c b{display:block;border-radius:4px 4px 0 0;opacity:.55}.yr .c i{display:block;height:14px;border-radius:3px;margin-top:2px}.yr .c em{font-style:normal;font-size:10px;text-align:center;color:#444}.yr .c .v{font-size:10px;font-weight:700;text-align:center;white-space:nowrap}.yr figcaption{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;margin-top:4px}.yr figcaption i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}ul.rem{list-style:none;margin:8px 0;padding:0}ul.rem li{border:2px solid #111;border-radius:12px;background:#fff;padding:8px 12px;margin:0 0 6px}ul.rem li>span{display:inline-block;margin-right:10px}details.how{border:0;padding:0;background:none;margin:6px 0}ul.rem details summary,details.how summary{cursor:pointer;font-size:13px;text-decoration:underline}
+.verdict{font-weight:800;background:#2E2B38;color:#FFD23F;border-radius:10px;padding:8px 12px;margin:6px 0}
+.now{margin:4px 0}.worth{border:2px solid #17161C;border-radius:12px;background:#fff;padding:10px 12px;margin:8px 0}.verdict+.worth{margin-top:12px}.worth .m{display:flex;gap:4px;margin-bottom:6px}.worth .m i{flex:1;text-align:center;font-style:normal;font-size:12px;font-weight:700;padding:4px 2px;border-radius:6px;background:#eee;color:#666}.worth .m i.on.l0{background:#c62828;color:#fff}.worth .m i.on.l1{background:#FFD23F;color:#17161C}.worth .m i.on.l2{background:#1b7a3a;color:#fff}.worth p{margin:2px 0}.gasline{margin:8px 0}.yr{margin:8px 0}.yr .cols{display:grid;grid-template-columns:repeat(12,1fr);gap:2px;align-items:end}.yr .c{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-end;min-height:66px}.yr .c b{display:block;border-radius:4px 4px 0 0;opacity:.55}.yr .c i{display:block;height:14px;border-radius:3px;margin-top:2px}.yr .c em{font-style:normal;font-size:10px;text-align:center;color:#444}.yr .c .v{font-size:10px;font-weight:700;text-align:center;white-space:nowrap}.yr figcaption{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;margin-top:4px}.yr figcaption i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}ul.rem{list-style:none;margin:8px 0;padding:0}ul.rem li{border:2px solid #17161C;border-radius:12px;background:#fff;padding:8px 12px;margin:0 0 6px}ul.rem li>span{display:inline-block;margin-right:10px}details.how{border:0;padding:0;background:none;margin:6px 0}ul.rem details summary,details.how summary{cursor:pointer;font-size:13px;text-decoration:underline}
 details.more{margin-top:10px}details.more summary{font-size:15px}
 ul.whatif{list-style:none;margin:8px 0}
-ul.whatif li{border:2px solid #111;border-radius:12px;background:#fff;padding:10px 12px;margin:0 0 8px;font-size:15px}
+ul.whatif li{border:2px solid #17161C;border-radius:12px;background:#fff;padding:10px 12px;margin:0 0 8px;font-size:15px}
 @media(max-width:560px){.tabs.routes button{padding:8px 9px}.tabs.routes button small{font-size:12px}.tabs.routes button b{font-size:15px}.three{grid-template-columns:1fr}.three div{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap}.three small{flex-basis:100%}.basis li{grid-template-columns:1fr auto;grid-template-areas:'w src' 'v chg'}.basis .chg{justify-self:end}}
-.save .big,.bill .save .big{color:#FFD84A;font:900 40px/1.04 var(--lti-disp,"Plus Jakarta Sans",sans-serif);letter-spacing:-1px;margin:6px 0 6px}/* 1.04 and 6px: the new font's descenders touched the line below at .95 (13 Dec 2026) */
+.save .big,.bill .save .big{color:#FFD23F;font:900 40px/1.04 var(--lti-disp,"Plus Jakarta Sans",sans-serif);letter-spacing:-1px;margin:6px 0 6px}/* 1.04 and 6px: the new font's descenders touched the line below at .95 (13 Dec 2026) */
 .save p{color:#fff;font-size:15px;margin-top:6px}
-.vs{border:2px solid #111;border-radius:14px;background:#fff;padding:10px 14px;margin:0 0 12px;font-size:15px}
+.vs{border:2px solid #17161C;border-radius:14px;background:#fff;padding:10px 14px;margin:0 0 12px;font-size:15px}
 .vs .bar{position:relative;height:12px;background:#eee;border-radius:6px;margin:6px 0 2px}
-.vs .bar i{position:absolute;top:-3px;width:3px;height:18px;background:#111}
-.vs .bar b{position:absolute;left:0;top:0;height:12px;border-radius:6px;background:#FFD84A;border:2px solid #111}
+.vs .bar i{position:absolute;top:-3px;width:3px;height:18px;background:#2E2B38}
+.vs .bar b{position:absolute;left:0;top:0;height:12px;border-radius:6px;background:#FFD23F;border:2px solid #17161C}
 @media(max-width:560px){.row3{grid-template-columns:1fr}}
 /* The results run much longer than the form: keep the form card its own height rather than a long empty box. */
 @media(min-width:900px){#right{min-height:1650px}/* room for the example result, so the page doesn't jump when it appears (12 Dec 2026) */body .bench{align-items:start}body .bench>.lti-step>form.card,body .bench>.lti-step>.card,body .bench>.lti-step>.bill{flex:none;height:auto}
@@ -134,11 +134,11 @@ ul.whatif li{border:2px solid #111;border-radius:12px;background:#fff;padding:10
 .go[aria-busy=true]{opacity:.85;cursor:wait}.go[aria-busy=true]::after{content:"";display:block;position:absolute;right:16px;top:50%;width:.8em;height:.8em;margin-top:-.4em;border:3px solid currentColor;border-right-color:transparent;border-radius:50%;animation:lti-spin .7s linear infinite}
 #prog{margin:10px 0}#prog .steps{list-style:none;margin:0;padding:0;font:600 14px/1.5 "Plus Jakarta Sans",system-ui,sans-serif}
 #prog .steps li{padding-left:22px;position:relative;color:#555}#prog .steps li::before{content:"";position:absolute;left:2px;top:.45em;width:10px;height:10px;border-radius:50%;border:2px solid #999;box-sizing:border-box}
-#prog .steps li.done{color:#111}#prog .steps li.done::before{background:#00b894;border-color:#00b894}
-#prog .steps li.now{color:#111}#prog .steps li.now::before{border-color:#111;border-right-color:transparent;animation:lti-spin .8s linear infinite}
+#prog .steps li.done{color:#17161C}#prog .steps li.done::before{background:#00b894;border-color:#00b894}
+#prog .steps li.now{color:#17161C}#prog .steps li.now::before{border-color:#17161C;border-right-color:transparent;animation:lti-spin .8s linear infinite}
 #prog .sofar{margin:10px 0 0;font:600 15px/1.4 var(--lti-sans,"Plus Jakarta Sans",sans-serif)}#prog .sofar b{font-size:20px}
-#prog .slow{margin-top:8px;font-size:14px;color:#333}
-.skel{background:#111;border-radius:16px;padding:18px;margin:10px 0;min-height:430px}.skel i{display:block;height:16px;border-radius:8px;margin:12px 0;background:linear-gradient(90deg,#2c2c2c 0,#3d3d3d 40%,#2c2c2c 80%);background-size:300% 100%;animation:lti-shine 1.4s ease-in-out infinite}
+#prog .slow{margin-top:8px;font-size:14px;color:#17161C}
+.skel{background:#2E2B38;border-radius:16px;padding:18px;margin:10px 0;min-height:430px}.skel i{display:block;height:16px;border-radius:8px;margin:12px 0;background:linear-gradient(90deg,#2c2c2c 0,#3d3d3d 40%,#2c2c2c 80%);background-size:300% 100%;animation:lti-shine 1.4s ease-in-out infinite}
 .skel i.h{height:44px;width:75%}.skel i.s{width:45%}.skel i.b{height:58px;border-radius:12px}
 #out.busy{opacity:.45;transition:opacity var(--lti-med,220ms) var(--lti-ease,ease);pointer-events:none}
 .fadein{animation:lti-fade var(--lti-med,220ms) var(--lti-ease,ease-out)}
@@ -150,7 +150,7 @@ ul.whatif li{border:2px solid #111;border-radius:12px;background:#fff;padding:10
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://lefttoit.com/energy/tariff/", "dateModified": "2026-12-26", "inLanguage": "en-GB", "isPartOf": {"@type": "WebSite", "name": "Left To It", "url": "https://lefttoit.com/"}, "publisher": {"@type": "Organization", "name": "Left To It", "url": "https://lefttoit.com/"}}</script>
 <meta name="color-scheme" content="only light">
 <meta name="robots" content="max-image-preview:large">
-<style>html body main .sk-get{margin:16px 0;font-weight:700}.sk-get a{display:inline-flex;align-items:center;min-height:44px;margin-right:16px}</style></head>
+<style>html body main .sk-get{margin:16px 0;font-weight:700}.sk-get a{display:inline-flex;align-items:center;min-height:44px;margin-right:16px}</style><link rel="stylesheet" href="/site/look/look.css"><script src="/site/look/look.js" defer></script></head>
 <body><!-- lti-shell --><header class="lti lti-h"><div class="lti-h-in"> <a class="lti-skip" href="#main">Skip to content</a><a class="lti-logo" href="/" aria-label="Left To It, home"><svg viewBox="0 0 4676 686" fill="currentColor" role="img" aria-label="Left To It"><path d="M52 686V-2H248V522H499V686Z M559 686V-2H1022V158H755V258H980V416H755V526H1028V686Z M1103 686V-2H1528V158H1299V285H1488V444H1299V686Z M1720 686V162H1556V-2H2078V162H1916V686Z M2401 686V162H2237V-2H2759V162H2597V686Z M3097 698Q3001 698 2937.0 660.5Q2873 623 2840.0 544.5Q2807 466 2807 342Q2807 218 2840.0 139.5Q2873 61 2937.0 23.5Q3001 -14 3097 -14Q3192 -14 3256.5 23.5Q3321 61 3353.5 139.5Q3386 218 3386 342Q3386 466 3353.5 544.5Q3321 623 3256.5 660.5Q3192 698 3097 698ZM3097 538Q3123 538 3140.0 528.5Q3157 519 3167.5 500.5Q3178 482 3182.5 456.5Q3187 431 3187 400V284Q3187 253 3182.5 227.5Q3178 202 3167.5 183.5Q3157 165 3140.0 155.5Q3123 146 3097 146Q3070 146 3053.0 155.5Q3036 165 3026.0 183.5Q3016 202 3011.5 227.5Q3007 253 3007 284V400Q3007 431 3011.5 456.5Q3016 482 3026.0 500.5Q3036 519 3053.0 528.5Q3070 538 3097 538Z M3595 686V-2H3791V686Z M4018 686V162H3854V-2H4376V162H4214V686Z"/><circle cx="4559.6" cy="569.4" r="116.6"/></svg></a><nav class="lti-nav" aria-label="Main"><a href="/"><i></i>Home</a><a href="/guides/new-to-ai/"><i></i>New to AI?</a><a href="/guides/"><i></i>Guides</a><div class="lti-dd" role="group" aria-label="Guides pages"><ul><li><a href="/guides/">All guides</a></li><li><a href="/guides/#ai-start">AI basics</a></li><li><a href="/guides/#bills-tax-renewals">Bills &amp; tax</a></li><li><a href="/guides/#money-back-rights">Money back</a></li><li><a href="/guides/#travel-days-out">Travel</a></li><li><a href="/guides/#shopping-vouchers-offers">Shopping &amp; vouchers</a></li><li><a href="/guides/#smart-home-energy">Smart home &amp; energy</a></li><li><a href="/guides/#everyday-life-privacy">Everyday life</a></li><li><a href="/guides/#ai-skills-prompts">AI skills &amp; prompts</a></li></ul></div><a href="/energy/" aria-current="true"><i></i>Energy</a><div class="lti-dd" role="group" aria-label="Energy pages"><ul><li><a href="/energy/">Free energy bill checker</a></li><li><a href="/energy/agile-today/">Agile prices today</a></li><li><a href="/energy/all/">All energy tools</a></li><li><a href="/energy/ev/">Electric car charging costs</a></li><li><a href="/energy/house/">Energy house</a></li><li><a href="/energy/compare/">Get quotes: your details sheet</a></li><li><a href="/energy/heat-pump/">Heat pump running costs</a></li><li><a href="/energy/price-cap/">Price cap checker</a></li><li><a href="/energy/solar/">Solar payback</a></li><li><a href="/energy/tariff/">Which Octopus tariff would cost you least?</a></li></ul></div><a href="/phone/"><i></i>Phone</a><div class="lti-dd" role="group" aria-label="Phone pages"><ul><li><a href="/phone/">SIM-only checker</a></li><li><a href="/phone/april-price-rise/">April phone price rise</a></li><li><a href="/phone/first-phone-for-child/">Child&#x27;s first phone</a></li><li><a href="/phone/contract-ended/">Phone contract ended</a></li><li><a href="/phone/travel-esim/">Travel eSIM checker</a></li></ul></div><a href="/tools-directory/"><i></i>Tools</a><div class="lti-dd" role="group" aria-label="Tools pages"><ul><li><a href="/tools-directory/">Tools</a></li><li><a href="/subscription-cancel-by/">Cancel-by date</a></li><li><a href="/delay-repay/">Delay Repay amount</a></li><li><a href="/easy/">Easy wins</a></li><li><a href="/flight-delay/">Flight delay money</a></li><li><a href="/claim-deadline/">Last day to claim</a></li><li><a href="/send-it-back/">Last day to send it back</a></li><li><a href="/leave-or-stay/">Leave now or wait?</a></li><li><a href="/meter-reading-day/">Meter reading day</a></li><li><a href="/deadline-reminders/">Money dates</a></li><li><a href="/prompt-maker/">Prompt maker</a></li><li><a href="/roaming-or-esim/">Roaming or eSIM?</a></li><li><a href="/side-sales-tax-year/">Sales by tax year</a></li><li><a href="/show-it-the-letter/">Show it the letter</a></li><li><a href="/bonuses/">Sign-up bonuses</a></li><li><a href="/subscription-total/">Subscription total</a></li><li><a href="/tax-money-back/">Tax money back</a></li><li><a href="/water-meter-switch-back/">Water meter: switch back?</a></li><li><a href="/appliance-cost/">What one use costs</a></li><li><a href="/which-network/">Which network at home</a></li><li><a href="/energy-payment-check/">£100 energy payment check</a></li></ul></div><a href="/links/"><i></i>Codes and links</a></nav><button class="lti-btn-find" type="button" data-lti-find aria-label="Find a task or tool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg><span>Find a task or tool</span><kbd>/</kbd></button><button class="lti-btn-menu" type="button" aria-expanded="false" aria-controls="lti-menu" aria-label="Menu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button><a class="lti-btn-menu lti-mlink" href="#lti-menu" aria-label="Menu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></a></div></header><div class="lti lti-crumbrow"><nav class="lti-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/energy/">Energy</a></li><li><span aria-current="page">Which Octopus tariff would cost you least?</span></li></ol><span class="lti-updated">Updated <time datetime="2026-12-26">26 Dec 2026</time></span><a class="lti-pagelink" href="/energy/">Free energy bill checker</a></nav></div>
 <main id="main" class="wide">
 
