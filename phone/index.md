@@ -37,7 +37,7 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data and contract length. 82 deals from 9 providers checked 27 Dec 2026.
+Cheapest deals we verified for your data, up to your contract length. 133 deals from 17 providers checked 27 Dec 2026.
 
 Cheapest verified offers |
 
@@ -47,25 +47,25 @@ Cheapest verified offers |
 
 30-day plan | **£4.90/month**
 
-£4.90/mo; No set rise | £58.80 over 12 months at today’s terms | [See deal](https://www.spusu.co.uk/) · [Compare these results](https://lefttoit.com/phone/#need=5&term=rolling)
+£4.90/mo; No set rise | £58.80 over 12 months if the price stays the same | [See deal](https://www.spusu.co.uk/) · [Compare these results](https://lefttoit.com/phone/#need=5&term=rolling)
 
-| 5GB | **Lyca Mobile 10GB**
+| 5GB | **Lebara 5GB**
 
-12-month contract | **£5.75/month average**
+12-month contract | **£4.50/month average**
 
-£3/mo for 1 month; then £6/mo. £3 a month for the first month, then £6; Lyca says no mid-contract price increases | £69 over 12 months | [See deal](https://www.lycamobile.co.uk/paymonthly/en/bundle/12-month-10gb-plan/) · [Compare these results](https://lefttoit.com/phone/#need=5&term=12)
+£4.50/mo; Fixed price. Lebara does not name its host network. 1,000 UK minutes and texts a month. Lebara says no annual price rises | £54 over 12 months | [See deal](https://www.lebara.co.uk/en/best-sim-only-deals.html) · [Compare these results](https://lefttoit.com/phone/#need=5&term=12)
 
-| 5GB | **Lyca Mobile 12GB**
+| 5GB | **Lebara 5GB**
 
-24-month contract | **£5.63/month average**
+12-month contract | **£4.50/month average**
 
-£3/mo for 3 months; then £6/mo. £3 a month for the first 3 months, then £6; Lyca says no mid-contract price increases | £135 over 24 months | [See deal](https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-12gb-plan/) · [Compare these results](https://lefttoit.com/phone/#need=5&term=24)
+£4.50/mo; Fixed price. Lebara does not name its host network. 1,000 UK minutes and texts a month. Lebara says no annual price rises | £108 over 24 months if the price stays the same | [See deal](https://www.lebara.co.uk/en/best-sim-only-deals.html) · [Compare these results](https://lefttoit.com/phone/#need=5&term=24)
 
 | 10GB | **Talkmobile 30GB**
 
 30-day plan | **£5.95/month**
 
-£5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £71.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=10&term=rolling)
+£5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £71.40 over 12 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=10&term=rolling)
 
 | 10GB | **Lyca Mobile 10GB**
 
@@ -83,43 +83,43 @@ Cheapest verified offers |
 
 30-day plan | **£5.95/month**
 
-£5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £71.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=30&term=rolling)
+£5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £71.40 over 12 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=30&term=rolling)
 
-| 30GB | **iD Mobile 50GB**
+| 30GB | **Talkmobile 30GB**
 
-12-month contract, from Carphone Warehouse | **£7/month average**
+30-day plan | **£5.95/month**
 
-£7/mo; Fixed price | £84 over 12 months | [See deal](https://www.carphonewarehouse.com/id-sim-only-deals/deals) · [Compare these results](https://lefttoit.com/phone/#need=30&term=12)
+£5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £71.40 over 12 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=30&term=12)
 
-| 30GB | **iD Mobile 30GB**
+| 30GB | **Talkmobile 30GB**
 
-24-month contract | **£7/month average**
+30-day plan | **£5.95/month**
 
-£7/mo; Fixed price. iD says no annual price rises | £168 over 24 months | [See deal](https://www.idmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=30&term=24)
+£5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £142.80 over 24 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=30&term=24)
 
 | 50GB | **Talkmobile 60GB**
 
 30-day plan | **£6.95/month**
 
-£6.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £83.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=50&term=rolling)
+£6.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £83.40 over 12 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=50&term=rolling)
 
-| 50GB | **iD Mobile 50GB**
+| 50GB | **Talkmobile 60GB**
 
-12-month contract, from Carphone Warehouse | **£7/month average**
+30-day plan | **£6.95/month**
 
-£7/mo; Fixed price | £84 over 12 months | [See deal](https://www.carphonewarehouse.com/id-sim-only-deals/deals) · [Compare these results](https://lefttoit.com/phone/#need=50&term=12)
+£6.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £83.40 over 12 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=50&term=12)
 
-| 50GB | **Lyca Mobile 50GB**
+| 50GB | **Talkmobile 60GB**
 
-24-month contract | **£7.50/month average**
+30-day plan | **£6.95/month**
 
-£4/mo for 3 months; then £8/mo. £4 a month for the first 3 months, then £8; Lyca says no mid-contract price increases | £180 over 24 months | [See deal](https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-50gb-plan/) · [Compare these results](https://lefttoit.com/phone/#need=50&term=24)
+£6.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £166.80 over 24 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=50&term=24)
 
 | 100GB | **Talkmobile 140GB**
 
 30-day plan | **£8.95/month**
 
-£8.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £107.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=100&term=rolling)
+£8.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £107.40 over 12 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=100&term=rolling)
 
 | 100GB | **Talkmobile 120GB**
 
@@ -127,35 +127,35 @@ Cheapest verified offers |
 
 £2.25/mo for 3 months; then £8.95/mo; can change with notice. £2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee | £87.30 over 12 months | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=100&term=12)
 
-| 100GB | **iD Mobile 100GB**
+| 100GB | **Talkmobile 120GB**
 
-24-month contract | **£10/month average**
+12-month contract | **£8.11/month average**
 
-£10/mo; Fixed price. iD says no annual price rises | £240 over 24 months | [See deal](https://www.idmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=100&term=24)
+£2.25/mo for 3 months; then £8.95/mo; can change with notice. £2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee | £194.70 over 24 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=100&term=24)
 
 | Unlimited | **iD Mobile Unlimited**
 
 30-day plan, from Carphone Warehouse | **£14/month**
 
-£14/mo; No set rise | £168 over 12 months at today’s terms | [See deal](https://www.carphonewarehouse.com/id-sim-only-deals/deals) · [Compare these results](https://lefttoit.com/phone/#need=9999&term=rolling)
+£14/mo; No set rise | £168 over 12 months if the price stays the same | [See deal](https://www.carphonewarehouse.com/id-sim-only-deals/deals) · [Compare these results](https://lefttoit.com/phone/#need=9999&term=rolling)
 
 | Unlimited | **iD Mobile Unlimited**
 
-12-month contract, from Carphone Warehouse | **£14/month average**
+30-day plan, from Carphone Warehouse | **£14/month**
 
-£14/mo; Fixed price | £168 over 12 months | [See deal](https://www.carphonewarehouse.com/id-sim-only-deals/deals) · [Compare these results](https://lefttoit.com/phone/#need=9999&term=12)
+£14/mo; No set rise | £168 over 12 months if the price stays the same | [See deal](https://www.carphonewarehouse.com/id-sim-only-deals/deals) · [Compare these results](https://lefttoit.com/phone/#need=9999&term=12)
 
 | Unlimited | **iD Mobile Unlimited**
 
-24-month contract, from Carphone Warehouse | **£15/month average**
+30-day plan, from Carphone Warehouse | **£14/month**
 
-£15/mo; Fixed price | £360 over 24 months | [See deal](https://www.carphonewarehouse.com/id-sim-only-deals/deals) · [Compare these results](https://lefttoit.com/phone/#need=9999&term=24)
+£14/mo; No set rise | £336 over 24 months if the price stays the same | [See deal](https://www.carphonewarehouse.com/id-sim-only-deals/deals) · [Compare these results](https://lefttoit.com/phone/#need=9999&term=24)
 
-82 deals from 9 providers checked 27 Dec 2026.
+133 deals from 17 providers checked 27 Dec 2026.
 
 **How we compare prices**
 
-We add upfront costs and actual bills, including introductory prices and known rises. Fixed plans use the full contract. Rolling plans compare 12 months at today’s terms, with no 12-month commitment. Cashback and gift cards never reduce the main price. Deals where you must claim cashback, or bank a cheque, stay hidden unless you switch them on.
+We add upfront costs and actual bills, including introductory prices and known rises. Every plan is costed over the same months: 12, or 24 if you pick 24. Shorter plans count too, because you can leave sooner. Their total assumes the price stays the same. Cashback and gift cards never reduce the main price. A deal whose cashback you must claim stays hidden unless you switch cashback on. If a deal’s cashback comes as a cheque, we show its full price and don’t count the cheque unless you switch cashback on.
 
 ## Your switch plan
 
@@ -194,7 +194,7 @@ Switching to Vodafone or Three? New customers can get cash with our referral lin
 
 **What is the cheapest 30GB SIM-only deal we found?**
 
-Of the 82 deals we check, Talkmobile: £5.95/mo, no set rise, on the Three and Vodafone networks; offer ends 27 Jan 2027. Checked 27 Dec 2026.
+Of the 133 deals we check, Talkmobile: £5.95/mo, no set rise, on the Three and Vodafone networks; offer ends 27 Jan 2027. Checked 27 Dec 2026.
 
 **Will my price go up in April 2027?**
 

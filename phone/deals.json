@@ -1,8 +1,9 @@
 {
  "checked": "2026-12-27",
- "run": "20261227-123308-31453",
+ "run": "20261227-152117-65795",
  "schema_version": 2,
- "note": "Cheapest deals we verified for your data and contract length. 82 deals from 9 providers checked 27 Dec 2026.",
+ "note": "Cheapest deals we verified for your data, up to your contract length. 133 deals from 17 providers checked 27 Dec 2026.",
+ "totals_note": "Every total covers the same months: 12, or 24 for a 24-month search. It counts upfront cost, starter prices ending and known price rises. first_year_pence is the 12-month total. A plan shorter than that can win, because you can leave sooner; its total assumes the price stays the same. same_length is the cheapest contract of the exact length asked for, when that is not the winner.",
  "cashback_note": "The deals listed here are ranked by full bills, before any cashback. Deals that cost less only after cashback, and those where the buyer must claim it, are not in this file: use the page or its compare_sim_only_deals tool, which lists them under after_cashback with the terms when include_cashback is true.",
  "deals": [
   {
@@ -33,47 +34,71 @@
     ],
     "cashback_pence": null
    },
-   "link": "https://www.spusu.co.uk/",
-   "ad": false
-  },
-  {
-   "id": "lyca-10-12",
-   "brand": "Lyca Mobile",
-   "network": "EE",
-   "data_gb": 10,
-   "price": 6.0,
-   "term_months": 12,
-   "upfront": 0,
-   "rise": {
-    "type": "none",
-    "fixed_term": true
-   },
-   "price_note": "£3 a month for the first month, then £6; Lyca says no mid-contract price increases",
-   "checked": "2026-12-27",
-   "intro_price": 3.0,
-   "intro_months": 1,
-   "price_after": "then £6/mo",
-   "cost": {
-    "months": 12,
-    "total_pence": 6900,
-    "first_year_pence": 6900,
-    "average_pence": 575,
+   "cost_over_24_months": {
+    "months": 24,
+    "total_pence": 11760,
+    "first_year_pence": 5880,
+    "average_pence": 490,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 1,
-      "monthly_pence": 300
-     },
-     {
-      "from_month": 2,
-      "through_month": 12,
-      "monthly_pence": 600
+      "through_month": 24,
+      "monthly_pence": 490
      }
     ],
     "cashback_pence": null
    },
-   "link": "https://www.lycamobile.co.uk/paymonthly/en/bundle/12-month-10gb-plan/",
+   "link": "https://www.spusu.co.uk/",
+   "ad": false
+  },
+  {
+   "id": "leb-5-12",
+   "brand": "Lebara",
+   "network": "Not stated",
+   "networks": [],
+   "data_gb": 5,
+   "price": 4.5,
+   "term_months": 12,
+   "upfront": 0,
+   "rise": {
+    "type": "none"
+   },
+   "data_note": "Lebara does not name its host network. 1,000 UK minutes and texts a month",
+   "price_note": "Lebara says no annual price rises",
+   "checked": "2026-12-27",
+   "price_after": "Fixed price",
+   "cost": {
+    "months": 12,
+    "total_pence": 5400,
+    "first_year_pence": 5400,
+    "average_pence": 450,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 12,
+      "monthly_pence": 450
+     }
+    ],
+    "cashback_pence": null
+   },
+   "cost_over_24_months": {
+    "months": 24,
+    "total_pence": 10800,
+    "first_year_pence": 5400,
+    "average_pence": 450,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 24,
+      "monthly_pence": 450
+     }
+    ],
+    "cashback_pence": null
+   },
+   "link": "https://www.lebara.co.uk/en/best-sim-only-deals.html",
    "ad": false
   },
   {
@@ -150,7 +175,82 @@
     ],
     "cashback_pence": null
    },
+   "cost_over_24_months": {
+    "months": 24,
+    "total_pence": 14280,
+    "first_year_pence": 7140,
+    "average_pence": 595,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 24,
+      "monthly_pence": 595
+     }
+    ],
+    "cashback_pence": null
+   },
    "link": "https://talkmobile.co.uk/sim-only-deals",
+   "ad": false
+  },
+  {
+   "id": "lyca-10-12",
+   "brand": "Lyca Mobile",
+   "network": "EE",
+   "data_gb": 10,
+   "price": 6.0,
+   "term_months": 12,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   },
+   "price_note": "£3 a month for the first month, then £6; Lyca says no mid-contract price increases",
+   "checked": "2026-12-27",
+   "intro_price": 3.0,
+   "intro_months": 1,
+   "price_after": "then £6/mo",
+   "cost": {
+    "months": 12,
+    "total_pence": 6900,
+    "first_year_pence": 6900,
+    "average_pence": 575,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 1,
+      "monthly_pence": 300
+     },
+     {
+      "from_month": 2,
+      "through_month": 12,
+      "monthly_pence": 600
+     }
+    ],
+    "cashback_pence": null
+   },
+   "cost_over_24_months": {
+    "months": 24,
+    "total_pence": 14100,
+    "first_year_pence": 6900,
+    "average_pence": 588,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 1,
+      "monthly_pence": 300
+     },
+     {
+      "from_month": 2,
+      "through_month": 24,
+      "monthly_pence": 600
+     }
+    ],
+    "cashback_pence": null
+   },
+   "link": "https://www.lycamobile.co.uk/paymonthly/en/bundle/12-month-10gb-plan/",
    "ad": false
   },
   {
@@ -186,6 +286,21 @@
      {
       "from_month": 1,
       "through_month": 12,
+      "monthly_pence": 700
+     }
+    ],
+    "cashback_pence": 1800
+   },
+   "cost_over_24_months": {
+    "months": 24,
+    "total_pence": 16800,
+    "first_year_pence": 8400,
+    "average_pence": 700,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 24,
       "monthly_pence": 700
      }
     ],
@@ -256,6 +371,21 @@
      {
       "from_month": 1,
       "through_month": 12,
+      "monthly_pence": 695
+     }
+    ],
+    "cashback_pence": null
+   },
+   "cost_over_24_months": {
+    "months": 24,
+    "total_pence": 16680,
+    "first_year_pence": 8340,
+    "average_pence": 695,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 24,
       "monthly_pence": 695
      }
     ],
@@ -338,6 +468,21 @@
     ],
     "cashback_pence": null
    },
+   "cost_over_24_months": {
+    "months": 24,
+    "total_pence": 21480,
+    "first_year_pence": 10740,
+    "average_pence": 895,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 24,
+      "monthly_pence": 895
+     }
+    ],
+    "cashback_pence": null
+   },
    "link": "https://talkmobile.co.uk/sim-only-deals",
    "ad": false
   },
@@ -378,6 +523,26 @@
      {
       "from_month": 4,
       "through_month": 12,
+      "monthly_pence": 895
+     }
+    ],
+    "cashback_pence": null
+   },
+   "cost_over_24_months": {
+    "months": 24,
+    "total_pence": 19470,
+    "first_year_pence": 8730,
+    "average_pence": 811,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 3,
+      "monthly_pence": 225
+     },
+     {
+      "from_month": 4,
+      "through_month": 24,
       "monthly_pence": 895
      }
     ],
@@ -448,6 +613,21 @@
     ],
     "cashback_pence": null
    },
+   "cost_over_24_months": {
+    "months": 24,
+    "total_pence": 33600,
+    "first_year_pence": 16800,
+    "average_pence": 1400,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 24,
+      "monthly_pence": 1400
+     }
+    ],
+    "cashback_pence": null
+   },
    "link": "https://www.carphonewarehouse.com/id-sim-only-deals/deals",
    "ad": false
   },
@@ -476,6 +656,21 @@
      {
       "from_month": 1,
       "through_month": 12,
+      "monthly_pence": 1400
+     }
+    ],
+    "cashback_pence": null
+   },
+   "cost_over_24_months": {
+    "months": 24,
+    "total_pence": 33600,
+    "first_year_pence": 16800,
+    "average_pence": 1400,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 24,
       "monthly_pence": 1400
      }
     ],
@@ -522,6 +717,8 @@
   {
    "need_gb": 5,
    "term_months": 1,
+   "compared_over_months": 12,
+   "total_pence": 5880,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=5&term=rolling",
    "deal": {
     "id": "spusu-5",
@@ -551,6 +748,21 @@
      ],
      "cashback_pence": null
     },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 11760,
+     "first_year_pence": 5880,
+     "average_pence": 490,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 490
+      }
+     ],
+     "cashback_pence": null
+    },
     "link": "https://www.spusu.co.uk/",
     "ad": false
    }
@@ -558,53 +770,115 @@
   {
    "need_gb": 5,
    "term_months": 12,
+   "compared_over_months": 12,
+   "total_pence": 5400,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=5&term=12",
    "deal": {
-    "id": "lyca-10-12",
-    "brand": "Lyca Mobile",
-    "network": "EE",
-    "data_gb": 10,
-    "price": 6.0,
+    "id": "leb-5-12",
+    "brand": "Lebara",
+    "network": "Not stated",
+    "networks": [],
+    "data_gb": 5,
+    "price": 4.5,
     "term_months": 12,
     "upfront": 0,
     "rise": {
-     "type": "none",
-     "fixed_term": true
+     "type": "none"
     },
-    "price_note": "£3 a month for the first month, then £6; Lyca says no mid-contract price increases",
+    "data_note": "Lebara does not name its host network. 1,000 UK minutes and texts a month",
+    "price_note": "Lebara says no annual price rises",
     "checked": "2026-12-27",
-    "intro_price": 3.0,
-    "intro_months": 1,
-    "price_after": "then £6/mo",
+    "price_after": "Fixed price",
     "cost": {
      "months": 12,
-     "total_pence": 6900,
-     "first_year_pence": 6900,
-     "average_pence": 575,
+     "total_pence": 5400,
+     "first_year_pence": 5400,
+     "average_pence": 450,
      "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
-       "through_month": 1,
-       "monthly_pence": 300
-      },
-      {
-       "from_month": 2,
        "through_month": 12,
-       "monthly_pence": 600
+       "monthly_pence": 450
       }
      ],
      "cashback_pence": null
     },
-    "link": "https://www.lycamobile.co.uk/paymonthly/en/bundle/12-month-10gb-plan/",
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 10800,
+     "first_year_pence": 5400,
+     "average_pence": 450,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 450
+      }
+     ],
+     "cashback_pence": null
+    },
+    "link": "https://www.lebara.co.uk/en/best-sim-only-deals.html",
     "ad": false
    }
   },
   {
    "need_gb": 5,
    "term_months": 24,
+   "compared_over_months": 24,
+   "total_pence": 10800,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=5&term=24",
    "deal": {
+    "id": "leb-5-12",
+    "brand": "Lebara",
+    "network": "Not stated",
+    "networks": [],
+    "data_gb": 5,
+    "price": 4.5,
+    "term_months": 12,
+    "upfront": 0,
+    "rise": {
+     "type": "none"
+    },
+    "data_note": "Lebara does not name its host network. 1,000 UK minutes and texts a month",
+    "price_note": "Lebara says no annual price rises",
+    "checked": "2026-12-27",
+    "price_after": "Fixed price",
+    "cost": {
+     "months": 12,
+     "total_pence": 5400,
+     "first_year_pence": 5400,
+     "average_pence": 450,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 12,
+       "monthly_pence": 450
+      }
+     ],
+     "cashback_pence": null
+    },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 10800,
+     "first_year_pence": 5400,
+     "average_pence": 450,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 450
+      }
+     ],
+     "cashback_pence": null
+    },
+    "link": "https://www.lebara.co.uk/en/best-sim-only-deals.html",
+    "ad": false
+   },
+   "same_length": {
     "id": "lyca-12-24",
     "brand": "Lyca Mobile",
     "network": "EE",
@@ -648,6 +922,8 @@
   {
    "need_gb": 10,
    "term_months": 1,
+   "compared_over_months": 12,
+   "total_pence": 7140,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=10&term=rolling",
    "deal": {
     "id": "talk-30w",
@@ -683,6 +959,21 @@
      ],
      "cashback_pence": null
     },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 14280,
+     "first_year_pence": 7140,
+     "average_pence": 595,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 595
+      }
+     ],
+     "cashback_pence": null
+    },
     "link": "https://talkmobile.co.uk/sim-only-deals",
     "ad": false
    }
@@ -690,6 +981,8 @@
   {
    "need_gb": 10,
    "term_months": 12,
+   "compared_over_months": 12,
+   "total_pence": 6900,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=10&term=12",
    "deal": {
     "id": "lyca-10-12",
@@ -728,6 +1021,26 @@
      ],
      "cashback_pence": null
     },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 14100,
+     "first_year_pence": 6900,
+     "average_pence": 588,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 1,
+       "monthly_pence": 300
+      },
+      {
+       "from_month": 2,
+       "through_month": 24,
+       "monthly_pence": 600
+      }
+     ],
+     "cashback_pence": null
+    },
     "link": "https://www.lycamobile.co.uk/paymonthly/en/bundle/12-month-10gb-plan/",
     "ad": false
    }
@@ -735,6 +1048,8 @@
   {
    "need_gb": 10,
    "term_months": 24,
+   "compared_over_months": 24,
+   "total_pence": 13500,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=10&term=24",
    "deal": {
     "id": "lyca-12-24",
@@ -780,6 +1095,8 @@
   {
    "need_gb": 30,
    "term_months": 1,
+   "compared_over_months": 12,
+   "total_pence": 7140,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=30&term=rolling",
    "deal": {
     "id": "talk-30w",
@@ -815,6 +1132,21 @@
      ],
      "cashback_pence": null
     },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 14280,
+     "first_year_pence": 7140,
+     "average_pence": 595,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 595
+      }
+     ],
+     "cashback_pence": null
+    },
     "link": "https://talkmobile.co.uk/sim-only-deals",
     "ad": false
    }
@@ -822,8 +1154,62 @@
   {
    "need_gb": 30,
    "term_months": 12,
+   "compared_over_months": 12,
+   "total_pence": 7140,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=30&term=12",
    "deal": {
+    "id": "talk-30w",
+    "brand": "Talkmobile",
+    "network": "Vodafone",
+    "networks": [
+     "Three",
+     "Vodafone"
+    ],
+    "data_gb": 30,
+    "price": 5.95,
+    "term_months": 1,
+    "upfront": 0,
+    "rise": {
+     "type": "none"
+    },
+    "price_note": "Winter Sale price",
+    "offer_ends": "2027-01-27",
+    "checked": "2026-12-27",
+    "price_after": "No set rise",
+    "cost": {
+     "months": 12,
+     "total_pence": 7140,
+     "first_year_pence": 7140,
+     "average_pence": 595,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 12,
+       "monthly_pence": 595
+      }
+     ],
+     "cashback_pence": null
+    },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 14280,
+     "first_year_pence": 7140,
+     "average_pence": 595,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 595
+      }
+     ],
+     "cashback_pence": null
+    },
+    "link": "https://talkmobile.co.uk/sim-only-deals",
+    "ad": false
+   },
+   "same_length": {
     "id": "cpw-id-50-12",
     "brand": "iD Mobile",
     "seller": "Carphone Warehouse",
@@ -861,6 +1247,21 @@
      ],
      "cashback_pence": 1800
     },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 16800,
+     "first_year_pence": 8400,
+     "average_pence": 700,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 700
+      }
+     ],
+     "cashback_pence": 1800
+    },
     "link": "https://www.carphonewarehouse.com/id-sim-only-deals/deals",
     "ad": false
    }
@@ -868,8 +1269,62 @@
   {
    "need_gb": 30,
    "term_months": 24,
+   "compared_over_months": 24,
+   "total_pence": 14280,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=30&term=24",
    "deal": {
+    "id": "talk-30w",
+    "brand": "Talkmobile",
+    "network": "Vodafone",
+    "networks": [
+     "Three",
+     "Vodafone"
+    ],
+    "data_gb": 30,
+    "price": 5.95,
+    "term_months": 1,
+    "upfront": 0,
+    "rise": {
+     "type": "none"
+    },
+    "price_note": "Winter Sale price",
+    "offer_ends": "2027-01-27",
+    "checked": "2026-12-27",
+    "price_after": "No set rise",
+    "cost": {
+     "months": 12,
+     "total_pence": 7140,
+     "first_year_pence": 7140,
+     "average_pence": 595,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 12,
+       "monthly_pence": 595
+      }
+     ],
+     "cashback_pence": null
+    },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 14280,
+     "first_year_pence": 7140,
+     "average_pence": 595,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 595
+      }
+     ],
+     "cashback_pence": null
+    },
+    "link": "https://talkmobile.co.uk/sim-only-deals",
+    "ad": false
+   },
+   "same_length": {
     "id": "id-30-24",
     "brand": "iD Mobile",
     "network": "Three",
@@ -906,6 +1361,8 @@
   {
    "need_gb": 50,
    "term_months": 1,
+   "compared_over_months": 12,
+   "total_pence": 8340,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=50&term=rolling",
    "deal": {
     "id": "talk-60w",
@@ -941,6 +1398,21 @@
      ],
      "cashback_pence": null
     },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 16680,
+     "first_year_pence": 8340,
+     "average_pence": 695,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 695
+      }
+     ],
+     "cashback_pence": null
+    },
     "link": "https://talkmobile.co.uk/sim-only-deals",
     "ad": false
    }
@@ -948,8 +1420,62 @@
   {
    "need_gb": 50,
    "term_months": 12,
+   "compared_over_months": 12,
+   "total_pence": 8340,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=50&term=12",
    "deal": {
+    "id": "talk-60w",
+    "brand": "Talkmobile",
+    "network": "Vodafone",
+    "networks": [
+     "Three",
+     "Vodafone"
+    ],
+    "data_gb": 60,
+    "price": 6.95,
+    "term_months": 1,
+    "upfront": 0,
+    "rise": {
+     "type": "none"
+    },
+    "price_note": "Winter Sale price",
+    "offer_ends": "2027-01-27",
+    "checked": "2026-12-27",
+    "price_after": "No set rise",
+    "cost": {
+     "months": 12,
+     "total_pence": 8340,
+     "first_year_pence": 8340,
+     "average_pence": 695,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 12,
+       "monthly_pence": 695
+      }
+     ],
+     "cashback_pence": null
+    },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 16680,
+     "first_year_pence": 8340,
+     "average_pence": 695,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 695
+      }
+     ],
+     "cashback_pence": null
+    },
+    "link": "https://talkmobile.co.uk/sim-only-deals",
+    "ad": false
+   },
+   "same_length": {
     "id": "cpw-id-50-12",
     "brand": "iD Mobile",
     "seller": "Carphone Warehouse",
@@ -987,6 +1513,21 @@
      ],
      "cashback_pence": 1800
     },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 16800,
+     "first_year_pence": 8400,
+     "average_pence": 700,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 700
+      }
+     ],
+     "cashback_pence": 1800
+    },
     "link": "https://www.carphonewarehouse.com/id-sim-only-deals/deals",
     "ad": false
    }
@@ -994,8 +1535,62 @@
   {
    "need_gb": 50,
    "term_months": 24,
+   "compared_over_months": 24,
+   "total_pence": 16680,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=50&term=24",
    "deal": {
+    "id": "talk-60w",
+    "brand": "Talkmobile",
+    "network": "Vodafone",
+    "networks": [
+     "Three",
+     "Vodafone"
+    ],
+    "data_gb": 60,
+    "price": 6.95,
+    "term_months": 1,
+    "upfront": 0,
+    "rise": {
+     "type": "none"
+    },
+    "price_note": "Winter Sale price",
+    "offer_ends": "2027-01-27",
+    "checked": "2026-12-27",
+    "price_after": "No set rise",
+    "cost": {
+     "months": 12,
+     "total_pence": 8340,
+     "first_year_pence": 8340,
+     "average_pence": 695,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 12,
+       "monthly_pence": 695
+      }
+     ],
+     "cashback_pence": null
+    },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 16680,
+     "first_year_pence": 8340,
+     "average_pence": 695,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 695
+      }
+     ],
+     "cashback_pence": null
+    },
+    "link": "https://talkmobile.co.uk/sim-only-deals",
+    "ad": false
+   },
+   "same_length": {
     "id": "lyca-50-24",
     "brand": "Lyca Mobile",
     "network": "EE",
@@ -1039,6 +1634,8 @@
   {
    "need_gb": 100,
    "term_months": 1,
+   "compared_over_months": 12,
+   "total_pence": 10740,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=100&term=rolling",
    "deal": {
     "id": "talk-140w",
@@ -1074,6 +1671,21 @@
      ],
      "cashback_pence": null
     },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 21480,
+     "first_year_pence": 10740,
+     "average_pence": 895,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 895
+      }
+     ],
+     "cashback_pence": null
+    },
     "link": "https://talkmobile.co.uk/sim-only-deals",
     "ad": false
    }
@@ -1081,6 +1693,8 @@
   {
    "need_gb": 100,
    "term_months": 12,
+   "compared_over_months": 12,
+   "total_pence": 8730,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=100&term=12",
    "deal": {
     "id": "talk-120-12",
@@ -1124,6 +1738,26 @@
      ],
      "cashback_pence": null
     },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 19470,
+     "first_year_pence": 8730,
+     "average_pence": 811,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 3,
+       "monthly_pence": 225
+      },
+      {
+       "from_month": 4,
+       "through_month": 24,
+       "monthly_pence": 895
+      }
+     ],
+     "cashback_pence": null
+    },
     "link": "https://talkmobile.co.uk/sim-only-deals",
     "ad": false
    }
@@ -1131,8 +1765,75 @@
   {
    "need_gb": 100,
    "term_months": 24,
+   "compared_over_months": 24,
+   "total_pence": 19470,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=100&term=24",
    "deal": {
+    "id": "talk-120-12",
+    "brand": "Talkmobile",
+    "network": "Vodafone",
+    "networks": [
+     "Three",
+     "Vodafone"
+    ],
+    "data_gb": 120,
+    "price": 8.95,
+    "term_months": 12,
+    "upfront": 0,
+    "rise": {
+     "type": "none",
+     "fixed_term": true
+    },
+    "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
+    "can_change": true,
+    "checked": "2026-12-27",
+    "intro_price": 2.25,
+    "intro_months": 3,
+    "price_after": "then £8.95/mo; can change with notice",
+    "cost": {
+     "months": 12,
+     "total_pence": 8730,
+     "first_year_pence": 8730,
+     "average_pence": 728,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 3,
+       "monthly_pence": 225
+      },
+      {
+       "from_month": 4,
+       "through_month": 12,
+       "monthly_pence": 895
+      }
+     ],
+     "cashback_pence": null
+    },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 19470,
+     "first_year_pence": 8730,
+     "average_pence": 811,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 3,
+       "monthly_pence": 225
+      },
+      {
+       "from_month": 4,
+       "through_month": 24,
+       "monthly_pence": 895
+      }
+     ],
+     "cashback_pence": null
+    },
+    "link": "https://talkmobile.co.uk/sim-only-deals",
+    "ad": false
+   },
+   "same_length": {
     "id": "id-100-24",
     "brand": "iD Mobile",
     "network": "Three",
@@ -1169,6 +1870,8 @@
   {
    "need_gb": 9999,
    "term_months": 1,
+   "compared_over_months": 12,
+   "total_pence": 16800,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=9999&term=rolling",
    "deal": {
     "id": "cpw-id-unl-1",
@@ -1199,6 +1902,21 @@
      ],
      "cashback_pence": null
     },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 33600,
+     "first_year_pence": 16800,
+     "average_pence": 1400,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 1400
+      }
+     ],
+     "cashback_pence": null
+    },
     "link": "https://www.carphonewarehouse.com/id-sim-only-deals/deals",
     "ad": false
    }
@@ -1206,8 +1924,57 @@
   {
    "need_gb": 9999,
    "term_months": 12,
+   "compared_over_months": 12,
+   "total_pence": 16800,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=9999&term=12",
    "deal": {
+    "id": "cpw-id-unl-1",
+    "brand": "iD Mobile",
+    "seller": "Carphone Warehouse",
+    "network": "Three",
+    "data_gb": 9999,
+    "price": 14.0,
+    "term_months": 1,
+    "upfront": 0,
+    "rise": {
+     "type": "none"
+    },
+    "checked": "2026-12-27",
+    "price_after": "No set rise",
+    "cost": {
+     "months": 12,
+     "total_pence": 16800,
+     "first_year_pence": 16800,
+     "average_pence": 1400,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 12,
+       "monthly_pence": 1400
+      }
+     ],
+     "cashback_pence": null
+    },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 33600,
+     "first_year_pence": 16800,
+     "average_pence": 1400,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 1400
+      }
+     ],
+     "cashback_pence": null
+    },
+    "link": "https://www.carphonewarehouse.com/id-sim-only-deals/deals",
+    "ad": false
+   },
+   "same_length": {
     "id": "cpw-id-unl-12",
     "brand": "iD Mobile",
     "seller": "Carphone Warehouse",
@@ -1237,6 +2004,21 @@
      ],
      "cashback_pence": null
     },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 33600,
+     "first_year_pence": 16800,
+     "average_pence": 1400,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 1400
+      }
+     ],
+     "cashback_pence": null
+    },
     "link": "https://www.carphonewarehouse.com/id-sim-only-deals/deals",
     "ad": false
    }
@@ -1244,8 +2026,57 @@
   {
    "need_gb": 9999,
    "term_months": 24,
+   "compared_over_months": 24,
+   "total_pence": 33600,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=9999&term=24",
    "deal": {
+    "id": "cpw-id-unl-1",
+    "brand": "iD Mobile",
+    "seller": "Carphone Warehouse",
+    "network": "Three",
+    "data_gb": 9999,
+    "price": 14.0,
+    "term_months": 1,
+    "upfront": 0,
+    "rise": {
+     "type": "none"
+    },
+    "checked": "2026-12-27",
+    "price_after": "No set rise",
+    "cost": {
+     "months": 12,
+     "total_pence": 16800,
+     "first_year_pence": 16800,
+     "average_pence": 1400,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 12,
+       "monthly_pence": 1400
+      }
+     ],
+     "cashback_pence": null
+    },
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 33600,
+     "first_year_pence": 16800,
+     "average_pence": 1400,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 1400
+      }
+     ],
+     "cashback_pence": null
+    },
+    "link": "https://www.carphonewarehouse.com/id-sim-only-deals/deals",
+    "ad": false
+   },
+   "same_length": {
     "id": "cpw-id-unl-24",
     "brand": "iD Mobile",
     "seller": "Carphone Warehouse",

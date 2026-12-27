@@ -25,9 +25,10 @@
   function warn(o) { return 'May not use ' + unsure(o) + ' in your area yet: ask ' + o.brand + ' first.'; }
   function per(o) { return o.flat ? 'a month' : 'a month on average'; }
   function date(iso) { return new Date(iso + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); }
+  function order(a, b) { return a.year - b.year || a.term - b.term || (a.id < b.id ? -1 : 1); }   // exact pennies over the same 12 months; a tie goes to the shorter plan
   function cheapest(net) {
     return items.filter(function (o) { return o.nets.indexOf(net) > -1 && o.gb >= state.gb && (state.term === 'any' || o.term === 1); })
-      .sort(function (a, b) { return a.avg - b.avg || a.term - b.term || (a.id < b.id ? -1 : 1); })[0];
+      .sort(order)[0];
   }
   function hash() {
     var bits = [];
@@ -41,7 +42,7 @@
     top.appendChild(el('b', '', o.brand)); top.appendChild(el('span', 'wn-p', gbp(o.avg))); li.appendChild(top);
     li.appendChild(el('p', 'wn-sub', netText(o) + ' signal · ' + cap(gbText(o.gb)) + ' · ' + term(o)));
     if (unsure(o)) li.appendChild(el('p', 'wn-sub wn-warn', warn(o)));
-    li.appendChild(el('p', 'wn-sub', o.flat ? cap(o.bill) : gbp(o.avg) + ' ' + per(o) + '. ' + cap(o.bill)));
+    li.appendChild(el('p', 'wn-sub', (o.flat ? cap(o.bill) : gbp(o.avg) + ' ' + per(o) + '. ' + cap(o.bill)) + '. ' + cap(o.total)));
     li.appendChild(el('p', 'wn-sub wn-note', (o.note ? o.note + '. ' : '') + 'Checked ' + date(o.checked) + '.'));
     var acts = el('p', 'wn-acts'), a = el('a', 'wn-btn', 'See plan');
     a.href = o.link; a.rel = 'noopener noreferrer'; a.target = '_blank'; a.setAttribute('aria-label', 'See the ' + o.brand + ' plan');
@@ -53,7 +54,7 @@
   }
   function show() {
     var chosen = state.net.length ? NETS.filter(function (n) { return state.net.indexOf(n) > -1; }) : NETS;
-    var rows = state.none ? [] : chosen.map(cheapest).filter(function (o, i, all) { return o && all.indexOf(o) === i; }).sort(function (a, b) { return a.avg - b.avg || (a.id < b.id ? -1 : 1); });
+    var rows = state.none ? [] : chosen.map(cheapest).filter(function (o, i, all) { return o && all.indexOf(o) === i; }).sort(order);
     var missing = state.none ? [] : chosen.filter(function (n) { return !cheapest(n); });
     var need = state.gb >= 9999 ? 'unlimited' : state.gb + 'GB';
     var go = $('wn-go'), list = $('wn-list');

@@ -35,7 +35,7 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data and contract length. 82 deals from 9 providers checked 27 Dec 2026.
+Cheapest deals we verified for your data, up to your contract length. 133 deals from 17 providers checked 27 Dec 2026.
 
 Cheapest verified offers |
 
@@ -45,13 +45,13 @@ Cheapest verified offers |
 
 30-day plan | **£5.95/month**
 
-£5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £71.40 over 12 months at today’s terms | [See deal](https://talkmobile.co.uk/sim-only-deals)
+£5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £71.40 over 12 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals)
 
-82 deals from 9 providers checked 27 Dec 2026.
+133 deals from 17 providers checked 27 Dec 2026.
 
 **How we compare prices**
 
-We add upfront costs and actual bills, including introductory prices and known rises. Fixed plans use the full contract. Rolling plans compare 12 months at today’s terms, with no 12-month commitment. Cashback and gift cards never reduce the main price. Deals where you must claim cashback, or bank a cheque, stay hidden unless you switch them on.
+We add upfront costs and actual bills, including introductory prices and known rises. Every plan is costed over the same months: 12, or 24 if you pick 24. Shorter plans count too, because you can leave sooner. Their total assumes the price stays the same. Cashback and gift cards never reduce the main price. A deal whose cashback you must claim stays hidden unless you switch cashback on. If a deal’s cashback comes as a cheque, we show its full price and don’t count the cheque unless you switch cashback on.
 
 ## Your switch plan
 
