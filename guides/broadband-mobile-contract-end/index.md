@@ -171,7 +171,7 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** £50 on broadband, £40 on a phone or £20 on a SIM-only plan when you order through our Vodafone link ([Vodafone](https://www.vodafone.co.uk/refer-a-friend), checked 27 Dec 2026), or £20 on a 12 or 24-month SIM through our Three link. Three's terms also list £40 each on home broadband, mobile broadband and pay monthly phones ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
+- **You:** £50 on broadband, £40 on a phone or £20 on a SIM-only plan when you order through our Vodafone link ([Vodafone](https://www.vodafone.co.uk/refer-a-friend), checked 27 Dec 2026), or £20 on a 12 or 24-month SIM through our Three link. Three's terms also list £40 for you on home broadband, mobile broadband and pay monthly phones ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
 - **Us:** the same amount from Vodafone or Three. Our Broadband Genie link gets us a payment, which helps keep the lights on. That's why this is an ad.
 
 -
@@ -206,7 +206,7 @@ No. Any assistant that can search the web can compare. To find your notice it al
 
 Ad
 
-Refer-a-friend: [Vodafone through our link](https://aklam.io/ke1R4CuM), or go direct to [vodafone.co.uk](https://www.vodafone.co.uk). Vodafone's page says "Refer a friend and get up to £50 cash each." Ad, also refer-a-friend: [Three through our link](https://aklam.io/qg8821fc), or go direct to [three.co.uk](https://www.three.co.uk/): £20 for you through our link on a 12 or 24-month SIM. Ad, commission: [Broadband Genie through our link](https://www.awin1.com/cread.php?awinmid=12213&awinaffid=3185726), or go direct to [broadband.co.uk](https://www.broadband.co.uk/offers). Not endorsed by Vodafone, Three or Broadband Genie. Every step above works without the links.
+Refer-a-friend: [Vodafone through our link](https://aklam.io/ke1R4CuM), or go direct to [vodafone.co.uk](https://www.vodafone.co.uk). You get up to £50 cash. Ad, also refer-a-friend: [Three through our link](https://aklam.io/qg8821fc), or go direct to [three.co.uk](https://www.three.co.uk/): £20 for you through our link on a 12 or 24-month SIM. Ad, commission: [Broadband Genie through our link](https://www.awin1.com/cread.php?awinmid=12213&awinaffid=3185726), or go direct to [broadband.co.uk](https://www.broadband.co.uk/offers). Not endorsed by Vodafone, Three or Broadband Genie. Every step above works without the links.
 
 ## Ask your own assistant
 
@@ -402,7 +402,7 @@ More guides
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
-**Done? Next:**[Vodafone: up to £50 each (Ad)](https://aklam.io/ke1R4CuM)
+**Done? Next:**[Vodafone: up to £50 for you (Ad)](https://aklam.io/ke1R4CuM)
 
 [or go to Vodafone directly](https://www.vodafone.co.uk/)
 

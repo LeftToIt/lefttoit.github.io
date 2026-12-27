@@ -2568,7 +2568,7 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** £50 on broadband, £40 on a phone or £20 on a SIM-only plan when you order through our Vodafone link ([Vodafone](https://www.vodafone.co.uk/refer-a-friend), checked 27 Dec 2026), or £20 on a 12 or 24-month SIM through our Three link. Three's terms also list £40 each on home broadband, mobile broadband and pay monthly phones ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
+- **You:** £50 on broadband, £40 on a phone or £20 on a SIM-only plan when you order through our Vodafone link ([Vodafone](https://www.vodafone.co.uk/refer-a-friend), checked 27 Dec 2026), or £20 on a 12 or 24-month SIM through our Three link. Three's terms also list £40 for you on home broadband, mobile broadband and pay monthly phones ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
 - **Us:** the same amount from Vodafone or Three. Our Broadband Genie link gets us a payment, which helps keep the lights on. That's why this is an ad.
 
 -
@@ -2603,7 +2603,7 @@ No. Any assistant that can search the web can compare. To find your notice it al
 
 Ad
 
-Refer-a-friend: [Vodafone through our link](https://aklam.io/ke1R4CuM), or go direct to [vodafone.co.uk](https://www.vodafone.co.uk). Vodafone's page says "Refer a friend and get up to £50 cash each." Ad, also refer-a-friend: [Three through our link](https://aklam.io/qg8821fc), or go direct to [three.co.uk](https://www.three.co.uk/): £20 for you through our link on a 12 or 24-month SIM. Ad, commission: [Broadband Genie through our link](https://www.awin1.com/cread.php?awinmid=12213&awinaffid=3185726), or go direct to [broadband.co.uk](https://www.broadband.co.uk/offers). Not endorsed by Vodafone, Three or Broadband Genie. Every step above works without the links.
+Refer-a-friend: [Vodafone through our link](https://aklam.io/ke1R4CuM), or go direct to [vodafone.co.uk](https://www.vodafone.co.uk). You get up to £50 cash. Ad, also refer-a-friend: [Three through our link](https://aklam.io/qg8821fc), or go direct to [three.co.uk](https://www.three.co.uk/): £20 for you through our link on a 12 or 24-month SIM. Ad, commission: [Broadband Genie through our link](https://www.awin1.com/cread.php?awinmid=12213&awinaffid=3185726), or go direct to [broadband.co.uk](https://www.broadband.co.uk/offers). Not endorsed by Vodafone, Three or Broadband Genie. Every step above works without the links.
 
 ## Ask your own assistant
 
@@ -2799,7 +2799,7 @@ More guides
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
-**Done? Next:**[Vodafone: up to £50 each (Ad)](https://aklam.io/ke1R4CuM)
+**Done? Next:**[Vodafone: up to £50 for you (Ad)](https://aklam.io/ke1R4CuM)
 
 [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
@@ -23792,12 +23792,12 @@ Firm pages
 
 Examples, checked on 22 Dec 2026:
 
-- **Vodafone:** £50 each on broadband, £40 on a phone or £20 on a SIM-only plan when a new customer orders through the link ([offer](https://www.vodafone.co.uk/refer-a-friend), [how it works](https://www.vodafone.co.uk/help/account/refer-a-friend))
+- **Vodafone:** £50 on broadband, £40 on a phone or £20 on a SIM-only plan when a new customer orders through the link ([offer](https://www.vodafone.co.uk/refer-a-friend), [how it works](https://www.vodafone.co.uk/help/account/refer-a-friend))
 - **Quidco:** £10 for the new member after £5 of confirmed cashback; gift cards, bonus promotions and no-spend offers don't count ([Quidco's refer a friend page](https://www.quidco.com/article/refer-a-friend/))
 - **Myprotein:** you get £15 off your first order; we get store credit too. Check the basket shows the £15 before you pay ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list)). [When the £15 beats a sale code](https://lefttoit.com/guides/myprotein-referral-code/)
 - **Tapo:** £5 off a first order of £40 or more (Tapo's terms are under Refer A Friend at the foot of [uk.store.tapo.com](https://uk.store.tapo.com/))
 - **Airalo:** £2.50 off your first eSIM for new customers who type a referral code at checkout ([airalo.com/refer-and-earn](https://www.airalo.com/refer-and-earn)). [How to use an Airalo code](https://lefttoit.com/guides/airalo-referral-code/)
-- **Proton:** US$20 of Proton credit each on an eligible paid plan ([proton.me/support/referral-program](https://proton.me/support/referral-program))
+- **Proton:** US$20 of Proton credit on an eligible paid plan ([proton.me/support/referral-program](https://proton.me/support/referral-program))
 - **Dropbox:** 500 MB extra free storage each when you install the app and confirm your email ([help.dropbox.com](https://help.dropbox.com/storage-space/earn-space-referring-friends))
 
 -

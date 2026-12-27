@@ -3,15 +3,43 @@ Ad: this page carries our referral code or paid links, each marked Ad.
 Source: https://lefttoit.com/phone/
 Updated: 2026-12-27
 
+## Travel eSIM finder
+
+[SIM-only deals](https://lefttoit.com/phone/#sim-deals)
+
+-
+
+Where
+
+Enable JavaScript to compare recently checked offers; the dated table below is historical, not a live quote. Or check current prices directly with [Simbye](https://simbye.com/), [Airalo](https://www.airalo.com/) or [Saily](https://saily.com/).
+
+-
+
+How long & how much
+
+How long?
+
+How much data?
+
+10GB
+
+-
+
+Recently checked plans
+
+Example: Spain, 7 days, at least 10GB. **Simbye 10GB, 30-day plan, £10** before codes. Checked on the provider’s site 27 Dec 2026; check window through 3 Jan 2027. Historical checked price, not a live quote. Pick your own destination to compare.
+
+We don’t want your data: nothing you pick leaves this page unless you share its address. Visits are counted by Cloudflare, without cookies. The provider sees you once you tap through. Confirm coverage and current prices there.
+
+Some selected results carry paid links or referral codes, each marked Ad.
+
 Free · Checked 27 Dec 2026
 
 # Compare SIM-only deals by what you’ll pay
 
-**Going abroad? Find a cheap eSIM for your trip**[Spin the globe](https://lefttoit.com/phone/travel-esim/)
-
 Cheapest verified 30GB+ rolling deal: **Talkmobile 30GB £5.95/month** (offer ends 27 Jan 2027).
 
-[Travel eSIM](https://lefttoit.com/phone/travel-esim/)
+[Travel eSIM](https://lefttoit.com/phone/#travel-esim)
 
 [SIM-only deals](https://lefttoit.com/phone/#compare)
 
@@ -187,10 +215,6 @@ Switching to Vodafone or Three? New customers can get cash with our referral lin
 [No set April price rise](https://lefttoit.com/phone/#term=norise)
 
 [Unlimited data](https://lefttoit.com/phone/#need=9999)
-
-## Going abroad?
-
-[Travel eSIM finder Compare recently checked travel eSIMs for your trip →](https://lefttoit.com/phone/travel-esim/)
 
 ## Questions
 

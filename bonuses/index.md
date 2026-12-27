@@ -124,7 +124,7 @@ Mobile
 
 You get £20 on a 12 or 24-month SIM
 
-New Three customers on a 12 or 24-month plan. £40 each on a phone or broadband. We get the same. **Better offer?** Cashback sites can pay more than £20 on the same kind of SIM, so check there first. [See it](https://www.topcashback.co.uk/three-sim-contracts/).
+New Three customers on a 12 or 24-month plan. £40 for you on a phone or broadband. We get the same. **Better offer?** Cashback sites can pay more than £20 on the same kind of SIM, so check there first. [See it](https://www.topcashback.co.uk/three-sim-contracts/).
 
 [Get it](https://aklam.io/qg8821fc) Ad [Go direct](https://www.three.co.uk/)
 
@@ -139,7 +139,7 @@ Sports nutrition
 
 You get £15 off a first order
 
-New Myprotein customers only; can't be used with another site discount. Our £15 store credit comes once you spend £45. We get £15 store credit.
+New Myprotein customers only; can't be used with another site discount. Our £15 store credit comes once you spend £45. We get store credit too.
 
 [Get it](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G) Ad [Go direct](https://www.myprotein.com/)
 
@@ -170,7 +170,7 @@ Smart home
 
 You get £5 off a first order of £40 or more
 
-New Tapo store customers; the code shows on the page the link opens. You also get 1,000 Tapo points. We get 1,000 Tapo points. **Better offer?** Tapo's own 5% for joining its emails wins above £100. [See it](https://uk.store.tapo.com/pages/offers).
+New Tapo store customers; the code shows on the page the link opens. You also get 1,000 Tapo points. We get Tapo points too. **Better offer?** Tapo's own 5% for joining its emails wins above £100. [See it](https://uk.store.tapo.com/pages/offers).
 
 [Get it](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/) Ad [Go direct](https://www.tapo.com/uk/)
 
@@ -186,7 +186,7 @@ Travel eSIM
 
 You get £2.50 off your first eSIM
 
-New Airalo customers; type the code at checkout on your first eSIM. We get about £2.50 of Airalo credit. **Better offer?** Airalo's own code HAPPY50 takes 50% off, up to US$10, until 28 December or sooner once 250,000 new customers have bought. Better on plans over about £5. [See it](https://www.airalo.com/campaign-terms/winter-promo-2026).
+New Airalo customers; type the code at checkout on your first eSIM. We get Airalo credit too. **Better offer?** Airalo's own code HAPPY50 takes 50% off, up to US$10, until 28 December or sooner once 250,000 new customers have bought. Better on plans over about £5. [See it](https://www.airalo.com/campaign-terms/winter-promo-2026).
 
 DANIEL67516 [Copy code and open Airalo](https://www.airalo.com/) Ad [Go direct](https://www.airalo.com/)
 
@@ -201,7 +201,7 @@ Travel eSIM
 
 You get 20% off your first eSIM 10% off your first eSIM
 
-New Sim Local customers, first eSIM. 20% was the offer on 14 Dec; their usual is 10%. We get €5 credit once you spend over €20.
+New Sim Local customers, first eSIM. 20% was the offer on 14 Dec; their usual is 10%. We get a little credit.
 
 [Get it](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266) Ad [Go direct](https://www.simlocal.com/)
 
@@ -217,7 +217,7 @@ Travel eSIM
 
 You get US$5 off your first eSIM
 
-New Nomad customers; type the code at checkout. We get US$5 of Nomad credit. **Better offer?** Nomad's own code FLASH30 takes 30% off, better on plans over about US$17. Nomad says it's for 4 days only (seen 27 Dec). [See it](https://www.nomadesim.com/).
+New Nomad customers; type the code at checkout. We get Nomad credit too. **Better offer?** Nomad's own code FLASH30 takes 30% off, better on plans over about US$17. Nomad says it's for 4 days only (seen 27 Dec). [See it](https://www.nomadesim.com/).
 
 BHPARGIDOAMO [Copy code and open Nomad](https://www.nomadesim.com/) Ad [Go direct](https://www.nomadesim.com/)
 
@@ -232,7 +232,7 @@ Private email and VPN
 
 You get US$20 of Proton credit
 
-Pick a paid Proton plan (Mail Plus, VPN Plus, Pass Plus, Drive Plus or Unlimited) and keep it a full month, two if billed monthly. Credit, not cash. We get US$20 of credit.
+Pick a paid Proton plan (Mail Plus, VPN Plus, Pass Plus, Drive Plus or Unlimited) and keep it a full month, two if billed monthly. Credit, not cash. We get Proton credit too.
 
 [Get it](https://pr.tn/ref/BMQHJP2E) Ad [Go direct](https://proton.me/)
 
@@ -247,7 +247,7 @@ Cloud storage
 
 You get 500 MB extra free storage
 
-New to Dropbox: make a free account through the link, install the Dropbox app and confirm your email. We get 500 MB too.
+New to Dropbox: make a free account through the link, install the Dropbox app and confirm your email. We get extra storage too.
 
 [Get it](https://www.dropbox.com/referrals/AABxF5LBbgoevAKqdST12OCeOz0PIbhpeHo?src=global9) Ad [Go direct](https://www.dropbox.com/)
 
@@ -329,7 +329,7 @@ Still time?
 
 Have an account but never ordered? Our link still takes £15 off a first order.
 
-We get £15 store credit.
+We get store credit too.
 
 [Get it](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G)
 
@@ -383,7 +383,7 @@ Still time?
 
 Have the app but never bought an eSIM? Airalo's discount is for a first purchase, so our code should still take £2.50 off.
 
-We get about £2.50 of Airalo credit.
+We get Airalo credit too.
 
 DANIEL67516 [Copy code and open Airalo](https://www.airalo.com/) Ad
 
@@ -419,7 +419,7 @@ Still time?
 
 Have an account but never bought a plan? Nomad's discount is for a first purchase, so our code should still take US$5 off.
 
-We get US$5 of Nomad credit.
+We get Nomad credit too.
 
 BHPARGIDOAMO [Copy code and open Nomad](https://www.nomadesim.com/) Ad
 

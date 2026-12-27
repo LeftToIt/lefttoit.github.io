@@ -45,9 +45,9 @@ Ad [Three mobile referral](https://aklam.io/qg8821fc)
 
 [or go to Three directly](https://www.three.co.uk/) **You get £20 on a 12 or 24-month SIM, £40 on a phone or broadband** with our link. Direct: nothing extra. Same price. Mobile network. You get up to £40, usually £20 on SIM only, and we get a reward too (Three's page, 13 Dec 2026). https://aklam.io/qg8821fc
 
-Ad [Vodafone, up to £50 each](https://aklam.io/ke1R4CuM)
+Ad [Vodafone, up to £50](https://aklam.io/ke1R4CuM)
 
-[or go to Vodafone directly](https://www.vodafone.co.uk/) **You get £50 on broadband, £40 on a phone or £20 on a SIM-only plan, paid once Vodafone confirms your order** with our link. Direct: nothing extra. Same price. Mobile and broadband. Vodafone's referral page (through Aklamio, read 27 Dec 2026): £50 each on broadband, £40 on a phone, £20 on a SIM-only plan. Order online through the link in one visit, paid once Vodafone confirms. https://aklam.io/ke1R4CuM
+[or go to Vodafone directly](https://www.vodafone.co.uk/) **You get £50 on broadband, £40 on a phone or £20 on a SIM-only plan, paid once Vodafone confirms your order** with our link. Direct: nothing extra. Same price. Mobile and broadband. Vodafone's referral page (through Aklamio, read 27 Dec 2026): £50 on broadband, £40 on a phone, £20 on a SIM-only plan. Order online through the link in one visit, paid once Vodafone confirms. https://aklam.io/ke1R4CuM
 
 **Travel 6**
 

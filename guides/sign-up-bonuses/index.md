@@ -89,12 +89,12 @@ Firm pages
 
 Examples, checked on 22 Dec 2026:
 
-- **Vodafone:** £50 each on broadband, £40 on a phone or £20 on a SIM-only plan when a new customer orders through the link ([offer](https://www.vodafone.co.uk/refer-a-friend), [how it works](https://www.vodafone.co.uk/help/account/refer-a-friend))
+- **Vodafone:** £50 on broadband, £40 on a phone or £20 on a SIM-only plan when a new customer orders through the link ([offer](https://www.vodafone.co.uk/refer-a-friend), [how it works](https://www.vodafone.co.uk/help/account/refer-a-friend))
 - **Quidco:** £10 for the new member after £5 of confirmed cashback; gift cards, bonus promotions and no-spend offers don't count ([Quidco's refer a friend page](https://www.quidco.com/article/refer-a-friend/))
 - **Myprotein:** you get £15 off your first order; we get store credit too. Check the basket shows the £15 before you pay ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list)). [When the £15 beats a sale code](https://lefttoit.com/guides/myprotein-referral-code/)
 - **Tapo:** £5 off a first order of £40 or more (Tapo's terms are under Refer A Friend at the foot of [uk.store.tapo.com](https://uk.store.tapo.com/))
 - **Airalo:** £2.50 off your first eSIM for new customers who type a referral code at checkout ([airalo.com/refer-and-earn](https://www.airalo.com/refer-and-earn)). [How to use an Airalo code](https://lefttoit.com/guides/airalo-referral-code/)
-- **Proton:** US$20 of Proton credit each on an eligible paid plan ([proton.me/support/referral-program](https://proton.me/support/referral-program))
+- **Proton:** US$20 of Proton credit on an eligible paid plan ([proton.me/support/referral-program](https://proton.me/support/referral-program))
 - **Dropbox:** 500 MB extra free storage each when you install the app and confirm your email ([help.dropbox.com](https://help.dropbox.com/storage-space/earn-space-referring-friends))
 
 -

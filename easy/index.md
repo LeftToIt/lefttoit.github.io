@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/easy/
-Updated: 2026-12-23
+Updated: 2026-12-27
 
 # Get money back, freebies and codes in 5 minutes
 
@@ -55,7 +55,7 @@ Ad
 
 ### Vodafone
 
-Up to £50 cash each
+Up to £50 cash
 
 New customers. Compare TopCashback; it can pay about the same. You give your email, then order through the link.
 
@@ -67,7 +67,7 @@ Ad
 
 ### Three
 
-£20 cash each on a 12 or 24-month SIM
+£20 cash on a 12 or 24-month SIM
 
 New customers. TopCashback may pay more, so check it first. Order through the link; paid to PayPal or your bank.
 
@@ -123,7 +123,7 @@ Ad
 
 20% off your first eSIM
 
-New to Sim Local; it comes off at checkout through the link. Compare the final price with Airalo. We get €5 if you spend over €20.
+New to Sim Local; it comes off at checkout through the link. Compare the final price with Airalo. We get a little credit.
 
 [Get it](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266)
 

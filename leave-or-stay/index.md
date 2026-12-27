@@ -175,7 +175,7 @@ minimum term over or a 30-day plan: £2.50 SIM only, £4 handset, £4 broadband,
 £2.50 voice, 75p data-only and smartwatch, from April 2027. Read 22 Dec 2026.
 - [Vodafone: refer a friend](https://www.vodafone.co.uk/refer-a-friend)
 
-£50 cash each on broadband (the Ad link). Read 22 Dec 2026.
+£50 cash for you on broadband (the Ad link). Read 22 Dec 2026.
 - [Vodafone: price changes](https://www.vodafone.co.uk/pricechanges)
 
 new plans: £2.50 mobile, £3.50 broadband each 1 April. Read 22 Dec 2026.

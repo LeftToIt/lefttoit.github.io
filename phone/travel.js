@@ -86,6 +86,8 @@
   window.LTITravel = { data: D, rank: rank, need: need, byId: byId, place: place };
 
   var root = document.querySelector('.tw'); if (!root) return;
+  // On another page (Phone) the address belongs to that page's own tool: never read or change it here.
+  var GUEST = root.hasAttribute('data-guest'), addr = !GUEST && history.replaceState;
   var s = freshState(), all = false;
   var slider = root.querySelector('#tgb'), sval = root.querySelector('.tgbv');
   function tileGb() { s.gb = snap(need(s.use, s.days)); }
@@ -95,7 +97,7 @@
     var lf = root.querySelector('.tgbl'); if (lf) lf.classList.toggle('tup', i === GBS.length - 1);   // Unlimited: Lefty cheers
     slider.style.setProperty('--p', (i / (GBS.length - 1) * 100) + '%');
   }
-  var out = root.querySelector('.tout'), ans = document.querySelector('.answer.tans'), picked = root.querySelector('.tpicked');
+  var out = root.querySelector('.tout'), ans = document.querySelector('.answer.tans') || document.createElement('p'), picked = root.querySelector('.tpicked');
   var custom = root.querySelector('.tcustom input');
   var chooserText='Choose a destination, then days and data to see recently checked plans.';
 
@@ -174,7 +176,7 @@
     if(receipt&&(receipt.asof!==D.checked||(receipt.price&&(!cur.rows.length||+receipt.price!==Math.round(cur.rows[0].p.price*100))))){
       var notice=document.createElement('p');notice.textContent='Check the latest price below. Offers may have changed since your comparison.';out.prepend(notice);
     }
-    if (!keepHash && history.replaceState) history.replaceState(null, '', '#to=' + keyOf(w) + '&days=' + s.days + '&use=' + s.use + (s.manual ? '&gb=' + (s.gb >= UNL ? 'unl' : s.gb) : ''));
+    if (!keepHash && addr) history.replaceState(null, '', '#to=' + keyOf(w) + '&days=' + s.days + '&use=' + s.use + (s.manual ? '&gb=' + (s.gb >= UNL ? 'unl' : s.gb) : ''));
   }
   if (slider) slider.addEventListener('input', function () { if(!s.to||!GBS[+slider.value])return;receipt=null;s.gb = GBS[+slider.value]; s.manual = true; all = false; update(); react(0, true); });
   // Phones: slide the page so this part sits just under the sticky header, or in the middle of the space below it.
@@ -207,10 +209,10 @@
     if(custom)custom.value='';paintSlider();
     root.querySelectorAll('[data-set]').forEach(function(b){b.setAttribute('aria-pressed',String(String(s[b.getAttribute('data-set')])===b.getAttribute('data-val')));});
     var q=root.querySelector('#tq');if(q){q.value='';if(focus)q.focus();}
-    if(globe){globe.select(null);}if(clearHash!==false&&history.replaceState)history.replaceState(null,'',location.pathname);
+    if(globe){globe.select(null);}if(clearHash!==false&&addr)history.replaceState(null,'',location.pathname);
   }
   function back(){clearState(chooserText,true);react();}
-  function invalidateDuration(){cur=null;receipt=null;all=false;s.days=null;ans.innerHTML='Enter a whole number of days from 1 to 90.';out.innerHTML='<p>Correct the trip length to see matching plans.</p>';if(history.replaceState)history.replaceState(null,'',location.pathname);}
+  function invalidateDuration(){cur=null;receipt=null;all=false;s.days=null;ans.innerHTML='Enter a whole number of days from 1 to 90.';out.innerHTML='<p>Correct the trip length to see matching plans.</p>';if(addr)history.replaceState(null,'',location.pathname);}
 
 
   root.addEventListener('click', function (e) {
@@ -570,7 +572,7 @@
       var setLoops = function () { loops.forEach(function (l, i) { l.classList.toggle('on', !!seen[i] && !stopped); });
         zp.setAttribute('aria-label', stopped ? 'Play the cartoon' : 'Pause the cartoon');
         zp.innerHTML = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="' + (stopped ? 'M4 2l10 6-10 6Z' : 'M3 2h4v12H3ZM9 2h4v12H9Z') + '"/></svg>'; };
-      zp.type = 'button'; zp.className = 'tzpause'; zp.setAttribute('data-lti-pause', '');
+      zp.type = 'button'; zp.className = 'tzpause'; zp.setAttribute('data-lti-pause', ''); zp.setAttribute('data-icon', '');
       zp.addEventListener('click', function () { stopped = !stopped; setLoops(); });
       var tz = svg.parentNode.querySelector('.tzoom'); if (tz) { tz.appendChild(zp); setLoops();
         var lio = new IntersectionObserver(function (es) { es.forEach(function (x) { seen[loops.indexOf(x.target)] = x.isIntersecting; }); setLoops(); });
@@ -586,8 +588,8 @@
   } else root.classList.add('noglobe');
 
   // ---------- start: from the address if it names a place, otherwise at step 1 ----------
-  function readHash(){
-    var raw=location.hash.replace(/^#/,'');if(!raw)return {empty:true};
+  function readHash(from){
+    var raw=(from||(GUEST?'':location.hash)).replace(/^#/,'');if(!raw)return {empty:true};
     if(raw.indexOf('=')<0&&raw.indexOf('&')<0){
       var known=['where','days-data','results','your-network','every-place','how-we-rank','questions','other-discounts','t-q','main'];
       if(known.indexOf(raw)>=0||document.getElementById(raw))return {anchor:true};
@@ -604,8 +606,8 @@
     if(has(h,'asof')&&!validStamp(h.asof)||has(h,'price')&&(!/^\d+$/.test(h.price)||!Number.isSafeInteger(+h.price)||+h.price<=0))return {bad:true};
     return h;
   }
-  function fromHash(how){
-    var h=readHash();if(h.anchor){if(how==='load')showExample();return;}
+  function fromHash(how,from){
+    var h=readHash(from);if(h.anchor){if(how==='load')showExample();return;}
     if(h.empty){clearState(chooserText,false,false);if(how==='load')showExample();return;}
     if(h.bad){clearState('The trip link is invalid. Choose a destination and valid settings again.',false);return;}
     s=freshState();receipt=h.v==='1'?{asof:h.asof,price:h.price}:null;if(has(h,'days'))s.days=+h.days;if(has(h,'use'))s.use=h.use;
@@ -613,7 +615,8 @@
     if(custom)custom.value=[3,7,10,14,30].indexOf(s.days)<0?s.days:'';
     choose(place(h.to),how);
   }
-  fromHash('load');window.addEventListener('hashchange',function(){fromHash('hash');});
+  fromHash('load');if(!GUEST)window.addEventListener('hashchange',function(){fromHash('hash');});
+  else root.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#to="]');if(a){e.preventDefault();fromHash('hash',a.getAttribute('href'));}});
   // A long-open page must not retain an expired price or timed code when the London day rolls over.
   var lastDay=londonDay();
   function reconsider(){var now=londonDay();if(now!==lastDay){lastDay=now;var tip=root.querySelector('.ttip');if(tip)tip.hidden=true;if(s.to&&validDays(s.days))update(true);else if(exampleMode)showExample();}}
