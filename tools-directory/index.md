@@ -26,6 +26,7 @@ Updated: 2026-12-27
 - [Roaming or eSIM? Holiday data: your network's roaming against a travel eSIM.](https://lefttoit.com/roaming-or-esim/)
 - [What one use costs What one use of your dryer, oven or heater costs.](https://lefttoit.com/appliance-cost/)
 - [Subscription total What all your subscriptions cost you a year.](https://lefttoit.com/subscription-total/)
+- [Show it the letter A safe prompt for a confusing letter or bill.](https://lefttoit.com/show-it-the-letter/)
 
 ## Ask your own assistant
 

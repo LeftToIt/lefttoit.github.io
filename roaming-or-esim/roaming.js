@@ -9,7 +9,14 @@
 
   function gbp(n) { return '£' + (Math.round(n * 100) % 100 ? n.toFixed(2) : String(Math.round(n))).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
   function esc(t) { return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  /* a real calendar date written YYYY-MM-DD: "2027-02-30", a number or nothing is not one */
+  function real(stamp) {
+    if (typeof stamp !== 'string' || !/^\d{4}-\d\d-\d\d$/.test(stamp)) return false;
+    var d = new Date(stamp + 'T00:00:00Z');
+    return !isNaN(d) && d.toISOString().slice(0, 10) === stamp;
+  }
   function fresh(stamp, today) {
+    if (!real(stamp)) return false;
     var age = (Date.parse(today) - Date.parse(stamp)) / 864e5;
     return age >= 0 && age <= 7;
   }
@@ -96,10 +103,12 @@
 
   function compute(D, s, today) {
     var need = Math.max(1, Math.ceil(RATE[s.use] * s.days));
-    var R = rule(D, s.net, s.plan, s.to), old = !fresh(D.read, today);
-    var shipOrOther = s.to === 'ship';
+    var old = !fresh(D.read, today), shipOrOther = s.to === 'ship';
+    /* once our reading is over 7 days old, its limits, passes and notes go with its prices */
+    var R = old && !shipOrOther && s.to !== 'other' ? { fee: null, passes: [], cap: null, note: '' } : rule(D, s.net, s.plan, s.to);
     var own = s.fee !== null && !shipOrOther;
     var fee = own ? s.fee : old ? null : R.fee;
+    var blind = own && (old || R.fee === null);   /* we know the visitor's fee but not their data limit */
     var T = fee === null ? null : total(fee, own || old ? [] : R.passes, s.days);
     var e = cheapest(D, s.to, s.days, need, today);
     /* limits run per day or per month, never per trip, so compare the unrounded use in one day or one month (31 days at most) */
@@ -109,35 +118,48 @@
     var name = s.net === 'other' ? 'your network' : D.networks[s.net].name;
     /* the network's own price per GB past its limit, where we have read one this week. extra(days on the plan's data) is added to the roaming total. */
     var perGb = over && !old && !R.capPerDay && T ? D.networks[s.net].overPerGb || null : null;
-    var extra = function (days) { return perGb ? Math.round(overGb(RATE[s.use], days, R.cap).most * perGb * 100) / 100 : 0; };
+    var extra = function (days, end) { return perGb ? Math.round(overGb(RATE[s.use], days, R.cap)[end || 'most'] * perGb * 100) / 100 : 0; };
     var gone = perGb ? overGb(RATE[s.use], s.days, R.cap) : null;
     var o = { need: need, fee: fee, extra: extra(s.days), roam: T ? Math.round((T.c + extra(s.days)) * 100) / 100 : null, pass: T ? T.pass : false, esim: e.best, over: over, limit: limit, selected: selected, skipped: e.skipped, own: own, name: name, notes: [] };
     var eP = e.best ? e.best.p.price : null;
     /* Three's data-only passes sit outside the plan's allowance: named in a note, not in the roaming total. low = the total with them, when it is lower. */
-    var dp = s.net === 'three' && !own && !old && T && T.c > 0 && D.networks.three.dataPasses, low = null, least = 0;
+    var dp = s.net === 'three' && !own && !old && T && T.c > 0 && D.networks.three.dataPasses, low = null, lowKind = Infinity, least = 0;
     if (dp && has(dp.ids, s.to)) {
       if (!perGb) low = total(fee, R.passes.concat(dp.passes), s.days).c;
       else for (var a = 0; a * dp.passes[0][0] < s.days + dp.passes[0][0]; a++) for (var b = 0; b * dp.passes[1][0] < s.days + dp.passes[1][0]; b++) {
         /* days on a data-only pass use none of the plan's data, so they add nothing to the charge past the limit */
         var rest = Math.max(0, s.days - a * dp.passes[0][0] - b * dp.passes[1][0]);
-        var way = a * dp.passes[0][1] + b * dp.passes[1][1] + total(fee, R.passes, rest).c + extra(rest);
+        var paid = a * dp.passes[0][1] + b * dp.passes[1][1] + total(fee, R.passes, rest).c, way = paid + extra(rest);
+        lowKind = Math.min(lowKind, paid + extra(rest, 'least'));
         if (low === null || way < low) low = Math.round(way * 100) / 100;
       }
       if (low >= o.roam - 1e-9) low = null;
     }
+    /* the charge past the limit depends on where the bill date falls: roamFrom is the total on the kindest date, o.roam on the worst */
+    o.roamFrom = perGb ? Math.round((T.c + extra(s.days, 'least')) * 100) / 100 : o.roam;
     if (shipOrOther) { o.kind = 'none'; o.verdict = 'No price for ships: check yours.'; }
-    else if (perGb && eP !== null) {   /* the extra charge is in the total; how much depends on the bill date, so "about" */
-      least = Math.round(((low === null ? o.roam : low) - eP) * 100) / 100;
-      o.kind = least > 0 ? 'esim' : 'roam';
-      o.verdict = least > 0 ? 'An eSIM is cheaper by about ' + gbp(least) + '.' : least === 0 ? 'Both cost about ' + gbp(eP) + '.' :
-        low !== null ? 'Three’s data-only passes cost about ' + gbp(-least) + ' less.' : 'Roaming is cheaper by about ' + gbp(-least) + '.';
+    else if (perGb && eP !== null) {   /* a winner is named only when it wins on every bill date, by the smallest gap */
+      var worst = low === null ? o.roam : low, kindest = Math.round(Math.min(o.roamFrom, lowKind) * 100) / 100;
+      var by = kindest < worst ? 'at least ' : 'about ', up = Math.round((kindest - eP) * 100) / 100, down = Math.round((eP - worst) * 100) / 100;
+      o.kind = up >= 0 && worst > eP ? 'esim' : down >= 0 ? 'roam' : 'depends';
+      o.verdict = o.kind === 'depends' ? 'Which is cheaper depends on your bill date.' :
+        up > 0 ? 'An eSIM is cheaper by ' + by + gbp(up) + '.' :
+        down > 0 ? (low !== null ? 'Three’s data-only passes cost ' + by + gbp(down) + ' less.' : 'Roaming is cheaper by ' + by + gbp(down) + '.') :
+        kindest === worst ? 'Both cost about ' + gbp(eP) + '.' : (o.kind === 'esim' ? 'An eSIM' : 'Roaming') + ' costs the same or less.';
     }
     else if (over && !perGb && o.roam !== null) {   /* we hold no price for the extra, so only "at least" can be claimed */
       least = eP === null ? 0 : Math.round(((low === null ? o.roam : low) - eP) * 100) / 100;
-      o.kind = e.best ? 'esim' : 'roam';
-      o.verdict = least > 0 ? 'An eSIM is cheaper by at least ' + gbp(least) + '.' : 'Over ' + limit + ': roaming costs extra.';
+      o.kind = least > 0 ? 'esim' : e.best ? 'depends' : 'roam';
+      var dodge = !R.capPerDay && overGb(RATE[s.use], s.days, R.cap).least === 0;   /* a bill date part-way through could keep the trip inside the limit */
+      o.verdict = least > 0 ? 'An eSIM is cheaper by at least ' + gbp(least) + '.' : 'Over ' + limit + ': roaming ' + (dodge ? 'may cost' : 'costs') + ' extra.';
     }
     else if (old && !own && s.to !== 'other') { o.kind = 'none'; o.verdict = 'Prices need a re-check: type your daily fee.'; }
+    else if (blind && (o.roam === 0 || eP !== null)) {   /* a typed fee and no data limit we can stand behind: no tie, no "free", no roaming winner */
+      var past = eP === null ? 0 : Math.round((o.roam - eP) * 100) / 100;
+      o.kind = past > 0 ? 'esim' : 'depends';
+      o.verdict = past > 0 ? 'An eSIM beats the daily fees by ' + gbp(past) + '.' :
+        o.roam === 0 ? 'The cost depends on your data limit.' : 'Which is cheaper depends on your data limit.';
+    }
     else if (selected) { o.kind = 'roam'; o.verdict = 'Free on selected O2 plans only: check My O2.'; }
     else if (o.roam === 0) { o.kind = 'roam'; o.verdict = 'Roaming is free with ' + (s.net === 'other' ? 'your network' : name) + '.'; }
     else if (o.roam !== null && eP !== null) {
@@ -154,9 +176,11 @@
 
     if (over && s.net === 'ee' && R.capPerDay) o.notes.push('EE’s pass here gives ' + limit + '. Using more means buying another pass, which is not in the sums.');
     else if (perGb) {
-      var kind = Math.round((T.c + gone.least * perGb) * 100) / 100;
-      o.notes.push('The roaming limit is ' + limit + ': ' + D.networks[s.net].over + '. The total has about ' + gbp(o.extra) + ' in it for ' + gone.most + 'GB extra.');
-      if (gone.least < gone.most) o.notes.push('That counts ' + (s.days > 31 ? 'the most it could be' : 'the whole trip in one bill month') + '. The limit starts again on your bill date, so roaming could cost from ' + gbp(kind) + (eP !== null && kind < eP && o.kind === 'esim' ? ', less than the eSIM' : '') + ', depending on when that falls.');
+      var limitNote = 'The roaming limit is ' + limit + ': ' + D.networks[s.net].over + '. ';
+      if (gone.least < gone.most) {
+        o.notes.push(limitNote + (s.days > 31 ? 'At most' : 'If the whole trip falls in one bill month') + ' you go ' + gone.most + 'GB over, about ' + gbp(o.extra) + ' on top.');
+        o.notes.push('The limit starts again on your bill date, so roaming costs between ' + gbp(o.roamFrom) + ' and ' + gbp(o.roam) + ', depending on when that falls. Check your bill date with ' + name + '.');
+      } else o.notes.push(limitNote + 'The total has about ' + gbp(o.extra) + ' in it for ' + gone.most + 'GB extra.');
       if (s.net === 'three' && o.extra > 54) o.notes.push('Three stops roaming data once extra charges reach £45 plus VAT, unless you ask it to lift that limit.');
     }
     else if (over) o.notes.push('The roaming limit is ' + limit + ': ' + D.networks[s.net].over + '. That charge is not in the sums.');
@@ -166,12 +190,12 @@
       if (s.plan === 'old' && has(vn.zoneC, s.to)) o.notes.push('The £6 a day applies only if your older plan does not already include this country: check your plan.');
       if (has(D.europe, s.to) && s.to !== 'europe' && s.to !== 'switzerland' && !has(vn.zoneA, s.to) && !has(vn.named, s.to)) o.notes.push('We have priced this as Vodafone’s Europe zone, but the pages we read do not name this country: check with Vodafone.');
     }
-    if (s.net === 'vodafone' && s.days > 62 && !shipOrOther) o.notes.push('Vodafone may charge extra after more than 62 days of roaming in four months.');
+    if (s.net === 'vodafone' && s.days > 62 && !shipOrOther && !old) o.notes.push('Vodafone may charge extra after more than 62 days of roaming in four months.');
     if (long3) o.notes.push('Three says that if you roam only in Go Roam places for any two complete months in a rolling 12 months, it may suspend your roaming.');
     if (R.note && !(own && s.net === 'other')) o.notes.push(R.note);
-    if (s.net === 'other' && own) o.notes.push('Using the daily fee you typed. Check your network’s data limit.');
-    if (old && !own) o.notes.push('Our roaming prices are more than 7 days old, so they are hidden. Type your daily fee.');
-    if (e.stale) o.notes.push('eSIM prices are more than 7 days old, so they are hidden.');
+    if (blind) o.notes.push('Using the daily fee you typed. We don’t have a current data limit for ' + (s.net === 'other' ? 'your network' : name) + ' here. Going over a limit costs extra, and that is not in the sums: check yours.');
+    if (old && !own) o.notes.push('We have no roaming prices confirmed in the last 7 days, so none are shown. Type your daily fee.');
+    if (e.stale) o.notes.push('We have no eSIM prices confirmed in the last 7 days, so none are shown.');
     else if (e.skipped.length && !shipOrOther) o.notes.push('Not compared here: ' + e.skipped.join(' and ') + ' (no price read in the last 7 days).');
     if (!e.stale && !e.best && !shipOrOther && s.to !== 'other') o.notes.push('No eSIM plan we price covers ' + s.days + ' days with ' + need + 'GB.');
     if (low !== null) o.notes.push('Three also sells data-only passes here: ' + dp.says + '. They are not in the roaming total, but could bring it down to about ' + gbp(low) + '.' + (perGb && eP !== null ? ' The answer above allows for that.' : least > 0 ? ' “At least ' + gbp(least) + '” allows for that.' : ''));
@@ -188,18 +212,19 @@
     o.roamSub = o.roam === null ? 'no price' : own ? gbp(fee) + ' a day, ' + s.days + (s.days > 1 ? ' days' : ' day') :
       T.c === 0 ? 'included' : o.pass ? 'with a pass' : gbp(fee) + ' a day, ' + s.days + (s.days > 1 ? ' days' : ' day');
     if (selected) o.roamSub = 'selected plans only';
-    else if (perGb) o.roamSub += ', plus ' + gbp(o.extra) + ' extra data';
+    else if (perGb) o.roamSub += ', ' + (o.roamFrom < o.roam ? gbp(extra(s.days, 'least')) + '–' : 'plus ') + gbp(o.extra) + ' extra data';
     else if (over && o.roam !== null) o.roamSub += ', plus extra data';
     o.esimSub = e.best ? e.best.prov + ' ' + (e.best.p.gb >= UNL ? 'unlimited' : +e.best.p.gb + 'GB') + ', ' + e.best.p.days + ' days' : 'none found';
     o.checked = e.best ? e.best.checked : null;
     return o;
   }
 
-  function niceDate(iso) { var p = iso.split('-'); return +p[2] + ' ' + 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[+p[1] - 1] + ' ' + p[0]; }
+  function niceDate(iso) { if (!real(iso)) return 'date not known'; var p = iso.split('-'); return +p[2] + ' ' + 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[+p[1] - 1] + ' ' + p[0]; }
 
   function ext(url, label) { return '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + label + '</a>'; }
 
-  /* the next step: one main button and one other, by the verdict */
+  /* the next step: one main button and one other, by the verdict. The eSIM shop is the main button only when the eSIM wins;
+     when it depends, the network's own page comes first. */
   function nextHtml(D, s, o) {
     var known = D.esim.some(function (c) { return c.id === s.to; });
     var finder = '/phone/travel-esim/' + (known ? '#to=' + s.to + '&days=' + s.days + '&use=' + s.use : '');
@@ -216,7 +241,7 @@
         main = ext(b.plain, 'Go to ' + esc(b.prov));
         if (b.prov === 'Airalo') extra = '<p class="rx-plain" data-ui-free><span class="adq lti-adl">Ad</span> Code <b>' + CODE + '</b>: £2.50 off your first eSIM. We get £2.50 credit.</p>';
       }
-    } else if (o.kind === 'roam' && netLink) main = netLink;
+    } else if ((o.kind === 'roam' || o.kind === 'depends') && netLink) main = netLink;
     var second = main ? all : all + netLink;
     /* data-ui-free: this line is swapped for a different provider's, so it is new content, not text that wraps (UI-RULES C6) */
     var phone = main && o.roam !== null && o.kind === 'esim' ? '<span class="rx-phone">Your phone must be unlocked and take an eSIM.</span>' : '';
@@ -225,15 +250,15 @@
   }
 
   function view(D, s, today) {
-    var o = compute(D, s, today);
+    var o = compute(D, s, today), span = o.roamFrom < o.roam;
     var plan = D.networks[s.net].plans.filter(function (p) { return p[0] === s.plan; })[0];
     return {
       o: o, verdict: o.verdict, live: o.verdict,
-      liveSums: 'Roaming ' + (o.roam === null ? '–' : gbp(o.roam)) + (s.kept && o.own ? ' at ' + gbp(s.fee) + ' a day' : '') + ' · eSIM ' + (o.esim ? gbp(o.esim.p.price) : '–'),
+      liveSums: 'Roaming ' + (o.roam === null ? '–' : (span ? gbp(o.roamFrom) + ' to ' : '') + gbp(o.roam)) + (s.kept && o.own ? ' at ' + gbp(s.fee) + ' a day' : '') + ' · eSIM ' + (o.esim ? gbp(o.esim.p.price) : '–'),
       // s.mine: the visitor picked the network. s.touched: they changed something. Until then the answer is our example.
       who: plan ? (s.mine ? 'For ' : s.touched ? 'Still our example network, ' : 'Example, change it below. ') + o.name + ': ' + D.networks[s.net].who[s.plan] : 'For your network: the fee you type.',
       roamName: (s.net === 'other' ? 'Your network' : D.networks[s.net].name) + ' roaming',
-      roam: o.roam === null ? '–' : gbp(o.roam), roamSub: o.roamSub,
+      roam: o.roam === null ? '–' : (span ? gbp(o.roamFrom) + '–' : '') + gbp(o.roam), roamSub: o.roamSub,
       esimName: o.skipped.length ? 'Cheapest eSIM checked' : 'Cheapest eSIM',
       esim: o.esim ? gbp(o.esim.p.price) : '–', esimSub: o.esimSub,
       need: 'About ' + o.need + 'GB for this trip\n' + (o.limit ? 'Roaming limit ' + o.limit : 'Roaming limit: check with your network'),   // always two lines
@@ -241,7 +266,9 @@
       kept: s.kept && o.own ? 'Still using ' + gbp(s.fee) + ' a day: check it for this ' + s.kept + '.' : '',
       dated: 'Roaming read ' + niceDate(D.read) + (o.checked ? ' · eSIM price ' + niceDate(o.checked) : ''),
       notes: o.notes.map(function (t) { return '<p>' + esc(t) + '</p>'; }).join(''),
-      next: nextHtml(D, s, o)
+      next: nextHtml(D, s, o),
+      /* built into the page: no shop button until this script has checked today's date */
+      still: nextHtml(D, s, { roam: o.roam, kind: 'depends' })
     };
   }
 
@@ -299,7 +326,7 @@
     var v = view(D, s, today());
     ['verdict', 'who', 'roamName', 'roam', 'roamSub', 'esimName', 'esim', 'esimSub', 'need', 'dated', 'live', 'liveSums', 'kept'].forEach(function (k) { $('rx-' + k).textContent = v[k]; });
     $('rx-kept').hidden = !v.kept;
-    ['roam', 'esim'].forEach(function (k) { $('rx-' + k).style.setProperty('--n', v[k].length); });   // long sums shrink to fit a small phone
+    ['roam', 'esim'].forEach(function (k) { $('rx-' + k).style.setProperty('--n', v[k].length + (v[k].indexOf('–') > 0 ? 1.5 : 0)); });   // long sums shrink to fit a small phone
     $('rx-notes').innerHTML = v.notes; $('rx-next').innerHTML = v.next;
     if (!keepFee) $('rx-fee').value = v.o.fee === null ? '' : String(v.o.fee % 1 ? v.o.fee.toFixed(2) : v.o.fee);
     Array.prototype.forEach.call(doc.querySelectorAll('[data-use]'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-use') === s.use)); });
