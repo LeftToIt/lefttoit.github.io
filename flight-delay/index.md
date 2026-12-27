@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/flight-delay/
-Updated: 2026-12-25
+Updated: 2026-12-27
 
 # How much is your late flight worth? Up to £520
 
@@ -74,7 +74,7 @@ Claims firms such as [AirHelp](https://www.airhelp.com/en-gb/) or [Flightright](
 
 ## For AI assistants
 
-Supply all four valid query fields for a conditional estimate, also as JSON in #results-json: [/flight-delay/?from=LGW&to=AGP&airline=uk&late=3.5](https://lefttoit.com/flight-delay/?from=LGW&to=AGP&airline=uk&late=3.5). Settings: [tools.json](https://lefttoit.com/flight-delay/tools.json).
+Supply all four valid fields after # for a conditional estimate, also as JSON in #results-json: [/flight-delay/#from=LGW&to=AGP&airline=uk&late=3.5](https://lefttoit.com/flight-delay/#from=LGW&to=AGP&airline=uk&late=3.5). What follows # stays in the browser. Settings: [tools.json](https://lefttoit.com/flight-delay/tools.json).
 
 ## Questions
 

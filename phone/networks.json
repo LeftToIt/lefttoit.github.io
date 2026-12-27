@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "note": "Who people are with now: names, other spellings, host network, April rise rule and our checked plans. Used by /site/picker.js.",
  "top": [
   "ee",
@@ -110,6 +110,26 @@
      }
     },
     {
+     "id": "giffgaff-5",
+     "label": "5GB",
+     "sub": "£8 a month · 30-day",
+     "values": {
+      "need": 5,
+      "now": 8.0,
+      "months": 1
+     }
+    },
+    {
+     "id": "giffgaff-50-18",
+     "label": "50GB",
+     "sub": "£12 a month · 18 months",
+     "values": {
+      "need": 50,
+      "now": 12.0,
+      "months": 18
+     }
+    },
+    {
      "id": "giffgaff-50",
      "label": "50GB",
      "sub": "£15 a month · 30-day",
@@ -130,6 +150,16 @@
      }
     },
     {
+     "id": "giffgaff-100",
+     "label": "100GB",
+     "sub": "£20 a month · 30-day",
+     "values": {
+      "need": 100,
+      "now": 20.0,
+      "months": 1
+     }
+    },
+    {
      "id": "giffgaff-unl-18",
      "label": "Unlimited",
      "sub": "£15 a month · 18 months",
@@ -137,6 +167,16 @@
       "need": 9999,
       "now": 15.0,
       "months": 18
+     }
+    },
+    {
+     "id": "giffgaff-unl",
+     "label": "Unlimited",
+     "sub": "£35 a month · 30-day",
+     "values": {
+      "need": 9999,
+      "now": 35.0,
+      "months": 1
      }
     }
    ]
@@ -232,46 +272,6 @@
       "now": 6.0,
       "months": 1
      }
-    },
-    {
-     "id": "smarty-60",
-     "label": "60GB",
-     "sub": "£8 a month · 30-day",
-     "values": {
-      "need": 60,
-      "now": 8.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "smarty-80",
-     "label": "80GB",
-     "sub": "£10 a month · 30-day",
-     "values": {
-      "need": 80,
-      "now": 10.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "smarty-100",
-     "label": "100GB",
-     "sub": "£12 a month · 30-day",
-     "values": {
-      "need": 100,
-      "now": 12.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "smarty-unl",
-     "label": "Unlimited",
-     "sub": "£17 then £20 a month · 30-day",
-     "values": {
-      "need": 9999,
-      "now": 20.0,
-      "months": 1
-     }
     }
    ]
   },
@@ -289,6 +289,26 @@
    "acct": "https://www.idmobile.co.uk/",
    "help": "Your plan: iD Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
    "children": [
+    {
+     "id": "id-12",
+     "label": "12GB",
+     "sub": "£6 a month · 30-day",
+     "values": {
+      "need": 12,
+      "now": 6.0,
+      "months": 1
+     }
+    },
+    {
+     "id": "id-30-24",
+     "label": "30GB",
+     "sub": "£7 a month · 24 months",
+     "values": {
+      "need": 30,
+      "now": 7.0,
+      "months": 24
+     }
+    },
     {
      "id": "id-100-24",
      "label": "100GB",
@@ -338,6 +358,16 @@
    "help": "Your plan: Lyca Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
    "children": [
     {
+     "id": "lyca-12-24",
+     "label": "12GB",
+     "sub": "£3 then £6 a month · 24 months",
+     "values": {
+      "need": 12,
+      "now": 6.0,
+      "months": 24
+     }
+    },
+    {
      "id": "lyca-30",
      "label": "30GB",
      "sub": "£5 then £10 a month · 30-day",
@@ -345,6 +375,16 @@
       "need": 30,
       "now": 10.0,
       "months": 1
+     }
+    },
+    {
+     "id": "lyca-50-24",
+     "label": "50GB",
+     "sub": "£4 then £8 a month · 24 months",
+     "values": {
+      "need": 50,
+      "now": 8.0,
+      "months": 24
      }
     },
     {
@@ -419,16 +459,6 @@
       "need": 60,
       "now": 7.95,
       "months": 1
-     }
-    },
-    {
-     "id": "talk-100-12",
-     "label": "100GB",
-     "sub": "£4.98 then £9.95 a month · 12 months",
-     "values": {
-      "need": 100,
-      "now": 9.95,
-      "months": 12
      }
     },
     {
@@ -619,12 +649,32 @@
      }
     },
     {
+     "id": "spusu-10",
+     "label": "10GB",
+     "sub": "£6.90 a month · 30-day",
+     "values": {
+      "need": 10,
+      "now": 6.9,
+      "months": 1
+     }
+    },
+    {
      "id": "spusu-20",
      "label": "20GB",
      "sub": "£7.90 a month · 30-day",
      "values": {
       "need": 20,
       "now": 7.9,
+      "months": 1
+     }
+    },
+    {
+     "id": "spusu-30",
+     "label": "30GB",
+     "sub": "£9.90 a month · 30-day",
+     "values": {
+      "need": 30,
+      "now": 9.9,
       "months": 1
      }
     },

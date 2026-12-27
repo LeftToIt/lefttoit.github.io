@@ -1,13 +1,13 @@
 Source: https://lefttoit.com/claim-deadline/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # What’s your last day to claim?
 
-Example: train delayed 19 Dec 2026
+Example: train delayed 20 Dec 2026
 
 Last day to claim delay compensation
 
-16 January 2027
+17 January 2027
 
 21 days left. Don’t leave it to the last day.
 
@@ -33,7 +33,7 @@ Where?
 
 We don’t want your data: it stays in your browser.
 
-Example: last day to claim **16 Jan 2027**
+Example: last day to claim **17 Jan 2027**
 
 **About this date**
 

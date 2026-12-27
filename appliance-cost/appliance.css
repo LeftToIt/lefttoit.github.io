@@ -1,0 +1,65 @@
+/* What one use costs. The travel eSIM finder's look: white card, ink border, glossy chips. */
+html{-webkit-tap-highlight-color:transparent}
+body{background:#FFD84A;color:#111;font:500 17px/1.45 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:0}
+main.ac:has(:is(input,select,textarea):focus){overflow-anchor:none}
+main.ac{max-width:620px;margin:0 auto;padding:8px 16px 56px;box-sizing:border-box}
+/* Strong enough to beat the page shell, which gives every button display:inline-flex!important. */
+html body main [hidden][hidden][hidden][hidden]{display:none!important}
+.ac h1{font:800 30px/1.08 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:4px 0 12px}
+.ac h2{font:800 24px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:24px 0 8px}
+.ac h3{font-size:19px;margin:0 0 4px}
+.ac p{margin:0 0 8px}
+.ac a{color:inherit}
+.ac-card{background:#fff;border:2px solid #111;border-radius:22px;box-shadow:6px 6px 0 #111;padding:10px 12px 14px;margin:0 0 14px}
+.ac-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ac .ac-top p{flex:1;min-width:0;margin:0;font-size:14px;line-height:1.3;font-weight:700}
+.ac .ac-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:#1d1d1d linear-gradient(155deg,#5c5c5c,#1d1d1d 60%,#000);color:#FFD84A;font-size:22px;line-height:1;cursor:pointer}
+.ac fieldset{border:0;margin:8px 0 0;padding:0;min-width:0}
+/* The rows not in use lie unseen in the same place, so every row starts at the same height. */
+.ac-kinds{position:relative;padding-top:8px}
+.ac .ac-types{margin:0}
+html body main .ac-kinds>.ac-types[hidden][hidden][hidden][hidden]{display:block!important;visibility:hidden;position:absolute;top:8px;left:0;right:0}
+.ac legend,.ac-field label{display:block;font-weight:800;font-size:15px;padding:0;margin:0 0 6px}
+.ac-opts{display:flex;gap:8px;padding-bottom:5px}
+.ac-opts.ac-two{display:grid;grid-template-columns:1fr 1fr;gap:12px 8px}
+.ac-field{margin:12px 0 0}
+.ac-field input{width:100%;box-sizing:border-box;min-height:48px;padding:8px 12px;border:2px solid #111;border-radius:14px;background:#fff;color:#111;font:700 18px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif)}
+.ac .ac-err{color:#B3261A;font-size:14px;font-weight:800;margin:6px 0 0}
+.ac .ac-note{font-size:14px;margin:6px 0 0}
+/* The price stays under the site header while the card is used, so every tap or typed figure shows its effect. */
+.ac .ac-now{position:sticky;top:calc(var(--ac-hdr,64px) + 6px);z-index:3;display:flex;align-items:center;box-sizing:border-box;height:48px;margin:12px 0 4px;padding:0 14px;border-radius:14px;background:#171717 linear-gradient(155deg,#3a3a3a,#171717 55%,#000);color:#FFD84A;font-weight:900;font-size:19px;line-height:1.1;font-variant-numeric:tabular-nums;box-shadow:0 0 0 6px #fff}
+/* The white edge above has round corners; this one is square, so nothing behind shows at the corners. */
+.ac .ac-now::before{content:"";position:absolute;inset:0;box-shadow:0 0 0 6px #fff;pointer-events:none}
+/* On top of the shell's own scroll padding (the header): room for this line and the box's label. */
+.ac-card :is(button,input){scroll-margin:88px 0 24px}
+.ac-card input[aria-invalid=true]{scroll-margin-bottom:44px}
+.ac .ac-priv{font-size:14px;margin:14px 0 0}
+html body main .ac-chip,html body main .ac-btn{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;padding:6px 8px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#111;text-decoration:none;cursor:pointer;background:#FFD84A linear-gradient(155deg,var(--c2),var(--c) 38%,var(--c) 70%,var(--c3));box-shadow:inset 0 2px 1px rgba(255,255,255,.35),0 4px 0 var(--c3)}
+html body main .ac-chip{flex:1 1 0;min-width:0;padding-left:4px;padding-right:4px;white-space:nowrap}
+html body main .ac-chip[aria-pressed=true],html body main .ac-btn.dk{--c:#1d1d1d;--c2:#555;--c3:#000;background-color:#1d1d1d;color:#FFD84A}
+html body main :is(.ac-chip,.ac-btn,.lti-reset):active{transform:translateY(3px)}
+.ac :is(button,a,input,summary):focus-visible{outline:3px solid #111;outline-offset:3px}
+.ac .ac-res :is(button,a):focus-visible{outline-color:#FFD84A}
+/* Red is only for a box that really is wrong. The id is doubled to beat the shared shell's own !important border. */
+#ac-tool#ac-tool input[aria-invalid=true]{border-color:#B3261A!important}
+.ac .ac-field input[aria-invalid=true]:focus-visible{outline-color:#B3261A}
+.ac-res{background:#171717 linear-gradient(155deg,#3a3a3a,#171717 55%,#000);color:#fff;border-radius:18px;padding:14px 16px 16px;margin:0 0 12px}
+.ac .ac-res .ac-small{font-size:14px;min-height:2.9em;margin:0 0 4px}
+.ac .ac-res #ac-for{min-height:0}
+.ac .ac-res .ac-lead{font-weight:800;margin:0}
+/* Narrowest phones: these lines can take two rows, so both are kept and nothing moves. From 360px each fits on one. */
+@media(max-width:359px){.ac .ac-res :is(#ac-for,#ac-lead,#ac-text){min-height:2.9em}}
+.ac .ac-res .ac-big{font:900 38px/1.1 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#FFD84A;min-height:1.1em;margin:0 0 6px;font-variant-numeric:tabular-nums}
+/* "Check your numbers" fits one line in the same height as the price. */
+.ac .ac-res .ac-big[data-bad=true]{font-size:24px;line-height:41.8px}
+.ac-res .ac-acts{display:flex;gap:8px;margin:10px 0 0;padding-bottom:4px}
+html body main .ac-acts .ac-btn{flex:1 1 0;min-width:0}
+.ac .ac-said{font-size:14px;margin:6px 0 0;overflow-wrap:anywhere}
+.ac .ac-said:empty{display:none}
+.ac .ac-src{font-size:14px;margin-top:12px}
+.ac-fold{border-top:2px solid #111;padding:4px 0}
+/* The last step rises 18px as it arrives; 32px keeps its button clear of the line below meanwhile. */
+.ac .lti-tl+.ac-fold{margin-top:32px}
+.ac-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
+.ac-fold li{margin:0 0 8px}
+@media(prefers-reduced-motion:reduce){.ac *{transition:none!important}}

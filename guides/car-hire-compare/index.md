@@ -57,7 +57,7 @@ At the hire desk
 
 Excess cover for a week's car hire in Malaga. Which?, June 2024
 
-Excess cover for a week's car hire in Malaga. [Which?, June 2024](https://www.which.co.uk/policy-and-insight/article/which-warns-holidaymakers-to-avoid-rip-off-insurance-excess-waivers-offered-by-car-hire-firms-as-it-finds-them-charging-up-to-12-times-more-than-superior-alternatives-advIY9j0qYJ0) (checked 20 Dec)
+Excess cover for a week's car hire in Malaga. [Which?, June 2024](https://www.which.co.uk/policy-and-insight/article/which-warns-holidaymakers-to-avoid-rip-off-insurance-excess-waivers-offered-by-car-hire-firms-as-it-finds-them-charging-up-to-12-times-more-than-superior-alternatives-advIY9j0qYJ0) (checked 27 Dec)
 
 **Figures**
 

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/package-holiday-changes/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # My package holiday was changed: what are my rights?
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 It sets out your choices, what you can get back and drafts the reply.
 
@@ -66,13 +66,14 @@ Facts to know (Package Travel Regulations 2018 on legislation.gov.uk, and Citize
 
 - Firm gone bust: if a flight was part of it, look for the ATOL Certificate and the CAA's ATOL claim pages (ATOL is not travel insurance).
 - If the firm is in ABTA or another trade body, it may offer a complaints or arbitration route.
-- Changes to the rules on "linked" bookings start on 6 April 2027. Re-read for bookings then.
+- For bookings made on or after 6 April 2027 the rules change (SI 2026/455): "linked travel arrangements" go, and services chosen and paid for separately in one visit to one seller's website or shop can count as a package. Bookings made before that date keep the rules above. Re-read the Regulations for a booking made from that date.
 
 ## Will it act without asking me?
 
 - Send, accept, cancel or pay nothing without a clear "go" for that exact choice.
 - Never ask for or type a password, PIN, one-time code, card number or bank details.
 - Never state a figure or date you did not see. Say "not found".
+- Never say what travel insurance covers or "often" covers. Say "read the policy wording, or ask the insurer".
 - No paid claims firm. Works from email or pasted text.
 
 ## What is in the file?
@@ -132,13 +133,14 @@ Read the booking and the firm's message, say what the person can choose and by w
 **Other**
 - Firm gone bust: if a flight was part of it, look for the ATOL Certificate and the CAA's ATOL claim pages (ATOL is not travel insurance).
 - If the firm is in ABTA or another trade body, it may offer a complaints or arbitration route.
-- Changes to the rules on "linked" bookings start on 6 April 2027. Re-read for bookings then.
+- For bookings made on or after 6 April 2027 the rules change (SI 2026/455): "linked travel arrangements" go, and services chosen and paid for separately in one visit to one seller's website or shop can count as a package. Bookings made before that date keep the rules above. Re-read the Regulations for a booking made from that date.
 
 ## Rules
 
 - Send, accept, cancel or pay nothing without a clear "go" for that exact choice.
 - Never ask for or type a password, PIN, one-time code, card number or bank details.
 - Never state a figure or date you did not see. Say "not found".
+- Never say what travel insurance covers or "often" covers. Say "read the policy wording, or ask the insurer".
 - No paid claims firm. Works from email or pasted text.
 ```
 

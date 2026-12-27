@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/sign-up-bonuses/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Tools · Sign-up bonuses · written with AI help (Claude)
 
@@ -39,7 +39,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 See which UK sign-up bonuses are still open to you, biggest first.
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 -
 
@@ -109,7 +109,7 @@ Examples, checked on 22 Dec 2026:
 - Ranked by what you get, never by what we get.
 - No bank, card, investing or insurance offers on /bonuses/.
 - Our referral links and codes pay us cash, store credit, points or extra storage if you use ours; a plain **Go direct** link sits beside each one.
-- Nothing you tick on /bonuses/ leaves your browser; we count visits with Cloudflare Web Analytics, and we set no cookies.
+- Nothing you tick on /bonuses/ leaves your browser unless you share the page's address, which holds your ticks; we count visits with Cloudflare Web Analytics, and we set no cookies.
 
 -
 
@@ -123,7 +123,7 @@ Tick what you already use at **[Sign-up bonuses you haven't claimed →](https:/
 
 **Do I have to create an account to use the bonuses checker?**
 
-No. Open [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) and tick what you already use; nothing you tick leaves your browser.
+No. Open [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) and tick what you already use; nothing you tick leaves your browser unless you share the page's address.
 
 **How does Left To It get paid?**
 

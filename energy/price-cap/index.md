@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/price-cap/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # See your energy bill under the January price cap
 
@@ -62,7 +62,7 @@ Pay less
 
 **Cut it:** [compare Octopus tariffs on your usage](https://lefttoit.com/energy/tariff/), or [switch supplier (Ofgem)](https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/switch-your-home-energy-supplier).
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 Oct to Dec
 
@@ -112,7 +112,7 @@ About £2,166 a year. The same use cost £1,723 under the October to December 20
 | Direct Debit | £1,723 | £2,166 | 26% |
 | On receipt of a bill | £1,861 | £2,328 | 25% |
 | Prepayment meter | £1,678 | £2,108 | 26% |
-| Economy 7, electricity only | £1,046 | £1,265 | 21% |
+| Economy 7 by Direct Debit, electricity only | £1,046 | £1,265 | 21% |
 
 A year for a typical home. Your bill depends on what you use.
 

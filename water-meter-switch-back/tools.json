@@ -135,14 +135,14 @@
    "id": "uu",
    "name": "United Utilities",
    "rule": "Yes: 24 months",
-   "read_in": "its website, read 26 December 2026",
+   "read_in": "its website and 2026-27 scheme",
    "source": "https://www.unitedutilities.com/faq/water-meters/after-the-meter-has-been-fitted-can-i-change-my-mind"
   },
   {
    "id": "wel",
    "name": "Welsh Water (Dŵr Cymru)",
-   "rule": "Yes: 24 months",
-   "read_in": "its website, read 26 December 2026",
+   "rule": "Yes: 24 months, or longer by your bills",
+   "read_in": "its website and 2026-27 scheme",
    "source": "https://contact.dwrcymru.com/en/online-services/request-to-revert-back-to-unmeasured-charges"
   },
   {
@@ -155,8 +155,8 @@
   {
    "id": "yor",
    "name": "Yorkshire Water",
-   "rule": "Yes: 24 months",
-   "read_in": "its website, read 26 December 2026",
+   "rule": "Yes: 24 months, or longer by your bills",
+   "read_in": "its website and 2026-27 scheme",
    "source": "https://www.yorkshirewater.com/bill-account/water-meters/request-a-meter/"
   },
   {

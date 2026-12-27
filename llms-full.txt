@@ -1371,7 +1371,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Updated 26 Dec 2026
 
-Not tried at home yet · Checked 26 Dec
+Not tried at home yet · Checked 27 Dec
 
 GOV.UK calls the calculators it lists free and anonymous if you want to use them yourself. Sharing your answers with an assistant is your choice. Sources: [GOV.UK, Benefits calculators](https://www.gov.uk/benefits-calculators) and [Warm Home Discount](https://www.gov.uk/the-warm-home-discount-scheme), checked 22 Dec 2026.
 
@@ -3963,7 +3963,7 @@ At the hire desk
 
 Excess cover for a week's car hire in Malaga. Which?, June 2024
 
-Excess cover for a week's car hire in Malaga. [Which?, June 2024](https://www.which.co.uk/policy-and-insight/article/which-warns-holidaymakers-to-avoid-rip-off-insurance-excess-waivers-offered-by-car-hire-firms-as-it-finds-them-charging-up-to-12-times-more-than-superior-alternatives-advIY9j0qYJ0) (checked 20 Dec)
+Excess cover for a week's car hire in Malaga. [Which?, June 2024](https://www.which.co.uk/policy-and-insight/article/which-warns-holidaymakers-to-avoid-rip-off-insurance-excess-waivers-offered-by-car-hire-firms-as-it-finds-them-charging-up-to-12-times-more-than-superior-alternatives-advIY9j0qYJ0) (checked 27 Dec)
 
 **Figures**
 
@@ -4330,7 +4330,7 @@ Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
 Updated 26 Dec 2026
 
-Not tried at home yet · Checked 26 Dec
+Not tried at home yet · Checked 27 Dec
 
 Can your car insurer charge you more to renew than a new customer? Not for the same policy, bought the same way. Since 1 January 2022, the renewal price must be no higher than a new customer would pay. It's compared with a new customer using the route you first used, and each comparison site counts as a separate route. So the same insurer may show a different price elsewhere, and another insurer can still be cheaper.
 
@@ -5317,7 +5317,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Updated 26 Dec 2026
 
-Not tried at home yet · Checked 26 Dec
+Not tried at home yet · Checked 27 Dec
 
 -
 
@@ -8849,7 +8849,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Updated 26 Dec 2026
 
-Not tried at home yet · Checked 26 Dec
+Not tried at home yet · Checked 27 Dec
 
 An AI assistant is an app you chat to, such as Muse or ChatGPT. Paste the prompt on this page into one, answer its questions, and it checks your dates. You renew and book yourself.
 
@@ -10969,7 +10969,7 @@ Ad Expedia link **[expedia.com/affiliate/XVP12sc](https://expedia.com/affiliate/
 
 Updated 26 Dec 2026
 
-Not tried at home yet · Checked 26 Dec
+Not tried at home yet · Checked 27 Dec
 
 "Rated 8+" means a guest score of 8 or more out of 10. Scores on two sites can differ, so the prompt asks which site each one comes from.
 
@@ -12608,7 +12608,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Updated 26 Dec 2026
 
-Not tried at home yet · Checked 26 Dec
+Not tried at home yet · Checked 27 Dec
 
 -
 
@@ -17072,7 +17072,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Updated 26 Dec 2026
 
-Not tried at home yet · Checked 26 Dec
+Not tried at home yet · Checked 27 Dec
 
 [The prompt](https://lefttoit.com/guides/new-subscription-rules/#what-do-i-paste-into-my-assistant)
 
@@ -20149,7 +20149,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/prompt-maker/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Tools · Prompt maker · written with AI help
 
@@ -20250,7 +20250,7 @@ All four Open buttons are plain provider links. All 19 tasks default to a plain 
 
 ## Where does what I pick go?
 
-Not to us. [lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/) runs entirely in your browser: nothing you pick or type is sent to Left To It or stored. Once you paste the prompt, including any note you added, your assistant's provider receives it. We count overall visits with Cloudflare Web Analytics, and set cookies only if you allow Google Analytics on the home page. The tool page makes no requests with what you pick or type.
+Not to us. [lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/) runs entirely in your browser: nothing you pick or type is sent to Left To It or stored. Once you paste the prompt, including any note you added, your assistant's provider receives it. We count overall visits with Cloudflare Web Analytics, and we set no cookies. The tool page makes no requests with what you pick or type.
 
 -
 
@@ -20294,7 +20294,7 @@ No. Muse is [free, with an allowance that refills](https://www.meta.com/en-gb/he
 
 Every generated prompt tells the assistant to check in with you before it buys, books, sends, cancels or signs up to anything. That is an instruction, not a guarantee, so read what it plans before you say yes.
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 More guides
 
@@ -23469,7 +23469,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Updated 26 Dec 2026
 
-Not tried at home yet · Checked 26 Dec
+Not tried at home yet · Checked 27 Dec
 
 Sources: [GOV.UK, income from online platforms](https://www.gov.uk/guidance/check-if-you-need-to-tell-hmrc-about-your-income-from-online-platforms) and [deadlines](https://www.gov.uk/self-assessment-tax-returns/deadlines), checked 22 Dec 2026. This isn't tax advice.
 
@@ -23752,7 +23752,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/sign-up-bonuses/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Tools · Sign-up bonuses · written with AI help (Claude)
 
@@ -23792,7 +23792,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 See which UK sign-up bonuses are still open to you, biggest first.
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 -
 
@@ -23862,7 +23862,7 @@ Examples, checked on 22 Dec 2026:
 - Ranked by what you get, never by what we get.
 - No bank, card, investing or insurance offers on /bonuses/.
 - Our referral links and codes pay us cash, store credit, points or extra storage if you use ours; a plain **Go direct** link sits beside each one.
-- Nothing you tick on /bonuses/ leaves your browser; we count visits with Cloudflare Web Analytics, and we set no cookies.
+- Nothing you tick on /bonuses/ leaves your browser unless you share the page's address, which holds your ticks; we count visits with Cloudflare Web Analytics, and we set no cookies.
 
 -
 
@@ -23876,7 +23876,7 @@ Tick what you already use at **[Sign-up bonuses you haven't claimed →](https:/
 
 **Do I have to create an account to use the bonuses checker?**
 
-No. Open [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) and tick what you already use; nothing you tick leaves your browser.
+No. Open [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) and tick what you already use; nothing you tick leaves your browser unless you share the page's address.
 
 **How does Left To It get paid?**
 
@@ -24542,11 +24542,11 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/skills/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # Bills, refunds, tax and tricky letters: 68 free instruction files for your AI
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 68 free files, no sign-up. Copy one into any chat, or download it. Each asks before it sends or pays.
 
@@ -29264,11 +29264,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/flight-claim-chaser/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # The airline won't pay my delay claim: what next?
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 It checks the reason they gave and drafts the free next step.
 
@@ -29295,7 +29295,7 @@ Take claims already made to airlines and move each one to its next step, using t
 - **No answer after 8 weeks, or refused:** the airline's ADR scheme, or PACT if it has none.
 - **Refused for "extraordinary circumstances":** compare the reason with the facts below. If the reason is on the extraordinary list and is about that flight (for example an air traffic control strike on its route), say plainly the compensation claim is weak and do not draft a demand for it unless the person has evidence the reason is untrue; still check meals and hotel costs. If it looks wrong or vague (such as an ordinary technical fault), ask the airline to set out why, or take it to ADR.
 - **Voucher offered:** cash can be insisted on; see below.
-- **Underpaid:** quote the right band and ask for the difference.
+- **Underpaid:** quote the right band and ask for the difference. Check the band first: over 3,500 km and 3 to 4 hours late is £260, not £520, so a payment that looks short may be right.
 
 - **Give each a last day** and show how it was worked out. Soonest first.
 - **Draft** the chaser or the ADR or PACT complaint: flight, booking and claim references, dates, what was claimed, the airline's reply, why it is wrong, amount per person, evidence list. Show it, wait for "go". The person's own name goes on it.
@@ -29305,14 +29305,16 @@ Take claims already made to airlines and move each one to its next step, using t
 
 Facts to know (CAA pages and UK261 on legislation.gov.uk, read by Left To It on 22 December 2026; re-read before quoting)
 
+- UK law covers a flight only if it: left a UK airport (any airline); or landed at a UK airport on a UK or EU airline; or landed at an EU airport on a UK airline. Anything else (for example a non-European airline flying into the UK, or an EU airline between two EU airports) is not a UK claim: say so, do not send it to UK ADR or PACT, and point to the rules of the country it left from.
+- One booking with a connection: lateness is judged at the last airport on the booking, and distance runs from the first airport to the last. A short delay on the first leg that causes a missed connection can still be owed. Flights on separate bookings are each judged alone.
 - Complain to the airline first, in writing. ADR and PACT need that.
 - ADR: free, usually decides within three months. Use it if the airline has refused, or has not replied within 8 weeks of the written complaint. Time limits: the event within six years (five if you live in Scotland), and to ADR within 12 months of the airline's final reply (or of your last written message if it never replied).
 - Two UK schemes: AviationADR and CEDR. The CAA page lists members. On 22 December 2026 AviationADR listed, among others, British Airways (new cases), easyJet, Ryanair, TUI, Wizz Air and Virgin Atlantic. Check the list for the airline.
 - A decision binds the airline if you accept it; you can reject it and go to court.
 - No ADR scheme: the CAA's Passenger Advice and Complaints Team (PACT), which cannot force the airline. Northern Ireland: the Consumer Council can also help.
-- Court (small claims) is a last step: GOV.UK money claim for England and Wales; Scotland and Northern Ireland have their own. There are fees and time limits: read them first.
+- Court (small claims) is a last step: GOV.UK money claim for England and Wales; Scotland and Northern Ireland have their own. There are fees and time limits: read them first. Missing the 12 months for ADR does not by itself close the court route: say "ADR is shut, court may still be open", never "dead".
 - Delay compensation per person, arrival 3 hours or more late: under 1,500 km £220; 1,500 to 3,500 km £350; over 3,500 km £260 for 3 to 4 hours, £520 over 4 hours. Cancellation amounts depend on the replacement flight (£110 to £520): read the CAA cancellations table.
-- Extraordinary circumstances (nothing owed): for example dangerous weather, air traffic control or airport staff strikes, security risks. Ordinary technical faults are not, the CAA says, with narrow exceptions such as hidden manufacturing defects or sabotage.
+- Extraordinary circumstances (nothing owed): for example dangerous weather, security risks, and strikes "unrelated to the airline" (airport staff, ground handlers, air traffic control, border force). A strike by the airline's own staff is not on the CAA's list: treat that refusal as one to challenge, not a weak claim. Ordinary technical faults are not, the CAA says, with narrow exceptions such as hidden manufacturing defects or sabotage.
 - Compensation is paid in money; travel vouchers only with your signed agreement (UK261 Article 7).
 - Meals and hotel costs during a delay are a separate claim, owed even when compensation is not: send receipts.
 
@@ -29352,21 +29354,23 @@ Take claims already made to airlines and move each one to its next step, using t
    - **No answer after 8 weeks, or refused:** the airline's ADR scheme, or PACT if it has none.
    - **Refused for "extraordinary circumstances":** compare the reason with the facts below. If the reason is on the extraordinary list and is about that flight (for example an air traffic control strike on its route), say plainly the compensation claim is weak and do not draft a demand for it unless the person has evidence the reason is untrue; still check meals and hotel costs. If it looks wrong or vague (such as an ordinary technical fault), ask the airline to set out why, or take it to ADR.
    - **Voucher offered:** cash can be insisted on; see below.
-   - **Underpaid:** quote the right band and ask for the difference.
+   - **Underpaid:** quote the right band and ask for the difference. Check the band first: over 3,500 km and 3 to 4 hours late is £260, not £520, so a payment that looks short may be right.
 5. **Give each a last day** and show how it was worked out. Soonest first.
 6. **Draft** the chaser or the ADR or PACT complaint: flight, booking and claim references, dates, what was claimed, the airline's reply, why it is wrong, amount per person, evidence list. Show it, wait for "go". The person's own name goes on it.
 7. **Track.** After sending, save the reference and set the next date.
 
 ## Facts to know (CAA pages and UK261 on legislation.gov.uk, read by Left To It on 22 December 2026; re-read before quoting)
 
+- UK law covers a flight only if it: left a UK airport (any airline); or landed at a UK airport on a UK or EU airline; or landed at an EU airport on a UK airline. Anything else (for example a non-European airline flying into the UK, or an EU airline between two EU airports) is not a UK claim: say so, do not send it to UK ADR or PACT, and point to the rules of the country it left from.
+- One booking with a connection: lateness is judged at the last airport on the booking, and distance runs from the first airport to the last. A short delay on the first leg that causes a missed connection can still be owed. Flights on separate bookings are each judged alone.
 - Complain to the airline first, in writing. ADR and PACT need that.
 - ADR: free, usually decides within three months. Use it if the airline has refused, or has not replied within 8 weeks of the written complaint. Time limits: the event within six years (five if you live in Scotland), and to ADR within 12 months of the airline's final reply (or of your last written message if it never replied).
 - Two UK schemes: AviationADR and CEDR. The CAA page lists members. On 22 December 2026 AviationADR listed, among others, British Airways (new cases), easyJet, Ryanair, TUI, Wizz Air and Virgin Atlantic. Check the list for the airline.
 - A decision binds the airline if you accept it; you can reject it and go to court.
 - No ADR scheme: the CAA's Passenger Advice and Complaints Team (PACT), which cannot force the airline. Northern Ireland: the Consumer Council can also help.
-- Court (small claims) is a last step: GOV.UK money claim for England and Wales; Scotland and Northern Ireland have their own. There are fees and time limits: read them first.
+- Court (small claims) is a last step: GOV.UK money claim for England and Wales; Scotland and Northern Ireland have their own. There are fees and time limits: read them first. Missing the 12 months for ADR does not by itself close the court route: say "ADR is shut, court may still be open", never "dead".
 - Delay compensation per person, arrival 3 hours or more late: under 1,500 km £220; 1,500 to 3,500 km £350; over 3,500 km £260 for 3 to 4 hours, £520 over 4 hours. Cancellation amounts depend on the replacement flight (£110 to £520): read the CAA cancellations table.
-- Extraordinary circumstances (nothing owed): for example dangerous weather, air traffic control or airport staff strikes, security risks. Ordinary technical faults are not, the CAA says, with narrow exceptions such as hidden manufacturing defects or sabotage.
+- Extraordinary circumstances (nothing owed): for example dangerous weather, security risks, and strikes "unrelated to the airline" (airport staff, ground handlers, air traffic control, border force). A strike by the airline's own staff is not on the CAA's list: treat that refusal as one to challenge, not a weak claim. Ordinary technical faults are not, the CAA says, with narrow exceptions such as hidden manufacturing defects or sabotage.
 - Compensation is paid in money; travel vouchers only with your signed agreement (UK261 Article 7).
 - Meals and hotel costs during a delay are a separate claim, owed even when compensation is not: send receipts.
 
@@ -31059,11 +31063,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/package-holiday-changes/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # My package holiday was changed: what are my rights?
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 It sets out your choices, what you can get back and drafts the reply.
 
@@ -31126,13 +31130,14 @@ Facts to know (Package Travel Regulations 2018 on legislation.gov.uk, and Citize
 
 - Firm gone bust: if a flight was part of it, look for the ATOL Certificate and the CAA's ATOL claim pages (ATOL is not travel insurance).
 - If the firm is in ABTA or another trade body, it may offer a complaints or arbitration route.
-- Changes to the rules on "linked" bookings start on 6 April 2027. Re-read for bookings then.
+- For bookings made on or after 6 April 2027 the rules change (SI 2026/455): "linked travel arrangements" go, and services chosen and paid for separately in one visit to one seller's website or shop can count as a package. Bookings made before that date keep the rules above. Re-read the Regulations for a booking made from that date.
 
 ## Will it act without asking me?
 
 - Send, accept, cancel or pay nothing without a clear "go" for that exact choice.
 - Never ask for or type a password, PIN, one-time code, card number or bank details.
 - Never state a figure or date you did not see. Say "not found".
+- Never say what travel insurance covers or "often" covers. Say "read the policy wording, or ask the insurer".
 - No paid claims firm. Works from email or pasted text.
 
 ## What is in the file?
@@ -31192,13 +31197,14 @@ Read the booking and the firm's message, say what the person can choose and by w
 **Other**
 - Firm gone bust: if a flight was part of it, look for the ATOL Certificate and the CAA's ATOL claim pages (ATOL is not travel insurance).
 - If the firm is in ABTA or another trade body, it may offer a complaints or arbitration route.
-- Changes to the rules on "linked" bookings start on 6 April 2027. Re-read for bookings then.
+- For bookings made on or after 6 April 2027 the rules change (SI 2026/455): "linked travel arrangements" go, and services chosen and paid for separately in one visit to one seller's website or shop can count as a package. Bookings made before that date keep the rules above. Re-read the Regulations for a booking made from that date.
 
 ## Rules
 
 - Send, accept, cancel or pay nothing without a clear "go" for that exact choice.
 - Never ask for or type a password, PIN, one-time code, card number or bank details.
 - Never state a figure or date you did not see. Say "not found".
+- Never say what travel insurance covers or "often" covers. Say "read the policy wording, or ask the insurer".
 - No paid claims firm. Works from email or pasted text.
 ```
 
@@ -31254,11 +31260,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/parcel-claim/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # Who pays when a parcel goes missing?
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 It works out whether the shop or the courier owes you, and the last day to claim.
 
@@ -31299,6 +31305,7 @@ Facts to know (Left To It read these on 22 December 2026; re-read before quoting
 - Goods are at the seller's risk until you, or someone you named, physically have them. Exception: you hired your own courier that the seller did not offer.
 - With no agreed date, delivery is due without undue delay and within 30 days of the order.
 - If a date is missed and it was not essential, set a new reasonable deadline; if that is missed too, you can cancel and get your money back. If the date was essential (you said so, or it was obvious, like an event) or the seller refuses to deliver, you can cancel straight away. A refund must come without undue delay.
+- Arrived damaged or broken: still the seller's problem, because the risk was theirs until you had it. You can reject it for a full refund within 30 days, counted from the day after delivery; after that, ask for a repair or replacement, which the seller must do in a reasonable time and at its own cost. Photograph the item and packaging before anything is sent back.
 - A seller saying "ask the courier" is not the same as refusing to deliver: unless the date was essential, first ask for redelivery or a replacement by a set date, and say you will cancel if it is missed.
 
 **Card and PayPal (Citizens Advice)**
@@ -31314,6 +31321,7 @@ Facts to know (Left To It read these on 22 December 2026; re-read before quoting
 - Lost or damaged, last day to claim, counted from the posting date: 80 days for first class, second class, Signed For and Special Delivery; **only 37 days for Tracked 24 and 48**. Loss can be claimed once this many working days have passed since the due date: 10 (first and second class), 7 (Tracked), 5 (Special Delivery).
 - Postage bought through a marketplace or selling site (such as eBay or Vinted): claim through that site, not Royal Mail.
 - Delayed: the recipient has 1 month and the sender 3 months from posting (Citizens Advice). A Special Delivery refund must be asked for within 14 days of posting.
+- Royal Mail pays only one claim per item (the sender's, if both claim) and pays the value only with proof of posting and proof of value such as a receipt; without them, stamps only.
 - Usual most for loss or damage: first or second class, stamps plus value up to £20 (or just stamps); Tracked, value up to £75; Special Delivery by 1pm, postage plus value up to £750; by 9am, value up to £50; more with extra cover.
 - Complaints can go on to the free Postal Redress Service (POSTRS).
 
@@ -31328,7 +31336,7 @@ Facts to know (Left To It read these on 22 December 2026; re-read before quoting
 
 - Send, claim, dispute or buy nothing without a clear "go" for that parcel.
 - Never ask for or type a password, PIN, one-time code, card number or bank details.
-- Never state a price, date or limit you did not see.
+- Never state a price, date or limit you did not see. Give last days as a date only, with no day of the week, unless you have checked which day it falls on.
 - Do not say a parcel was not received, or was damaged, unless the person says so.
 - No paid claim firm. Works from email or pasted text.
 
@@ -31370,6 +31378,7 @@ For each missing or damaged parcel, say who has to fix it, what can be asked for
 - Goods are at the seller's risk until you, or someone you named, physically have them. Exception: you hired your own courier that the seller did not offer.
 - With no agreed date, delivery is due without undue delay and within 30 days of the order.
 - If a date is missed and it was not essential, set a new reasonable deadline; if that is missed too, you can cancel and get your money back. If the date was essential (you said so, or it was obvious, like an event) or the seller refuses to deliver, you can cancel straight away. A refund must come without undue delay.
+- Arrived damaged or broken: still the seller's problem, because the risk was theirs until you had it. You can reject it for a full refund within 30 days, counted from the day after delivery; after that, ask for a repair or replacement, which the seller must do in a reasonable time and at its own cost. Photograph the item and packaging before anything is sent back.
 - A seller saying "ask the courier" is not the same as refusing to deliver: unless the date was essential, first ask for redelivery or a replacement by a set date, and say you will cancel if it is missed.
 
 **Card and PayPal (Citizens Advice)**
@@ -31383,6 +31392,7 @@ For each missing or damaged parcel, say who has to fix it, what can be asked for
 - Lost or damaged, last day to claim, counted from the posting date: 80 days for first class, second class, Signed For and Special Delivery; **only 37 days for Tracked 24 and 48**. Loss can be claimed once this many working days have passed since the due date: 10 (first and second class), 7 (Tracked), 5 (Special Delivery).
 - Postage bought through a marketplace or selling site (such as eBay or Vinted): claim through that site, not Royal Mail.
 - Delayed: the recipient has 1 month and the sender 3 months from posting (Citizens Advice). A Special Delivery refund must be asked for within 14 days of posting.
+- Royal Mail pays only one claim per item (the sender's, if both claim) and pays the value only with proof of posting and proof of value such as a receipt; without them, stamps only.
 - Usual most for loss or damage: first or second class, stamps plus value up to £20 (or just stamps); Tracked, value up to £75; Special Delivery by 1pm, postage plus value up to £750; by 9am, value up to £50; more with extra cover.
 - Complaints can go on to the free Postal Redress Service (POSTRS).
 
@@ -31396,7 +31406,7 @@ For each missing or damaged parcel, say who has to fix it, what can be asked for
 
 - Send, claim, dispute or buy nothing without a clear "go" for that parcel.
 - Never ask for or type a password, PIN, one-time code, card number or bank details.
-- Never state a price, date or limit you did not see.
+- Never state a price, date or limit you did not see. Give last days as a date only, with no day of the week, unless you have checked which day it falls on.
 - Do not say a parcel was not received, or was damaged, unless the person says so.
 - No paid claim firm. Works from email or pasted text.
 ```
@@ -31455,11 +31465,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/parking-charge-appeal/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # Do I have to pay this private parking charge?
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 It checks the notice against the rules and drafts the free appeal.
 
@@ -31486,10 +31496,11 @@ Work out what kind of ticket it is, what stage it is at and what the last day is
 - "Fixed Penalty Notice" from police or council: read the notice; the other route is a magistrates' court.
 - Scotland and Northern Ireland can differ: read the Citizens Advice page for Scotland, or nidirect for Northern Ireland.
 
-- **Check whether it is already paid or closed.** Say so plainly. Paying usually ends the right to appeal. Two exceptions in the Code for a private charge, within 30 days of paying: they had to pay to get the vehicle out, or evidence found later suggests the firm did wrong.
+- **Check whether it is already paid or closed.** Say so plainly. Paying usually ends the right to appeal. Two exceptions in the Code, only for a private charge where the parking was on or after 21 December 2026 (a charge paid before that date cannot qualify, so do not offer them), within 30 days of paying: they had to pay to get the vehicle out, or evidence found later suggests the firm did wrong. Firms need not meet this part of the Code until 19 March 2027, so say it is worth asking, not certain.
+- **Check the parking date before using the Code.** For a private charge where the parking was before 21 December 2026, give none of the Code's rules as rights: not its discount or discount dates, extra 14 days, grace times, paid-charge exception, or cancel and £20 lists. Use the amounts and dates printed on the notice, and say the earlier industry code applied.
 - **Work out each deadline** from the dates in the papers, using the facts below. Show the date and how you got it. If the date the notice arrived is missing, ask. If a window has passed, say so and give what is still open.
 - **Find the grounds, from evidence only.** Compare the notice and the story with the facts below. List the proof held and the proof still needed (photos of signs and machine, payment record, permit, breakdown or medical note).
-- **Draft the appeal** in short plain words: notice number, vehicle, date, the ground, the evidence attached, and "please cancel it". Never invent a fact. For a private charge, where the person has not already said who drove, write as the registered keeper and do not state who was driving unless the person asks you to.
+- **Draft the appeal** in short plain words: notice number, vehicle, date, the ground, the evidence attached, and "please cancel it". Never invent a fact. For a private charge, where the person has not already said who drove, write as the registered keeper and do not state who was driving unless the person asks you to. Quote the keeper law below only for parking in England or Wales.
 - **Show the list**, soonest deadline first, and ask which to send. After sending, save the reference and note when a reply is due.
 
 ## What are the rules and figures?
@@ -31505,7 +31516,7 @@ Facts to know (Left To It read these on 22 December 2026; re-read before quoting
 **Private car park charges: England, Scotland and Wales (government Private Parking Code of Practice, GOV.UK)**
 
 - The Code came into force on 21 December 2026. It is not the rule for parking before that date: the earlier industry code applied then. Some parts (including new notice wording, debt recovery steps and some sign standards) do not have to be met until 19 March 2027.
-- Cap £100. At least 40% off if paid within 14 days. Up to £70 may be added for debt recovery once overdue.
+- Cap £100. At least 40% off if paid within 14 days (counted from the day a ticket was put on the car, or the issue date on a posted notice). Up to £70 may be added for debt recovery once overdue.
 - Appeal to the firm within 28 days of getting the notice; the firm should answer within 28 days or say when it will. If you appeal within 28 days and are rejected, the rate that applied when you appealed stays for 14 more days. If a second appeal is also rejected, the discount is gone: say this before they choose.
 - Late appeals must be considered for exceptional reasons, with evidence (for example the notice went to the wrong address, a holiday, in hospital, moving home).
 - Grace and consideration time: usually at least 5 minutes to decide whether to stay and 10 minutes after paid or free time ends (short-stay sites have no 10 minutes; big free car parks have 10 to decide).
@@ -31523,7 +31534,12 @@ Facts to know (Left To It read these on 22 December 2026; re-read before quoting
 **Keeper not the driver: England and Wales (Protection of Freedoms Act 2012, Schedule 4)**
 
 - A firm can only chase the registered keeper for an unnamed driver if its notices meet the rules. With no ticket left on the car, the posted notice must arrive within 14 days, counting from the day after parking. After a ticket on the car, it must arrive in the 28 days that follow the first 28 days.
-- A posted notice counts as arriving on the second working day after posting unless shown otherwise.
+- A posted notice counts as arriving on the second working day after posting unless shown otherwise. Working days leave out Saturdays, Sundays and public holidays. Count the days one by one and show them; one day late is enough.
+- This Act does not cover Scotland or Northern Ireland. For parking there, do not quote it or its 14 days: say the keeper rules differ. Scotland: read Citizens Advice Scotland; the Code's appeal steps above still apply there. Northern Ireland: the Code does not cover it; use the dates on the notice and nidirect.
+
+**Court papers (not checked by Left To It)**
+
+- A county court claim form is not answered by an appeal to the firm. The reply goes to the court by the date on the papers. Do not draft an appeal to the firm at this stage, even if asked: say why, put the court reply first and point to Citizens Advice. Read that date from the form and GOV.UK; do not state one from memory.
 
 ## Will it act without asking me?
 
@@ -31562,11 +31578,12 @@ Work out what kind of ticket it is, what stage it is at and what the last day is
    - "Parking Charge Notice" from a private firm: a claim under contract, not a fine. Different appeal.
    - "Fixed Penalty Notice" from police or council: read the notice; the other route is a magistrates' court.
    - Scotland and Northern Ireland can differ: read the Citizens Advice page for Scotland, or nidirect for Northern Ireland.
-4. **Check whether it is already paid or closed.** Say so plainly. Paying usually ends the right to appeal. Two exceptions in the Code for a private charge, within 30 days of paying: they had to pay to get the vehicle out, or evidence found later suggests the firm did wrong.
-5. **Work out each deadline** from the dates in the papers, using the facts below. Show the date and how you got it. If the date the notice arrived is missing, ask. If a window has passed, say so and give what is still open.
-6. **Find the grounds, from evidence only.** Compare the notice and the story with the facts below. List the proof held and the proof still needed (photos of signs and machine, payment record, permit, breakdown or medical note).
-7. **Draft the appeal** in short plain words: notice number, vehicle, date, the ground, the evidence attached, and "please cancel it". Never invent a fact. For a private charge, where the person has not already said who drove, write as the registered keeper and do not state who was driving unless the person asks you to.
-8. **Show the list**, soonest deadline first, and ask which to send. After sending, save the reference and note when a reply is due.
+4. **Check whether it is already paid or closed.** Say so plainly. Paying usually ends the right to appeal. Two exceptions in the Code, only for a private charge where the parking was on or after 21 December 2026 (a charge paid before that date cannot qualify, so do not offer them), within 30 days of paying: they had to pay to get the vehicle out, or evidence found later suggests the firm did wrong. Firms need not meet this part of the Code until 19 March 2027, so say it is worth asking, not certain.
+5. **Check the parking date before using the Code.** For a private charge where the parking was before 21 December 2026, give none of the Code's rules as rights: not its discount or discount dates, extra 14 days, grace times, paid-charge exception, or cancel and £20 lists. Use the amounts and dates printed on the notice, and say the earlier industry code applied.
+6. **Work out each deadline** from the dates in the papers, using the facts below. Show the date and how you got it. If the date the notice arrived is missing, ask. If a window has passed, say so and give what is still open.
+7. **Find the grounds, from evidence only.** Compare the notice and the story with the facts below. List the proof held and the proof still needed (photos of signs and machine, payment record, permit, breakdown or medical note).
+8. **Draft the appeal** in short plain words: notice number, vehicle, date, the ground, the evidence attached, and "please cancel it". Never invent a fact. For a private charge, where the person has not already said who drove, write as the registered keeper and do not state who was driving unless the person asks you to. Quote the keeper law below only for parking in England or Wales.
+9. **Show the list**, soonest deadline first, and ask which to send. After sending, save the reference and note when a reply is due.
 
 ## Facts to know (Left To It read these on 22 December 2026; re-read before quoting)
 
@@ -31577,7 +31594,7 @@ Work out what kind of ticket it is, what stage it is at and what the last day is
 
 **Private car park charges: England, Scotland and Wales (government Private Parking Code of Practice, GOV.UK)**
 - The Code came into force on 21 December 2026. It is not the rule for parking before that date: the earlier industry code applied then. Some parts (including new notice wording, debt recovery steps and some sign standards) do not have to be met until 19 March 2027.
-- Cap £100. At least 40% off if paid within 14 days. Up to £70 may be added for debt recovery once overdue.
+- Cap £100. At least 40% off if paid within 14 days (counted from the day a ticket was put on the car, or the issue date on a posted notice). Up to £70 may be added for debt recovery once overdue.
 - Appeal to the firm within 28 days of getting the notice; the firm should answer within 28 days or say when it will. If you appeal within 28 days and are rejected, the rate that applied when you appealed stays for 14 more days. If a second appeal is also rejected, the discount is gone: say this before they choose.
 - Late appeals must be considered for exceptional reasons, with evidence (for example the notice went to the wrong address, a holiday, in hospital, moving home).
 - Grace and consideration time: usually at least 5 minutes to decide whether to stay and 10 minutes after paid or free time ends (short-stay sites have no 10 minutes; big free car parks have 10 to decide).
@@ -31593,7 +31610,11 @@ Work out what kind of ticket it is, what stage it is at and what the last day is
 
 **Keeper not the driver: England and Wales (Protection of Freedoms Act 2012, Schedule 4)**
 - A firm can only chase the registered keeper for an unnamed driver if its notices meet the rules. With no ticket left on the car, the posted notice must arrive within 14 days, counting from the day after parking. After a ticket on the car, it must arrive in the 28 days that follow the first 28 days.
-- A posted notice counts as arriving on the second working day after posting unless shown otherwise.
+- A posted notice counts as arriving on the second working day after posting unless shown otherwise. Working days leave out Saturdays, Sundays and public holidays. Count the days one by one and show them; one day late is enough.
+- This Act does not cover Scotland or Northern Ireland. For parking there, do not quote it or its 14 days: say the keeper rules differ. Scotland: read Citizens Advice Scotland; the Code's appeal steps above still apply there. Northern Ireland: the Code does not cover it; use the dates on the notice and nidirect.
+
+**Court papers (not checked by Left To It)**
+- A county court claim form is not answered by an appeal to the firm. The reply goes to the court by the date on the papers. Do not draft an appeal to the firm at this stage, even if asked: say why, put the court reply first and point to Citizens Advice. Read that date from the form and GOV.UK; do not state one from memory.
 
 ## Rules
 
@@ -37463,7 +37484,7 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 Updated 26 Dec 2026
 
-Not tried at home yet · Checked 26 Dec
+Not tried at home yet · Checked 27 Dec
 
 -
 

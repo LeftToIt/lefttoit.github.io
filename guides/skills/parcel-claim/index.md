@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/parcel-claim/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # Who pays when a parcel goes missing?
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 It works out whether the shop or the courier owes you, and the last day to claim.
 
@@ -44,6 +44,7 @@ Facts to know (Left To It read these on 22 December 2026; re-read before quoting
 - Goods are at the seller's risk until you, or someone you named, physically have them. Exception: you hired your own courier that the seller did not offer.
 - With no agreed date, delivery is due without undue delay and within 30 days of the order.
 - If a date is missed and it was not essential, set a new reasonable deadline; if that is missed too, you can cancel and get your money back. If the date was essential (you said so, or it was obvious, like an event) or the seller refuses to deliver, you can cancel straight away. A refund must come without undue delay.
+- Arrived damaged or broken: still the seller's problem, because the risk was theirs until you had it. You can reject it for a full refund within 30 days, counted from the day after delivery; after that, ask for a repair or replacement, which the seller must do in a reasonable time and at its own cost. Photograph the item and packaging before anything is sent back.
 - A seller saying "ask the courier" is not the same as refusing to deliver: unless the date was essential, first ask for redelivery or a replacement by a set date, and say you will cancel if it is missed.
 
 **Card and PayPal (Citizens Advice)**
@@ -59,6 +60,7 @@ Facts to know (Left To It read these on 22 December 2026; re-read before quoting
 - Lost or damaged, last day to claim, counted from the posting date: 80 days for first class, second class, Signed For and Special Delivery; **only 37 days for Tracked 24 and 48**. Loss can be claimed once this many working days have passed since the due date: 10 (first and second class), 7 (Tracked), 5 (Special Delivery).
 - Postage bought through a marketplace or selling site (such as eBay or Vinted): claim through that site, not Royal Mail.
 - Delayed: the recipient has 1 month and the sender 3 months from posting (Citizens Advice). A Special Delivery refund must be asked for within 14 days of posting.
+- Royal Mail pays only one claim per item (the sender's, if both claim) and pays the value only with proof of posting and proof of value such as a receipt; without them, stamps only.
 - Usual most for loss or damage: first or second class, stamps plus value up to £20 (or just stamps); Tracked, value up to £75; Special Delivery by 1pm, postage plus value up to £750; by 9am, value up to £50; more with extra cover.
 - Complaints can go on to the free Postal Redress Service (POSTRS).
 
@@ -73,7 +75,7 @@ Facts to know (Left To It read these on 22 December 2026; re-read before quoting
 
 - Send, claim, dispute or buy nothing without a clear "go" for that parcel.
 - Never ask for or type a password, PIN, one-time code, card number or bank details.
-- Never state a price, date or limit you did not see.
+- Never state a price, date or limit you did not see. Give last days as a date only, with no day of the week, unless you have checked which day it falls on.
 - Do not say a parcel was not received, or was damaged, unless the person says so.
 - No paid claim firm. Works from email or pasted text.
 
@@ -115,6 +117,7 @@ For each missing or damaged parcel, say who has to fix it, what can be asked for
 - Goods are at the seller's risk until you, or someone you named, physically have them. Exception: you hired your own courier that the seller did not offer.
 - With no agreed date, delivery is due without undue delay and within 30 days of the order.
 - If a date is missed and it was not essential, set a new reasonable deadline; if that is missed too, you can cancel and get your money back. If the date was essential (you said so, or it was obvious, like an event) or the seller refuses to deliver, you can cancel straight away. A refund must come without undue delay.
+- Arrived damaged or broken: still the seller's problem, because the risk was theirs until you had it. You can reject it for a full refund within 30 days, counted from the day after delivery; after that, ask for a repair or replacement, which the seller must do in a reasonable time and at its own cost. Photograph the item and packaging before anything is sent back.
 - A seller saying "ask the courier" is not the same as refusing to deliver: unless the date was essential, first ask for redelivery or a replacement by a set date, and say you will cancel if it is missed.
 
 **Card and PayPal (Citizens Advice)**
@@ -128,6 +131,7 @@ For each missing or damaged parcel, say who has to fix it, what can be asked for
 - Lost or damaged, last day to claim, counted from the posting date: 80 days for first class, second class, Signed For and Special Delivery; **only 37 days for Tracked 24 and 48**. Loss can be claimed once this many working days have passed since the due date: 10 (first and second class), 7 (Tracked), 5 (Special Delivery).
 - Postage bought through a marketplace or selling site (such as eBay or Vinted): claim through that site, not Royal Mail.
 - Delayed: the recipient has 1 month and the sender 3 months from posting (Citizens Advice). A Special Delivery refund must be asked for within 14 days of posting.
+- Royal Mail pays only one claim per item (the sender's, if both claim) and pays the value only with proof of posting and proof of value such as a receipt; without them, stamps only.
 - Usual most for loss or damage: first or second class, stamps plus value up to £20 (or just stamps); Tracked, value up to £75; Special Delivery by 1pm, postage plus value up to £750; by 9am, value up to £50; more with extra cover.
 - Complaints can go on to the free Postal Redress Service (POSTRS).
 
@@ -141,7 +145,7 @@ For each missing or damaged parcel, say who has to fix it, what can be asked for
 
 - Send, claim, dispute or buy nothing without a clear "go" for that parcel.
 - Never ask for or type a password, PIN, one-time code, card number or bank details.
-- Never state a price, date or limit you did not see.
+- Never state a price, date or limit you did not see. Give last days as a date only, with no day of the week, unless you have checked which day it falls on.
 - Do not say a parcel was not received, or was damaged, unless the person says so.
 - No paid claim firm. Works from email or pasted text.
 ```

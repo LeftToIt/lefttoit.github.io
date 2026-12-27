@@ -50,11 +50,12 @@ Read the booking and the firm's message, say what the person can choose and by w
 **Other**
 - Firm gone bust: if a flight was part of it, look for the ATOL Certificate and the CAA's ATOL claim pages (ATOL is not travel insurance).
 - If the firm is in ABTA or another trade body, it may offer a complaints or arbitration route.
-- Changes to the rules on "linked" bookings start on 6 April 2027. Re-read for bookings then.
+- For bookings made on or after 6 April 2027 the rules change (SI 2026/455): "linked travel arrangements" go, and services chosen and paid for separately in one visit to one seller's website or shop can count as a package. Bookings made before that date keep the rules above. Re-read the Regulations for a booking made from that date.
 
 ## Rules
 
 - Send, accept, cancel or pay nothing without a clear "go" for that exact choice.
 - Never ask for or type a password, PIN, one-time code, card number or bank details.
 - Never state a figure or date you did not see. Say "not found".
+- Never say what travel insurance covers or "often" covers. Say "read the policy wording, or ask the insurer".
 - No paid claims firm. Works from email or pasted text.

@@ -112,6 +112,8 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 - [Water meter: switch back?](https://lefttoit.com/water-meter-switch-back/): Whether, and until when, you can go back to unmetered water.
 - [Which network at home](https://lefttoit.com/which-network/): Which network works at home, then what it costs.
 - [Roaming or eSIM?](https://lefttoit.com/roaming-or-esim/): Holiday data: your network's roaming against a travel eSIM.
+- [What one use costs](https://lefttoit.com/appliance-cost/): What one use of your dryer, oven or heater costs.
+- [Subscription total](https://lefttoit.com/subscription-total/): What all your subscriptions cost you a year.
 
 ## More guides
 

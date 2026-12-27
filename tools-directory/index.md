@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/tools-directory/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # Tools
 
@@ -24,6 +24,8 @@ Updated: 2026-12-26
 - [Water meter: switch back? Whether, and until when, you can go back to unmetered water.](https://lefttoit.com/water-meter-switch-back/)
 - [Which network at home Which network works at home, then what it costs.](https://lefttoit.com/which-network/)
 - [Roaming or eSIM? Holiday data: your network's roaming against a travel eSIM.](https://lefttoit.com/roaming-or-esim/)
+- [What one use costs What one use of your dryer, oven or heater costs.](https://lefttoit.com/appliance-cost/)
+- [Subscription total What all your subscriptions cost you a year.](https://lefttoit.com/subscription-total/)
 
 ## Ask your own assistant
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/bonuses/
-Updated: 2026-12-23
+Updated: 2026-12-27
 
 # You could claim about £83 in sign-up bonuses
 
@@ -97,7 +97,7 @@ Tap what you have: this changes
 
 Mobile and eSIM deals count once in the total: the biggest one.
 
-Free from Left To It · Our referral links pay us and are marked · Nothing you tick leaves this page
+Free from Left To It · Our referral links pay us and are marked · Nothing you tick leaves this page unless you share its address
 
 -
 
@@ -505,7 +505,7 @@ No bank, card, investing or insurance offers here.
 
 Already have one? We read each firm's own rules on late codes and on referring a friend. Referring is between you and the firm: we earn nothing from it.
 
-We don't want your data: nothing you tick leaves this page.
+We don't want your data: nothing you tick leaves this page unless you share its address.
 
 ## Ask your own assistant
 

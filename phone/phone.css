@@ -78,6 +78,10 @@ details.more ul,details.more ol{padding-left:20px}
 .js-only{display:none}
 .js .js-only{display:block}
 .js .no-js{display:none}
+/* Show the form from the first paint, not once phone.js has loaded, so the page does not jump (26 Dec 2026). */
+@media (scripting:enabled){html:not(.js) .js-only{display:block}html:not(.js) .js-only[hidden],html:not(.js) .js-only:empty{display:none!important}
+/* The plain deals table stays, and comes first, until phone.js has run: if that file never loads, the deals are still there. */
+html:not(.js) section.checker .results{display:flex!important;flex-direction:column}html:not(.js) .results>.no-js{order:-1}}
 @media (max-width:860px){.two,.trio{grid-template-columns:1fr}.two>aside{grid-column:1;grid-row:2}.two .results{grid-row:3}.deal{grid-template-columns:1fr auto}.deal .data{grid-column:1}.deal .costcell{grid-column:1/-1}.deal .gocell{grid-column:2;grid-row:1}}
 @media (max-width:520px){h1{font-size:38px}.row,.calc{grid-template-columns:1fr}.best{grid-template-columns:1fr}.best .big{font-size:32px}main{padding:16px 12px 48px}.card,.best{padding:16px;border-radius:22px}}
 

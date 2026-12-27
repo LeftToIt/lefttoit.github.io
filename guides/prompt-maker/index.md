@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/prompt-maker/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Tools · Prompt maker · written with AI help
 
@@ -100,7 +100,7 @@ All four Open buttons are plain provider links. All 19 tasks default to a plain 
 
 ## Where does what I pick go?
 
-Not to us. [lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/) runs entirely in your browser: nothing you pick or type is sent to Left To It or stored. Once you paste the prompt, including any note you added, your assistant's provider receives it. We count overall visits with Cloudflare Web Analytics, and set cookies only if you allow Google Analytics on the home page. The tool page makes no requests with what you pick or type.
+Not to us. [lefttoit.com/prompt-maker/](https://lefttoit.com/prompt-maker/) runs entirely in your browser: nothing you pick or type is sent to Left To It or stored. Once you paste the prompt, including any note you added, your assistant's provider receives it. We count overall visits with Cloudflare Web Analytics, and we set no cookies. The tool page makes no requests with what you pick or type.
 
 -
 
@@ -144,7 +144,7 @@ No. Muse is [free, with an allowance that refills](https://www.meta.com/en-gb/he
 
 Every generated prompt tells the assistant to check in with you before it buys, books, sends, cancels or signs up to anything. That is an instruction, not a guarantee, so read what it plans before you say yes.
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 More guides
 

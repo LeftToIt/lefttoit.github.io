@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/water-meter-switch-back/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # Can you switch back from a water meter?
 
@@ -17,11 +17,11 @@ We don’t want your data: it stays in your browser.
 
 **The detail**
 
-Ask by then. Ask in writing. The meter stays: only the way you are billed changes.
+Ask by then. Read the catch below.
 
 **The catch**
 
-From its website, read 26 December 2026. New rules can start 1 April 2027.
+From its website and 2026-27 scheme. New rules can start 1 April 2027.
 
 [Company’s rule](https://www.unitedutilities.com/faq/water-meters/after-the-meter-has-been-fitted-can-i-change-my-mind)
 
@@ -71,13 +71,13 @@ Is the meter cheaper? [Try the Consumer Council for Water calculator](https://ww
 
 | [Thames Water](https://www.thameswater.co.uk/media-library/toecnx2l/charges-scheme-2026-27.pdf) | Yes: 12 months, or longer by your billsFrom its 2026-27 scheme and website
 
-| [United Utilities](https://www.unitedutilities.com/faq/water-meters/after-the-meter-has-been-fitted-can-i-change-my-mind) | Yes: 24 monthsFrom its website, read 26 December 2026
+| [United Utilities](https://www.unitedutilities.com/faq/water-meters/after-the-meter-has-been-fitted-can-i-change-my-mind) | Yes: 24 monthsFrom its website and 2026-27 scheme
 
-| [Welsh Water (Dŵr Cymru)](https://contact.dwrcymru.com/en/online-services/request-to-revert-back-to-unmeasured-charges) | Yes: 24 monthsFrom its website, read 26 December 2026
+| [Welsh Water (Dŵr Cymru)](https://contact.dwrcymru.com/en/online-services/request-to-revert-back-to-unmeasured-charges) | Yes: 24 months, or longer by your billsFrom its website and 2026-27 scheme
 
 | [Wessex Water](https://www.wessexwater.co.uk/water-meters/going-back-to-unmetered-charges) | Yes: 24 months, or longer by your billsFrom its website, read 26 December 2026
 
-| [Yorkshire Water](https://www.yorkshirewater.com/bill-account/water-meters/request-a-meter/) | Yes: 24 monthsFrom its website, read 26 December 2026
+| [Yorkshire Water](https://www.yorkshirewater.com/bill-account/water-meters/request-a-meter/) | Yes: 24 months, or longer by your billsFrom its website and 2026-27 scheme
 
 | [NI Water (Northern Ireland)](https://www.niwater.com/about-us/news/ni-water-announce-2026-27-charges) | No household chargesFrom its website, read 26 December 2026
 

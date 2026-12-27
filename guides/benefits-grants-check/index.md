@@ -41,7 +41,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Updated 26 Dec 2026
 
-Not tried at home yet · Checked 26 Dec
+Not tried at home yet · Checked 27 Dec
 
 GOV.UK calls the calculators it lists free and anonymous if you want to use them yourself. Sharing your answers with an assistant is your choice. Sources: [GOV.UK, Benefits calculators](https://www.gov.uk/benefits-calculators) and [Warm Home Discount](https://www.gov.uk/the-warm-home-discount-scheme), checked 22 Dec 2026.
 

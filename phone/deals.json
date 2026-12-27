@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-26",
- "run": "20261226-142538-78921",
+ "checked": "2026-12-27",
+ "run": "20261227-064000-25149",
  "schema_version": 2,
- "note": "Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 26 Dec 2026.",
+ "note": "Cheapest deals we verified for your data and contract length. 44 deals from 10 providers checked 27 Dec 2026.",
  "deals": [
   {
    "id": "spusu-5",
@@ -15,7 +15,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -53,7 +53,7 @@
    },
    "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
    "can_change": true,
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "intro_price": 2.25,
    "intro_months": 3,
    "price_after": "then £8.95/mo; can change with notice",
@@ -81,36 +81,43 @@
    "ad": false
   },
   {
-   "id": "asda-10-24",
-   "brand": "Asda Mobile",
-   "network": "Vodafone",
-   "data_gb": 10,
-   "price": 7.0,
+   "id": "lyca-12-24",
+   "brand": "Lyca Mobile",
+   "network": "EE",
+   "data_gb": 12,
+   "price": 6.0,
    "term_months": 24,
    "upfront": 0,
    "rise": {
     "type": "none",
     "fixed_term": true
    },
-   "price_note": "Asda says no mid-contract price rises",
-   "checked": "2026-12-26",
-   "price_after": "Fixed price",
+   "price_note": "£3 a month for the first 3 months, then £6; Lyca says no mid-contract price increases",
+   "checked": "2026-12-27",
+   "intro_price": 3.0,
+   "intro_months": 3,
+   "price_after": "then £6/mo",
    "cost": {
     "months": 24,
-    "total_pence": 16800,
-    "first_year_pence": 8400,
-    "average_pence": 700,
+    "total_pence": 13500,
+    "first_year_pence": 6300,
+    "average_pence": 563,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
+      "through_month": 3,
+      "monthly_pence": 300
+     },
+     {
+      "from_month": 4,
       "through_month": 24,
-      "monthly_pence": 700
+      "monthly_pence": 600
      }
     ],
     "cashback_pence": null
    },
-   "link": "https://mobile.asda.com/pay-monthly-sim-only/10gb-24months",
+   "link": "https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-12gb-plan/",
    "ad": false
   },
   {
@@ -130,7 +137,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -151,11 +158,11 @@
    "ad": false
   },
   {
-   "id": "id-100-24",
+   "id": "id-30-24",
    "brand": "iD Mobile",
    "network": "Three",
-   "data_gb": 100,
-   "price": 10.0,
+   "data_gb": 30,
+   "price": 7.0,
    "term_months": 24,
    "upfront": 0,
    "rise": {
@@ -163,19 +170,19 @@
     "fixed_term": true
    },
    "price_note": "iD says no annual price rises",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
-    "total_pence": 24000,
-    "first_year_pence": 12000,
-    "average_pence": 1000,
+    "total_pence": 16800,
+    "first_year_pence": 8400,
+    "average_pence": 700,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
       "through_month": 24,
-      "monthly_pence": 1000
+      "monthly_pence": 700
      }
     ],
     "cashback_pence": null
@@ -200,7 +207,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -221,6 +228,46 @@
    "ad": false
   },
   {
+   "id": "lyca-50-24",
+   "brand": "Lyca Mobile",
+   "network": "EE",
+   "data_gb": 50,
+   "price": 8.0,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   },
+   "price_note": "£4 a month for the first 3 months, then £8; Lyca says no mid-contract price increases",
+   "checked": "2026-12-27",
+   "intro_price": 4.0,
+   "intro_months": 3,
+   "price_after": "then £8/mo",
+   "cost": {
+    "months": 24,
+    "total_pence": 18000,
+    "first_year_pence": 8400,
+    "average_pence": 750,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 3,
+      "monthly_pence": 400
+     },
+     {
+      "from_month": 4,
+      "through_month": 24,
+      "monthly_pence": 800
+     }
+    ],
+    "cashback_pence": null
+   },
+   "link": "https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-50gb-plan/",
+   "ad": false
+  },
+  {
    "id": "talk-140w",
    "brand": "Talkmobile",
    "network": "Vodafone",
@@ -237,7 +284,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -258,6 +305,39 @@
    "ad": false
   },
   {
+   "id": "id-100-24",
+   "brand": "iD Mobile",
+   "network": "Three",
+   "data_gb": 100,
+   "price": 10.0,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "none",
+    "fixed_term": true
+   },
+   "price_note": "iD says no annual price rises",
+   "checked": "2026-12-27",
+   "price_after": "Fixed price",
+   "cost": {
+    "months": 24,
+    "total_pence": 24000,
+    "first_year_pence": 12000,
+    "average_pence": 1000,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 24,
+      "monthly_pence": 1000
+     }
+    ],
+    "cashback_pence": null
+   },
+   "link": "https://www.idmobile.co.uk/sim-only-deals",
+   "ad": false
+  },
+  {
    "id": "talk-unl-w",
    "brand": "Talkmobile",
    "network": "Vodafone",
@@ -274,7 +354,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -310,7 +390,7 @@
     "join_year_after": true
    },
    "price_note": "Rewild does not name its host network",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "price_after": "£15.50/mo from Apr 2027",
    "cost": {
     "months": 12,
@@ -351,7 +431,7 @@
     "join_year_after": true
    },
    "price_note": "Rewild does not name its host network",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "price_after": "£14.99/mo from Apr 2027, £16.99 from Apr 2028",
    "cost": {
     "months": 24,
@@ -398,7 +478,7 @@
     "rise": {
      "type": "none"
     },
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -441,7 +521,7 @@
     },
     "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
     "can_change": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "intro_price": 2.25,
     "intro_months": 3,
     "price_after": "then £8.95/mo; can change with notice",
@@ -474,36 +554,43 @@
    "term_months": 24,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=5&term=24",
    "deal": {
-    "id": "asda-10-24",
-    "brand": "Asda Mobile",
-    "network": "Vodafone",
-    "data_gb": 10,
-    "price": 7.0,
+    "id": "lyca-12-24",
+    "brand": "Lyca Mobile",
+    "network": "EE",
+    "data_gb": 12,
+    "price": 6.0,
     "term_months": 24,
     "upfront": 0,
     "rise": {
      "type": "none",
      "fixed_term": true
     },
-    "price_note": "Asda says no mid-contract price rises",
-    "checked": "2026-12-26",
-    "price_after": "Fixed price",
+    "price_note": "£3 a month for the first 3 months, then £6; Lyca says no mid-contract price increases",
+    "checked": "2026-12-27",
+    "intro_price": 3.0,
+    "intro_months": 3,
+    "price_after": "then £6/mo",
     "cost": {
      "months": 24,
-     "total_pence": 16800,
-     "first_year_pence": 8400,
-     "average_pence": 700,
+     "total_pence": 13500,
+     "first_year_pence": 6300,
+     "average_pence": 563,
      "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
+       "through_month": 3,
+       "monthly_pence": 300
+      },
+      {
+       "from_month": 4,
        "through_month": 24,
-       "monthly_pence": 700
+       "monthly_pence": 600
       }
      ],
      "cashback_pence": null
     },
-    "link": "https://mobile.asda.com/pay-monthly-sim-only/10gb-24months",
+    "link": "https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-12gb-plan/",
     "ad": false
    }
   },
@@ -528,7 +615,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -571,7 +658,7 @@
     },
     "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
     "can_change": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "intro_price": 2.25,
     "intro_months": 3,
     "price_after": "then £8.95/mo; can change with notice",
@@ -604,36 +691,43 @@
    "term_months": 24,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=10&term=24",
    "deal": {
-    "id": "asda-10-24",
-    "brand": "Asda Mobile",
-    "network": "Vodafone",
-    "data_gb": 10,
-    "price": 7.0,
+    "id": "lyca-12-24",
+    "brand": "Lyca Mobile",
+    "network": "EE",
+    "data_gb": 12,
+    "price": 6.0,
     "term_months": 24,
     "upfront": 0,
     "rise": {
      "type": "none",
      "fixed_term": true
     },
-    "price_note": "Asda says no mid-contract price rises",
-    "checked": "2026-12-26",
-    "price_after": "Fixed price",
+    "price_note": "£3 a month for the first 3 months, then £6; Lyca says no mid-contract price increases",
+    "checked": "2026-12-27",
+    "intro_price": 3.0,
+    "intro_months": 3,
+    "price_after": "then £6/mo",
     "cost": {
      "months": 24,
-     "total_pence": 16800,
-     "first_year_pence": 8400,
-     "average_pence": 700,
+     "total_pence": 13500,
+     "first_year_pence": 6300,
+     "average_pence": 563,
      "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
+       "through_month": 3,
+       "monthly_pence": 300
+      },
+      {
+       "from_month": 4,
        "through_month": 24,
-       "monthly_pence": 700
+       "monthly_pence": 600
       }
      ],
      "cashback_pence": null
     },
-    "link": "https://mobile.asda.com/pay-monthly-sim-only/10gb-24months",
+    "link": "https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-12gb-plan/",
     "ad": false
    }
   },
@@ -658,7 +752,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -701,7 +795,7 @@
     },
     "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
     "can_change": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "intro_price": 2.25,
     "intro_months": 3,
     "price_after": "then £8.95/mo; can change with notice",
@@ -734,11 +828,11 @@
    "term_months": 24,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=30&term=24",
    "deal": {
-    "id": "id-100-24",
+    "id": "id-30-24",
     "brand": "iD Mobile",
     "network": "Three",
-    "data_gb": 100,
-    "price": 10.0,
+    "data_gb": 30,
+    "price": 7.0,
     "term_months": 24,
     "upfront": 0,
     "rise": {
@@ -746,19 +840,19 @@
      "fixed_term": true
     },
     "price_note": "iD says no annual price rises",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
-     "total_pence": 24000,
-     "first_year_pence": 12000,
-     "average_pence": 1000,
+     "total_pence": 16800,
+     "first_year_pence": 8400,
+     "average_pence": 700,
      "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
        "through_month": 24,
-       "monthly_pence": 1000
+       "monthly_pence": 700
       }
      ],
      "cashback_pence": null
@@ -788,7 +882,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -831,7 +925,7 @@
     },
     "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
     "can_change": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "intro_price": 2.25,
     "intro_months": 3,
     "price_after": "then £8.95/mo; can change with notice",
@@ -864,36 +958,43 @@
    "term_months": 24,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=50&term=24",
    "deal": {
-    "id": "id-100-24",
-    "brand": "iD Mobile",
-    "network": "Three",
-    "data_gb": 100,
-    "price": 10.0,
+    "id": "lyca-50-24",
+    "brand": "Lyca Mobile",
+    "network": "EE",
+    "data_gb": 50,
+    "price": 8.0,
     "term_months": 24,
     "upfront": 0,
     "rise": {
      "type": "none",
      "fixed_term": true
     },
-    "price_note": "iD says no annual price rises",
-    "checked": "2026-12-26",
-    "price_after": "Fixed price",
+    "price_note": "£4 a month for the first 3 months, then £8; Lyca says no mid-contract price increases",
+    "checked": "2026-12-27",
+    "intro_price": 4.0,
+    "intro_months": 3,
+    "price_after": "then £8/mo",
     "cost": {
      "months": 24,
-     "total_pence": 24000,
-     "first_year_pence": 12000,
-     "average_pence": 1000,
+     "total_pence": 18000,
+     "first_year_pence": 8400,
+     "average_pence": 750,
      "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
+       "through_month": 3,
+       "monthly_pence": 400
+      },
+      {
+       "from_month": 4,
        "through_month": 24,
-       "monthly_pence": 1000
+       "monthly_pence": 800
       }
      ],
      "cashback_pence": null
     },
-    "link": "https://www.idmobile.co.uk/sim-only-deals",
+    "link": "https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-50gb-plan/",
     "ad": false
    }
   },
@@ -918,7 +1019,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -961,7 +1062,7 @@
     },
     "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
     "can_change": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "intro_price": 2.25,
     "intro_months": 3,
     "price_after": "then £8.95/mo; can change with notice",
@@ -1006,7 +1107,7 @@
      "fixed_term": true
     },
     "price_note": "iD says no annual price rises",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,
@@ -1048,7 +1149,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -1089,7 +1190,7 @@
      "join_year_after": true
     },
     "price_note": "Rewild does not name its host network",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "price_after": "£15.50/mo from Apr 2027",
     "cost": {
      "months": 12,
@@ -1135,7 +1236,7 @@
      "join_year_after": true
     },
     "price_note": "Rewild does not name its host network",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "price_after": "£14.99/mo from Apr 2027, £16.99 from Apr 2028",
     "cost": {
      "months": 24,

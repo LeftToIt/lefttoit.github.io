@@ -1,17 +1,17 @@
 Source: https://lefttoit.com/which-network/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # Which network works at home, then what it costs
 
 Example: all four good, 10GB
 
-£5.95 a month
+£5.63 a month on average
 
-Talkmobile, 30GB, 30-day plan on Three and Vodafone
+Lyca Mobile, 12GB, 24-month contract on EE
 
-Price read on Talkmobile’s own page on 26 December 2026.
+Price read on Lyca Mobile’s own page on 27 December 2026.
 
-[See this plan](https://talkmobile.co.uk/sim-only-deals)
+[See this plan](https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-12gb-plan/)
 
 Free. Nothing here pays us.
 
@@ -33,11 +33,23 @@ Best is “Good outdoor and in-home”.
 
 3. Data each month
 
-[£5.95 a month Talkmobile, 30GB, 30-day plan See the 3 plans below](https://lefttoit.com/which-network/#wn-h)
+[£5.63 a month on average Lyca Mobile, 12GB, 24 months See the 3 plans below](https://lefttoit.com/which-network/#wn-h)
 
 We don’t want your data: nothing you tap is sent to us.
 
 ## Cheapest on each network
+
+-
+
+**Lyca Mobile** £5.63
+
+EE signal · 12GB · 24-month contract
+
+£5.63 a month on average. £3 for 3 months, then £6
+
+£3 a month for the first 3 months, then £6; Lyca says no mid-contract price increases. Checked 27 December 2026.
+
+[See plan](https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-12gb-plan/)
 
 -
 
@@ -47,21 +59,9 @@ Three and Vodafone signal · 30GB · 30-day plan
 
 £5.95 a month
 
-Winter Sale price, to 27 January 2027. Using both Three and Vodafone is rolling out by area. Checked 26 December 2026.
+Winter Sale price, to 27 January 2027. Using both Three and Vodafone is rolling out by area. Checked 27 December 2026.
 
 [See plan](https://talkmobile.co.uk/sim-only-deals)
-
--
-
-**spusu** £6.90
-
-EE signal · 10GB · 30-day plan
-
-£6.90 a month
-
-Checked 26 December 2026.
-
-[See plan](https://www.spusu.co.uk/plans)
 
 -
 
@@ -71,11 +71,11 @@ O2 signal · 20GB · 30-day plan
 
 £10 a month
 
-60GB for 6 months, then 20GB; activate by 22 January 2027. Checked 26 December 2026.
+60GB for 6 months, then 20GB; activate by 22 January 2027. Checked 27 December 2026.
 
 [See plan](https://www.giffgaff.com/sim-only/deals/monthly-rolling/10pound-golden-goodybag)
 
-Prices read on provider pages 26 December 2026. Cheapest means the lowest average monthly cost among the plans we could confirm, not every plan sold. 30-day plans are averaged over 12 months at today’s prices.
+Prices read on provider pages 27 December 2026. Cheapest means the lowest average monthly cost among the plans we could confirm, not every plan sold. 30-day plans are averaged over 12 months at today’s prices.
 
 [All SIM deals](https://lefttoit.com/phone/)
 

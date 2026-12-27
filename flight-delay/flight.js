@@ -78,9 +78,17 @@
     var t = $(b.getAttribute('data-copy')).textContent;
     if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { b.textContent = 'Copied'; });
   });
-  function query() {
+  // Details in a link go after # so the browser never sends them. Older links with ? still work: they are moved after # on opening.
+  function raw() {
+    var h=location.hash.replace(/^#/,''); if (/(^|&)(from|to|airline|late)=/.test(h)) return h;
+    var s=(location.search||'').replace(/^\?/,'');
+    if (!/(^|&)(from|to|airline|late)=/.test(s)) return '';
+    if (window.history && history.replaceState) history.replaceState(null,'',location.pathname+'#'+s);
+    return s;
+  }
+  function query(text) {
     var fields=Object.create(null), invalid=Object.create(null);
-    (location.search||'').replace(/^\?/,'').split('&').filter(Boolean).forEach(function(part){
+    text.split('&').filter(Boolean).forEach(function(part){
       var i=part.indexOf('='), k='', v='';
       try {k=decodeURIComponent(i<0?part:part.slice(0,i));} catch(e) {return;}
       try {v=decodeURIComponent(i<0?'':part.slice(i+1));} catch(e) {invalid[k]=true;return;}
@@ -92,14 +100,14 @@
   var NONE = 'Airport not found. Try the city name or 3-letter code.';
   function start(items) {
     items.forEach(function(i){A[i.id]=i;});
-    var q=query(), f=q.fields, bad=q.invalid;
+    var given=raw(), q=query(given), f=q.fields, bad=q.invalid;
     function set(key,valid){var qkey=key==='delay'?'late':key;provenance[key]=bad[qkey]||Object.prototype.hasOwnProperty.call(f,qkey)&&!valid?'invalid':valid?'query':'missing';}
     var al=!bad.airline&&/^(uk|eu|other)$/.test(f.airline||'')?f.airline:'';
     var h=typeof f.late==='string'&&/^\d+(?:\.\d+)?$/.test(f.late)&&!bad.late?Number(f.late):NaN;
     var lt=isFinite(h)&&h>=0?(h>=4?'4':h>=3?'3':'2'):'';
     var f0=!bad.from&&/^[a-z]{3}$/i.test(f.from||'')?(f.from||'').toLowerCase():'',t0=!bad.to&&/^[a-z]{3}$/i.test(f.to||'')?(f.to||'').toLowerCase():'';
     set('from',!!A[f0]);set('to',!!A[t0]);set('airline',!!al);set('delay',!!lt);
-    if (!location.search || location.search==='?') {EX=true;f0='lgw';t0='agp';al='uk';lt='4';['from','to','airline','delay'].forEach(function(k){provenance[k]='example';});}
+    if (!given) {EX=true;f0='lgw';t0='agp';al='uk';lt='4';['from','to','airline','delay'].forEach(function(k){provenance[k]='example';});}
     $('fd-airline').value=al;$('fd-late').value=lt;
     function select(k,it,how) {
       if(k==='from')from=it||null;else to=it||null;
@@ -118,5 +126,6 @@
     var x = new XMLHttpRequest(); x.open('GET', '/flight-delay/airports.json');
     x.onload = function () { try { if(x.status && x.status!==200) throw Error('Unavailable');var items=JSON.parse(x.responseText).items;if(!Array.isArray(items)||!items.length)throw Error('Unavailable');start(items); } catch (e) { dataUnavailable=true;from=to=null;show(); } }; x.onerror=function(){dataUnavailable=true;from=to=null;show();}; x.send();
   }
+  window.addEventListener('hashchange',function(){if(/[#&](from|to|airline|late)=/.test(location.hash))location.reload();});
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/roaming-or-esim/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # Roaming or eSIM?
 
@@ -13,7 +13,7 @@ Three roaming **£12** with a pass
 
 Cheapest eSIM **£10** Simbye 10GB, 30 days
 
-Roaming read 26 Dec 2026 · eSIM price 26 Dec 2026
+Roaming read 26 Dec 2026 · eSIM price 27 Dec 2026
 
 Data use
 
@@ -32,7 +32,7 @@ Pass prices are from Three’s guide for plans joined from 19 April 2026: check 
 
 Using ours keeps this site free. [Or go to Simbye directly](https://simbye.com/products/esim-spain)
 
-We don't want your data: nothing you pick leaves this page.
+We don't want your data: nothing you pick leaves this page unless you share its address.
 
 **Will your phone take an eSIM?**
 
@@ -40,7 +40,7 @@ It must be unlocked and able to take an eSIM. iPhone XS, XR or later can. On an 
 
 **How the sums work**
 
-Roaming is the daily fee times your days, or a cheaper multi-day pass where we read one. It is for pay monthly plans. Network data limits run by the day, month or bill month, not by the trip. The eSIM is the lowest price we read from Simbye, Airalo and Saily that lasts your trip with enough data: light 0.3GB a day, normal 0.75GB, heavy 1.5GB. A shop with no price read in the last 7 days is left out, and a note says so. Check the price at the shop before you buy. The verdict is by price only. Charges for going over a data limit, calls on an eSIM and ship or plane networks are not in the sums.
+Roaming is the daily fee times your days, or a cheaper multi-day pass where we read one. It is for pay monthly plans. Network data limits run by the day, month or bill month, not by the trip. The eSIM is the lowest price we read from Simbye, Airalo and Saily that lasts your trip with enough data: light 0.3GB a day, normal 0.75GB, heavy 1.5GB. A shop with no price read in the last 7 days is left out, and a note says so. Check the price at the shop before you buy. The verdict is by price only. If you would go over Three’s or Vodafone’s data limit, its charge per GB is in the roaming total. Where we have no price for going over (O2, and EE in Japan), a note says so. Calls on an eSIM and ship or plane networks are not in the sums.
 
 **Sources**
 

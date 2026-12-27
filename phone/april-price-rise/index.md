@@ -1,9 +1,9 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/phone/april-price-rise/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
-Checked 26 Dec 2026
+Checked 27 Dec 2026
 
 # How much will my phone bill go up in April?
 
@@ -43,13 +43,13 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 26 Dec 2026.
+Cheapest deals we verified for your data and contract length. 44 deals from 10 providers checked 27 Dec 2026.
 
 **How we compare prices**
 
 We add upfront costs and actual bills, including introductory prices and known rises. Fixed plans use the full contract. Rolling plans compare 12 months at today’s terms, with no 12-month commitment. Cashback paid later and gift cards do not reduce the main price.
 
-Cheapest deals we verified for your data and contract length. 39 deals from 10 providers checked 26 Dec 2026.
+Cheapest deals we verified for your data and contract length. 44 deals from 10 providers checked 27 Dec 2026.
 
 Cheapest verified offers |
 
@@ -108,11 +108,11 @@ Your contract summary and the letter or email your provider sends before April. 
 
 **How sure are these amounts?**
 
-They come from each network’s own price pages and contract terms, checked 22 Dec 2026: [EE](https://ee.co.uk/help/billing-payments/guide-to-bill/about-annual-prices-changes), [EE, once your minimum term is over](https://ee.co.uk/help/billing-payments/guide-to-bill/price-change-explained), [O2](https://www.o2.co.uk/prices), [Vodafone terms, Nov 2025](https://binaries.vodafone.co.uk/gbnnsauqav4t/21BGUpysMSvIyiRSsAZio4/ccdd5360f0e49a3743ce5b135fec8b39/Pay_Monthly_Airtime_Agreement___GigaCube_Terms_-_12_November_2025.pdf), [Vodafone terms, Jul 2024](https://binaries.vodafone.co.uk/gbnnsauqav4t/14NacfTq2oSQS6axxzkQFc/73bff7d6aeeca33e472ec9fe6a03bb44/evo-paym-direct.pdf), [Three, from Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25), [Three, Sep 2024 to Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase), [Three, older and out of contract](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-1apr26), [Tesco Mobile](https://www.tescomobile.com/help/pricing-and-charges/our-pricing), [Sky Mobile](https://www.sky.com/shop/mobile/plans), [iD Mobile](https://www.idmobile.co.uk/price-increases), [iD Mobile, older contracts](https://www.idmobile.co.uk/cpi). For older plans marked “no figure yet”, the big networks agreed in the [Telecoms Consumer Charter](https://www.gov.uk/government/publications/telecoms-consumer-charter/telecoms-consumer-charter) that April 2026 would be the last rise tied to inflation. Your own letter wins.
+They come from each network’s own price pages and contract terms, checked 27 Dec 2026: [EE](https://ee.co.uk/help/billing-payments/guide-to-bill/about-annual-prices-changes), [EE, once your minimum term is over](https://ee.co.uk/help/billing-payments/guide-to-bill/price-change-explained), [O2](https://www.o2.co.uk/prices), [Vodafone terms, Nov 2025](https://binaries.vodafone.co.uk/gbnnsauqav4t/21BGUpysMSvIyiRSsAZio4/ccdd5360f0e49a3743ce5b135fec8b39/Pay_Monthly_Airtime_Agreement___GigaCube_Terms_-_12_November_2025.pdf), [Vodafone terms, Jul 2024](https://binaries.vodafone.co.uk/gbnnsauqav4t/14NacfTq2oSQS6axxzkQFc/73bff7d6aeeca33e472ec9fe6a03bb44/evo-paym-direct.pdf), [Three, from Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25), [Three, Sep 2024 to Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase), [Three, older and out of contract](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-1apr26), [Tesco Mobile](https://www.tescomobile.com/help/pricing-and-charges/our-pricing), [Sky Mobile](https://www.sky.com/shop/mobile/plans), [iD Mobile](https://www.idmobile.co.uk/price-increases), [iD Mobile, older contracts](https://www.idmobile.co.uk/cpi). For older plans marked “no figure yet”, the big networks agreed in the [Telecoms Consumer Charter](https://www.gov.uk/government/publications/telecoms-consumer-charter/telecoms-consumer-charter) that April 2026 would be the last rise tied to inflation. Your own letter wins.
 
 **We don’t want your data**
 
-This runs in your browser; nothing you type is sent to us. No cookies from us; we only keep totals: visits, paid-link taps and where visits come from. Providers record your click when you go to them.
+This runs in your browser; nothing you type is sent to us. No cookies from us. Cloudflare counts visits. We keep daily totals of paid-link taps and where visits come from. Providers record your click when you go to them.
 
 **Ask your own assistant instead**
 
@@ -120,6 +120,6 @@ Paste this into your assistant, such as Muse (Meta’s free AI assistant):
 
 Find my phone provider’s price change email or letter. Tell me what I’ll pay from April 2027. Then use lefttoit.com/phone/april-price-rise to check if a SIM-only deal with no rise would cost less. Check in with me before you order or switch anything.
 
-Checked 26 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
+Checked 27 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
 
 **Done? Next:**[Check your contract terms](https://lefttoit.com/guides/broadband-mobile-contract-end/)

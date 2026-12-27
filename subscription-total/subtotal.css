@@ -1,0 +1,61 @@
+/* Subscription total. The travel eSIM finder's look: white card, ink border, glossy chips. */
+html{-webkit-tap-highlight-color:transparent}
+body{background:#FFD84A;color:#111;font:500 17px/1.45 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:0}
+main.st:has(:is(input,select,textarea):focus){overflow-anchor:none}
+main.st{max-width:620px;margin:0 auto;padding:8px 16px 96px;box-sizing:border-box}
+.st h1{font:800 30px/1.08 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:4px 0 12px}
+.st h2{font:800 24px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:24px 0 8px}
+.st h3{font-size:19px;margin:0 0 4px}
+.st p{margin:0 0 8px}
+.st a{color:inherit}
+/* Strong enough to beat the page shell, which gives every button display:inline-flex!important. */
+html body main [hidden][hidden][hidden][hidden]{display:none!important}
+.st-res{background:#171717 linear-gradient(155deg,#3a3a3a,#171717 55%,#000);color:#fff;border-radius:18px;padding:12px 16px 14px;margin:0 0 14px}
+.st-res p{margin:0 0 4px}
+.st .st-small{font-size:14px;line-height:1.35}
+.st-res .st-lead{font-weight:800}
+.st-res .st-big{font:900 30px/35px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);font-size:min(30px,calc((100vw - 64px)/(var(--n,14)*.55)));color:#FFD84A;font-variant-numeric:tabular-nums}
+#st-for,#st-top{min-height:2.7em;overflow-wrap:anywhere}
+#st-for{display:flex;align-items:flex-end}
+.st .st-rows+#st-next{margin:8px 0 0;overflow-wrap:anywhere}
+.st .st-priv{margin:12px 0 0}
+.st .st-acts{display:flex;gap:8px;margin:8px 0 0;padding-bottom:4px}
+html body main .st-chip,html body main .st-btn{--c:#FFD84A;--c2:#FFF0A8;--c3:#B58E12;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;padding:6px 8px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#111;text-decoration:none;cursor:pointer;background:#FFD84A linear-gradient(155deg,var(--c2),var(--c) 38%,var(--c) 70%,var(--c3));box-shadow:inset 0 2px 1px rgba(255,255,255,.35),0 4px 0 var(--c3)}
+html body main .st-acts .st-btn{flex:1 1 0;min-width:0}
+html body main .st-chip[aria-pressed=true],html body main .st-btn.dk{--c:#1d1d1d;--c2:#555;--c3:#000;background-color:#1d1d1d;color:#FFD84A}
+html body main :is(.st-chip,.st-btn,.lti-reset):active{transform:translateY(3px)}
+.st :is(button,a,summary,input):focus-visible{outline:3px solid #B3261A;outline-offset:3px}
+.st-card{background:#fff;border:2px solid #111;border-radius:22px;box-shadow:6px 6px 0 #111;padding:10px 12px 14px;margin:0 0 14px}
+.st-top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-bottom:12px}
+.st .st-top p{margin:0;font-size:14px;font-weight:700;line-height:1.3;min-height:2.6em;display:flex;align-items:center}
+.st .st-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:#1d1d1d linear-gradient(155deg,#5c5c5c,#1d1d1d 60%,#000);color:#FFD84A;font-size:22px;line-height:1;cursor:pointer}
+.st .st-rows{list-style:none;margin:8px 0 0;padding:0}
+.st-row{border-top:2px solid #111;padding:10px 0 8px;overflow-wrap:anywhere}
+.st .st-name{font-weight:800;margin:0}
+.st .st-price{margin:0;font-variant-numeric:tabular-nums}
+.st-edit{padding-top:8px}
+.st fieldset{border:0;margin:12px 0 0;padding:0;min-width:0}
+.st legend,.st label{display:block;font-weight:800;font-size:15px;padding:0;margin:0 0 6px}
+.st-opts{display:grid;grid-template-columns:1fr 1fr;gap:12px 8px;padding-bottom:5px}
+.st-field{margin:12px 0 0}
+html body main .st-field input{display:block;width:100%;min-width:0;height:48px;box-sizing:border-box;border:2px solid #111;border-radius:14px;background:#fff;color:#111;padding:0 12px;font:700 17px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);-webkit-appearance:none;appearance:none;text-align:left}
+.st .st-err{font-weight:700;font-size:14px;line-height:1.35;min-height:1.35em;margin:6px 0 0}
+.st .st-err.bad{color:#B3261A}
+.st .st-add{font:800 24px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:16px 0 8px}
+.st-list{display:grid;gap:12px;padding:4px 0 12px}
+html body main .st-pick{width:100%;justify-content:space-between;gap:8px;text-align:left;padding:8px 12px}
+.st-pick span:first-child{flex:1;min-width:0}
+/* The tick always has its space, so ticking never re-wraps the name. */
+html body main .st-pick::before{content:"\2713";flex:none;width:14px;margin-left:-4px;visibility:hidden}
+html body main .st-pick[aria-pressed=true]::before{visibility:visible}
+.st-pick .st-cost{flex:none;font-weight:700}
+.st .st-own{margin:12px 0}
+html body main .st-own .st-btn{width:100%}
+.st-fold{border-top:2px solid #111;padding:4px 0}
+.st-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
+.st-fold li{margin:0 0 8px;overflow-wrap:anywhere}
+.st-bar{position:fixed;left:8px;right:8px;bottom:8px;z-index:5;max-width:600px;margin:0 auto;display:flex;align-items:center;gap:8px;background:#171717 linear-gradient(155deg,#3a3a3a,#171717 55%,#000);color:#FFD84A;border-radius:16px;padding:8px 12px 10px;box-sizing:border-box}
+.st-bar p{flex:1;min-width:0;margin:0!important;font-weight:800;font-size:15px;line-height:1.3;overflow-wrap:anywhere}
+html body main .st-bar .st-btn{flex:none;padding:6px 16px}
+@media(max-width:340px){#st-top{min-height:4.05em}.st-res #st-month{font-size:15px}html body main .st-acts .st-btn,.st-pick .st-cost{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.st *{transition:none!important}}

@@ -41,7 +41,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Updated 26 Dec 2026
 
-Not tried at home yet · Checked 26 Dec
+Not tried at home yet · Checked 27 Dec
 
 An AI assistant is an app you chat to, such as Muse or ChatGPT. Paste the prompt on this page into one, answer its questions, and it checks your dates. You renew and book yourself.
 
