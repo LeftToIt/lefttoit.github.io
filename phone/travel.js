@@ -24,7 +24,11 @@
   function band(gb, days) { return gb >= UNL ? 'unlimited' : gb <= need('light', days) ? 'light' : gb <= need('normal', days) ? 'normal' : 'heavy'; }
   function need(use, days) { if (typeof use === 'number') return use; return use === 'unlimited' ? UNL : Math.max(1, Math.ceil(RATE[use] * days)); }
   function byId(id) { for (var i = 0; i < D.countries.length; i++) if (D.countries[i].id === id) return D.countries[i]; return null; }
-  function link(c, prov, p) { var u = (p && p.url) || c.links[prov]; return prov === 'Simbye' ? AWIN + encodeURIComponent(u) : u; }
+  // our paid link, only ever to a page on simbye.com; anything else gets no paid link, so the plain one is used
+  function paidLink(prov, plain) {
+    if (prov !== 'Simbye' || !/^https:\/\/(?:www\.)?simbye\.com(?:[\/?#]|$)/.test(String(plain))) return null;   // read as written: no sign-in part and no port, not even :443
+    try { var u = new URL(plain); return u.protocol === 'https:' && !u.port && !u.username && !u.password && (u.hostname === 'simbye.com' || u.hostname === 'www.simbye.com') ? AWIN + encodeURIComponent(u.href) : null; } catch (e) { return null; }
+  }
   function flag(cc) { return cc && cc.length === 2 ? String.fromCodePoint(0x1F1E6 + cc.charCodeAt(0) - 65, 0x1F1E6 + cc.charCodeAt(1) - 65) : ''; }
   function current(c, prov) {
     var stamp = c.provider_checked ? c.provider_checked[prov] : c.checked;
@@ -57,7 +61,9 @@
         if (use === 'unlimited' ? p.gb < UNL : p.gb < n) return;
         if (!best || p.price < best.price || (p.price === best.price && p.gb > best.gb)) best = p;
       });
-      if (best) out.push({ checked: (c.provider_checked || {})[prov] || c.checked || D.checked, prov: prov, p: best, url: link(c, prov, best), plain: best.url || c.links[prov], ad: prov === 'Simbye', code: D.codes[prov] || null, first: codeOffer(prov, best.price) });
+      if (!best) return;
+      var plain = best.url || c.links[prov], paid = paidLink(prov, plain);
+      out.push({ checked: (c.provider_checked || {})[prov] || c.checked || D.checked, prov: prov, p: best, url: plain, plain: plain, paid: paid, ad: !!paid, code: D.codes[prov] || null, first: codeOffer(prov, best.price) });
     });
     return out.sort(function (a, b) { return a.p.price - b.p.price; });
   }
@@ -109,11 +115,11 @@
   }
   function go(r) {   // one row of actions: Go, Share, and one quiet "Ad" only where the link is paid (the same widths on every row)
     var a = !r.ad ? '<a class="btn" href="' + esc(r.url) + '" rel="noopener noreferrer" target="_blank">Go to ' + esc(r.prov) + '</a>'
-      : '<a class="btn ad" href="' + esc(r.url) + '" rel="sponsored noopener" target="_blank" data-lti-name="' + esc(r.prov) + '" data-lti-plain="' + esc(r.plain) + '">Go to ' + esc(r.prov) + '</a>';
+      : '<a class="btn ad" href="' + esc(r.paid) + '" rel="sponsored noopener" target="_blank" data-lti-name="' + esc(r.prov) + '" data-lti-plain="' + esc(r.plain) + '">Go to ' + esc(r.prov) + '</a>';
     return '<span class="tacts">' + a + shareBtn(r) + (r.ad ? '<span class="adq">Ad</span>' : '<span class="adslot" aria-hidden="true"></span>') + '</span>';
   }
   function tcode(rows) {   // the plain Simbye address beside its paid buttons; the Airalo code only when Airalo is listed (Gemini 13 Dec 04#3)
-    var sim = null, air = false; rows.forEach(function (r) { if (r.prov === 'Simbye' && !sim) sim = r; if (r.prov === 'Airalo') air = true; });
+    var sim = null, air = false; rows.forEach(function (r) { if (r.prov === 'Simbye' && r.ad && !sim) sim = r; if (r.prov === 'Airalo') air = true; });
     var o = air ? ownCode('Airalo') : null;
     var b = (sim ? 'Simbye buttons pay us. <a href="' + esc(sim.plain) + '" rel="noopener noreferrer" target="_blank">Or go to Simbye directly</a>. ' : '') +
       (o ? '<b>' + esc(o.code) + '</b> is Airalo’s own code: ' + o.pct + '% off a new customer’s first order, up to ' + esc(o.cap_text) + '. It ends on ' + esc(o.until_text) + ', or sooner once ' + esc(o.limit_text) + ' new customers have bought. It pays us nothing and can’t be used with ours. If it’s refused, use ours. ' : '') +
@@ -486,13 +492,14 @@
       if(known.indexOf(raw)>=0||document.getElementById(raw))return {anchor:true};
       return {bad:true};
     }
-    var h=Object.create(null),allowed=['to','days','use','gb','v','asof','price'];
+    var h=Object.create(null),allowed=['to','days','use','gb','v','asof','price','via'];
     for(var part of raw.split('&')){var i=part.indexOf('=');if(i<1)return {bad:true};try{var k=decodeURIComponent(part.slice(0,i)),v=decodeURIComponent(part.slice(i+1));if(allowed.indexOf(k)<0||has(h,k)||v.length>120)return {bad:true};h[k]=v;}catch(e){return {bad:true};}}
     if(!h.to||!/^[a-z0-9-]+$/i.test(h.to)||!place(h.to))return {bad:true};
     if(has(h,'days')&&(!/^\d+$/.test(h.days)||!validDays(+h.days)))return {bad:true};
     if(has(h,'use')&&!has(USE,h.use))return {bad:true};
     if(has(h,'gb')&&h.gb!=='unl'&&(!/^\d+(?:\.\d+)?$/.test(h.gb)||!(+h.gb>0&&+h.gb<=UNL)))return {bad:true};
     if(has(h,'v')&&(h.v!=='1'||!has(h,'days')||!has(h,'gb')))return {bad:true};
+    if(has(h,'via')&&(h.v!=='1'||(h.via!=='mcp'&&h.via!=='openapi')))return {bad:true};   // links made by our own assistant service
     if(has(h,'asof')&&!validStamp(h.asof)||has(h,'price')&&(!/^\d+$/.test(h.price)||!Number.isSafeInteger(+h.price)||+h.price<=0))return {bad:true};
     return h;
   }
@@ -539,7 +546,7 @@
           var pl=planFor(w.c?w:{p:w.p,r:w.r});
 
           if (w && w.c === 'GB') return { content: [{ type: 'text', text: JSON.stringify({ checked: D.checked, destination: w.n, plans: [], note: 'Home for a UK visitor: no travel eSIM needed, your own UK plan works here.' }) }] };
-          var rows = pl ? rank(pl.c, days, use).map(function (r) { return { provider: r.prov, checked: r.checked, data: gbText(r.p.gb), days: r.p.days, check_window_through:checkThrough(r.checked), price: gbp(r.p.price), link: r.url, plain_link: r.plain, ad: r.ad || !!r.code, code: r.code, first_order_best: r.first ? { price: r.first.text, code: r.first.own ? r.first.own.code : r.code, whose: r.first.own ? r.prov : 'Left To It (referral)', until: r.first.own ? r.first.own.until : null, limit: r.first.own ? 'first ' + r.first.own.limit_text + ' new customers' : null } : null }; }) : [];
+          var rows = pl ? rank(pl.c, days, use).map(function (r) { return { provider: r.prov, checked: r.checked, data: gbText(r.p.gb), days: r.p.days, check_window_through:checkThrough(r.checked), price: gbp(r.p.price), link: r.url, plain_link: r.plain, paid_link: r.paid ? { url: r.paid, label: 'Ad', note: 'Optional. Left To It is paid if you buy through it. Ask the person before using it.' } : null, ad: r.ad || !!r.code, code: r.code, first_order_best: r.first ? { price: r.first.text, code: r.first.own ? r.first.own.code : r.code, whose: r.first.own ? r.prov : 'Left To It (referral)', until: r.first.own ? r.first.own.until : null, limit: r.first.own ? 'first ' + r.first.own.limit_text + ' new customers' : null } : null }; }) : [];
           return { content: [{ type: 'text', text: JSON.stringify({ checked: D.checked, destination: w ? w.n : 'not matched', plan_type: pl ? ((pl.wide||!w.c) ? (pl.c.id === 'europe' ? 'Europe plan: check each country is covered' : 'worldwide plan: check each country is covered') : 'country plan') : null,
             days: days, data_use: use, plans: rows, recent_checked_providers:pl?Object.keys(pl.c.plans||{}).filter(function(p){return current(pl.c,p)}):[], checked_scope:'Three providers, not the whole market', note: (pl&&(pl.wide||!w.c)?'Regional or worldwide plan: confirm coverage of each selected country. ':'')+(pl&&(pl.c.withheld||Object.keys(pl.c.plans).some(function(p){return !current(pl.c,p)}))?'Older prices are hidden. ':'')+(rows.length?'Only prices checked within seven days; verify current availability.':'No recent match. Verify directly.'), page: 'https://lefttoit.com/phone/travel-esim/#to=' + (w ? keyOf(w) : '') + '&days=' + days + '&use=' + use }) }] };
         }
