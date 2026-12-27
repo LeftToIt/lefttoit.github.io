@@ -331,3 +331,20 @@ html :is(body,#ts#ts#ts) main .tpicked:not([hidden]){position:relative;box-sizin
  html :is(body,#ts#ts#ts) main .trow .tacts .btn{grid-column:1/-1!important}
 }
 @media (min-width:860px){html :is(body,#ts#ts#ts) main .tw .lti-steps .ts1{grid-template-rows:auto auto auto auto 1fr}}
+
+
+/* The finder opens on the globe: title, globe, then the search box. */
+.tpaid{margin:14px 0}
+@media (max-width:859px){
+html :is(body,#ts#ts#ts) main nav.lti-onpage{display:none}
+html :is(body,#ts#ts#ts) main .th1{font-size:26px;margin:0 0 8px}
+html :is(body,#ts#ts#ts) main #where>.lti-steplbl{display:none}
+html :is(body,#ts#ts#ts) main .tglobe{margin-top:0}
+html :is(body,#ts#ts#ts) main .tfind{margin-top:14px}
+}
+@media (max-width:479px){
+html :is(body,#ts#ts#ts) main #where:before,html :is(body,#ts#ts#ts) main #where:after{display:none}
+html :is(body,#ts#ts#ts) main .tw:not(.picked) .lti-steps,html :is(body,#ts#ts#ts) main .tw:not(.picked) #where{padding-top:0}
+html :is(body,#ts#ts#ts) main .tw:not(.picked){padding-top:0;overflow:hidden}
+html :is(body,#ts#ts#ts) main .tglobe{border-top:0}
+}

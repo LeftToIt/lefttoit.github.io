@@ -1,13 +1,7 @@
 Source: https://lefttoit.com/phone/travel-esim/
 Updated: 2026-12-27
 
-Free · Oldest price check 27 Dec 2026
-
 # Travel eSIM finder
-
-Example: Spain, 7 days, at least 10GB. **Simbye 10GB, 30-day plan, £10** before codes. Checked on the provider’s site 27 Dec 2026; check window through 3 Jan 2027. Historical checked price, not a live quote. Pick your own destination to compare.
-
-Some selected results carry paid links or referral codes, each marked Ad.
 
 [Where](https://lefttoit.com/phone/travel-esim/#where)
 
@@ -47,6 +41,14 @@ Recently checked plans
 Example: Spain, 7 days, at least 10GB. **Simbye 10GB, 30-day plan, £10** before codes. Checked on the provider’s site 27 Dec 2026; check window through 3 Jan 2027. Historical checked price, not a live quote. Pick your own destination to compare.
 
 We don’t want your data: nothing you pick leaves this page unless you share its address. Visits are counted by Cloudflare, without cookies. The provider sees you once you tap through. Confirm coverage and current prices there.
+
+Some selected results carry paid links or referral codes, each marked Ad.
+
+**When we checked these prices**
+
+Free · Oldest price check 27 Dec 2026
+
+Example: Spain, 7 days, at least 10GB. **Simbye 10GB, 30-day plan, £10** before codes. Checked on the provider’s site 27 Dec 2026; check window through 3 Jan 2027. Historical checked price, not a live quote. Pick your own destination to compare.
 
 **Is your own network cheaper?**
 
