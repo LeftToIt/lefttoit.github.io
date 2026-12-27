@@ -55,7 +55,7 @@
   }
   function notes(d) {
     return [d.data_note, d.price_note, /not shown/.test(d.upfront_note || '') ? '' : d.upfront_note]
-      .filter(Boolean).map(function (t) { return /^iD /.test(t) ? t : t.charAt(0).toUpperCase() + t.slice(1); }).join('. ');
+      .filter(Boolean).map(function (t) { return /^(iD |eSIM)/.test(t) ? t : t.charAt(0).toUpperCase() + t.slice(1); }).join('. ');
   }
 
   // Price in month m (0 = this month), counting intro offers and set April rises.
@@ -154,7 +154,8 @@
   // the provider button: glossy, "Go to X"; paid links get one quiet Ad beside them and the plain address for the shared sheet
   // Where our link can't open the deal itself, the line under the button says exactly what to pick (fresh-eyes fix, 13 Dec 2026).
   function pickText(d) {
-    return 'the ' + gbText(d.data_gb) + ' ' + (d.term_months === 1 ? '30-day plan' : d.term_months + '-month contract') + ', ' +
+    var now = /is giving (\d+)GB for now/.exec(d.data_note || '');   // their page shows today's extra data, so that's the plan to look for; we still count the usual amount
+    return 'the ' + (now ? now[1] + 'GB' : gbText(d.data_gb)) + ' ' + (d.term_months === 1 ? '30-day plan' : d.term_months + '-month contract') + ', ' +
       (d.intro_months ? gbp(d.intro_price) + ' a month for ' + d.intro_months + (d.intro_months === 1 ? ' month' : ' months') : gbp(d.price) + ' a month');
   }
   function pickShort(d) {
@@ -366,7 +367,7 @@
   }
   function mustKnow(d,s) {
     var n=d.price_note || '', c=d.cashback;
-    return [steps(d), d.summary.upfront_pence ? amount(d.summary.upfront_pence) + ' to pay at the start' : '', /new customers only/i.test(n) ? 'New customers only' : '', /needs a free Tesco Clubcard/i.test(n) ? 'Needs a free Clubcard' : '',
+    return [steps(d), d.summary.upfront_pence ? amount(d.summary.upfront_pence) + ' to pay at the start' : '', /new customers only/i.test(n) ? 'New customers only' : '', /needs a free Tesco Clubcard/i.test(n) ? 'Needs a free Clubcard' : '', (n.match(/Needs a [\w ]+ account/) || [''])[0], /eSIM only/.test(n) ? 'eSIM only' : '',
       d.term_months > 1 && (d.can_change || d.rise.type === 'variable') ? 'Price can change' : '', c && c.kind === 'automatic' && cashOn(d,s) ? (handsFree(c) ? 'Then ' + amount(d.summary.cashback_pence) + ' cashback' + byCheque(c) : chequeLater(c,amount(d.summary.cashback_pence) + ' cashback')) : ''].filter(Boolean).join(' · ');
   }
   function card(d,o) {
@@ -500,7 +501,7 @@
       (cr && cr.amt && s.type === 'rolling' ? ' ' + cr.text : '') +
       (cr && cr.guess ? ' We’ve used the lower April rise for ' + this.net0.name + ': pick when you joined for yours.' : '');
   };
-  function cap(t) { return /^iD /.test(t) ? t : t.charAt(0).toUpperCase() + t.slice(1); }
+  function cap(t) { return /^(iD |eSIM)/.test(t) ? t : t.charAt(0).toUpperCase() + t.slice(1); }
   function esc(t) { return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
 
   var checkers = Array.prototype.slice.call(document.querySelectorAll('.checker')).map(function (el) { return new Checker(el); });

@@ -109,7 +109,7 @@ Mobile and broadband
 
 You get up to £50 cash
 
-£50 on broadband, £40 on a phone, £20 on a SIM-only plan. New Vodafone customers who order online through the link in one visit; paid once Vodafone confirms the order. We get the same amount. **Compare first.** On a SIM-only plan, TopCashback pays more while its offer runs: £32 to £50, against £20 with ours (checked 27 Dec). [See it](https://www.topcashback.co.uk/vodafone-sim-only/).
+£50 on broadband, £40 on a phone, £20 on a SIM-only plan. New Vodafone customers who order online through the link in one visit; paid once Vodafone confirms the order. We get the same amount. **Compare first.** On SIM-only, cashback sites can pay more than the £20 with our link, so check there first. [See it](https://www.topcashback.co.uk/vodafone-sim-only/).
 
 [Get it](https://aklam.io/ke1R4CuM) Ad [Go direct](https://www.vodafone.co.uk/)
 
@@ -124,7 +124,7 @@ Mobile
 
 You get £20 on a 12 or 24-month SIM
 
-New Three customers on a 12 or 24-month plan. £40 each on a phone or broadband. We get the same. **Better offer?** TopCashback lists £42 to £82 on the same kind of SIM (checked 23 Dec). [See it](https://www.topcashback.co.uk/three-sim-contracts/).
+New Three customers on a 12 or 24-month plan. £40 each on a phone or broadband. We get the same. **Better offer?** Cashback sites can pay more than £20 on the same kind of SIM, so check there first. [See it](https://www.topcashback.co.uk/three-sim-contracts/).
 
 [Get it](https://aklam.io/qg8821fc) Ad [Go direct](https://www.three.co.uk/)
 

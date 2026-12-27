@@ -241,3 +241,89 @@ html body main .trow .tacts :is(.btn,.lti-share){margin:0!important}
 .trow .tfirst{display:block;font-size:14px;line-height:1.3;color:inherit;margin-top:2px;white-space:normal}
 html body main #other-discounts .lti-cardcode{margin:8px 0 12px;padding:12px 14px}
 html body main #other-discounts .lti-copycode{margin-bottom:0}
+
+/* ---- The cartoon scene (27 Dec 2026): a globe on a stand, a traveller, Lefty and a little plane. World in ink, slate, cream, white and yellow. ---- */
+html :is(body,#ts#ts#ts) main .tglobe{position:relative;box-sizing:border-box;width:100%;max-width:440px;margin:14px auto 0;aspect-ratio:354/388;background:#FFECAA;border:3px solid #17161C;border-radius:20px;overflow:hidden;container-type:inline-size;isolation:isolate}
+html :is(body,#ts#ts#ts) main .tglobe::after{content:none}
+.tset{position:absolute;inset:0;pointer-events:none}
+.tset>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:none!important;border-radius:0!important}
+.tcloud path{fill:#fff;stroke:#17161C;stroke-width:3;stroke-linejoin:round}
+.tfloor{fill:#FFD23F;stroke:#17161C;stroke-width:3}
+.tring{fill:none;stroke-linecap:round}.tring.a{stroke:#17161C;stroke-width:16}.tring.b{stroke:#4A4658;stroke-width:10}
+html :is(body,#ts#ts#ts) main .tglobe>svg{position:absolute;left:10%;top:3.7%;width:80%;height:auto;aspect-ratio:1/1;border-radius:50%;overflow:hidden;filter:none}
+.tglobe>svg:focus-visible{outline:3px solid #B3261A;outline-offset:2px}
+.tgrat{stroke:#fff;stroke-opacity:.10;stroke-width:1.2}
+.tcoast{fill:#17161C;stroke:#17161C;stroke-width:4.4;stroke-linejoin:round}
+.tc{fill:#FFECAA;stroke:#17161C;stroke-width:1.1;stroke-linejoin:round}
+.tc.none{fill:#fff}
+.tc.priced,.tdot{fill:#FFD23F}
+.thot .tc:not(.reg){fill:#77738A}
+.thot .tc.reg:not(.priced){fill:#FFF5CF}
+.tc.sel,.tdot.sel{fill:#fff}
+.tshade{fill:#17161C;fill-opacity:.2}
+.trim{fill:none;stroke:#17161C;stroke-width:5}
+.tglint{fill:none;stroke:#fff;stroke-width:10;stroke-linecap:round}
+.ttrail{fill:#fff;stroke:#17161C;stroke-width:3}
+.tlab,.tlab:not(.priced){fill:#17161C;stroke:#fff;stroke-width:4px;font-weight:800}
+/* the sign on the globe's foot; "Whole world" takes its place once you are zoomed in */
+.tsign,html :is(body,#ts#ts#ts) main .tzoom .tzall{position:absolute;left:50%;bottom:10.6%;width:42cqw;max-width:170px;min-width:118px;height:46px;transform:translateX(-50%);box-sizing:border-box;margin:0}
+.tsign{display:flex;align-items:center;justify-content:center;text-align:center;font:800 14px/1.15 "Plus Jakarta Sans",system-ui,sans-serif;color:#FFD23F;background:#2E2B38;border:3px solid #17161C;border-radius:12px 12px 6px 6px;box-shadow:inset 0 -4px 0 #17161C66}
+.tzoomed .tsign{visibility:hidden}
+html :is(body,#ts#ts#ts) main .tzoom{position:static;display:block;z-index:auto}
+html :is(body,#ts#ts#ts) main .tzoom :is(.tzin,.tzout){position:absolute;top:10px;margin:0;z-index:2}
+html :is(body,#ts#ts#ts) main .tzoom .tzin{right:10px}
+html :is(body,#ts#ts#ts) main .tzoom .tzout{left:10px}
+html :is(body,#ts#ts#ts) main .tzoom .tzall{padding:0 6px;border-radius:12px;font-size:14px;z-index:2}
+html :is(body,#ts#ts#ts) main .tzoom .tzall:active{transform:translate(-50%,3px)}
+/* the two of them: three drawings each (open eyes, blink, happy), feet on the floor line */
+.tpal{position:absolute;display:block;transform-origin:50% 100%}
+.tpal img{position:absolute;left:0;bottom:0;width:100%;height:auto;display:block;max-width:none}
+.tpal .tblink,.tpal .tjoy{visibility:hidden}
+.tfront .tlee{right:1.5%;transform:scaleX(-1);bottom:10.1%;width:29%;aspect-ratio:330/484}
+.tfront .tlefty{left:0;bottom:10.1%;width:27.2%;aspect-ratio:330/315}
+.tcheer .tpal .tjoy{visibility:visible}.tcheer .tpal img:not(.tjoy){visibility:hidden}
+@media (prefers-reduced-motion:no-preference){
+ .tpal>img:first-child{animation:tbre 3.2s ease-in-out infinite;transform-origin:50% 100%}
+ .tpal .tblink{animation:tbl 4.7s steps(1) infinite}
+ .tlefty .tblink{animation-duration:5.9s;animation-delay:-2s}
+ .tcheer .tfront .tpal .tjoy,.tgbl.tup .tjoy{animation:thop .5s cubic-bezier(.3,1.6,.5,1) 2;transform-origin:50% 100%}
+ .tcheer .tblink{animation:none}
+}
+@keyframes tbre{50%{transform:scaleY(1.012)}}
+@keyframes tbl{0%{visibility:hidden}96%{visibility:visible}99%{visibility:hidden}}
+@keyframes thop{0%{transform:scaleY(.95)}45%{transform:translateY(-6%)}100%{transform:none}}
+/* the place you picked: a boarding pass */
+html :is(body,#ts#ts#ts) main .tpicked:not([hidden]){position:relative;box-sizing:border-box;min-height:76px;background:url(/phone/esim/plane.webp) 9px 50%/42px auto no-repeat,linear-gradient(90deg,#2E2B38 60px,#17161C 60px 63px,#FFF5CF 63px);border:3px solid #17161C;border-radius:16px;padding:10px 12px 10px 76px;box-shadow:0 4px 0 #17161C}
+.tpicked::before,.tpicked::after{content:"";position:absolute;left:52px;width:16px;height:10px;box-sizing:border-box;background:#fff;border:3px solid #17161C}
+.tpicked::before{top:-3px;border-top:0;border-radius:0 0 10px 10px}
+.tpicked::after{bottom:-3px;border-bottom:0;border-radius:10px 10px 0 0}
+/* Lefty stands by the amount */
+.tgbl{position:relative;flex:none;width:76px;height:72px}
+.tgbl .tlefty{left:0;bottom:0;width:76px;aspect-ratio:330/315}
+.tgbl.tup .tjoy{visibility:visible}.tgbl.tup .tpal img:not(.tjoy){visibility:hidden}
+@media (max-width:859px){.tgbl{order:-1;margin:0 0 -4px}html body main .tgb .tgbv{order:-1;width:auto;flex:1 1 0;min-width:0}}
+/* every word can be read: these lines wrap instead of ending in dots */
+.tout .hint{white-space:normal;overflow:visible}
+@media (max-width:479px){html :is(body,#ts#ts#ts) main .tglobe{width:calc(100% + 40px + 14px);max-width:none;margin-left:calc(-1*40px);margin-right:calc(-1*14px);border-left:0;border-right:0;border-radius:0}}
+@media (min-width:860px){html :is(body,#ts#ts#ts) main .tw .lti-steps .ts1{grid-template-columns:minmax(0,1fr) 440px;column-gap:32px}html :is(body,#ts#ts#ts) main .tglobe{margin:0;width:440px}}
+@media (max-width:859px){html :is(body,#ts#ts#ts) main .ts1 .tregs{margin-top:4px}}
+
+.ttrail{transition:opacity .4s}.tgone .ttrail{opacity:0}
+.tw:not(.picked) .lti-tlfill{display:none}
+.tstamp{font-family:"Plus Jakarta Sans",system-ui,sans-serif}
+.tname,.tname.tlong{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:break-word;line-height:1.15!important}
+/* phones: the flag rides on the ticket's stub, so the whole name has room */
+@media (max-width:479px){
+ html :is(body,#ts#ts#ts) main .tpicked:not([hidden]){background:linear-gradient(90deg,#2E2B38 46px,#17161C 46px 49px,#FFF5CF 49px);padding-left:58px;padding-right:10px;gap:8px}
+ .tpicked::before,.tpicked::after{left:38px}
+ .tpicked .tflag{position:absolute;left:0;width:46px;text-align:center;top:50%;transform:translateY(-50%)}
+ .tname,.tname.tlong{font-size:18px!important}
+}
+@media (max-width:359px){
+ html :is(body,#ts#ts#ts) main .tpicked:not([hidden]){flex-direction:column;flex-wrap:nowrap;align-items:flex-start;justify-content:center;min-height:118px;gap:10px}
+ .tpicked .tname{flex:0 0 auto}
+ html :is(body,#ts#ts#ts) main .tpicked .tchange{margin-left:0}
+ html :is(body,#ts#ts#ts) main .trow .tacts{grid-template-columns:minmax(0,1fr) 1.6em;row-gap:12px}
+ html :is(body,#ts#ts#ts) main .trow .tacts .btn{grid-column:1/-1!important}
+}
+@media (min-width:860px){html :is(body,#ts#ts#ts) main .tw .lti-steps .ts1{grid-template-rows:auto auto auto auto 1fr}}

@@ -518,3 +518,17 @@ html body main .nextcard .plan .p-when,html body main .nextcard .plan .p-save,ht
 .card .standout[open] summary::after{content:"\2212"}
 .card .standout p{margin:0 0 8px;font-size:14px}
 html body main .simcash input { inline-size:24px; block-size:24px; accent-color:#17161C }
+
+
+/* Travel eSIM card, first on the Phone page (27 Dec 2026). Same card as the energy house on /energy/, and full width on laptops. */
+html body main .es-card{position:relative;display:block;margin:14px 0 20px;border:3px solid #17161C;border-radius:20px;overflow:hidden;background:#fff;color:#17161C;box-shadow:0 5px 0 #17161C;-webkit-tap-highlight-color:transparent}
+html body main .es-card>img{display:block;width:100%;height:auto;aspect-ratio:1224/760;border-radius:0}
+html body main .es-card-t{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 16px 16px;border-top:3px solid #17161C;background:#fff}
+html body main .es-card b{font-size:19px;line-height:1.25;flex:1 1 220px}
+html body main a.es-card-go{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;box-sizing:border-box;border:2px solid #17161C;border-radius:999px;background-color:#FFD23F;box-shadow:0 3px 0 #17161C;font-weight:800;font-size:16px;color:#17161C;text-decoration:none}
+html body main a.es-card-go::after{content:"";position:absolute;inset:0;width:auto;height:auto;border-radius:17px;background:none}
+html body main .es-card:active{transform:translateY(3px);box-shadow:0 2px 0 #17161C}
+html body main a.es-card-go:focus-visible{outline:3px solid #1f5eff;outline-offset:3px}
+@media(max-width:480px){html body main a.es-card-go{width:100%}html body main .es-card b{flex-basis:100%}}
+@media(min-width:760px){html body main .es-card{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:stretch}html body main .es-card>img{width:auto;height:260px;max-width:none;border-right:3px solid #17161C;box-sizing:content-box}html body main .es-card-t{border-top:0;flex-direction:column;flex-wrap:nowrap;align-items:flex-start;justify-content:center;gap:20px;padding:28px}html body main .es-card b{flex:0 0 auto;font-size:26px}}
+@media(min-width:1000px){html body main .es-card>img{height:340px}}

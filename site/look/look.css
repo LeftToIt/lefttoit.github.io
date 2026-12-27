@@ -286,6 +286,9 @@ html :is(body,#hl#hl) main p.verdict:not(#hl),html :is(body,#hl#hl) main p.verdi
 @media(max-width:430px){html :is(body,#hl#hl) main button.ltp-tile[data-bcx]:not(#hl):not(#hm){padding-left:3px!important;padding-right:3px!important;font-size:13px!important}}
 @media(max-width:430px){html :is(body,#hl#hl) main .rx-use .ltp-tile:not(#hl):not(#hm){padding-left:4px;padding-right:4px}}
 @media(max-width:430px){html :is(body,#hl#hl) main #tm .pick:not(#hl):not(#hm)::before{display:none!important;content:none!important}}
+html :is(body,#hl#hl) main .wn-card.wn-card>.wn-bar.wn-bar:not(#hl):not(#hm){margin-top:34px!important}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl):not(#hm){gap:8px}
+@media(max-width:999px){html :is(body,#hl#hl) main .tout .hint:not(#hl):not(#hm){white-space:normal;overflow:visible;text-overflow:clip}}
 
 html :is(body,#hl#hl) .lti-h-in>.lti-btn-menu:not(.lti-mlink){flex:none;width:44px;min-width:44px}
 html :is(body,#hl#hl) :is(pre,blockquote,p).hl-std:not(#hl){display:block!important;box-sizing:border-box;height:126px;min-height:0;max-height:none;margin-top:0;margin-bottom:0;padding:4px 18px 0!important;font-size:14px!important;line-height:22px!important;white-space:pre-wrap;overflow-wrap:anywhere;overflow:hidden!important}
@@ -397,3 +400,9 @@ html :is(body,#hl#hl) main.sk-page:not(#hl):not(:has(>.sk-src))>.lti-goal{grid-c
 
 @media(min-width:1000px){html :is(body,#hl#hl) main p.lti-v2tools:not(#hl){margin-top:18px}html :is(body,#hl#hl) main .lti-linemail a:not(#hl){width:fit-content}}
 
+@media(min-width:1000px){
+html body main .hero>.eh-card.eh-card{max-width:none;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:center}
+html body main .eh-card.eh-card>img{width:100%;height:340px;object-fit:contain;background:#FFD94B;border-right:3px solid #17161C;box-sizing:border-box}
+html body main .eh-card.eh-card>.eh-card-t{border-top:0;flex-direction:column;align-items:flex-start;justify-content:center;gap:20px;padding:28px}
+html body main .eh-card.eh-card b{flex:0 0 auto;font-size:26px}
+}

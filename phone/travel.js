@@ -92,6 +92,7 @@
   function paintSlider() {
     if (!slider) return; var i = GBS.indexOf(s.gb); if (i < 0) i = GBS.indexOf(snap(s.gb));
     slider.value = i; var t = gbText(s.gb); sval.textContent = t; slider.setAttribute('aria-valuetext', t === 'Unlimited' ? 'Unlimited data' : t + ' for the trip');
+    var lf = root.querySelector('.tgbl'); if (lf) lf.classList.toggle('tup', i === GBS.length - 1);   // Unlimited: Lefty cheers
     slider.style.setProperty('--p', (i / (GBS.length - 1) * 100) + '%');
   }
   var out = root.querySelector('.tout'), ans = document.querySelector('.answer.tans'), picked = root.querySelector('.tpicked');
@@ -204,7 +205,7 @@
     var b = t.closest('[data-set]');
     if (b) { if(!s.to)return;var k = b.getAttribute('data-set'), v = b.getAttribute('data-val');if(k==='days'&&!validDays(+v)||k==='use'&&!has(USE,v))return;receipt=null;s[k] = k === 'days' ? +v : v; if (k === 'use') s.manual = false; if (k === 'days' && custom) custom.value = ''; all = false; update(); return; }
     if (t.closest('.tchange')) { back(); return; }
-    if (t.closest('.trs')) {root.querySelectorAll('.treg').forEach(function(x){x.setAttribute('aria-pressed','false');});showList('');if(globe)globe.region(null);clearState(chooserText,true);return;}
+    if (t.closest('.trs')) {root.querySelectorAll('.treg').forEach(function(x){x.setAttribute('aria-pressed','false');});showList('');if(globe)globe.world();clearState(chooserText,true);return;}
     if (t.closest('.showall')) { all = !all; update(); return; }
     var r = t.closest('.treg'); if (r) { region(r.getAttribute('data-reg'), r); return; }
     var c = t.closest('button[data-cc]'); if (c) { var k2 = c.getAttribute('data-cc'); choose((has(MULTI,k2)?MULTI[k2]:BYCC[k2]), 'list'); }
@@ -261,6 +262,7 @@
     lb.hidden = !hits.length && !none; q.setAttribute('aria-expanded', String(!!hits.length));
     if (act >= 0) q.setAttribute('aria-activedescendant', 'tqo' + act); else q.removeAttribute('aria-activedescendant');
   }
+  if (q && window.matchMedia && matchMedia('(max-width:359px)').matches) q.placeholder = 'Country or city';
   if (q) {
     q.addEventListener('input', function () { hits = match(q.value, 6); none = '';
       var typed = q.value.trim();
@@ -281,25 +283,24 @@
   function makeGlobe(topo) {
     // Zoom (pinch, wheel, ctrl+wheel trackpad pinch, + / - buttons), hover or tap for a name and price, tap a country to fly
     // to its region, names that appear as you get close. Everything is drawn once per animation frame at most.
-    var NS = 'http://www.w3.org/2000/svg', R = 188, rot = [-4, -38], vel = [0, 0], idle = true, raf = 0, selected = null, hot = null, z = 1, ZMIN = 1, ZMAX = 8;
+    var NS = 'http://www.w3.org/2000/svg', R = 196, rot = [-4, -38], vel = [0, 0], idle = true, raf = 0, selected = null, hot = null, z = 1, ZMIN = 1, ZMAX = 8, TILT = 62;
     var proj = d3.geoOrthographic().scale(R).translate([200, 200]).clipAngle(90).precision(0.6), path = d3.geoPath(proj);
-    var feats = topojson.feature(topo, topo.objects.countries).features.filter(function (f) { return f.id !== '010'; });
+    var feats = topojson.feature(topo, topo.objects.countries).features;
     function mk(tag, attrs, parent) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); (parent || svg).appendChild(e); return e; }
     svg.innerHTML = '';
-    var defs = mk('defs', {});
-    var g1 = mk('radialGradient', { id: 'tsea', cx: '36%', cy: '30%', r: '75%' }, defs);
-    mk('stop', { offset: '0', 'stop-color': '#4a4a4a' }, g1); mk('stop', { offset: '.55', 'stop-color': '#1a1a1a' }, g1); mk('stop', { offset: '1', 'stop-color': '#000' }, g1);
-    var g2 = mk('linearGradient', { id: 'tglare', x1: '0', y1: '0', x2: '0', y2: '1' }, defs);
-    mk('stop', { offset: '0', 'stop-color': '#fff', 'stop-opacity': '.38' }, g2); mk('stop', { offset: '1', 'stop-color': '#fff', 'stop-opacity': '0' }, g2);
-    var sea = mk('circle', { cx: 200, cy: 200, r: R, fill: 'url(#tsea)' });
-    var grat = mk('path', { class: 'tgrat' }), gland = mk('g', {}), gdots = mk('g', {}), glab = mk('g', { class: 'tlabs', 'pointer-events': 'none', 'aria-hidden': 'true' });
-    var rim = mk('circle', { cx: 200, cy: 200, r: R, fill: 'none', stroke: '#111', 'stroke-width': 3 });
-    var glare = mk('ellipse', { cx: 168, cy: 92, rx: 104, ry: 48, fill: 'url(#tglare)', transform: 'rotate(-24 168 92)', 'pointer-events': 'none' });
+    var sea = mk('circle', { cx: 200, cy: 200, r: 200, fill: '#2E2B38' });
+    var grat = mk('path', { class: 'tgrat' }), coast = mk('path', { class: 'tcoast' }), gland = mk('g', {}), gdots = mk('g', {}), gfly = mk('g', { class: 'tfly', 'pointer-events': 'none', 'aria-hidden': 'true' }), glab = mk('g', { class: 'tlabs', 'pointer-events': 'none', 'aria-hidden': 'true' });
+    // the ball's shade, ink outline and glint stay still while the world turns under them
+    mk('path', { d: 'M0 0H400V400H0ZM-14 180a196 196 0 1 0 392 0a196 196 0 1 0 -392 0Z', class: 'tshade', 'fill-rule': 'evenodd', 'pointer-events': 'none' });
+    mk('circle', { cx: 200, cy: 200, r: 197.5, class: 'trim', 'pointer-events': 'none' });
+    var glint = mk('path', { d: 'M34 153A172 172 0 0 1 87 70M106 56l3 -2', class: 'tglint', 'pointer-events': 'none' });
     var gratData = d3.geoGraticule10();
     var shapes = feats.map(function (f) {
       var w = BYNUM[f.id], e = mk('path', { class: 'tc' + (w && w.p ? ' priced' : '') + (w ? '' : ' none') }, gland);
       if (w) { e.setAttribute('data-cc', w.c); var t = mk('title', {}, e); t.textContent = w.n; }
-      return { f: f, e: e, w: w, a: d3.geoArea(f), c: w && w.ll ? w.ll : d3.geoCentroid(f) };
+      // from far off, tiny islands clot into a black scribble: leave them out until the visitor zooms in
+      var far = f; if (f.geometry.type === 'MultiPolygon') { var ps = f.geometry.coordinates.map(function (p) { return { p: p, a: d3.geoArea({ type: 'Polygon', coordinates: p }) }; }).sort(function (x, y) { return y.a - x.a; }); far = { type: 'MultiPolygon', coordinates: ps.filter(function (x, j) { return !j || x.a > .0011; }).map(function (x) { return x.p; }) }; }
+      return { f: f, far: far, e: e, w: w, a: d3.geoArea(f), c: w && w.ll ? w.ll : d3.geoCentroid(f) };
     });
     var have = {}; shapes.forEach(function (s2) { if (s2.w) have[s2.w.c] = 1; });
     var dots = W.countries.filter(function (w) { return w.p && w.ll && !have[w.c]; }).map(function (w) {  // small priced places with no shape at this scale (Malta)
@@ -314,7 +315,7 @@
     function short(n) { return n.replace(/ \(.*\)$/, '').replace(/^United Kingdom$/, 'UK').replace(/^United States.*$/, 'USA').replace(/^United Arab Emirates$/, 'UAE').replace(/^Democratic Republic of the Congo$/, 'DR Congo').replace(/^Bosnia and Herzegovina$/, 'Bosnia').replace(/^Central African Republic$/, 'C. African Rep.'); }
     function labels() {
       if (z < 1.25) { labs.forEach(function (l) { if (l.on) { l.t.style.display = 'none'; l.on = 0; } }); return; }
-      var c = [-rot[0], -rot[1]], taken = [], px = R * z, k = 400 / svg.getBoundingClientRect().width, fs = Math.max(10, Math.min(15, 12 * k)), lim = 900 * k * k;
+      var c = [-rot[0], -rot[1]], taken = [], px = R * z, k = 400 / svg.getBoundingClientRect().width, fs = Math.max(10, Math.min(24, 12 * k)), lim = 900 * k * k;
       for (var i = 0; i < labs.length; i++) {
         var l = labs[i], show = false, p = null;
         if (d3.geoDistance(l.s.c, c) < 1.35 && (l.s.a * px * px > lim || (l.s.dot && z > 5) || (l.s.w.p && l.s.a * px * px > lim * .35))) {
@@ -337,18 +338,55 @@
     }
     function paint() {
       proj.rotate(rot).scale(R * z).precision(z > 2 ? 0.3 : 0.6);
-      sea.setAttribute('r', R * z); rim.setAttribute('r', R * z); glare.style.display = z > 1.3 ? 'none' : '';
+      glint.style.display = z > 1.3 ? 'none' : ''; 
       grat.setAttribute('d', path(gratData) || '');
-      for (var i = 0; i < shapes.length; i++) shapes[i].e.setAttribute('d', path(shapes[i].f) || '');
+      var all = [];
+      for (var i = 0; i < shapes.length; i++) { var dd = path(z < 1.3 ? shapes[i].far : shapes[i].f) || ''; shapes[i].e.setAttribute('d', dd); all.push(dd); }
+      coast.setAttribute('d', all.join(''));   // the thick ink coast lies under the countries, so only its outer edge shows
       var c = [-rot[0], -rot[1]];
       dots.forEach(function (d) { var on = d3.geoDistance(d.w.ll, c) < 1.45, p = proj(d.w.ll); d.e.setAttribute('cx', p[0]); d.e.setAttribute('cy', p[1]); d.e.setAttribute('r', Math.min(9, 4 + z)); d.e.style.display = on ? '' : 'none'; });
+      paintPlane();
       labels();
-      svg.parentNode.classList.toggle('tzoomed', z > 1.05);
+      svg.parentNode.classList.toggle('tzoomed', z > 1.05); svg.style.touchAction = z > 1.05 ? 'none' : 'pan-y';   // whole world: a swipe up or down still scrolls the page
     }
     function mark() {
+      svg.classList.toggle('thot', !!hot);
       shapes.forEach(function (s2) { s2.e.classList.toggle('sel', !!(s2.w && s2.w.c === selected)); s2.e.classList.toggle('reg', !!(s2.w && hot && s2.w.r === hot)); });
       dots.forEach(function (d) { d.e.classList.toggle('sel', d.w.c === selected); });
     }
+    // a little plane: it waits over the Atlantic and flies to the sea beside each part of the world you pick, dots behind it, clear of the names
+    var HOME = [-21, 47], SEA = { Europe: [3, 56.6], Asia: [89, 14], 'North America': [-62, 34], 'South & Central America': [-31, -14], 'Middle East': [62, 17], Africa: [-1, -5], Oceania: [160, -38] }, trail = mk('g', {}, gfly), jet = mk('image', { href: '/phone/esim/plane.webp', width: 74, height: 49.5, x: -37, y: -24.75 }, gfly), jetAt = HOME, leg = null, jetRaf = 0, TD = [];
+    for (var ti = 0; ti < 14; ti++) TD.push(mk('circle', { r: 4.2, class: 'ttrail' }, trail));
+    function paintPlane() {
+      var c = [-rot[0], -rot[1]], k = leg ? leg.k : 1, here = leg ? leg.i(k) : jetAt, on = d3.geoDistance(here, c) < 1.5, p = proj(here);
+      gfly.style.display = '';
+      TD.forEach(function (d, j) {
+        var u = (j + .5) / TD.length, q2 = leg && u < k - .06 ? leg.i(u) : null, vis = q2 && d3.geoDistance(q2, c) < 1.5; d.style.display = vis ? '' : 'none';
+        if (vis) { var t2 = lift(proj(q2), u); d.setAttribute('cx', t2[0]); d.setAttribute('cy', t2[1]); }
+      });
+      jet.style.display = on ? '' : 'none'; if (!on) return;
+      var ang = -20, f = 1, sc = leg ? 1 - .35 * Math.max(0, (k - .85) / .15) : .85;   // smaller once it has landed, so names stay clear
+      if (leg) {
+        var a = lift(proj(leg.i(Math.max(0, Math.min(k, .999) - .02))), Math.max(0, k - .02)), b = lift(proj(leg.i(Math.min(1, Math.min(k, .999) + .02))), Math.min(1, k + .02));
+        ang = Math.atan2(b[1] - a[1], b[0] - a[0]) * 180 / Math.PI; p = lift(p, k); if (Math.abs(ang) > 90) f = -1;
+      }
+      jet.setAttribute('transform', 'translate(' + p[0].toFixed(1) + ' ' + p[1].toFixed(1) + ') rotate(' + ang.toFixed(1) + ') scale(' + sc + ' ' + sc * f + ')');
+    }
+    function lift(p, u) { var h = 1 + .10 * Math.sin(Math.PI * u) / Math.max(1, z * .6); return [200 + (p[0] - 200) * h, 200 + (p[1] - 200) * h - 16 * Math.sin(Math.PI * u)]; }
+    function jetTo(ll) {
+      cancelAnimationFrame(jetRaf); var from = leg ? leg.i(leg.k) : jetAt;
+      if (d3.geoDistance(from, ll) < .02) return;
+      leg = { i: d3.geoInterpolate(from, ll), k: 0 }; jetAt = ll; trail.setAttribute('class', '');
+      if (REDUCED) { leg.k = 1; paintPlane(); return; }
+      cheer(); var t0 = 0, L = leg;
+      jetRaf = requestAnimationFrame(function step(t) {
+        if (!t0) t0 = t; var u = Math.min(1, Math.max(0, t - t0) / 1500); L.k = u < .5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2; paintPlane();
+        if (u < 1 && L === leg) jetRaf = requestAnimationFrame(step);
+        else if (L === leg) setTimeout(function () { if (L === leg) trail.setAttribute('class', 'tgone'); }, 700);
+      });
+    }
+    var cheerT = 0;
+    function cheer() { var b = svg.parentNode; b.classList.add('tcheer'); clearTimeout(cheerT); cheerT = setTimeout(function () { b.classList.remove('tcheer'); }, 2200); }
     var visible = true, hinted = false;
     function stopHint() { hinted = true; }
     function hint() {                    // show, don't tell: the globe turns a little one way, then the other, then back (once)
@@ -366,7 +404,7 @@
       cancelAnimationFrame(raf);
       raf = requestAnimationFrame(function step() {
         var moving = false;
-        if (Math.abs(vel[0]) > 0.02 || Math.abs(vel[1]) > 0.02) { rot[0] += vel[0]; rot[1] = Math.max(-80, Math.min(80, rot[1] + vel[1])); vel[0] *= 0.93; vel[1] *= 0.93; moving = true; }
+        if (Math.abs(vel[0]) > 0.02 || Math.abs(vel[1]) > 0.02) { rot[0] += vel[0]; rot[1] = Math.max(-TILT, Math.min(TILT, rot[1] + vel[1])); vel[0] *= 0.93; vel[1] *= 0.93; moving = true; }
         if (moving) paint();
         if (moving && visible && !document.hidden) raf = requestAnimationFrame(step);
       });
@@ -374,7 +412,7 @@
     function clampZ(v) { return Math.max(ZMIN, Math.min(ZMAX, v)); }
     function fly(ll, ms, zt) {          // turn (and zoom) smoothly to a place; jumps when the visitor asked for less motion
       idle = false; vel = [0, 0]; cancelAnimationFrame(raf); stopHint();
-      var a = rot.slice(), b = [-ll[0], Math.max(-80, Math.min(80, -ll[1]))], z0 = z, z1 = zt ? clampZ(zt) : z;
+      var a = rot.slice(), b = [-ll[0], Math.max(-TILT, Math.min(TILT, -ll[1]))], z0 = z, z1 = zt ? clampZ(zt) : z;
       var d = ((b[0] - a[0]) % 360 + 540) % 360 - 180; b[0] = a[0] + d;
       if (!ms || REDUCED) { rot = b; z = z1; paint(); return; }
       var t0 = performance.now();
@@ -399,7 +437,7 @@
       var far = Math.min(1.5, ds[Math.floor((ds.length - 1) * 0.85)] + 0.1);
       return (regFit[r] = { ll: c, z: clampZ(Math.max(1.4, 0.95 / Math.sin(Math.max(far, 0.12)))) });
     }
-    function flyRegion(r) { var f = fitRegion(r); if (!f) return; hot = r; mark(); fly(f.ll, 900, f.z); }
+    function flyRegion(r) { var f = fitRegion(r); if (!f) return; hot = r; mark(); fly(f.ll, 900, f.z); jetTo(SEA[r] || f.ll); }
     // tooltip: a fixed-size label, so nothing on the page moves
     var tip = document.createElement('div'); tip.className = 'ttip'; tip.setAttribute('aria-hidden', 'true'); tip.hidden = true; svg.parentNode.appendChild(tip);
     function tipFor(w, x, y) {
@@ -410,6 +448,8 @@
       var lx = Math.max(0, Math.min(box.width - tw, x - box.left - tw / 2)), ly = y - box.top - 64; if (ly < 0) ly = y - box.top + 22;
       tip.style.transform = 'translate(' + Math.round(lx) + 'px,' + Math.round(ly) + 'px)'; tip.hidden = false;
     }
+    var tipT = 0;
+    function hideTip() { clearTimeout(tipT); tip.hidden = true; }
     function hitAt(x, y) { var t = document.elementFromPoint(x, y), cc = t && t.getAttribute && t.getAttribute('data-cc'); return cc && BYCC[cc] ? BYCC[cc] : null; }
     // pointers: one drags to spin, two pinch to zoom; a tap flies to the region, a second tap on the same place picks it
     var pts = {}, down = null, last = null, moved = 0, pinch = null;
@@ -428,7 +468,7 @@
       if (!down) { if (e.pointerType === 'mouse') tipFor(hitAt(e.clientX, e.clientY), e.clientX, e.clientY); return; }
       var k = 90 / (R * z) * (400 / svg.getBoundingClientRect().width), dx = e.clientX - last[0], dy = e.clientY - last[1];
       moved += Math.abs(dx) + Math.abs(dy); if (moved > 8) tip.hidden = true;
-      rot[0] += dx * k; rot[1] = Math.max(-80, Math.min(80, rot[1] - dy * k));
+      rot[0] += dx * k; rot[1] = Math.max(-TILT, Math.min(TILT, rot[1] - dy * k));
       var dt = Math.max(8, e.timeStamp - last[2]); vel = [dx * k * 16 / dt, -dy * k * 16 / dt];
       last = [e.clientX, e.clientY, e.timeStamp]; draw();
     });
@@ -436,11 +476,11 @@
       delete pts[e.pointerId];
       if (pinch) { if (n() < 2) pinch = null; if (!n()) svg.classList.remove('grab'); return; }
       if (!down) return; svg.classList.remove('grab');
-      var tap = moved < 8; down = null;
+      var tap = moved < 8; down = null; if (e.type === 'pointercancel') { vel = [0, 0]; return; }
       if (!tap) { loop(); return; }
       vel = [0, 0];
       var w = hitAt(e.clientX, e.clientY); if (!w) { tip.hidden = true; return; }
-      tipFor(w, e.clientX, e.clientY);
+      tipFor(w, e.clientX, e.clientY); clearTimeout(tipT); tipT = setTimeout(hideTip, 2200);
       var f = w.r ? fitRegion(w.r) : null;
       if (f && (hot !== w.r || z < f.z * 0.8)) flyRegion(w.r);      // first tap: go to its part of the world
       else choose(w, 'globe');                                       // close enough already: pick it
@@ -454,7 +494,7 @@
     }, { passive: false });
     svg.addEventListener('keydown', function (e) {
       var st = { ArrowLeft: [-12, 0], ArrowRight: [12, 0], ArrowUp: [0, -10], ArrowDown: [0, 10] }[e.key];
-      if (st) { stopHint(); idle = false; vel = [0, 0]; rot[0] += st[0] / z; rot[1] = Math.max(-80, Math.min(80, rot[1] + st[1] / z)); draw(); e.preventDefault(); return; }
+      if (st) { stopHint(); idle = false; vel = [0, 0]; rot[0] += st[0] / z; rot[1] = Math.max(-TILT, Math.min(TILT, rot[1] + st[1] / z)); draw(); e.preventDefault(); return; }
       if (e.key === '+' || e.key === '=') { zoomBy(1.4); e.preventDefault(); return; }
       if (e.key === '-' || e.key === '_') { zoomBy(1 / 1.4); e.preventDefault(); return; }
       if (e.key === 'Enter' || e.key === ' ') {
@@ -463,18 +503,32 @@
         if (hit) choose(hit, 'globe'); e.preventDefault();
       }
     });
+    function world() { hot = null; mark(); hideTip(); fly([-rot[0], -rot[1]], 600, 1); }
     var zb = svg.parentNode.querySelector('.tzoom');
     if (zb) zb.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
       if (b.classList.contains('tzin')) zoomBy(1.6);
       else if (b.classList.contains('tzout')) zoomBy(1 / 1.6);
-      else { hot = null; mark(); tip.hidden = true; fly([-rot[0], -rot[1]], 600, 1); }
+      else { world(); root.querySelectorAll('.treg').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); }); showList(''); }
     });
     paint();
     return {
-      fly: fly, select: function (cc) { selected = cc; mark(); }, region: function (r) { hot = r; mark(); }, flyRegion: flyRegion,
-      peek: function (w) { if (w.ll) { hot = null; selected = w.c; mark(); fly(w.ll, 500); } }
+      fly: fly, select: function (cc) { selected = cc; mark(); hideTip(); }, region: function (r) { hot = r; mark(); }, flyRegion: function (r) { hideTip(); flyRegion(r); }, world: world,
+      peek: function (w) { if (w.ll) { hot = null; selected = w.c; mark(); fly(w.ll, 500); jetTo([w.ll[0] - 7, w.ll[1] + 5]); } }
     };
+  }
+  // the scene around the globe: a stand, a sign, a traveller and Lefty. Decoration only: no words a screen reader needs, no taps
+  function pals(n) { return '<span class="tpal t' + n + '"><img src="/phone/esim/' + n + '.webp" alt=""><img class="tblink" src="/phone/esim/' + n + '-b.webp" alt=""><img class="tjoy" src="/phone/esim/' + n + '-j.webp" alt=""></span>'; }
+  // Lefty is left-handed, so the hand that points or waves is always the one on the visitor's right: never mirror the Lefty pictures
+  if (svg) {
+    var set = document.createElement('div'); set.className = 'tset'; set.setAttribute('aria-hidden', 'true');
+    set.innerHTML = '<svg viewBox="0 0 354 388"><g transform="translate(354 0) scale(-1 1)"><g class="tcloud"><path d="M-28 0C-37 0 -37 -13 -26 -13C-24 -25 -7 -26 -2 -18C5 -23 18 -19 18 -11C28 -12 30 0 21 0Z" transform="translate(34 118)"/><path d="M-28 0C-37 0 -37 -13 -26 -13C-24 -25 -7 -26 -2 -18C5 -23 18 -19 18 -11C28 -12 30 0 21 0Z" transform="translate(338 118) scale(.8)"/></g><path class="tfloor" d="M-9 348H363V400H-9Z"/><path class="tring a" d="M248 21A152 152 0 0 1 120 296"/><path class="tring b" d="M248 21A152 152 0 0 1 120 296"/><path class="tring a" d="M177 300V312"/><path class="tring b" d="M177 300V312"/></g></svg>';
+    svg.parentNode.insertBefore(set, svg);
+    var front = document.createElement('div'); front.className = 'tset tfront'; front.setAttribute('aria-hidden', 'true');
+    front.innerHTML = '<span class="tsign">Spin it.<br>Tap a place.</span>' + pals('lee') + pals('lefty');
+    svg.parentNode.insertBefore(front, svg.nextSibling);
+    var gb = root.querySelector('.tgb');
+    if (gb) { var lf = document.createElement('span'); lf.className = 'tgbl'; lf.setAttribute('aria-hidden', 'true'); lf.innerHTML = pals('lefty'); gb.insertBefore(lf, gb.querySelector('.tgbv')); }
   }
   var gs = document.querySelector('script[data-globe]');
   if (svg && window.d3 && d3.geoOrthographic && window.topojson && gs) {
