@@ -143,7 +143,9 @@
         '<p class="fine">Estimates, not quotes. Check with your supplier or installer before you decide.</p>' +
         '<details class="data"><summary>Results as data</summary><pre id="results-json"></pre><button class="copy" id="copy" type="button">Copy results</button></details>';
       $('results-json').textContent = JSON.stringify(last, null, 1);
-      $('copy').onclick = function () { navigator.clipboard && navigator.clipboard.writeText(JSON.stringify(last, null, 1)); this.textContent = 'Copied'; };
+      $('copy').onclick = function () { (function(b,t){function say(ok){b.textContent=ok?'Copied':'Copy failed: select the text above'}
+    function old(){var a=document.createElement('textarea'),ok=false;a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:0;opacity:0';document.body.appendChild(a);a.select();try{ok=document.execCommand('copy')}catch(x){}a.remove();b.focus();say(ok)}
+    try{if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(function(){say(true)},old);else old()}catch(x){old()}})(this, JSON.stringify(last, null, 1)); };
       var notes = Array.prototype.filter.call(out.querySelectorAll('p.small'), function (x) { return !x.querySelector('b'); });
       if (notes.length) { var d = document.createElement('details'); d.className = 'worked'; d.innerHTML = '<summary>How this was worked out</summary>'; notes.forEach(function (x) { d.appendChild(x); }); var fine = out.querySelector('.fine'); out.insertBefore(d, fine); }
       out.hidden = false; showPeek();

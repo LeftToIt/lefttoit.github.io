@@ -7,9 +7,9 @@ Your calculations run in this tab. Choose your region, or explicitly look up you
 
 Updated 27 Dec 2026
 
+- [Try it on a cartoon house ### Energy house Tap solar panels, a battery, a heat pump and more onto a typical home in Great Britain and see what each might cost and save.Free, on your device](https://lefttoit.com/energy/house/)
 - [Cheapest Octopus tariff for your use ### Which Octopus tariff would cost you least? Your smart meter readings, priced on each Octopus electricity tariff.Free, on your device](https://lefttoit.com/energy/tariff/)
 - [Your bill and how to cut it ### Free energy bill checker Put in your usage, your monthly payment or your smart meter file.Free, on your device](https://lefttoit.com/energy/)
-- [Try it on a cartoon house ### Energy house Tap solar panels, a battery, a heat pump and more onto a typical home in Great Britain and see what each might cost and save.Free, on your device](https://lefttoit.com/energy/house/)
 - [The cap what you'd pay under it ### Price cap checker From 1 January 2027 the price cap is £2,166 a year for a typical home by Direct Debit, up £443 (26%).Free, on your device](https://lefttoit.com/energy/price-cap/)
 - [Heat pump running cost against gas ### Heat pump running costs Put in your yearly gas use and see what the same heat would cost from a heat pump.Free, on your device](https://lefttoit.com/energy/heat-pump/)
 - [Payback years for solar to pay back ### Solar payback Put in your system size, quote and export rate and see yearly generation.Free, on your device](https://lefttoit.com/energy/solar/)

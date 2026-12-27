@@ -54,7 +54,7 @@
     var all = text + ' ' + url;
     function old() {
       var t = document.createElement('textarea'); t.value = all; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
-      document.body.appendChild(t); t.select(); try { document.execCommand('copy'); done('Copied'); } catch (x) { done('Copy failed'); } t.remove();
+      document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (x) {} t.remove(); b.focus(); done(ok ? 'Copied' : 'Copy failed');
     }
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(all).then(function () { done('Copied'); }, old); else old();
   });

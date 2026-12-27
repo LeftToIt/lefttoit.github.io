@@ -1,7 +1,9 @@
 Source: https://lefttoit.com/energy/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # Pay less for your energy
+
+**Add solar, a battery or a heat pump and see what you could save**[Try the energy house](https://lefttoit.com/energy/house/)
 
 Your AI can check what January's energy price rise means for you. You decide.
 
@@ -79,7 +81,7 @@ From 1 January to 31 March 2027, Ofgem's price cap is 32.69p per kWh plus 54.77p
 
 Pay less
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 **Today, 27 Dec:** Octopus Agile averages **6.9p** a kWh, 00:00 to 23:00.
 

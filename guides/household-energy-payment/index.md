@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/household-energy-payment/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Tasks · Bills · Energy payment · written with AI help
 
@@ -33,7 +33,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 In England, eligible homes in council tax bands A to D, and some in band E, can get £100. If the person liable for council tax pays it by direct debit, it can reach that bank account by itself. If not, send bank details by 1 March 2027. Miss that date and your council can credit your council tax account instead.
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/household-energy-payment/#prompt)
 
@@ -156,6 +156,10 @@ In England, not if you pay by direct debit and the details match the person liab
 **How much is it, and when is it paid?**
 
 £100 for each eligible household in England, paid from 4 January 2027. Most payments are expected by 31 March 2027.
+
+**Is it taxed, or does it affect my benefits?**
+
+No. In England the £100 isn't taxable, you don't need to tell HMRC about it, and it isn't treated as income for income-related benefits ([GOV.UK](https://www.gov.uk/government/news/100-household-energy-payment-factsheet), checked 27 Dec 2026).
 
 **What is the deadline?**
 

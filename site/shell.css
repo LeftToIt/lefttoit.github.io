@@ -1425,3 +1425,7 @@ html body main :is(p,li,dd,blockquote){overflow-wrap:break-word}
 .lti-f li{margin:0 0 3px}.lti-f li a{display:inline-block;padding:5px 0}
 /* 26 Dec 2026: this button had no font set, so it showed in Arial */
 html body main button.lti-prompt-all{font-family:var(--lti-sans)}
+/* Tap targets at least 44px (27 Dec 2026): Find, its Close and Skip to content */
+.lti-btn-find{min-width:44px;min-height:44px;justify-content:center}
+.lti-find-top button{min-height:44px}
+.lti-skip{min-height:44px;display:flex;align-items:center;box-sizing:border-box}

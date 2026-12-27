@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy-payment-check/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 # £100 energy payment: will it arrive by itself?
 
