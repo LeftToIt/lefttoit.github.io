@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-insurance-renewal/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Tasks · Bills · Car insurance · written with AI help (Claude)
 
@@ -9,19 +9,9 @@ Tasks · Bills · Car insurance · written with AI help (Claude)
 
 Your assistant gives you a quote checklist, then compares your quotes with your renewal price.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into your AI assistant Do it once, or have it keep watching?
 
-★ **Best with always-on:** re-checks every year.
-
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Find when my car insurance ends and renews in my connected email and remind me 30 days before it. Then ask me for my mileage, where the car is kept overnight, the …
 
@@ -29,11 +19,23 @@ Find when my car insurance ends and renews in my connected email and remind me 3
 Find when my car insurance ends and renews in my connected email and remind me 30 days before it. Then ask me for my mileage, where the car is kept overnight, the drivers and who drives most, each driver's occupation, any work use, my no-claims years, and any claims or convictions. Never guess an answer. Flag anything on my renewal that doesn't match. Turn my answers into one checklist, so I can get three like-for-like quotes myself: same cover, same excess, same drivers, same add-ons. Don't open quote sites or fill in quote forms. When I paste my quotes, put each one next to my renewal price, or say if that hasn't arrived yet. Show what's different, cheapest like-for-like quote first, then check in with me. Don't buy, renew or cancel anything. Then check again every year and tell me only what changed.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”. It keeps going by itself.
+Needs an AI that keeps working by itself: Muse (Meta's, free) or ChatGPT Dots (with ChatGPT Plus, Pro or Business). Connect your email first: in Muse, send “Connect my Gmail”; for Dots, connect it in ChatGPT.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
 
-Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
+
+Paste it, then change the words in [square brackets] to yours before you send.
+
+[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [You do this](https://lefttoit.com/guides/car-insurance-renewal/#do)
 
@@ -45,7 +47,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 Not tried at home yet · Checked 27 Dec
 
@@ -77,6 +79,8 @@ Copy this
 Help me with the quote I picked. If it's a new insurer, give me a list of the details I've confirmed, to check against its form, and tell me to answer anything else myself. I'll fill in the form, read the terms and pay myself. The new policy must start when the old one ends, with no gap. Once I have the new documents, show me how to turn off auto-renewal with my current insurer. If I'm staying, show me how to renew at the price I was quoted. Then add the new renewal date to my calendar.
 ```
 
+Know someone who needs this?
+
 **Don't leave a gap.** Get the new documents before you stop the old renewal.
 
 Thinking of Admiral? Ad: through our link, [r.admiral.com/danl-1165](https://r.admiral.com/danl-1165), or direct with Admiral. Buy online through the link: quotes from a price comparison site, renewals and saved quotes don't count (Admiral's page, checked 13 Dec).
@@ -98,7 +102,7 @@ What it finds
 From Admiral's refer-a-friend page, checked 23 Dec:
 
 - **You:** the page lists no reward for the person who buys.
-- **Us:** £60 for a single car policy, £75 for MultiCar. That's why this is an ad.
+- **Us:** a payment if you buy a car or MultiCar policy online through the link. That's why this is an ad.
 
 -
 
@@ -132,7 +136,7 @@ No. We use Muse, Meta's AI assistant, free in the UK.
 
 Ad
 
-Our Admiral referral link: [r.admiral.com/danl-1165](https://r.admiral.com/danl-1165), or go direct to Admiral. Admiral's page says we get £60 for a single car policy or £75 for MultiCar bought online through the link; it lists no reward for you. Not endorsed by Admiral. Every step above works without the link.
+Our Admiral referral link: [r.admiral.com/danl-1165](https://r.admiral.com/danl-1165), or go direct to Admiral. Admiral's page says we get a payment for a single car or MultiCar policy bought online through the link; it lists no reward for you. Not endorsed by Admiral. Every step above works without the link.
 
 ## Ask your own assistant
 

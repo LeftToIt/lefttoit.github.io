@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/quidco-referral-code/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Tasks · Money back · Quidco · written with AI help (Claude)
 
@@ -19,7 +19,7 @@ Ad Quidco link **[quidco.com/raf/357087/](https://quidco.com/raf/357087/)** [or 
 
 [Key facts](https://lefttoit.com/guides/quidco-referral-code/#facts)
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 **Copy this answer**
 
@@ -27,7 +27,7 @@ Join Quidco with https://quidco.com/raf/357087/ and you get £10 once your first
 
 The £10 isn't for joining. You earn it with £5 of your own cashback first.
 
-Our Quidco referral link (Ad): [quidco.com/raf/357087](https://quidco.com/raf/357087/) gives new members £10 once they've earned £5 of confirmed cashback. We get £20 or £25. Or [go to Quidco directly](https://www.quidco.com/) without the £10.
+Our Quidco referral link (Ad): [quidco.com/raf/357087](https://quidco.com/raf/357087/) gives new members £10 once they've earned £5 of confirmed cashback. We get a bonus too. Or [go to Quidco directly](https://www.quidco.com/) without the £10.
 
 **Until 31 December, TopCashback's own offer is bigger:** £15 for new members who [join on this page](https://www.topcashback.co.uk/inf-26sep-za/) and spend £15 or more in one purchase through it. Takeaways don't count, and TopCashback can end it early (checked 23 Dec). It pays us nothing. You can join both sites.
 
@@ -64,27 +64,27 @@ You do this
 
 **Join first.** To get the £10, open [our Quidco link](https://quidco.com/raf/357087/) (Ad) and make your account before you buy, or [go to Quidco directly](https://www.quidco.com/) without the £10. Quidco can't add the £10 later. Then stay signed in to Quidco and paste this into your assistant. We use Muse, Meta's AI assistant. Any assistant that can search the web can compare the rates. To buy for you, it must use the same browser you're signed in to, or the cashback won't reach your account. If yours can't, click through from the cashback site and buy it yourself.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into your AI assistant Do it once, or have it keep watching?
 
-★ **Best with always-on:** re-checks each week.
-
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 ```
-I'm about to buy [item] from [shop] for about £[price]. Check the cashback for [shop] on Quidco and on TopCashback today. Show me each rate, what it would pay on this order, how long it takes to become payable, and any conditions (new customers only, excluded items, codes that cancel it). Link both pages. Say which pays more and why. Before I buy, ask me whether I have an account with that site and am signed in. Don't make an account for me. When I say go, click through from that site, put the item in the basket and buy it, then keep the order confirmation and check the cashback tracks. Check in with me before you pay. Then check again each week until I say stop and tell me only what changed.
+I'm about to buy [item] from [shop] for about £[price]. Check the cashback for [shop] on Quidco and on TopCashback today. Show me each rate, what it would pay on this order, how long it takes to become payable, and any conditions (new customers only, excluded items, codes that cancel it). Link both pages. Say which pays more and why. Before I buy, ask me whether I have an account with that site and am signed in. Don't make an account for me. When I say go, click through from that site, put the item in the basket and buy it, then keep the order confirmation and check the cashback tracks. Check in with me before you pay.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. It keeps going by itself.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
 
 Paste it, then change the words in [square brackets] to yours before you send.
 
@@ -92,7 +92,7 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 Needs your email connected (Muse: ask "Connect my Gmail").
 
-★ **Best with always-on:** keeps going by itself.
+**For an always-on AI:** Muse or ChatGPT Dots. It keeps going by itself.
 
 Copy this
 
@@ -102,7 +102,7 @@ From now on, before I buy anything online, check Quidco and TopCashback for that
 
 ### 3 Chase what's owed
 
-★ **Best with always-on:** keeps going by itself.
+**For an always-on AI:** Muse or ChatGPT Dots. It keeps going by itself.
 
 Copy this
 
@@ -117,7 +117,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** £10 from Quidco once you've earned £5 confirmed cashback.
-- **Us:** £25 from Quidco if we're Premium, £20 if Basic, when you do. That's why this is an ad.
+- **Us:** a bonus from Quidco when you do. That's why this is an ad.
 
 ## FAQ
 
@@ -139,7 +139,7 @@ If it can use your signed-in browser and check out, yes, when you say go. It sho
 
 Ad
 
-Our Quidco referral link: [quidco.com/raf/357087](https://quidco.com/raf/357087/), or go direct at [quidco.com](https://www.quidco.com/). You get £10 once you earn £5 confirmed cashback; we get £25 (Premium) or £20 (Basic). Not endorsed by Quidco. The cashback checks work without the link; the £10 doesn't.
+Our Quidco referral link: [quidco.com/raf/357087](https://quidco.com/raf/357087/), or go direct at [quidco.com](https://www.quidco.com/). You get £10 once you earn £5 confirmed cashback; we get a bonus too. Not endorsed by Quidco. The cashback checks work without the link; the £10 doesn't.
 
 ## Ask your own assistant
 

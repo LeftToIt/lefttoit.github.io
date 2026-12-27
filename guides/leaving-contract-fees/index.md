@@ -9,17 +9,9 @@ Tasks · Bills · Exit fees · written with AI help (Claude)
 
 Your assistant works out what leaving your mobile or broadband contract would cost, so you know whether to go or wait.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into any AI assistant
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Work out what it would cost me to leave my mobile or broadband contract early. First check whether I can leave free, and show why or why not. Find my latest bill and …
 
@@ -27,11 +19,15 @@ Work out what it would cost me to leave my mobile or broadband contract early. F
 Work out what it would cost me to leave my mobile or broadband contract early. First check whether I can leave free, and show why or why not. Find my latest bill and contract email, or ask me for them. Show my provider, the date I signed up, when the minimum term ends, my monthly price, any discounts and any phone repayments. Then use the provider's own current exit fee rules and April 2027 price rise for my sign-up date, linking each page. Show the most it could cost, your sum line by line, whether a cheaper deal for the same speed or data would save more than that, and what only my provider can confirm. Quote the line each figure came from. Don't cancel, switch or contact anyone: check in with me first.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
 
-Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
 
 [The problem](https://lefttoit.com/guides/leaving-contract-fees/#problem)
 

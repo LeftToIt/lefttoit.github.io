@@ -9,17 +9,9 @@ Tasks · Bills · Contract end · written with AI help (Claude)
 
 Your assistant finds your end dates and three cheaper deals, then helps you switch when you say yes.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into your AI assistant Do it once, or have it keep watching?
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. My postcode is [your postcode]. For each one, …
 
@@ -27,9 +19,19 @@ Search my connected email for end-of-contract notices, renewal emails and bills 
 Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. My postcode is [your postcode]. For each one, show who it's with, when the contract ends, what I pay now and what I'll pay after. Then find three cheaper deals for the same speed or data, with links and any price rises written into the contract. Use providers' own websites, not comparison sites. If a site doesn't allow AI assistants, give me its link instead. Put the cheapest first and check with me before doing anything.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
 
 Paste it, then change the words in [square brackets] to yours before you send.
 
@@ -111,7 +113,7 @@ Yes. If your phone is paid off, [compare SIMs for an ended contract](https://lef
 
 **Taking a new SIM? Check cashback first. On a SIM, it can pay more than our Three or Vodafone link.** TopCashback, a free cashback site, has pages for [Three](https://www.topcashback.co.uk/three-sim-contracts/) and [Vodafone](https://www.topcashback.co.uk/vodafone-sim-only/) SIMs, and either can beat the £20 our links pay new customers. It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
 
-Ad: looking at Three for the SIM? [£20 each on a 12 or 24-month SIM through our link](https://aklam.io/qg8821fc), or [go to Three directly](https://www.three.co.uk/). New customers; you need a PayPal or bank account for the cash, and it can't be added to an order you've already placed ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
+Ad: looking at Three for the SIM? [£20 for you on a 12 or 24-month SIM through our link](https://aklam.io/qg8821fc), or [go to Three directly](https://www.three.co.uk/). New customers; you need a PayPal or bank account for the cash, and it can't be added to an order you've already placed ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
 
 -
 
@@ -170,7 +172,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** £50 on broadband, £40 on a phone or £20 on a SIM-only plan when you order through our Vodafone link ([Vodafone](https://www.vodafone.co.uk/refer-a-friend), checked 27 Dec 2026), or £20 on a 12 or 24-month SIM through our Three link. Three's terms also list £40 each on home broadband, mobile broadband and pay monthly phones ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
-- **Us:** the same amount from Vodafone or Three. From Broadband Genie, £30 for each eligible, confirmed broadband order through our link, and nothing extra for you. That's why this is an ad.
+- **Us:** the same amount from Vodafone or Three. Our Broadband Genie link gets us a payment, which helps keep the lights on. That's why this is an ad.
 
 -
 
@@ -204,7 +206,7 @@ No. Any assistant that can search the web can compare. To find your notice it al
 
 Ad
 
-Refer-a-friend: [Vodafone through our link](https://aklam.io/ke1R4CuM), or go direct to [vodafone.co.uk](https://www.vodafone.co.uk). Vodafone's page says "Refer a friend and get up to £50 cash each." Ad, also refer-a-friend: [Three through our link](https://aklam.io/qg8821fc), or go direct to [three.co.uk](https://www.three.co.uk/): £20 each on a 12 or 24-month SIM. Ad, commission: [Broadband Genie through our link](https://www.awin1.com/cread.php?awinmid=12213&awinaffid=3185726), or go direct to [broadband.co.uk](https://www.broadband.co.uk/offers). Not endorsed by Vodafone, Three or Broadband Genie. Every step above works without the links.
+Refer-a-friend: [Vodafone through our link](https://aklam.io/ke1R4CuM), or go direct to [vodafone.co.uk](https://www.vodafone.co.uk). Vodafone's page says "Refer a friend and get up to £50 cash each." Ad, also refer-a-friend: [Three through our link](https://aklam.io/qg8821fc), or go direct to [three.co.uk](https://www.three.co.uk/): £20 for you through our link on a 12 or 24-month SIM. Ad, commission: [Broadband Genie through our link](https://www.awin1.com/cread.php?awinmid=12213&awinaffid=3185726), or go direct to [broadband.co.uk](https://www.broadband.co.uk/offers). Not endorsed by Vodafone, Three or Broadband Genie. Every step above works without the links.
 
 ## Ask your own assistant
 

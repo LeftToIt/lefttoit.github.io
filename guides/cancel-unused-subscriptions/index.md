@@ -9,17 +9,9 @@ Tasks · Bills · Subscriptions · written with AI help (Claude)
 
 Your assistant lists the subscriptions it finds in your email; you pick what to cancel.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into your AI assistant Do it once, or have it keep watching?
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Search my email for every subscription, membership and free trial I'm paying for. List each one with its price, how often it charges, when it renews and how to cancel …
 
@@ -27,9 +19,19 @@ Search my email for every subscription, membership and free trial I'm paying for
 Search my email for every subscription, membership and free trial I'm paying for. List each one with its price, how often it charges, when it renews and how to cancel it. Don't cancel anything: show me the list first.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
 
 Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
@@ -115,11 +117,13 @@ Copy this
 Cancel only these: [names from the list]. Use each firm's own cancel page or account settings, not a third-party service. Before each one, tell me the last day I'll have access and any fee, then wait for my yes. After each one, show me the cancellation confirmation, then check my email for the confirmation message. If one won't cancel online, draft the message to the firm for me. When all are done, show me what I'll save each month.
 ```
 
+Know someone who needs this?
+
 ### Before every renewal
 
 This needs an assistant that can keep watching your email. Otherwise, put the renewal dates in your calendar.
 
-★ **Best with always-on:** keeps going by itself.
+**For an always-on AI:** Muse or ChatGPT Dots. It keeps going by itself.
 
 Copy this
 

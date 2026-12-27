@@ -9,17 +9,9 @@ Tasks · Bills · Council tax · written with AI help (Claude)
 
 Your assistant fills in your council's discount form. You check it and send it.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into any AI assistant
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 I'm the only adult living at my home. My address is [your address]. Check whether I can get the 25% single person council tax discount, but first ask me who else lives …
 
@@ -27,13 +19,17 @@ I'm the only adult living at my home. My address is [your address]. Check whethe
 I'm the only adult living at my home. My address is [your address]. Check whether I can get the 25% single person council tax discount, but first ask me who else lives here, such as a lodger, a student or a grown-up child, how old they are and since when, and wait for my answer. If I can get it, find my council's own form on its website and fill it in with my details. My council tax account number is [the number on your bill]. Don't put that I live alone unless it's true, and leave blank anything I haven't told you. Show me the form and stop there: I'll check it and send it myself.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
 
 Paste it, then change the words in [square brackets] to yours before you send.
-
-[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [The problem](https://lefttoit.com/guides/council-tax-check/#problem)
 
@@ -87,6 +83,8 @@ Copy this
 Check my council tax band. My address is [address]. 1) Look up my band and the bands of similar homes on my street with the GOV.UK "Check your Council Tax band" service. Similar means same type, size, age and location. 2) Tell me if similar homes sit in a lower band, with their addresses and links. 3) Tell me the risk: a challenge can move my band up as well as down. Do not start a challenge. Show me what you found and check in with me.
 ```
 
+Know someone who needs this?
+
 What counts as similar (GOV.UK, checked 22 Dec 2026): usually up to five properties like yours, judged on location, type, age and size.
 
 ### 2 The challenge
@@ -109,7 +107,7 @@ What to expect ([GOV.UK, challenge your band](https://www.gov.uk/challenge-counc
 
 This one needs an always-on assistant connected to your email and calendar.
 
-★ **Best with always-on:** keeps going by itself.
+**For an always-on AI:** Muse or ChatGPT Dots. It keeps going by itself.
 
 Copy this
 

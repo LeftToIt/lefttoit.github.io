@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/old-accounts-sweep/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Tasks · Privacy · written with AI help (Claude)
 
@@ -9,17 +9,9 @@ Tasks · Privacy · written with AI help (Claude)
 
 Your assistant lists every account your inbox knows about, with how to delete each.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into any AI assistant
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Search my email for welcome, verify-your-email, sign-up, password-reset, order-confirmation and "your account" emails from the last 10 years. List every company I seem …
 
@@ -27,11 +19,15 @@ Search my email for welcome, verify-your-email, sign-up, password-reset, order-c
 Search my email for welcome, verify-your-email, sign-up, password-reset, order-confirmation and "your account" emails from the last 10 years. List every company I seem to have an account with: name, the date of the first email, and the last time they emailed me. Put the ones I haven't heard from in over a year at the top. Put firms that only send marketing, or where I may have checked out as a guest, in a separate "maybe" list. Tell me which email address you searched. Don't open any links in the emails, don't log in anywhere, and don't send, delete or change anything. Check in with me when the list is ready.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
 
-Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
 
 [You do this](https://lefttoit.com/guides/old-accounts-sweep/#do)
 
@@ -43,7 +39,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Ad **[Proton through our link](https://pr.tn/ref/BMQHJP2E)** [or go to Proton directly](https://proton.me/)
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 -
 
@@ -67,6 +63,8 @@ Copy this
 For these accounts: [names from the list], find each company's own delete-account or close-account page on its website (not a link from an email). Give me the link and the steps. Warn me what I could lose with each one, such as a balance, points, a live subscription, photos or receipts. If a site has no delete option, draft a short data deletion request under UK GDPR I can send from its contact page. Don't sign in, close anything or send anything. Check in with me when it's ready.
 ```
 
+Know someone who needs this?
+
 You do the closing. Closing an account may not stop its payments, so cancel any live subscription first and check the payments have ended. Then spend or withdraw any balance, and save photos and receipts you need.
 
 You can send a deletion request to any part of the firm. If you do, the firm has one calendar month to respond, and can take up to two more in some cases. It can refuse in some cases, such as when the law makes it keep records ([ICO](https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted/), checked 23 Dec 2026).
@@ -82,7 +80,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** fewer places holding your details. If you're new to Proton and pick an eligible plan through our link (VPN Plus, Mail Plus, Pass Plus, Drive Plus or Unlimited), you get a two-week free trial. Subscribe to a paid plan during the trial and you get US$20 of Proton credit after a full month (two if you pay monthly). It isn't cash: it only pays for Proton.
-- **Us:** US$20 of Proton credit on the same terms. That's why this is an ad.
+- **Us:** Proton credit on the same terms. That's why this is an ad.
 - **Won't work:** you've used Proton before, you stay on the free plan, or you cancel before the first full month (two if you pay monthly).
 
 -
@@ -113,7 +111,7 @@ No. Search your inbox for "welcome" and "verify". We use Muse, Meta's AI assista
 
 Ad
 
-Our Proton referral link is [Proton through our link](https://pr.tn/ref/BMQHJP2E): sign up through it on an eligible paid plan (VPN Plus, Mail Plus, Pass Plus, Drive Plus or Unlimited) and you and we both get US$20 of Proton credit. Terms from [Proton's referral page](https://proton.me/support/referral-program), read 23 Dec 2026. Not endorsed by Proton. Every step above works without it.
+Our Proton referral link is [Proton through our link](https://pr.tn/ref/BMQHJP2E): sign up through it on an eligible paid plan (VPN Plus, Mail Plus, Pass Plus, Drive Plus or Unlimited) and you get US$20 of Proton credit; we get credit too. Terms from [Proton's referral page](https://proton.me/support/referral-program), read 23 Dec 2026. Not endorsed by Proton. Every step above works without it.
 
 ## Ask your own assistant
 

@@ -109,7 +109,7 @@
   function shareBtn(r) {
     if (!cur) return '';
     var t = cur.name + ' eSIM: ' + r.prov + ' ' + gbText(r.p.gb) + ', ' + r.p.days + ' days, ' + gbp(r.p.price) +
-      (r.first && r.first.own ? '. ' + r.prov + '’s own code ' + r.first.own.code + ' takes ' + r.first.own.pct + '% off a first order, up to ' + r.first.own.cap_text + ', by ' + r.first.own.until_text + ' while it lasts' : r.code ? '. Left To It’s code ' + r.code + ' takes £2.50 off a first Airalo eSIM (we get £2.50 of Airalo credit too)' : '') + '. Checked '+ukDate(r.checked)+'; verify price and coverage before buying. Found on Left To It:';
+      (r.first && r.first.own ? '. ' + r.prov + '’s own code ' + r.first.own.code + ' takes ' + r.first.own.pct + '% off a first order, up to ' + r.first.own.cap_text + ', by ' + r.first.own.until_text + ' while it lasts' : r.code ? '. Left To It’s code ' + r.code + ' takes £2.50 off a first Airalo eSIM (we get Airalo credit too)' : '') + '. Checked '+ukDate(r.checked)+'; verify price and coverage before buying. Found on Left To It:';
     var q = 'days=' + s.days + '&use=' + s.use + (s.manual ? '&gb=' + (s.gb >= UNL ? 'unl' : s.gb) : '');
     var u = 'https://lefttoit.com/phone/travel-esim/' + (cur.page ? cur.page + '/#' + q : '#to=' + cur.key + '&' + q);
     return '<button type="button" class="lti-share" data-share-url="' + esc(u) + '" data-share-text="' + esc(t) + '" aria-label="Share this ' + esc(r.prov) + ' plan"><span>Share</span></button>';
@@ -124,7 +124,7 @@
     var o = air ? ownCode('Airalo') : null;
     var b = (sim ? 'Simbye buttons pay us. <a href="' + esc(sim.plain) + '" rel="noopener noreferrer" target="_blank">Or go to Simbye directly</a>. ' : '') +
       (o ? '<b>' + esc(o.code) + '</b> is Airalo’s own code: ' + o.pct + '% off a new customer’s first order, up to ' + esc(o.cap_text) + '. It ends on ' + esc(o.until_text) + ', or sooner once ' + esc(o.limit_text) + ' new customers have bought. It pays us nothing and can’t be used with ours. If it’s refused, use ours. ' : '') +
-      (air ? 'Our Airalo code <b>' + esc(D.codes.Airalo) + '</b> takes £2.50 off your first eSIM; we get £2.50 of Airalo credit too.' : '');
+      (air ? 'Our Airalo code <b>' + esc(D.codes.Airalo) + '</b> takes £2.50 off your first eSIM; we get Airalo credit too.' : '');
     return '<p class="tcode">' + (b ? '<span class="adq">Ad</span> ' + b : '') + '</p>';
   }
   function codeNote(rows) {   // one honest line when a first-order code beats the lowest list price; the order never changes

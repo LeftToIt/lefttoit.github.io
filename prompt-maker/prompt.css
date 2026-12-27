@@ -13,7 +13,7 @@ main>section.lti-panel{width:auto!important}
 .pm .lti-tl{margin:0}
 .pm .lti-step{margin:0 0 20px}
 .pm .lti-step:last-child{margin-bottom:0}
-.pmgrps,.pmtasks,.pmwhos,.pmacts{display:flex;flex-wrap:wrap;gap:10px 8px}
+.pmgrps,.pmtasks,.pmacts{display:flex;flex-wrap:wrap;gap:10px 8px}
 .pm .opts{display:flex;flex-wrap:wrap;gap:10px 8px}
 .pm .opts .pmbtn{padding:8px 14px;font-size:14px;min-height:44px}
 .pmtasks{margin-top:12px;padding-top:12px;border-top:2px dashed rgba(0,0,0,.18)}
@@ -64,8 +64,11 @@ main>section.lti-panel{width:auto!important}
 /* compact chips so the prompt comes up sooner on a phone */
 .pmgrp,.pmtask{font-size:14px;padding:8px 12px;min-height:44px}
 .pmq{margin-bottom:12px}
-.pmwhos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.pmwhos .pmbtn{padding:8px 4px;font-size:14px}
+.pmkinds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pmkinds .pmbtn{flex-direction:column;gap:2px;min-height:58px;padding:8px 6px;font-size:15px;line-height:1.2}
+.pmkinds .pmbtn small{font-size:14px;font-weight:600}
+.pmopens{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin:4px 0 0;font-size:15px;font-weight:700}
+.pmopens a{display:inline-flex;align-items:center;min-height:44px;color:#17161C;font-weight:800;text-decoration:underline;text-underline-offset:3px}
 .pm [hidden],.pmaffcopy[hidden],.pmaffnote[hidden]{display:none!important}.pmaffnote{margin:.6rem 0;font-size:.9rem}.pmaffcopy{white-space:normal}
 
 .pmacts .pmaffwrap[hidden]{display:none!important}

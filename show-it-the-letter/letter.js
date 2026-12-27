@@ -23,10 +23,10 @@
   ];
 
   var WHO = {   /* plain provider links: no referral in any of them */
-    muse: { name: 'Muse', url: 'https://muse.ai/', tip: "Muse is Meta's AI assistant: free to use, for ages 18 and over." },
-    chatgpt: { name: 'ChatGPT', url: 'https://chatgpt.com/', tip: 'Paste the prompt into a new chat.' },
-    claude: { name: 'Claude', url: 'https://claude.ai/new', tip: 'Paste the prompt into a new chat.' },
-    gemini: { name: 'Gemini', url: 'https://gemini.google.com/app', tip: 'Paste the prompt into a new chat.' }
+    muse: { name: 'Muse', url: 'https://muse.ai/' },
+    chatgpt: { name: 'ChatGPT', url: 'https://chatgpt.com/' },
+    claude: { name: 'Claude', url: 'https://claude.ai/new' },
+    gemini: { name: 'Gemini', url: 'https://gemini.google.com/app' }
   };
 
   /* the made-up letter always talks about dates still to come: next year's once 15 March has passed */
@@ -226,12 +226,12 @@
     };
   }
 
-  function prompt(typeId, letter, who) {
+  function prompt(typeId, letter) {
     var type = TYPES.filter(function (t) { return t.id === typeId; })[0] || TYPES[TYPES.length - 1];
     var kind = type.id === 'other' ? 'letter' : type.name.toLowerCase() + ' letter';
     var body = String(letter || '').trim().replace(/[\p{Pd}\u2212\u2043\u02d7]{3,}\s*LETTER\s+(STARTS|ENDS)\s*[\p{Pd}\u2212\u2043\u02d7]{3,}/giu, '(marker removed)');
     var lines = [
-      (who === 'muse' ? 'Hi Muse. ' : '') + 'Help me understand this ' + kind + '. In plain English:',
+      'Help me understand this ' + kind + '. In plain English:',
       '1. What is it, and who does it say it is from?',
       '2. What must I do, if anything?',
       '3. By when? List every date, deadline and amount of money.',
@@ -254,9 +254,9 @@
   if (!box) return;
   function $(s) { return d.querySelector(s); }
   var ta = $('#sl-text'), ex = $('#sl-extra'), pre = $('.sl-out'), paper = $('.sl-paper'),
-    count = $('.sl-count'), miss = $('.sl-miss'), open = $('.sl-open'), copy = $('.sl-copy'), tip = $('.sl-tip'), state = $('.sl-state'), said = $('.sl-said'), first = $('.sl-first'), ready = $('.sl-ready'), step2 = $('#cover'), copy2 = $('.sl-copy2');
+    count = $('.sl-count'), miss = $('.sl-miss'), copy = $('.sl-copy'), state = $('.sl-state'), said = $('.sl-said'), first = $('.sl-first'), ready = $('.sl-ready'), step2 = $('#cover'), copy2 = $('.sl-copy2');
   var HOW = 'Tap a word to cover it. Tap a black block to undo.';
-  var st = { type: EXAMPLE.type, who: 'muse', by: 'word' }, picker = null, wasExample = true, picked = false, jumped = 0, tapped = 0, cur = 0, taps;
+  var st = { type: EXAMPLE.type, by: 'word' }, picker = null, wasExample = true, picked = false, jumped = 0, tapped = 0, cur = 0, taps;
   function fresh(list) { taps = { words: list || [], spots: [], lines: [] }; }
   fresh(EXAMPLE.words.slice());
 
@@ -298,7 +298,7 @@
   }
   function redraw() {
     clearTimeout(waiting); waiting = 0;
-    var r = cover(ta.value, ex.value, taps), who = WHO[st.who], f = flags(ta.value), p = prompt(st.type, r.text, st.who);
+    var r = cover(ta.value, ex.value, taps), f = flags(ta.value), p = prompt(st.type, r.text);
     var n = r.n, empty = !ta.value.trim();
     state.textContent = isExample() ? 'Made-up example' : empty ? 'For a photo' : 'Your letter';
     count.textContent = empty ? 'Prompt is ready for a photo' : n ? 'Covered: ' + n : 'Nothing is covered yet';
@@ -316,17 +316,12 @@
     var it = item(cur); if (it) { it.setAttribute('tabindex', '0'); if (held) it.focus({ preventScroll: true }); }
     ready.textContent = empty ? 'The prompt will say you are attaching a photo.' : (n ? 'Everything still showing above gets copied. Other spellings of what you covered may remain, so look again.' : 'Nothing is covered yet. The whole letter gets copied.') + (r.close.length ? ' Still showing: “' + r.close.slice(0, 5).join('”, “') + '”' + (r.close.length > 5 ? ' and ' + (r.close.length - 5) + ' more' : '') + '. Cover it too if it’s private.' : '') + (r.missing.length ? ' Not in the letter: “' + r.missing.join('”, “') + '”.' : '');
     pre.textContent = p;
-    open.href = who.url; open.textContent = 'Open ' + who.name;
-    tip.textContent = who.tip;
     var ask = !empty && !isExample();   // their own letter: this button only ever opens the check, and the Copy button is inside it
     copy.setAttribute('data-label', ask ? 'Cover details' : 'Copy prompt'); copy.textContent = copy.getAttribute('data-label');
     first.textContent = empty ? 'Cover names on the photo first.' : ask ? 'Cover details, then copy in step 2.' : 'Made-up example. Paste your own above.';
     warns[0].hidden = !f.scam; warns[1].hidden = !f.advice; warns[2].hidden = !f.long;
-    var code = $('.lti-codebar'); if (code) code.hidden = st.who !== 'muse';
     var m = d.querySelectorAll('[data-by-what]');
     for (var j = 0; j < m.length; j++) m[j].setAttribute('aria-pressed', m[j].getAttribute('data-by-what') === st.by ? 'true' : 'false');
-    var b = d.querySelectorAll('[data-who]');
-    for (var i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', b[i].getAttribute('data-who') === st.who ? 'true' : 'false');
     var type = TYPES.filter(function (t) { return t.id === st.type; })[0], next = $('.sl-next');
     while (next.childNodes.length > 1) next.removeChild(next.lastChild);
     if (type.guide) next.appendChild(link(type.guide, type.guideLabel));
@@ -431,8 +426,7 @@
   d.addEventListener('click', function (e) {
     settle();
     var b = e.target.closest('button'); if (!b) return;
-    if (b.hasAttribute('data-who')) { st.who = b.getAttribute('data-who'); draw(); }
-    else if (b.hasAttribute('data-by-what')) { st.by = b.getAttribute('data-by-what'); draw(); said.textContent = st.by === 'line' ? 'Now tap any line to cover all of it.' : HOW; }
+    if (b.hasAttribute('data-by-what')) { st.by = b.getAttribute('data-by-what'); draw(); said.textContent = st.by === 'line' ? 'Now tap any line to cover all of it.' : HOW; }
     else if (b === copy) {
       if (copy.getAttribute('data-label') === 'Cover details') { jumped = Date.now(); step2.scrollIntoView({ block: 'start', behavior: 'instant' }); paper.focus({ preventScroll: true }); }
       else toClipboard(pre.textContent, b);
@@ -441,7 +435,7 @@
     else if (b.classList.contains('sl-code')) toClipboard(b.getAttribute('data-code'), b);
     else if (b.classList.contains('sl-clear')) { ta.value = ''; ex.value = ''; said.textContent = HOW; fresh(); cur = 0; wasExample = false; dropExample(); draw(); ta.focus(); }
     else if (b.classList.contains('sl-reset')) {
-      ta.value = EXAMPLE.text; ex.value = EXAMPLE.extra; wasExample = true; picked = false; cur = 0; fresh(EXAMPLE.words.slice()); said.textContent = HOW; st.who = 'muse'; st.by = 'word'; st.type = EXAMPLE.type;
+      ta.value = EXAMPLE.text; ex.value = EXAMPLE.extra; wasExample = true; picked = false; cur = 0; fresh(EXAMPLE.words.slice()); said.textContent = HOW; st.by = 'word'; st.type = EXAMPLE.type;
       if (picker) picker.set(EXAMPLE.type, null, 'initial'); draw();
     }
   });

@@ -9,19 +9,9 @@ Part 2 · Secret menu, entry 6 · written with AI help (Claude)
 
 Your AI assistant can spot a price drop on something you bought online while you can still return it.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into your AI assistant Do it once, or have it keep watching?
 
-★ **Best with always-on:** re-checks every day.
-
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Search my email for online orders from businesses in the last 30 days. List each item, the price I paid, the shop, the delivery date and the last day I can cancel. If a …
 
@@ -29,9 +19,19 @@ Search my email for online orders from businesses in the last 30 days. List each
 Search my email for online orders from businesses in the last 30 days. List each item, the price I paid, the shop, the delivery date and the last day I can cancel. If a delivery date is missing, ask me. Check each item's price every day until then and tell me if it drops by more than the return postage, with the new price and the product link. Don't cancel or buy anything without asking me. Then check again every day until I say stop and tell me only what changed.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”. It keeps going by itself.
+Needs an AI that keeps working by itself: Muse (Meta's, free) or ChatGPT Dots (with ChatGPT Plus, Pro or Business). Connect your email first: in Muse, send “Connect my Gmail”; for Dots, connect it in ChatGPT.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
 
 Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
@@ -45,15 +45,17 @@ No email needed
 I bought [item, with its size or model] online from [shop] for £[price]. It arrived on [date]. Check today's price on the shop's own page. Tell me the last day I can cancel under UK law, and whether the price has dropped by more than the return postage. Link each page you used. Don't buy or cancel anything.
 ```
 
-**If you do connect it:** Muse can read your emails and write new ones. By default it asks before many important actions, such as sending an email. [Meta's help page](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/), checked 23 Dec.
+**What each AI can do with your email**
 
-**If you do connect it:** ChatGPT Dots can work with the messages in your inbox, and may look through them without being asked. You can tell it to check with you before it sends anything. [OpenAI's help page](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), checked 23 Dec.
+Muse can read your emails and write new ones. By default it asks before many important actions, such as sending an email. [Meta's help page](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/), checked 23 Dec.
 
-**If you do connect it:** if your account offers it, ChatGPT can look things up in your email. Set it to Always ask, and it asks before it reads or changes anything. [OpenAI's help page](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt), checked 23 Dec.
+ChatGPT Dots can work with the messages in your inbox, and may look through them without being asked. You can tell it to check with you before it sends anything. [OpenAI's help page](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), checked 23 Dec.
 
-**If you do connect it:** Claude can search, read, draft and send from Gmail. It asks before it sends, unless you use Auto mode. [Claude's help page](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), checked 23 Dec.
+If your account offers it, ChatGPT can look things up in your email. Set it to Always ask, and it asks before it reads or changes anything. [OpenAI's help page](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt), checked 23 Dec.
 
-**If you do connect it:** Gemini can find and sum up your Gmail messages. It can't see pictures in them or count them, and it can get things wrong. [Google's help page](https://support.google.com/gemini/answer/15229592?hl=en-GB), checked 23 Dec.
+Claude can search, read, draft and send from Gmail. It asks before it sends, unless you use Auto mode. [Claude's help page](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), checked 23 Dec.
+
+Gemini can find and sum up your Gmail messages. It can't see pictures in them or count them, and it can get things wrong. [Google's help page](https://support.google.com/gemini/answer/15229592?hl=en-GB), checked 23 Dec.
 
 [The problem](https://lefttoit.com/guides/price-drop-watch/#problem)
 
@@ -163,13 +165,15 @@ The problem
 
 ## Can it watch before you buy?
 
-★ **Best with always-on:** keeps going by itself.
+**For an always-on AI:** Muse or ChatGPT Dots. It keeps going by itself.
 
 Copy this
 
 ```
 I want to buy [item]. The most I'd pay is £[price], delivered. Check reputable UK sellers every day until I say stop and show me the total cost of each option, including delivery, warranty and condition (new, refurbished or used), with the date and the page you read each price on. Tell me when an option is under my price on total cost, not headline price. If you can't check again by yourself, say so. Buy nothing without asking me.
 ```
+
+Know someone who needs this?
 
 -
 

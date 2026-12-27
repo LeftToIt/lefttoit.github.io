@@ -9,19 +9,9 @@ Tasks · Money back · Points · written with AI help (Claude)
 
 Your assistant lists the gift cards and vouchers you have left, and when they expire.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into your AI assistant Do it once, or have it keep watching?
 
-★ **Best with always-on:** re-checks every month.
-
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Search my email for gift cards, e-vouchers and credit notes. List each one with its value, where I can spend it and when it expires. Remind me a month before each one …
 
@@ -29,9 +19,19 @@ Search my email for gift cards, e-vouchers and credit notes. List each one with 
 Search my email for gift cards, e-vouchers and credit notes. List each one with its value, where I can spend it and when it expires. Remind me a month before each one runs out. Don't copy card numbers, codes or PINs. Then check again every month and tell me only what changed.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”. It keeps going by itself.
+Needs an AI that keeps working by itself: Muse (Meta's, free) or ChatGPT Dots (with ChatGPT Plus, Pro or Business). Connect your email first: in Muse, send “Connect my Gmail”; for Dots, connect it in ChatGPT.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
 
 Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
@@ -43,15 +43,17 @@ No email needed
 Here are my gift cards and vouchers: [shop, value, and the expiry date if you know it]. Put them in the order I should spend them. Where I don't know the expiry date, tell me how to check it on the shop's own website. Don't guess a date. If you can set reminders, remind me a month before each one runs out. If you can't, give me the dates for my calendar. Don't ask me for card numbers, codes or PINs.
 ```
 
-**If you do connect it:** Muse can read your emails and write new ones. By default it asks before many important actions, such as sending an email. [Meta's help page](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/), checked 23 Dec.
+**What each AI can do with your email**
 
-**If you do connect it:** ChatGPT Dots can work with the messages in your inbox, and may look through them without being asked. You can tell it to check with you before it sends anything. [OpenAI's help page](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), checked 23 Dec.
+Muse can read your emails and write new ones. By default it asks before many important actions, such as sending an email. [Meta's help page](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/), checked 23 Dec.
 
-**If you do connect it:** if your account offers it, ChatGPT can look things up in your email. Set it to Always ask, and it asks before it reads or changes anything. [OpenAI's help page](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt), checked 23 Dec.
+ChatGPT Dots can work with the messages in your inbox, and may look through them without being asked. You can tell it to check with you before it sends anything. [OpenAI's help page](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), checked 23 Dec.
 
-**If you do connect it:** Claude can search, read, draft and send from Gmail. It asks before it sends, unless you use Auto mode. [Claude's help page](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), checked 23 Dec.
+If your account offers it, ChatGPT can look things up in your email. Set it to Always ask, and it asks before it reads or changes anything. [OpenAI's help page](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt), checked 23 Dec.
 
-**If you do connect it:** Gemini can find and sum up your Gmail messages. It can't see pictures in them or count them, and it can get things wrong. [Google's help page](https://support.google.com/gemini/answer/15229592?hl=en-GB), checked 23 Dec.
+Claude can search, read, draft and send from Gmail. It asks before it sends, unless you use Auto mode. [Claude's help page](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), checked 23 Dec.
+
+Gemini can find and sum up your Gmail messages. It can't see pictures in them or count them, and it can get things wrong. [Google's help page](https://support.google.com/gemini/answer/15229592?hl=en-GB), checked 23 Dec.
 
 **Do Nectar points expire?** Not on a set date. But Nectar may close an account with no points earned or redeemed for 12 months in a row, and the points go with it. [How to keep your Nectar points](https://lefttoit.com/guides/nectar-points-expiry/)
 
@@ -124,9 +126,11 @@ Copy this
 Add these cards to the list: [shop, value, expiry date]. Remind me a month before each one expires. If anything has less than a month left, tell me now. Also look in my email for gift tickets and loyalty points. Where an expiry date is missing, say so and don't guess it. For each points scheme, read its own terms page today and tell me its expiry or inactivity rule, with the link. Don't copy card numbers, codes or PINs.
 ```
 
+Know someone who needs this?
+
 ### 3 Keep watching
 
-★ **Best with always-on:** keeps going by itself.
+**For an always-on AI:** Muse or ChatGPT Dots. It keeps going by itself.
 
 Copy this
 

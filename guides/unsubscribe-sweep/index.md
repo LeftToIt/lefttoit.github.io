@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/unsubscribe-sweep/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Part 2 · Secret menu, entry 5 · written with AI help (Claude)
 
@@ -9,19 +9,9 @@ Part 2 · Secret menu, entry 5 · written with AI help (Claude)
 
 Your assistant lists the marketing senders you leave unread. You tick the ones to go.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into your AI assistant Do it once, or have it keep watching?
 
-★ **Best with always-on:** the weekly sweep further down.
-
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Search my email for marketing emails from the last 30 days. List the senders whose emails I leave unread, with roughly how many each sends a week. Leave out banks, …
 
@@ -29,9 +19,19 @@ Search my email for marketing emails from the last 30 days. List the senders who
 Search my email for marketing emails from the last 30 days. List the senders whose emails I leave unread, with roughly how many each sends a week. Leave out banks, bills, deliveries, security alerts and anyone I've emailed. Show me the list first. When I tick the ones to go, use the unsubscribe link only for brands I recognise. Don't click anything from unknown senders, and don't delete anything.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
 
 Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
@@ -47,7 +47,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 [Key facts](https://lefttoit.com/guides/unsubscribe-sweep/#facts)
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 -
 
@@ -89,7 +89,7 @@ If a real company keeps emailing after you opt out, you can complain to the Info
 
 ## How do I stop new junk arriving?
 
-Give shops an email alias, an address that forwards to yours and can be switched off. Proton Pass makes them. Ad: [Proton through our link](https://pr.tn/ref/BMQHJP2E), or [go to Proton directly](https://proton.me/). If you're new to Proton and take an eligible paid plan, you and we each get US$20 of Proton credit, not cash, after a full paid month (two if billed monthly) ([Proton](https://proton.me/support/referral-program), checked 22 Dec).
+Give shops an email alias, an address that forwards to yours and can be switched off. Proton Pass makes them. Ad: [Proton through our link](https://pr.tn/ref/BMQHJP2E), or [go to Proton directly](https://proton.me/). If you're new to Proton and take an eligible paid plan, you get US$20 of Proton credit, and we get credit too, not cash, after a full paid month (two if billed monthly) ([Proton](https://proton.me/support/referral-program), checked 22 Dec).
 
 -
 
@@ -109,13 +109,15 @@ When it has finished, ask which senders are still left for you to do, and why.
 
 This needs an assistant that can run a task on a schedule.
 
-★ **Best with always-on:** keeps going by itself.
+**For an always-on AI:** Muse or ChatGPT Dots. It keeps going by itself.
 
 Copy this
 
 ```
 Set up a weekly task called 'Unsubscribe sweep'. Once a week, find new marketing senders in my email whose emails I leave unread. Leave out banks, bills, deliveries, security alerts and anyone I've emailed. Show me the new ones and wait for my ticks. Unsubscribe only from the ones I tick, and only for brands I recognise. Don't click anything from unknown senders, and don't delete or archive anything. Tell me what was removed, and what is stuck and why. Show me proof the task is scheduled and how often it runs.
 ```
+
+Know someone who needs this?
 
 **Check how often it really runs.** Our "weekly" sweep ran 19 times in seven days after it was changed to run every three hours. If yours runs more often than you asked, pause the task and use the prompt at the top of the page when you want a sweep.
 

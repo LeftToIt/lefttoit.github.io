@@ -9,17 +9,9 @@ Get a draft of seven dinners for your household and one list to shop from, built
 
 Updated 26 Dec 2026
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into any AI assistant
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Plan my dinners for the next 7 days and write one shopping list. First ask me, all in one message: how many people are eating and roughly their ages; any allergies, …
 
@@ -27,11 +19,15 @@ Plan my dinners for the next 7 days and write one shopping list. First ask me, a
 Plan my dinners for the next 7 days and write one shopping list. First ask me, all in one message: how many people are eating and roughly their ages; any allergies, intolerances or foods we won't eat; how long I have to cook on busy nights and quiet nights; my budget for the week; what kit I cook with; and what's already in my fridge, freezer and cupboards, with any use-by dates. Stick to my answers, including my budget as far as you can estimate it. Then show the plan as a short table: day, dinner, minutes to cook. Use what I already have first, soonest use-by date first, and never use anything past its use-by date. Then give one shopping list grouped by supermarket aisle, with rough amounts, leaving out what I have. Don't quote prices as fact; if you estimate the total, say it's a guess. Ask which dinners I want swapped, and after each swap show the whole updated list. Don't order or buy anything.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
 
-Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
 
 An AI assistant is an app or website you type to in ordinary English. ChatGPT, Gemini and Claude each have a free version ([OpenAI](https://help.openai.com/en/articles/8400551-chatgpt-image-inputs-faq), [Google](https://gemini.google/subscriptions/), [Anthropic](https://claude.com/pricing)). Open one, paste the words into the message box and send. You may need to sign in.
 
@@ -80,6 +76,8 @@ Copy this
 ```
 Swap the dinners for [days] with something [quicker / cheaper / without meat / the children will eat]. Keep the rest. Check every new dinner against the allergies, foods we won't eat, budget and use-by dates I gave you, and tell me which labels to read for allergens. Show the new plan and the whole shopping list again.
 ```
+
+Know someone who needs this?
 
 -
 

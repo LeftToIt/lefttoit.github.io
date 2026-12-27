@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/january-sales/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 This month · January sales · written with AI help (Claude)
 
@@ -9,17 +9,9 @@ This month · January sales · written with AI help (Claude)
 
 Your assistant checks it against the last six months and adds cashback. Only 22% of Black Friday deals were the year's lowest.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into any AI assistant
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 I'm thinking of buying [item] at [shop] for £[price] in the sale. Check what it cost at reputable UK shops over the last six months, using price-history sites or the …
 
@@ -27,17 +19,21 @@ I'm thinking of buying [item] at [shop] for £[price] in the sale. Check what it
 I'm thinking of buying [item] at [shop] for £[price] in the sale. Check what it cost at reputable UK shops over the last six months, using price-history sites or the shops' own pages, and give me the date and page for each price. Add delivery. Tell me if a cashback site pays on this shop today, and how much. Then say buy, wait or skip, and why. Buy nothing; check in with me first.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
 
 Paste it, then change the words in [square brackets] to yours before you send.
 
-[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
-
 Source: [Which?, 24 November 2026](https://www.which.co.uk/policy-and-insight/article/only-one-in-five-deals-on-black-friday-at-lowest-price-of-year-which-finds-aap579s1D2Je): 250,000 daily prices on 756 products at eight UK retailers. Just 22% hit their lowest price of the year in the Black Friday 2025 sales; another 44% only matched a price from earlier in the year.
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 [How do I check](https://lefttoit.com/guides/january-sales/#how-do-i-check-a-sale-price)
 
@@ -66,6 +62,8 @@ Copy this
 ```
 Here's my sales list, with the most I'd pay for each, delivered: [items]. Every morning until 31 January, check each one on total cost at reputable UK shops. Message me only when one is under my price and at or near its lowest in six months, with the page and any cashback on offer. Check in with me before buying anything.
 ```
+
+Know someone who needs this?
 
 ### 3 After you buy
 
@@ -97,7 +95,7 @@ No. Any assistant that browses can do step 1. Steps 2 and 3 need one that runs d
 
 Ad
 
-Cashback sites: [Quidco](https://quidco.com/raf/357087/), or go to [quidco.com](https://www.quidco.com/) directly: join through our link and you get £10 once you've earned £5 cashback (Quidco pays the amount shown when you join), and we get £25 (Premium) or £20 (Basic). New to TopCashback? Until 31 December, [its own sign-up page](https://www.topcashback.co.uk/inf-26sep-za/) gives new members £15 once they've spent £15 or more in one purchase through it. Takeaways don't count, and TopCashback can end it early (checked 23 Dec). It pays us nothing.
+Cashback sites: [Quidco](https://quidco.com/raf/357087/), or go to [quidco.com](https://www.quidco.com/) directly: join through our link and you get £10 once you've earned £5 cashback (Quidco pays the amount shown when you join), and we get a bonus too. New to TopCashback? Until 31 December, [its own sign-up page](https://www.topcashback.co.uk/inf-26sep-za/) gives new members £15 once they've spent £15 or more in one purchase through it. Takeaways don't count, and TopCashback can end it early (checked 23 Dec). It pays us nothing.
 
 ## Ask your own assistant
 

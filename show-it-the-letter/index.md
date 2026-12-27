@@ -63,7 +63,7 @@ Everything still showing above gets copied. Other spellings of what you covered 
 3. Copy, then ask
 
 ```
-Hi Muse. Help me understand this price rise letter. In plain English:
+Help me understand this price rise letter. In plain English:
 1. What is it, and who does it say it is from?
 2. What must I do, if anything?
 3. By when? List every date, deadline and amount of money.
@@ -91,13 +91,19 @@ Email [COVERED].
 --- LETTER ENDS ---
 ```
 
-Muse is Meta's AI assistant: free to use, for ages 18 and over.
+Paste it into any AI assistant. The same words work in all of them.
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
 
 **We don’t want your data:** your letter never leaves this page, and we don’t count visits to it. Your assistant gets only what you paste into it.
 
 Made-up example. Paste your own above.
-
-[Open Muse](https://muse.ai/)
 
 **Next:**[Haggle guide](https://lefttoit.com/guides/renewal-haggler/)
 

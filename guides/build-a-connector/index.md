@@ -9,17 +9,9 @@ Part 2 · Secret menu, entry 9 · written with AI help (Claude)
 
 Give your assistant more to work with, without opening up your accounts.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into any AI assistant
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 I want to connect [service] to you. First, check whether a ready-made connector exists. If not, tell me whether a custom connector is possible, and which supported way …
 
@@ -27,13 +19,17 @@ I want to connect [service] to you. First, check whether a ready-made connector 
 I want to connect [service] to you. First, check whether a ready-made connector exists. If not, tell me whether a custom connector is possible, and which supported way it would use: an API key or the service's own sign-in link. Never ask me for my password. Tell me exactly what you'd be able to read and what you'd be able to change, then check in with me before setting anything up.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
 
 Paste it, then change the words in [square brackets] to yours before you send.
-
-[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 [The problem](https://lefttoit.com/guides/build-a-connector/#problem)
 
@@ -78,6 +74,8 @@ Copy this
 ```
 Guide me through setting up a custom connector for [service], step by step, using [an API key / its sign-in link]. Ask for read access only to start. If you need a key, ask for it only through your secure prompt, never in the chat. If you don't have one, stop and tell me. When it's set up, test it by reading one harmless thing and show me the result. Change nothing in the service. Check in with me after each step.
 ```
+
+Know someone who needs this?
 
 ### 3 A weekly health check
 

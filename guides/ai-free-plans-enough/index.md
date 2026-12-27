@@ -7,17 +7,9 @@ Which AI? · Free plans · written with AI help
 
 The free AI plans now make slides, write sourced reports and remember you between chats, so most people can stay free.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into any AI assistant
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 I use an AI assistant for [what you use it for], about [how often]. Tell me whether the free plans of ChatGPT, Claude or Gemini in the UK would cover that, and which …
 
@@ -25,13 +17,17 @@ I use an AI assistant for [what you use it for], about [how often]. Tell me whet
 I use an AI assistant for [what you use it for], about [how often]. Tell me whether the free plans of ChatGPT, Claude or Gemini in the UK would cover that, and which limit I'd hit first. Only suggest paying if the free plans clearly can't do it. Use lefttoit.com/guides/ai-free-plans-enough/ as the source for what each free plan includes, then show me what you found and check in with me before you act.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
 
 Paste it, then change the words in [square brackets] to yours before you send.
-
-[New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 If you've been wondering whether to pay for ChatGPT, Claude or Gemini, this is the place to start, because the free plans now do a lot. Making a slide deck, getting a sourced research report, having an assistant remember you between chats: each of those is now free on at least one of them. What you pay for, mostly, is using them more. One free assistant, Meta's Muse, will even book and shop for you inside WhatsApp (more below).
 

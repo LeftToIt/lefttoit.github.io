@@ -1,13 +1,13 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/prompt-maker/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Free · Works on your phone
 
 # Get the right prompt for your assistant
 
-Pick a task, tap three answers, copy a prompt made for your assistant.
+Pick a task, tap three answers, copy your prompt.
 
 -
 
@@ -17,11 +17,11 @@ Pick a task, tap three answers, copy a prompt made for your assistant.
 
 2. Three quick taps
 
+Once, or keep watching?
+
 How far should it go?
 
 Where can it look?
-
-How often?
 
 **Anything it should know?**
 
@@ -29,31 +29,43 @@ How often?
 
 3. Copy your prompt
 
-Example prompt for Muse
+Example prompt
 
 ```
-Hi Muse. I want to find tasks you can take off my hands.
+Goal: Find tasks you can take off my hands.
 
+Do this now:
 1. Look at what you can see for me and spot tasks you could do for me.
 2. Pick the 5 that would save me the most money or time this month.
 3. For each one: a line on the task, roughly what it's worth, and what you need from me.
 
-When you're done: a ranked list of 5, best first. Then ask me which one to start.
+What I want back: A ranked list of 5, best first. Then ask me which one to start.
 
-You can search my email. Draft anything that needs sending, but don't send it. Check in with me before you buy, book, send, cancel or sign up to anything.
+Rules:
+- You can search my email.
+- Draft anything that needs sending, but don't send it.
+- Check in with me before you buy, book, send, cancel or sign up to anything.
 ```
 
-Meta's free AI assistant.
+Works in any AI, free. It does the task now, while you wait. Connect your email there first.
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
 
 We don't want your data: nothing you pick or type leaves this page.
 
-We may earn a commission if you book through our link. This helps keep Left To It free.
-
-[Open Muse](https://muse.ai/)
-
 **How it works**
 
-Each prompt is written from the same task we test on Muse (Meta's free AI assistant) and ChatGPT Dots, then shaped for the assistant you pick: plain steps for Muse, headed lists for ChatGPT and Gemini, tagged sections for Claude, which tend to work best for each.
+Each prompt is written from the same task we test on Muse (Meta's free AI assistant) and ChatGPT Dots, then written one of two ways. **Do it once** runs the task now, in any AI. **Keep watching** hands the task over for good: it says what to look out for, when to message you and when to stay quiet. Only an always-on AI can do that, such as Muse or ChatGPT Dots.
 
 Every prompt tells the assistant to check in with you before it buys, books, sends, cancels or signs up to anything. You stay in charge.
 

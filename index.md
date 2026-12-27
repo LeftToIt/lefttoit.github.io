@@ -73,17 +73,21 @@ Hi. I'd like your help with 2 tasks.
 Do them one at a time, starting with the one worth the most to me. Show me what you found before moving on. Ask me before you send, buy or sign up to anything.
 ```
 
-Open Muse. If the task needs your email, send “Connect my Gmail” first. Then paste this into the message box and send. [Start without your email](https://lefttoit.com/guides/new-to-ai/)
+Works in any AI, free. It does the task now, while you wait. Connect your email there first.
 
-Dots comes with ChatGPT Plus, Pro and Business. Open ChatGPT, ask Dots to do this and paste it in. It can only search your email if you've connected it there. [Start without your email](https://lefttoit.com/guides/new-to-ai/)
+Open: [Muse](https://muse.ai/)
 
-Open ChatGPT, paste this into the message box and send. It can only search your email if you've connected it there. [Start without your email](https://lefttoit.com/guides/new-to-ai/)
+[ChatGPT](https://chatgpt.com/)
 
-Open Claude, paste this into the message box and send. It can only search your email if you've connected it there. [Start without your email](https://lefttoit.com/guides/new-to-ai/)
+[Claude](https://claude.ai/new)
 
-Open Gemini, paste this into the message box and send. It can only search your email if you've connected it there. [Start without your email](https://lefttoit.com/guides/new-to-ai/)
+[Gemini](https://gemini.google.com/app)
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
+
+[New to AI, or rather not connect your email? Start here](https://lefttoit.com/guides/new-to-ai/)
 
 New to Muse? Optional: our code gets you 1 billion extra tokens, which means more free use. We get the same.
 
@@ -147,7 +151,7 @@ Ad [Admiral with our link](https://r.admiral.com/danl-1165)
 - **Data for trips abroad**[Compare travel eSIMs](https://lefttoit.com/phone/travel-esim/)
 - **A hotel**[Hotel guide](https://lefttoit.com/guides/hotel-shortlist/)
 
-Using our link keeps this site free.
+Our link gets us a small payment, which helps keep the lights on.
 
 Ad [Expedia with our link](https://expedia.com/affiliate/XVP12sc)
 
@@ -155,13 +159,13 @@ Ad [Expedia with our link](https://expedia.com/affiliate/XVP12sc)
 
 - **Car hire**[Car hire guide](https://lefttoit.com/guides/car-hire-compare/)
 
-Using our link keeps this site free.
+Our link gets us a small payment, which helps keep the lights on.
 
 Ad [DiscoverCars with our link](https://www.discovercars.com/?a_aid=lefttoit)
 
 [or go to DiscoverCars directly](https://www.discovercars.com/)
 
-Using our link keeps this site free.
+Our link gets us a small payment, which helps keep the lights on.
 
 Ad [DiscoverCars AI Search with our link](https://www.discovercars.com/uk/ai-search?a_aid=lefttoit)
 

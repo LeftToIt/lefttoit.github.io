@@ -9,29 +9,29 @@ Part 2 · Secret menu, entry 7 · written with AI help (Claude)
 
 Your assistant finds them and checks the rules; you enter yourself.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into your AI assistant Do it once, or have it keep watching?
 
-★ **Best with always-on:** re-checks every week.
-
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Find free UK prize draws closing in the next 14 days. Read each one's rules and keep only the ones I can enter: free, no purchase, open to UK adults. Don't enter any for …
 
 ```
-Find free UK prize draws closing in the next 14 days. Read each one's rules and keep only the ones I can enter: free, no purchase, open to UK adults. Don't enter any for me: many draws ban entries made by someone else, by bots or by AI. Give me a short list with the link, the prize, the closing date and what the form asks. Check in with me when the list is ready. Then check again every week and tell me only what changed.
+Find free UK prize draws closing in the next 14 days. Read each one's rules and keep only the ones I can enter: free, no purchase, open to UK adults. Don't enter any for me: many draws ban entries made by someone else, by bots or by AI. Give me a short list with the link, the prize, the closing date and what the form asks. Check in with me when the list is ready.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. It keeps going by itself.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
 
 Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
@@ -97,13 +97,15 @@ The problem
 
 Yes, if your assistant can run a daily task. Muse, Meta's AI assistant, can.
 
-★ **Best with always-on:** keeps going by itself.
+**For an always-on AI:** Muse or ChatGPT Dots. It keeps going by itself.
 
 Copy this
 
 ```
 Set up a daily task called 'Prize-draw finder' for 7am UK time. Each morning, find free UK prize draws closing in the next 14 days, read each one's rules and keep only the ones I can enter: free, no purchase, open to UK adults. Don't enter any for me. List each with the link, the prize, the closing date and what the form asks, and keep a log of what you've shown me so nothing comes up twice. Show me proof the task is scheduled, then check in with me each morning when the list is ready.
 ```
+
+Know someone who needs this?
 
 -
 

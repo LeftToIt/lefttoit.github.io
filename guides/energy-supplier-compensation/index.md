@@ -9,17 +9,9 @@ Tasks · Money back · Energy supplier · written with AI help (Claude)
 
 Late final bill, slow refund, no-show engineer: your assistant searches your email for each one, then drafts the message asking for the money.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into your AI assistant Do it once, or have it keep watching?
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Search my email since 2 January 2025 (when the payment became £40) for messages from my gas and electricity suppliers, old and new. Look for: switches, final bills, …
 
@@ -27,9 +19,19 @@ Search my email since 2 January 2025 (when the payment became £40) for messages
 Search my email since 2 January 2025 (when the payment became £40) for messages from my gas and electricity suppliers, old and new. Look for: switches, final bills, credit refunds, smart meter requests, meter or display faults I reported, engineer visits, prepayment meter problems and reconnections. For each one, note the supplier, the date it started and the date it was sorted. Then check the dates against the deadlines at lefttoit.com/guides/energy-supplier-compensation/ and the law it links to, including the exceptions. List each deadline that looks missed, the £40 due, whether I was paid, and the emails that show it. Say what you're unsure of. Don't contact anyone: check in with me first.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
 
 Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
@@ -107,9 +109,11 @@ Copy this
 Go: write a short message to [supplier] about [the missed deadline]. Give my account number, both dates and the deadline, quote the emails that show the miss, and say £40 is due under the Electricity and Gas (Standards of Performance) (Suppliers) Regulations 2015. Say this is a formal complaint and ask for a reference. Only if that £40 wasn't paid within 10 working days of the miss, ask for the extra £40 for late payment too. Show me the message before you send it, then save the reply.
 ```
 
+Know someone who needs this?
+
 ### 3 It watches for the answer
 
-★ **Best with always-on:** keeps going by itself.
+**For an always-on AI:** Muse or ChatGPT Dots. It keeps going by itself.
 
 Copy this
 

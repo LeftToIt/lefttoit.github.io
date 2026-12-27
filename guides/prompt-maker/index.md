@@ -7,17 +7,9 @@ Tools · Prompt maker · written with AI help
 
 Pick a task, tap three rules, and copy a prompt shaped for Muse, ChatGPT, Claude or Gemini.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into any AI assistant
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Look at https://lefttoit.com/prompt-maker/ and pick the one task that would save me the most money or time this month. Show me which task you picked, what you need from …
 
@@ -25,11 +17,15 @@ Look at https://lefttoit.com/prompt-maker/ and pick the one task that would save
 Look at https://lefttoit.com/prompt-maker/ and pick the one task that would save me the most money or time this month. Show me which task you picked, what you need from me and roughly what it could be worth. Check in with me before you buy, book, send, cancel or sign up to anything.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
 
-Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
 
 Pick a task, then tap three choices (the rules) and copy a prompt for your assistant.
 

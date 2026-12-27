@@ -9,17 +9,9 @@ Tasks · Money back · Broadband · written with AI help (Claude)
 
 Broadband down, engineer didn't show, or a new line started late? Your assistant looks for money you were never paid. Know the dates already? Use the checker below.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into your AI assistant Do it once, or have it keep watching?
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Search my email since 1 April 2026 for three things: broadband or landline faults I reported, engineer visits that were missed or cancelled, and new broadband that …
 
@@ -27,9 +19,19 @@ Search my email since 1 April 2026 for three things: broadband or landline fault
 Search my email since 1 April 2026 for three things: broadband or landline faults I reported, engineer visits that were missed or cancelled, and new broadband that started after the agreed date. For each one, note the provider, the dates and any reference. Read Ofcom's page "Automatic compensation: What you need to know" at ofcom.org.uk for the current amounts, the exceptions and which providers have signed up, then work out what each one should have paid. For a dead line, count one payment if it still wasn't fixed at the end of the second full working day after I reported it, then one for each full day after that, weekends included, but not the day it was fixed. If I reported it when the provider's fault line was closed, treat it as reported on the next working day. List the dates you counted. Check my bills from the 60 days after for a credit. List anything that looks unpaid, biggest first, with the email that shows it, and tell me what you couldn't check. Don't contact anyone: check in with me first.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
 
 Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
@@ -115,9 +117,11 @@ Copy this
 Go: write a short message to [provider] about [the fault, missed visit or late start]. Give the dates, my reference and the sum, and say it's due under Ofcom's automatic compensation scheme. Ask for it as a bill credit. Say this is a formal complaint and ask for a reference. Show me the message before you send it, then save the reply and the reference.
 ```
 
+Know someone who needs this?
+
 ### 3 It watches for the answer
 
-★ **Best with always-on:** keeps going by itself.
+**For an always-on AI:** Muse or ChatGPT Dots. It keeps going by itself.
 
 Copy this
 

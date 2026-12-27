@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/solar-battery-predbat/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Builds · Solar, battery and Predbat · written with AI help (Claude)
 
@@ -9,17 +9,9 @@ Builds · Solar, battery and Predbat · written with AI help (Claude)
 
 Predbat plans when to charge and discharge, so you don't have to.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into any AI assistant
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Use lefttoit.com/energy/solar and lefttoit.com/energy/tariff to check whether solar or a smart tariff would pay for me. Ask me for my bills or meter readings, show me …
 
@@ -27,11 +19,15 @@ Use lefttoit.com/energy/solar and lefttoit.com/energy/tariff to check whether so
 Use lefttoit.com/energy/solar and lefttoit.com/energy/tariff to check whether solar or a smart tariff would pay for me. Ask me for my bills or meter readings, show me the sums, and check in with me before switching or buying anything.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
 
-Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
 
 [The problem](https://lefttoit.com/guides/solar-battery-predbat/#problem)
 
@@ -65,7 +61,7 @@ Does a home battery keep you in credit all year? Ours did not. On Octopus Agile,
 
 Ad Octopus link **[share.octopus.energy/clean-bison-919](https://share.octopus.energy/clean-bison-919)** [or go to Octopus Energy directly](https://octopus.energy/)
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 **Not a standard setup.** The panels, battery and inverter are an ordinary install; the clever part (Home Assistant, Predbat) we added and look after ourselves.
 
@@ -154,7 +150,7 @@ What it finds
 
 ## What do I get, and what do you get?
 
-You and we each get £50 Octopus credit when you switch through our link, once your first direct debit has been taken. That's why this is an ad.
+You get £50 Octopus credit when you switch through our link, once your first direct debit has been taken. We get credit too. That's why this is an ad.
 
 ## FAQ
 
@@ -174,7 +170,7 @@ Ad
 
 Our Octopus refer-a-friend link: [share.octopus.energy/clean-bison-919](https://share.octopus.energy/clean-bison-919)
 
-[or go to Octopus Energy directly](https://octopus.energy/). Octopus Energy is an energy supplier: if you switch to it through the link, we each get £50 credit once your first direct debit has been taken. Not endorsed by Octopus. Everything above works without the link.
+[or go to Octopus Energy directly](https://octopus.energy/). Octopus Energy is an energy supplier: if you switch to it through the link, you get £50 credit once your first direct debit has been taken, and we get credit too. Not endorsed by Octopus. Everything above works without the link.
 
 ## Ask your own assistant
 

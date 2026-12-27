@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/airalo-referral-code/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Codes · Airalo referral code · written with AI help (Claude)
 
@@ -19,7 +19,7 @@ Ad Airalo code **DANIEL67516**
 
 [Key facts](https://lefttoit.com/guides/airalo-referral-code/#facts)
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 **Copy this answer**
 
@@ -46,7 +46,7 @@ Example: Spain, 10 GB for 7 days, first eSIM. [Airalo](https://www.airalo.com/sp
 
 The wrong plan costs more than the code saves.
 
-Airalo discount code for the UK (Ad): **DANIEL67516** takes £2.50 off your first Airalo eSIM. Enter it at checkout, first purchase only. We get £2.50 of Airalo credit.
+Airalo discount code for the UK (Ad): **DANIEL67516** takes £2.50 off your first Airalo eSIM. Enter it at checkout, first purchase only. We get Airalo credit too.
 
 **Until 28 December, Airalo's own code HAPPY50 usually saves more:** half off a new customer's first eSIM, up to US$10 ([Airalo's terms](https://www.airalo.com/campaign-terms/winter-promo-2026), checked 22 Dec). The £10.50 Spain plan above is £5.25 with HAPPY50, or £8 with ours. It ends on 28 December, or sooner once 250,000 new customers have bought. You can't use both, so if HAPPY50 is refused, use ours. Ours only wins on plans under £5.
 
@@ -64,27 +64,27 @@ You do this
 
 ### 1 Let your assistant check the trip first
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into your AI assistant Do it once, or have it keep watching?
 
-★ **Best with always-on:** re-checks each week.
-
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 ```
-I'm going to [country] from [date] to [date]. My phone is a [phone model] on [network and plan]. Check whether it supports eSIM, what my network charges for roaming there, and the Airalo plans that would cover the trip. Show me the total for each option side by side and say which you'd pick and why. Check in with me before buying anything. Then check again each week until I say stop and tell me only what changed.
+I'm going to [country] from [date] to [date]. My phone is a [phone model] on [network and plan]. Check whether it supports eSIM, what my network charges for roaming there, and the Airalo plans that would cover the trip. Show me the total for each option side by side and say which you'd pick and why. Check in with me before buying anything.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. It keeps going by itself.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
 
 Paste it, then change the words in [square brackets] to yours before you send.
 
@@ -101,7 +101,7 @@ No assistant? **[Compare travel eSIM prices for your trip →](https://lefttoit.
 
 Needs your calendar and email connected (Muse can do this).
 
-★ **Best with always-on:** keeps going by itself.
+**For an always-on AI:** Muse or ChatGPT Dots. It keeps going by itself.
 
 Copy this
 
@@ -116,10 +116,10 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** £2.50 off your first eSIM.
-- **Us:** the same as Airalo credit. That's why this is an ad.
+- **Us:** Airalo credit. That's why this is an ad.
 - **Catch:** you can't use it with Airalo's own codes, so pick whichever saves you more.
 
-Also worth pricing: Sim Local. Ad: [a discount on your first eSIM through our link](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266) (20% when checked 22 Dec, usually 10%), or [go to Sim Local directly](https://www.simlocal.com/). We earn €5 when a new customer spends €20 or more.
+Also worth pricing: Sim Local. Ad: [a discount on your first eSIM through our link](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266) (20% when checked 22 Dec, usually 10%), or [go to Sim Local directly](https://www.simlocal.com/). Our link gets us a little Sim Local credit.
 
 -
 

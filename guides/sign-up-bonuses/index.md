@@ -7,17 +7,9 @@ Tools · Sign-up bonuses · written with AI help (Claude)
 
 Tick what you already use, or your assistant checks your email, and you see what's left: up to about £83.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into any AI assistant
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Open https://lefttoit.com/bonuses/ and check each firm against my connected email to see which ones I already use. List only the bonuses for firms I don't appear to use, …
 
@@ -25,11 +17,15 @@ Open https://lefttoit.com/bonuses/ and check each firm against my connected emai
 Open https://lefttoit.com/bonuses/ and check each firm against my connected email to see which ones I already use. List only the bonuses for firms I don't appear to use, ranked biggest first, with the conditions and both our referral link and the plain Go direct link. Sign up for nothing and open no checkout without my approval. Show me the short list and check in with me.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
 
-Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
 
 [The problem](https://lefttoit.com/guides/sign-up-bonuses/#problem)
 
@@ -95,7 +91,7 @@ Examples, checked on 22 Dec 2026:
 
 - **Vodafone:** £50 each on broadband, £40 on a phone or £20 on a SIM-only plan when a new customer orders through the link ([offer](https://www.vodafone.co.uk/refer-a-friend), [how it works](https://www.vodafone.co.uk/help/account/refer-a-friend))
 - **Quidco:** £10 for the new member after £5 of confirmed cashback; gift cards, bonus promotions and no-spend offers don't count ([Quidco's refer a friend page](https://www.quidco.com/article/refer-a-friend/))
-- **Myprotein:** you get £15 off your first order; we get £15 credit once you spend £45. Check the basket shows the £15 before you pay ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list)). [When the £15 beats a sale code](https://lefttoit.com/guides/myprotein-referral-code/)
+- **Myprotein:** you get £15 off your first order; we get store credit too. Check the basket shows the £15 before you pay ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list)). [When the £15 beats a sale code](https://lefttoit.com/guides/myprotein-referral-code/)
 - **Tapo:** £5 off a first order of £40 or more (Tapo's terms are under Refer A Friend at the foot of [uk.store.tapo.com](https://uk.store.tapo.com/))
 - **Airalo:** £2.50 off your first eSIM for new customers who type a referral code at checkout ([airalo.com/refer-and-earn](https://www.airalo.com/refer-and-earn)). [How to use an Airalo code](https://lefttoit.com/guides/airalo-referral-code/)
 - **Proton:** US$20 of Proton credit each on an eligible paid plan ([proton.me/support/referral-program](https://proton.me/support/referral-program))

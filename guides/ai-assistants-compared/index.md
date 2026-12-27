@@ -9,17 +9,9 @@ Start here · Personal AI assistants compared · written with AI help (Claude)
 
 13 assistants side by side: which work here, what they cost, and what yours can really do.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into any AI assistant
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Tell me exactly what you can do for me in the UK today, in five bullet points: which of my apps and accounts you can read, which you can act in, whether you can keep …
 
@@ -27,11 +19,15 @@ Tell me exactly what you can do for me in the UK today, in five bullet points: w
 Tell me exactly what you can do for me in the UK today, in five bullet points: which of my apps and accounts you can read, which you can act in, whether you can keep working when I close the app, whether you can run a task on a schedule, and whether you can buy anything. Say which need a paid plan. Then check in with me about the one task you'd start with.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
 
-Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
 
 [The problem](https://lefttoit.com/guides/ai-assistants-compared/#problem)
 

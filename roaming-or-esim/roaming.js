@@ -235,11 +235,11 @@
     else if (o.kind === 'esim' && o.esim) {
       var b = o.esim;
       if (b.prov === 'Simbye') {
-        main = '<a href="' + esc(AWIN + encodeURIComponent(b.plain)) + '" target="_blank" rel="sponsored noopener" data-lti-name="Simbye" data-lti-gets="using ours keeps this site free (we get a commission)" data-lti-plain="' + esc(b.plain) + '">Go to Simbye</a> <span class="adq lti-adl">Ad</span>';
+        main = '<a href="' + esc(AWIN + encodeURIComponent(b.plain)) + '" target="_blank" rel="sponsored noopener" data-lti-name="Simbye" data-lti-gets="our link gets us a small payment, which helps keep the lights on" data-lti-plain="' + esc(b.plain) + '">Go to Simbye</a> <span class="adq lti-adl">Ad</span>';
         extra = '<p class="rx-plain" data-ui-free>' + 'Using ours keeps this site free. ' + ext(b.plain, 'Or go to Simbye directly') + '</p>';
       } else {
         main = ext(b.plain, 'Go to ' + esc(b.prov));
-        if (b.prov === 'Airalo') extra = '<p class="rx-plain" data-ui-free><span class="adq lti-adl">Ad</span> Code <b>' + CODE + '</b>: £2.50 off your first eSIM. We get £2.50 credit.</p>';
+        if (b.prov === 'Airalo') extra = '<p class="rx-plain" data-ui-free><span class="adq lti-adl">Ad</span> Code <b>' + CODE + '</b>: £2.50 off your first eSIM. We get Airalo credit too.</p>';
       }
     } else if ((o.kind === 'roam' || o.kind === 'depends') && netLink) main = netLink;
     var second = main ? all : all + netLink;

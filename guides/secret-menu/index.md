@@ -9,17 +9,9 @@ Part 2 of 3 · Muse's secret menu · written with AI help (Claude)
 
 Tasks found in real use, each with the exact prompt.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into any AI assistant
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Read https://lefttoit.com/guides/secret-menu/ and suggest three tasks that could save me time or money. Ask which one to explore before accessing my accounts or taking …
 
@@ -27,11 +19,15 @@ Read https://lefttoit.com/guides/secret-menu/ and suggest three tasks that could
 Read https://lefttoit.com/guides/secret-menu/ and suggest three tasks that could save me time or money. Ask which one to explore before accessing my accounts or taking action.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
 
-Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
 
 [What it finds](https://lefttoit.com/guides/secret-menu/#finds)
 

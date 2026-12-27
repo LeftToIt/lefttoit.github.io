@@ -9,17 +9,9 @@ Tasks · Bills · Benefits · written with AI help (Claude)
 
 Your assistant explains a free calculator while you fill it in, then lists what you could get. You decide what to claim.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into any AI assistant
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators listed at gov.uk/benefits-calculators, plus mygov.scot, …
 
@@ -27,11 +19,15 @@ Help me check what benefits and help I may be entitled to. Use only GOV.UK and t
 Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators listed at gov.uk/benefits-calculators, plus mygov.scot, gov.wales, nidirect.gov.uk and my council's website. First ask whether I live in England, Wales, Scotland or Northern Ireland, whether I already get any benefit, and whether I've had a Migration Notice letter. Then name one calculator for me to use, but don't open it or fill it in: I'll do that. Explain what it asks, one question at a time. When I give you the result, list each benefit I may get, the calculator's estimate and the official page to claim. Never guess an amount. Don't start or send any claim.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
 
-Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
 
 [The problem](https://lefttoit.com/guides/benefits-grants-check/#problem)
 
@@ -73,13 +69,15 @@ Copy this
 Help me claim only the ones I choose. For each, find the official GOV.UK or council form and tell me what to have ready. Use only what I've told you, never guess an answer, and tell me what to type on each screen. I'll sign in, check the form and send it myself. Then help me note the reference, the date and when to chase.
 ```
 
+Know someone who needs this?
+
 You're the one confirming the answers are true, so read them all before you send the form.
 
 ### 3 Keep an eye on it
 
 For an assistant you've connected to your email.
 
-★ **Best with always-on:** keeps going by itself.
+**For an always-on AI:** Muse or ChatGPT Dots. It keeps going by itself.
 
 Copy this
 

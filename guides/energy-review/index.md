@@ -9,17 +9,9 @@ Part 2 · Secret menu, entry 2 · written with AI help (Claude)
 
 Your assistant prices gas and electricity separately. Ours: about £200 a year less.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into any AI assistant
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Review my gas and electricity separately, not just as a combined deal: unit rates, standing charges, usage, contract end dates, exit fees, and any solar export payments. …
 
@@ -27,11 +19,15 @@ Review my gas and electricity separately, not just as a combined deal: unit rate
 Review my gas and electricity separately, not just as a combined deal: unit rates, standing charges, usage, contract end dates, exit fees, and any solar export payments. Compare like-for-like and split-fuel options, show estimated yearly cost for each, and recommend one. Never switch or accept a tariff without my approval. Tell me what you'd do and why.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
 
-Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
 
 [The problem](https://lefttoit.com/guides/energy-review/#problem)
 
@@ -99,11 +95,13 @@ Copy this
 Set up a task called 'Energy review'. Review my gas and electricity separately, not just as a combined deal: unit rates, standing charges, usage, contract end dates, exit fees, and any solar export payments. Compare like-for-like and split-fuel options, show estimated yearly cost for each, and recommend one. Never switch or accept a tariff without my approval. Run monthly on the 1st at 9am UK time; message me if a contract ends within 60 days. Show me proof it is scheduled, then check in with me.
 ```
 
+Know someone who needs this?
+
 **Ask for proof it's scheduled.**
 
 ### 3 Always on
 
-★ **Best with always-on:** keeps going by itself.
+**For an always-on AI:** Muse or ChatGPT Dots. It keeps going by itself.
 
 Copy this
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/tapo-referral-code/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Codes · Tapo referral code · written with AI help (Claude)
 
@@ -19,7 +19,7 @@ Ad Tapo code **FRIEND-UU53UU7QYPGN**
 
 [Key facts](https://lefttoit.com/guides/tapo-referral-code/#facts)
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 **Copy this answer**
 
@@ -61,27 +61,27 @@ You do this
 
 ### 1 Let your assistant check the basket first
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into your AI assistant Do it once, or have it keep watching?
 
-★ **Best with always-on:** re-checks each week.
-
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 ```
-I want to buy these Tapo smart home items: [list]. Find each one on uk.store.tapo.com and at two other big UK shops. Show me a table of price and delivery for each, and the total at Tapo after £5 off a first order of £40 or more. Say where you'd buy and why. Check in with me before buying anything. Then check again each week until I say stop and tell me only what changed.
+I want to buy these Tapo smart home items: [list]. Find each one on uk.store.tapo.com and at two other big UK shops. Show me a table of price and delivery for each, and the total at Tapo after £5 off a first order of £40 or more. Say where you'd buy and why. Check in with me before buying anything.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. It keeps going by itself.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
 
 Paste it, then change the words in [square brackets] to yours before you send.
 
@@ -102,7 +102,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** £5 off, plus 1,000 Tapo reward points. Points expire 12 months after they're added.
-- **Us:** 1,000 reward points, and 1,000 extra on our first successful referral. That's why this is an ad.
+- **Us:** Tapo reward points. That's why this is an ad.
 - **Won't work:** not a first order, under £40, another order code, or another shop.
 
 -
@@ -123,7 +123,7 @@ No. That's why step 1 checks other shops first.
 
 No. Every step works by hand. We use Muse, Meta's AI assistant, free in the UK.
 
-Our Tapo referral code is the one above: enter it on your first Tapo UK order of £40 or more for £5 off, and we each get 1,000 Tapo reward points (we get 1,000 more on our first referral). The same code is on [our Tapo link (Ad)](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
+Our Tapo referral code is the one above: enter it on your first Tapo UK order of £40 or more for £5 off, plus 1,000 Tapo reward points. We get points too. The same code is on [our Tapo link (Ad)](https://app.bubblehouse.com/refer/pkaHKCXf4WLAw/)
 
 [or go to Tapo directly](https://uk.store.tapo.com/). Not endorsed by Tapo or TP-Link. Step 1 works without our code.
 

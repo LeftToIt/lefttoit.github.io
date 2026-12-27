@@ -9,29 +9,29 @@ Part 2 · Secret menu, entry 1 · written with AI help (Claude)
 
 Your assistant searches your email for unclaimed refunds, cashback and delay pay. Ours found £54.96.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into your AI assistant Do it once, or have it keep watching?
 
-★ **Best with always-on:** re-checks every week.
-
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Search my connected email for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might …
 
 ```
-Search my connected email for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. Start with trains from the last 28 days (claims usually close after that), then look back three years for the rest, and six for flights (five in Scotland). List each claim still open with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first. Then check again every week and tell me only what changed.
+Search my connected email for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. Start with trains from the last 28 days (claims usually close after that), then look back three years for the rest, and six for flights (five in Scotland). List each claim still open with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”. It keeps going by itself.
+Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
 
 Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
@@ -120,7 +120,7 @@ Use the words at the top of this page.
 
 Trains are checked weekly, because a monthly check can miss a 28-day deadline.
 
-★ **Best with always-on:** keeps going by itself.
+**For an always-on AI:** Muse or ChatGPT Dots. It keeps going by itself.
 
 Copy this
 
@@ -128,11 +128,13 @@ Copy this
 Set up a task called 'Find money owed'. Search my connected email for refunds promised but unpaid, cashback that never tracked, train/flight delay compensation, duplicate charges and group claims I might qualify for. List each claim still open with value, deadline and evidence. File nothing and share no details without my approval. Run the full sweep on the first Monday of each month, and check late trains every Monday, at 9am UK time; message me only for a new claim worth doing or a deadline within 30 days. Show me proof it is scheduled, then check in with me.
 ```
 
+Know someone who needs this?
+
 **Ask for proof it's scheduled.** Assistants sometimes say "done" when it isn't.
 
 ### 3 Always on
 
-★ **Best with always-on:** keeps going by itself.
+**For an always-on AI:** Muse or ChatGPT Dots. It keeps going by itself.
 
 Copy this
 

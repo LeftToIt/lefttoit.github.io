@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/renewal-haggler/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Part 2 · Secret menu, entry 4 · written with AI help (Claude)
 
@@ -9,17 +9,9 @@ Part 2 · Secret menu, entry 4 · written with AI help (Claude)
 
 Your assistant starts 6 weeks before each renewal and drafts the haggle.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into your AI assistant Do it once, or have it keep watching?
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 Go through my connected email and list every household contract and subscription I pay for: who it's with, what it costs, when the minimum term ends or it renews, and …
 
@@ -27,9 +19,19 @@ Go through my connected email and list every household contract and subscription
 Go through my connected email and list every household contract and subscription I pay for: who it's with, what it costs, when the minimum term ends or it renews, and whether it renews automatically. Flag any price rise, anything I'm paying for twice, and anything renewing in the next 60 days. Put anything you couldn't find a date for on a separate "couldn't find" list. Change, cancel and send nothing. Show me the list and check in with me about which one to look at first.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
 
 Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
@@ -47,7 +49,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Some end dates won't be in your email, so the list shows those as gaps for you to fill.
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 -
 
@@ -83,6 +85,8 @@ Copy this
 Set up a weekly task called 'Renewal haggler'. Every week, check my email for new bills, contracts and renewal notices and keep my contract list up to date. Six weeks before anything renews, look up like-for-like prices on other providers' own websites, not comparison sites. If a site doesn't allow AI assistants, give me its link instead. For insurance, ask me to get the quotes. Remind me to check cashback before I switch, and draft a short message asking my current provider for a better price. Send, switch, cancel and accept nothing without my yes to that exact message. Message me only when a renewal reaches the six-week mark or a price rises. Show me proof the task is scheduled, then check in.
 ```
 
+Know someone who needs this?
+
 Then check Muse's Upcoming tab yourself.
 
 ### 3 When a renewal comes up, haggle
@@ -93,7 +97,7 @@ Copy this
 For the renewal you just flagged, show me the like-for-like prices you found, with the date and the page each came from, next to any quotes I've pasted. Use prices from providers' own websites, not comparison sites. If a site doesn't allow AI assistants, say so and give me its link instead. Show what I'd pay if I did nothing when the contract ends, or say you couldn't find it. Then show me the haggle message you'd send my current provider, using the best price you've confirmed. Give every price rise, in pounds a month, for each price it mentions. If I say yes, send it from my email, or give me the words to use if they only take calls or chat, watch for the reply, and draft a second round if their first offer isn't close. Send, accept, switch or cancel nothing without my yes to that exact message. Check in with me after every reply.
 ```
 
-Switching instead? See if a cashback site pays on the new deal. Ad: [Quidco through our link](https://quidco.com/raf/357087/) gives new members £10 once their first £5 of cashback is confirmed, and we get £20 to £25; or [go to Quidco directly](https://www.quidco.com/). Pick the deal that is cheapest without the cashback, in case it never arrives.
+Switching instead? See if a cashback site pays on the new deal. Ad: [Quidco through our link](https://quidco.com/raf/357087/) gives new members £10 once their first £5 of cashback is confirmed, and we get a bonus too; or [go to Quidco directly](https://www.quidco.com/). Pick the deal that is cheapest without the cashback, in case it never arrives.
 
 Until 31 December, [TopCashback's own sign-up page](https://www.topcashback.co.uk/inf-26sep-za/) has a bigger offer: £15 for new members who spend £15 or more in one purchase through it. Takeaways don't count, and TopCashback can end it early (checked 23 Dec). It pays us nothing.
 

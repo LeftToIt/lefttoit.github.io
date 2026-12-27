@@ -61,9 +61,8 @@ html body main [hidden][hidden][hidden][hidden]{display:none!important}
 .sl-paper{background:#FFF5CF;border:2px solid #17161C;color:#17161C}
 .sl-out{background-color:#2E2B38;background-image:linear-gradient(#2E2B38,#2E2B38);color:#FFF5CF;box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C}
 .sl-paper:focus-visible,.sl-out:focus-visible{outline:3px solid #17161C;outline-offset:3px}
-.sl-whos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
-.sl-whos .sl-btn{padding:8px 2px;font-size:14px}
-@media (max-width:480px){.sl-whos{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 8px}}
+.sl-opens{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin:4px 0 0;font-size:15px;font-weight:700}
+.sl-opens a{display:inline-flex;align-items:center;min-height:44px;color:#17161C;font-weight:800;text-decoration:underline;text-underline-offset:3px}
 .sl-tip{font-size:14px;color:#4D4000;margin:12px 0 0}
 
 /* Copy and Open ride along the bottom of the screen while the tool is in view, so the action is on the first phone screen */

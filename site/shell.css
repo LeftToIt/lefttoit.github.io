@@ -1429,3 +1429,22 @@ html body main button.lti-prompt-all{font-family:var(--lti-sans)}
 .lti-btn-find{min-width:44px;min-height:44px;justify-content:center}
 .lti-find-top button{min-height:44px}
 .lti-skip{min-height:44px;display:flex;align-items:center;box-sizing:border-box}
+
+/* Prompt box: "Do it once" or "Keep watching" (27 Dec 2026). Two equal buttons, then plain links to open each AI. */
+html body main .lti-ai .lti-ai-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 44px;align-items:center;gap:10px}
+html body main .lti-ai.lti-ai .lti-ai-rows .lti-ai-two button.lti-ai-chip.lti-ai-chip.lti-btn{height:auto!important;min-height:58px!important;padding:8px 6px!important;width:100%;justify-content:center;white-space:normal;text-align:center}
+html body main .lti-ai .lti-ai-w{display:block;min-width:0}
+html body main .lti-ai .lti-ai-w b{display:block;font-size:15px;font-weight:800;line-height:1.2;color:inherit}
+html body main .lti-ai .lti-ai-w small{display:block;margin-top:2px;font-size:14px;font-weight:600;line-height:1.2;color:inherit}
+html body main .lti-ai-one>.lti-action-h{padding-right:0!important}
+html body main .lti-ai-opens{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin:6px 0 0;font:700 15px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:#17161C}
+html body main .lti-ai-opens a{display:inline-flex;align-items:center;min-height:44px;color:#17161C;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+html body main :is(.lti-ai-opens,.lti-ai-br)[hidden]{display:none!important}
+html body main .lti-can-all .lti-can{display:block;margin:0 0 10px}
+@media(max-width:560px){html body main .lti-ai .lti-ai-tip{min-height:0}}
+/* The tick sits beside the small line, so choosing a button never makes its words wrap or its height jump. Guides, home page and prompt maker. */
+html:root body main :is(.lti-ai-chip.lti-ai-chip,.pmkind.pmkind,.hq-who.hq-who)[data-kind][aria-pressed]::before{content:none!important}
+html:root body main button[data-kind][aria-pressed=true] small::before{content:"";display:inline-block;width:13px;height:13px;margin:0 5px 0 0;vertical-align:-1px;background:currentColor;-webkit-mask:var(--lti-tk) center/contain no-repeat;mask:var(--lti-tk) center/contain no-repeat;--lti-tk:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+html:root body main button.pmkind.pmkind[data-kind]{min-height:58px!important}
+@media(max-width:350px){html:root body main :is(.pmkinds,.hq-whos){display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+html:root body main .lti-ai .lti-ai-two{grid-template-columns:minmax(0,1fr) 44px}html:root body main .lti-ai .lti-ai-two [data-kind=watch]{grid-column:1;grid-row:2}}

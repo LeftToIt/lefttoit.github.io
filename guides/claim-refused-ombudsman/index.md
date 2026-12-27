@@ -9,17 +9,9 @@ Find the free ombudsman route first, without missing the date it opens to you or
 
 Updated 26 Dec 2026
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into your AI assistant Do it once, or have it keep watching?
 
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 A business has refused my complaint or hasn't answered it. The business: [name]. What it's about: [energy / phone, broadband or pay TV / rail / bank, card, insurance or …
 
@@ -33,9 +25,19 @@ Open the right body's own website and check its current rules: energyombudsman.o
 Then draft my case: what happened in date order, what the business said, what I want and which documents to attach. Don't invent any fact: mark gaps in [square brackets]. Don't send or submit anything.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. Connect your email in Muse first: send it “Connect my Gmail”.
+Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
 
 Paste it, then change the words in [square brackets] to yours before you send.
 

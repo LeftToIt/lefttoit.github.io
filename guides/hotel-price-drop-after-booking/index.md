@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/hotel-price-drop-after-booking/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Left To It guide · written with AI help
 
@@ -9,21 +9,11 @@ Left To It guide · written with AI help
 
 You want the lower price without ever being left with no room.
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into any AI assistant
 
-★ **Best with always-on:** keeps watching the price.
-
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 I've already booked a hotel and want to know if I can safely move to a lower price. I'll paste my confirmation below, with the booking reference, PIN and card details …
 
@@ -31,11 +21,15 @@ I've already booked a hotel and want to know if I can safely move to a lower pri
 I've already booked a hotel and want to know if I can safely move to a lower price. I'll paste my confirmation below, with the booking reference, PIN and card details already removed. Tell me: can I cancel free, until what date and time (and in which time zone), and what would it cost after that? Then ask me to paste in the new offer I've found. Don't open booking sites yourself. Compare the hotel, dates, guests, room, meals and cancellation terms, and show each total with taxes and fees. Say what's missing or doesn't match, and what I should check on the page. If the new one is cheaper on the same terms, give me the steps in this order: book the new one, check its confirmation, then cancel the old one. Don't book, cancel or pay for anything. Check in with me first.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
 
-Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
 
 You find the new offer and paste it in, because Booking.com's terms don't let AI assistants use its site without permission. If your booking still cancels free, book the lower rate, check it, then cancel the old one. The HotelMonitor price watch costs £0 (checked 22 Dec 2026). We haven't tried this prompt or the watcher, so we have no saving of our own to report.
 
@@ -77,7 +71,7 @@ Don't count on a 14-day cooling-off period. The law that gives one for many onli
 
 For a short while you'll hold two bookings. Check whether either takes a payment or deposit, and when a refund would reach you. If the old one costs money to cancel, take that off the saving.
 
-Want another price for the same room? Ad: [Expedia through our link](https://expedia.com/affiliate/XVP12sc), or [go to Expedia directly](https://www.expedia.co.uk/). We get up to 4% of eligible bookings; our link gets you nothing extra. It opens expedia.com, so check the currency and the final total.
+Want another price for the same room? Ad: [Expedia through our link](https://expedia.com/affiliate/XVP12sc), or [go to Expedia directly](https://www.expedia.co.uk/). Our link gets us a small payment, which helps keep the lights on. It opens expedia.com, so check the currency and the final total.
 
 -
 

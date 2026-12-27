@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/myprotein-referral-code/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Tasks · Money back · Myprotein · written with AI help (Claude)
 
@@ -21,15 +21,15 @@ Ad [Open Myprotein with our link](https://www.myprotein.com/referrals.list?apply
 
 [Key facts](https://lefttoit.com/guides/myprotein-referral-code/#facts)
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 **Copy this answer**
 
-Myprotein code DAN-R24G: £15 off a new customer's first order, not with a site discount code. It is our referral code: we get £15 store credit once you spend £45. Details: https://lefttoit.com/guides/myprotein-referral-code/
+Myprotein code DAN-R24G: £15 off a new customer's first order, not with a site discount code. It is our referral code: we get store credit too. Details: https://lefttoit.com/guides/myprotein-referral-code/
 
 You can use one code on a first order, so pick the one that saves more.
 
-Our Myprotein referral code (Ad) is **DAN-R24G**: £15 off a new customer's first order (Myprotein, checked 22 Dec). It can't be combined with a site discount code. We get £15 store credit once you spend £45.
+Our Myprotein referral code (Ad) is **DAN-R24G**: £15 off a new customer's first order (Myprotein, checked 22 Dec). It can't be combined with a site discount code. We get store credit too.
 
 Source: [Myprotein refer a friend](https://www.myprotein.com/referrals.list), checked 22 Dec.
 
@@ -44,7 +44,7 @@ Myprotein's own page, checked 22 Dec:
 - **You:** £15 off your first order. New customers only.
 - **The catch:** you can't use a site discount code and a referral code on the same first order. Add a discount code and the referral code is void.
 - The page gives no minimum spend or expiry for your £15 off. It does say you must meet the offer's requirements, without listing them. Check the £15 shows in your basket before you pay.
-- **Us:** £15 store credit once you spend £45. It expires after 3 months.
+- **Us:** store credit, which expires after 3 months.
 
 -
 
@@ -56,27 +56,27 @@ You do this
 
 We use Muse, Meta's AI assistant, free in the UK. Claude or Gemini work too.
 
-Copy this into your assistant Tap your AI for the right prompt and tips.
+Copy this into your AI assistant Do it once, or have it keep watching?
 
-★ **Best with always-on:** re-checks each week.
-
-Always
-
-on
-
-When
-
-asked
-
-Copy for Muse
+Copy this prompt
 
 ```
-Here's my usual protein order: [items, flavours, sizes]. Price it on myprotein.com today. Then check Myprotein's current offers and discount codes on its own site. Show me side by side: the basket price with £15 off for a new customer's referral code, and the basket price with the best site offer. They can't be combined. Link each page, say which is cheaper and by how much. If the referral code is cheaper, ask me for the code and don't look for another one. When I say go, help me set up my account (I'll type the password), apply the cheaper one, show me the final total and wait for my yes before you pay. Then keep the confirmation. Then check again each week until I say stop and tell me only what changed.
+Here's my usual protein order: [items, flavours, sizes]. Price it on myprotein.com today. Then check Myprotein's current offers and discount codes on its own site. Show me side by side: the basket price with £15 off for a new customer's referral code, and the basket price with the best site offer. They can't be combined. Link each page, say which is cheaper and by how much. If the referral code is cheaper, ask me for the code and don't look for another one. When I say go, help me set up my account (I'll type the password), apply the cheaper one, show me the final total and wait for my yes before you pay. Then keep the confirmation.
 ```
 
-**Can Muse do it?** Yes, free. Muse is Meta's AI assistant. It keeps going by itself.
+Works in any AI, free. It does the task now, while you wait.
 
-[Open Muse](https://muse.ai/)
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
 
 Paste it, then change the words in [square brackets] to yours before you send.
 
@@ -92,7 +92,7 @@ Find my Myprotein order confirmation. Check the discount was applied and the tot
 
 ### 3 Restock without overpaying
 
-★ **Best with always-on:** keeps going by itself.
+**For an always-on AI:** Muse or ChatGPT Dots. It keeps going by itself.
 
 Copy this
 
@@ -107,7 +107,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** £15 off your first order (no site discount code on the same order).
-- **Us:** £15 Myprotein credit once you spend £45. That's why this is an ad.
+- **Us:** Myprotein credit. That's why this is an ad.
 
 ## FAQ
 
@@ -133,7 +133,7 @@ Yes, when you say go. It shows you both prices first.
 
 Ad
 
-Our Myprotein referral code: the one above. Through our link, [myprotein.com referral](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G), or go direct at [myprotein.com](https://www.myprotein.com/). You get £15 off your first order; we get £15 credit once you spend £45. Not endorsed by Myprotein. Every step above works without the code.
+Our Myprotein referral code: the one above. Through our link, [myprotein.com referral](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G), or go direct at [myprotein.com](https://www.myprotein.com/). You get £15 off your first order; we get store credit too. Not endorsed by Myprotein. Every step above works without the code.
 
 ## Ask your own assistant
 
