@@ -109,7 +109,7 @@ Mobile and broadband
 
 You get up to £50 cash
 
-New Vodafone customers who order online through the link in one visit; paid once Vodafone confirms the order. We get up to £50 too. **Compare first.** TopCashback lists £32 to £50 on Vodafone SIMs, about the same as ours (checked 23 Dec). [See it](https://www.topcashback.co.uk/vodafone-sim-only/).
+£50 on broadband, £40 on a phone, £20 on a SIM-only plan. New Vodafone customers who order online through the link in one visit; paid once Vodafone confirms the order. We get the same amount. **Compare first.** On a SIM-only plan, TopCashback pays more while its offer runs: £32 to £50, against £20 with ours (checked 27 Dec). [See it](https://www.topcashback.co.uk/vodafone-sim-only/).
 
 [Get it](https://aklam.io/ke1R4CuM) Ad [Go direct](https://www.vodafone.co.uk/)
 
@@ -217,7 +217,7 @@ Travel eSIM
 
 You get US$5 off your first eSIM
 
-New Nomad customers; type the code at checkout. We get US$5 of Nomad credit. **Better offer?** Nomad's own code GIFT22 takes 22% off, better on plans over about US$23. No end date shown. [See it](https://www.nomadesim.com/).
+New Nomad customers; type the code at checkout. We get US$5 of Nomad credit. **Better offer?** Nomad's own code FLASH30 takes 30% off, better on plans over about US$17. Nomad says it's for 4 days only (seen 27 Dec). [See it](https://www.nomadesim.com/).
 
 BHPARGIDOAMO [Copy code and open Nomad](https://www.nomadesim.com/) Ad [Go direct](https://www.nomadesim.com/)
 

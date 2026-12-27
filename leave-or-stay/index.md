@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/leave-or-stay/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # Leave now or wait?
 
@@ -96,7 +96,7 @@ Choosing Vodafone?
 
 [Vodafone, our link](https://aklam.io/ke1R4CuM) Ad [Or go to Vodafone direct](https://www.vodafone.co.uk/broadband)
 
-You get up to £50 and so do we; going direct gets you nothing extra. Check your broadband order counts.
+You get £50 on broadband and so do we; going direct gets you nothing extra. Check your broadband order counts.
 
 ## Or ask your assistant
 
@@ -175,7 +175,7 @@ minimum term over or a 30-day plan: £2.50 SIM only, £4 handset, £4 broadband,
 £2.50 voice, 75p data-only and smartwatch, from April 2027. Read 22 Dec 2026.
 - [Vodafone: refer a friend](https://www.vodafone.co.uk/refer-a-friend)
 
-up to £50 cash each (the Ad link). Read 22 Dec 2026.
+£50 cash each on broadband (the Ad link). Read 22 Dec 2026.
 - [Vodafone: price changes](https://www.vodafone.co.uk/pricechanges)
 
 new plans: £2.50 mobile, £3.50 broadband each 1 April. Read 22 Dec 2026.

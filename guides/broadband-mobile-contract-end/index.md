@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/broadband-mobile-contract-end/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Tasks · Bills · Contract end · written with AI help (Claude)
 
@@ -49,7 +49,7 @@ When does your broadband or mobile contract end? Look for your provider's end-of
 
 Ad **[Vodafone through our link](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out), checked 22 Dec 2026.
 
@@ -107,7 +107,7 @@ Lightning Fibre serves parts of the South East, including Eastbourne and Hasting
 
 Yes. If your phone is paid off, [compare SIMs for an ended contract](https://lefttoit.com/phone/contract-ended/). Ask your assistant for the actual bills, average monthly cost and minimum term. Sign in or place the order yourself if your provider needs you to.
 
-**Taking a new SIM? Check cashback first. It can pay more than our Three link, and about the same as our Vodafone link.** TopCashback, a free cashback site, lists £42 to £82 on Three's 12 and 24-month SIMs ([rates](https://www.topcashback.co.uk/three-sim-contracts/)) and £32 to £50 on Vodafone SIMs ([rates](https://www.topcashback.co.uk/vodafone-sim-only/)) for people new to Three or Vodafone (checked 23 Dec 2026). It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
+**Taking a new SIM? Check cashback first. On a SIM, it can pay more than our Three or Vodafone link.** TopCashback, a free cashback site, lists £42 to £82 on Three's 12 and 24-month SIMs ([rates](https://www.topcashback.co.uk/three-sim-contracts/)) and £32 to £50 on Vodafone SIMs ([rates](https://www.topcashback.co.uk/vodafone-sim-only/)) for people new to Three or Vodafone (checked 23 Dec 2026). It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
 
 Ad: looking at Three for the SIM? [£20 each on a 12 or 24-month SIM through our link](https://aklam.io/qg8821fc), or [go to Three directly](https://www.three.co.uk/). New customers; you need a PayPal or bank account for the cash, and it can't be added to an order you've already placed ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
 
@@ -167,7 +167,7 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** up to £50 when you order through our Vodafone link (Vodafone's page, checked 22 Dec 2026), or £20 on a 12 or 24-month SIM through our Three link. Three's terms also list £40 each on home broadband, mobile broadband and pay monthly phones ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
+- **You:** £50 on broadband, £40 on a phone or £20 on a SIM-only plan when you order through our Vodafone link ([Vodafone](https://www.vodafone.co.uk/refer-a-friend), checked 27 Dec 2026), or £20 on a 12 or 24-month SIM through our Three link. Three's terms also list £40 each on home broadband, mobile broadband and pay monthly phones ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
 - **Us:** the same amount. That's why this is an ad.
 
 -

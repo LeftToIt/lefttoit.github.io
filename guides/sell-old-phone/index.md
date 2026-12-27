@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/sell-old-phone/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Sell your old phone without leaving your photos on it. Copy this into an AI assistant app, such as ChatGPT or Claude (both have free plans).
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 Copy this into your assistant Tap your AI for the right prompt and tips.
 
@@ -80,11 +80,15 @@ The sign-out and card steps come from the Android part of [Apple's trade-in page
 
 The first figure you see can change once the buyer has the phone. These are the terms two buyers state:
 
-| | musicMagpie | Back Market |
-| --- | --- | --- |
-| How long the offer lasts | Check when you get your price | Send the phone within 21 days |
-| Sending it | Check when you get your price | Free |
-| If the phone isn't as you described | A new offer. Say no and it comes back free | A new offer. Say no and it comes back free |
+|
+
+| | musicMagpie | Back Market
+
+| How long the offer lasts | [21 days](https://www.musicmagpie.co.uk/terms-and-conditions/) from the day it's made (checked 27 Dec 2026) | Send the phone within 21 days
+
+| Sending it | [Free](https://www.musicmagpie.co.uk/how-it-works/) (checked 27 Dec 2026) | Free
+
+| If the phone isn't as you described | A new offer. Say no and it comes back free | A new offer. Say no and it comes back free
 
 Watch musicMagpie's deadline. Its [price promise](https://www.musicmagpie.co.uk/tech-price-promise/) gives you 14 days to accept or decline a new offer. If you don't reply, it buys the phone at the new price. Say no and it [sends the phone back free](https://help.musicmagpie.co.uk/hc/en-gb/articles/360010116959-What-happens-when-I-receive-a-revised-offer). The promise also doesn't cover a phone still locked to an iCloud or Samsung account. Back Market's [help page](https://help.backmarket.com/en-gb/articles/844972-why-did-i-receive-a-counteroffer-from-the-refurbisher) says a phone you turn down is sent back free.
 
@@ -100,7 +104,7 @@ You decide
 
 Find the phone, charge it and copy the prompt. Once you have two offers with today's date on them, pick one. Then wipe the phone before it goes in the box.
 
-We read Apple's, Google's, musicMagpie's and Back Market's pages on 22 December 2026. Prices and terms can change. We have no paid link to either buyer.
+We read Apple's, Google's, musicMagpie's and Back Market's pages on 22 December 2026, and musicMagpie's terms and posting pages again on 27 December. Prices and terms can change. We have no paid link to either buyer.
 
 Written with Claude, Anthropic's AI assistant.
 

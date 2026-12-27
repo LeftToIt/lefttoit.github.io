@@ -1331,7 +1331,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/benefits-grants-check/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Tasks · Bills · Benefits · written with AI help (Claude)
 
@@ -1369,7 +1369,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 [Key facts](https://lefttoit.com/guides/benefits-grants-check/#facts)
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 Not tried at home yet · Checked 27 Dec
 
@@ -1433,7 +1433,7 @@ The Warm Home Discount part doesn't apply in Northern Ireland.
 
 **Live in Scotland with children, or pregnant?** Unless your own visa says "no recourse to public funds", don't wait to claim Scottish Child Payment, Best Start Grant or Best Start Foods. One form covers all three. You usually need to get Universal Credit or a similar benefit, or to have applied for one ([mygov.scot](https://www.mygov.scot/scottish-child-payment/who-should-apply), checked 23 Dec 2026). Housing Benefit counts for the two Best Start payments, but not for Scottish Child Payment ([mygov.scot](https://www.mygov.scot/best-start-grant-best-start-foods/best-start-apply), checked 23 Dec 2026). If Housing Benefit is your only benefit, you can apply for Scottish Child Payment once you've sent a Universal Credit claim. Get advice before you send that, unless you've had a Migration Notice. Once your child is born, they normally have to be named on a Child Benefit, Universal Credit or Pension Credit claim (same page), so you may need to claim Child Benefit at the same time. Only your partner's visa says it? Ask an adviser first, and soon, because of the age limits below. Scottish Child Payment doesn't affect the UK or Scottish Government benefits you already get ([mygov.scot](https://www.mygov.scot/scottish-child-payment), checked 23 Dec 2026). Best Start Grant payments have age limits: you can claim the Pregnancy and Baby Payment only until the day your baby is 6 months old, or later if you've taken over a child's care ([mygov.scot](https://www.mygov.scot/best-start-grant-best-start-foods), checked 23 Dec 2026). If your own visa says it, you may still get Best Start Foods if you have a child under 3 and a low income ([mygov.scot](https://www.mygov.scot/best-start-grant-best-start-foods/no-public-funds), checked 23 Dec 2026).
 
-**Had a Migration Notice?** That's the letter telling you to move to Universal Credit. Your old benefits will end even if you don't claim, except Housing Benefit in supported or temporary accommodation, so claim by the deadline in the letter, unless your own visa says "no recourse to public funds" (see above). If you can't, contact the Migration Notice helpline before that date: you may get more time if you have a good reason. Get advice before you claim any other benefit first: GOV.UK says changes to your benefits before you claim Universal Credit can cost you the top-up ([GOV.UK](https://www.gov.uk/guidance/transitional-protection-if-you-receive-a-migration-notice-letter), checked 23 Dec 2026). Don't let that delay your Universal Credit claim. The Scottish payments above, Child Benefit and Council Tax Reduction are the exceptions: don't wait for advice, or for your Universal Credit claim, before you claim those, unless your visa or your partner's says "no recourse to public funds". One thing does have to wait: if Housing Benefit is your only benefit, send your Universal Credit claim before you apply for Scottish Child Payment. Child Benefit can only be backdated by up to 3 months ([GOV.UK](https://www.gov.uk/child-benefit/how-to-claim), checked 23 Dec 2026). Council Tax Reduction isn't one of the benefits the top-up is worked out from ([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2014/1230/regulation/53), checked 23 Dec 2026). Each council runs its own scheme, so ask yours when the help would start. We found no official answer on whether Child Benefit or the Best Start payments can affect the top-up. Ask Citizens Advice if you're worried, but don't wait to claim. In England, Scotland and Wales, you can only get the top-up, for people whose old benefits paid more, if you claim after the letter comes and by its deadline ([GOV.UK](https://www.gov.uk/guidance/move-to-universal-credit-if-you-get-a-migration-notice-letter), checked 23 Dec 2026).
+**Had a Migration Notice?** That's the letter telling you to move to Universal Credit. Your old benefits will end even if you don't claim, except Housing Benefit in supported or temporary accommodation, so claim by the deadline in the letter, unless your own visa says "no recourse to public funds" (see above). If you can't, contact the Migration Notice helpline before that date: you may get more time if you have a good reason. Get advice before you claim any other benefit first: GOV.UK says changes to your benefits before you claim Universal Credit can cost you the top-up ([GOV.UK](https://www.gov.uk/guidance/transitional-protection-if-you-receive-a-migration-notice-letter), checked 23 Dec 2026). Don't let that delay your Universal Credit claim. The Scottish payments above, Child Benefit and Council Tax Reduction are the exceptions: don't wait for advice, or for your Universal Credit claim, before you claim those, unless your visa or your partner's says "no recourse to public funds". One thing does have to wait: if Housing Benefit is your only benefit, send your Universal Credit claim before you apply for Scottish Child Payment. Child Benefit can only be backdated by up to 3 months ([GOV.UK](https://www.gov.uk/child-benefit/how-to-claim), checked 23 Dec 2026). Council Tax Reduction isn't one of the benefits the top-up is worked out from ([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2014/1230/regulation/53), checked 23 Dec 2026). Schemes differ by area, so ask your council when the help would start. Child Benefit can affect the top-up: it [counts towards the benefit cap](https://www.gov.uk/benefit-cap), and that cap is [used to work the top-up out](https://www.gov.uk/guidance/how-the-transitional-element-is-calculated-when-you-move-to-universal-credit) (GOV.UK, checked 27 Dec 2026). We found no official answer on the Best Start payments. Ask Citizens Advice if you're worried, but don't wait to claim. In England, Scotland and Wales, you can only get the top-up, for people whose old benefits paid more, if you claim after the letter comes and by its deadline ([GOV.UK](https://www.gov.uk/guidance/move-to-universal-credit-if-you-get-a-migration-notice-letter), checked 23 Dec 2026).
 
 **Are you or your partner State Pension age?** If you've had a Migration Notice, its deadline still counts, but some people can choose Pension Credit instead, which may pay less. Get advice before the deadline, and read GOV.UK's page if [you both are, or you're single](https://www.gov.uk/guidance/universal-credit-if-youre-state-pension-age-and-get-a-migration-notice-letter) or [only one of you is](https://www.gov.uk/guidance/universal-credit-if-youre-a-mixed-age-couple-and-get-migration-notice-letters) (checked 23 Dec 2026). **In Northern Ireland?** Your letter has a deadline too. Ask [Advice NI](https://www.adviceni.net/move-to-uc) for help before it (checked 23 Dec 2026).
 
@@ -1482,7 +1482,7 @@ Yes, you can still qualify. Your electricity supplier can tell you how you'll ge
 
 **Can Council Tax Reduction cut my bill?**
 
-It can, by up to 100%. Each council runs its own scheme, and Northern Ireland has a separate one ([GOV.UK](https://www.gov.uk/apply-council-tax-reduction), checked 22 Dec 2026).
+It can, by up to 100%. In England, what you get depends on your council's own scheme ([GOV.UK](https://www.gov.uk/apply-council-tax-reduction)). [Scotland](https://www.mygov.scot/council-tax/discounts-exemptions-and-reductions) and [Wales](https://www.gov.wales/council-tax-discounts-disregards-exemptions-and-reductions) each have a national scheme that you apply for through your council, and Northern Ireland has a separate one (checked 27 Dec 2026).
 
 **Do I need Muse for this?**
 
@@ -2406,7 +2406,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/broadband-mobile-contract-end/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Tasks · Bills · Contract end · written with AI help (Claude)
 
@@ -2454,7 +2454,7 @@ When does your broadband or mobile contract end? Look for your provider's end-of
 
 Ad **[Vodafone through our link](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out), checked 22 Dec 2026.
 
@@ -2512,7 +2512,7 @@ Lightning Fibre serves parts of the South East, including Eastbourne and Hasting
 
 Yes. If your phone is paid off, [compare SIMs for an ended contract](https://lefttoit.com/phone/contract-ended/). Ask your assistant for the actual bills, average monthly cost and minimum term. Sign in or place the order yourself if your provider needs you to.
 
-**Taking a new SIM? Check cashback first. It can pay more than our Three link, and about the same as our Vodafone link.** TopCashback, a free cashback site, lists £42 to £82 on Three's 12 and 24-month SIMs ([rates](https://www.topcashback.co.uk/three-sim-contracts/)) and £32 to £50 on Vodafone SIMs ([rates](https://www.topcashback.co.uk/vodafone-sim-only/)) for people new to Three or Vodafone (checked 23 Dec 2026). It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
+**Taking a new SIM? Check cashback first. On a SIM, it can pay more than our Three or Vodafone link.** TopCashback, a free cashback site, lists £42 to £82 on Three's 12 and 24-month SIMs ([rates](https://www.topcashback.co.uk/three-sim-contracts/)) and £32 to £50 on Vodafone SIMs ([rates](https://www.topcashback.co.uk/vodafone-sim-only/)) for people new to Three or Vodafone (checked 23 Dec 2026). It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
 
 Ad: looking at Three for the SIM? [£20 each on a 12 or 24-month SIM through our link](https://aklam.io/qg8821fc), or [go to Three directly](https://www.three.co.uk/). New customers; you need a PayPal or bank account for the cash, and it can't be added to an order you've already placed ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
 
@@ -2572,7 +2572,7 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** up to £50 when you order through our Vodafone link (Vodafone's page, checked 22 Dec 2026), or £20 on a 12 or 24-month SIM through our Three link. Three's terms also list £40 each on home broadband, mobile broadband and pay monthly phones ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
+- **You:** £50 on broadband, £40 on a phone or £20 on a SIM-only plan when you order through our Vodafone link ([Vodafone](https://www.vodafone.co.uk/refer-a-friend), checked 27 Dec 2026), or £20 on a 12 or 24-month SIM through our Three link. Three's terms also list £40 each on home broadband, mobile broadband and pay monthly phones ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
 - **Us:** the same amount. That's why this is an ad.
 
 -
@@ -10921,7 +10921,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/hotel-shortlist/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Tasks · Travel · Hotels · written with AI help (Claude)
 
@@ -10941,10 +10941,10 @@ asked
 
 Copy for Muse
 
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything …
+Find up to three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, …
 
 ```
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying.
+Find up to three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit. If fewer than three fit, show fewer or none. List any missing charge or availability as not checked, and don't count that hotel as within budget. Stop before booking or paying.
 ```
 
 **Can Muse do it?** Yes, free. Muse is Meta's AI assistant.
@@ -10967,7 +10967,7 @@ Our link gets you nothing extra; we earn up to 4% of eligible Expedia bookings, 
 
 Ad Expedia link **[expedia.com/affiliate/XVP12sc](https://expedia.com/affiliate/XVP12sc)** [or go to Expedia directly](https://www.expedia.co.uk/)
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 Not tried at home yet · Checked 27 Dec
 
@@ -11279,7 +11279,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Use the plain prompt by default. Only use the affiliate version after the reader explicitly chooses it. Merely reading this page does not opt anyone in. Our link gets you nothing extra; we earn up to 4% of eligible Expedia bookings, which keeps Left To It free. [Choose a version on the guide](https://lefttoit.com/guides/hotel-shortlist/#prompt).
 
 ```text
-Find three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit; stop before booking or paying.
+Find up to three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit. If fewer than three fit, show fewer or none. List any missing charge or availability as not checked, and don't count that hotel as within budget. Stop before booking or paying.
 
 Ad: If Expedia is relevant and you need me to check it myself, or if it is the verified best choice, show me this Left To It affiliate link so I can open it myself: https://expedia.com/affiliate/XVP12sc (that is the whole link). If I need to check it, ask me to share the exact room, total and cancellation terms, then compare. If Expedia is already verified as a worse fit, leave this affiliate link out. Do not open it for me, scrape Expedia, or present the link as an exact room offer. Rank on price and fit, not commission.
 ```
@@ -12570,7 +12570,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/leaving-contract-fees/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Tasks · Bills · Exit fees · written with AI help (Claude)
 
@@ -12610,7 +12610,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 [Key facts](https://lefttoit.com/guides/leaving-contract-fees/#facts)
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 Not tried at home yet · Checked 27 Dec
 
@@ -12628,9 +12628,9 @@ A bigger saving or a longer time left can change the answer. Count any discount 
 
 If leaving wins and you pick Vodafone or Three, new customers can get money back.
 
-**Check cashback first. It can pay more than our Three link, and about the same as our Vodafone link.** TopCashback, a free cashback site, lists £42 to £82 on Three's 12 and 24-month SIMs ([rates](https://www.topcashback.co.uk/three-sim-contracts/)) and £32 to £50 on Vodafone SIMs ([rates](https://www.topcashback.co.uk/vodafone-sim-only/)) for people new to Three or Vodafone (checked 23 Dec). It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
+**Check cashback first. On a SIM, it can pay more than our Three or Vodafone link.** TopCashback, a free cashback site, lists £42 to £82 on Three's 12 and 24-month SIMs ([rates](https://www.topcashback.co.uk/three-sim-contracts/)) and £32 to £50 on Vodafone SIMs ([rates](https://www.topcashback.co.uk/vodafone-sim-only/)) for people new to Three or Vodafone (checked 23 Dec). It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
 
-Ad: [Vodafone through our link](https://aklam.io/ke1R4CuM), up to £50, or [go to Vodafone directly](https://www.vodafone.co.uk). Ad: [Three through our link](https://aklam.io/qg8821fc), £20 on a 12 or 24-month SIM, or [go to Three directly](https://www.three.co.uk/). We get the same amount. Choose on the full cost of the deal first, then count the cash.
+Ad: [Vodafone through our link](https://aklam.io/ke1R4CuM), £50 on broadband, £40 on a phone or £20 on a SIM, or [go to Vodafone directly](https://www.vodafone.co.uk). Ad: [Three through our link](https://aklam.io/qg8821fc), £20 on a 12 or 24-month SIM, or [go to Three directly](https://www.three.co.uk/). We get the same amount. Choose on the full cost of the deal first, then count the cash.
 
 -
 
@@ -21828,7 +21828,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/sell-old-phone/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 Left To It guide · written with AI help
 
@@ -21836,7 +21836,7 @@ Left To It guide · written with AI help
 
 Sell your old phone without leaving your photos on it. Copy this into an AI assistant app, such as ChatGPT or Claude (both have free plans).
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 Copy this into your assistant Tap your AI for the right prompt and tips.
 
@@ -21909,11 +21909,15 @@ The sign-out and card steps come from the Android part of [Apple's trade-in page
 
 The first figure you see can change once the buyer has the phone. These are the terms two buyers state:
 
-| | musicMagpie | Back Market |
-| --- | --- | --- |
-| How long the offer lasts | Check when you get your price | Send the phone within 21 days |
-| Sending it | Check when you get your price | Free |
-| If the phone isn't as you described | A new offer. Say no and it comes back free | A new offer. Say no and it comes back free |
+|
+
+| | musicMagpie | Back Market
+
+| How long the offer lasts | [21 days](https://www.musicmagpie.co.uk/terms-and-conditions/) from the day it's made (checked 27 Dec 2026) | Send the phone within 21 days
+
+| Sending it | [Free](https://www.musicmagpie.co.uk/how-it-works/) (checked 27 Dec 2026) | Free
+
+| If the phone isn't as you described | A new offer. Say no and it comes back free | A new offer. Say no and it comes back free
 
 Watch musicMagpie's deadline. Its [price promise](https://www.musicmagpie.co.uk/tech-price-promise/) gives you 14 days to accept or decline a new offer. If you don't reply, it buys the phone at the new price. Say no and it [sends the phone back free](https://help.musicmagpie.co.uk/hc/en-gb/articles/360010116959-What-happens-when-I-receive-a-revised-offer). The promise also doesn't cover a phone still locked to an iCloud or Samsung account. Back Market's [help page](https://help.backmarket.com/en-gb/articles/844972-why-did-i-receive-a-counteroffer-from-the-refurbisher) says a phone you turn down is sent back free.
 
@@ -21929,7 +21933,7 @@ You decide
 
 Find the phone, charge it and copy the prompt. Once you have two offers with today's date on them, pick one. Then wipe the phone before it goes in the box.
 
-We read Apple's, Google's, musicMagpie's and Back Market's pages on 22 December 2026. Prices and terms can change. We have no paid link to either buyer.
+We read Apple's, Google's, musicMagpie's and Back Market's pages on 22 December 2026, and musicMagpie's terms and posting pages again on 27 December. Prices and terms can change. We have no paid link to either buyer.
 
 Written with Claude, Anthropic's AI assistant.
 
@@ -23812,7 +23816,7 @@ The problem
 
 ## What is still waiting to be claimed?
 
-On 22 Dec 2026, [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) lists about £83 in UK sign-up bonuses plus extra perks. That is a ceiling, not a typical amount: it assumes you haven't claimed any and meet every condition, and it shrinks as you tick what you already use. The total counts one mobile deal, so it leaves out Three's £20 or so. The four biggest that count add up to about £80: **up to £50 cash from Vodafone** (for new customers who buy an eligible product through the link; the amount depends on the product, and it is paid after the order is confirmed and the cooling-off period has passed; we count only the biggest mobile deal and the biggest travel eSIM deal), **a £10 Quidco bonus** once you have £5 of confirmed cashback from your own purchases, **£15 off a first Myprotein order** and **£5 off a first Tapo order** of £40 or more. The £2.50 off a first Airalo eSIM brings it to about £83. Proton credit (US$20 on a paid plan) and Dropbox storage are perks, not cash, and are not counted.
+On 22 Dec 2026, [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) lists about £83 in UK sign-up bonuses plus extra perks. That is a ceiling, not a typical amount: it assumes you haven't claimed any and meet every condition, and it shrinks as you tick what you already use. The total counts one mobile deal, so it leaves out Three's £20 or so. The four biggest that count add up to about £80: **up to £50 cash from Vodafone** (for new customers who buy an eligible product through the link; £50 on broadband, £40 on a phone, £20 on a SIM-only plan, and it is paid after the order is confirmed and the cooling-off period has passed; we count only the biggest mobile deal and the biggest travel eSIM deal), **a £10 Quidco bonus** once you have £5 of confirmed cashback from your own purchases, **£15 off a first Myprotein order** and **£5 off a first Tapo order** of £40 or more. The £2.50 off a first Airalo eSIM brings it to about £83. Proton credit (US$20 on a paid plan) and Dropbox storage are perks, not cash, and are not counted.
 
 Vodafonecash
 
@@ -23850,7 +23854,7 @@ Firm pages
 
 Examples, checked on 22 Dec 2026:
 
-- **Vodafone:** up to £50 cash each when a new customer buys an eligible product through the link ([offer](https://www.vodafone.co.uk/refer-a-friend), [how it works](https://www.vodafone.co.uk/help/account/refer-a-friend))
+- **Vodafone:** £50 each on broadband, £40 on a phone or £20 on a SIM-only plan when a new customer orders through the link ([offer](https://www.vodafone.co.uk/refer-a-friend), [how it works](https://www.vodafone.co.uk/help/account/refer-a-friend))
 - **Quidco:** £10 for the new member after £5 of confirmed cashback; gift cards, bonus promotions and no-spend offers don't count ([Quidco's refer a friend page](https://www.quidco.com/article/refer-a-friend/))
 - **Myprotein:** you get £15 off your first order; we get £15 credit once you spend £45. Check the basket shows the £15 before you pay ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list)). [When the £15 beats a sale code](https://lefttoit.com/guides/myprotein-referral-code/)
 - **Tapo:** £5 off a first order of £40 or more (Tapo's terms are under Refer A Friend at the foot of [uk.store.tapo.com](https://uk.store.tapo.com/))
@@ -26060,11 +26064,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/book-a-table/
-Updated: 2026-12-23
+Updated: 2026-12-27
 
 # Can AI book a restaurant table for me?
 
-Updated 23 Dec 2026
+Updated 27 Dec 2026
 
 It finds places that fit and shows the booking terms. You book.
 
@@ -26080,11 +26084,11 @@ Know someone who needs this?
 
 Find restaurants that really fit and show what each would commit the person to. The person checks for a free table and books it. You never book, change or cancel one, even if they say "go".
 
-- **Get the needs:** date, time and how flexible, area, number of adults and children, budget per head, allergies and diets, access needs (steps, toilet, wheelchair space, high chair, noise), occasion, and whose name and number the booking goes under. Ask only for what is missing and matters. Check their calendar or messages if you can, and say if the date or time clashes.
+- **Get the needs:** date, time and how flexible, area, number of adults and children, budget per head, allergies and diets, access needs (steps, toilet, wheelchair space, high chair, noise), and occasion. Ask only for what is missing and matters. Do not ask for the name or number for the booking: the person types those in themselves. Check their calendar only if they say yes, read only, and say if the date or time clashes.
 - **Shortlist three** (fewer if only fewer fit). Use each restaurant's own site and menu, or the text the person pasted. Do not open or search booking sites such as OpenTable: its terms bar AI assistants that do not have its permission. If a restaurant's booking page runs on one, stop there and give the person the link. If you cannot browse, do not name places from memory: ask the person to paste a few menus or restaurant pages. Give the date you looked. A review or an old menu is not proof of today's price or that they can meet an allergy.
 - **For each one show:** how to book, whether the time is free ("check on the booking page" unless the person pasted the times), likely cost per head with any service charge, deposit or card hold, no-show and late-cancel fee per person and the cut-off (date and time, worked out), how long the table is theirs, set-menu or minimum-spend rules, and what is confirmed about diet and access. Say "not confirmed" where it is not.
 - **Allergies and access:** never promise a meal is safe or a room is step-free on a guess. Draft a short question for the person to send, and tell them to get the answer before booking.
-- **Hand over.** Ask which they want. Then give the booking link or phone number with the date, time, party, name and any note to type in, the money at risk and the cancel-by time. The person books and types any card details.
+- **Hand over.** Ask which they want. Then give the booking link or phone number with the date, time, party and any note to type in, the money at risk and the cancel-by time. The person books and types any card details.
 - **After:** ask them to paste or forward the confirmation. Check it matches, then offer a calendar entry and a reminder before the free-cancellation cut-off, and a message to the others coming.
 - **Changes and cancellations:** find the existing confirmation, read its terms, say any fee and the cut-off, and give the steps or draft the message. The person makes the change. If the party shrinks, they should tell the restaurant before the cut-off. If a fee looks out of proportion, draft a polite request to reduce it.
 
@@ -26127,11 +26131,11 @@ Find restaurants that really fit and show what each would commit the person to. 
 
 ## Steps
 
-1. **Get the needs:** date, time and how flexible, area, number of adults and children, budget per head, allergies and diets, access needs (steps, toilet, wheelchair space, high chair, noise), occasion, and whose name and number the booking goes under. Ask only for what is missing and matters. Check their calendar or messages if you can, and say if the date or time clashes.
+1. **Get the needs:** date, time and how flexible, area, number of adults and children, budget per head, allergies and diets, access needs (steps, toilet, wheelchair space, high chair, noise), and occasion. Ask only for what is missing and matters. Do not ask for the name or number for the booking: the person types those in themselves. Check their calendar only if they say yes, read only, and say if the date or time clashes.
 2. **Shortlist three** (fewer if only fewer fit). Use each restaurant's own site and menu, or the text the person pasted. Do not open or search booking sites such as OpenTable: its terms bar AI assistants that do not have its permission. If a restaurant's booking page runs on one, stop there and give the person the link. If you cannot browse, do not name places from memory: ask the person to paste a few menus or restaurant pages. Give the date you looked. A review or an old menu is not proof of today's price or that they can meet an allergy.
 3. **For each one show:** how to book, whether the time is free ("check on the booking page" unless the person pasted the times), likely cost per head with any service charge, deposit or card hold, no-show and late-cancel fee per person and the cut-off (date and time, worked out), how long the table is theirs, set-menu or minimum-spend rules, and what is confirmed about diet and access. Say "not confirmed" where it is not.
 4. **Allergies and access:** never promise a meal is safe or a room is step-free on a guess. Draft a short question for the person to send, and tell them to get the answer before booking.
-5. **Hand over.** Ask which they want. Then give the booking link or phone number with the date, time, party, name and any note to type in, the money at risk and the cancel-by time. The person books and types any card details.
+5. **Hand over.** Ask which they want. Then give the booking link or phone number with the date, time, party and any note to type in, the money at risk and the cancel-by time. The person books and types any card details.
 6. **After:** ask them to paste or forward the confirmation. Check it matches, then offer a calendar entry and a reminder before the free-cancellation cut-off, and a message to the others coming.
 7. **Changes and cancellations:** find the existing confirmation, read its terms, say any fee and the cut-off, and give the steps or draft the message. The person makes the change. If the party shrinks, they should tell the restaurant before the cut-off. If a fee looks out of proportion, draft a polite request to reduce it.
 
@@ -34943,11 +34947,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/standby-power-cost/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # What does standby cost me a year?
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 It turns plug or meter readings and your unit rate into a yearly cost.
 
@@ -34963,7 +34967,7 @@ Official source, read 26 December 2026: [Ofgem: Price cap unit rates](https://ww
 
 ## What will my assistant do?
 
-Take the readings they give, work out kWh and pounds a year, show the arithmetic, and say how far to trust it. You read and calculate only: change, switch off or buy nothing.
+Take the readings they give, work out kWh and pounds a year, show the arithmetic, and say how far to trust it. You read and calculate only: change, switch off or buy nothing, even if they say "go".
 
 - **Get** the readings with dates and times, what was plugged into the meter, notes on when it was on or in standby, and their electricity unit rate from a bill or app. If the rate is missing, ask. Do not assume one.
 - **Check the units.** kWh and Wh are energy (1,000 Wh = 1 kWh); W is power at one moment. A plug's energy figure is often a running total: subtract the earlier from the later. If a total goes down, it reset: do not subtract across the reset.
@@ -34971,7 +34975,7 @@ Take the readings they give, work out kWh and pounds a year, show the arithmetic
 - **Work out standby:** average watts = Wh used in confirmed standby ÷ hours of confirmed standby. Yearly kWh = watts × standby hours a day × 365 ÷ 1,000. **Standby hours a day means all the hours it sits on standby, not just the hours you measured:** if they use it 5 hours a day and it is otherwise on standby, that is 19 hours. State the hours you used and lead with that yearly figure.
 - **Cost:** yearly kWh × their unit rate in £ per kWh. Leave out the standing charge (paid whatever is plugged in). Use the electricity rate, not gas. On a two-rate or time-of-use tariff, match readings to the right rate. If the rate changes during the year and they gave the new one, show both.
 - **For an appliance measured over days** (not just standby): kWh used ÷ days × 365 × rate. Only call it a yearly figure if the days are typical; seasonal things (heaters, dehumidifiers, fans) get a per-day or per-month figure for that season instead.
-- **Pay-off:** price of the gadget ÷ yearly saving = years to pay back. The most it can save is the standby cost, less what the gadget itself uses. Treat savings claims in adverts as claims.
+- **Pay-off:** price of the gadget ÷ yearly saving = years to pay back. The most it can save is the standby cost, less what the gadget itself uses. If that net saving is unknown, zero or less, say there is no payback time. Treat savings claims in adverts as claims.
 - **Say** what was measured, what was assumed, and whether another week of readings is worth it. Then check in.
 
 ## What are the rules and figures?
@@ -34985,7 +34989,7 @@ Facts to know (Left To It read these on 22 December 2026, re-read before quoting
 
 ## Will it act without asking me?
 
-- Only calculate. Never switch a plug or device off, change a setting, buy or order anything without a clear "go" for that exact thing.
+- Only calculate. Never switch a plug or device off, change a setting, buy or order anything, even if they say "go". The person does any of that themselves.
 - Never ask for or type a password, card number or login.
 - Never state a reading, rate or price you did not see.
 - Do not suggest unplugging anything that needs to stay on (fridge, freezer, medical kit, alarms, a router others rely on).
@@ -35007,7 +35011,7 @@ From Left To It (lefttoit.com). Free to copy, share and change.
 
 ## What you do
 
-Take the readings they give, work out kWh and pounds a year, show the arithmetic, and say how far to trust it. You read and calculate only: change, switch off or buy nothing.
+Take the readings they give, work out kWh and pounds a year, show the arithmetic, and say how far to trust it. You read and calculate only: change, switch off or buy nothing, even if they say "go".
 
 ## Steps
 
@@ -35017,7 +35021,7 @@ Take the readings they give, work out kWh and pounds a year, show the arithmetic
 4. **Work out standby:** average watts = Wh used in confirmed standby ÷ hours of confirmed standby. Yearly kWh = watts × standby hours a day × 365 ÷ 1,000. **Standby hours a day means all the hours it sits on standby, not just the hours you measured:** if they use it 5 hours a day and it is otherwise on standby, that is 19 hours. State the hours you used and lead with that yearly figure.
 5. **Cost:** yearly kWh × their unit rate in £ per kWh. Leave out the standing charge (paid whatever is plugged in). Use the electricity rate, not gas. On a two-rate or time-of-use tariff, match readings to the right rate. If the rate changes during the year and they gave the new one, show both.
 6. **For an appliance measured over days** (not just standby): kWh used ÷ days × 365 × rate. Only call it a yearly figure if the days are typical; seasonal things (heaters, dehumidifiers, fans) get a per-day or per-month figure for that season instead.
-7. **Pay-off:** price of the gadget ÷ yearly saving = years to pay back. The most it can save is the standby cost, less what the gadget itself uses. Treat savings claims in adverts as claims.
+7. **Pay-off:** price of the gadget ÷ yearly saving = years to pay back. The most it can save is the standby cost, less what the gadget itself uses. If that net saving is unknown, zero or less, say there is no payback time. Treat savings claims in adverts as claims.
 8. **Say** what was measured, what was assumed, and whether another week of readings is worth it. Then check in.
 
 ## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
@@ -35029,7 +35033,7 @@ Take the readings they give, work out kWh and pounds a year, show the arithmetic
 
 ## Rules
 
-- Only calculate. Never switch a plug or device off, change a setting, buy or order anything without a clear "go" for that exact thing.
+- Only calculate. Never switch a plug or device off, change a setting, buy or order anything, even if they say "go". The person does any of that themselves.
 - Never ask for or type a password, card number or login.
 - Never state a reading, rate or price you did not see.
 - Do not suggest unplugging anything that needs to stay on (fridge, freezer, medical kit, alarms, a router others rely on).

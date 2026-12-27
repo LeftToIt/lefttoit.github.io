@@ -55,7 +55,7 @@ The problem
 
 ## What is still waiting to be claimed?
 
-On 22 Dec 2026, [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) lists about £83 in UK sign-up bonuses plus extra perks. That is a ceiling, not a typical amount: it assumes you haven't claimed any and meet every condition, and it shrinks as you tick what you already use. The total counts one mobile deal, so it leaves out Three's £20 or so. The four biggest that count add up to about £80: **up to £50 cash from Vodafone** (for new customers who buy an eligible product through the link; the amount depends on the product, and it is paid after the order is confirmed and the cooling-off period has passed; we count only the biggest mobile deal and the biggest travel eSIM deal), **a £10 Quidco bonus** once you have £5 of confirmed cashback from your own purchases, **£15 off a first Myprotein order** and **£5 off a first Tapo order** of £40 or more. The £2.50 off a first Airalo eSIM brings it to about £83. Proton credit (US$20 on a paid plan) and Dropbox storage are perks, not cash, and are not counted.
+On 22 Dec 2026, [lefttoit.com/bonuses/](https://lefttoit.com/bonuses/) lists about £83 in UK sign-up bonuses plus extra perks. That is a ceiling, not a typical amount: it assumes you haven't claimed any and meet every condition, and it shrinks as you tick what you already use. The total counts one mobile deal, so it leaves out Three's £20 or so. The four biggest that count add up to about £80: **up to £50 cash from Vodafone** (for new customers who buy an eligible product through the link; £50 on broadband, £40 on a phone, £20 on a SIM-only plan, and it is paid after the order is confirmed and the cooling-off period has passed; we count only the biggest mobile deal and the biggest travel eSIM deal), **a £10 Quidco bonus** once you have £5 of confirmed cashback from your own purchases, **£15 off a first Myprotein order** and **£5 off a first Tapo order** of £40 or more. The £2.50 off a first Airalo eSIM brings it to about £83. Proton credit (US$20 on a paid plan) and Dropbox storage are perks, not cash, and are not counted.
 
 Vodafonecash
 
@@ -93,7 +93,7 @@ Firm pages
 
 Examples, checked on 22 Dec 2026:
 
-- **Vodafone:** up to £50 cash each when a new customer buys an eligible product through the link ([offer](https://www.vodafone.co.uk/refer-a-friend), [how it works](https://www.vodafone.co.uk/help/account/refer-a-friend))
+- **Vodafone:** £50 each on broadband, £40 on a phone or £20 on a SIM-only plan when a new customer orders through the link ([offer](https://www.vodafone.co.uk/refer-a-friend), [how it works](https://www.vodafone.co.uk/help/account/refer-a-friend))
 - **Quidco:** £10 for the new member after £5 of confirmed cashback; gift cards, bonus promotions and no-spend offers don't count ([Quidco's refer a friend page](https://www.quidco.com/article/refer-a-friend/))
 - **Myprotein:** you get £15 off your first order; we get £15 credit once you spend £45. Check the basket shows the £15 before you pay ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list)). [When the £15 beats a sale code](https://lefttoit.com/guides/myprotein-referral-code/)
 - **Tapo:** £5 off a first order of £40 or more (Tapo's terms are under Refer A Friend at the foot of [uk.store.tapo.com](https://uk.store.tapo.com/))

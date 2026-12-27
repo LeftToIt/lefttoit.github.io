@@ -284,6 +284,8 @@ html :is(body,#hl#hl) main .lti-facts .stat:not(#hl){flex-wrap:wrap}html :is(bod
 html :is(body,#hl#hl) main .ez:not(#hl){display:flex;flex-direction:column;align-items:flex-start}html :is(body,#hl#hl) main .ez>.ez-act:not(#hl){margin-top:auto;padding-top:12px}
 html :is(body,#hl#hl) main p.verdict:not(#hl),html :is(body,#hl#hl) main p.verdict:not(#hl) :is(b,strong,em,span){color:var(--hl-ink)}
 @media(max-width:430px){html :is(body,#hl#hl) main button.ltp-tile[data-bcx]:not(#hl):not(#hm){padding-left:3px!important;padding-right:3px!important;font-size:13px!important}}
+@media(max-width:430px){html :is(body,#hl#hl) main .rx-use .ltp-tile:not(#hl):not(#hm){padding-left:4px;padding-right:4px}}
+@media(max-width:430px){html :is(body,#hl#hl) main #tm .pick:not(#hl):not(#hm)::before{display:none!important;content:none!important}}
 
 html :is(body,#hl#hl) .lti-h-in>.lti-btn-menu:not(.lti-mlink){flex:none;width:44px;min-width:44px}
 html :is(body,#hl#hl) :is(pre,blockquote,p).hl-std:not(#hl){display:block!important;box-sizing:border-box;height:126px;min-height:0;max-height:none;margin-top:0;margin-bottom:0;padding:4px 18px 0!important;font-size:14px!important;line-height:22px!important;white-space:pre-wrap;overflow-wrap:anywhere;overflow:hidden!important}

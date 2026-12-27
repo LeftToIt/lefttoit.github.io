@@ -61,7 +61,7 @@ Ad [Three mobile referral](https://aklam.io/qg8821fc)
 
 Ad [Vodafone, up to £50 each](https://aklam.io/ke1R4CuM)
 
-[or go to Vodafone directly](https://www.vodafone.co.uk/) **You get up to £50 cash, paid once Vodafone confirms your order** with our link. Direct: nothing extra. Same price. Mobile and broadband. Vodafone's referral page (through Aklamio, read 9 Dec 2026): up to £50 cash each, order online through the link in one visit, paid once Vodafone confirms. https://aklam.io/ke1R4CuM
+[or go to Vodafone directly](https://www.vodafone.co.uk/) **You get £50 on broadband, £40 on a phone or £20 on a SIM-only plan, paid once Vodafone confirms your order** with our link. Direct: nothing extra. Same price. Mobile and broadband. Vodafone's referral page (through Aklamio, read 9 Dec 2026): up to £50 cash each, order online through the link in one visit, paid once Vodafone confirms. https://aklam.io/ke1R4CuM
 
 Ad [Fastr full fibre, York city centre only](https://tidd.ly/49Rdh7l)
 

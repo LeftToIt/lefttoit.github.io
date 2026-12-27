@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 # Find refunds, cut bills and stay on top of renewals.
 
@@ -114,7 +114,7 @@ Want more tasks like these? [Get new ones by email](https://lefttoit.beehiiv.com
 
 [SIM-only checker](https://lefttoit.com/phone/)
 
-You get up to £50 cash, paid once Vodafone confirms your order.
+You get £50 on broadband, £40 on a phone or £20 on a SIM-only plan, paid once Vodafone confirms your order.
 
 Ad [Vodafone with our link](https://aklam.io/ke1R4CuM)
 
@@ -326,7 +326,7 @@ Then you know. You can ask it to check again every month.
 
 Some links and codes pay us a small fee, and each one is clearly labelled. Every task works without them.
 
-Updated 26 Dec 2026
+Updated 27 Dec 2026
 
 ## Ask your own assistant
 

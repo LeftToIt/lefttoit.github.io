@@ -9,7 +9,7 @@ From Left To It (lefttoit.com). Free to copy, share and change.
 
 ## What you do
 
-Take the readings they give, work out kWh and pounds a year, show the arithmetic, and say how far to trust it. You read and calculate only: change, switch off or buy nothing.
+Take the readings they give, work out kWh and pounds a year, show the arithmetic, and say how far to trust it. You read and calculate only: change, switch off or buy nothing, even if they say "go".
 
 ## Steps
 
@@ -19,7 +19,7 @@ Take the readings they give, work out kWh and pounds a year, show the arithmetic
 4. **Work out standby:** average watts = Wh used in confirmed standby ÷ hours of confirmed standby. Yearly kWh = watts × standby hours a day × 365 ÷ 1,000. **Standby hours a day means all the hours it sits on standby, not just the hours you measured:** if they use it 5 hours a day and it is otherwise on standby, that is 19 hours. State the hours you used and lead with that yearly figure.
 5. **Cost:** yearly kWh × their unit rate in £ per kWh. Leave out the standing charge (paid whatever is plugged in). Use the electricity rate, not gas. On a two-rate or time-of-use tariff, match readings to the right rate. If the rate changes during the year and they gave the new one, show both.
 6. **For an appliance measured over days** (not just standby): kWh used ÷ days × 365 × rate. Only call it a yearly figure if the days are typical; seasonal things (heaters, dehumidifiers, fans) get a per-day or per-month figure for that season instead.
-7. **Pay-off:** price of the gadget ÷ yearly saving = years to pay back. The most it can save is the standby cost, less what the gadget itself uses. Treat savings claims in adverts as claims.
+7. **Pay-off:** price of the gadget ÷ yearly saving = years to pay back. The most it can save is the standby cost, less what the gadget itself uses. If that net saving is unknown, zero or less, say there is no payback time. Treat savings claims in adverts as claims.
 8. **Say** what was measured, what was assumed, and whether another week of readings is worth it. Then check in.
 
 ## Facts to know (Left To It read these on 22 December 2026, re-read before quoting)
@@ -31,7 +31,7 @@ Take the readings they give, work out kWh and pounds a year, show the arithmetic
 
 ## Rules
 
-- Only calculate. Never switch a plug or device off, change a setting, buy or order anything without a clear "go" for that exact thing.
+- Only calculate. Never switch a plug or device off, change a setting, buy or order anything, even if they say "go". The person does any of that themselves.
 - Never ask for or type a password, card number or login.
 - Never state a reading, rate or price you did not see.
 - Do not suggest unplugging anything that needs to stay on (fridge, freezer, medical kit, alarms, a router others rely on).
