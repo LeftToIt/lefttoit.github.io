@@ -279,6 +279,7 @@ html :is(body,#hl#hl) main .sl-btn+.hl-pbox{margin-top:18px}
 html :is(body,#hl#hl) main a.lti-job .lti-dots i:not(#hl){border-color:var(--hl-ink)!important}html :is(body,#hl#hl) main a.lti-job .lti-dots i.on:not(#hl){background:var(--hl-ink)!important}
 html :is(body,#hl#hl) main .lti-action>.lti-dots-note:not(#hl){margin-top:14px;margin-bottom:12px}
 @media(max-width:430px){html :is(body,#hl#hl) main #tm .pick:not(#hl){font-size:14px;padding-left:2px;padding-right:2px}}
+@media(max-width:430px){html :is(body,#hl#hl) main #tm .row>.pick:not(#hl):not(#hm){padding-left:7px;padding-right:7px}}
 html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl){gap:6px}
 html :is(body,#hl#hl) main .lti-facts .stat:not(#hl){flex-wrap:wrap}html :is(body,#hl#hl) main .lti-facts .stat>span:not(#hl){flex:1 1 200px;min-width:0}html :is(body,#hl#hl) main .lti-facts .stat>b:not(#hl){max-width:100%;overflow-wrap:anywhere}
 html :is(body,#hl#hl) main .ez:not(#hl){display:flex;flex-direction:column;align-items:flex-start}html :is(body,#hl#hl) main .ez>.ez-act:not(#hl){margin-top:auto;padding-top:12px}
@@ -406,3 +407,6 @@ html body main .eh-card.eh-card>img{width:100%;height:340px;object-fit:contain;b
 html body main .eh-card.eh-card>.eh-card-t{border-top:0;flex-direction:column;align-items:flex-start;justify-content:center;gap:20px;padding:28px}
 html body main .eh-card.eh-card b{flex:0 0 auto;font-size:26px}
 }
+
+@media (max-width:859px){html :is(body,#hl#hl#hl) main.lti-toolfirst nav.lti-onpage{display:none}}
+.lti-undertool{margin:18px 0}

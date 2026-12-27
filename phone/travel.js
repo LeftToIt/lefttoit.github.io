@@ -176,16 +176,29 @@
     }
     if (!keepHash && history.replaceState) history.replaceState(null, '', '#to=' + keyOf(w) + '&days=' + s.days + '&use=' + s.use + (s.manual ? '&gb=' + (s.gb >= UNL ? 'unl' : s.gb) : ''));
   }
-  if (slider) slider.addEventListener('input', function () { if(!s.to||!GBS[+slider.value])return;receipt=null;s.gb = GBS[+slider.value]; s.manual = true; all = false; update(); });
+  if (slider) slider.addEventListener('input', function () { if(!s.to||!GBS[+slider.value])return;receipt=null;s.gb = GBS[+slider.value]; s.manual = true; all = false; update(); react(0, true); });
+  // Phones: slide the page so this part sits just under the sticky header, or in the middle of the space below it.
+  function bring(el, middle) {
+    var box = el.getBoundingClientRect(), head = 0, gap = 12;
+    document.querySelectorAll('header').forEach(function (h) { var p = getComputedStyle(h).position; if (p === 'sticky' || p === 'fixed') head = Math.max(head, h.getBoundingClientRect().bottom); });
+    if (middle) gap = Math.max(8, (innerHeight - head - box.height) / 2);
+    if (innerWidth < 860) window.scrollTo({ top: Math.max(0, scrollY + box.top - head - gap), behavior: REDUCED ? 'auto' : 'smooth' });
+  }
+  // Lefty and Lee cheer and hop at every choice. A held slider keeps them going instead of starting over.
+  var reactT = 0;
+  function react(ms, held) {
+    if (!(held && root.classList.contains('tcheer'))) { root.classList.remove('tcheer'); void root.offsetWidth; root.classList.add('tcheer'); }
+    clearTimeout(reactT); reactT = setTimeout(function () { root.classList.remove('tcheer'); }, ms || 1500);
+  }
   function choose(w, how) {               // a place was picked: move to step 2
     if(!w){clearState('Choose a supported destination.',false);return;}
-    if(w.c==='GB'){clearState('You’re home: no travel eSIM needed. Going somewhere else?',false);showList('<p class="thome">You’re home: no eSIM needed. Going somewhere else?</p>');return;}
+    if(w.c==='GB'){clearState('You’re home: no travel eSIM needed. Going somewhere else?',false);react();showList('<p class="thome">You’re home: no eSIM needed. Going somewhere else?</p>');return;}
     if(!validDays(s.days))s.days=7;if(how!=='load'&&how!=='hash')receipt=null;
     exampleMode=false;s.to = keyOf(w); all = false;
     root.classList.add('picked'); picked.hidden = false;
     if (globe && w.ll) { globe.select(w.c); globe.fly(w.ll, how === 'load' ? 0 : 700); } else if (globe) globe.select(null);
     update();
-    if (how !== 'load') { var f = root.querySelector('.ts2'); f.classList.remove('tin'); void f.offsetWidth; f.classList.add('tin'); f.querySelector('legend').scrollIntoView({ block: 'nearest', behavior: REDUCED ? 'auto' : 'smooth' }); }
+    if (how !== 'load') { react(); var f = root.querySelector('.ts2'); f.classList.remove('tin'); void f.offsetWidth; f.classList.add('tin'); if (innerWidth < 860) bring(root.querySelector('.tduo') || picked); else f.querySelector('legend').scrollIntoView({ block: 'nearest', behavior: REDUCED ? 'auto' : 'smooth' }); }
   }
   function clearState(message,focus,clearHash){
     exampleMode=false;s=freshState();cur=null;receipt=null;all=false;root.classList.remove('picked');picked.hidden=true;picked.innerHTML='';
@@ -196,21 +209,21 @@
     var q=root.querySelector('#tq');if(q){q.value='';if(focus)q.focus();}
     if(globe){globe.select(null);}if(clearHash!==false&&history.replaceState)history.replaceState(null,'',location.pathname);
   }
-  function back(){clearState(chooserText,true);}
+  function back(){clearState(chooserText,true);react();}
   function invalidateDuration(){cur=null;receipt=null;all=false;s.days=null;ans.innerHTML='Enter a whole number of days from 1 to 90.';out.innerHTML='<p>Correct the trip length to see matching plans.</p>';if(history.replaceState)history.replaceState(null,'',location.pathname);}
 
 
   root.addEventListener('click', function (e) {
     var t = e.target.closest ? e.target : null; if (!t) return;
     var b = t.closest('[data-set]');
-    if (b) { if(!s.to)return;var k = b.getAttribute('data-set'), v = b.getAttribute('data-val');if(k==='days'&&!validDays(+v)||k==='use'&&!has(USE,v))return;receipt=null;s[k] = k === 'days' ? +v : v; if (k === 'use') s.manual = false; if (k === 'days' && custom) custom.value = ''; all = false; update(); return; }
+    if (b) { if(!s.to)return;var k = b.getAttribute('data-set'), v = b.getAttribute('data-val');if(k==='days'&&!validDays(+v)||k==='use'&&!has(USE,v))return;receipt=null;s[k] = k === 'days' ? +v : v; if (k === 'use') s.manual = false; if (k === 'days' && custom) custom.value = ''; all = false; update(); react(); return; }
     if (t.closest('.tchange')) { back(); return; }
-    if (t.closest('.trs')) {root.querySelectorAll('.treg').forEach(function(x){x.setAttribute('aria-pressed','false');});showList('');if(globe)globe.world();clearState(chooserText,true);return;}
+    if (t.closest('.trs')) {root.querySelectorAll('.treg').forEach(function(x){x.setAttribute('aria-pressed','false');});showList('');if(globe)globe.world();clearState(chooserText,true);react();return;}
     if (t.closest('.showall')) { all = !all; update(); return; }
     var r = t.closest('.treg'); if (r) { region(r.getAttribute('data-reg'), r); return; }
     var c = t.closest('button[data-cc]'); if (c) { var k2 = c.getAttribute('data-cc'); choose((has(MULTI,k2)?MULTI[k2]:BYCC[k2]), 'list'); }
   });
-  if(custom)custom.addEventListener('input',function(){if(!s.to)return;var raw=String(custom.value).trim(),v=+raw;if(!/^[0-9]+$/.test(raw)||!validDays(v)){invalidateDuration();return;}receipt=null;s.days=v;all=false;update();});
+  if(custom)custom.addEventListener('input',function(){if(!s.to)return;var raw=String(custom.value).trim(),v=+raw;if(!/^[0-9]+$/.test(raw)||!validDays(v)){invalidateDuration();return;}receipt=null;s.days=v;all=false;update();react();});
   var sel = root.querySelector('select[name=to]');
   if (sel) sel.addEventListener('change', function () { choose(place(sel.value), 'list'); });
 
@@ -313,6 +326,8 @@
         return { s: s2, t: t, wd: short(s2.w.n).length * 6.6 + 6 };
       });
     function short(n) { return n.replace(/ \(.*\)$/, '').replace(/^United Kingdom$/, 'UK').replace(/^United States.*$/, 'USA').replace(/^United Arab Emirates$/, 'UAE').replace(/^Democratic Republic of the Congo$/, 'DR Congo').replace(/^Bosnia and Herzegovina$/, 'Bosnia').replace(/^Central African Republic$/, 'C. African Rep.'); }
+    var quick = false, wasQuick = false;      // while it spins: rougher shapes and no names, so older phones keep up
+    function hideLabels() { labs.forEach(function (l) { if (l.on) { l.t.style.display = 'none'; l.on = 0; } }); }
     function labels() {
       if (z < 1.25) { labs.forEach(function (l) { if (l.on) { l.t.style.display = 'none'; l.on = 0; } }); return; }
       var c = [-rot[0], -rot[1]], taken = [], px = R * z, k = 400 / svg.getBoundingClientRect().width, fs = Math.max(10, Math.min(24, 12 * k)), lim = 900 * k * k;
@@ -337,16 +352,17 @@
       pend = requestAnimationFrame(function () { pend = 0; paint(); });
     }
     function paint() {
-      proj.rotate(rot).scale(R * z).precision(z > 2 ? 0.3 : 0.6);
+      proj.rotate(rot).scale(R * z).precision(quick ? 2 : z > 2 ? 0.3 : 0.6);
       glint.style.display = z > 1.3 ? 'none' : ''; 
-      grat.setAttribute('d', path(gratData) || '');
+      grat.setAttribute('d', quick ? '' : path(gratData) || '');
       var all = [];
-      for (var i = 0; i < shapes.length; i++) { var dd = path(z < 1.3 ? shapes[i].far : shapes[i].f) || ''; shapes[i].e.setAttribute('d', dd); all.push(dd); }
+      for (var i = 0; i < shapes.length; i++) { var dd = path(z < 1.3 || quick ? shapes[i].far : shapes[i].f) || ''; shapes[i].e.setAttribute('d', dd); all.push(dd); }
       coast.setAttribute('d', all.join(''));   // the thick ink coast lies under the countries, so only its outer edge shows
       var c = [-rot[0], -rot[1]];
       dots.forEach(function (d) { var on = d3.geoDistance(d.w.ll, c) < 1.45, p = proj(d.w.ll); d.e.setAttribute('cx', p[0]); d.e.setAttribute('cy', p[1]); d.e.setAttribute('r', Math.min(9, 4 + z)); d.e.style.display = on ? '' : 'none'; });
       paintPlane();
-      labels();
+      if (!quick) labels(); else if (!wasQuick) hideLabels();
+      wasQuick = quick;
       svg.parentNode.classList.toggle('tzoomed', z > 1.05); svg.style.touchAction = z > 1.05 ? 'none' : 'pan-y';   // whole world: a swipe up or down still scrolls the page
     }
     function mark() {
@@ -378,15 +394,13 @@
       if (d3.geoDistance(from, ll) < .02) return;
       leg = { i: d3.geoInterpolate(from, ll), k: 0 }; jetAt = ll; trail.setAttribute('class', '');
       if (REDUCED) { leg.k = 1; paintPlane(); return; }
-      cheer(); var t0 = 0, L = leg;
+      var t0 = 0, L = leg;
       jetRaf = requestAnimationFrame(function step(t) {
         if (!t0) t0 = t; var u = Math.min(1, Math.max(0, t - t0) / 1500); L.k = u < .5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2; paintPlane();
         if (u < 1 && L === leg) jetRaf = requestAnimationFrame(step);
         else if (L === leg) setTimeout(function () { if (L === leg) trail.setAttribute('class', 'tgone'); }, 700);
       });
     }
-    var cheerT = 0;
-    function cheer() { var b = svg.parentNode; b.classList.add('tcheer'); clearTimeout(cheerT); cheerT = setTimeout(function () { b.classList.remove('tcheer'); }, 2200); }
     var visible = true, hinted = false;
     function stopHint() { hinted = true; }
     function hint() {                    // show, don't tell: the globe turns a little one way, then the other, then back (once)
@@ -437,7 +451,27 @@
       var far = Math.min(1.5, ds[Math.floor((ds.length - 1) * 0.85)] + 0.1);
       return (regFit[r] = { ll: c, z: clampZ(Math.max(1.4, 0.95 / Math.sin(Math.max(far, 0.12)))) });
     }
-    function flyRegion(r) { var f = fitRegion(r); if (!f) return; hot = r; mark(); fly(f.ll, 900, f.z); jetTo(SEA[r] || f.ll); }
+    var jetT = 0;
+    function flyRegion(r) {
+      var f = fitRegion(r); if (!f) return; hot = r; mark(); react(2600); bring(svg.parentNode, true); clearTimeout(jetT);
+      var ms = spinTo(f.ll, f.z), to = SEA[r] || f.ll;
+      if (ms) jetT = setTimeout(function () { if (hot === r) jetTo(to); }, ms * .62); else jetTo(to);
+    }
+    function spinTo(ll, zt) {            // once all the way round (and a bit more, to reach the place), then zoom in; returns how long it takes
+      if (REDUCED) { fly(ll, 0, zt); return 0; }
+      idle = false; vel = [0, 0]; cancelAnimationFrame(raf); stopHint();
+      var a = rot.slice(), z0 = z, z1 = clampZ(zt), tilt = Math.max(-TILT, Math.min(TILT, -ll[1])), d = ((-ll[0] - a[0]) % 360 + 540) % 360 - 180;
+      var turn = d + (d < 0 ? -360 : 360), ms = 1500 + Math.abs(turn) * 1.8, t0 = 0;
+      function ease(k) { return k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2; }
+      raf = requestAnimationFrame(function step(t) {
+        if (!t0) t0 = t; var k = Math.min(1, (t - t0) / ms), e = ease(k);
+        rot = [a[0] + turn * e, a[1] + (tilt - a[1]) * e];
+        z = k < .25 ? z0 * Math.pow(1 / z0, ease(k / .25)) : k < .6 ? 1 : Math.pow(z1, ease((k - .6) / .4));
+        if (k === 1) { rot[0] = -ll[0]; z = z1; }
+        quick = k < .9; paint(); quick = false; if (k < 1) raf = requestAnimationFrame(step);
+      });
+      return ms;
+    }
     // tooltip: a fixed-size label, so nothing on the page moves
     var tip = document.createElement('div'); tip.className = 'ttip'; tip.setAttribute('aria-hidden', 'true'); tip.hidden = true; svg.parentNode.appendChild(tip);
     function tipFor(w, x, y) {
@@ -503,7 +537,7 @@
         if (hit) choose(hit, 'globe'); e.preventDefault();
       }
     });
-    function world() { hot = null; mark(); hideTip(); fly([-rot[0], -rot[1]], 600, 1); }
+    function world() { hot = null; clearTimeout(jetT); react(); mark(); hideTip(); fly([-rot[0], -rot[1]], 600, 1); }
     var zb = svg.parentNode.querySelector('.tzoom');
     if (zb) zb.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b || b.hasAttribute('data-lti-pause')) return;
@@ -514,7 +548,7 @@
     paint();
     return {
       fly: fly, select: function (cc) { selected = cc; mark(); hideTip(); }, region: function (r) { hot = r; mark(); }, flyRegion: function (r) { hideTip(); flyRegion(r); }, world: world,
-      peek: function (w) { if (w.ll) { hot = null; selected = w.c; mark(); fly(w.ll, 500); jetTo([w.ll[0] - 7, w.ll[1] + 5]); } }
+      peek: function (w) { if (w.ll) { hot = null; clearTimeout(jetT); react(); selected = w.c; mark(); fly(w.ll, 500); jetTo([w.ll[0] - 7, w.ll[1] + 5]); } }
     };
   }
   // the scene around the globe: a stand, a sign, a traveller and Lefty. Decoration only: no words a screen reader needs, no taps
@@ -529,8 +563,10 @@
     svg.parentNode.insertBefore(front, svg.nextSibling);
     var gb = root.querySelector('.tgb');
     if (gb) { var lf = document.createElement('span'); lf.className = 'tgbl'; lf.setAttribute('aria-hidden', 'true'); lf.innerHTML = pals('lefty'); gb.insertBefore(lf, gb.querySelector('.tgbv')); }
+    var duo = document.createElement('div'); duo.className = 'tduo'; duo.setAttribute('aria-hidden', 'true'); duo.innerHTML = pals('lee');   // Lee waits on the ticket once a place is picked
+    picked.parentNode.insertBefore(duo, picked);
     if (!REDUCED && 'IntersectionObserver' in window) {   // the cartoon loops, but only on screen, and one button stops it all
-      var loops = [svg.parentNode].concat(lf ? [lf] : []), seen = [], stopped = false, zp = document.createElement('button');
+      var loops = [svg.parentNode, duo].concat(lf ? [lf] : []), seen = [], stopped = false, zp = document.createElement('button');
       var setLoops = function () { loops.forEach(function (l, i) { l.classList.toggle('on', !!seen[i] && !stopped); });
         zp.setAttribute('aria-label', stopped ? 'Play the cartoon' : 'Pause the cartoon');
         zp.innerHTML = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="' + (stopped ? 'M4 2l10 6-10 6Z' : 'M3 2h4v12H3ZM9 2h4v12H9Z') + '"/></svg>'; };

@@ -79,7 +79,7 @@ Out of contract already? Your provider must remind you every year, with its best
 
 Your assistant is not an Ofcom-accredited comparison site, and its search may miss deals. Ofcom lists [the accredited ones](https://www.ofcom.org.uk/phones-and-broadband/saving-money/price-comparison).
 
-**Rather compare broadband yourself?** Broadband Genie is on Ofcom's list (checked 27 Dec 2026). Put your postcode in, then sort by monthly cost. Ad: [compare on Broadband Genie through our link](https://www.awin1.com/cread.php?awinmid=12213&awinaffid=3185726), or [go to Broadband Genie directly](https://www.broadband.co.uk/offers). It's free, and the deals are for new customers only. Picking Vodafone? Compare that deal with the £50 you get through our Vodafone link first. Check the final price on the provider's own page, and ask your current provider for its best offer too.
+**Rather compare broadband yourself?** Broadband Genie is on Ofcom's list (checked 27 Dec 2026). Put your postcode in and tell it your current provider, so it can leave out deals you can't get. Don't go by the monthly price alone. Open each deal's full details and compare the cost over the whole contract: monthly payments, price rises and set-up fees, minus any reward. Ad: [compare on Broadband Genie through our link](https://www.awin1.com/cread.php?awinmid=12213&awinaffid=3185726), or [go to Broadband Genie directly](https://www.broadband.co.uk/offers). It's free to use. Picking Vodafone? Compare that deal with the £50 you get through our Vodafone link first. Check the final price, and whether you qualify, on the provider's own page. Then ask your current provider for its best offer too.
 
 -
 
@@ -170,7 +170,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** £50 on broadband, £40 on a phone or £20 on a SIM-only plan when you order through our Vodafone link ([Vodafone](https://www.vodafone.co.uk/refer-a-friend), checked 27 Dec 2026), or £20 on a 12 or 24-month SIM through our Three link. Three's terms also list £40 each on home broadband, mobile broadband and pay monthly phones ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
-- **Us:** the same amount from Vodafone or Three. From Broadband Genie, £30 if you buy broadband through our link, and nothing extra for you. That's why this is an ad.
+- **Us:** the same amount from Vodafone or Three. From Broadband Genie, £30 for each eligible, confirmed broadband order through our link, and nothing extra for you. That's why this is an ad.
 
 -
 

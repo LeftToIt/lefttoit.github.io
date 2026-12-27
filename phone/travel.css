@@ -290,12 +290,12 @@ html :is(body,#ts#ts#ts) main .tzoom .tzall:active{transform:translate(-50%,3px)
  .lti-loop.on .tpal>img:first-child{animation:tbre 3.2s ease-in-out infinite;transform-origin:50% 100%}
  .lti-loop.on .tpal .tblink{animation:tbl 4.7s steps(1) infinite}
  .lti-loop.on .tlefty .tblink{animation-duration:5.9s;animation-delay:-2s}
- .tcheer .tfront .tpal .tjoy,.tgbl.tup .tjoy{animation:thop .5s cubic-bezier(.3,1.6,.5,1) 2;transform-origin:50% 100%}
+ .tcheer .tpal .tjoy,.tgbl.tup .tjoy{animation:thop .52s ease-in-out 3;transform-origin:50% 100%}
  .lti-loop.on.tcheer .tblink,.tcheer .lti-loop.on .tblink{animation:none}
 }
 @keyframes tbre{50%{transform:scaleY(1.012)}}
 @keyframes tbl{0%{visibility:hidden}96%{visibility:visible}99%{visibility:hidden}}
-@keyframes thop{0%{transform:scaleY(.95)}45%{transform:translateY(-6%)}100%{transform:none}}
+@keyframes thop{0%,100%{transform:none}12%{transform:scale(1.05,.92)}45%{transform:translateY(-13%) rotate(-4deg) scale(.98,1.03)}70%{transform:none}84%{transform:scale(1.04,.95)}}
 /* the place you picked: a boarding pass */
 html :is(body,#ts#ts#ts) main .tpicked:not([hidden]){position:relative;box-sizing:border-box;min-height:76px;background:url(/phone/esim/plane.webp) 9px 50%/42px auto no-repeat,linear-gradient(90deg,#2E2B38 60px,#17161C 60px 63px,#FFF5CF 63px);border:3px solid #17161C;border-radius:16px;padding:10px 12px 10px 76px;box-shadow:0 4px 0 #17161C}
 .tpicked::before,.tpicked::after{content:"";position:absolute;left:52px;width:16px;height:10px;box-sizing:border-box;background:#fff;border:3px solid #17161C}
@@ -348,3 +348,8 @@ html :is(body,#ts#ts#ts) main .tw:not(.picked) .lti-steps,html :is(body,#ts#ts#t
 html :is(body,#ts#ts#ts) main .tw:not(.picked){padding-top:0;overflow:hidden}
 html :is(body,#ts#ts#ts) main .tglobe{border-top:0}
 }
+
+/* Lee waits on the ticket once a place is picked, so somebody reacts to every choice below */
+.tduo{display:none}
+.tw.picked .tduo{display:block;position:relative;height:88px;margin:0 0 -3px;pointer-events:none}
+.tduo .tlee{right:22%;bottom:0;width:60px;aspect-ratio:330/484;transform:scaleX(-1)}
