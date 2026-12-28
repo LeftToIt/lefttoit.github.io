@@ -212,7 +212,7 @@
   function goBtn(d, cls) {
     var who = d.seller || d.brand, nm = SHORT[who] || who, lbl = d.deal_page ? 'Go to ' + who + ': opens this deal' : 'Go to ' + who + ': pick ' + (d.seller ? d.brand + ', ' : '') + pickText(d);
     var a = '<a class="btn' + (cls ? ' ' + cls : '') + (d.paid ? ' ad' : '') + '" href="' + esc(d.link) + '" rel="' + (d.paid ? 'sponsored noopener' : 'noopener noreferrer') + '" target="_blank" aria-label="' + esc(lbl) + '"' +
-      (d.paid ? ' data-lti-name="' + esc(d.brand) + '"' + (d.plain ? ' data-lti-plain="' + esc(d.plain) + '"' : '') : '') + '>Go to ' + esc(nm) + '</a>';
+      (d.paid ? ' data-lti-name="' + esc(d.brand) + '"' + (d.plain ? ' data-lti-plain="' + esc(d.plain) + '"' : '') + (d.gets ? ' data-lti-gets="' + esc(d.gets) + '"' : '') : '') + '>Go to ' + esc(nm) + '</a>';
     var sh = '<button type="button" class="lti-share" data-share-url="https://lefttoit.com/phone/" data-share-hash="need,net,term,norise,intro,esim,roaming,cashback,type" data-share-text="' +
       esc(d.brand + (d.seller ? ' from ' + d.seller : '') + ' SIM-only: ' + pickShort(d) + '. Found on Left To It:') + '" aria-label="Share this ' + esc(d.brand) + ' deal"><span>Share</span></button>';
     return '<span class="gowrap"><span class="pgo">' + a + sh + (d.paid ? '<span class="adq">Ad</span>' : '<span class="adslot" aria-hidden="true"></span>') + '</span>' +

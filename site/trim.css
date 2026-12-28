@@ -5,7 +5,6 @@ main.lti-guide .tt-f>.tt-gist{margin:0;padding:0 44px 16px 0}
 main.lti-guide .tt-f{display:flex;flex-direction:column}
 main.lti-guide .tt-f>details[open]{padding-bottom:16px}
 main.lti-guide .tt-f:has(>details[open])>.tt-gist{order:-1;padding:16px 0 0;font-weight:700}
-.tt-chk::before{content:" · "}
 .tt-more>summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700}
 .tt-more>summary::-webkit-details-marker{display:none}
 .tt-more>summary::after{content:"+";font-size:24px;line-height:1;flex:none}
@@ -61,3 +60,51 @@ main.lti-guide table th{font-size:14px}
 /* A warning above the prompt */
 .tt-warn{margin:0 0 14px;padding:12px 14px;border:3px solid #17161C;border-radius:16px;background:#fff;color:#17161C;font-size:16px;line-height:1.45}
 .tt-warn a{color:inherit;font-weight:700}
+/* Clear space between each piece of information (28 Dec 2026) */
+.lti-ai-tip:empty{display:none!important}
+html :is(body,#hl#hl) main .lti-goal.lti-goal{margin:14px 0 22px}
+html :is(body,#hl#hl) main .lti-mf.lti-mf{margin:18px 0 22px;height:auto}
+html :is(body,#hl#hl) main .lti-mf.lti-mf .lti-upd-m,html :is(body,#hl#hl) main .lti-upd-m.tt-chk1{margin:0}
+html :is(body,#hl#hl) main .lti-action .lti-ai-tip.lti-ai-tip{margin:20px 0 0;font-size:16px;line-height:1.45}
+html :is(body,#hl#hl) main .lti-action .lti-ai-opens.lti-ai-opens{margin:16px 0 0;gap:4px 20px;font-size:16px}
+html :is(body,#hl#hl) main .lti-action .lti-paste.lti-paste{margin:14px 0 0}
+html :is(body,#hl#hl) main .lti-action.lti-action{margin-bottom:28px}
+html :is(body,#hl#hl) main .tt-note.tt-note{margin:0 0 20px!important;font-size:17px;line-height:1.5}
+html :is(body,#hl#hl) main .tt-about.tt-about{margin:0 0 26px}
+.tt-about>p{margin:0 0 14px}
+html :is(body,#hl#hl) main nav.lti-onpage{margin-top:26px;margin-bottom:26px}
+main.lti-guide .tt-f>.tt-gist{padding-top:8px;line-height:1.5}
+main.lti-guide .lti-tl .lti-step{margin-bottom:22px}
+main.lti-guide .card :is(p,ul,ol)+:is(p,ul,ol){margin-top:16px}
+main.lti-guide .card li+li{margin-top:10px}
+html :is(body,#hl#hl) main .lti-sendline.lti-sendline{margin:24px 0}
+html :is(body,#hl#hl) main .lti-mailbox h2{margin-bottom:18px}
+html :is(body,#hl#hl) main .lti-mailbox ul+p{margin-top:18px}
+html :is(body,#hl#hl) main .sk-get.sk-get{margin:28px 0}
+html :is(body,#hl#hl) main nav.lti-next.lti-next-end{margin:28px 0 24px;padding-top:26px;gap:14px}
+html :is(body,#hl#hl) main .lti-showall{margin:26px 0}
+/* the icon says which app; the name stays for screen readers */
+.lti-f .lti-f-follow ul{gap:14px!important}
+.lti-f .lti-f-follow a{justify-content:center;width:48px;height:48px;text-decoration:none!important;border:0!important}
+.lti-f .lti-f-follow a svg{width:26px;height:26px}
+.lti-f .lti-f-follow a span,.tt-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.lti-f .lti-f-cols{padding-top:0}
+main footer:empty{display:none!important}
+.lti-f .lti-f-fine span{display:block;margin:0 0 14px}
+@media(max-width:899px){html :is(body,#hl#hl) main.lti-guide .lti-ai-rows::after{width:46px;right:14px}
+html :is(body,#hl#hl) main.lti-guide .lti-goal+.lti-ai .lti-ai-rows,html :is(body,#hl#hl) main.lti-guide .lti-mf+.lti-ai .lti-ai-rows{margin-top:34px}}
+main .card.next :is(p,ul)+:is(a,button,.btn,.lti-btn),main .card.next p+p:has(>:is(a.btn,.lti-btn,button)){margin-top:16px}
+html :is(body,#hl#hl) main .sk-get.sk-get{border:0;padding:0}
+html :is(body,#hl#hl) main .lti-steplbl{margin:0 0 12px}
+html :is(body,#hl#hl) main>h2,html :is(body,#hl#hl) main section>h2{margin-bottom:16px}
+html :is(body,#hl#hl) main .lti-undertool{margin-top:18px}
+html :is(body,#hl#hl) main details+h2,html :is(body,#hl#hl) main details+:is(section,div)>h2:first-child{margin-top:32px}
+html :is(body,#hl#hl) main :is(.lti-cal,.nextline) br+a{margin-top:14px}
+main .tt-about.tt-about.tt-about{margin-top:22px}
+html :is(body,#hl#hl) main .lti-upd-m.tt-chk1.tt-chk1{margin:0 0 24px}
+@media(min-width:900px){.lti-f .lti-f-cols{grid-template-columns:repeat(3,1fr)}
+html :is(body,#hl#hl) main.lti-guide .lti-ai-rows{margin-top:44px}
+html :is(body,#hl#hl) main.lti-guide .lti-ai-rows::after{width:60px;right:20px}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page) .lti-mailbox:not(#hl){width:auto;max-width:none;justify-self:stretch;margin-left:0;margin-right:0;grid-column:1/-1}}
+.tt-l{display:block}
+.tt-l+.tt-l{margin-top:14px}
