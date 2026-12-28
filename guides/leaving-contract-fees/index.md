@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/leaving-contract-fees/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Tasks · Bills · Exit fees · written with AI help (Claude)
 
@@ -37,9 +37,9 @@ Open: [Muse](https://muse.ai/)
 
 [Key facts](https://lefttoit.com/guides/leaving-contract-fees/#facts)
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
-Not tried at home yet · Checked 28 Dec
+Not tried at home yet
 
 -
 
@@ -57,7 +57,7 @@ If leaving wins and you pick Vodafone or Three, new customers can get money back
 
 **Check cashback first. On a SIM, it can pay more than our Three or Vodafone link.** TopCashback, a free cashback site, has pages for [Three](https://www.topcashback.co.uk/three-sim-contracts/) and [Vodafone](https://www.topcashback.co.uk/vodafone-sim-only/) SIMs, and either can beat the £20 our links pay new customers. It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
 
-Ad: [Vodafone through our link](https://aklam.io/ke1R4CuM), £50 on broadband, £40 on a phone or £20 on a SIM, or [go to Vodafone directly](https://www.vodafone.co.uk). Ad: [Three through our link](https://aklam.io/qg8821fc), £20 on a 12 or 24-month SIM, or [go to Three directly](https://www.three.co.uk/). We get the same amount. Choose on the full cost of the deal first, then count the cash.
+Ad: [Vodafone through our link](https://aklam.io/ke1R4CuM), £50 on broadband, £40 on a phone or £20 on a SIM, or [go to Vodafone directly](https://www.vodafone.co.uk). Ad: [Three through our link](https://aklam.io/qg8821fc), £20 on a 12 or 24-month SIM, or [go to Three directly](https://www.three.co.uk/). We get a reward too. Choose on the full cost of the deal first, then count the cash.
 
 -
 
@@ -176,7 +176,7 @@ No. Any assistant that can open web pages will do it, and the tables need no ass
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 

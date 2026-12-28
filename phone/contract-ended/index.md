@@ -1,13 +1,9 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/phone/contract-ended/
-Updated: 2026-12-27
-
-Checked 27 Dec 2026
+Updated: 2026-12-28
 
 # My phone contract has ended. What now?
-
-Go SIM-only: verified rolling pick 30GB, £5.95/month (offer ends 27 Jan 2027). Text **PAC to 65075** to keep your number.
 
 [Deals](https://lefttoit.com/phone/contract-ended/#compare)
 
@@ -65,6 +61,10 @@ We add upfront costs and actual bills, including introductory prices and known r
 **Extra cash for switching**
 
 Switching to Vodafone or Three? New customers can get cash with our referral links: Ad [Vodafone](https://aklam.io/ke1R4CuM) , £20 cash on a SIM-only plan (or [go direct](https://www.vodafone.co.uk/)); Ad [Three](https://aklam.io/qg8821fc) , £20 cash on a 12 or 24-month SIM (or [go direct](https://www.three.co.uk/)). We get a reward too. It doesn’t change our ranking.
+
+Go SIM-only: verified rolling pick 30GB, £5.95/month (offer ends 27 Jan 2027). Text **PAC to 65075** to keep your number.
+
+Checked 27 Dec 2026
 
 **Switch in four steps**
 

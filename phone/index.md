@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/phone/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 ## Travel eSIM finder
 

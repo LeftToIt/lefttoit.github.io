@@ -1,13 +1,13 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/myprotein-referral-code/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Tasks · Money back · Myprotein · written with AI help (Claude)
 
 # Pay £15 less on your first Myprotein order
 
-With our referral code. New customers only, and not with a site discount code.
+With our referral code, on £45 or more. New customers only, and not with a site discount code.
 
 Ad Myprotein code **DAN-R24G**
 
@@ -21,29 +21,29 @@ Ad [Open Myprotein with our link](https://www.myprotein.com/referrals.list?apply
 
 [Key facts](https://lefttoit.com/guides/myprotein-referral-code/#facts)
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 **Copy this answer**
 
-Myprotein code DAN-R24G: £15 off a new customer's first order, not with a site discount code. It is our referral code: we get store credit too. Details: https://lefttoit.com/guides/myprotein-referral-code/
+Myprotein code DAN-R24G: £15 off a new customer's first order of £45 or more, not with a site discount code. It is our referral code: we get store credit too. Details: https://lefttoit.com/guides/myprotein-referral-code/
 
 You can use one code on a first order, so pick the one that saves more.
 
-Our Myprotein referral code (Ad) is **DAN-R24G**: £15 off a new customer's first order (Myprotein, checked 22 Dec). It can't be combined with a site discount code. We get store credit too.
+Our Myprotein referral code (Ad) is **DAN-R24G**: £15 off a new customer's first order of £45 or more (Myprotein, checked 27 Dec). It can't be combined with a site discount code. We get store credit too.
 
-Source: [Myprotein refer a friend](https://www.myprotein.com/referrals.list), checked 22 Dec.
+Source: [Myprotein refer a friend](https://www.myprotein.com/referrals.list), checked 27 Dec.
 
-Myprotein also offers an extra 15% off a first order for joining its emails. £15 saves more on a basket under £100; above that, the 15% does. The 20% sale on its site needs no code: it's [already in the prices](https://www.myprotein.com/c/voucher-codes/) (checked 22 Dec).
+Myprotein also offers an extra 15% off a first order for joining its emails. On a basket from £45 to £100, £15 saves more; above that, the 15% does. Under £45 the £15 doesn't apply. The 20% sale on its site needs no code: it's [already in the prices](https://www.myprotein.com/c/voucher-codes/) (checked 22 Dec).
 
 -
 
 ## What does the Myprotein referral give me?
 
-Myprotein's own page, checked 22 Dec:
+Myprotein's own page, checked 22 and 27 Dec:
 
-- **You:** £15 off your first order. New customers only.
+- **You:** £15 off your first order, if it comes to £45 or more. New customers only.
 - **The catch:** you can't use a site discount code and a referral code on the same first order. Add a discount code and the referral code is void.
-- The page gives no minimum spend or expiry for your £15 off. It does say you must meet the offer's requirements, without listing them. Check the £15 shows in your basket before you pay.
+- **The £45:** Myprotein's referral page says the £15 is for a "first £45 order". Its FAQ doesn't mention it. The page gives no expiry date. It does say you must meet the offer's requirements, without listing them. Check the £15 shows in your basket before you pay.
 - **Us:** store credit, which expires after 3 months.
 
 -
@@ -61,7 +61,7 @@ Copy this into your AI assistant Do it once, or have it keep watching?
 Copy this prompt
 
 ```
-Here's my usual protein order: [items, flavours, sizes]. Price it on myprotein.com today. Then check Myprotein's current offers and discount codes on its own site. Show me side by side: the basket price with £15 off for a new customer's referral code, and the basket price with the best site offer. They can't be combined. Link each page, say which is cheaper and by how much. If the referral code is cheaper, ask me for the code and don't look for another one. When I say go, help me set up my account (I'll type the password), apply the cheaper one, show me the final total and wait for my yes before you pay. Then keep the confirmation.
+Here's my usual protein order: [items, flavours, sizes]. Price it on myprotein.com today. The £15 referral offer needs a first order of £45 or more, so tell me if my basket is under that. Then check Myprotein's current offers and discount codes on its own site. Show me side by side: the basket price with £15 off for a new customer's referral code, and the basket price with the best site offer. They can't be combined. Link each page, say which is cheaper and by how much. If the referral code is cheaper, ask me for the code and don't look for another one. When I say go, help me set up my account (I'll type the password), apply the cheaper one, show me the final total and wait for my yes before you pay. Then keep the confirmation.
 ```
 
 Works in any AI, free. It does the task now, while you wait.
@@ -106,14 +106,14 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** £15 off your first order (no site discount code on the same order).
+- **You:** £15 off a first order of £45 or more (no site discount code on the same order).
 - **Us:** Myprotein credit. That's why this is an ad.
 
 ## FAQ
 
 **How much is the Myprotein referral worth?**
 
-£15 off a new customer's first order (Myprotein, checked 22 Dec).
+£15 off a new customer's first order of £45 or more (Myprotein, checked 27 Dec).
 
 **Can I use a Myprotein discount code too?**
 
@@ -121,11 +121,11 @@ No. On a first order it's one or the other. Use a discount code and the referral
 
 **Is £15 off better than a percentage code?**
 
-On smaller orders, yes. £15 beats a 15% code on a basket under £100, a 20% code under £75 and a 30% code under £50. Above those, the percentage code saves more.
+On smaller orders of £45 or more, yes. £15 beats a 15% code on a basket under £100, a 20% code under £75 and a 30% code under £50. Above those, or below £45, the percentage code saves more.
 
 **Is there a minimum spend?**
 
-Myprotein's page states none for your £15 off. Our £15 credit needs you to spend £45.
+Yes, £45. Myprotein's referral page says the £15 comes off a "first £45 order" (checked 27 Dec).
 
 **Does the assistant order for me?**
 
@@ -133,7 +133,7 @@ Yes, when you say go. It shows you both prices first.
 
 Ad
 
-Our Myprotein referral code: the one above. Through our link, [myprotein.com referral](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G), or go direct at [myprotein.com](https://www.myprotein.com/). You get £15 off your first order; we get store credit too. Not endorsed by Myprotein. Every step above works without the code.
+Our Myprotein referral code: the one above. Through our link, [myprotein.com referral](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G), or go direct at [myprotein.com](https://www.myprotein.com/). You get £15 off a first order of £45 or more; we get store credit too. Not endorsed by Myprotein. Every step above works without the code.
 
 ## Ask your own assistant
 

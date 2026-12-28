@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/about/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Hi, I'm Dan.
 
@@ -65,9 +65,9 @@ A guide is marked "Tried at home" only when I have run the task myself and the r
 
 "Tried" means I ran the task on my own accounts and the money showed up (or was approved, which the page says). Separately, a script re-checks the links and prices each morning, and each page shows the date it last really changed.
 
-**Money: what our links have earned, and the costs.**
+**Money: how this site pays its way.**
 
-**What our links have earned so far: £0.00 in cash, plus £17.50 of app credit, not cash (7 sign-ups through Airalo). Deals we posted on hotukdeals also won £15.00 of Amazon gift credit.** Costs so far: £17.24 (lefttoit.com domain). Read from our ledger at every update. A go-direct link sits beside every paid link. The full list is on [Codes and links](https://lefttoit.com/links/).
+Some links pay us a small amount, which helps keep the lights on. A go-direct link sits beside every paid link. The full list is on [Codes and links](https://lefttoit.com/links/).
 
 **See the receipts.**
 

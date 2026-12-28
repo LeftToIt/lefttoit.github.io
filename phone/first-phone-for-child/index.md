@@ -1,11 +1,7 @@
 Source: https://lefttoit.com/phone/first-phone-for-child/
-Updated: 2026-12-27
-
-Checked 27 Dec 2026
+Updated: 2026-12-28
 
 # First phone for my child: which plan?
-
-A 30-day plan in your name, about 15GB, £5.95/month for the verified rolling pick (offer ends 27 Jan 2027). Check the provider’s adult-content block before handing over the phone.
 
 [Deals](https://lefttoit.com/phone/first-phone-for-child/#compare)
 
@@ -59,6 +55,10 @@ We add upfront costs and actual bills, including introductory prices and known r
 - Text **PAC to 65075** (free) for the code that keeps your number.
 - Check your minimum term and any exit fee before switching.
 -
+
+A 30-day plan in your name, about 15GB, £5.95/month for the verified rolling pick (offer ends 27 Jan 2027). Check the provider’s adult-content block before handing over the phone.
+
+Checked 27 Dec 2026
 
 **Set it up safely in five steps**
 

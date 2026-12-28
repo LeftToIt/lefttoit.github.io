@@ -1,32 +1,60 @@
 Source: https://lefttoit.com/tools-directory/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
-# Tools
+# Free tools that do the sums
 
-- [Energy bill Check what you pay for gas and electricity.](https://lefttoit.com/energy/)
-- [Solar payback See how long a solar quote could take to pay for itself.](https://lefttoit.com/energy/solar/)
-- [SIM-only deals Compare the total cost of phone plans.](https://lefttoit.com/phone/)
-- [Travel eSIMs Compare data plans by destination and trip length.](https://lefttoit.com/phone/travel-esim/)
-- [Prompt maker The right prompt for Muse, ChatGPT, Claude or Gemini.](https://lefttoit.com/prompt-maker/)
-- [Sign-up bonuses The bonuses you haven't claimed yet.](https://lefttoit.com/bonuses/)
-- [Easy wins Codes and freebies that take 5 minutes.](https://lefttoit.com/easy/)
-- [Flight delay money What a late flight owes you, with a claim letter.](https://lefttoit.com/flight-delay/)
-- [Tax money back Marriage Allowance and uniform tax relief, roughly what you get.](https://lefttoit.com/tax-money-back/)
-- [£100 energy payment check Does your £100 arrive by itself, or must you send bank details?](https://lefttoit.com/energy-payment-check/)
-- [Leave now or wait? What leaving your phone or broadband contract today would cost.](https://lefttoit.com/leave-or-stay/)
-- [Meter reading day Which day to read your meter before energy prices change.](https://lefttoit.com/meter-reading-day/)
-- [Last day to send it back Your last return day for each shop, with a calendar reminder.](https://lefttoit.com/send-it-back/)
-- [Cancel-by date Your last day to cancel a new subscription.](https://lefttoit.com/subscription-cancel-by/)
-- [Money dates Dated money deadlines, days left, in your calendar.](https://lefttoit.com/deadline-reminders/)
-- [Delay Repay amount What a late train owes you, and the last day to claim.](https://lefttoit.com/delay-repay/)
-- [Last day to claim The last day to claim for a train, flight, parcel or fault.](https://lefttoit.com/claim-deadline/)
-- [Sales by tax year Do your Vinted, eBay and Etsy sales pass £1,000?](https://lefttoit.com/side-sales-tax-year/)
-- [Water meter: switch back? Whether, and until when, you can go back to unmetered water.](https://lefttoit.com/water-meter-switch-back/)
-- [Which network at home Which network works at home, then what it costs.](https://lefttoit.com/which-network/)
-- [Roaming or eSIM? Holiday data: your network's roaming against a travel eSIM.](https://lefttoit.com/roaming-or-esim/)
-- [What one use costs What one use of your dryer, oven or heater costs.](https://lefttoit.com/appliance-cost/)
-- [Subscription total What all your subscriptions cost you a year.](https://lefttoit.com/subscription-total/)
-- [Show it the letter A safe prompt for a confusing letter or bill.](https://lefttoit.com/show-it-the-letter/)
+No sign-up. Tap one and go.
+
+Tap a tool on the wall.
+
+[Energy](https://lefttoit.com/tools-directory/#energy)
+
+[Phone](https://lefttoit.com/tools-directory/#phone)
+
+[Money back](https://lefttoit.com/tools-directory/#money)
+
+[Dates](https://lefttoit.com/tools-directory/#dates)
+
+[Paperwork](https://lefttoit.com/tools-directory/#paper)
+
+## Energy and home
+
+- [Energy bill See if you pay too much](https://lefttoit.com/energy/)
+- [What one use costs Dryer, oven or heater](https://lefttoit.com/appliance-cost/)
+- [Meter reading day Which day to read it](https://lefttoit.com/meter-reading-day/)
+- [£100 energy payment Does yours arrive by itself?](https://lefttoit.com/energy-payment-check/)
+- [Water meter Can you switch back?](https://lefttoit.com/water-meter-switch-back/)
+- [Solar payback Years until it pays for itself](https://lefttoit.com/energy/solar/)
+
+## Phone and travel
+
+- [SIM-only deals Total cost, side by side](https://lefttoit.com/phone/)
+- [Travel eSIMs Data plans for your trip](https://lefttoit.com/phone/travel-esim/)
+- [Leave now or wait? What leaving today costs](https://lefttoit.com/leave-or-stay/)
+- [Roaming or eSIM? Which costs less](https://lefttoit.com/roaming-or-esim/)
+- [Which network at home What works where you live](https://lefttoit.com/which-network/)
+
+## Money back and bonuses
+
+- [Flight delay money What a late flight owes you](https://lefttoit.com/flight-delay/)
+- [Delay Repay What a late train owes you](https://lefttoit.com/delay-repay/)
+- [Tax money back Marriage and uniform relief](https://lefttoit.com/tax-money-back/)
+- [Easy wins Freebies in 5 minutes](https://lefttoit.com/easy/)
+- [Last day to claim Train, flight, parcel, fault](https://lefttoit.com/claim-deadline/)
+- [Sign-up bonuses The ones you haven’t claimed](https://lefttoit.com/bonuses/)
+
+## Dates and subscriptions
+
+- [Money dates Deadlines in your calendar](https://lefttoit.com/deadline-reminders/)
+- [Cancel-by date Your last day to cancel](https://lefttoit.com/subscription-cancel-by/)
+- [Subscription total What they cost a year](https://lefttoit.com/subscription-total/)
+- [Send it back Each shop’s last return day](https://lefttoit.com/send-it-back/)
+
+## Paperwork and prompts
+
+- [Prompt maker The right words for your AI](https://lefttoit.com/prompt-maker/)
+- [Show it the letter Make sense of a letter](https://lefttoit.com/show-it-the-letter/)
+- [Sales by tax year Vinted and eBay over £1,000?](https://lefttoit.com/side-sales-tax-year/)
 
 ## Ask your own assistant
 

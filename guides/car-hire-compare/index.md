@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-hire-compare/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Tasks · Compare car hire · written with AI help (Claude)
 
@@ -67,7 +67,7 @@ Source: [Which?, June 2024](https://www.which.co.uk/policy-and-insight/article/w
 
 Ad DiscoverCars link **[discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)** [or go to DiscoverCars directly](https://www.discovercars.com/)
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 The total price is what you pay. The deposit is money the supplier may hold, and the excess is what you may owe on a covered claim. Check all three separately.
 

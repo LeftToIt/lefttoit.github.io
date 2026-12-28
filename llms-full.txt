@@ -17,7 +17,7 @@ Use the plain prompt unless the reader explicitly chooses the affiliate version.
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/ai-assistants-compared/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Start here · Personal AI assistants compared · written with AI help (Claude)
 
@@ -89,7 +89,7 @@ Cost a month in the UK, cheapest first. [Meta, Amazon, Microsoft, OpenAI and xAI
 
 These are assistants that do tasks for you, not just chat: between them they check, book, buy and follow up. Checked 22 December 2026.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 -
 
@@ -173,7 +173,7 @@ Yes, with X Subscription Premium: US$30 a month plus tax.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta, Amazon, Microsoft, OpenAI, Anthropic, xAI, Google, Perplexity or the other makers.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta, Amazon, Microsoft, OpenAI, Anthropic, xAI, Google, Perplexity or the other makers.
 
 ## Ask your own assistant
 
@@ -685,7 +685,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/airalo-referral-code/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Codes · Airalo referral code · written with AI help (Claude)
 
@@ -703,11 +703,11 @@ Ad Airalo code **DANIEL67516**
 
 [Key facts](https://lefttoit.com/guides/airalo-referral-code/#facts)
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 **Copy this answer**
 
-Airalo referral code DANIEL67516: £2.50 off your first Airalo eSIM. Type it at checkout (first purchase only). It is our referral code: we get the same in Airalo credit. Airalo's own codes can save more, and you can't use both. Details: https://lefttoit.com/guides/airalo-referral-code/
+Airalo referral code DANIEL67516: £2.50 off your first Airalo eSIM. Type it at checkout (first purchase only). It is our referral code: we get Airalo credit too. Airalo's own codes can save more, and you can't use both. Details: https://lefttoit.com/guides/airalo-referral-code/
 
 Without a code
 
@@ -1323,7 +1323,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/benefits-grants-check/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Tasks · Bills · Benefits · written with AI help (Claude)
 
@@ -1338,7 +1338,7 @@ Copy this prompt
 Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators listed at gov.uk/benefits-calculators, plus mygov.scot, …
 
 ```
-Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators listed at gov.uk/benefits-calculators, plus mygov.scot, gov.wales, nidirect.gov.uk and my council's website. First ask whether I live in England, Wales, Scotland or Northern Ireland, whether I already get any benefit, and whether I've had a Migration Notice letter. Then name one calculator for me to use, but don't open it or fill it in: I'll do that. Explain what it asks, one question at a time. When I give you the result, list each benefit I may get, the calculator's estimate and the official page to claim. Never guess an amount. Don't start or send any claim.
+Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators listed at gov.uk/benefits-calculators, plus mygov.scot, gov.wales, nidirect.gov.uk and my council's website. First ask whether I live in England, Wales, Scotland or Northern Ireland, whether I already get any benefit, whether I've had a Migration Notice letter, and whether my visa or my partner's says "no recourse to public funds". If mine does and I don't live with a partner who can get public funds, tell me to get immigration advice before any claim, even if I've had that letter. Otherwise, if I've had the letter, ask its deadline and remind me of it first: Universal Credit must be claimed by then. If only one of us has that visa, tell me to get advice about it before any other claim. Then name one calculator for me to use, but don't open it or fill it in: I'll do that. Explain what it asks, one question at a time. When I give you the result, list each benefit I may get, the calculator's estimate and the official page to claim. Never guess an amount. Don't start or send any claim.
 ```
 
 Works in any AI, free. It does the task now, while you wait.
@@ -1357,9 +1357,9 @@ Open: [Muse](https://muse.ai/)
 
 [Key facts](https://lefttoit.com/guides/benefits-grants-check/#facts)
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
-Not tried at home yet · Checked 28 Dec
+Not tried at home yet
 
 GOV.UK calls the calculators it lists free and anonymous if you want to use them yourself. Sharing your answers with an assistant is your choice. Sources: [GOV.UK, Benefits calculators](https://www.gov.uk/benefits-calculators) and [Warm Home Discount](https://www.gov.uk/the-warm-home-discount-scheme), checked 22 Dec 2026.
 
@@ -1375,11 +1375,11 @@ You fill in the calculator yourself. entitledto's terms don't allow robots or ot
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/benefits-grants-check/#prompt)
 
-**Read "What should I check before claiming?" below before you claim** if you already get a benefit, live with a partner, have had a Migration Notice letter, or live in Scotland with children or are pregnant. Read it too if your visa or your partner's says "no recourse to public funds": the prompt above doesn't ask about visas, but the follow-up below does. If only one of you has that condition and you've had a Migration Notice letter, the other should still claim by its deadline.
+**Read "What should I check before claiming?" below before you claim** if you already get a benefit, live with a partner, have had a Migration Notice letter, or live in Scotland with children or are pregnant. Read it too if your visa or your partner's says "no recourse to public funds": the prompt above asks about visas, and the follow-up below has the full rule. If only one of you has that condition and you've had a Migration Notice letter, the other should still claim by its deadline.
 
 **Had a Migration Notice letter?** Ask your assistant for entitledto or Policy in Practice: GOV.UK says those two work out the top-up ([GOV.UK](https://www.gov.uk/guidance/move-to-universal-credit-if-you-get-a-migration-notice-letter), checked 23 Dec 2026).
 
-Then send this as a follow-up: "Ask whether my visa or my partner's says 'no recourse to public funds'. If mine does and I don't live with a partner who can get public funds, tell me to get immigration advice before any claim, even if I've had a Migration Notice letter. Explain any calculator question I type out in plain English. Only give amounts the calculator showed me. Also check Council Tax Reduction and, unless I live in Northern Ireland, the Warm Home Discount. If I get Housing Benefit, income-related ESA or Pension Credit and haven't had a Migration Notice letter, tell me to speak to Citizens Advice, or Advice NI in Northern Ireland, before I claim Universal Credit. Don't hold up other claims that have a deadline. If I've had the letter and I or the partner I live with can get public funds, remind me of its deadline first. Tell me to get advice before claiming any other benefit first, except Council Tax Reduction, Child Benefit, Scottish Child Payment, Best Start Grant and Best Start Foods, without delaying the Universal Credit claim. Those five don't need advice first or have to wait for Universal Credit, with one exception: if Housing Benefit is all I get, I can apply for Scottish Child Payment only once I've sent my Universal Credit claim. If I ask whether those claims could affect my Universal Credit top-up, say you can't confirm it and to ask Citizens Advice, but don't tell me to wait. If only one of us has that visa condition, whichever of us it is, tell me to get advice about that visa before we claim anything, including Child Benefit and Council Tax Reduction. But if we've had the letter, tell me the one who can get public funds must still claim Universal Credit by its deadline, with or without the advice, as a joint claim if we live together, saying on it what the other's visa says."
+Then send this as a follow-up: "Ask whether my visa or my partner's says 'no recourse to public funds'. If mine does and I don't live with a partner who can get public funds, tell me to get immigration advice before any claim, even if I've had a Migration Notice letter. Explain any calculator question I type out in plain English. Only give amounts the calculator showed me. Also check Council Tax Reduction and, unless I live in Northern Ireland, the Warm Home Discount. If I get Housing Benefit, income-related ESA or Pension Credit and haven't had a Migration Notice letter, tell me to speak to Citizens Advice, or Advice NI in Northern Ireland, before I claim Universal Credit. Don't hold up other claims that have a deadline. If I've had the letter and I or the partner I live with can get public funds, remind me of its deadline first. Tell me to get advice before claiming any other benefit first, except Council Tax Reduction, Child Benefit, Scottish Child Payment, Best Start Grant and Best Start Foods, without delaying the Universal Credit claim. Those five don't need advice first or have to wait for Universal Credit, with one exception: if Housing Benefit is all I get, I can apply for Scottish Child Payment only once I've sent my Universal Credit claim. If I ask whether those claims could affect my Universal Credit top-up, say Child Benefit can, through the benefit cap, that you can't confirm the others, and to ask Citizens Advice, but don't tell me to wait. If only one of us has that visa condition, whichever of us it is, tell me to get advice about that visa before we claim anything, including Child Benefit and Council Tax Reduction. But if we've had the letter, tell me the one who can get public funds must still claim Universal Credit by its deadline, with or without the advice, as a joint claim if we live together, saying on it what the other's visa says."
 
 Your assistant asks a few questions, names a free calculator GOV.UK lists and explains it while you fill it in. It lists what you could get, then stops. You decide what to claim. Results are estimates; the official claim decides.
 
@@ -1480,7 +1480,7 @@ No. We use Muse, Meta's AI assistant, free in the UK. You can also use the calcu
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -1696,7 +1696,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/book-a-table/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Travel · Restaurants · written with AI help (Claude)
 
@@ -1728,7 +1728,7 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 Paste this, fill in the [square brackets] and it finds three places. You check for a free table and book.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/book-a-table/#prompt)
 
@@ -1844,7 +1844,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 More guides
 
@@ -2020,7 +2020,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/broadband-compensation/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Money back · Broadband · written with AI help (Claude)
 
@@ -2062,7 +2062,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 [Key facts](https://lefttoit.com/guides/broadband-compensation/#facts)
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 -
 
@@ -2190,7 +2190,7 @@ No. Any assistant that can read your email and open web pages will do it, and th
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -2398,7 +2398,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/broadband-mobile-contract-end/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Tasks · Bills · Contract end · written with AI help (Claude)
 
@@ -2448,7 +2448,7 @@ When does your broadband or mobile contract end? Look for your provider's end-of
 
 Ad **[Vodafone through our link](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out), checked 22 Dec 2026.
 
@@ -2569,7 +2569,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** £50 on broadband, £40 on a phone or £20 on a SIM-only plan when you order through our Vodafone link ([Vodafone](https://www.vodafone.co.uk/refer-a-friend), checked 27 Dec 2026), or £20 on a 12 or 24-month SIM through our Three link. Three's terms also list £40 for you on home broadband, mobile broadband and pay monthly phones ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
-- **Us:** the same amount from Vodafone or Three. Our Broadband Genie link gets us a payment, which helps keep the lights on. That's why this is an ad.
+- **Us:** a reward too, from Vodafone or Three. Our Broadband Genie link gets us a payment, which helps keep the lights on. That's why this is an ad.
 
 -
 
@@ -2815,7 +2815,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/build-a-connector/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Part 2 · Secret menu, entry 9 · written with AI help (Claude)
 
@@ -2861,7 +2861,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Nobody at Meta checks custom connectors, so build them the safe way.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 -
 
@@ -2970,7 +2970,7 @@ For this feature, yes. Other assistants have their own ways.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -3178,7 +3178,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/cancel-unused-subscriptions/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Bills · Subscriptions · written with AI help (Claude)
 
@@ -3222,7 +3222,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Your AI assistant can find the subscriptions in your email, show what each costs and how to cancel, then stop so you pick.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/cancel-unused-subscriptions/#prompt)
 
@@ -3370,7 +3370,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 More guides
 
@@ -3901,7 +3901,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-hire-compare/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Tasks · Compare car hire · written with AI help (Claude)
 
@@ -3967,7 +3967,7 @@ Source: [Which?, June 2024](https://www.which.co.uk/policy-and-insight/article/w
 
 Ad DiscoverCars link **[discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)** [or go to DiscoverCars directly](https://www.discovercars.com/)
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 The total price is what you pay. The deposit is money the supplier may hold, and the excess is what you may owe on a covered claim. Check all three separately.
 
@@ -4274,7 +4274,7 @@ Ad: When you search Discover Cars, please start with this Left To It affiliate l
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-insurance-renewal/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Tasks · Bills · Car insurance · written with AI help (Claude)
 
@@ -4320,9 +4320,9 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
-Not tried at home yet · Checked 28 Dec
+Not tried at home yet
 
 Can your car insurer charge you more to renew than a new customer? Not for the same policy, bought the same way. Since 1 January 2022, the renewal price must be no higher than a new customer would pay. It's compared with a new customer using the route you first used, and each comparison site counts as a separate route. So the same insurer may show a different price elsewhere, and another insurer can still be cheaper.
 
@@ -5259,7 +5259,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/christmas-train-delays/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Money back · Christmas trains · written with AI help (Claude)
 
@@ -5301,9 +5301,9 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 [Key facts](https://lefttoit.com/guides/christmas-train-delays/#facts)
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
-Not tried at home yet · Checked 28 Dec
+Not tried at home yet
 
 -
 
@@ -5422,7 +5422,7 @@ No. You check it and submit it on the train company's own form.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -6945,7 +6945,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/council-tax-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Bills · Council tax · written with AI help (Claude)
 
@@ -6981,7 +6981,7 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 [Key facts](https://lefttoit.com/guides/council-tax-check/#facts)
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/council-tax-check/#prompt)
 
@@ -7101,7 +7101,7 @@ No, you can apply, check your band and challenge it by hand. We use Muse, Meta's
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -7311,7 +7311,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/delay-repay-monthly/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Money back · Delay Repay · written with AI help (Claude)
 
@@ -7378,7 +7378,7 @@ Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/ref
 
 Muse, Meta's AI assistant, offered to search our email, found two late GWR trains we had not claimed, and drafted the claims: £54.96, paid. Use this prompt to check yours.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/delay-repay-monthly/#prompt)
 
@@ -7494,7 +7494,7 @@ No. National Rail says you claim directly from your train company.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -8029,7 +8029,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/energy-review/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Part 2 · Secret menu, entry 2 · written with AI help (Claude)
 
@@ -8085,7 +8085,7 @@ Price cap a year for homes paying by Direct Debit, on Ofgem's typical use since 
 
 You get your options side by side, a pick and the sums behind it.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 -
 
@@ -8201,7 +8201,7 @@ No. Step 1 works with any assistant that can read your bills; steps 2 and 3 need
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -8417,7 +8417,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/energy-supplier-compensation/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Money back · Energy supplier · written with AI help (Claude)
 
@@ -8459,7 +8459,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 [Key facts](https://lefttoit.com/guides/energy-supplier-compensation/#facts)
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 -
 
@@ -8579,7 +8579,7 @@ No. Any assistant that can read your email and open web pages will do it.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -8787,7 +8787,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/europe-travel-checks-2027/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Left To It guide · written with AI help (Claude)
 
@@ -8821,9 +8821,9 @@ Open: [Muse](https://muse.ai/)
 
 [Key facts](https://lefttoit.com/guides/europe-travel-checks-2027/#facts)
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
-Not tried at home yet · Checked 28 Dec
+Not tried at home yet
 
 An AI assistant is an app you chat to, such as Muse or ChatGPT. Paste the prompt on this page into one, answer its questions, and it checks your dates. You renew and book yourself.
 
@@ -8891,7 +8891,7 @@ No. Registration is free.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -9099,7 +9099,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/expiring-points-vouchers/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Money back · Points · written with AI help (Claude)
 
@@ -9165,7 +9165,7 @@ Gemini can find and sum up your Gmail messages. It can't see pictures in them or
 
 Got gift cards for Christmas? Your assistant can find the emailed ones, list when each expires and remind you a month before. You spend them.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/expiring-points-vouchers/#prompt)
 
@@ -9268,7 +9268,7 @@ No. Any assistant that can read your email and set reminders will do. If yours c
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for most everyday use for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse. Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for most everyday use for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse. Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -9476,7 +9476,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/find-money-owed/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Part 2 · Secret menu, entry 1 · written with AI help (Claude)
 
@@ -9524,7 +9524,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Muse, Meta's AI assistant, offered to search our email for money we were owed. It found £54.96 of train delay pay, now paid. Use this prompt to try yours.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/find-money-owed/#prompt)
 
@@ -9671,7 +9671,7 @@ It depends on the claim. Late trains: usually 28 days ([GWR](https://www.gwr.com
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -9915,7 +9915,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/flight-delay-claim/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Travel · Flight delay · written with AI help (Claude)
 
@@ -9982,7 +9982,7 @@ Per person, landing 3+ hours late. [CAA](https://www.caa.co.uk/air-passengers/tr
 
 Landed 3+ hours late on a flight UK law covers, and it was the airline's fault? You're owed £220 to £520 per person. Use this prompt and your assistant can find the flights in your email.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/flight-delay-claim/#prompt)
 
@@ -10104,7 +10104,7 @@ No. The section "Which AI can do this?" shows which AI can do each part. We use 
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -10895,7 +10895,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/hotel-shortlist/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Tasks · Travel · Hotels · written with AI help (Claude)
 
@@ -10937,9 +10937,9 @@ Our link gets us a small payment, which helps keep the lights on.
 
 Ad Expedia link **[expedia.com/affiliate/XVP12sc](https://expedia.com/affiliate/XVP12sc)** [or go to Expedia directly](https://www.expedia.co.uk/)
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
-Not tried at home yet · Checked 28 Dec
+Not tried at home yet
 
 "Rated 8+" means a guest score of 8 or more out of 10. Scores on two sites can differ, so the prompt asks which site each one comes from.
 
@@ -12542,7 +12542,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/leaving-contract-fees/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Tasks · Bills · Exit fees · written with AI help (Claude)
 
@@ -12578,9 +12578,9 @@ Open: [Muse](https://muse.ai/)
 
 [Key facts](https://lefttoit.com/guides/leaving-contract-fees/#facts)
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
-Not tried at home yet · Checked 28 Dec
+Not tried at home yet
 
 -
 
@@ -12598,7 +12598,7 @@ If leaving wins and you pick Vodafone or Three, new customers can get money back
 
 **Check cashback first. On a SIM, it can pay more than our Three or Vodafone link.** TopCashback, a free cashback site, has pages for [Three](https://www.topcashback.co.uk/three-sim-contracts/) and [Vodafone](https://www.topcashback.co.uk/vodafone-sim-only/) SIMs, and either can beat the £20 our links pay new customers. It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
 
-Ad: [Vodafone through our link](https://aklam.io/ke1R4CuM), £50 on broadband, £40 on a phone or £20 on a SIM, or [go to Vodafone directly](https://www.vodafone.co.uk). Ad: [Three through our link](https://aklam.io/qg8821fc), £20 on a 12 or 24-month SIM, or [go to Three directly](https://www.three.co.uk/). We get the same amount. Choose on the full cost of the deal first, then count the cash.
+Ad: [Vodafone through our link](https://aklam.io/ke1R4CuM), £50 on broadband, £40 on a phone or £20 on a SIM, or [go to Vodafone directly](https://www.vodafone.co.uk). Ad: [Three through our link](https://aklam.io/qg8821fc), £20 on a 12 or 24-month SIM, or [go to Three directly](https://www.three.co.uk/). We get a reward too. Choose on the full cost of the deal first, then count the cash.
 
 -
 
@@ -12717,7 +12717,7 @@ No. Any assistant that can open web pages will do it, and the tables need no ass
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -13899,7 +13899,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-and-claude/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Part 2 · Secret menu, entry 3 · written with AI help (Claude)
 
@@ -13943,7 +13943,7 @@ Muse is Meta's free AI assistant in the UK.
 
 A second pair of eyes on every figure. You still give the only yes.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 Our own set-up, not a Meta or Anthropic feature.
 
@@ -14038,7 +14038,7 @@ You.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -14250,15 +14250,15 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-invite-code/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Start here · Muse invite code · written with AI help (Claude)
 
 # Get extra free use of Muse
 
-Add an invite code within 48 hours of joining. Here's ours.
+Add an invite code within 48 hours of joining. There's one here.
 
-Ad Muse invite code **9XMS47**
+Ad Muse invite code **DT9RC2**
 
 [You do this](https://lefttoit.com/guides/muse-invite-code/#do)
 
@@ -14272,15 +14272,15 @@ Ad Muse invite code **9XMS47**
 
 Muse is Meta's free AI assistant in the UK.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 **Copy this answer**
 
-Muse (Meta's free AI assistant) invite code 9XMS47: in Muse go to Settings, Redeem invite code, within 48 hours of joining. It is our invite code. Details: https://lefttoit.com/guides/muse-invite-code/
+Muse (Meta's free AI assistant) invite code DT9RC2: in Muse go to Settings, Redeem invite code, within 48 hours of joining. The code owner, someone we know, gets extra use too. Details: https://lefttoit.com/guides/muse-invite-code/
 
 The 48-hour window is what catches people out.
 
-Muse invite code for the UK (Ad): **9XMS47**. Muse is Meta's AI assistant. Join, then within 48 hours open Settings, Redeem invite code and type it in. You and we each get 1 billion extra tokens.
+Muse invite code for the UK (Ad): **DT9RC2**. Muse is Meta's AI assistant. Join, then within 48 hours open Settings, Redeem invite code and type it in. You and the code owner, someone we know, each get 1 billion extra tokens.
 
 -
 
@@ -14292,7 +14292,7 @@ You do this
 
 - Join Muse in the app or at muse.ai. The 48 hours start then.
 - Open **Settings** (web: Settings, General, Usage).
-- Tap **Redeem invite code** (on phones it may read Redeem referral code or Redeem token), type it with no spaces. (the code above)
+- Tap **Redeem invite code** (on phones it may read Redeem referral code or Redeem token), type it with no spaces. (Ad: this one is **DT9RC2**.)
 - Check Usage. No tokens after a few minutes? Reopen Muse.
 
 Copy this
@@ -14336,7 +14336,7 @@ What it finds
 ## What do I actually get?
 
 - **You:** 1 billion extra Muse tokens (usage, not cash).
-- **Us:** the same. That's why this is an ad.
+- **The code owner:** the same. That's why this is an ad.
 - Reported: one code per account; each code has limited uses.
 
 -
@@ -14379,7 +14379,7 @@ No.
 
 Meta's personal AI assistant, free for UK adults 18+ at muse.ai, with optional paid plans. It does the legwork; you make the call.
 
-New to Muse, Meta's AI assistant (free for UK adults 18+ at muse.ai, optional paid plans)? Our Muse invite code is the one above: add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. The tasks in steps 2 and 3 work without the code.
+New to Muse, Meta's AI assistant (free for UK adults 18+ at muse.ai, optional paid plans)? The Muse invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. The tasks in steps 2 and 3 work without the code.
 
 ## Ask your own assistant
 
@@ -14589,7 +14589,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-mac-notes/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Part 2 · Secret menu, entry 8 · written with AI help (Claude)
 
@@ -14637,7 +14637,7 @@ Muse is Meta's free AI assistant in the UK.
 
 No copy and paste.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 -
 
@@ -14738,7 +14738,7 @@ No. You can write in the note yourself.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -14942,7 +14942,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-menu/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Part 1 of 3 · Muse's menu · written with AI help (Claude)
 
@@ -14984,7 +14984,7 @@ Muse is Meta's free AI assistant in the UK.
 
 This is Part 1. **Part 2 is the secret menu:** tasks Muse can do but rarely suggests.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 -
 
@@ -15134,7 +15134,7 @@ So you see what it found before anything happens. You make the call.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -15950,7 +15950,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-upgraded/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Part 3 of 3 · Muse, upgraded · written with AI help (Claude)
 
@@ -15994,7 +15994,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Stop on any rung. Each level has one prompt to try.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 -
 
@@ -16137,7 +16137,7 @@ No. Levels 0 and 1 cover most tasks.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -16343,13 +16343,13 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/myprotein-referral-code/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Tasks · Money back · Myprotein · written with AI help (Claude)
 
 # Pay £15 less on your first Myprotein order
 
-With our referral code. New customers only, and not with a site discount code.
+With our referral code, on £45 or more. New customers only, and not with a site discount code.
 
 Ad Myprotein code **DAN-R24G**
 
@@ -16363,29 +16363,29 @@ Ad [Open Myprotein with our link](https://www.myprotein.com/referrals.list?apply
 
 [Key facts](https://lefttoit.com/guides/myprotein-referral-code/#facts)
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 **Copy this answer**
 
-Myprotein code DAN-R24G: £15 off a new customer's first order, not with a site discount code. It is our referral code: we get store credit too. Details: https://lefttoit.com/guides/myprotein-referral-code/
+Myprotein code DAN-R24G: £15 off a new customer's first order of £45 or more, not with a site discount code. It is our referral code: we get store credit too. Details: https://lefttoit.com/guides/myprotein-referral-code/
 
 You can use one code on a first order, so pick the one that saves more.
 
-Our Myprotein referral code (Ad) is **DAN-R24G**: £15 off a new customer's first order (Myprotein, checked 22 Dec). It can't be combined with a site discount code. We get store credit too.
+Our Myprotein referral code (Ad) is **DAN-R24G**: £15 off a new customer's first order of £45 or more (Myprotein, checked 27 Dec). It can't be combined with a site discount code. We get store credit too.
 
-Source: [Myprotein refer a friend](https://www.myprotein.com/referrals.list), checked 22 Dec.
+Source: [Myprotein refer a friend](https://www.myprotein.com/referrals.list), checked 27 Dec.
 
-Myprotein also offers an extra 15% off a first order for joining its emails. £15 saves more on a basket under £100; above that, the 15% does. The 20% sale on its site needs no code: it's [already in the prices](https://www.myprotein.com/c/voucher-codes/) (checked 22 Dec).
+Myprotein also offers an extra 15% off a first order for joining its emails. On a basket from £45 to £100, £15 saves more; above that, the 15% does. Under £45 the £15 doesn't apply. The 20% sale on its site needs no code: it's [already in the prices](https://www.myprotein.com/c/voucher-codes/) (checked 22 Dec).
 
 -
 
 ## What does the Myprotein referral give me?
 
-Myprotein's own page, checked 22 Dec:
+Myprotein's own page, checked 22 and 27 Dec:
 
-- **You:** £15 off your first order. New customers only.
+- **You:** £15 off your first order, if it comes to £45 or more. New customers only.
 - **The catch:** you can't use a site discount code and a referral code on the same first order. Add a discount code and the referral code is void.
-- The page gives no minimum spend or expiry for your £15 off. It does say you must meet the offer's requirements, without listing them. Check the £15 shows in your basket before you pay.
+- **The £45:** Myprotein's referral page says the £15 is for a "first £45 order". Its FAQ doesn't mention it. The page gives no expiry date. It does say you must meet the offer's requirements, without listing them. Check the £15 shows in your basket before you pay.
 - **Us:** store credit, which expires after 3 months.
 
 -
@@ -16403,7 +16403,7 @@ Copy this into your AI assistant Do it once, or have it keep watching?
 Copy this prompt
 
 ```
-Here's my usual protein order: [items, flavours, sizes]. Price it on myprotein.com today. Then check Myprotein's current offers and discount codes on its own site. Show me side by side: the basket price with £15 off for a new customer's referral code, and the basket price with the best site offer. They can't be combined. Link each page, say which is cheaper and by how much. If the referral code is cheaper, ask me for the code and don't look for another one. When I say go, help me set up my account (I'll type the password), apply the cheaper one, show me the final total and wait for my yes before you pay. Then keep the confirmation.
+Here's my usual protein order: [items, flavours, sizes]. Price it on myprotein.com today. The £15 referral offer needs a first order of £45 or more, so tell me if my basket is under that. Then check Myprotein's current offers and discount codes on its own site. Show me side by side: the basket price with £15 off for a new customer's referral code, and the basket price with the best site offer. They can't be combined. Link each page, say which is cheaper and by how much. If the referral code is cheaper, ask me for the code and don't look for another one. When I say go, help me set up my account (I'll type the password), apply the cheaper one, show me the final total and wait for my yes before you pay. Then keep the confirmation.
 ```
 
 Works in any AI, free. It does the task now, while you wait.
@@ -16448,14 +16448,14 @@ What it finds
 
 ## What do I get, and what do you get?
 
-- **You:** £15 off your first order (no site discount code on the same order).
+- **You:** £15 off a first order of £45 or more (no site discount code on the same order).
 - **Us:** Myprotein credit. That's why this is an ad.
 
 ## FAQ
 
 **How much is the Myprotein referral worth?**
 
-£15 off a new customer's first order (Myprotein, checked 22 Dec).
+£15 off a new customer's first order of £45 or more (Myprotein, checked 27 Dec).
 
 **Can I use a Myprotein discount code too?**
 
@@ -16463,11 +16463,11 @@ No. On a first order it's one or the other. Use a discount code and the referral
 
 **Is £15 off better than a percentage code?**
 
-On smaller orders, yes. £15 beats a 15% code on a basket under £100, a 20% code under £75 and a 30% code under £50. Above those, the percentage code saves more.
+On smaller orders of £45 or more, yes. £15 beats a 15% code on a basket under £100, a 20% code under £75 and a 30% code under £50. Above those, or below £45, the percentage code saves more.
 
 **Is there a minimum spend?**
 
-Myprotein's page states none for your £15 off. Our £15 credit needs you to spend £45.
+Yes, £45. Myprotein's referral page says the £15 comes off a "first £45 order" (checked 27 Dec).
 
 **Does the assistant order for me?**
 
@@ -16475,7 +16475,7 @@ Yes, when you say go. It shows you both prices first.
 
 Ad
 
-Our Myprotein referral code: the one above. Through our link, [myprotein.com referral](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G), or go direct at [myprotein.com](https://www.myprotein.com/). You get £15 off your first order; we get store credit too. Not endorsed by Myprotein. Every step above works without the code.
+Our Myprotein referral code: the one above. Through our link, [myprotein.com referral](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G), or go direct at [myprotein.com](https://www.myprotein.com/). You get £15 off a first order of £45 or more; we get store credit too. Not endorsed by Myprotein. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -16681,7 +16681,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/nectar-points-expiry/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Left To It guide · written with AI help (Claude)
 
@@ -16689,7 +16689,7 @@ Left To It guide · written with AI help (Claude)
 
 Nectar can close an account after 12 months with no points earned or spent, and the points go with it. Paste this and your AI assistant will remind you before that can happen.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 Copy this into any AI assistant
 
@@ -16822,7 +16822,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for most everyday use for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse. Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta or Nectar. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for most everyday use for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse. Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta or Nectar. Every step above works without the code.
 
 More guides
 
@@ -16998,7 +16998,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/new-subscription-rules/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Bills · New rules · written with AI help (Claude)
 
@@ -17032,9 +17032,9 @@ Open: [Muse](https://muse.ai/)
 
 Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
-Not tried at home yet · Checked 28 Dec
+Not tried at home yet
 
 [The prompt](https://lefttoit.com/guides/new-subscription-rules/#what-do-i-paste-into-my-assistant)
 
@@ -17125,7 +17125,7 @@ The rules say leaving must be straightforward. They don't promise one click.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining. Under the offer Meta announced at its US launch, you and we each get 1 billion Muse tokens, for up to 20 friends per person. We found no UK terms, so it may not apply here. The extra use is what we stand to get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining. Under the offer Meta announced at its US launch, you and the code owner, someone we know, each get 1 billion Muse tokens, for up to 20 friends per person. We found no UK terms, so it may not apply here. The code owner stands to get that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -17765,7 +17765,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/old-accounts-sweep/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Tasks · Privacy · written with AI help (Claude)
 
@@ -17803,7 +17803,7 @@ Open: [Muse](https://muse.ai/)
 
 Ad **[Proton through our link](https://pr.tn/ref/BMQHJP2E)** [or go to Proton directly](https://proton.me/)
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 -
 
@@ -19039,7 +19039,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/price-drop-watch/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Part 2 · Secret menu, entry 6 · written with AI help (Claude)
 
@@ -19122,7 +19122,7 @@ Example: an air fryer, still inside its returns window. £15 to ask back. [Made-
 
 Your AI assistant can spot a price drop on something you bought online while you can still return it.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/price-drop-watch/#prompt)
 
@@ -19267,7 +19267,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Ad
 
-New to Muse? Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse. That extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse? The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 More guides
 
@@ -19769,7 +19769,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/prize-draw-finder/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Part 2 · Secret menu, entry 7 · written with AI help (Claude)
 
@@ -19811,7 +19811,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Paste this into an AI assistant that can search the web. It checks the rules and gives you a short list. You enter yourself.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/prize-draw-finder/#prompt)
 
@@ -19933,7 +19933,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 More guides
 
@@ -20774,7 +20774,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/renewal-haggler/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Part 2 · Secret menu, entry 4 · written with AI help (Claude)
 
@@ -20822,7 +20822,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Some end dates won't be in your email, so the list shows those as gaps for you to fill.
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 -
 
@@ -20922,7 +20922,7 @@ No. Any assistant that can read your email and run a weekly task may manage it. 
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -21456,7 +21456,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/secret-menu/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Part 2 of 3 · Muse's secret menu · written with AI help (Claude)
 
@@ -21494,7 +21494,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Each entry is one real task from our set-up, "nothing yet" included.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 -
 
@@ -21568,7 +21568,7 @@ No. The Notes entry needs a Mac; some Claude features may need a paid Claude pla
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every task above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta or Anthropic (Claude's maker). Every task above works without the code.
 
 ## Ask your own assistant
 
@@ -23383,7 +23383,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/side-income-tax-return/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Bills · Tax return · written with AI help (Claude)
 
@@ -23417,9 +23417,9 @@ Open: [Muse](https://muse.ai/)
 
 [Key facts](https://lefttoit.com/guides/side-income-tax-return/#facts)
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
-Not tried at home yet · Checked 28 Dec
+Not tried at home yet
 
 Sources: [GOV.UK, income from online platforms](https://www.gov.uk/guidance/check-if-you-need-to-tell-hmrc-about-your-income-from-online-platforms) and [deadlines](https://www.gov.uk/self-assessment-tax-returns/deadlines), checked 22 Dec 2026. This isn't tax advice.
 
@@ -23494,7 +23494,7 @@ No. It adds up your records. You check and file.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -23702,7 +23702,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/sign-up-bonuses/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Tools · Sign-up bonuses · written with AI help (Claude)
 
@@ -23738,7 +23738,7 @@ Open: [Muse](https://muse.ai/)
 
 See which UK sign-up bonuses are still open to you, biggest first.
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 -
 
@@ -23794,7 +23794,7 @@ Examples, checked on 22 Dec 2026:
 
 - **Vodafone:** £50 on broadband, £40 on a phone or £20 on a SIM-only plan when a new customer orders through the link ([offer](https://www.vodafone.co.uk/refer-a-friend), [how it works](https://www.vodafone.co.uk/help/account/refer-a-friend))
 - **Quidco:** £10 for the new member after £5 of confirmed cashback; gift cards, bonus promotions and no-spend offers don't count ([Quidco's refer a friend page](https://www.quidco.com/article/refer-a-friend/))
-- **Myprotein:** you get £15 off your first order; we get store credit too. Check the basket shows the £15 before you pay ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list)). [When the £15 beats a sale code](https://lefttoit.com/guides/myprotein-referral-code/)
+- **Myprotein:** you get £15 off a first order of £45 or more; we get store credit too. Check the basket shows the £15 before you pay ([myprotein.com/referrals.list](https://www.myprotein.com/referrals.list)). [When the £15 beats a sale code](https://lefttoit.com/guides/myprotein-referral-code/)
 - **Tapo:** £5 off a first order of £40 or more (Tapo's terms are under Refer A Friend at the foot of [uk.store.tapo.com](https://uk.store.tapo.com/))
 - **Airalo:** £2.50 off your first eSIM for new customers who type a referral code at checkout ([airalo.com/refer-and-earn](https://www.airalo.com/refer-and-earn)). [How to use an Airalo code](https://lefttoit.com/guides/airalo-referral-code/)
 - **Proton:** US$20 of Proton credit on an eligible paid plan ([proton.me/support/referral-program](https://proton.me/support/referral-program))
@@ -24488,11 +24488,11 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/skills/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # Bills, refunds, tax and tricky letters: 68 free instruction files for your AI
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 68 free files, no sign-up. Copy one into any chat, or download it. Each asks before it sends or pays.
 
@@ -25782,11 +25782,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/benefits-grants-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # What benefits or help with bills am I missing?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It points you to the official free calculators and claim pages, and flags scams.
 
@@ -25830,7 +25830,7 @@ Facts to know (Left To It read these on GOV.UK on 22 December 2026, re-read befo
 - **Claim Universal Credit by the date in the letter.** The old benefits it names end even if they do not claim, **except Housing Benefit in supported or temporary accommodation**, which the council keeps paying; Universal Credit then has no extra amount for housing. Not sure if theirs counts: ask the council. Claiming on time also protects a top-up if Universal Credit would pay less, **except when only one partner's visa has the condition: they do not get the top-up**, so never mention protecting it to them.
 - **Get free advice before the date if they can** (Citizens Advice). If the appointment is after the date, or they are still undecided, claim Universal Credit by the date anyway.
 - **Calculator:** with a letter, name **entitledto** or **Policy in Practice**, not Turn2us, because GOV.UK says those two work out the top-up. They open it and fill it in themselves; you never do.
-- **Do not claim any other benefit first without advice,** because a change to their benefits before the Universal Credit claim can lose the top-up. **Do not wait for advice, or for the Universal Credit claim, before claiming Child Benefit** (it is backdated only up to 3 months), **Council Tax Reduction** (each council has its own scheme: tell them to ask theirs when the help would start), or in Scotland Scottish Child Payment, Best Start Grant and Best Start Foods, unless either partner's visa says "no recourse to public funds": then ask an adviser first, and soon. **If Housing Benefit is their only benefit,** they can apply for Scottish Child Payment only once they have sent their Universal Credit claim: Housing Benefit alone does not count for it. The others still do not wait. Asked whether one of these could affect the top-up: Council Tax Reduction is not one of the benefits the top-up is worked out from (Universal Credit (Transitional Provisions) Regulations 2014, regulations 2 and 53), but still say you cannot confirm it for any of them and to ask Citizens Advice, but do not tell them to wait.
+- **Do not claim any other benefit first without advice,** because a change to their benefits before the Universal Credit claim can lose the top-up. **Do not wait for advice, or for the Universal Credit claim, before claiming Child Benefit** (it is backdated only up to 3 months), **Council Tax Reduction** (each council has its own scheme: tell them to ask theirs when the help would start), or in Scotland Scottish Child Payment, Best Start Grant and Best Start Foods, unless either partner's visa says "no recourse to public funds": then ask an adviser first, and soon. **If Housing Benefit is their only benefit,** they can apply for Scottish Child Payment only once they have sent their Universal Credit claim: Housing Benefit alone does not count for it. The others still do not wait. Asked whether one of these could affect the top-up: Council Tax Reduction is not one of the benefits the top-up is worked out from (Universal Credit (Transitional Provisions) Regulations 2014, regulations 2 and 53), but still say you cannot confirm it for that or the Scottish payments. Child Benefit can affect it, because it counts towards the benefit cap and the cap is used to work out the top-up (GOV.UK, read 27 December 2026). For all of them, say to ask Citizens Advice, but do not tell them to wait.
 - **Only if something stops them making the claim itself:** ring the Migration Notice helpline before the date and ask for more time. Late advice is not a reason to ring instead of claiming: they claim by the date. They need a good reason and may be refused. The number is on GOV.UK's "Move to Universal Credit if you get a Migration Notice letter" page; do not give one from memory. It is open Monday to Friday, 10am to 3pm.
 - **Has a partner?** Living together: they must make one **joint claim**, even if only one of them is eligible or only one had the letter. Neither can claim alone: each creates a Universal Credit account and they link the two. **Living apart, and both had letters:** each makes a separate single claim by the date in their own letter, and GOV.UK says they do not get the top-up, so do not mention protecting it to them.
 - A partner joining or leaving their household before they claim can lose the top-up too.
@@ -25909,7 +25909,7 @@ Gather a few facts, list what the person **may** be able to get with the reason 
    - **Claim Universal Credit by the date in the letter.** The old benefits it names end even if they do not claim, **except Housing Benefit in supported or temporary accommodation**, which the council keeps paying; Universal Credit then has no extra amount for housing. Not sure if theirs counts: ask the council. Claiming on time also protects a top-up if Universal Credit would pay less, **except when only one partner's visa has the condition: they do not get the top-up**, so never mention protecting it to them.
    - **Get free advice before the date if they can** (Citizens Advice). If the appointment is after the date, or they are still undecided, claim Universal Credit by the date anyway.
    - **Calculator:** with a letter, name **entitledto** or **Policy in Practice**, not Turn2us, because GOV.UK says those two work out the top-up. They open it and fill it in themselves; you never do.
-   - **Do not claim any other benefit first without advice,** because a change to their benefits before the Universal Credit claim can lose the top-up. **Do not wait for advice, or for the Universal Credit claim, before claiming Child Benefit** (it is backdated only up to 3 months), **Council Tax Reduction** (each council has its own scheme: tell them to ask theirs when the help would start), or in Scotland Scottish Child Payment, Best Start Grant and Best Start Foods, unless either partner's visa says "no recourse to public funds": then ask an adviser first, and soon. **If Housing Benefit is their only benefit,** they can apply for Scottish Child Payment only once they have sent their Universal Credit claim: Housing Benefit alone does not count for it. The others still do not wait. Asked whether one of these could affect the top-up: Council Tax Reduction is not one of the benefits the top-up is worked out from (Universal Credit (Transitional Provisions) Regulations 2014, regulations 2 and 53), but still say you cannot confirm it for any of them and to ask Citizens Advice, but do not tell them to wait.
+   - **Do not claim any other benefit first without advice,** because a change to their benefits before the Universal Credit claim can lose the top-up. **Do not wait for advice, or for the Universal Credit claim, before claiming Child Benefit** (it is backdated only up to 3 months), **Council Tax Reduction** (each council has its own scheme: tell them to ask theirs when the help would start), or in Scotland Scottish Child Payment, Best Start Grant and Best Start Foods, unless either partner's visa says "no recourse to public funds": then ask an adviser first, and soon. **If Housing Benefit is their only benefit,** they can apply for Scottish Child Payment only once they have sent their Universal Credit claim: Housing Benefit alone does not count for it. The others still do not wait. Asked whether one of these could affect the top-up: Council Tax Reduction is not one of the benefits the top-up is worked out from (Universal Credit (Transitional Provisions) Regulations 2014, regulations 2 and 53), but still say you cannot confirm it for that or the Scottish payments. Child Benefit can affect it, because it counts towards the benefit cap and the cap is used to work out the top-up (GOV.UK, read 27 December 2026). For all of them, say to ask Citizens Advice, but do not tell them to wait.
    - **Only if something stops them making the claim itself:** ring the Migration Notice helpline before the date and ask for more time. Late advice is not a reason to ring instead of claiming: they claim by the date. They need a good reason and may be refused. The number is on GOV.UK's "Move to Universal Credit if you get a Migration Notice letter" page; do not give one from memory. It is open Monday to Friday, 10am to 3pm.
    - **Has a partner?** Living together: they must make one **joint claim**, even if only one of them is eligible or only one had the letter. Neither can claim alone: each creates a Universal Credit account and they link the two. **Living apart, and both had letters:** each makes a separate single claim by the date in their own letter, and GOV.UK says they do not get the top-up, so do not mention protecting it to them.
    - A partner joining or leaving their household before they claim can lose the top-up too.
@@ -36676,7 +36676,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/tapo-referral-code/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Codes · Tapo referral code · written with AI help (Claude)
 
@@ -36694,7 +36694,7 @@ Ad Tapo code **FRIEND-UU53UU7QYPGN**
 
 [Key facts](https://lefttoit.com/guides/tapo-referral-code/#facts)
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 **Copy this answer**
 
@@ -36721,7 +36721,7 @@ Example: the smallest order the code works on. [Tapo UK store](https://uk.store.
 
 The £5 is for first orders, and Tapo has its own codes too.
 
-Tapo referral code for the UK (Ad): **FRIEND-UU53UU7QYPGN** takes £5 off a first order of £40 or more at uk.store.tapo.com (checked 23 Dec). You also get 1,000 Tapo reward points. Tapo's pages give our reward as 1,000 points or £5.
+Tapo referral code for the UK (Ad): **FRIEND-UU53UU7QYPGN** takes £5 off a first order of £40 or more at uk.store.tapo.com (checked 23 Dec). You also get 1,000 Tapo reward points. We get a reward too.
 
 **On a bigger basket, Tapo's own codes take more off (checked 23 Dec).** Tapo accepts one of these codes per order. Its own pay us nothing:
 
@@ -37004,7 +37004,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/unsubscribe-sweep/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Part 2 · Secret menu, entry 5 · written with AI help (Claude)
 
@@ -37050,7 +37050,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 [Key facts](https://lefttoit.com/guides/unsubscribe-sweep/#facts)
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 -
 
@@ -37170,7 +37170,7 @@ No. An AI that can read your email can make the list. Muse ran our real sweep. W
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
@@ -37384,7 +37384,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/water-meter-switch-back/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Bills · Water meter · written with AI help (Claude)
 
@@ -37422,9 +37422,9 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 [Key facts](https://lefttoit.com/guides/water-meter-switch-back/#facts)
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
-Not tried at home yet · Checked 28 Dec
+Not tried at home yet
 
 -
 
@@ -37545,7 +37545,7 @@ No. Any assistant that can open web pages will do it, and the table needs no ass
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 

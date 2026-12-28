@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/show-it-the-letter/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # Show it the letter
 
@@ -111,7 +111,7 @@ Made-up example. Paste your own above.
 
 Ad
 
-New to Muse, Meta’s AI assistant? Our invite code is 9XMS47: add it in Settings within 48 hours of joining and you and we both get extra free use of Muse. Limited uses. [How and when to add it](https://lefttoit.com/guides/muse-invite-code/)
+New to Muse, Meta’s AI assistant? The invite code here is DT9RC2: add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse. Limited uses. [How and when to add it](https://lefttoit.com/guides/muse-invite-code/)
 
 [Open Muse](https://muse.ai/)
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/expiring-points-vouchers/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Money back · Points · written with AI help (Claude)
 
@@ -67,7 +67,7 @@ Gemini can find and sum up your Gmail messages. It can't see pictures in them or
 
 Got gift cards for Christmas? Your assistant can find the emailed ones, list when each expires and remind you a month before. You spend them.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/expiring-points-vouchers/#prompt)
 
@@ -170,7 +170,7 @@ No. Any assistant that can read your email and set reminders will do. If yours c
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for most everyday use for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse. Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for most everyday use for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse. Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 

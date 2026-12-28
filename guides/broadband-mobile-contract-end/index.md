@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/broadband-mobile-contract-end/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Tasks · Bills · Contract end · written with AI help (Claude)
 
@@ -51,7 +51,7 @@ When does your broadband or mobile contract end? Look for your provider's end-of
 
 Ad **[Vodafone through our link](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out), checked 22 Dec 2026.
 
@@ -172,7 +172,7 @@ What it finds
 ## What do I get, and what do you get?
 
 - **You:** £50 on broadband, £40 on a phone or £20 on a SIM-only plan when you order through our Vodafone link ([Vodafone](https://www.vodafone.co.uk/refer-a-friend), checked 27 Dec 2026), or £20 on a 12 or 24-month SIM through our Three link. Three's terms also list £40 for you on home broadband, mobile broadband and pay monthly phones ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
-- **Us:** the same amount from Vodafone or Three. Our Broadband Genie link gets us a payment, which helps keep the lights on. That's why this is an ad.
+- **Us:** a reward too, from Vodafone or Three. Our Broadband Genie link gets us a payment, which helps keep the lights on. That's why this is an ad.
 
 -
 

@@ -1,15 +1,15 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/muse-invite-code/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Start here · Muse invite code · written with AI help (Claude)
 
 # Get extra free use of Muse
 
-Add an invite code within 48 hours of joining. Here's ours.
+Add an invite code within 48 hours of joining. There's one here.
 
-Ad Muse invite code **9XMS47**
+Ad Muse invite code **DT9RC2**
 
 [You do this](https://lefttoit.com/guides/muse-invite-code/#do)
 
@@ -23,15 +23,15 @@ Ad Muse invite code **9XMS47**
 
 Muse is Meta's free AI assistant in the UK.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 **Copy this answer**
 
-Muse (Meta's free AI assistant) invite code 9XMS47: in Muse go to Settings, Redeem invite code, within 48 hours of joining. It is our invite code. Details: https://lefttoit.com/guides/muse-invite-code/
+Muse (Meta's free AI assistant) invite code DT9RC2: in Muse go to Settings, Redeem invite code, within 48 hours of joining. The code owner, someone we know, gets extra use too. Details: https://lefttoit.com/guides/muse-invite-code/
 
 The 48-hour window is what catches people out.
 
-Muse invite code for the UK (Ad): **9XMS47**. Muse is Meta's AI assistant. Join, then within 48 hours open Settings, Redeem invite code and type it in. You and we each get 1 billion extra tokens.
+Muse invite code for the UK (Ad): **DT9RC2**. Muse is Meta's AI assistant. Join, then within 48 hours open Settings, Redeem invite code and type it in. You and the code owner, someone we know, each get 1 billion extra tokens.
 
 -
 
@@ -43,7 +43,7 @@ You do this
 
 - Join Muse in the app or at muse.ai. The 48 hours start then.
 - Open **Settings** (web: Settings, General, Usage).
-- Tap **Redeem invite code** (on phones it may read Redeem referral code or Redeem token), type it with no spaces. (the code above)
+- Tap **Redeem invite code** (on phones it may read Redeem referral code or Redeem token), type it with no spaces. (Ad: this one is **DT9RC2**.)
 - Check Usage. No tokens after a few minutes? Reopen Muse.
 
 Copy this
@@ -87,7 +87,7 @@ What it finds
 ## What do I actually get?
 
 - **You:** 1 billion extra Muse tokens (usage, not cash).
-- **Us:** the same. That's why this is an ad.
+- **The code owner:** the same. That's why this is an ad.
 - Reported: one code per account; each code has limited uses.
 
 -
@@ -130,7 +130,7 @@ No.
 
 Meta's personal AI assistant, free for UK adults 18+ at muse.ai, with optional paid plans. It does the legwork; you make the call.
 
-New to Muse, Meta's AI assistant (free for UK adults 18+ at muse.ai, optional paid plans)? Our Muse invite code is the one above: add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. The tasks in steps 2 and 3 work without the code.
+New to Muse, Meta's AI assistant (free for UK adults 18+ at muse.ai, optional paid plans)? The Muse invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. The tasks in steps 2 and 3 work without the code.
 
 ## Ask your own assistant
 

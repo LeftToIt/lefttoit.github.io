@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-insurance-renewal/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Tasks · Bills · Car insurance · written with AI help (Claude)
 
@@ -47,9 +47,9 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 Ad Admiral link **[r.admiral.com/danl-1165](https://r.admiral.com/danl-1165)**
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
-Not tried at home yet · Checked 28 Dec
+Not tried at home yet
 
 Can your car insurer charge you more to renew than a new customer? Not for the same policy, bought the same way. Since 1 January 2022, the renewal price must be no higher than a new customer would pay. It's compared with a new customer using the route you first used, and each comparison site counts as a separate route. So the same insurer may show a different price elsewhere, and another insurer can still be cheaper.
 

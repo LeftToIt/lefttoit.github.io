@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/bonuses/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # You could claim about £83 in sign-up bonuses
 
@@ -109,7 +109,7 @@ Mobile and broadband
 
 You get up to £50 cash
 
-£50 on broadband, £40 on a phone, £20 on a SIM-only plan. New Vodafone customers who order online through the link in one visit; paid once Vodafone confirms the order. We get the same amount. **Compare first.** On SIM-only, cashback sites can pay more than the £20 with our link, so check there first. [See it](https://www.topcashback.co.uk/vodafone-sim-only/).
+£50 on broadband, £40 on a phone, £20 on a SIM-only plan. New Vodafone customers who order online through the link in one visit; paid once Vodafone confirms the order. We get a reward too. **Compare first.** On SIM-only, cashback sites can pay more than the £20 with our link, so check there first. [See it](https://www.topcashback.co.uk/vodafone-sim-only/).
 
 [Get it](https://aklam.io/ke1R4CuM) Ad [Go direct](https://www.vodafone.co.uk/)
 
@@ -124,7 +124,7 @@ Mobile
 
 You get £20 on a 12 or 24-month SIM
 
-New Three customers on a 12 or 24-month plan. £40 for you on a phone or broadband. We get the same. **Better offer?** Cashback sites can pay more than £20 on the same kind of SIM, so check there first. [See it](https://www.topcashback.co.uk/three-sim-contracts/).
+New Three customers on a 12 or 24-month plan. £40 for you on a phone or broadband. We get a reward too. **Better offer?** Cashback sites can pay more than £20 on the same kind of SIM, so check there first. [See it](https://www.topcashback.co.uk/three-sim-contracts/).
 
 [Get it](https://aklam.io/qg8821fc) Ad [Go direct](https://www.three.co.uk/)
 
@@ -137,9 +137,9 @@ New Three customers on a 12 or 24-month plan. £40 for you on a phone or broadba
 
 Sports nutrition
 
-You get £15 off a first order
+You get £15 off a first order of £45 or more
 
-New Myprotein customers only; can't be used with another site discount. Our £15 store credit comes once you spend £45. We get store credit too.
+New Myprotein customers only; can't be used with another site discount. We get store credit too.
 
 [Get it](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G) Ad [Go direct](https://www.myprotein.com/)
 
@@ -277,9 +277,9 @@ Meta's free AI assistant
 
 You get extra free use of Muse, Meta's AI assistant
 
-Free for UK adults 18+. Add the code in Settings within 48 hours of joining for 1 billion extra tokens (Meta's measure of how much you can ask it). We get the same.
+Free for UK adults 18+. Add the code in Settings within 48 hours of joining for 1 billion extra tokens (Meta's measure of how much you can ask it). We get nothing from this one. The code owner, someone we know, gets the same as you.
 
-9XMS47 [Copy code and open Muse](https://muse.ai/join) Ad [Go direct](https://muse.ai/join)
+DT9RC2 [Copy code and open Muse](https://muse.ai/join) Ad [Go direct](https://muse.ai/join)
 
 [Checked 9 Dec 2026 on Muse's terms](https://muse.ai/join)
 
@@ -327,7 +327,7 @@ Checked 19 Dec 2026 on Three's page
 
 Still time?
 
-Have an account but never ordered? Our link still takes £15 off a first order.
+Have an account but never ordered? Our link still takes £15 off a first order of £45 or more.
 
 We get store credit too.
 
@@ -337,7 +337,7 @@ We get store credit too.
 
 Or refer a friend: you get £15 of store credit for each friend who orders.
 
-Your friend gets £15 off a first order and you get £15 credit once they spend £45. Use your own link, not ours.
+Your friend gets £15 off a first order of £45 or more, and you get £15 credit. Use your own link, not ours.
 
 [Find your Myprotein link](https://www.myprotein.com/c/referrals/)
 
@@ -485,15 +485,15 @@ Checked 22 Dec 2026 on Lovable's page
 
 Still time?
 
-Joined in the last 48 hours? Add our code in Settings for extra free use. After that it's too late for that account.
+Joined in the last 48 hours? Add this code in Settings for extra free use. After that it's too late for that account.
 
-We get the same.
+We get nothing from this one. The code owner, someone we know, gets the same as you.
 
-9XMS47 [Copy code and open Muse](https://muse.ai/join) Ad
+DT9RC2 [Copy code and open Muse](https://muse.ai/join) Ad
 
 **Copy this answer**
 
-Sign-up bonuses you can still get, from Left To It: Vodafone: up to £50 cash; Three: £20 on a 12 or 24-month SIM; Myprotein: £15 off a first order; Quidco: £10 bonus; Tapo: £5 off a first order of £40 or more; Airalo: £2.50 off your first eSIM; Sim Local: 20% off your first eSIM; Nomad: US$5 off your first eSIM; Proton: US$20 of Proton credit; Dropbox: 500 MB extra free storage; Lovable: 10 free Lovable credits; Muse: extra free use of Muse, Meta's AI assistant. These are our referral links and codes: you get the bonus, and we get a reward too. Tick the ones you already have at https://lefttoit.com/bonuses/
+Sign-up bonuses you can still get, from Left To It: Vodafone: up to £50 cash; Three: £20 on a 12 or 24-month SIM; Myprotein: £15 off a first order of £45 or more; Quidco: £10 bonus; Tapo: £5 off a first order of £40 or more; Airalo: £2.50 off your first eSIM; Sim Local: 20% off your first eSIM; Nomad: US$5 off your first eSIM; Proton: US$20 of Proton credit; Dropbox: 500 MB extra free storage; Lovable: 10 free Lovable credits; Muse: extra free use of Muse, Meta's AI assistant. These are our referral links and codes: you get the bonus, and we get a reward too. Tick the ones you already have at https://lefttoit.com/bonuses/
 
 **How we pick and check these**
 

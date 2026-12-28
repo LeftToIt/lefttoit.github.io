@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Left To It guides · written with AI help (Claude)
 
@@ -31,7 +31,7 @@ Left To It guides · written with AI help (Claude)
 
 Choose a task, copy the prompt and check the result before you act. Some sections and guides are specific to an assistant, such as Muse; use the instructions that fit your setup.
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 Right now
 

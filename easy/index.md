@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/easy/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # Get money back, freebies and codes in 5 minutes
 
@@ -101,11 +101,11 @@ Ad
 
 ### Muse, Meta's free AI assistant
 
-Extra free use for us both
+Extra free use for you and the code owner, someone we know
 
 Type it in Muse, Settings, Redeem invite code, within 48 hours of joining. [How it works](https://lefttoit.com/guides/muse-invite-code/)
 
-9XMS47 [Copy code and open Muse, Meta's free AI assistant](https://muse.ai/join)
+DT9RC2 [Copy code and open Muse, Meta's free AI assistant](https://muse.ai/join)
 
 Ad
 
@@ -145,7 +145,7 @@ Ad
 
 ### Myprotein
 
-£15 off a first order
+£15 off a first order of £45 or more
 
 New customers; not with another site discount. [How it works](https://lefttoit.com/guides/myprotein-referral-code/)
 

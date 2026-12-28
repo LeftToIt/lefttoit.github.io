@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/links/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # Codes and links
 
@@ -15,7 +15,7 @@ Looking for a phone plan? [Compare SIM-only deals](https://lefttoit.com/phone/) 
 
 **How these pay us**
 
-Every link and code on this page may pay us a reward if you join or buy through it. Not financial advice or a recommendation. Independent: not endorsed by any company we name. Every task in the series works without them. Check each offer's own terms before you join.
+Every link and code on this page may pay us a reward if you join or buy through it, except the Muse code, which pays its owner. Not financial advice or a recommendation. Independent: not endorsed by any company we name. Every task in the series works without them. Check each offer's own terms before you join.
 
 **How to use these codes**
 
@@ -29,21 +29,19 @@ Ad
 
 Muse, Meta's free AI assistant. Code:
 
-**9XMS47**
+**DT9RC2**
 
-Gets us both extra free use, not money. Join Muse, then type it in Settings, Redeem invite code, within 48 hours.
+Gets you and the code owner, someone we know, extra free use, not money. Join Muse, then type it in Settings, Redeem invite code, within 48 hours.
 
 [App Store (iPhone)](https://apps.apple.com/gb/app/muse-from-meta/id6760173601)
 
 [Google Play (Android)](https://play.google.com/store/search?q=Muse%20from%20Meta&c=apps)
 
-**What our links have earned so far: £0.00 in cash, plus £17.50 of app credit, not cash (7 sign-ups through Airalo). Deals we posted on hotukdeals also won £15.00 of Amazon gift credit.** Costs so far: £17.24 (lefttoit.com domain). Read from our ledger at every update.
-
 By type
 
 **AI assistants 1**
 
-Ad [Join Muse, add code 9XMS47](https://muse.ai/join) Muse is Meta's AI assistant: you give it tasks in plain English. Free for UK adults 18+, with optional paid plans. Add the code in Settings within 48 hours of joining. **9XMS47**[Copy code and open site (Ad)](https://muse.ai/join) https://muse.ai/join
+Ad [Join Muse, add code DT9RC2](https://muse.ai/join) Muse is Meta's AI assistant: you give it tasks in plain English. Free for UK adults 18+, with optional paid plans. Add the code in Settings within 48 hours of joining. The code owner gets extra use too. **DT9RC2**[Copy code and open site (Ad)](https://muse.ai/join) https://muse.ai/join
 
 **Cashback 2**
 
@@ -57,7 +55,7 @@ Ad [Quidco, £10 once your first £5 cashback is confirmed](https://quidco.com/r
 
 Ad [Three mobile referral](https://aklam.io/qg8821fc)
 
-[or go to Three directly](https://www.three.co.uk/) **You get £20 on a 12 or 24-month SIM, £40 on a phone or broadband** with our link. Direct: nothing extra. Same price. Mobile network. You get up to £40, usually £20 on SIM only, and we get a reward too (Three's page, 13 Dec 2026). https://aklam.io/qg8821fc
+[or go to Three directly](https://www.three.co.uk/) **You get £20 on a 12 or 24-month SIM, £40 on a phone or broadband** with our link. Direct: nothing extra. Same price. Mobile network. New Three customers get £20 on a 12 or 24-month SIM, or £40 on a phone or broadband (Three's terms, 27 Dec 2026). We get a reward too. Cashback sites can pay more, so check first. https://aklam.io/qg8821fc
 
 Ad [Vodafone, up to £50](https://aklam.io/ke1R4CuM)
 
@@ -129,7 +127,7 @@ Ad [Tapo, £5 off a first £40 order](https://app.bubblehouse.com/refer/pkaHKCXf
 
 Ad [Myprotein refer-a-friend, code DAN-R24G](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G)
 
-[or go to Myprotein directly](https://www.myprotein.com/) **You get £15 off a first order** with our link. Direct: nothing extra. Sports nutrition. New customers only; can't be combined with a site discount. You get £15 off a first order (MyProtein's referral page, read 14 Dec 2026). We get store credit too. **DAN-R24G**[Copy code and open site (Ad)](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G)
+[or go to Myprotein directly](https://www.myprotein.com/) **You get £15 off a first order of £45 or more** with our link. Direct: nothing extra. Sports nutrition. New customers only; can't be combined with a site discount. You get £15 off a first order of £45 or more (Myprotein's referral page, read 27 Dec 2026). We get store credit too. **DAN-R24G**[Copy code and open site (Ad)](https://www.myprotein.com/referrals.list?applyCode=DAN-R24G)
 
 [or go to Myprotein directly](https://www.myprotein.com/) https://www.myprotein.com/referrals.list?applyCode=DAN-R24G
 

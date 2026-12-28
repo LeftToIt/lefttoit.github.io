@@ -1,13 +1,9 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/phone/april-price-rise/
-Updated: 2026-12-27
-
-Checked 27 Dec 2026
+Updated: 2026-12-28
 
 # How much will my phone bill go up in April?
-
-Newer plans: **+£2.50 a month** on EE SIM-only, O2 and Vodafone; **+£1.80 to £2.30** on Three. If you joined earlier, your rise is often lower, but EE handset plans rise £4. **EE minimum term over?** You get its latest amount, from 1 March.
 
 [Deals](https://lefttoit.com/phone/april-price-rise/#compare)
 
@@ -24,6 +20,10 @@ Pick your network
 [Check if you can leave free (Ofcom)](https://www.ofcom.org.uk/complaints/complain-about-phones-or-internet-services/contracts)
 
 [Compare SIM-only deals](https://lefttoit.com/phone/)
+
+Newer plans: **+£2.50 a month** on EE SIM-only, O2 and Vodafone; **+£1.80 to £2.30** on Three. If you joined earlier, your rise is often lower, but EE handset plans rise £4. **EE minimum term over?** You get its latest amount, from 1 March.
+
+Checked 27 Dec 2026
 
 ## Deals with no scheduled rise
 

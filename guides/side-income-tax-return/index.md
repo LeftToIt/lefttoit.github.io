@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/side-income-tax-return/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Bills · Tax return · written with AI help (Claude)
 
@@ -35,9 +35,9 @@ Open: [Muse](https://muse.ai/)
 
 [Key facts](https://lefttoit.com/guides/side-income-tax-return/#facts)
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
-Not tried at home yet · Checked 28 Dec
+Not tried at home yet
 
 Sources: [GOV.UK, income from online platforms](https://www.gov.uk/guidance/check-if-you-need-to-tell-hmrc-about-your-income-from-online-platforms) and [deadlines](https://www.gov.uk/self-assessment-tax-returns/deadlines), checked 22 Dec 2026. This isn't tax advice.
 
@@ -112,7 +112,7 @@ No. It adds up your records. You check and file.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # Find refunds, cut bills and stay on top of renewals.
 
@@ -89,9 +89,9 @@ Open: [Muse](https://muse.ai/)
 
 [New to AI, or rather not connect your email? Start here](https://lefttoit.com/guides/new-to-ai/)
 
-New to Muse? Optional: our code gets you 1 billion extra tokens, which means more free use. We get the same.
+New to Muse? Optional: this code gets you 1 billion extra tokens, which means more free use. The code owner, someone we know, gets the same.
 
-Ad 9XMS47 [or join at Meta without a code](https://muse.ai/join)
+Ad DT9RC2 [or join at Meta without a code](https://muse.ai/join)
 
 Add it in Settings within 48 hours of joining.
 
@@ -330,7 +330,7 @@ Then you know. You can ask it to check again every month.
 
 Some links and codes pay us a small fee, and each one is clearly labelled. Every task works without them.
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 ## Ask your own assistant
 

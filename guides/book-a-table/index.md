@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/book-a-table/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Travel · Restaurants · written with AI help (Claude)
 
@@ -33,7 +33,7 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 Paste this, fill in the [square brackets] and it finds three places. You check for a free table and book.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/book-a-table/#prompt)
 
@@ -149,7 +149,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 More guides
 

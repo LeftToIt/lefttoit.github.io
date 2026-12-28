@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/flight-delay-claim/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Travel · Flight delay · written with AI help (Claude)
 
@@ -68,7 +68,7 @@ Per person, landing 3+ hours late. [CAA](https://www.caa.co.uk/air-passengers/tr
 
 Landed 3+ hours late on a flight UK law covers, and it was the airline's fault? You're owed £220 to £520 per person. Use this prompt and your assistant can find the flights in your email.
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/flight-delay-claim/#prompt)
 
@@ -190,7 +190,7 @@ No. The section "Which AI can do this?" shows which AI can do each part. We use 
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 

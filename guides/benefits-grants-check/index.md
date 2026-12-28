@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/benefits-grants-check/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 Tasks · Bills · Benefits · written with AI help (Claude)
 
@@ -16,7 +16,7 @@ Copy this prompt
 Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators listed at gov.uk/benefits-calculators, plus mygov.scot, …
 
 ```
-Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators listed at gov.uk/benefits-calculators, plus mygov.scot, gov.wales, nidirect.gov.uk and my council's website. First ask whether I live in England, Wales, Scotland or Northern Ireland, whether I already get any benefit, and whether I've had a Migration Notice letter. Then name one calculator for me to use, but don't open it or fill it in: I'll do that. Explain what it asks, one question at a time. When I give you the result, list each benefit I may get, the calculator's estimate and the official page to claim. Never guess an amount. Don't start or send any claim.
+Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators listed at gov.uk/benefits-calculators, plus mygov.scot, gov.wales, nidirect.gov.uk and my council's website. First ask whether I live in England, Wales, Scotland or Northern Ireland, whether I already get any benefit, whether I've had a Migration Notice letter, and whether my visa or my partner's says "no recourse to public funds". If mine does and I don't live with a partner who can get public funds, tell me to get immigration advice before any claim, even if I've had that letter. Otherwise, if I've had the letter, ask its deadline and remind me of it first: Universal Credit must be claimed by then. If only one of us has that visa, tell me to get advice about it before any other claim. Then name one calculator for me to use, but don't open it or fill it in: I'll do that. Explain what it asks, one question at a time. When I give you the result, list each benefit I may get, the calculator's estimate and the official page to claim. Never guess an amount. Don't start or send any claim.
 ```
 
 Works in any AI, free. It does the task now, while you wait.
@@ -35,9 +35,9 @@ Open: [Muse](https://muse.ai/)
 
 [Key facts](https://lefttoit.com/guides/benefits-grants-check/#facts)
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
-Not tried at home yet · Checked 28 Dec
+Not tried at home yet
 
 GOV.UK calls the calculators it lists free and anonymous if you want to use them yourself. Sharing your answers with an assistant is your choice. Sources: [GOV.UK, Benefits calculators](https://www.gov.uk/benefits-calculators) and [Warm Home Discount](https://www.gov.uk/the-warm-home-discount-scheme), checked 22 Dec 2026.
 
@@ -53,11 +53,11 @@ You fill in the calculator yourself. entitledto's terms don't allow robots or ot
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/benefits-grants-check/#prompt)
 
-**Read "What should I check before claiming?" below before you claim** if you already get a benefit, live with a partner, have had a Migration Notice letter, or live in Scotland with children or are pregnant. Read it too if your visa or your partner's says "no recourse to public funds": the prompt above doesn't ask about visas, but the follow-up below does. If only one of you has that condition and you've had a Migration Notice letter, the other should still claim by its deadline.
+**Read "What should I check before claiming?" below before you claim** if you already get a benefit, live with a partner, have had a Migration Notice letter, or live in Scotland with children or are pregnant. Read it too if your visa or your partner's says "no recourse to public funds": the prompt above asks about visas, and the follow-up below has the full rule. If only one of you has that condition and you've had a Migration Notice letter, the other should still claim by its deadline.
 
 **Had a Migration Notice letter?** Ask your assistant for entitledto or Policy in Practice: GOV.UK says those two work out the top-up ([GOV.UK](https://www.gov.uk/guidance/move-to-universal-credit-if-you-get-a-migration-notice-letter), checked 23 Dec 2026).
 
-Then send this as a follow-up: "Ask whether my visa or my partner's says 'no recourse to public funds'. If mine does and I don't live with a partner who can get public funds, tell me to get immigration advice before any claim, even if I've had a Migration Notice letter. Explain any calculator question I type out in plain English. Only give amounts the calculator showed me. Also check Council Tax Reduction and, unless I live in Northern Ireland, the Warm Home Discount. If I get Housing Benefit, income-related ESA or Pension Credit and haven't had a Migration Notice letter, tell me to speak to Citizens Advice, or Advice NI in Northern Ireland, before I claim Universal Credit. Don't hold up other claims that have a deadline. If I've had the letter and I or the partner I live with can get public funds, remind me of its deadline first. Tell me to get advice before claiming any other benefit first, except Council Tax Reduction, Child Benefit, Scottish Child Payment, Best Start Grant and Best Start Foods, without delaying the Universal Credit claim. Those five don't need advice first or have to wait for Universal Credit, with one exception: if Housing Benefit is all I get, I can apply for Scottish Child Payment only once I've sent my Universal Credit claim. If I ask whether those claims could affect my Universal Credit top-up, say you can't confirm it and to ask Citizens Advice, but don't tell me to wait. If only one of us has that visa condition, whichever of us it is, tell me to get advice about that visa before we claim anything, including Child Benefit and Council Tax Reduction. But if we've had the letter, tell me the one who can get public funds must still claim Universal Credit by its deadline, with or without the advice, as a joint claim if we live together, saying on it what the other's visa says."
+Then send this as a follow-up: "Ask whether my visa or my partner's says 'no recourse to public funds'. If mine does and I don't live with a partner who can get public funds, tell me to get immigration advice before any claim, even if I've had a Migration Notice letter. Explain any calculator question I type out in plain English. Only give amounts the calculator showed me. Also check Council Tax Reduction and, unless I live in Northern Ireland, the Warm Home Discount. If I get Housing Benefit, income-related ESA or Pension Credit and haven't had a Migration Notice letter, tell me to speak to Citizens Advice, or Advice NI in Northern Ireland, before I claim Universal Credit. Don't hold up other claims that have a deadline. If I've had the letter and I or the partner I live with can get public funds, remind me of its deadline first. Tell me to get advice before claiming any other benefit first, except Council Tax Reduction, Child Benefit, Scottish Child Payment, Best Start Grant and Best Start Foods, without delaying the Universal Credit claim. Those five don't need advice first or have to wait for Universal Credit, with one exception: if Housing Benefit is all I get, I can apply for Scottish Child Payment only once I've sent my Universal Credit claim. If I ask whether those claims could affect my Universal Credit top-up, say Child Benefit can, through the benefit cap, that you can't confirm the others, and to ask Citizens Advice, but don't tell me to wait. If only one of us has that visa condition, whichever of us it is, tell me to get advice about that visa before we claim anything, including Child Benefit and Council Tax Reduction. But if we've had the letter, tell me the one who can get public funds must still claim Universal Credit by its deadline, with or without the advice, as a joint claim if we live together, saying on it what the other's visa says."
 
 Your assistant asks a few questions, names a free calculator GOV.UK lists and explains it while you fill it in. It lists what you could get, then stops. You decide what to claim. Results are estimates; the official claim decides.
 
@@ -158,7 +158,7 @@ No. We use Muse, Meta's AI assistant, free in the UK. You can also use the calcu
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining and you and we both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The extra use is what we get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining and you and the code owner, someone we know, both get extra free use of Muse (1 billion extra tokens on top of the free allowance). Limited uses. The code owner gets that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 

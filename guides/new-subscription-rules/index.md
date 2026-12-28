@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/new-subscription-rules/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Tasks · Bills · New rules · written with AI help (Claude)
 
@@ -35,9 +35,9 @@ Open: [Muse](https://muse.ai/)
 
 Paste it into the message box and send. [New to AI? Start here](https://lefttoit.com/guides/new-to-ai/)
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
-Not tried at home yet · Checked 28 Dec
+Not tried at home yet
 
 [The prompt](https://lefttoit.com/guides/new-subscription-rules/#what-do-i-paste-into-my-assistant)
 
@@ -128,7 +128,7 @@ The rules say leaving must be straightforward. They don't promise one click.
 
 Ad
 
-New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. Our invite code is 9XMS47 : add it in Settings within 48 hours of joining. Under the offer Meta announced at its US launch, you and we each get 1 billion Muse tokens, for up to 20 friends per person. We found no UK terms, so it may not apply here. The extra use is what we stand to get from it, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
+New to Muse, Meta's AI assistant? It's free for UK adults aged 18 and over on iOS, Android, muse.ai and WhatsApp, with optional paid plans. The invite code here is DT9RC2 : add it in Settings within 48 hours of joining. Under the offer Meta announced at its US launch, you and the code owner, someone we know, each get 1 billion Muse tokens, for up to 20 friends per person. We found no UK terms, so it may not apply here. The code owner stands to get that extra use, which is why this is an ad. Not endorsed by Meta. Every step above works without the code.
 
 ## Ask your own assistant
 
