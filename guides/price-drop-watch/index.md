@@ -171,6 +171,8 @@ I want to buy [item]. The most I'd pay is £[price], delivered. Check reputable 
 
 Know someone who needs this?
 
+**Buying on Amazon?** Tap "Price History" on the product page to see its price over the last 30, 60 or 365 days. It's free once you're signed in, with no Prime needed ([Amazon](https://www.aboutamazon.co.uk/news/retail/meet-alexa-for-shopping-your-personalised-ai-assistant-on-amazon), checked 28 Dec).
+
 -
 
 ## Buying it again? Check cashback first

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/january-sales/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 This month · January sales · written with AI help (Claude)
 
@@ -33,7 +33,7 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 Source: [Which?, 24 November 2026](https://www.which.co.uk/policy-and-insight/article/only-one-in-five-deals-on-black-friday-at-lowest-price-of-year-which-finds-aap579s1D2Je): 250,000 daily prices on 756 products at eight UK retailers. Just 22% hit their lowest price of the year in the Black Friday 2025 sales; another 44% only matched a price from earlier in the year.
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 [How do I check](https://lefttoit.com/guides/january-sales/#how-do-i-check-a-sale-price)
 
@@ -54,6 +54,8 @@ Updated 27 Dec 2026
 ### 1 One item
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/january-sales/#prompt)
+
+**Buying on Amazon?** Tap "Price History" on the product page to see its price over the last 30, 60 or 365 days. It's free once you're signed in, with no Prime needed ([Amazon](https://www.aboutamazon.co.uk/news/retail/meet-alexa-for-shopping-your-personalised-ai-assistant-on-amazon), checked 28 Dec). That covers Amazon only, so still check other shops.
 
 ### 2 Your whole sales list
 

@@ -1432,7 +1432,7 @@ html body main button.lti-prompt-all{font-family:var(--lti-sans)}
 
 /* Prompt box: "Do it once" or "Keep watching" (27 Dec 2026). Two equal buttons, then plain links to open each AI. */
 html body main .lti-ai .lti-ai-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 44px;align-items:center;gap:10px}
-html body main .lti-ai.lti-ai .lti-ai-rows .lti-ai-two button.lti-ai-chip.lti-ai-chip.lti-btn{height:auto!important;min-height:58px!important;padding:8px 6px!important;width:100%;justify-content:center;white-space:normal;text-align:center}
+html body main .lti-ai.lti-ai .lti-ai-rows .lti-ai-two button.lti-ai-chip.lti-ai-chip.lti-btn{height:auto!important;min-height:58px!important;padding:8px!important;width:100%;justify-content:center;white-space:normal;text-align:center}
 html body main .lti-ai .lti-ai-w{display:block;min-width:0}
 html body main .lti-ai .lti-ai-w b{display:block;font-size:15px;font-weight:800;line-height:1.2;color:inherit}
 html body main .lti-ai .lti-ai-w small{display:block;margin-top:2px;font-size:14px;font-weight:600;line-height:1.2;color:inherit}

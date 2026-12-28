@@ -15,6 +15,8 @@ Updated: 2026-12-28
 
 ## 30-day rolling SIMs for a child
 
+This deal finder did not load, so it can’t use your choices. Our checked deals are still listed on this page. [Load the finder again](https://lefttoit.com/phone/)
+
 GB minimum (optional)
 
 How long do you want to commit?

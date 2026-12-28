@@ -17,6 +17,8 @@ Know someone who needs this?
 
 Official source, read 26 December 2026: [GOV.UK: Report suspicious emails and texts](https://www.gov.uk/report-suspicious-emails-websites-phishing)
 
+Says it’s from Amazon? Sign in to Amazon’s app and ask its free assistant “Is this text from Amazon?” Or forward it to the address on [Amazon’s own page](https://www.aboutamazon.co.uk/news/devices/verify-alexa-for-shopping) (read 28 December 2026). If Amazon can’t confirm it, treat it as suspicious.
+
 ## What will my assistant do?
 
 Say whether a message looks like a scam, why, how to check it safely, and where to report it. Read only.

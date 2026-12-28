@@ -59,7 +59,7 @@ Up to £50
 
 ThreeSIM only
 
-About £20
+£20
 
 Myproteinfirst order
 
@@ -75,14 +75,14 @@ Tapo£40+ order
 
 Firm pages
 
-[Firm pages](https://lefttoit.com/bonuses/) (checked 20 Dec)
+[Firm pages](https://lefttoit.com/bonuses/) (checked 28 Dec)
 
 **Figures**
 
 | | Figure |
 | --- | --- |
 | Vodafone | Up to £50 |
-| Three | About £20 |
+| Three | £20 |
 | Myprotein | £15 off |
 | Quidco | £10 |
 | Tapo | £5 off |

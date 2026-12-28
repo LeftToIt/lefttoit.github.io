@@ -55,7 +55,7 @@ The problem
 
 ## Which AI can do this?
 
-The prompt says "use the unsubscribe link". That needs an AI that can open websites for you. ChatGPT's browser isn't on Free or Go ([OpenAI](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt), checked 23 Dec), and Claude in Chrome needs a paid plan ([Claude](https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome), checked 23 Dec). If yours can't, use the list it makes: tick the senders to go, ask for their unsubscribe links, and open them yourself.
+The prompt says "use the unsubscribe link". That needs an AI assistant that can open websites for you. ChatGPT's browser isn't on Free or Go ([OpenAI](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt), checked 23 Dec), and Claude in Chrome needs a paid plan ([Claude](https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome), checked 23 Dec). If yours can't, use the list it makes: tick the senders to go, ask for their unsubscribe links, and open them yourself.
 
 | Your AI | What it does | What you do |
 | --- | --- | --- |
@@ -163,7 +163,7 @@ It shouldn't: both sets of words tell it not to delete.
 
 **Do I need Muse?**
 
-No. An AI that can read your email can make the list. Muse ran our real sweep. We also tried the first prompt once in Claude, on 22 December 2026, with a made-up mailbox. It listed the right senders, warned us off a scam one and gave us the unsubscribe links to open ourselves, because it had no browser.
+No. An AI assistant that can read your email can make the list. Muse ran our real sweep. We also tried the first prompt once in Claude, on 22 December 2026, with a made-up mailbox. It listed the right senders, warned us off a scam one and gave us the unsubscribe links to open ourselves, because it had no browser.
 
 Ad
 
@@ -199,7 +199,7 @@ It needs to be able to read your email and, to unsubscribe for you, use a browse
 
 Time About 2 minutes to paste
 
-Needs An AI that can read your email. To unsubscribe for you, it also needs a browser it can use
+Needs An AI assistant that can read your email. To unsubscribe for you, it also needs a browser it can use
 
 Cost Muse is free for UK adults 18+. You don't need a paid plan
 

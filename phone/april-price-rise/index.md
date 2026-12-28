@@ -15,6 +15,8 @@ Updated: 2026-12-28
 
 ## Your April rise
 
+This sum did not load. Open [Every network’s April 2027 rise](https://lefttoit.com/phone/april-price-rise/#all-rises) to see yours.
+
 Pick your network
 
 [Check if you can leave free (Ofcom)](https://www.ofcom.org.uk/complaints/complain-about-phones-or-internet-services/contracts)
@@ -26,6 +28,8 @@ Newer plans: **+£2.50 a month** on EE SIM-only, O2 and Vodafone; **+£1.80 to �
 Checked 27 Dec 2026
 
 ## Deals with no scheduled rise
+
+This deal finder did not load, so it can’t use your choices. Our checked deals are still listed on this page. [Load the finder again](https://lefttoit.com/phone/)
 
 GB minimum (optional)
 

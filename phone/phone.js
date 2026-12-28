@@ -4,8 +4,48 @@
   'use strict';
   document.documentElement.classList.add('js');
   var dataEl = document.getElementById('deals-data');
-  if (!dataEl) return;
-  var DATA = JSON.parse(dataEl.textContent);
+  if (!dataEl && !document.querySelector('.checker')) return;
+  // Each part of the page says when it works. Until then phone.css keeps its controls off, and after 6 seconds shows a plain message instead.
+  // One part that fails never stops the next (28 Dec 2026).
+  function part(name, start) {
+    try { start(); document.documentElement.classList.add(name + '-ready'); return true; } catch (e) { if (window.console) console.error(e); return false; }
+  }
+  var DATA = {};
+  try { DATA = JSON.parse(dataEl.textContent) || {}; } catch (e) { if (window.console) console.error(e); }
+  // What the page needs from its data files, checked before anything is marked ready (28 Dec 2026).
+  function words(x) { return typeof x === 'string' && !!x.trim(); }
+  function pounds(x) { return typeof x === 'number' && isFinite(x) && x >= 0; }
+  // The sums below pick these networks' plans by position. sums: these need an amount. words: these need their extra line. last: the oldest plans, with no figure yet.
+  var RISE_NEEDS = {
+    EE: { sums: [0, 1, 2, 5, 6], words: [5], last: true, from: true },
+    Vodafone: { sums: [0, 1, 2, 3], words: [1], last: true },
+    Three: { sums: [0, 1, 2, 3, 4, 5], words: [6], last: true },
+    O2: { sums: [0] },
+    'iD Mobile': { sums: [0, 1] }
+  };
+  function goodRise(name, r) {
+    var need = RISE_NEEDS[name] || { sums: [] };
+    if (!r || !words(r.note) || !Array.isArray(r.bands) || !r.bands.length) return false;
+    if (r.from === undefined ? need.from : !/^20\d\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(words(r.from) ? r.from : '')) return false;
+    // each plan: a name, then pounds, null for no figure yet, or "set per plan", then up to two extra lines
+    if (!r.bands.every(function (b) {
+      return Array.isArray(b) && words(b[0]) && (b[1] === null || pounds(b[1]) || words(b[1]) && /^set per plan/i.test(b[1])) && b.slice(2).every(words);
+    })) return false;
+    var end = r.bands[r.bands.length - 1];
+    return need.sums.every(function (i) { return r.bands[i] && pounds(r.bands[i][1]); }) &&
+      (need.words || []).every(function (i) { return r.bands[i] && words(r.bands[i][2]); }) && (!need.last || end[1] === null && words(end[2]));
+  }
+  // A broken entry counts as a network we have not checked, never as a wrong sum.
+  if (!DATA.rises || typeof DATA.rises !== 'object') DATA.rises = {};
+  Object.keys(DATA.rises).forEach(function (k) { if (!goodRise(k, DATA.rises[k])) delete DATA.rises[k]; });
+  // The list of networks: a broken network or plan is left out and the rest still work.
+  function goodNetworks(list) {
+    return (Array.isArray(list) ? list : []).filter(function (i) { return i && words(i.id) && words(i.name); }).map(function (i) {
+      return Object.assign({}, i, { aliases: (Array.isArray(i.aliases) ? i.aliases : []).filter(words), children: (Array.isArray(i.children) ? i.children : []).filter(function (c) {
+        var v = c && c.values; return v && words(c.id) && words(c.label) && pounds(v.need) && pounds(v.months) && (v.paid ? pounds(v.paid) : pounds(v.now));
+      }) });
+    });
+  }
   var DEALS = DATA.deals;
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
@@ -105,7 +145,7 @@
     var need = +s.need || 0, R = DATA.rises || {}, name = item ? item.name : 'your network';
     if (s.type === 'payg') return { amt: 0, text: 'Pay as you go has no April rise.' };
     if (s.type === 'rolling' && item && ['Vodafone', 'Three', 'Tesco Mobile'].indexOf(item.rise) !== -1) return { amt: null, text: 'We haven’t confirmed whether ' + name + ' 30-day plans rise in April: check your price-rise letter.' };
-    if (s.type === 'rolling' && !(item && (item.rise === 'EE' || item.rise === 'O2' || item.rise === 'check' || (R[item.rise] && R[item.rise].rolling)))) return { amt: 0, text: '30-day plans have no set April rise.' };
+    if (s.type === 'rolling' && !(item && (item.rise === 'EE' || item.rise === 'O2' || item.rise === 'check' || (item.rise !== 'none' && !R[item.rise]) || (R[item.rise] && R[item.rise].rolling)))) return { amt: 0, text: '30-day plans have no set April rise.' };
     if (!item) return s.cur === 'unsure' ? { amt: 2.5, typical: true, text: 'Most big networks add £2.50 a month from April. We don’t know your network, so we’ve used that.' } : null;
     if (item.rise === 'none') return { amt: 0, text: name + ' has no set April rise.' };
     if (item.rise === 'check' || !R[item.rise]) return { amt: null, text: 'We haven’t checked ' + name + '’s April rise yet: your contract or price-rise letter has it.' };
@@ -208,11 +248,11 @@
       joinRows.forEach(function (j) { j.hidden = !(!self.s.paid && self.s.cur === j.getAttribute('data-net') && self.s.type !== 'payg' && self.s.type !== 'rolling'); });
     };
     if (endIn) { endIn.value = this.s.end; endIn.addEventListener('change', function () { self.s.end = endIn.value; self.update(); }); }
-    if (who && window.LTIPicker && root.hasAttribute('data-hash')) {
-      this.picker = LTIPicker.mount(who, {
-        items: '/phone/networks.json', label: 'Who are you with now?', topTiles: ['ee', 'o2', 'vodafone', 'three', 'giffgaff', 'tesco', 'sky', 'voxi'],
+    if (who && root.hasAttribute('data-hash')) {
+      var showPicker = function (items) { self.picker = LTIPicker.mount(who, {
+        items: items, label: 'Who are you with now?', topTiles: ['ee', 'o2', 'vodafone', 'three', 'giffgaff', 'tesco', 'sky', 'voxi'],
         notSure: 'Not sure', childLabel: 'Which plan are you on?', childOther: 'Something else: I’ll type my price and data',
-        initial: this.s.cur ? (this.s.cur === 'unsure' ? { notSure: true } : { id: this.s.cur }) : null,
+        initial: self.s.cur ? (self.s.cur === 'unsure' ? { notSure: true } : { id: self.s.cur }) : null,
         onPick: function (item, child, how) {
           if (how !== 'initial') self.s.paid = '';
           if (how === 'clear') { self.s.cur = ''; self.net0 = null; }
@@ -228,7 +268,19 @@
           }
           showMore(); self.update();
         }
-      });
+      }); };
+      var noList = function () { who.innerHTML = '<p>The list of networks did not load. You can still type what you pay.</p>'; };
+      var ask = new XMLHttpRequest(); ask.open('GET', '/phone/networks.json');
+      ask.timeout = 8000;
+      ask.onload = function () {
+        try {
+          var items = ask.status >= 200 && ask.status < 300 ? goodNetworks(JSON.parse(ask.responseText).items) : [];
+          if (!items.length) throw new Error('no networks');
+          showPicker(items);
+        } catch (e) { noList(); }
+      };
+      ask.onerror = ask.ontimeout = ask.onabort = noList;
+      if (window.LTIPicker) ask.send(); else noList();
     }
     showMore();
     this.showMore = showMore;
@@ -256,7 +308,7 @@
     if (payr) payr.addEventListener('input', function () { self.s.now = payr.value; if (nowIn) nowIn.value = payr.value; self.update(); });
     var inputNeed = this.$('[name=need_custom]');
     if (inputNeed) {
-      if (GBS.indexOf(+this.s.need) === -1) inputNeed.value = this.s.need;
+      inputNeed.value = GBS.indexOf(+this.s.need) === -1 ? this.s.need : '';
       inputNeed.addEventListener('input', function () { if (inputNeed.value !== '' && inputNeed.validity.valid) { self.s.need = inputNeed.value; self.update(); } });
     }
     this.$$('[data-filter]').forEach(function (input) {
@@ -438,7 +490,10 @@
     if (sv) sv.innerHTML = !d ? 'No deal fits yet: try less data or any network above.'
       : (this.save > 0 ? (this.own ? 'You’d save <b>' : 'Against a typical bill you’d save <b>') + gbp(this.save) + ' a year</b>' : 'Your price is already good') + ' with ' + esc(d.brand) + ' ' + gbText(d.data_gb) + ', ' + esc(nowLine(d)) + '.';
     var ends = inContract(s, start);
+    var pac = this.$('.p-pac'); if (pac) pac.hidden = !d || !!s.paid;   // asking for the code is only for someone who is switching now
     if (wh && s.paid) wh.innerHTML = 'You already paid for your plan. Stay until it ends' + (ends ? ' in ' + esc(ends) : '') + ', or you may lose the months you paid for. Check its end date and what it costs after that.';
+    else if (wh && !d) wh.innerHTML = (ends ? 'Your contract ends in ' + esc(ends) + '. Leaving sooner costs an exit fee (text INFO to 85075 to see it). ' : '') +
+      (this.cashOnly ? 'The only deal that fits relies on cashback. Read its terms before you decide.' : 'No checked deal fits yet.') + ' Keep your old plan for now.';
     else if (wh) wh.innerHTML = ends ? 'Switch date: your contract ends in ' + esc(ends) + '. Order the new SIM that month and give them the code; leaving sooner costs an exit fee (text INFO to 85075 to see it).'
       : 'Order your new SIM and give them the code. Your old plan then ends.';
     var r = this.remindPlan(), n = this.$('.remindnote');
@@ -449,7 +504,8 @@
     var d = this.cheapest, now = new Date(), s = this.s, nm = d ? (SHORT[d.brand] || d.brand) : '';
     var on = function (dt) { return dt.getDate() + ' ' + MON[dt.getMonth()] + ' ' + dt.getFullYear(); };
     var ends = inContract(s, now);
-    if (ends) { var p = s.end.split('-'), e = new Date(+p[0], +p[1] - 2, 1); if (e > now) return { d: e, what: 'Phone contract ends next month: switch to a cheaper SIM', note: 'A reminder on ' + on(e) + ', a month before your contract ends.' }; }
+    if (ends) { var p = s.end.split('-'), e = new Date(+p[0], +p[1] - 2, 1); if (e > now) return { d: e, what: 'Phone contract ends next month: check SIM-only deals', note: 'A reminder on ' + on(e) + ', a month before your contract ends.' }; }
+    if (s.paid) d = null;   // they are not switching yet
     if (d && d.intro_months) {
       var i = new Date(now.getFullYear(), now.getMonth() + d.intro_months, now.getDate() - 7);
       return { d: i, what: nm + ' intro price ends soon: ' + gbp(d.intro_price) + ' becomes ' + gbp(d.price) + ' a month', note: 'A reminder on ' + on(i) + ', a week before ' + nm + '’s intro price ends.' };
@@ -464,7 +520,7 @@
   Checker.prototype.update = function () {
     var self=this;
     var s=this.s, c=choices(s), d=c.top[0], more=this.$('.more-deals'), key=settingsHash(s), best=this.$('.best'), cash=this.$('.cashback-result');
-    this.cheapest=d || null;
+    this.cheapest=d || null; this.cashOnly=!d && c.cash.length > 0;
     this.own=parseFloat(s.now)>0; this.now=this.own ? parseFloat(s.now) : 0;
     var cr=curRise(s,this.net0), current=this.now*12+(cr && cr.amt ? cr.amt*riseMonths(cr) : 0);
     this.save=d && this.own ? Math.round((current-d.summary.first_year_pence/100)*100)/100 : 0;
@@ -508,7 +564,7 @@
     this.$$('.joinnote').forEach(function (jn) { jn.textContent=jn.parentNode.hidden ? '' : !s.joined ? 'Pick one to see your April rise.' : cr ? cr.text : ''; });
     var sv=this.$('.p-save');
     if (sv) sv.hidden=!!d && !this.own && !s.paid;
-    if (sv) sv.textContent=!d ? 'No verified deal fits these settings.' : s.paid && !this.own ? 'You paid '+(s.paid === 'yes' ? '' : gbp(+s.paid)+' ')+'at the start, so there is no monthly bill to save on until that plan ends. To compare, type the monthly price it will cost after that.' :
+    if (sv) sv.textContent=!d ? (this.cashOnly ? 'No deal fits without cashback.' : 'No verified deal fits these settings.') : s.paid && !this.own ? 'You paid '+(s.paid === 'yes' ? '' : gbp(+s.paid)+' ')+'at the start, so there is no monthly bill to save on until that plan ends. To compare, type the monthly price it will cost after that.' :
       s.paid ? (this.save>0 ? 'After your paid plan ends, you could save '+gbp(this.save)+' in the first year.' : 'This deal does not beat the price you typed.') : !this.own ? 'Add your current bill to compare first-year costs.' :
       (this.save>0 ? 'Estimated first-year saving: '+gbp(this.save)+'.' : 'This deal does not beat your estimated first-year cost.') +
       (cr && cr.amt === null ? (cr.old ? ' Your April rise is not included: we found no figure for it.' : ' Your current provider’s unverified rise is not included.') : '') +
@@ -518,7 +574,13 @@
   function cap(t) { return /^(iD |eSIM)/.test(t) ? t : t.charAt(0).toUpperCase() + t.slice(1); }
   function esc(t) { return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
 
-  var checkers = Array.prototype.slice.call(document.querySelectorAll('.checker')).map(function (el) { return new Checker(el); });
+  var checkers = [];
+  var simWorks = part('sim', function () {
+    if (!DEALS.length) throw new Error('no deals');
+    DEALS.forEach(function (d) { if (!d.id || !d.rise || !d.summary || !d.summary.bills) throw new Error('a deal is incomplete'); });
+    checkers = Array.prototype.slice.call(document.querySelectorAll('.checker')).map(function (el) { return new Checker(el); });
+    checkers.forEach(function (c) { var f = c.$('form'); if (f) f.removeAttribute('inert'); });
+  });
   document.addEventListener('click', function (e) {
     var a=e.target.closest && e.target.closest('.qs a[href^="#"]');
     if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
@@ -565,7 +627,7 @@
 
   // April rise calculator (question page)
   var calc = document.getElementById('rise-calc');
-  if (calc) {
+  if (calc) part('rise', function () {
     var RISES = JSON.parse(document.getElementById('rise-data').textContent);
     var net = calc.querySelector('[name=rnet]'), band = calc.querySelector('[name=rband]'), pay = calc.querySelector('[name=rpay]'), out = calc.querySelector('.calcout'), note = calc.querySelector('.calcnote');
     var fill = function () {
@@ -583,20 +645,29 @@
       note.textContent = chosen + (p > 0 ? 'That’s ' + gbp(b[1] * 12) + ' more a year. ' : '') + (b[2] ? b[2] + ' ' : '') + (b[3] || r.note);   // b[3]: this plan's own start date
       if (m.bad) note.textContent = m.high ? TOO_HIGH : NO_MINUS;
     };
-    net.addEventListener('change', fill); band.addEventListener('change', run); pay.addEventListener('input', run); fill();
-  }
+    net.addEventListener('change', fill); band.addEventListener('change', run); pay.addEventListener('input', run);
+    [].forEach.call(net.options, function (o) { if (!goodRise(o.value, RISES[o.value])) throw new Error('a rise is missing'); });
+    fill(); calc.querySelector('.calc').removeAttribute('inert');
+  });
 
   // Copy buttons
-  Array.prototype.slice.call(document.querySelectorAll('[data-copy]')).forEach(function (b) {
+  part('copy', function () { Array.prototype.slice.call(document.querySelectorAll('[data-copy]')).forEach(function (b) {
+    var from = document.getElementById(b.getAttribute('data-copy'));
+    if (!from) { b.hidden = true; return; }
+    // if the browser will not copy, pick the words out and say what to do
+    var byHand = function () {
+      var r = document.createRange(), s = window.getSelection(); r.selectNodeContents(from); s.removeAllRanges(); s.addRange(r);
+      b.textContent = 'Not copied: words selected';
+    };
     b.addEventListener('click', function () {
-      var t = document.getElementById(b.getAttribute('data-copy')).textContent;
-      if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { b.textContent = 'Copied'; });
+      if (!navigator.clipboard || !navigator.clipboard.writeText) { byHand(); return; }
+      try { navigator.clipboard.writeText(from.textContent).then(function () { b.textContent = 'Copied'; }, byHand); } catch (e) { byHand(); }
     });
-  });
+  }); });
 
   // WebMCP (draft standard): lets an assistant in the browser run the same comparison. Read-only.
   var mc = navigator.modelContext || document.modelContext;
-  if (mc && typeof mc.registerTool === 'function') {
+  if (simWorks && mc && typeof mc.registerTool === 'function') {
     try {
       mc.registerTool({
         name: 'compare_sim_only_deals',
@@ -631,7 +702,7 @@
               current:a.current_provider ? {matched:it ? it.name : 'not matched',host_network:it ? it.group : null,april:cur ? cur.text : null,in_contract_until:ends} : undefined,
               open_on_lefttoit:'https://lefttoit.com/phone/'+settingsHash(s)})}]};
           };
-          return a.current_provider ? fetch('/phone/networks.json').then(function(r){return r.json();}).then(function(j){return finish(j.items);}).catch(function(){return finish([]);}) : finish([]);
+          return a.current_provider ? fetch('/phone/networks.json').then(function(r){if(!r.ok) throw new Error('no networks');return r.json();}).then(function(j){return finish(goodNetworks(j.items));}).catch(function(){return finish([]);}) : finish([]);
         }
       });
     } catch (e) {}
@@ -648,7 +719,7 @@
     var r = ck.remindPlan(), d = ymd(r.d), nd = ymd(new Date(r.d.getFullYear(), r.d.getMonth(), r.d.getDate() + 1)), what = r.what;
     var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Left To It//SIM-only checker//EN', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT',
       'UID:lefttoit-phone-' + d + '@lefttoit.com', 'DTSTAMP:' + ymd(new Date()) + 'T000000Z', 'DTSTART;VALUE=DATE:' + d, 'DTEND;VALUE=DATE:' + nd,
-      'SUMMARY:' + what, 'DESCRIPTION:Check again: https://lefttoit.com/phone/ . To keep your number text PAC to 65075 (free).',
+      'SUMMARY:' + what, 'DESCRIPTION:Check again: https://lefttoit.com/phone/ . If you switch, text PAC to 65075 (free) to keep your number.',
       'BEGIN:VALARM', 'TRIGGER:-P1D', 'ACTION:DISPLAY', 'DESCRIPTION:' + what, 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n') + '\r\n';
     var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' })); a.download = 'sim-only-reminder.ics';
     document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);

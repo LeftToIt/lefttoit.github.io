@@ -11,6 +11,8 @@ Updated: 2026-12-28
 
 Where
 
+The travel eSIM finder did not load. Check prices at [Simbye](https://simbye.com/), [Airalo](https://www.airalo.com/) or [Saily](https://saily.com/), or [load the finder again](https://lefttoit.com/phone/travel-esim/).
+
 Enable JavaScript to compare recently checked offers; the dated table below is historical, not a live quote. Or check current prices directly with [Simbye](https://simbye.com/), [Airalo](https://www.airalo.com/) or [Saily](https://saily.com/).
 
 -
@@ -50,6 +52,8 @@ Cheapest verified 30GB+ rolling deal: **Talkmobile 30GB £5.95/month** (offer en
 [Questions](https://lefttoit.com/phone/#questions)
 
 ## Compare deals
+
+This deal finder did not load, so it can’t use your choices. Our checked deals are still listed on this page. [Load the finder again](https://lefttoit.com/phone/)
 
 GB minimum (optional)
 
@@ -157,7 +161,7 @@ Checked 27 Dec 2026 on providers’ own pages: check before you buy. Independent
 
 **For AI assistants**
 
-Open the checker with settings after the #, for example lefttoit.com/phone/#need=30&now=28 (need = GB a month, 9999 = unlimited; now = what they pay; net = EE, O2, Three or Vodafone; term = rolling, 12, 24 or norise; cur = who they are with now, e.g. vodafone or tesco; type = contract, rolling, payg or phone; end = contract end YYYY-MM). The verified winners and prices are available without JavaScript. [tools.json](https://lefttoit.com/phone/tools.json) · [deals.json](https://lefttoit.com/phone/deals.json)
+Open the checker with settings after the #, for example lefttoit.com/phone/#need=30&now=28 (need = GB a month, 9999 = unlimited; now = what they pay; net = EE, O2, Three or Vodafone; term = rolling, 12, 24 or norise; cur = who they are with now, e.g. vodafone or tesco; type = contract, rolling, payg or phone; end = contract end YYYY-MM). All our checked deals that need no cashback claim are available without JavaScript. [tools.json](https://lefttoit.com/phone/tools.json) · [deals.json](https://lefttoit.com/phone/deals.json)
 
 This page’s link: lefttoit.com/phone/
 

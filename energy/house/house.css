@@ -75,6 +75,7 @@ html:has(#energy-house){scroll-padding-top:calc(20px + var(--eh-hdr,0px));scroll
 :where(body).eh-is-away.eh-is-playing #energy-house #homeb span{display:none}
 #energy-house .drag button{padding:0 9px 0 6px;font-size:14px}
 }
+#energy-house .stage.at-start,#energy-house .stage.at-start canvas,#energy-house .stage.at-start #flat{touch-action:pan-down}
 :where(body):not(.eh-is-low):not(.eh-is-card).eh-is-close #energy-house .stage,:where(body):not(.eh-is-low):not(.eh-is-card).eh-is-close #energy-house .stage canvas,:where(body):not(.eh-is-low):not(.eh-is-card).eh-is-close #energy-house .pin{touch-action:none}
 #energy-house .key{left:8px;bottom:19px;gap:9px;padding:7px 11px;border-radius:999px;background:#111;color:#fff;box-shadow:0 0 0 2.5px var(--ink),0 3px 0 2.5px var(--ink);font:700 14px/1 var(--font);white-space:nowrap;pointer-events:none}
 #energy-house .key span{display:inline-flex;align-items:center;gap:5px}
@@ -419,7 +420,7 @@ html:has(#energy-house){scroll-padding-top:calc(max(176px,27svh) + 26px + var(--
 #energy-house .panel{grid-area:1/2}
 #energy-house .cardrest{grid-area:2/2}
 #energy-house .rest{grid-template-columns:1fr 1fr;align-items:start}
-#energy-house .stagebox{position:relative;top:0;height:clamp(330px,calc(100svh - 310px - var(--top)),760px)}
+#energy-house .stagebox{position:relative;top:0;height:clamp(270px,calc(100svh - 310px - var(--top)),760px)}
 :where(body).eh-is-cant #energy-house .stagebox{height:clamp(200px,calc(100svh - 430px - var(--top)),760px)}
 :where(body):not(.eh-is-card).eh-is-close #energy-house .key{bottom:78px}
 :where(body).eh-is-stuck #energy-house .stagebox::before{content:none}
@@ -439,6 +440,12 @@ html:has(#energy-house){scroll-padding-top:calc(max(176px,27svh) + 26px + var(--
 #energy-house .cross em{grid-column:1/-1}
 #energy-house .panel{margin-top:0}
 #energy-house .lane{grid-template-columns:66px minmax(0,1fr) 140px}
+#energy-house .mbar{display:grid;grid-template-columns:330px minmax(0,1fr) auto;gap:0 24px;align-items:center}
+#energy-house .mtop{display:contents}
+#energy-house .lanes{grid-area:1/2}
+#energy-house .mtop .rnd{grid-area:1/3}
+#energy-house .lane:first-child{margin-top:0}
+#energy-house .has-msg .lanes{visibility:hidden}
 #energy-house .rows{grid-template-columns:1fr 1fr}
 }
 @media (max-width:379px){

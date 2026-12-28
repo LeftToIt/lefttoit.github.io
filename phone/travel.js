@@ -4,7 +4,10 @@
    Step 1: where (spinning globe, search, regions). Step 2: how long and how much data. Then the answer and the top 3. */
 (function () {
   var el = document.getElementById('travel-data'); if (!el) return;
-  var D = JSON.parse(el.textContent), UNL = 9999, W = D.world || { regions: [], countries: [] };
+  var D = JSON.parse(el.textContent), UNL = 9999, W = D.world;
+  // Without real places to pick, stop here: the finder is never marked .on, so travel.css shows the plain message (28 Dec 2026).
+  function full(list, keys) { return Array.isArray(list) && list.length > 0 && list.every(function (x) { return !!x && keys.every(function (k) { return !!x[k]; }); }); }
+  if (!full(D.countries, ['id', 'name', 'plans']) || !W || !full(W.countries, ['c', 'n', 'r']) || !full(W.regions, ['r', 'll'])) throw new Error('travel data is incomplete');
   var RATE = { light: 0.3, normal: 0.75, heavy: 1.5 };          // GB a day
   var USE = { light: 1, normal: 1, heavy: 1, unlimited: 1 };
   function has(o,k){return Object.prototype.hasOwnProperty.call(o,k);}
@@ -379,8 +382,20 @@
       paintPlane();
       if (!quick) labels(); else if (!wasQuick) hideLabels();
       wasQuick = quick;
-      svg.parentNode.classList.toggle('tzoomed', z > 1.05); svg.style.touchAction = z > 1.05 ? 'none' : 'pan-y';   // whole world: a swipe up or down still scrolls the page
+      svg.parentNode.classList.toggle('tzoomed', z > 1.05); grip();
     }
+    // Whole world: a swipe up or down still scrolls the page. But at the top of the page there is nothing above to scroll to, so a finger
+    // pulling down there turns the globe: the browser would refresh the page instead. A slanted swipe turns the globe too.
+    var hold = '';
+    function grip() { var g = z > 1.05 ? 'none' : scrollY <= 1 ? 'pan-down' : 'pan-y'; if (g !== hold) { hold = g; svg.style.touchAction = 'pan-y'; svg.style.touchAction = g; } }
+    addEventListener('scroll', grip, { passive: true });
+    var tch = null;
+    svg.addEventListener('touchstart', function (e) { var t = e.touches[0]; tch = e.touches.length === 1 ? { x: t.clientX, y: t.clientY, ours: null } : null; }, { passive: true });
+    svg.addEventListener('touchmove', function (e) {
+      if (!tch || !e.cancelable) return;
+      if (tch.ours === null) { var dx = Math.abs(e.touches[0].clientX - tch.x), dy = e.touches[0].clientY - tch.y; if (!dx && !dy) return; tch.ours = z > 1.05 || dx > Math.abs(dy) * .7 || (dy > 0 && scrollY <= 1); }
+      if (tch.ours) e.preventDefault();
+    }, { passive: false });
     function mark() {
       svg.classList.toggle('thot', !!hot);
       shapes.forEach(function (s2) { s2.e.classList.toggle('sel', !!(s2.w && s2.w.c === selected)); s2.e.classList.toggle('reg', !!(s2.w && hot && s2.w.r === hot)); });
@@ -687,6 +702,8 @@
   if(typeof setInterval==='function')setInterval(reconsider,60000);
   document.documentElement.classList.add('js');
   root.querySelectorAll('[data-travel-ready]').forEach(function(el){el.disabled=false;});
+  root.querySelectorAll('[inert]').forEach(function(el){el.removeAttribute('inert');});
+  document.documentElement.classList.add('travel-ready');
   root.classList.add('on');
 
   // WebMCP (draft standard): lets an assistant in the browser run the same comparison. Read-only.

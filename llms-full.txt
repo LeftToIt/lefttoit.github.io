@@ -12233,7 +12233,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/january-sales/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 This month · January sales · written with AI help (Claude)
 
@@ -12265,7 +12265,7 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 Source: [Which?, 24 November 2026](https://www.which.co.uk/policy-and-insight/article/only-one-in-five-deals-on-black-friday-at-lowest-price-of-year-which-finds-aap579s1D2Je): 250,000 daily prices on 756 products at eight UK retailers. Just 22% hit their lowest price of the year in the Black Friday 2025 sales; another 44% only matched a price from earlier in the year.
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 [How do I check](https://lefttoit.com/guides/january-sales/#how-do-i-check-a-sale-price)
 
@@ -12286,6 +12286,8 @@ Updated 27 Dec 2026
 ### 1 One item
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/january-sales/#prompt)
+
+**Buying on Amazon?** Tap "Price History" on the product page to see its price over the last 30, 60 or 365 days. It's free once you're signed in, with no Prime needed ([Amazon](https://www.aboutamazon.co.uk/news/retail/meet-alexa-for-shopping-your-personalised-ai-assistant-on-amazon), checked 28 Dec). That covers Amazon only, so still check other shops.
 
 ### 2 Your whole sales list
 
@@ -16348,7 +16350,7 @@ Our Myprotein referral code (Ad) is **DAN-R24G**: £15 off a new customer's firs
 
 Source: [Myprotein refer a friend](https://www.myprotein.com/referrals.list), checked 27 Dec.
 
-Myprotein also offers an extra 15% off a first order for joining its emails. On a basket from £45 to £100, £15 saves more; above that, the 15% does. Under £45 the £15 doesn't apply. The 20% sale on its site needs no code: it's [already in the prices](https://www.myprotein.com/c/voucher-codes/) (checked 22 Dec).
+Myprotein also offers an extra 15% off a first order for joining its emails. On a basket from £45 up to £100, £15 saves more. At £100 they tie, and above it the 15% saves more. Under £45 the £15 doesn't apply. The 20% sale on its site needs no code: it's [already in the prices](https://www.myprotein.com/c/voucher-codes/) (checked 22 Dec).
 
 -
 
@@ -19176,6 +19178,8 @@ I want to buy [item]. The most I'd pay is £[price], delivered. Check reputable 
 ```
 
 Know someone who needs this?
+
+**Buying on Amazon?** Tap "Price History" on the product page to see its price over the last 30, 60 or 365 days. It's free once you're signed in, with no Prime needed ([Amazon](https://www.aboutamazon.co.uk/news/retail/meet-alexa-for-shopping-your-personalised-ai-assistant-on-amazon), checked 28 Dec).
 
 -
 
@@ -23722,7 +23726,7 @@ Up to £50
 
 ThreeSIM only
 
-About £20
+£20
 
 Myproteinfirst order
 
@@ -23738,14 +23742,14 @@ Tapo£40+ order
 
 Firm pages
 
-[Firm pages](https://lefttoit.com/bonuses/) (checked 20 Dec)
+[Firm pages](https://lefttoit.com/bonuses/) (checked 28 Dec)
 
 **Figures**
 
 | | Figure |
 | --- | --- |
 | Vodafone | Up to £50 |
-| Three | About £20 |
+| Three | £20 |
 | Myprotein | £15 off |
 | Quidco | £10 |
 | Tapo | £5 off |
@@ -29860,6 +29864,8 @@ Paste it into a chat, then add your details. [Or add the download to Claude or G
 Know someone who needs this?
 
 Official source, read 26 December 2026: [GOV.UK: Report suspicious emails and texts](https://www.gov.uk/report-suspicious-emails-websites-phishing)
+
+Says it’s from Amazon? Sign in to Amazon’s app and ask its free assistant “Is this text from Amazon?” Or forward it to the address on [Amazon’s own page](https://www.aboutamazon.co.uk/news/devices/verify-alexa-for-shopping) (read 28 December 2026). If Amazon can’t confirm it, treat it as suspicious.
 
 ## What will my assistant do?
 
@@ -37018,7 +37024,7 @@ The problem
 
 ## Which AI can do this?
 
-The prompt says "use the unsubscribe link". That needs an AI that can open websites for you. ChatGPT's browser isn't on Free or Go ([OpenAI](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt), checked 23 Dec), and Claude in Chrome needs a paid plan ([Claude](https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome), checked 23 Dec). If yours can't, use the list it makes: tick the senders to go, ask for their unsubscribe links, and open them yourself.
+The prompt says "use the unsubscribe link". That needs an AI assistant that can open websites for you. ChatGPT's browser isn't on Free or Go ([OpenAI](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt), checked 23 Dec), and Claude in Chrome needs a paid plan ([Claude](https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome), checked 23 Dec). If yours can't, use the list it makes: tick the senders to go, ask for their unsubscribe links, and open them yourself.
 
 | Your AI | What it does | What you do |
 | --- | --- | --- |
@@ -37126,7 +37132,7 @@ It shouldn't: both sets of words tell it not to delete.
 
 **Do I need Muse?**
 
-No. An AI that can read your email can make the list. Muse ran our real sweep. We also tried the first prompt once in Claude, on 22 December 2026, with a made-up mailbox. It listed the right senders, warned us off a scam one and gave us the unsubscribe links to open ourselves, because it had no browser.
+No. An AI assistant that can read your email can make the list. Muse ran our real sweep. We also tried the first prompt once in Claude, on 22 December 2026, with a made-up mailbox. It listed the right senders, warned us off a scam one and gave us the unsubscribe links to open ourselves, because it had no browser.
 
 Ad
 
@@ -37162,7 +37168,7 @@ It needs to be able to read your email and, to unsubscribe for you, use a browse
 
 Time About 2 minutes to paste
 
-Needs An AI that can read your email. To unsubscribe for you, it also needs a browser it can use
+Needs An AI assistant that can read your email. To unsubscribe for you, it also needs a browser it can use
 
 Cost Muse is free for UK adults 18+. You don't need a paid plan
 

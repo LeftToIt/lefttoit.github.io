@@ -332,6 +332,7 @@ html :is(body,#hl#hl) main.sk-page:not(#hl)>.lti-sendline:not(.sk-group~*){grid-
 html :is(body,#hl#hl) main.sk-page:not(#hl)>.sk-src{grid-row:3}
 html :is(body,#hl#hl) main.sk-page>.sk-fold{grid-column:span 3}
 html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(.lti-ask,.lti-follow-box,.card.ad,.lti-facts,a.g){grid-column:span 3;align-self:stretch}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>.card.ad{align-self:start}
 html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>.lti-follow-box{display:flex;flex-direction:column;justify-content:center}
 html :is(body,#hl#hl) main.lti-guide>a.btn{grid-column:span 3;justify-self:start}
 html :is(body,#hl#hl) main.lti-guide>.card.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-items:start}

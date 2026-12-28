@@ -5,7 +5,7 @@ Updated: 2026-12-28
 
 # Get money back, freebies and codes in 5 minutes
 
-Ad: pick what happened to you; each card says what you get. Marked links pay us.
+Ad: pick what happened to you; each card says what you get. Marked links pay us unless the card says otherwise.
 
 [Money back](https://lefttoit.com/easy/#money-back)
 

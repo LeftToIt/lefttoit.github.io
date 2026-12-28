@@ -18,6 +18,7 @@
   "joined": "when they joined or last upgraded. Three: new (from 9 Nov 2025), mid (8 Sep 2024 to 8 Nov 2025), oldout or oldin (before 8 Sep 2024, out of or still in contract on 31 Mar 2026). EE: oldout (minimum term over, whenever they joined), new (from 31 Jul 2025), mid (10 Apr 2024 to 30 Jul 2025, still in minimum term), oldin (before 10 Apr 2024 and still in contract in March 2026). Vodafone: new (from 12 Nov 2025), mid (2 Jul 2024 to 11 Nov 2025), oldin (before that)"
  },
  "networks": "https://lefttoit.com/phone/networks.json",
+ "all_deals": "https://lefttoit.com/phone/deals.json",
  "verified_winners": "https://lefttoit.com/phone/deals.json",
  "scope": "Cheapest deals we verified for your data, up to your contract length. 213 deals from 34 providers checked 27 Dec 2026.",
  "totals_note": "Every total covers the same months: 12, or 24 for a 24-month search. It counts upfront cost, starter prices ending and known price rises. first_year_pence is the 12-month total. A deal with a price of 0 and an upfront cost is paid for once: that one payment at the start covers every month of the plan. A plan shorter than that can win, because you can leave sooner; its total assumes the price stays the same. same_length is the cheapest contract of the exact length asked for, when that is not the winner.",

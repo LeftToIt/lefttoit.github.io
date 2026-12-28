@@ -22,6 +22,8 @@ Updated: 2026-12-28
 
 Where
 
+The travel eSIM finder did not load. Check prices at [Simbye](https://simbye.com/), [Airalo](https://www.airalo.com/) or [Saily](https://saily.com/), or [load the finder again](https://lefttoit.com/phone/travel-esim/).
+
 Enable JavaScript to compare recently checked offers; the dated table below is historical, not a live quote. Or check current prices directly with [Simbye](https://simbye.com/), [Airalo](https://www.airalo.com/) or [Saily](https://saily.com/).
 
 -
