@@ -33,7 +33,7 @@ Our Myprotein referral code (Ad) is **DAN-R24G**: £15 off a new customer's firs
 
 Source: [Myprotein refer a friend](https://www.myprotein.com/referrals.list), checked 27 Dec.
 
-Myprotein also offers an extra 15% off a first order for joining its emails. On a basket from £45 up to £100, £15 saves more. At £100 they tie, and above it the 15% saves more. Under £45 the £15 doesn't apply. The 20% sale on its site needs no code: it's [already in the prices](https://www.myprotein.com/c/voucher-codes/) (checked 22 Dec).
+Myprotein also offers an extra 15% off a first order for joining its emails. On a basket from £45 to less than £100, £15 saves more. At £100 they tie, and above it the 15% saves more. Under £45 the £15 doesn't apply. The 20% sale on its site needs no code: it's [already in the prices](https://www.myprotein.com/c/voucher-codes/) (checked 22 Dec).
 
 -
 

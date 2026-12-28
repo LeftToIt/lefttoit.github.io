@@ -427,7 +427,7 @@
       if (REDUCED) { leg.k = 1; paintPlane(); return; }
       var t0 = 0, L = leg;
       jetRaf = requestAnimationFrame(function step(t) {
-        if (!t0) t0 = t; var u = Math.min(1, Math.max(0, t - t0) / 1500); L.k = u < .5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2; paintPlane();
+        if (!t0) t0 = t; var u = REDUCED ? 1 : Math.min(1, Math.max(0, t - t0) / 1500); L.k = u < .5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2; paintPlane();
         if (u < 1 && L === leg) jetRaf = requestAnimationFrame(step);
         else if (L === leg) setTimeout(function () { if (L === leg) trail.setAttribute('class', 'tgone'); }, 700);
       });
@@ -439,7 +439,7 @@
       var a0 = rot[0], t0 = performance.now(), D2 = 1400;
       raf = requestAnimationFrame(function step(t) {
         if (!idle) return;
-        var k = Math.min(1, (t - t0) / D2); rot[0] = a0 + 22 * Math.sin(k * Math.PI * 2) * (1 - k * .3); paint();
+        var k = REDUCED ? 1 : Math.min(1, (t - t0) / D2); rot[0] = a0 + 22 * Math.sin(k * Math.PI * 2) * (1 - k * .3); paint();
         if (k < 1) raf = requestAnimationFrame(step); else { rot[0] = a0; paint(); }
       });
     }
@@ -448,7 +448,7 @@
     function loop() {
       cancelAnimationFrame(raf);
       raf = requestAnimationFrame(function step() {
-        var moving = false;
+        var moving = false; if (REDUCED) vel = [0, 0];
         if (Math.abs(vel[0]) * z > 0.02 || Math.abs(vel[1]) * z > 0.02) { rot[0] += vel[0]; rot[1] = tilt(rot[1] + vel[1]); vel[0] *= 0.93; vel[1] *= 0.93; moving = true; }
         if (moving) paint();
         if (moving && visible && !document.hidden) raf = requestAnimationFrame(step);
@@ -465,7 +465,7 @@
       var t0 = performance.now(), into = z1 > z0 * 1.5, outof = z0 > z1 * 1.5;
       function ease(k) { k = Math.max(0, Math.min(1, k)); return k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; }
       raf = requestAnimationFrame(function step(t) {
-        var k = Math.max(0, Math.min(1, (t - t0) / ms)), e = ease(dip ? (k - .15) / .7 : into ? k / .65 : outof ? (k - .3) / .7 : k), ez = ease(into && !dip ? (k - .2) / .8 : outof && !dip ? k / .8 : k);
+        var k = REDUCED ? 1 : Math.max(0, Math.min(1, (t - t0) / ms)), e = ease(dip ? (k - .15) / .7 : into ? k / .65 : outof ? (k - .3) / .7 : k), ez = ease(into && !dip ? (k - .2) / .8 : outof && !dip ? k / .8 : k);
         rot = [a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e]; z = Math.max(1, z0 * Math.pow(z1 / z0, ez) * Math.exp(-dip * Math.sin(Math.PI * k))); paint();
         if (k < 1) raf = requestAnimationFrame(step);
       });
@@ -544,7 +544,7 @@
       var turn = d + (d < 0 ? -360 : 360), ms = 1500 + Math.abs(turn) * 1.8, t0 = 0;
       function ease(k) { return k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2; }
       raf = requestAnimationFrame(function step(t) {
-        if (!t0) t0 = t; var k = Math.min(1, (t - t0) / ms), e = ease(k);
+        if (!t0) t0 = t; var k = REDUCED ? 1 : Math.min(1, (t - t0) / ms), e = ease(k);
         rot = [a[0] + turn * e, a[1] + (tl - a[1]) * e];
         z = k < .25 ? z0 * Math.pow(1 / z0, ease(k / .25)) : k < .6 ? 1 : Math.pow(z1, ease((k - .6) / .4));
         if (k === 1) { rot = [-ll[0], tl]; z = z1; }
@@ -653,6 +653,7 @@
       zp.addEventListener('click', function () { stopped = !stopped; setLoops(); });
       var tz = svg.parentNode.querySelector('.tzoom'); if (tz) { tz.appendChild(zp); setLoops();
         var lio = new IntersectionObserver(function (es) { es.forEach(function (x) { seen[loops.indexOf(x.target)] = x.isIntersecting; }); setLoops(); });
+        if (MQ && MQ.addEventListener) MQ.addEventListener('change', function () { stopped = MQ.matches; setLoops(); });
         loops.forEach(function (l) { l.classList.add('lti-loop'); lio.observe(l); }); }
     }
   }
