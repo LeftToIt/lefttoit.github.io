@@ -37,7 +37,7 @@ Open: [Muse](https://muse.ai/)
 
 Updated 26 Dec 2026
 
-Not tried at home yet · Checked 27 Dec
+Not tried at home yet · Checked 28 Dec
 
 Sources: [GOV.UK, income from online platforms](https://www.gov.uk/guidance/check-if-you-need-to-tell-hmrc-about-your-income-from-online-platforms) and [deadlines](https://www.gov.uk/self-assessment-tax-returns/deadlines), checked 22 Dec 2026. This isn't tax advice.
 

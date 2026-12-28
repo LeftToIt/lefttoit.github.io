@@ -829,15 +829,17 @@ SCENES.bump={w:260,h:200,burst:0,label:'Lefty wants a fist bump',
  down(s){if(U(s,'go')<4.2&&s.hit<s.go)s.hit=s.t},hot:()=>true};
 function bumper(){let b,o,sy=0;addEventListener('scroll',()=>{if(b&&b.style.position==='fixed'&&abs(scrollY-sy)>30)b.style.display='none'},{passive:true});document.addEventListener('click',e=>{const c=e.target.closest('button');if(!c||!/^copy/i.test(c.textContent.trim())||matchMedia('(prefers-reduced-motion: reduce)').matches||PAUSED)return;if(!b){b=layer(143,110,'lti-bump');o=mount(b,'bump');o.c.tabIndex=-1;setInterval(()=>{const done=o.s.hit>o.s.go?U(o.s,'hit')>1.5:U(o.s,'go')>4.5;if(done||PAUSED||b.style.display==='none')document.documentElement.classList.remove('lti-bumping');if(b.style.display!=='none'&&U(o.s,'go')>5)b.style.display='none'},400)}
   const card=c.closest('.copy,.lti-gbox,pre,section,.card')||c,r=card.getBoundingClientRect(),q=c.getBoundingClientRect(),W=document.documentElement.clientWidth;Object.assign(b.style,{display:'',pointerEvents:'auto',left:cl(q.left+q.width/2-112,4,W-147)+scrollX+'px',top:min(r.top,q.top)-108+scrollY+'px'});
-  // clear space nearest the button if there is some; else a bottom corner with no buttons in it; else stay away
-  {const T=window.CHEEKY.peek.taken(),B=[...document.querySelectorAll('main a,main button,main input,main select,main summary,footer a')].filter(e=>e.checkVisibility?.()).map(e=>e.getBoundingClientRect()).filter(k=>k.width);let k;
+  // clear space nearest the button if there is some; else stay away, so words are never covered
+  {const T=window.CHEEKY.peek.taken();let k;
    // on a guide, the Lefty already standing on the picker is the one who wants the bump
    const rw=document.querySelector('.lti-guide .lti-ai-rows'),rr0=rw&&rw.getBoundingClientRect(),alive=rw&&rr0.width&&rr0.top>170&&rr0.top<innerHeight;document.documentElement.classList.toggle('lti-bumping',!!alive);
-   if(alive){const m=rr0.right-47,n=min(.85,(W-m-1)/88);k=1;Object.assign(b.style,{position:'absolute',width:143*n+'px',height:110*n+'px',left:m-55*n+scrollX+'px',top:rr0.top+3-110*n+scrollY+'px'})}
+   if(alive){const m=rr0.right-47,top=rr0.top+3;k=1;
+    // as big as fits without touching a line of words above the picker
+    const L=[],w=document.createTreeWalker(document.body,4);for(let q;q=w.nextNode();){if(!q.data.trim()||rw.contains(q)||!q.parentElement.checkVisibility?.())continue;const R=document.createRange();R.selectNodeContents(q);for(const r of R.getClientRects())if(r.width&&r.bottom>top-100&&r.top<top&&r.right>m-60)L.push(r)}
+    const big=min(.85,(W-m-1)/88),n=[big,.75,.67,.6,.54,.48].find(n=>n<=big&&!L.some(r=>r.right>m-39*n&&r.left<m+36*n&&r.bottom>top-96*n&&r.top<top-4))||.44;Object.assign(b.style,{position:'absolute',width:143*n+'px',height:110*n+'px',left:m-55*n+scrollX+'px',top:rr0.top+3-110*n+scrollY+'px'})}
    else for(const n of[1,.68]){const w=143*n,h=110*n,clash=(x,y,R)=>R.some(r=>r.left<x+w-8&&r.right>x+12*n&&r.top<y+h-4&&r.bottom>y+8),P=[];
     for(let y=74;y<innerHeight-h-2;y+=22)for(let x=4;x<W-w-3;x+=22)if(!clash(x,y,T))P.push([dist([x+w/2,y+h*.7],[q.left+q.width/2,q.top]),x,y]);
-    k=P.sort((a,b)=>a[0]-b[0])[0];const z=innerHeight-h;if(k)Object.assign(b.style,{position:'absolute',left:k[1]+scrollX+'px',top:k[2]+scrollY+'px'});
-    else if(k=[[0,W-w-4,z],[0,4,z],[0,W/2-w/2,z]].find(k=>!clash(k[1],k[2],B)))Object.assign(b.style,{position:'fixed',left:k[1]+'px',top:z+'px'});
+    k=P.sort((a,b)=>a[0]-b[0])[0];if(k)Object.assign(b.style,{position:'absolute',left:k[1]+scrollX+'px',top:k[2]+scrollY+'px'});
     if(k){b.style.width=w+'px';b.style.height=h+'px';break}}
    if(!k){b.style.display='none';return}}
   if(U(o.s,'go')>4.4||o.s.hit>o.s.go)o.s.go=o.s.t;sy=scrollY;o.seen=true;o.mark()},true)}

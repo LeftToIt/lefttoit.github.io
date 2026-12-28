@@ -69,6 +69,9 @@
   }
   // every place: country code -> {c, n, r, ll, a, p}; plus the two plans that cover many countries
   var BYCC = Object.create(null), BYNUM = Object.create(null); W.countries.forEach(function (w) { BYCC[w.c] = w; if (w.id) BYNUM[w.id] = w; });
+  // places the map's data has no middle point for, so the globe can still go to them
+  var MORE = { BQ: [-68.27, 12.18], CX: [105.63, -10.49], CC: [96.87, -12.17], GF: [-53.1, 4], GI: [-5.35, 36.14], GP: [-61.5, 16.2], XK: [20.9, 42.58], MQ: [-61.02, 14.65], YT: [45.15, -12.82], RE: [55.53, -21.12], SJ: [17, 78.5], TK: [-171.8, -9.2], TV: [179.2, -8.52] };
+  for (var mc in MORE) if (BYCC[mc] && !BYCC[mc].ll) BYCC[mc].ll = MORE[mc];
   var OURS = Object.create(null); W.countries.forEach(function (w) { if (w.p) OURS[w.p] = w; });
   var MULTI = { europe: { c: '', n: 'Europe (several countries)', p: 'europe', r: 'Europe' }, world: { c: '', n: 'Worldwide (several regions)', p: 'world', r: '' } };
   function place(key) {                  // an id after the # (spain, pe, europe) -> a place
@@ -194,13 +197,13 @@
   }
   function choose(w, how) {               // a place was picked: move to step 2
     if(!w){clearState('Choose a supported destination.',false);return;}
-    if(w.c==='GB'){clearState('You’re home: no travel eSIM needed. Going somewhere else?',false);react();showList('<p class="thome">You’re home: no eSIM needed. Going somewhere else?</p>');return;}
+    if(w.c==='GB'){clearState('You’re home: no travel eSIM needed. Going somewhere else?',false);react();showList('<p class="thome">You’re home: no eSIM needed. Going somewhere else?</p>');if(globe&&how!=='load'){globe.select('GB');globe.country(w);bring(svg.parentNode,true);}return;}
     if(!validDays(s.days))s.days=7;if(how!=='load'&&how!=='hash')receipt=null;
     exampleMode=false;s.to = keyOf(w); all = false;
     root.classList.add('picked'); picked.hidden = false;
-    if (globe && w.ll) { globe.select(w.c); globe.fly(w.ll, how === 'load' ? 0 : 700); } else if (globe) globe.select(null);
+    if (globe && w.ll) { globe.select(w.c); globe.country(w, how === 'load'); } else if (globe) { globe.select(null); globe.out(); }
     update();
-    if (how !== 'load') { react(); var f = root.querySelector('.ts2'); f.classList.remove('tin'); void f.offsetWidth; f.classList.add('tin'); if (innerWidth < 860) bring(root.querySelector('.tduo') || picked); else f.querySelector('legend').scrollIntoView({ block: 'nearest', behavior: REDUCED ? 'auto' : 'smooth' }); }
+    if (how !== 'load') { react(); var f = root.querySelector('.ts2'); f.classList.remove('tin'); void f.offsetWidth; f.classList.add('tin'); if (innerWidth < 860) bring(root.classList.contains('noglobe') || !svg ? picked : svg.parentNode); else f.querySelector('legend').scrollIntoView({ block: 'nearest', behavior: REDUCED ? 'auto' : 'smooth' }); }
   }
   function clearState(message,focus,clearHash){
     exampleMode=false;s=freshState();cur=null;receipt=null;all=false;root.classList.remove('picked');picked.hidden=true;picked.innerHTML='';
@@ -209,7 +212,7 @@
     if(custom)custom.value='';paintSlider();
     root.querySelectorAll('[data-set]').forEach(function(b){b.setAttribute('aria-pressed',String(String(s[b.getAttribute('data-set')])===b.getAttribute('data-val')));});
     var q=root.querySelector('#tq');if(q){q.value='';if(focus)q.focus();}
-    if(globe){globe.select(null);}if(clearHash!==false&&addr)history.replaceState(null,'',location.pathname);
+    if(globe){globe.select(null);globe.out();}if(clearHash!==false&&addr)history.replaceState(null,'',location.pathname);
   }
   function back(){clearState(chooserText,true);react();}
   function invalidateDuration(){cur=null;receipt=null;all=false;s.days=null;ans.innerHTML='Enter a whole number of days from 1 to 90.';out.innerHTML='<p>Correct the trip length to see matching plans.</p>';if(addr)history.replaceState(null,'',location.pathname);}
@@ -296,9 +299,10 @@
   // ---------- the globe: d3-geo orthographic, world-atlas 110m, drawn as SVG; drag, keys, tap ----------
   var globe = null, svg = root.querySelector('.tglobe svg');
   function makeGlobe(topo) {
-    // Zoom (pinch, wheel, ctrl+wheel trackpad pinch, + / - buttons), hover or tap for a name and price, tap a country to fly
-    // to its region, names that appear as you get close. Everything is drawn once per animation frame at most.
-    var NS = 'http://www.w3.org/2000/svg', R = 196, rot = [-4, -38], vel = [0, 0], idle = true, raf = 0, selected = null, hot = null, z = 1, ZMIN = 1, ZMAX = 8, TILT = 62;
+    // Zoom (pinch, wheel, ctrl+wheel trackpad pinch, + / - buttons), hover or tap for a name and price, tap a country to zoom
+    // right in on it, names that appear as you get close. Everything is drawn once per animation frame at most.
+    var NS = 'http://www.w3.org/2000/svg', R = 196, rot = [-4, -38], vel = [0, 0], idle = true, raf = 0, selected = null, hot = null, z = 1, ZMIN = 1, ZMAX = 90;
+    function tilt(v, zz) { var m = (zz || z) > 2 ? 84 : 62; return Math.max(-m, Math.min(m, v)); }   // close up, the far north and south can sit in the middle too
     var proj = d3.geoOrthographic().scale(R).translate([200, 200]).clipAngle(90).precision(0.6), path = d3.geoPath(proj);
     var feats = topojson.feature(topo, topo.objects.countries).features;
     function mk(tag, attrs, parent) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); (parent || svg).appendChild(e); return e; }
@@ -310,19 +314,23 @@
     mk('circle', { cx: 200, cy: 200, r: 197.5, class: 'trim', 'pointer-events': 'none' });
     var glint = mk('path', { d: 'M34 153A172 172 0 0 1 87 70M106 56l3 -2', class: 'tglint', 'pointer-events': 'none' });
     var gratData = d3.geoGraticule10();
+    function whose(f) { return BYNUM[f.id] || (f.properties && f.properties.name === 'Kosovo' ? BYCC.XK : null); }
+    // how far a shape reaches from its middle, so whatever is out of sight can be skipped when zoomed in
+    function reach(f, c) { var m = 0, i = d3.geoRotation([-c[0], -c[1]]); (f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates).forEach(function (p) { p[0].forEach(function (q2) { var u = i(q2), v = Math.cos(u[0] * Math.PI / 180) * Math.cos(u[1] * Math.PI / 180); if (1 - v > m) m = 1 - v; }); }); return Math.acos(Math.max(-1, 1 - m)); }
     var shapes = feats.map(function (f) {
-      var w = BYNUM[f.id], e = mk('path', { class: 'tc' + (w && w.p ? ' priced' : '') + (w ? '' : ' none') }, gland);
+      var w = whose(f), e = mk('path', { class: 'tc' + (w && w.p ? ' priced' : '') + (w ? '' : ' none') }, gland);
       if (w) { e.setAttribute('data-cc', w.c); var t = mk('title', {}, e); t.textContent = w.n; }
       // from far off, tiny islands clot into a black scribble: leave them out until the visitor zooms in
       var far = f; if (f.geometry.type === 'MultiPolygon') { var ps = f.geometry.coordinates.map(function (p) { return { p: p, a: d3.geoArea({ type: 'Polygon', coordinates: p }) }; }).sort(function (x, y) { return y.a - x.a; }); far = { type: 'MultiPolygon', coordinates: ps.filter(function (x, j) { return !j || x.a > .0011; }).map(function (x) { return x.p; }) }; }
-      return { f: f, far: far, e: e, w: w, a: d3.geoArea(f), c: w && w.ll ? w.ll : d3.geoCentroid(f) };
+      var mid = w && w.ll ? w.ll : d3.geoCentroid(f);
+      return { f: f, far: far, e: e, w: w, a: d3.geoArea(f), c: mid, rad: reach(f, mid) };
     });
     var have = {}; shapes.forEach(function (s2) { if (s2.w) have[s2.w.c] = 1; });
-    var dots = W.countries.filter(function (w) { return w.p && w.ll && !have[w.c]; }).map(function (w) {  // small priced places with no shape at this scale (Malta)
-      var e = mk('circle', { r: 5, class: 'tdot priced', 'data-cc': w.c }, gdots); var t = mk('title', {}, e); t.textContent = w.n; return { w: w, e: e };
+    var dots = W.countries.filter(function (w) { return w.ll && !have[w.c]; }).map(function (w) {  // small places with no shape at this scale (Malta): priced ones always show, the rest once you are close or have picked them
+      var e = mk('circle', { r: 5, class: 'tdot' + (w.p ? ' priced' : ''), 'data-cc': w.c }, gdots); var t = mk('title', {}, e); t.textContent = w.n; return { w: w, e: e };
     });
     // names: biggest places first; a name shows once its place would be big enough on screen to carry it
-    var labs = shapes.filter(function (s2) { return s2.w; }).concat(dots.map(function (d) { return { w: d.w, a: 0.00002, c: d.w.ll, dot: 1 }; }))
+    var labs = shapes.filter(function (s2) { return s2.w; }).concat(dots.map(function (d) { return { w: d.w, a: 0.00002, c: d.w.ll, dot: d }; }))
       .sort(function (a, b) { return b.a - a.a; }).map(function (s2) {
         var t = mk('text', { class: 'tlab' + (s2.w.p ? ' priced' : '') }, glab); t.textContent = short(s2.w.n); t.style.display = 'none';
         return { s: s2, t: t, wd: short(s2.w.n).length * 6.6 + 6 };
@@ -333,10 +341,11 @@
     function labels() {
       if (z < 1.25) { labs.forEach(function (l) { if (l.on) { l.t.style.display = 'none'; l.on = 0; } }); return; }
       var c = [-rot[0], -rot[1]], taken = [], px = R * z, k = 400 / svg.getBoundingClientRect().width, fs = Math.max(10, Math.min(24, 12 * k)), lim = 900 * k * k;
+      labs.sort(function (a, b) { return (b.s.w.c === selected) - (a.s.w.c === selected) || b.s.a - a.s.a; });   // the picked place gets its name first
       for (var i = 0; i < labs.length; i++) {
         var l = labs[i], show = false, p = null;
-        if (d3.geoDistance(l.s.c, c) < 1.35 && (l.s.a * px * px > lim || (l.s.dot && z > 5) || (l.s.w.p && l.s.a * px * px > lim * .35))) {
-          p = proj(l.s.c);
+        if (d3.geoDistance(l.s.c, c) < 1.35 && (l.s.a * px * px > lim || l.s.w.c === selected || (l.s.dot && z > 5) || (l.s.w.p && l.s.a * px * px > lim * .35))) {
+          p = proj(l.s.c); var big = (l.s.dot ? l.s.dot.rad || 0 : Math.sqrt(l.s.a / Math.PI)) * px; if (p && l.s.w.c === selected && big < 26) p[1] += Math.max(9, big) + fs;   // a tiny place: its name goes under it, not over it
           var w2 = l.wd * fs / 11 / 2, h2 = fs * .62;
           if (p && [[-w2, -h2], [w2, -h2], [-w2, h2], [w2, h2]].every(function (o) { return Math.hypot(p[0] + o[0] - 200, p[1] + o[1] - 200) < 194; })) {  // whole name inside the round window
             var box = [p[0] - w2, p[1] - h2, p[0] + w2, p[1] + h2];
@@ -354,14 +363,18 @@
       pend = requestAnimationFrame(function () { pend = 0; paint(); });
     }
     function paint() {
-      proj.rotate(rot).scale(R * z).precision(quick ? 2 : z > 2 ? 0.3 : 0.6);
-      glint.style.display = z > 1.3 ? 'none' : ''; 
+      proj.rotate(rot).scale(R * z).precision(quick ? 2 : z > 2 ? 0.3 : 0.6).clipExtent(z > 2 ? [[-60, -60], [460, 460]] : null);
+      glint.style.display = z > 1.2 ? 'none' : '';
       grat.setAttribute('d', quick ? '' : path(gratData) || '');
       var all = [];
-      for (var i = 0; i < shapes.length; i++) { var dd = path(z < 1.3 || quick ? shapes[i].far : shapes[i].f) || ''; shapes[i].e.setAttribute('d', dd); all.push(dd); }
+      var mid = [-rot[0], -rot[1]], view = Math.asin(Math.min(1, 1.5 / z));
+      for (var i = 0; i < shapes.length; i++) {
+        var sh = shapes[i], g = z < 1.3 || quick ? sh.far : z > 3 && sh.hi ? sh.hi : sh.f, dd = !g || (z > 2 && d3.geoDistance(sh.c, mid) > view + sh.rad) ? '' : path(g) || '';
+        if (dd !== sh.d) { sh.e.setAttribute('d', dd); sh.d = dd; } all.push(dd);
+      }
       coast.setAttribute('d', all.join(''));   // the thick ink coast lies under the countries, so only its outer edge shows
       var c = [-rot[0], -rot[1]];
-      dots.forEach(function (d) { var on = d3.geoDistance(d.w.ll, c) < 1.45, p = proj(d.w.ll); d.e.setAttribute('cx', p[0]); d.e.setAttribute('cy', p[1]); d.e.setAttribute('r', Math.min(9, 4 + z)); d.e.style.display = on ? '' : 'none'; });
+      dots.forEach(function (d) { var on = d3.geoDistance(d.w.ll, c) < 1.45, p = proj(d.w.ll); d.e.setAttribute('cx', p[0]); d.e.setAttribute('cy', p[1]); d.e.setAttribute('r', Math.min(9, 4 + z)); d.e.style.display = on && !(d.rad && d.rad * R * z > 10 && z > 3) && (d.w.p || z > 5 || d.w.c === selected) ? '' : 'none'; });
       paintPlane();
       if (!quick) labels(); else if (!wasQuick) hideLabels();
       wasQuick = quick;
@@ -377,7 +390,7 @@
     for (var ti = 0; ti < 14; ti++) TD.push(mk('circle', { r: 4.2, class: 'ttrail' }, trail));
     function paintPlane() {
       var c = [-rot[0], -rot[1]], k = leg ? leg.k : 1, here = leg ? leg.i(k) : jetAt, on = d3.geoDistance(here, c) < 1.5, p = proj(here);
-      gfly.style.display = '';
+      gfly.style.display = root.classList.contains('picked') ? 'none' : ''; if (root.classList.contains('picked')) return;   // never parked on the country somebody picked
       TD.forEach(function (d, j) {
         var u = (j + .5) / TD.length, q2 = leg && u < k - .06 ? leg.i(u) : null, vis = q2 && d3.geoDistance(q2, c) < 1.5; d.style.display = vis ? '' : 'none';
         if (vis) { var t2 = lift(proj(q2), u); d.setAttribute('cx', t2[0]); d.setAttribute('cy', t2[1]); }
@@ -420,7 +433,7 @@
       cancelAnimationFrame(raf);
       raf = requestAnimationFrame(function step() {
         var moving = false;
-        if (Math.abs(vel[0]) > 0.02 || Math.abs(vel[1]) > 0.02) { rot[0] += vel[0]; rot[1] = Math.max(-TILT, Math.min(TILT, rot[1] + vel[1])); vel[0] *= 0.93; vel[1] *= 0.93; moving = true; }
+        if (Math.abs(vel[0]) * z > 0.02 || Math.abs(vel[1]) * z > 0.02) { rot[0] += vel[0]; rot[1] = tilt(rot[1] + vel[1]); vel[0] *= 0.93; vel[1] *= 0.93; moving = true; }
         if (moving) paint();
         if (moving && visible && !document.hidden) raf = requestAnimationFrame(step);
       });
@@ -428,17 +441,66 @@
     function clampZ(v) { return Math.max(ZMIN, Math.min(ZMAX, v)); }
     function fly(ll, ms, zt) {          // turn (and zoom) smoothly to a place; jumps when the visitor asked for less motion
       idle = false; vel = [0, 0]; cancelAnimationFrame(raf); stopHint();
-      var a = rot.slice(), b = [-ll[0], Math.max(-TILT, Math.min(TILT, -ll[1]))], z0 = z, z1 = zt ? clampZ(zt) : z;
+      var z0 = z, z1 = zt ? clampZ(zt) : z, a = rot.slice(), b = [-ll[0], tilt(-ll[1], z1)];
       var d = ((b[0] - a[0]) % 360 + 540) % 360 - 180; b[0] = a[0] + d;
       if (!ms || REDUCED) { rot = b; z = z1; paint(); return; }
-      var t0 = performance.now();
+      // between two close-ups, pull back far enough to see both, then go in; going in, turn first and zoom second; going out, the other way round
+      var far = d3.geoDistance([-a[0], -a[1]], ll), both = Math.max(1, .8 / Math.max(.01, Math.sin(Math.min(1.5, far)))), dip = Math.max(0, Math.log(Math.min(z0, z1) / both));
+      var t0 = performance.now(), into = z1 > z0 * 1.5, outof = z0 > z1 * 1.5;
+      function ease(k) { k = Math.max(0, Math.min(1, k)); return k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; }
       raf = requestAnimationFrame(function step(t) {
-        var k = Math.min(1, (t - t0) / ms), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
-        rot = [a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e]; z = z0 * Math.pow(z1 / z0, e); paint();
+        var k = Math.max(0, Math.min(1, (t - t0) / ms)), e = ease(dip ? (k - .15) / .7 : into ? k / .65 : outof ? (k - .3) / .7 : k), ez = ease(into && !dip ? (k - .2) / .8 : outof && !dip ? k / .8 : k);
+        rot = [a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e]; z = Math.max(1, z0 * Math.pow(z1 / z0, ez) * Math.exp(-dip * Math.sin(Math.PI * k))); paint();
         if (k < 1) raf = requestAnimationFrame(step);
       });
     }
-    function zoomBy(f) { stopHint(); idle = false; cancelAnimationFrame(raf); vel = [0, 0]; z = clampZ(z * f); draw(); }
+    function zoomBy(f) { stopHint(); idle = false; cancelAnimationFrame(raf); vel = [0, 0]; z = clampZ(z * f); rot[1] = tilt(rot[1]); if (z > 3) detail(); draw(); }
+    // one country: the middle of its main land and the zoom that fills the globe's face with it. Far-off parts (Alaska, French Guiana) are left out
+    var fits = {};
+    function xyz(p) { var a = p[0] * Math.PI / 180, b = p[1] * Math.PI / 180; return [Math.cos(b) * Math.cos(a), Math.cos(b) * Math.sin(a), Math.sin(b)]; }
+    function lonlat(v) { return [Math.atan2(v[1], v[0]) * 180 / Math.PI, Math.asin(Math.max(-1, Math.min(1, v[2] / Math.hypot(v[0], v[1], v[2])))) * 180 / Math.PI]; }
+    function round(pts) {                 // the middle of the smallest circle round these points, and how big it is
+      var c = [0, 0, 0], far = null, i, j, m;
+      pts.forEach(function (p) { c[0] += p[0]; c[1] += p[1]; c[2] += p[2]; });
+      for (i = 0; i < 160; i++) {
+        var l = Math.hypot(c[0], c[1], c[2]); c = [c[0] / l, c[1] / l, c[2] / l]; m = 2;
+        for (j = 0; j < pts.length; j++) { var q2 = c[0] * pts[j][0] + c[1] * pts[j][1] + c[2] * pts[j][2]; if (q2 < m) { m = q2; far = pts[j]; } }
+        var st = 1 / (i + 2); if (i < 159) c = [c[0] + (far[0] - c[0]) * st, c[1] + (far[1] - c[1]) * st, c[2] + (far[2] - c[2]) * st];
+      }
+      return { ll: lonlat(c), r: Math.acos(Math.min(1, m)) };
+    }
+    function fitCountry(w) {
+      if (fits[w.c]) return fits[w.c];
+      var sh = null; shapes.forEach(function (s2) { if (s2.w === w) sh = s2; });
+      var f = sh && (sh.f || sh.hi);
+      if (!f) return { ll: w.ll, z: 24, guess: 1 };
+      var ps = (f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates).map(function (p) { return { a: d3.geoArea({ type: 'Polygon', coordinates: p }), b: round(p[0].map(xyz)), p: p[0] }; }).sort(function (x, y) { return y.a - x.a; });
+      var m = ps[0], keep = ps.filter(function (x) { var d = d3.geoDistance(x.b.ll, m.b.ll); return x === m || d < m.b.r * 1.6 || (x.a > m.a * .25 && d < 1); });
+      var b = round([].concat.apply([], keep.map(function (x) { return x.p; })).map(xyz));
+      return (fits[w.c] = { ll: b.ll, z: clampZ(Math.max(1.25, .84 / Math.sin(Math.min(1.5, b.r)))) });
+    }
+    function country(w, jump) {
+      hot = null; clearTimeout(jetT); mark(); detail();
+      var f = fitCountry(w), c = [-rot[0], -rot[1]]; aim = f.guess ? w : null;
+      fly(f.ll, jump ? 0 : 1100 + 500 * Math.min(1, d3.geoDistance(c, f.ll)), f.z);
+    }
+    // finer coastlines, and shapes for the smallest places, arrive only once somebody uses the globe
+    var asked = false, aim = null;
+    function detail() {
+      if (asked || !gs) return; asked = true;
+      fetch(gs.getAttribute('data-globe').replace('110m', '50m')).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (t50) {
+        topojson.feature(t50, t50.objects.countries).features.forEach(function (f) {
+          var w = whose(f), sh = null, dot = null;
+          shapes.forEach(function (s2) { if (w ? s2.w === w : !s2.w && s2.f && s2.f.properties.name === f.properties.name) sh = s2; });
+          if (sh) { sh.hi = f; sh.rad = Math.max(sh.rad, reach(f, sh.c)); return; }
+          var e = mk('path', { class: 'tc' + (w && w.p ? ' priced' : '') + (w ? '' : ' none') }, gland), c = w && w.ll ? w.ll : d3.geoCentroid(f);
+          if (w) { e.setAttribute('data-cc', w.c); var t = mk('title', {}, e); t.textContent = w.n; }
+          sh = { f: null, far: null, hi: f, e: e, w: w, a: d3.geoArea(f), c: c, rad: reach(f, c) }; shapes.push(sh);
+          dots.forEach(function (d) { if (d.w === w) dot = d; }); if (dot) dot.rad = Math.min(sh.rad, Math.sqrt(sh.a / Math.PI));
+        });
+        mark(); draw(); if (aim && aim.c === selected) country(aim);   // a tiny place was picked before its shape was here: settle on the real thing
+      }).catch(function () {});
+    }
     // a region's shapes: centre and the zoom that fits them on the globe's face
     var regFit = {};
     function fitRegion(r) {
@@ -455,21 +517,21 @@
     }
     var jetT = 0;
     function flyRegion(r) {
-      var f = fitRegion(r); if (!f) return; hot = r; mark(); react(2600); bring(svg.parentNode, true); clearTimeout(jetT);
+      var f = fitRegion(r); if (!f) return; hot = r; mark(); react(2600); bring(svg.parentNode, true); clearTimeout(jetT); detail();
       var ms = spinTo(f.ll, f.z), to = SEA[r] || f.ll;
       if (ms) jetT = setTimeout(function () { if (hot === r) jetTo(to); }, ms * .62); else jetTo(to);
     }
     function spinTo(ll, zt) {            // once all the way round (and a bit more, to reach the place), then zoom in; returns how long it takes
       if (REDUCED) { fly(ll, 0, zt); return 0; }
       idle = false; vel = [0, 0]; cancelAnimationFrame(raf); stopHint();
-      var a = rot.slice(), z0 = z, z1 = clampZ(zt), tilt = Math.max(-TILT, Math.min(TILT, -ll[1])), d = ((-ll[0] - a[0]) % 360 + 540) % 360 - 180;
+      var a = rot.slice(), z0 = z, z1 = clampZ(zt), tl = tilt(-ll[1], z1), d = ((-ll[0] - a[0]) % 360 + 540) % 360 - 180;
       var turn = d + (d < 0 ? -360 : 360), ms = 1500 + Math.abs(turn) * 1.8, t0 = 0;
       function ease(k) { return k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2; }
       raf = requestAnimationFrame(function step(t) {
         if (!t0) t0 = t; var k = Math.min(1, (t - t0) / ms), e = ease(k);
-        rot = [a[0] + turn * e, a[1] + (tilt - a[1]) * e];
+        rot = [a[0] + turn * e, a[1] + (tl - a[1]) * e];
         z = k < .25 ? z0 * Math.pow(1 / z0, ease(k / .25)) : k < .6 ? 1 : Math.pow(z1, ease((k - .6) / .4));
-        if (k === 1) { rot[0] = -ll[0]; z = z1; }
+        if (k === 1) { rot = [-ll[0], tl]; z = z1; }
         quick = k < .9; paint(); quick = false; if (k < 1) raf = requestAnimationFrame(step);
       });
       return ms;
@@ -487,24 +549,24 @@
     var tipT = 0;
     function hideTip() { clearTimeout(tipT); tip.hidden = true; }
     function hitAt(x, y) { var t = document.elementFromPoint(x, y), cc = t && t.getAttribute && t.getAttribute('data-cc'); return cc && BYCC[cc] ? BYCC[cc] : null; }
-    // pointers: one drags to spin, two pinch to zoom; a tap flies to the region, a second tap on the same place picks it
+    // pointers: one drags to spin, two pinch to zoom; a tap on a country picks it and zooms right in
     var pts = {}, down = null, last = null, moved = 0, pinch = null;
     function n() { return Object.keys(pts).length; }
     function pdist() { var k = Object.keys(pts), a = pts[k[0]], b = pts[k[1]]; return Math.hypot(a[0] - b[0], a[1] - b[1]); }
     svg.addEventListener('pointerdown', function (e) {
       stopHint(); pts[e.pointerId] = [e.clientX, e.clientY]; idle = false; vel = [0, 0]; cancelAnimationFrame(raf);
       try { svg.setPointerCapture(e.pointerId); } catch (x) {}
-      svg.classList.add('grab'); root.classList.add('tused');
+      svg.classList.add('grab'); root.classList.add('tused'); detail();
       if (n() === 2) { pinch = { d: pdist(), z: z }; down = null; moved = 99; return; }
       down = last = [e.clientX, e.clientY, e.timeStamp]; moved = 0;
     });
     svg.addEventListener('pointermove', function (e) {
       if (pts[e.pointerId]) pts[e.pointerId] = [e.clientX, e.clientY];
-      if (pinch && n() >= 2) { z = clampZ(pinch.z * pdist() / Math.max(1, pinch.d)); tip.hidden = true; draw(); return; }
+      if (pinch && n() >= 2) { z = clampZ(pinch.z * pdist() / Math.max(1, pinch.d)); rot[1] = tilt(rot[1]); tip.hidden = true; draw(); return; }
       if (!down) { if (e.pointerType === 'mouse') tipFor(hitAt(e.clientX, e.clientY), e.clientX, e.clientY); return; }
       var k = 90 / (R * z) * (400 / svg.getBoundingClientRect().width), dx = e.clientX - last[0], dy = e.clientY - last[1];
       moved += Math.abs(dx) + Math.abs(dy); if (moved > 8) tip.hidden = true;
-      rot[0] += dx * k; rot[1] = Math.max(-TILT, Math.min(TILT, rot[1] - dy * k));
+      rot[0] += dx * k; rot[1] = tilt(rot[1] - dy * k);
       var dt = Math.max(8, e.timeStamp - last[2]); vel = [dx * k * 16 / dt, -dy * k * 16 / dt];
       last = [e.clientX, e.clientY, e.timeStamp]; draw();
     });
@@ -517,9 +579,7 @@
       vel = [0, 0];
       var w = hitAt(e.clientX, e.clientY); if (!w) { tip.hidden = true; return; }
       tipFor(w, e.clientX, e.clientY); clearTimeout(tipT); tipT = setTimeout(hideTip, 2200);
-      var f = w.r ? fitRegion(w.r) : null;
-      if (f && (hot !== w.r || z < f.z * 0.8)) flyRegion(w.r);      // first tap: go to its part of the world
-      else choose(w, 'globe');                                       // close enough already: pick it
+      choose(w, 'globe');
     }
     svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
     svg.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse' && !down) tip.hidden = true; });
@@ -530,27 +590,27 @@
     }, { passive: false });
     svg.addEventListener('keydown', function (e) {
       var st = { ArrowLeft: [-12, 0], ArrowRight: [12, 0], ArrowUp: [0, -10], ArrowDown: [0, 10] }[e.key];
-      if (st) { stopHint(); idle = false; vel = [0, 0]; rot[0] += st[0] / z; rot[1] = Math.max(-TILT, Math.min(TILT, rot[1] + st[1] / z)); draw(); e.preventDefault(); return; }
+      if (st) { stopHint(); idle = false; vel = [0, 0]; rot[0] += st[0] / z; rot[1] = tilt(rot[1] + st[1] / z); draw(); e.preventDefault(); return; }
       if (e.key === '+' || e.key === '=') { zoomBy(1.4); e.preventDefault(); return; }
       if (e.key === '-' || e.key === '_') { zoomBy(1 / 1.4); e.preventDefault(); return; }
       if (e.key === 'Enter' || e.key === ' ') {
         var c = [-rot[0], -rot[1]], hit = null;
-        shapes.forEach(function (s2) { if (!hit && s2.w && d3.geoContains(s2.f, c)) hit = s2.w; });
+        shapes.forEach(function (s2) { if (!hit && s2.w && d3.geoContains(s2.hi || s2.f, c)) hit = s2.w; });
         if (hit) choose(hit, 'globe'); e.preventDefault();
       }
     });
-    function world() { hot = null; clearTimeout(jetT); react(); mark(); hideTip(); fly([-rot[0], -rot[1]], 600, 1); }
+    function world() { hot = null; clearTimeout(jetT); react(); mark(); hideTip(); fly([-rot[0], -rot[1]], z > 6 ? 1000 : 600, 1); }
     var zb = svg.parentNode.querySelector('.tzoom');
     if (zb) zb.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b || b.hasAttribute('data-lti-pause')) return;
-      if (b.classList.contains('tzin')) zoomBy(1.6);
-      else if (b.classList.contains('tzout')) zoomBy(1 / 1.6);
+      if (b.classList.contains('tzin')) { detail(); zoomBy(1.6); }
+      else if (b.classList.contains('tzout')) zoomBy(z > 6 ? 1 / 2.5 : 1 / 1.6);
       else { world(); root.querySelectorAll('.treg').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); }); showList(''); }
     });
     paint();
     return {
-      fly: fly, select: function (cc) { selected = cc; mark(); hideTip(); }, region: function (r) { hot = r; mark(); }, flyRegion: function (r) { hideTip(); flyRegion(r); }, world: world,
-      peek: function (w) { if (w.ll) { hot = null; clearTimeout(jetT); react(); selected = w.c; mark(); fly(w.ll, 500); jetTo([w.ll[0] - 7, w.ll[1] + 5]); } }
+      fly: fly, country: country, out: function () { aim = null; if (z > 1.05) fly([-rot[0], -rot[1]], 800, 1); }, select: function (cc) { selected = cc; mark(); hideTip(); }, region: function (r) { hot = r; mark(); }, flyRegion: function (r) { hideTip(); flyRegion(r); }, world: world,
+      peek: function (w) { if (w.ll) { hot = null; clearTimeout(jetT); react(); selected = w.c; mark(); fly(w.ll, z > 3 ? 900 : 500, z > 3 ? 2 : 0); detail(); jetTo([w.ll[0] - 7, w.ll[1] + 5]); } }
     };
   }
   // the scene around the globe: a stand, a sign, a traveller and Lefty. Decoration only: no words a screen reader needs, no taps
@@ -566,7 +626,8 @@
     var gb = root.querySelector('.tgb');
     if (gb) { var lf = document.createElement('span'); lf.className = 'tgbl'; lf.setAttribute('aria-hidden', 'true'); lf.innerHTML = pals('lefty'); gb.insertBefore(lf, gb.querySelector('.tgbv')); }
     var duo = document.createElement('div'); duo.className = 'tduo'; duo.setAttribute('aria-hidden', 'true'); duo.innerHTML = pals('lee');   // Lee waits on the ticket once a place is picked
-    picked.parentNode.insertBefore(duo, picked);
+    var s1 = root.querySelector('.ts1'), lc = root.querySelector('.tlistc');   // the globe stays when a place is picked, with the ticket right under it (beside it on a laptop)
+    s1.insertBefore(picked, lc); s1.insertBefore(duo, picked);
     if (!REDUCED && 'IntersectionObserver' in window) {   // the cartoon loops, but only on screen, and one button stops it all
       var loops = [svg.parentNode, duo].concat(lf ? [lf] : []), seen = [], stopped = false, zp = document.createElement('button');
       var setLoops = function () { loops.forEach(function (l, i) { l.classList.toggle('on', !!seen[i] && !stopped); });
@@ -583,7 +644,7 @@
   if (svg && window.d3 && d3.geoOrthographic && window.topojson && gs) {
     fetch(gs.getAttribute('data-globe')).then(function (r) { return r.json(); }).then(function (topo) {
       globe = makeGlobe(topo);
-      var w = place(s.to); if (w && w.ll) { globe.select(w.c); globe.fly(w.ll, 0); }
+      var w = place(s.to); if (w && w.ll) { globe.select(w.c); globe.country(w, true); }
     }).catch(function () { root.classList.add('noglobe'); });
   } else root.classList.add('noglobe');
 

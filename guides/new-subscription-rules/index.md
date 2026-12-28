@@ -37,7 +37,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Updated 26 Dec 2026
 
-Not tried at home yet · Checked 27 Dec
+Not tried at home yet · Checked 28 Dec
 
 [The prompt](https://lefttoit.com/guides/new-subscription-rules/#what-do-i-paste-into-my-assistant)
 

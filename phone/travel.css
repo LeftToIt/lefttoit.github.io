@@ -57,8 +57,8 @@ html:not(.js) .ts2{display:none}
 .tmore summary{font-weight:800;cursor:pointer;padding:8px 0;min-height:44px;box-sizing:border-box}
 .thome{font-weight:800;margin:0}
 
-/* step 2: appears once a place is picked; step 1 folds away */
-.tw.picked .ts1{display:none}
+/* step 2: appears once a place is picked. The globe stays; on phones the search and regions make way for the answer until Change is tapped */
+@media (max-width:859px){.tw.picked .ts1 :is(.tfind,.tregs,.tlistc,.tnojs){display:none!important}}
 .tw:not(.picked) .ts2,.tw.on:not(.picked) .tout{display:none}
 .tpicked{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;font-size:20px}
 .tpicked b{font:900 22px/1.1 Plus Jakarta Sans,system-ui,sans-serif}
@@ -353,3 +353,12 @@ html :is(body,#ts#ts#ts) main .tglobe{border-top:0}
 .tduo{display:none}
 .tw.picked .tduo{display:block;position:relative;height:88px;margin:0 0 -3px;pointer-events:none}
 .tduo .tlee{right:22%;bottom:0;width:60px;aspect-ratio:330/484;transform:scaleX(-1)}
+
+/* a picked place: the ticket sits right under the globe on phones, and beside it under the search on laptops */
+.ts1 .tpicked{grid-area:pick}
+.tw:not(.noglobe).picked .tduo{display:none}
+html :is(body,#ts#ts#ts) main .ts1 .tpicked:not([hidden]){margin-top:14px}
+@media (min-width:860px){
+ html :is(body,#ts#ts#ts) main .tw .lti-steps .ts1{grid-template-areas:"find globe" "regs globe" "pick globe" "list globe" ". globe"}
+ .ts1 .tduo{display:none!important}
+}

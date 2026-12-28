@@ -37,7 +37,7 @@ Open: [Muse](https://muse.ai/)
 
 Updated 27 Dec 2026
 
-Not tried at home yet · Checked 27 Dec
+Not tried at home yet · Checked 28 Dec
 
 GOV.UK calls the calculators it lists free and anonymous if you want to use them yourself. Sharing your answers with an assistant is your choice. Sources: [GOV.UK, Benefits calculators](https://www.gov.uk/benefits-calculators) and [Warm Home Discount](https://www.gov.uk/the-warm-home-discount-scheme), checked 22 Dec 2026.
 

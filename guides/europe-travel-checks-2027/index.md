@@ -37,7 +37,7 @@ Open: [Muse](https://muse.ai/)
 
 Updated 26 Dec 2026
 
-Not tried at home yet · Checked 27 Dec
+Not tried at home yet · Checked 28 Dec
 
 An AI assistant is an app you chat to, such as Muse or ChatGPT. Paste the prompt on this page into one, answer its questions, and it checks your dates. You renew and book yourself.
 

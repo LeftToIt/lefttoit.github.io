@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/house/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # Energy house: try solar, a battery or a heat pump
 
@@ -62,8 +62,8 @@ Rough figures for a typical home, not a quote.
 - Smart plugs that show what things use: about £12 each. [TP-Link Tapo shop](https://uk.store.tapo.com/products/smarthome-tapo-p110-smart-plug-energy-monitoring) 26 Dec 2026
 - Octopus tariffs, for each of the 14 regions. The January price of Flux is our estimate. [Octopus Energy's public price list](https://octopus.energy/tariffs/) 27 Dec 2026
 - E.ON Next and EDF tariffs, for each of the 14 regions. [Their public price lists](https://eonnext.com/smartsaver) 27 Dec 2026
-- Average prices for the other tariffs for electric cars. [MoneySavingExpert](https://www.moneysavingexpert.com/utilities/ev-energy-tariffs/) 27 Dec 2026
-- 100Green Tide Smart and Good Energy Heat Pump prices. [Sunsave, who list them](https://www.sunsave.energy/solar-panels-advice/batteries/tariffs) 22 Dec 2026
+- Good Energy EV Charge, for each of the 14 regions. [Good Energy's price sheet](https://www.goodenergy.co.uk/tariff-information-labels/) 27 Dec 2026
+- Utility Warehouse EV Value from January 2027, for each of the 14 regions. [Utility Warehouse's price sheet](https://uw.co.uk/legal/terms-conditions/energy-tariff-information) 27 Dec 2026
 - Heat pumps turned down for a while: rooms cooled by 0.3 degrees on average. [Nesta, a small trial in 12 homes](https://www.nesta.org.uk/report/automating-heat-pump-flexibility-results-from-a-pilot/) 14 Sep 2023
 - A smart meter is free from your supplier. [Ofgem](https://www.ofgem.gov.uk/getting-smart-meter) 26 Dec 2026
 - No VAT on fitting panels, batteries and heat pumps until 31 March 2027, then 5%. [GOV.UK](https://www.gov.uk/guidance/vat-rates-on-different-goods-and-services) 26 Dec 2026

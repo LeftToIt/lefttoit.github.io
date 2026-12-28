@@ -45,7 +45,7 @@ Ad Expedia link **[expedia.com/affiliate/XVP12sc](https://expedia.com/affiliate/
 
 Updated 27 Dec 2026
 
-Not tried at home yet · Checked 27 Dec
+Not tried at home yet · Checked 28 Dec
 
 "Rated 8+" means a guest score of 8 or more out of 10. Scores on two sites can differ, so the prompt asks which site each one comes from.
 
