@@ -1,0 +1,56 @@
+/* Moving pictures on pages and lists. Works with pics.py and pics.js. */
+@font-face{font-family:LTIWords;src:url(words.ttf);font-weight:800;font-display:block}
+[data-pic]{display:block;background:#FFECAA;overflow:hidden;line-height:0;flex:none}
+[data-pic]>canvas{width:100%;height:100%;display:block}
+/* a page's own picture */
+.lti-pic{position:relative;min-width:0;margin:18px 0 24px;border:3px solid #17161C;border-radius:20px;overflow:hidden;box-shadow:0 5px 0 #17161C}
+.lti-pic>[data-pic]{height:112px;cursor:pointer}
+html :is(body,#hl#hl#hl) main button.lti-picp{position:absolute;right:0;bottom:0;width:44px!important;height:44px!important;min-height:44px!important;min-width:0!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;transform:none!important;cursor:pointer}
+.lti-picp::before{content:"";position:absolute;right:7px;bottom:7px;width:26px;height:26px;border-radius:50%;background:#17161C}
+.lti-picp::after{content:"";position:absolute;right:15px;bottom:14px;width:4px;height:12px;box-sizing:content-box;border:solid #FFD23F;border-width:0 3px;margin:0}
+.lti-picp[data-on="1"]::after{width:0;height:0;border-style:solid;border-color:transparent transparent transparent #FFD23F;border-width:6px 0 6px 10px;right:14px}
+.lti-picp:focus-visible{outline:3px solid #17161C;outline-offset:-3px}
+.lti-picht>:last-child{margin-bottom:0}
+html :is(body,#hl#hl) main .lti-picht>h1+p{margin-top:8px}
+/* the small figure on the prompt box steps aside for the picture above it */
+html :is(body,#hl#hl) main.lti-guide:has(>.lti-pic) .lti-ai-rows::after{display:none}
+html :is(body,#hl#hl) main.lti-guide:has(>.lti-pic) .lti-ai>:is(.lti-action-h,.lti-ai-flag){padding-right:0}
+/* picture cards */
+html :is(body,#hl#hl) main .lti-pcs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}
+.lti-pcs>li{min-width:0}
+html :is(body,#hl#hl#hl) main a.lti-job.lti-pc{gap:0;min-height:0;margin:0;padding:0 0 13px!important;overflow:hidden;border-radius:20px!important}
+.lti-pcp{height:116px;border-bottom:3px solid #17161C;margin-bottom:10px;border-radius:16px 16px 0 0}
+html :is(body,#hl#hl#hl) main a.lti-pc h3{margin:0!important;padding:0 12px;font-size:17px!important;line-height:1.2;font-weight:800;letter-spacing:-.01em;overflow-wrap:break-word}
+html :is(body,#hl#hl#hl) main a.lti-pc p{margin:4px 0 0!important;padding:0 12px;font-size:15px!important;line-height:1.3}
+/* small picture beside a row */
+.lti-pct{width:88px;height:64px;border:2.5px solid #17161C;border-radius:14px;box-sizing:border-box}
+html :is(body,#hl#hl) main a.g.lti-gp{display:flex!important;align-items:center;gap:14px}
+.lti-gt{min-width:0;flex:1}
+html :is(body,#hl#hl) main .sk-group>summary:has(>.lti-pct){display:flex;align-items:center;gap:14px;padding:10px 0}
+.sk-group>summary>.lti-pct~h2{flex:1;min-width:0}
+html :is(body,#hl#hl) main summary.lti-catp{display:flex;align-items:center;gap:14px}
+.lti-skc{overflow:hidden}
+.lti-skp{height:104px;margin:-16px -16px 10px;border-bottom:3px solid #17161C}
+.lti-ezp{overflow:hidden}
+.lti-ezs{height:104px;margin:-14px -16px 12px;width:calc(100% + 32px);max-width:none!important;align-self:stretch;justify-self:stretch;grid-column:1/-1;border-bottom:3px solid #17161C}
+/* home: the four checks that need no AI */
+html :is(body,#hl#hl#hl) main .lti-v2tools:has(.lti-vp){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;align-items:stretch}
+.lti-v2tools:has(.lti-vp)>b{grid-column:1/-1}
+html :is(body,#hl#hl#hl) main .lti-v2tools a.lti-vp{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0 0 10px!important;margin:0;background:#fff!important;color:#17161C!important;border:3px solid #17161C!important;border-radius:18px;box-shadow:0 5px 0 #17161C!important;overflow:hidden;text-align:left;text-decoration:none;font-weight:800;font-size:16px;line-height:1.2;min-height:0}
+html :is(body,#hl#hl#hl) main .lti-v2tools a.lti-vp::before{display:none!important}
+.lti-vpp{height:92px;border-bottom:3px solid #17161C;margin-bottom:9px}
+.lti-vp>span{padding:0 10px}
+@media(max-width:699px){html :is(body,#hl#hl) main .lti-pcs>li:last-child:nth-child(odd){grid-column:1/-1}}
+@media(max-width:339px){.lti-catp>.lti-pct.lti-pct{width:52px;height:46px}.lti-pct{width:68px;height:54px}}
+@media(min-width:700px){html :is(body,#hl#hl) main .lti-pcs{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 18px}.lti-pcp{height:140px}.lti-pic>[data-pic]{height:150px}html :is(body,#hl#hl#hl) main .lti-v2tools:has(.lti-vp){grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:1000px){
+ html :is(body,#hl#hl) main .lti-pcs{grid-template-columns:repeat(4,minmax(0,1fr))}.lti-pcp{height:150px}
+ html :is(body,#hl#hl) main>.lti-pich:not(#hl){grid-column:1/-1!important;max-width:none}
+ html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>.lti-pich+*{grid-column:1;grid-row:2/span 14}
+ .lti-skc{display:grid;grid-template-columns:260px minmax(0,1fr);column-gap:20px;grid-template-rows:auto auto 1fr}.lti-skc>*{grid-column:2}.lti-skc>.lti-skp{grid-column:1;grid-row:1/span 3;height:auto;min-height:150px;margin:-16px 0 -16px -16px;border-bottom:0;border-right:3px solid #17161C;position:relative}.lti-skp>canvas{position:absolute;inset:0}
+ .lti-pich{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:36px;align-items:center;margin-bottom:20px}.lti-pich>.lti-pic{margin:8px 0}
+ html :is(body,#hl#hl) main:is(.lti-guide,.sk-page):not(#hl)>.lti-pic{grid-column:1/span 3;margin:18px 0 20px}
+ .lti-pic>[data-pic]{height:190px}
+}
+@media(hover:hover){html :is(body,#hl#hl#hl) main a.lti-pc:hover{transform:translateY(-3px);box-shadow:0 8px 0 #17161C!important}}
+@media(prefers-reduced-motion:reduce){html :is(body,#hl#hl#hl) main a.lti-pc{transition:none!important}}

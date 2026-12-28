@@ -184,7 +184,7 @@ function human(P,o={}){const lk={...LOOK0,...(o.who||{})},ST=lk.style,SK=lk.skin
     if(o.sweat)for(let i=0;i<3;i++){const u=mod(t*1.6+i/3,1);at(-50-22*u,-78-20*sin(u*2.4)+i*14,()=>path('M0 -8C6 0 5 6 0 6C-5 6 -6 0 0 -8Z','#9be1ff',{lw:3,matt:1}),{s:.95*(1-u)+.25,r:-.8})}});
   if(P.front)far();if(o.mid)o.mid(hn,hf);near();if(o.fore)o.fore(hn,hf)}
 // ---- Lefty: the same pebble; arms start at the edge of the body and gloves are balls with a thumb
-// Lefty is LEFT-HANDED. Lefty always faces us, so Lefty's own left hand is the one on the RIGHT of the screen: rx,ry,hF,eF as drawn, but lx,ly,hN,eN once the drawing is flipped (dir -1). leftPose() below sorts that out.
+// Lefty is LEFT-HANDED (27 Dec 2026). Lefty always faces us, so Lefty's own left hand is the one on the RIGHT of the screen: rx,ry,hF,eF as drawn, but lx,ly,hN,eN once the drawing is flipped (dir -1). leftPose() below sorts that out.
 const LFT=window.LFT=[];const busy=(h,y,P)=>/point|grip/.test(h)?2:h!=='curl'||y<P.y-40?1:0;
 // clothes for the season: seasonOf(month 1-12). Winter: scarf. Summer: sunglasses. Spring and autumn: rain hat
 const seasonOf=m=>m===12||m<3?'winter':m<6?'spring':m<9?'summer':'autumn',SCARF=['#58c26b','#fff4d9'];
@@ -461,17 +461,17 @@ SCENES.wall={burst:4,w:840,h:560,label:'Lefty’s tool wall. Tap a tool to go to
 
 // The wall is a normal scene. The cards share one conductor: one picture at a time does its trick, so the page never jumps about all at once.
 const TC=[];
-function cardBox(b){const d=CARDS[b.dataset.toolToon];if(!d)return;const c=document.createElement('canvas'),x=c.getContext('2d'),o={b,c,t:TC.length*1.7,act:-99,seen:false,burst:0};c.setAttribute('aria-hidden','true');b.append(c);
+function cardBox(b){const d=CARDS[b.dataset.toolToon];if(!d)return;const c=document.createElement('canvas'),x=c.getContext('2d'),o={b,c,t:TC.length*1.7,act:-99,seen:false};c.setAttribute('aria-hidden','true');b.append(c);
  o.paint=()=>{if(!c.width)return;const k=c.height/240,W=c.width/k;cv=c;g0=g=x;CHK.length=HND.length=LFT.length=0;(window.FEET??=[]).length=0;x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;x.clearRect(0,0,c.width,c.height);x.scale(k,k);BASE=k;FC.length=0;d(o.t-o.act,o.t,W,W/2)};
  const size=()=>{const q=min(2,devicePixelRatio||1),w=Math.round(b.clientWidth*q),h=Math.round(b.clientHeight*q);if(w&&h&&(c.width!==w||c.height!==h)){c.width=w;c.height=h;o.paint()}};
- o.go=()=>{if(o.t-o.act<1.2)return;o.act=o.t;o.burst=3.6};const a=b.closest('a');a.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')o.go()});a.addEventListener('pointerdown',()=>o.go());a.addEventListener('focus',()=>{if(a.matches(':focus-visible'))o.go()});
+ o.go=()=>{if(PAUSED||o.t-o.act<1.2)return;o.act=o.t};const a=b.closest('a');a.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')o.go()});a.addEventListener('pointerdown',()=>o.go());a.addEventListener('focus',()=>{if(a.matches(':focus-visible'))o.go()});
  new ResizeObserver(size).observe(b);new IntersectionObserver(([e])=>{o.seen=e.isIntersecting;o.near=e.intersectionRatio>.6;o.mark()},{threshold:[0,.6]}).observe(b);b.classList.add('lti-loop');o.mark=()=>b.classList.toggle('on',o.seen&&!PAUSED);TC.push(o)}
 let cT=0,cW=0;
 function cards(now){const dt=min(.05,(now-cT)/1000||0);cT=now;cW-=dt;if(cW<=0&&!PAUSED){const L=TC.filter(o=>o.near&&o.t-o.act>4.5).sort((a,b)=>a.act-a.t-(b.act-b.t));if(L[0])L[0].go();cW=1.5}
- for(const o of TC){if(!o.seen)continue;if(PAUSED){if(o.burst<=0)continue;o.burst-=dt}else o.burst=0;o.t+=dt;o.paint()}requestAnimationFrame(cards)}
+ if(!PAUSED)for(const o of TC){if(!o.seen)continue;o.t+=dt;o.paint()}requestAnimationFrame(cards)}
 const start=()=>{document.querySelectorAll('[data-tool-wall]').forEach(b=>mount(b,'wall'));document.querySelectorAll('[data-tool-toon]').forEach(cardBox);
- const set=p=>{PAUSED=p;LIVE.forEach(o=>o.mark());TC.forEach(o=>o.mark());document.querySelectorAll('[data-lti-pause]').forEach(b=>{b.setAttribute('aria-pressed',String(p));b.setAttribute('aria-label',p?'Play the animations':'Pause the animations')})};
- document.querySelectorAll('[data-lti-pause]').forEach(b=>b.addEventListener('click',()=>set(!PAUSED)));set(matchMedia('(prefers-reduced-motion: reduce)').matches);
+ let byOS=false;const set=p=>{PAUSED=p;byOS=false;LIVE.forEach(o=>o.mark());TC.forEach(o=>o.mark());document.querySelectorAll('[data-lti-pause]').forEach(b=>{b.setAttribute('aria-pressed',String(p));b.setAttribute('aria-label',p?'Play the animations':'Pause the animations')})};
+ document.querySelectorAll('[data-lti-pause]').forEach(b=>b.addEventListener('click',()=>set(!PAUSED)));const M=matchMedia('(prefers-reduced-motion: reduce)');if(M.matches){set(true);byOS=true}else set(false);M.addEventListener('change',()=>{if(M.matches){if(!PAUSED){set(true);byOS=true}}else if(byOS)set(false)});
  window.TOOLTOONS={LIVE,TC,CARDS};if(!window.TOOLTOON_TEST){requestAnimationFrame(frame);requestAnimationFrame(cards)}};
 document.fonts.load('800 40px LTIWords','£Aa').finally(start);
 
