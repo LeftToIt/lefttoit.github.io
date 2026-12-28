@@ -1496,6 +1496,16 @@
      }
     },
     {
+     "id": "moz-once-10-24",
+     "label": "10GB",
+     "sub": "£108 in one payment · 24 months",
+     "values": {
+      "need": 10,
+      "paid": 108,
+      "months": 24
+     }
+    },
+    {
      "id": "moz-30-24",
      "label": "30GB",
      "sub": "£8 a month · 24 months",
@@ -1526,6 +1536,16 @@
      }
     },
     {
+     "id": "moz-once-30-24",
+     "label": "30GB",
+     "sub": "£120 in one payment · 24 months",
+     "values": {
+      "need": 30,
+      "paid": 120,
+      "months": 24
+     }
+    },
+    {
      "id": "moz-80-24",
      "label": "80GB",
      "sub": "£11 a month · 24 months",
@@ -1553,6 +1573,16 @@
       "need": 80,
       "now": 11.9,
       "months": 1
+     }
+    },
+    {
+     "id": "moz-once-100-24",
+     "label": "100GB",
+     "sub": "£132 in one payment · 24 months",
+     "values": {
+      "need": 100,
+      "paid": 132,
+      "months": 24
      }
     },
     {

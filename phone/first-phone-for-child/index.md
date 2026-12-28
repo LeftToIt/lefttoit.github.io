@@ -31,7 +31,7 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data, up to your contract length. 210 deals from 34 providers checked 27 Dec 2026.
+Cheapest deals we verified for your data, up to your contract length. 213 deals from 34 providers checked 27 Dec 2026.
 
 Cheapest verified offers |
 
@@ -43,7 +43,7 @@ Cheapest verified offers |
 
 £5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £71.40 over 12 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals)
 
-210 deals from 34 providers checked 27 Dec 2026.
+213 deals from 34 providers checked 27 Dec 2026.
 
 **How we compare prices**
 

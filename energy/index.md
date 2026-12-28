@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # Pay less for your energy
 
@@ -21,7 +21,7 @@ Your AI can check what January's energy price rise means for you. You decide.
 
 ## Copy this to your AI
 
-Use lefttoit.com/energy/ to check my energy costs. Find my usage and tariff in my email or bills, run the numbers, and tell me in one line what it means for me. If all you find is monthly or part-year figures, work out my yearly use and show me how. If the checker will not run, do the sums from the rates on the page. If I am on a fixed deal, tell me when it ends and any exit fee. If I am not, check fixed deals you can open and read today, and say whether any would cost less for my use than the newest price cap Ofgem has published, with its yearly cost, exit fee and the page you read. Take my region or postcode area from my bill, or ask me if you cannot find it, and check a fixed deal's price on the supplier's own page. Never guess a price or my usage. If you cannot read my email or a page, ask me to paste what you need. Check in with me before changing anything.
+Use lefttoit.com/energy/ to check my energy costs. Find my usage and tariff in my email or bills, run the numbers, and tell me in one line what it means for me. If all you find is monthly or part-year figures, work out my yearly use and show me how. If the checker will not run, do the sums from the rates on the page. If I am on a fixed deal, tell me when it ends and any exit fee. If I am not, check fixed deals you can open and read today, and say whether any would cost less for my use than the newest price cap Ofgem has published, with its yearly cost, exit fee and the page you read. Take my region or postcode area from my bill, or ask me if you cannot find it, and check a fixed deal's price on the supplier's own page. Never guess a price or my usage. If you cannot read my email or a page, ask me to paste what you need. Only read my emails and bills: do not send, move or delete any. Check in with me before changing anything.
 
 It works with any AI that can read your email and search the web: Muse (Meta's free AI assistant), or Claude or Gemini with your email connected. No email link? Paste in your yearly use and tariff.
 
@@ -81,7 +81,7 @@ From 1 January to 31 March 2027, Ofgem's price cap is 32.69p per kWh plus 54.77p
 
 Pay less
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 **Today, 28 Dec:** Octopus Agile averages **7.2p** a kWh, 00:00 to 23:00.
 

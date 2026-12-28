@@ -25,7 +25,9 @@
   function nets(d) { return d.networks || [d.network]; }
   function netText(d) { var n = nets(d); return n.length ? n.join(' and ') + (n.length > 1 ? ' networks' : ' network') : 'host network not named'; }
   function soldBy(d) { return d.seller ? ' · sold by ' + d.seller : ''; }
-  function termText(d) { return d.term_months === 1 ? '30-day plan' : d.term_months + '-month contract'; }
+  // A plan paid for once at the start: its whole cost is the first bill, so that bill leads everywhere and the monthly average never does (27 Dec 2026).
+  function once(d) { return !d.price && !d.intro_months && d.upfront > 0; }
+  function termText(d) { return d.term_months === 1 ? '30-day plan' : d.term_months + (once(d) ? '-month plan' : '-month contract'); }
 
   // Every set April rise that falls inside the term: one for plans up to 12 months.
   // A rise dated after the 1st (EE: 31 March) is billed from the next month; its label keeps the real date.
@@ -74,9 +76,10 @@
   }
   function nowLine(d) {
     if (d.intro_months) return gbp(d.intro_price) + '/mo for ' + d.intro_months + (d.intro_months === 1 ? ' month' : ' months');
-    return gbp(d.price) + '/mo';
+    return once(d) ? gbp(d.upfront) + ' at the start' : gbp(d.price) + '/mo';
   }
   function futureLine(d) {
+    if (once(d)) return 'No monthly bills for those ' + d.term_months + ' months';
     var rise = riseSteps(d, new Date()).map(function (r, i) { return gbp(d.price + d.rise.amount * (i + 1)) + (i ? '' : '/mo') + ' from ' + r.label; }).join(', ');
     if (d.intro_months) return 'then ' + gbp(d.price) + '/mo' + (rise ? ', ' + rise : '') + (d.can_change ? '; can change with notice' : '');
     if (rise) return rise;
@@ -98,6 +101,7 @@
   // A 1 March rise is billed for one more of the next 12 months than an April one.
   function riseMonths(c) { return monthsFromApril(new Date()) + (c.march ? 1 : 0); }
   function curRise(s, item) {
+    if (s.paid) return null;   // they already paid: what they pay later is a new plan, so the old one's rise is never added
     var need = +s.need || 0, R = DATA.rises || {}, name = item ? item.name : 'your network';
     if (s.type === 'payg') return { amt: 0, text: 'Pay as you go has no April rise.' };
     if (s.type === 'rolling' && item && ['Vodafone', 'Three', 'Tesco Mobile'].indexOf(item.rise) !== -1) return { amt: null, text: 'We haven’t confirmed whether ' + name + ' 30-day plans rise in April: check your price-rise letter.' };
@@ -149,18 +153,21 @@
     return s;
   }
 
+  // What they paid at the start for a plan that has not ended: the amount, or 'yes' when an assistant only knows that they paid.
+  function paidIn(h) { return h.paid === 'yes' ? 'yes' : h.paid > 0 ? h.paid : ''; }
+
   var GBS = [0, 5, 10, 15, 20, 30, 50, 100, 9999];
   function gbText(g) { return g >= 9999 ? 'Unlimited' : g ? g + 'GB' : 'Any'; }
   // the provider button: glossy, "Go to X"; paid links get one quiet Ad beside them and the plain address for the shared sheet
   // Where our link can't open the deal itself, the line under the button says exactly what to pick (fresh-eyes fix, 13 Dec 2026).
   function pickText(d) {
     var now = /is giving (\d+)GB for now/.exec(d.data_note || '');   // their page shows today's extra data, so that's the plan to look for; we still count the usual amount
-    return 'the ' + (now ? now[1] + 'GB' : gbText(d.data_gb)) + ' ' + (d.term_months === 1 ? '30-day plan' : d.term_months + '-month contract') + ', ' +
-      (d.intro_months ? gbp(d.intro_price) + ' a month for ' + d.intro_months + (d.intro_months === 1 ? ' month' : ' months') : gbp(d.price) + ' a month');
+    return 'the ' + (now ? now[1] + 'GB' : gbText(d.data_gb)) + ' ' + (d.term_months === 1 ? '30-day plan' : d.term_months + (!d.price && d.upfront ? '-month plan' : '-month contract')) + ', ' +
+      (d.intro_months ? gbp(d.intro_price) + ' a month for ' + d.intro_months + (d.intro_months === 1 ? ' month' : ' months') : !d.price && d.upfront ? gbp(d.upfront) + ' in one payment' : gbp(d.price) + ' a month');
   }
   function pickShort(d) {
     return gbText(d.data_gb) + ', ' + (d.term_months === 1 ? '30-day' : d.term_months + ' months') + ', ' +
-      (d.intro_months ? gbp(d.intro_price) + '/mo for ' + d.intro_months + (d.intro_months === 1 ? ' month' : ' months') : gbp(d.price) + '/mo');
+      (d.intro_months ? gbp(d.intro_price) + '/mo for ' + d.intro_months + (d.intro_months === 1 ? ' month' : ' months') : once(d) ? gbp(d.upfront) + ' once' : gbp(d.price) + '/mo');
   }
   function goBtn(d, cls) {
     var who = d.seller || d.brand, nm = SHORT[who] || who, lbl = d.deal_page ? 'Go to ' + who + ': opens this deal' : 'Go to ' + who + ': pick ' + (d.seller ? d.brand + ', ' : '') + pickText(d);
@@ -190,7 +197,7 @@
       term: normalizeTerm(h.term || preset.term),
       norise: (h.term || preset.term) === 'norise' || h.norise === '1',
       intro: h.intro === '1', esim: h.esim === '1', roaming: h.roaming === '1', cashback: h.cashback === '1',
-      cur: h.cur || '', type: h.type || '', end: h.end || '', joined: h.joined || ''
+      cur: h.cur || '', paid: paidIn(h), type: h.type || '', end: h.end || '', joined: h.joined || ''
     };
     this.preset = preset;
     this.net0 = null;   // the picked network item (from /phone/networks.json via the shared picker)
@@ -198,7 +205,7 @@
     var showMore = function () {
       if (whoMore) whoMore.hidden = !self.s.cur;
       if (endRow) endRow.hidden = !(self.s.type === 'contract' || self.s.type === 'phone');
-      joinRows.forEach(function (j) { j.hidden = !(self.s.cur === j.getAttribute('data-net') && self.s.type !== 'payg' && self.s.type !== 'rolling'); });
+      joinRows.forEach(function (j) { j.hidden = !(!self.s.paid && self.s.cur === j.getAttribute('data-net') && self.s.type !== 'payg' && self.s.type !== 'rolling'); });
     };
     if (endIn) { endIn.value = this.s.end; endIn.addEventListener('change', function () { self.s.end = endIn.value; self.update(); }); }
     if (who && window.LTIPicker && root.hasAttribute('data-hash')) {
@@ -207,9 +214,11 @@
         notSure: 'Not sure', childLabel: 'Which plan are you on?', childOther: 'Something else: I’ll type my price and data',
         initial: this.s.cur ? (this.s.cur === 'unsure' ? { notSure: true } : { id: this.s.cur }) : null,
         onPick: function (item, child, how) {
+          if (how !== 'initial') self.s.paid = '';
           if (how === 'clear') { self.s.cur = ''; self.net0 = null; }
           else if (how === 'child' && child) {
-            self.s.now = String(child.values.now); self.s.need = String(child.values.need);
+            self.s.paid = child.values.paid ? String(child.values.paid) : ''; if (self.s.paid) self.s.type = 'contract';   // paid for at the start: nothing monthly to save on, so no saving is claimed
+            self.s.now = self.s.paid ? '' : String(child.values.now); self.s.need = String(child.values.need);
             if (!self.s.type) self.s.type = child.values.months > 1 ? 'contract' : 'rolling';
             var ni = self.$('[name=now]'); if (ni) ni.value = self.s.now;
           } else if (how === 'child-other') { var n2 = self.$('[name=now]'); if (n2) n2.focus(); }
@@ -276,6 +285,7 @@
     return amount(p.average_pence) + '/month' + (d.term_months === 1 && p.bills.length === 1 && p.upfront_pence === 0 ? '' : ' average');
   }
   function bills(d) {
+    if (once(d)) return amount(d.summary.upfront_pence) + ' at the start, then no monthly bills for ' + d.term_months + ' months';
     return d.summary.bills.map(function (b) {
       return (b.from_month === b.through_month ? 'Month ' + b.from_month : 'Months ' + b.from_month + '–' + b.through_month) + ': ' + amount(b.monthly_pence) + '/month';
     }).join(' · ');
@@ -298,7 +308,7 @@
   }
   function settingsHash(s) {
     var parts=[];
-    ['need','now','net','term','cur','type','end','joined','norise','intro','esim','roaming','cashback'].forEach(function (k) {
+    ['need','now','net','term','cur','paid','type','end','joined','norise','intro','esim','roaming','cashback'].forEach(function (k) {
       if (s[k] && !(k === 'net' && s[k] === 'any') && !(k === 'term' && s[k] === 'rolling')) parts.push(k + '=' + encodeURIComponent(s[k] === true ? '1' : s[k]));
     });
     return parts.length ? '#' + parts.join('&') : '';
@@ -306,7 +316,7 @@
   // What to compare: the cheapest plan from each of up to three providers. If fewer than three fit, the closest others fill up, each saying how it differs.
   function nearWhy(d,s) {
     var gb=d.ongoing_data_gb == null ? d.data_gb : d.ongoing_data_gb, need=+s.need || 0, w=[];
-    if (d.term_months > longest(s)) w.push(d.term_months + '-month contract, not ' + (s.term === 'rolling' ? '30-day' : s.term + ' months'));
+    if (d.term_months > longest(s)) w.push(termText(d) + ', not ' + (s.term === 'rolling' ? '30-day' : s.term + ' months'));
     if (gb < need) w.push(gb + 'GB, ' + (need - gb) + 'GB less than you asked for');
     return w.join(' and ');
   }
@@ -361,14 +371,14 @@
   function upfrontToo(d) { return d.summary.upfront_pence ? '. Includes ' + amount(d.summary.upfront_pence) + ' to pay at the start' : ''; }
   // Every card shows four things: the deal, the price, one line on what you commit to, and the button (27 Dec 2026: no wall of text).
   // Anything that changes what you really pay, or who can have it, stays in sight. The rest folds under "Details".
-  function cardPrice(d) { return amount(d.summary.average_pence) + ' a month' + (d.summary.bills.length === 1 && !d.summary.upfront_pence ? '' : ' average'); }
+  function cardPrice(d) { return once(d) ? amount(d.summary.upfront_pence) + ' paid at the start' : amount(d.summary.average_pence) + ' a month' + (d.summary.bills.length === 1 && !d.summary.upfront_pence ? '' : ' average'); }
   function steps(d) {
     var b=d.summary.bills; if (b.length < 2) return '';
     return b.map(function (x,i) { var n=x.through_month-x.from_month+1; return (i ? 'then ' : '') + amount(x.monthly_pence) + (i === b.length-1 ? '' : n > 1 ? ' for ' + n + ' months' : i ? ' for a month' : ' the first month'); }).join(', ');
   }
   function mustKnow(d,s) {
     var n=d.price_note || '', c=d.cashback;
-    return [steps(d), d.summary.upfront_pence ? amount(d.summary.upfront_pence) + ' to pay at the start' : '', /new customers only/i.test(n) ? 'New customers only' : '', /needs a free Tesco Clubcard/i.test(n) ? 'Needs a free Clubcard' : '', (n.match(/Needs a [\w ]+ account/) || [''])[0], /eSIM only/.test(n) ? 'eSIM only' : '',
+    return [steps(d), once(d) ? 'If you leave early, it may cost you money' : d.summary.upfront_pence ? amount(d.summary.upfront_pence) + ' to pay at the start' : '', /new customers only/i.test(n) ? 'New customers only' : '', /needs a free Tesco Clubcard/i.test(n) ? 'Needs a free Clubcard' : '', (n.match(/Needs a [\w ]+ account/) || [''])[0], /eSIM only/.test(n) ? 'eSIM only' : '',
       d.term_months > 1 && (d.can_change || d.rise.type === 'variable') ? 'Price can change' : '', c && c.kind === 'automatic' && cashOn(d,s) ? (handsFree(c) ? 'Then ' + amount(d.summary.cashback_pence) + ' cashback' + byCheque(c) : chequeLater(c,amount(d.summary.cashback_pence) + ' cashback')) : ''].filter(Boolean).join(' · ');
   }
   function card(d,o) {
@@ -391,9 +401,10 @@
   }
   function dealLine(d,s) {
     var p=d.summary, len=termText(d) + ' · ';
+    if (once(d)) return len + 'works out at ' + amount(p.average_pence) + ' a month';
     return p.months > 12 && s.term !== '24' ? len + amount(p.first_year_pence) + ' over 12 months, ' + amount(p.total_pence) + ' in all' : len + amount(p.total_pence) + ' over ' + p.months + ' months';
   }
-  function costs(d) { return '<p>' + amount(d.summary.total_pence) + ' total ' + scope(d) + upfrontToo(d) + '. ' + esc(rowPrice(d)) + '.</p>'; }
+  function costs(d) { return once(d) ? '<p>' + amount(d.summary.total_pence) + ' is the whole cost for ' + d.term_months + ' months. You pay it all at the start.</p>' : '<p>' + amount(d.summary.total_pence) + ' total ' + scope(d) + upfrontToo(d) + '. ' + esc(rowPrice(d)) + '.</p>'; }
   function dealRow(d,s,first,why,label) {
     return card(d,{tag:'article',other:true,cash:cashOn(d,s),label:label || (why ? 'Close match: ' + why : ''),price:cardPrice(d),line:dealLine(d,s),key:mustKnow(d,s),more:costs(d) + cashNote(d,s)});
   }
@@ -427,7 +438,8 @@
     if (sv) sv.innerHTML = !d ? 'No deal fits yet: try less data or any network above.'
       : (this.save > 0 ? (this.own ? 'You’d save <b>' : 'Against a typical bill you’d save <b>') + gbp(this.save) + ' a year</b>' : 'Your price is already good') + ' with ' + esc(d.brand) + ' ' + gbText(d.data_gb) + ', ' + esc(nowLine(d)) + '.';
     var ends = inContract(s, start);
-    if (wh) wh.innerHTML = ends ? 'Switch date: your contract ends in ' + esc(ends) + '. Order the new SIM that month and give them the code; leaving sooner costs an exit fee (text INFO to 85075 to see it).'
+    if (wh && s.paid) wh.innerHTML = 'You already paid for your plan. Stay until it ends' + (ends ? ' in ' + esc(ends) : '') + ', or you may lose the months you paid for. Check its end date and what it costs after that.';
+    else if (wh) wh.innerHTML = ends ? 'Switch date: your contract ends in ' + esc(ends) + '. Order the new SIM that month and give them the code; leaving sooner costs an exit fee (text INFO to 85075 to see it).'
       : 'Order your new SIM and give them the code. Your old plan then ends.';
     var r = this.remindPlan(), n = this.$('.remindnote');
     if (n) n.textContent = r.note;
@@ -495,8 +507,9 @@
     // the pick shows its effect right under the buttons, not only further down the page
     this.$$('.joinnote').forEach(function (jn) { jn.textContent=jn.parentNode.hidden ? '' : !s.joined ? 'Pick one to see your April rise.' : cr ? cr.text : ''; });
     var sv=this.$('.p-save');
-    if (sv) sv.hidden=!!d && !this.own;
-    if (sv) sv.textContent=!d ? 'No verified deal fits these settings.' : !this.own ? 'Add your current bill to compare first-year costs.' :
+    if (sv) sv.hidden=!!d && !this.own && !s.paid;
+    if (sv) sv.textContent=!d ? 'No verified deal fits these settings.' : s.paid && !this.own ? 'You paid '+(s.paid === 'yes' ? '' : gbp(+s.paid)+' ')+'at the start, so there is no monthly bill to save on until that plan ends. To compare, type the monthly price it will cost after that.' :
+      s.paid ? (this.save>0 ? 'After your paid plan ends, you could save '+gbp(this.save)+' in the first year.' : 'This deal does not beat the price you typed.') : !this.own ? 'Add your current bill to compare first-year costs.' :
       (this.save>0 ? 'Estimated first-year saving: '+gbp(this.save)+'.' : 'This deal does not beat your estimated first-year cost.') +
       (cr && cr.amt === null ? (cr.old ? ' Your April rise is not included: we found no figure for it.' : ' Your current provider’s unverified rise is not included.') : '') +
       (cr && cr.amt && s.type === 'rolling' ? ' ' + cr.text : '') +
@@ -544,6 +557,7 @@
       var custom=c.$('[name=need_custom]'); if (custom) custom.value=GBS.indexOf(+c.s.need)===-1 ? c.s.need : '';
       if (c.picker && c.s.cur) { if (c.s.cur==='unsure') c.picker.set(null,null,'not-sure'); else c.picker.set(c.s.cur); }
       else if (c.picker && c.net0) c.picker.clear();
+      c.s.paid=paidIn(h);   // after the picker, which clears it
       if (c.showMore) c.showMore();
       c.update();
     });
@@ -592,12 +606,13 @@
           contract:{type:'string',enum:['rolling','12','24','any','norise'],description:'30-day rolling by default. Any is a legacy mixed-term first-year comparison.'},
           network:{type:'string',enum:['any','EE','O2','Three','Vodafone']},
           no_scheduled_rise:{type:'boolean'}, intro_only:{type:'boolean'}, esim:{type:'boolean'}, eu_roaming:{type:'boolean'}, include_cashback:{type:'boolean',description:'Also return deals that cost less only after cashback the buyer claims or banks. Off by default.'},
-          current_monthly:{type:'number'}, current_provider:{type:'string'}, plan_type:{type:'string'}, joined:{type:'string',enum:['new','mid','oldout','oldin'],description:'EE, Vodafone and Three customers only: when they joined or last upgraded. The dates for each are in /phone/tools.json'}, contract_end:{type:'string'}
+          current_monthly:{type:'number',description:'What they still pay each month. Leave it out for a plan already paid for at the start: there is no monthly bill to save on until it ends.'}, already_paid_upfront:{type:'boolean',description:'True if they paid for their whole current plan at the start and it has not ended. No saving is then claimed, and the link keeps this.'}, current_provider:{type:'string'}, plan_type:{type:'string'}, joined:{type:'string',enum:['new','mid','oldout','oldin'],description:'EE, Vodafone and Three customers only: when they joined or last upgraded. The dates for each are in /phone/tools.json'}, contract_end:{type:'string'}
         }},
         execute: function (a) {
+          if (a.already_paid_upfront) a=Object.assign({},a,{current_monthly:undefined,plan_type:'contract'});
           var s={need:String(a.need_gb == null ? 30 : a.need_gb),net:a.network || 'any',term:normalizeTerm(a.contract),
             norise:a.contract==='norise' || !!a.no_scheduled_rise,intro:!!a.intro_only,esim:!!a.esim,roaming:!!a.eu_roaming,cashback:!!a.include_cashback,
-            now:a.current_monthly>0 && a.current_monthly<=1000 ? a.current_monthly : '',type:a.plan_type || '',end:a.contract_end || '',joined:a.joined || ''};
+            now:a.current_monthly>0 && a.current_monthly<=1000 ? a.current_monthly : '',type:a.plan_type || '',end:a.contract_end || '',joined:a.joined || '',paid:a.already_paid_upfront ? 'yes' : ''};
           var finish=function(items){
             var it=a.current_provider && window.LTIPicker ? (LTIPicker.match(items,a.current_provider,1)[0] || null) : null;
             s.cur=it ? it.id : a.current_provider ? 'unsure' : '';
@@ -607,6 +622,7 @@
               after:futureLine(x),average_monthly:displayPrice(x),total:amount(x.summary.total_pence),total_covers_months:x.summary.months,total_12_months:amount(x.summary.first_year_pence),
               cost:cashOn(x,s) ? x.summary : Object.assign({},x.summary,{cashback_pence:undefined}),cashback:cashOn(x,s) ? x.cashback : undefined,actual_bills:bills(x),notes:notes(x),offer_ends:x.offer_ends,link:x.plain || x.link,pays_us:false,checked:x.checked || DATA.checked} : null; }
             var result=fact(d);
+            if (result && a.already_paid_upfront) result.saving_12_months='none claimed: the current plan is already paid for, so there is no monthly bill to save on. Stay until it ends, then compare with what it costs after that.';
             if (result && a.current_monthly>0 && a.current_monthly<=1000) {
               var prior=a.current_monthly*12+(cur && cur.amt ? cur.amt*riseMonths(cur) : 0);
               result.saving_12_months=prior>d.summary.first_year_pence/100 ? gbp(Math.round((prior-d.summary.first_year_pence/100)*100)/100) : 'none';

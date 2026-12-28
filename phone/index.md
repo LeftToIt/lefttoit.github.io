@@ -67,7 +67,7 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data, up to your contract length. 210 deals from 34 providers checked 27 Dec 2026.
+Cheapest deals we verified for your data, up to your contract length. 213 deals from 34 providers checked 27 Dec 2026.
 
 Cheapest verified offers |
 
@@ -103,11 +103,11 @@ Cheapest verified offers |
 
 £3/mo for 1 month; then £6/mo. £3 a month for the first month, then £6; Lyca says no mid-contract price increases | £69 over 12 months | [See deal](https://www.lycamobile.co.uk/paymonthly/en/bundle/12-month-10gb-plan/) · [Compare these results](https://lefttoit.com/phone/#need=10&term=12)
 
-| 10GB | **Lyca Mobile 12GB**
+| 10GB | **Mozillion 10GB**
 
-24-month contract | **£5.63/month average**
+24-month plan | **£108 paid at the start**
 
-£3/mo for 3 months; then £6/mo. £3 a month for the first 3 months, then £6; Lyca says no mid-contract price increases | £135 over 24 months | [See deal](https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-12gb-plan/) · [Compare these results](https://lefttoit.com/phone/#need=10&term=24)
+Paid once; no monthly bills for those 24 months; includes £108 to pay at the start. One payment covers this allowance for 24 months, then the plan ends by itself. Extra data, or a new plan, costs more. You can cancel in the first 14 days, though Mozillion may charge for what you’ve used. If you leave after that, it may charge you, and its terms promise money back only in some cases | £108 over 24 months | [See deal](https://www.mozillion.com/sim-detail/24343) · [Compare these results](https://lefttoit.com/phone/#need=10&term=24)
 
 | 30GB | **Talkmobile 30GB**
 
@@ -121,11 +121,11 @@ Cheapest verified offers |
 
 £5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £71.40 over 12 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=30&term=12)
 
-| 30GB | **Talkmobile 30GB**
+| 30GB | **Mozillion 30GB**
 
-30-day plan | **£5.95/month**
+24-month plan | **£120 paid at the start**
 
-£5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £142.80 over 24 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=30&term=24)
+Paid once; no monthly bills for those 24 months; includes £120 to pay at the start. One payment covers this allowance for 24 months, then the plan ends by itself. Extra data, or a new plan, costs more. You can cancel in the first 14 days, though Mozillion may charge for what you’ve used. If you leave after that, it may charge you, and its terms promise money back only in some cases | £120 over 24 months | [See deal](https://www.mozillion.com/sim-detail/24346) · [Compare these results](https://lefttoit.com/phone/#need=30&term=24)
 
 | 50GB | **Talkmobile 60GB**
 
@@ -139,11 +139,11 @@ Cheapest verified offers |
 
 £6.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £83.40 over 12 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=50&term=12)
 
-| 50GB | **Talkmobile 60GB**
+| 50GB | **Mozillion 100GB**
 
-30-day plan | **£6.95/month**
+24-month plan | **£132 paid at the start**
 
-£6.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £166.80 over 24 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=50&term=24)
+Paid once; no monthly bills for those 24 months; includes £132 to pay at the start. One payment covers this allowance for 24 months, then the plan ends by itself. Extra data, or a new plan, costs more. You can cancel in the first 14 days, though Mozillion may charge for what you’ve used. If you leave after that, it may charge you, and its terms promise money back only in some cases | £132 over 24 months | [See deal](https://www.mozillion.com/sim-detail/24349) · [Compare these results](https://lefttoit.com/phone/#need=50&term=24)
 
 | 100GB | **Talkmobile 140GB**
 
@@ -157,11 +157,11 @@ Cheapest verified offers |
 
 £2.25/mo for 3 months; then £8.95/mo; can change with notice. £2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee | £87.30 over 12 months | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=100&term=12)
 
-| 100GB | **Talkmobile 120GB**
+| 100GB | **Mozillion 100GB**
 
-12-month contract | **£8.11/month average**
+24-month plan | **£132 paid at the start**
 
-£2.25/mo for 3 months; then £8.95/mo; can change with notice. £2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee | £194.70 over 24 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) · [Compare these results](https://lefttoit.com/phone/#need=100&term=24)
+Paid once; no monthly bills for those 24 months; includes £132 to pay at the start. One payment covers this allowance for 24 months, then the plan ends by itself. Extra data, or a new plan, costs more. You can cancel in the first 14 days, though Mozillion may charge for what you’ve used. If you leave after that, it may charge you, and its terms promise money back only in some cases | £132 over 24 months | [See deal](https://www.mozillion.com/sim-detail/24349) · [Compare these results](https://lefttoit.com/phone/#need=100&term=24)
 
 | Unlimited | **Simp Mobile Unlimited**
 
@@ -181,7 +181,7 @@ Cheapest verified offers |
 
 £12/mo; No set rise. ESIM only, so your phone must support it. You must be 18 or over | £288 over 24 months if the price stays the same | [See deal](https://simpmobile.com/plans) · [Compare these results](https://lefttoit.com/phone/#need=9999&term=24)
 
-210 deals from 34 providers checked 27 Dec 2026.
+213 deals from 34 providers checked 27 Dec 2026.
 
 **How we compare prices**
 
@@ -220,7 +220,7 @@ Switching to Vodafone or Three? New customers can get cash with our referral lin
 
 **What is the cheapest 30GB SIM-only deal we found?**
 
-Of the 210 deals we check, Talkmobile: £5.95/mo, no set rise, on the Three and Vodafone networks; offer ends 27 Jan 2027. Checked 27 Dec 2026.
+Of the 213 deals we check, Talkmobile: £5.95/mo, no set rise, on the Three and Vodafone networks; offer ends 27 Jan 2027. Checked 27 Dec 2026.
 
 **Will my price go up in April 2027?**
 
