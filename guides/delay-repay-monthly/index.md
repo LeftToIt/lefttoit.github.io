@@ -387,3 +387,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Open Muse](https://muse.ai/)
 
 [Christmas trains: what you can claim](https://lefttoit.com/guides/christmas-train-delays/)
+
+Free AI files: [Delay Repay check](https://lefttoit.com/guides/skills/delay-repay-check/), [Delay Repay each month](https://lefttoit.com/guides/skills/delay-repay-monthly-task/)

@@ -374,3 +374,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Find old accounts](https://lefttoit.com/guides/old-accounts-sweep/)
 
 [Open Muse](https://muse.ai/)
+
+Free AI file: [Unsubscribe sweep](https://lefttoit.com/guides/skills/unsubscribe-sweep/)

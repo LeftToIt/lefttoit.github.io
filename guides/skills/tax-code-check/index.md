@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/tax-code-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Is my tax code right?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It explains the code, flags problems and shows how to fix it on GOV.UK.
 

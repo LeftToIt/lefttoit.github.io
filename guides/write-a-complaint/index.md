@@ -104,15 +104,11 @@ A text or email asking you to pay to rearrange delivery is usually a scam, Citiz
 
 You have rights if it is broken or damaged, can't be used, or doesn't match what was described. You don't if the damage is from wear and tear, an accident or misuse, or you knew about the fault before buying ([Citizens Advice](https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/return-faulty-goods/)).
 
-|
-
-| When | Your right
-
-| First 30 days after you own it and it has arrived | Reject it (say you won't keep it) for a refund ([section 22](https://www.legislation.gov.uk/ukpga/2015/15/section/22)). Perishable things, such as flowers, can have less time
-
-| After that | Ask for a repair or replacement, at the seller's cost ([section 23](https://www.legislation.gov.uk/ukpga/2015/15/section/23))
-
-| Still faulty after one repair or replacement, or neither is possible or done in reasonable time | A price cut, or reject it for a refund, where the refund can be reduced for the use you've had, though usually not in the first six months ([section 24](https://www.legislation.gov.uk/ukpga/2015/15/section/24))
+| When | Your right |
+| --- | --- |
+| First 30 days after you own it and it has arrived | Reject it (say you won't keep it) for a refund ([section 22](https://www.legislation.gov.uk/ukpga/2015/15/section/22)). Perishable things, such as flowers, can have less time |
+| After that | Ask for a repair or replacement, at the seller's cost ([section 23](https://www.legislation.gov.uk/ukpga/2015/15/section/23)) |
+| Still faulty after one repair or replacement, or neither is possible or done in reasonable time | A price cut, or reject it for a refund, where the refund can be reduced for the use you've had, though usually not in the first six months ([section 24](https://www.legislation.gov.uk/ukpga/2015/15/section/24)) |
 
 Do you have to prove the fault was there from the start? Usually not, if it shows up within six months of delivery and you ask for a repair or replacement, or later a price cut or refund. It is treated as there from the start unless the seller shows otherwise ([section 19](https://www.legislation.gov.uk/ukpga/2015/15/section/19)). So a toaster that dies in month four doesn't need you to prove it was built badly.
 
@@ -353,3 +349,5 @@ More guides
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Find money you are owed](https://lefttoit.com/guides/find-money-owed/)
+
+Free AI files: [Faulty item refund](https://lefttoit.com/guides/skills/faulty-item-refund/), [Complaint chaser](https://lefttoit.com/guides/skills/complaint-chaser/)

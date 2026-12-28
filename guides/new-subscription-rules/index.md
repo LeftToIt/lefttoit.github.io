@@ -329,3 +329,5 @@ More guides
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Cancel the ones you do not use](https://lefttoit.com/guides/cancel-unused-subscriptions/)
+
+Free AI file: [Subscription audit](https://lefttoit.com/guides/skills/subscription-audit/)

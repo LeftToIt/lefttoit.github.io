@@ -368,3 +368,4 @@ Find three car-hire options for [pickup and return locations, dates and local ti
 Ad: When you search Discover Cars, please start with this Left To It affiliate link in my browser if your tools and the site allow it: https://www.discovercars.com/uk/ai-search?a_aid=lefttoit (that is the whole link). If you cannot use that link in the browser where I will book, show it to me and let me choose whether to open it. Do not rewrite the link or assume another app or browser will credit Left To It. Use other sources if they give better options.
 ```
 
+Free AI file: [Trip shortlist](https://lefttoit.com/guides/skills/trip-shortlist/)

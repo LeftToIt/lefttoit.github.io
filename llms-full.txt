@@ -5700,17 +5700,12 @@ The problem
 
 ## Which ombudsman takes my complaint?
 
-|
-
-| Your complaint | Who to go to | When you can go | Last date
-
-| Gas or electricity supplier in Great Britain | [Energy Ombudsman (free to use)](https://www.energyombudsman.org/) | After 8 weeks, or on a deadlock letter | [12 months from the deadlock letter](https://www.energyombudsman.org/faqs)
-
-| Mobile, broadband, landline or pay TV | [Communications Ombudsman or CISAS](https://www.ofcom.org.uk/phones-and-broadband/service-quality/adr-schemes), whichever your provider uses | After 6 weeks, or on a deadlock letter | [12 months from the deadlock letter](https://www.ofcom.org.uk/phones-and-broadband/service-quality/adr-schemes)
-
-| Rail company or other rail service | [Rail Ombudsman (free to use)](https://www.railombudsman.org/en) | After 40 working days, or on a final response | [Generally 12 months from the final response](https://www.railombudsman.org/en/faq)
-
-| Bank, card, payments, insurance or other financial business | [Financial Ombudsman Service](https://www.financial-ombudsman.org.uk/consumers/how-to-complain) | On a final response, or after 8 weeks for most complaints and 15 days for some, such as payments and fraud | [6 months from the date on the final response](https://www.financial-ombudsman.org.uk/consumers/expect/time-limits)
+| Your complaint | Who to go to | When you can go | Last date |
+| --- | --- | --- | --- |
+| Gas or electricity supplier in Great Britain | [Energy Ombudsman (free to use)](https://www.energyombudsman.org/) | After 8 weeks, or on a deadlock letter | [12 months from the deadlock letter](https://www.energyombudsman.org/faqs) |
+| Mobile, broadband, landline or pay TV | [Communications Ombudsman or CISAS](https://www.ofcom.org.uk/phones-and-broadband/service-quality/adr-schemes), whichever your provider uses | After 6 weeks, or on a deadlock letter | [12 months from the deadlock letter](https://www.ofcom.org.uk/phones-and-broadband/service-quality/adr-schemes) |
+| Rail company or other rail service | [Rail Ombudsman (free to use)](https://www.railombudsman.org/en) | After 40 working days, or on a final response | [Generally 12 months from the final response](https://www.railombudsman.org/en/faq) |
+| Bank, card, payments, insurance or other financial business | [Financial Ombudsman Service](https://www.financial-ombudsman.org.uk/consumers/how-to-complain) | On a final response, or after 8 weeks for most complaints and 15 days for some, such as payments and fraud | [6 months from the date on the final response](https://www.financial-ombudsman.org.uk/consumers/expect/time-limits) |
 
 Complain to the business first and give it the time shown. The money ombudsman's page says "15 days" without saying whether weekends count, so ask the business for its date.
 
@@ -9625,9 +9620,9 @@ What it finds
 
 Made-up example of the format:
 
-- **Train delay, 8 Dec:** £12.40. Claim within 28 days of 8 Dec. Proof: booking email.
-- **Cashback:** £6.15 tracked, not paid. Proof: confirmation, 2 Sep.
-- **Charged twice:** £7.99 in March. Proof: two receipts.
+- **Train delay, 8 Dec:** £12.40. Found in: booking email, 8 Dec. Deadline: 28 days from 8 Dec with most train companies. Check first: was the train late enough for that company to pay?
+- **Cashback:** £6.15 tracked, not paid. Found in: tracking email, 2 Sep. No deadline given. Check first: is it due yet?
+- **Charged twice:** £7.99 in March. Found in: two receipts, 4 March. No fixed deadline. Check first: did both payments leave your account?
 
 -
 
@@ -12619,27 +12614,17 @@ The problem
 
 Consumer contracts only, checked 22 Dec 2026. Phone or device repayments are usually still owed on top. Your own contract wins.
 
-|
-
-| Provider | How the early fee is worked out
-
-| [EE](https://ee.co.uk/help/profile/leaving-ee/leaving-ee-what-you-need-to-know) | **Mobile:** what's left, less 4% (worked without VAT, then VAT added). £30 × 3 months = £86.40. **Broadband:** what's left, less costs EE saves and an early payment amount, so ask EE
-
-| [O2](https://www.o2.co.uk/help/account/joining-and-leaving-o2/leaving-o2) | **SIM only and combined plans:** monthly price × months left, less 4%. **O2 Refresh:** no early fee on airtime, but pay off the device
-
-| [Three](https://www.three.co.uk/content/dam/threedigital/terms-and-conditions/price-guides/latest-price-guides/homebroadbandplans-priceguide-post9nov2025-09112025.pdf) | **[Mobile](https://www.three.co.uk/content/dam/threedigital/terms-and-conditions/price-guides/latest-price-guides/threeyourwayplans-priceguide-post19apr2026-12102026.pdf) and broadband:** what's left, less 3%, which Three can change. £25 × 6 months = £145.50. Newer plans checked; older ones have their own guide
-
-| [Vodafone](https://binaries.vodafone.co.uk/gbnnsauqav4t/3JU0gPtPz554K0zlM3LKcv/4ed0fdc703239ddf5c8b657c29d3a98b/hbb-price-plan-121126.pdf) | **Broadband:** 80% of your price after discounts × months left. £25 a month × 5 = £100. **Mobile:** ask for your figure. An [older guide](https://binaries.vodafone.co.uk/gbnnsauqav4t/2AK8XZnhuw8hqjwWBfeBlt/9e0ed275ad1b7b63c09fea570b592e8e/evo-paym-direct-june-2022.pdf) used 98% of what's left. [Pay off a Vodafone device plan early](https://binaries.vodafone.co.uk/gbnnsauqav4t/21BGUpysMSvIyiRSsAZio4/ccdd5360f0e49a3743ce5b135fec8b39/Pay_Monthly_Airtime_Agreement___GigaCube_Terms_-_12_November_2025.pdf) and there's no airtime exit fee
-
-| [BT](https://www.bt.com/terms/home-phone-and-broadband) | **Broadband:** what's left to the end of your term, less costs BT saves. Ask for your figure. We didn't check BT mobile
-
-| [Sky](https://www.sky.com/help/articles/charges-for-ending-your-sky-contract-early) | What's left, less costs Sky saves, an early payment discount and then your offer discount. Sky's example: £38 broadband and line rental, 3 months left = £68
-
-| [Virgin Media](https://www.virginmedia.com/legal/fibre-optic-services-terms-conditions/early-disconnection-fees) | A share of your monthly price for each month left, plus 30 days' notice at full price if you cancel without switching. [Broadband only](https://prod.ctassets.virginmedia.com/uploads/edf_how_to_estimate_44841bf90b.pdf): 93 to 96%, or 90 to 95% on an offer
-
-| [TalkTalk](https://help-centre.talktalk.co.uk/Manage_account/Leave_TalkTalk/Cancel_your_TalkTalk_service) | A flat amount for each month left: £10.20 on Fibre 35 to 900, £10.80 on Fast Broadband
-
-| [Plusnet](https://www.plus.net/help/my-account/early-termination-charges/) | **Broadband and phone:** your price without VAT, less costs saved and 1%, × time left, then VAT. Plusnet's example: £23.99 a month, 3 months and 20 days left = £34.84
+| Provider | How the early fee is worked out |
+| --- | --- |
+| [EE](https://ee.co.uk/help/profile/leaving-ee/leaving-ee-what-you-need-to-know) | Mobile: what's left, less 4% (worked without VAT, then VAT added). £30 × 3 months = £86.40. Broadband: what's left, less costs EE saves and an early payment amount, so ask EE |
+| [O2](https://www.o2.co.uk/help/account/joining-and-leaving-o2/leaving-o2) | SIM only and combined plans: monthly price × months left, less 4%. O2 Refresh: no early fee on airtime, but pay off the device |
+| [Three](https://www.three.co.uk/content/dam/threedigital/terms-and-conditions/price-guides/latest-price-guides/homebroadbandplans-priceguide-post9nov2025-09112025.pdf) | [Mobile](https://www.three.co.uk/content/dam/threedigital/terms-and-conditions/price-guides/latest-price-guides/threeyourwayplans-priceguide-post19apr2026-12102026.pdf) and broadband: what's left, less 3%, which Three can change. £25 × 6 months = £145.50. Newer plans checked; older ones have their own guide |
+| [Vodafone](https://binaries.vodafone.co.uk/gbnnsauqav4t/3JU0gPtPz554K0zlM3LKcv/4ed0fdc703239ddf5c8b657c29d3a98b/hbb-price-plan-121126.pdf) | Broadband: 80% of your price after discounts × months left. £25 a month × 5 = £100. Mobile: ask for your figure. An [older guide](https://binaries.vodafone.co.uk/gbnnsauqav4t/2AK8XZnhuw8hqjwWBfeBlt/9e0ed275ad1b7b63c09fea570b592e8e/evo-paym-direct-june-2022.pdf) used 98% of what's left. [Pay off a Vodafone device plan early](https://binaries.vodafone.co.uk/gbnnsauqav4t/21BGUpysMSvIyiRSsAZio4/ccdd5360f0e49a3743ce5b135fec8b39/Pay_Monthly_Airtime_Agreement___GigaCube_Terms_-_12_November_2025.pdf) and there's no airtime exit fee |
+| [BT](https://www.bt.com/terms/home-phone-and-broadband) | Broadband: what's left to the end of your term, less costs BT saves. Ask for your figure. We didn't check BT mobile |
+| [Sky](https://www.sky.com/help/articles/charges-for-ending-your-sky-contract-early) | What's left, less costs Sky saves, an early payment discount and then your offer discount. Sky's example: £38 broadband and line rental, 3 months left = £68 |
+| [Virgin Media](https://www.virginmedia.com/legal/fibre-optic-services-terms-conditions/early-disconnection-fees) | A share of your monthly price for each month left, plus 30 days' notice at full price if you cancel without switching. [Broadband only](https://prod.ctassets.virginmedia.com/uploads/edf_how_to_estimate_44841bf90b.pdf): 93 to 96%, or 90 to 95% on an offer |
+| [TalkTalk](https://help-centre.talktalk.co.uk/Manage_account/Leave_TalkTalk/Cancel_your_TalkTalk_service) | A flat amount for each month left: £10.20 on Fibre 35 to 900, £10.80 on Fast Broadband |
+| [Plusnet](https://www.plus.net/help/my-account/early-termination-charges/) | Broadband and phone: your price without VAT, less costs saved and 1%, × time left, then VAT. Plusnet's example: £23.99 a month, 3 months and 20 days left = £34.84 |
 
 For a rough comparison, take £30 a month with 6 whole months left (our sums, price held flat): EE mobile £172.80, O2 SIM only £172.80, Three £174.60, Vodafone broadband £144. TalkTalk on Fibre 35 would be £61.20 whatever you pay. These are different products, so don't shop by these figures.
 
@@ -12649,31 +12634,19 @@ For a rough comparison, take £30 a month with 6 whole months left (our sums, pr
 
 The date you signed up, or took a new contract, usually decides it. Amounts are per month. If your date or plan isn't listed, we have no figure for it: check your contract.
 
-|
-
-| Provider | April 2027 rise
-
-| [BT](https://www.bt.com/content/dam/bt/storefront/pdfs/BT_PhoneTariff_Residential.pdf) (31 March) | Signed from 31 Jul 2025: broadband £4, mobile £2.50. From 10 Apr 2024 to 30 Jul 2025: broadband £3, mobile £1.50. Fixed price broadband doesn't rise during the minimum term
-
-| [EE mobile](https://ee.co.uk/prices-explained) (31 March, or 1 March once your minimum term has ended) | SIM only: £2.50 from 31 Jul 2025, £1.50 from 10 Apr 2024 to 30 Jul 2025. Handset: £4 from 10 Sep 2024, £1.50 from 10 Apr to 9 Sep 2024. [Minimum term over, or a 30-day plan](https://ee.co.uk/help/billing-payments/guide-to-bill/price-change-explained): £2.50 SIM only, £4 handset, whenever you joined
-
-| [EE broadband](https://ee.co.uk/prices-explained) (31 March, or 1 March once your minimum term has ended) | £4 from 6 Aug 2025; £3 from 10 Apr 2024 to 5 Aug 2025. [Minimum term over](https://ee.co.uk/help/billing-payments/guide-to-bill/price-change-explained): £4. 4G and 5G home broadband has different dates
-
-| [O2](https://www.o2.co.uk/prices) (April) | Airtime £2.50; data-only and watch 75p; device plan unchanged. The page gives no sign-up dates
-
-| [Three mobile](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25) (1 April) | Joined or upgraded from 9 Nov 2025: £1.80 (up to 4GB), £1.90 (over 4GB, under 100GB), £2.30 (100GB or more). [From 8 Sep 2024 to 8 Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase): £1.00, £1.25, £1.50. Joined before that? [Three has separate rules](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/changes-to-your-monthly-charge-annual-price-change)
-
-| [Three broadband](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25) (1 April) | Joined or upgraded from 9 Nov 2025: £3.50. [From 8 Sep 2024 to 8 Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase): £2.00
-
-| [Vodafone](https://www.vodafone.co.uk/pricechanges) (1 April) | Bought [from 12 Nov 2025](https://binaries.vodafone.co.uk/gbnnsauqav4t/21BGUpysMSvIyiRSsAZio4/ccdd5360f0e49a3743ce5b135fec8b39/Pay_Monthly_Airtime_Agreement___GigaCube_Terms_-_12_November_2025.pdf): airtime £2.50, Basics £1.50, [home broadband](https://binaries.vodafone.co.uk/gbnnsauqav4t/cgjm8oM2grG9KaD7cQaCM/dec4a3f3ad6223d6204efe17109057e8/hbb-price-plan-121125.pdf) £3.50. [From 2 Jul 2024 to 11 Nov 2025](https://binaries.vodafone.co.uk/gbnnsauqav4t/14NacfTq2oSQS6axxzkQFc/73bff7d6aeeca33e472ec9fe6a03bb44/evo-paym-direct.pdf), during your minimum term: airtime £1.80, Basics £1, [home broadband](https://binaries.vodafone.co.uk/gbnnsauqav4t/7aUWqHkLC05tizMQ1rOHdL/807306bfc7bc6ca6e61d029a6a5d243e/hbb-phone-terms-jul-24.pdf) £3. Bought through Currys? Check your contract
-
-| [Virgin Media](https://www.virginmedia.com/help/annual-price-change) (April) | £4 after 2 Oct 2025; £3.50 from 9 Jan 2025. Joined on 2 Oct 2025 itself? Ask
-
-| [TalkTalk](https://www.talktalk.co.uk/legal/annual-price-change) (April) | £4 from 16 Nov 2025; £3 from 12 Aug 2024 to 15 Nov 2025
-
-| [Plusnet](https://www.plus.net/help/legal/about-annual-price-changes/) broadband (31 March) | £4 from 5 Aug 2025; £3 from 11 Jul 2024 to 4 Aug 2025
-
-| [Sky](https://www.sky.com/broadband) | We found no 2027 figure. Sky says prices may change during your term
+| Provider | April 2027 rise |
+| --- | --- |
+| [BT](https://www.bt.com/content/dam/bt/storefront/pdfs/BT_PhoneTariff_Residential.pdf) (31 March) | Signed from 31 Jul 2025: broadband £4, mobile £2.50. From 10 Apr 2024 to 30 Jul 2025: broadband £3, mobile £1.50. Fixed price broadband doesn't rise during the minimum term |
+| [EE mobile](https://ee.co.uk/prices-explained) (31 March, or 1 March once your minimum term has ended) | SIM only: £2.50 from 31 Jul 2025, £1.50 from 10 Apr 2024 to 30 Jul 2025. Handset: £4 from 10 Sep 2024, £1.50 from 10 Apr to 9 Sep 2024. [Minimum term over, or a 30-day plan](https://ee.co.uk/help/billing-payments/guide-to-bill/price-change-explained): £2.50 SIM only, £4 handset, whenever you joined |
+| [EE broadband](https://ee.co.uk/prices-explained) (31 March, or 1 March once your minimum term has ended) | £4 from 6 Aug 2025; £3 from 10 Apr 2024 to 5 Aug 2025. [Minimum term over](https://ee.co.uk/help/billing-payments/guide-to-bill/price-change-explained): £4. 4G and 5G home broadband has different dates |
+| [O2](https://www.o2.co.uk/prices) (April) | Airtime £2.50; data-only and watch 75p; device plan unchanged. The page gives no sign-up dates |
+| [Three mobile](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25) (1 April) | Joined or upgraded from 9 Nov 2025: £1.80 (up to 4GB), £1.90 (over 4GB, under 100GB), £2.30 (100GB or more). [From 8 Sep 2024 to 8 Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase): £1.00, £1.25, £1.50. Joined before that? [Three has separate rules](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/changes-to-your-monthly-charge-annual-price-change) |
+| [Three broadband](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25) (1 April) | Joined or upgraded from 9 Nov 2025: £3.50. [From 8 Sep 2024 to 8 Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase): £2.00 |
+| [Vodafone](https://www.vodafone.co.uk/pricechanges) (1 April) | Bought [from 12 Nov 2025](https://binaries.vodafone.co.uk/gbnnsauqav4t/21BGUpysMSvIyiRSsAZio4/ccdd5360f0e49a3743ce5b135fec8b39/Pay_Monthly_Airtime_Agreement___GigaCube_Terms_-_12_November_2025.pdf): airtime £2.50, Basics £1.50, [home broadband](https://binaries.vodafone.co.uk/gbnnsauqav4t/cgjm8oM2grG9KaD7cQaCM/dec4a3f3ad6223d6204efe17109057e8/hbb-price-plan-121125.pdf) £3.50. [From 2 Jul 2024 to 11 Nov 2025](https://binaries.vodafone.co.uk/gbnnsauqav4t/14NacfTq2oSQS6axxzkQFc/73bff7d6aeeca33e472ec9fe6a03bb44/evo-paym-direct.pdf), during your minimum term: airtime £1.80, Basics £1, [home broadband](https://binaries.vodafone.co.uk/gbnnsauqav4t/7aUWqHkLC05tizMQ1rOHdL/807306bfc7bc6ca6e61d029a6a5d243e/hbb-phone-terms-jul-24.pdf) £3. Bought through Currys? Check your contract |
+| [Virgin Media](https://www.virginmedia.com/help/annual-price-change) (April) | £4 after 2 Oct 2025; £3.50 from 9 Jan 2025. Joined on 2 Oct 2025 itself? Ask |
+| [TalkTalk](https://www.talktalk.co.uk/legal/annual-price-change) (April) | £4 from 16 Nov 2025; £3 from 12 Aug 2024 to 15 Nov 2025 |
+| [Plusnet](https://www.plus.net/help/legal/about-annual-price-changes/) broadband (31 March) | £4 from 5 Aug 2025; £3 from 11 Jul 2024 to 4 Aug 2025 |
+| [Sky](https://www.sky.com/broadband) | We found no 2027 figure. Sky says prices may change during your term |
 
 **Joined before the dates in the table?** Some older contracts and web pages still mention inflation-linked rises. The government's [Telecoms Consumer Charter](https://www.gov.uk/government/publications/telecoms-consumer-charter/telecoms-consumer-charter) says April 2026 is the last one on core subscriptions, and that those contracts then move to pounds and pence. The groups behind BT, EE, Plusnet, Sky, TalkTalk, Three, Virgin Media and Vodafone signed it. We found no April 2027 figure for those customers, so check your letter.
 
@@ -13277,7 +13250,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/marriage-allowance-tax-code-check/
-Updated: 2026-12-22
+Updated: 2026-12-28
 
 Left To It guide · written with AI help
 
@@ -13285,7 +13258,7 @@ Left To It guide · written with AI help
 
 One prompt looks for tax money you may be owed. Claim by 5 April 2027 to include 2022 to 2023.
 
-Updated 22 Dec 2026
+Updated 28 Dec 2026
 
 Copy this into any AI assistant
 
@@ -13349,7 +13322,7 @@ Marriage Allowance lets the lower earner pass £1,260 of their tax-free amount t
 
 The one giving up the allowance may then pay some tax, so look at what you gain as a couple. GOV.UK's example: one partner earns £11,500 and the other £20,000, and together they save £214 in a year.
 
-**Next:** [apply on GOV.UK](https://www.gov.uk/apply-marriage-allowance). To claim for earlier years, [use form MATCF by post](https://www.gov.uk/guidance/apply-for-marriage-allowance-by-post), and post it in good time for 5 April 2027. If you send a Self Assessment tax return, read [how to apply](https://www.gov.uk/marriage-allowance/how-to-apply) first.
+**Next:** the lower earner should make the claim if neither of you has income other than wages ([GOV.UK](https://www.gov.uk/marriage-allowance/how-to-apply), checked 28 Dec 2026). If one of you also has dividends, savings or other income, you may need to work out who should claim. [Apply on GOV.UK](https://www.gov.uk/apply-marriage-allowance). To claim for earlier years, [use form MATCF by post](https://www.gov.uk/guidance/apply-for-marriage-allowance-by-post), and post it in good time for 5 April 2027. If your partner has died, call the Income Tax helpline instead. If you send a Self Assessment tax return, read [how to apply](https://www.gov.uk/marriage-allowance/how-to-apply) first.
 
 -
 
@@ -17533,17 +17506,12 @@ Meta launched Muse in the UK for over-18s (Meta's UK launch announcement, Novemb
 
 Paid plans also add features, so read [what the free plans do](https://lefttoit.com/guides/ai-free-plans-enough/) before you decide. Monthly prices, read on each firm's page on 22 December 2026. Muse and Claude list theirs in US dollars, so the pounds on your card may differ.
 
-|
-
-| Assistant | Free plan | If you choose to pay, a month
-
-| Muse | Yes, and it does tasks for you. The allowance refills | $20 or $100 ([Meta](https://www.meta.com/help/subscriptions/1021145227643680/))
-
-| ChatGPT | Yes. Everyday text messages are unlimited; other tools have limits | Go £7, Plus £20 ([OpenAI](https://chatgpt.com/pricing/))
-
-| Claude | Yes, with limits | Pro $20 plus tax, and you may be shown a pound price instead ([Anthropic](https://claude.com/pricing))
-
-| Gemini | Yes, with limits | AI Plus £4.49, AI Pro £18.99 ([Google](https://gemini.google/gb/subscriptions/?hl=en-GB))
+| Assistant | Free plan | If you choose to pay, a month |
+| --- | --- | --- |
+| Muse | Yes, and it does tasks for you. The allowance refills | $20 or $100 ([Meta](https://www.meta.com/help/subscriptions/1021145227643680/)) |
+| ChatGPT | Yes. Everyday text messages are unlimited; other tools have limits | Go £7, Plus £20 ([OpenAI](https://chatgpt.com/pricing/)) |
+| Claude | Yes, with limits | Pro $20 plus tax, and you may be shown a pound price instead ([Anthropic](https://claude.com/pricing)) |
+| Gemini | Yes, with limits | AI Plus £4.49, AI Pro £18.99 ([Google](https://gemini.google/gb/subscriptions/?hl=en-GB)) |
 
 [Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/).
 
@@ -19161,15 +19129,11 @@ It can miss a price, or read the wrong size, seller or members-only price. Open 
 
 ## What can you do when the price drops?
 
-|
-
-| Choice | What to know
-
-| Ask the shop for the difference | Only if it has a price promise. John Lewis, for one, gives [7 days from when you order](https://www.johnlewis.com/customer-services/prices-and-payment/price-promise), not from delivery
-
-| Return it and buy again | For most online orders from a business. You pay for the new one before the old refund arrives, and the lower price may not last
-
-| Keep it | If the saving is smaller than the postage, or not worth the trouble
+| Choice | What to know |
+| --- | --- |
+| Ask the shop for the difference | Only if it has a price promise. John Lewis, for one, gives [7 days from when you order](https://www.johnlewis.com/customer-services/prices-and-payment/price-promise), not from delivery |
+| Return it and buy again | For most online orders from a business. You pay for the new one before the old refund arrives, and the lower price may not last |
+| Keep it | If the saving is smaller than the postage, or not worth the trouble |
 
 -
 
@@ -21855,15 +21819,11 @@ The sign-out and card steps come from the Android part of [Apple's trade-in page
 
 The first figure you see can change once the buyer has the phone. These are the terms two buyers state:
 
-|
-
-| | musicMagpie | Back Market
-
-| How long the offer lasts | [21 days](https://www.musicmagpie.co.uk/terms-and-conditions/) from the day it's made (checked 27 Dec 2026) | Send the phone within 21 days
-
-| Sending it | [Free](https://www.musicmagpie.co.uk/how-it-works/) (checked 27 Dec 2026) | Free
-
-| If the phone isn't as you described | A new offer. Say no and it comes back free | A new offer. Say no and it comes back free
+| | musicMagpie | Back Market |
+| --- | --- | --- |
+| How long the offer lasts | [21 days](https://www.musicmagpie.co.uk/terms-and-conditions/) from the day it's made (checked 27 Dec 2026) | Send the phone within 21 days |
+| Sending it | [Free](https://www.musicmagpie.co.uk/how-it-works/) (checked 27 Dec 2026) | Free |
+| If the phone isn't as you described | A new offer. Say no and it comes back free | A new offer. Say no and it comes back free |
 
 Watch musicMagpie's deadline. Its [price promise](https://www.musicmagpie.co.uk/tech-price-promise/) gives you 14 days to accept or decline a new offer. If you don't reply, it buys the phone at the new price. Say no and it [sends the phone back free](https://help.musicmagpie.co.uk/hc/en-gb/articles/360010116959-What-happens-when-I-receive-a-revised-offer). The promise also doesn't cover a phone still locked to an iCloud or Samsung account. Back Market's [help page](https://help.backmarket.com/en-gb/articles/844972-why-did-i-receive-a-counteroffer-from-the-refurbisher) says a phone you turn down is sent back free.
 
@@ -25078,11 +25038,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/after-a-death-admin/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Who do I need to tell when someone dies?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It lists what to do first, who to tell and what can wait.
 
@@ -25289,11 +25249,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/attendance-allowance-form/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I fill in the Attendance Allowance form?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It helps you put day and night care needs into plain words.
 
@@ -25470,11 +25430,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/away-queue/
-Updated: 2026-12-23
+Updated: 2026-12-28
 
 # Can AI work through my list while I'm away?
 
-Updated 23 Dec 2026
+Updated 28 Dec 2026
 
 It works an agreed reading and drafting list and leaves one report.
 
@@ -25601,11 +25561,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/benefit-decision-challenge/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I challenge a benefit decision?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It gives the last day to ask and drafts the reasons in your words.
 
@@ -26002,11 +25962,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/book-a-table/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # Can AI book a restaurant table for me?
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 It finds places that fit and shows the booking terms. You book.
 
@@ -26149,11 +26109,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/broadband-compensation-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Am I owed compensation for a broadband fault?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It works out what the automatic scheme should have paid and drafts the chase.
 
@@ -26306,11 +26266,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/budget-meal-plan/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # What can I cook this week on my budget?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It plans dinners from what you have and prices the shopping list.
 
@@ -26469,11 +26429,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/car-insurance-renewal-brief/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # My car insurance has gone up: what now?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It makes a like-for-like quote checklist and drafts a haggle message.
 
@@ -26626,11 +26586,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/carers-allowance-earnings-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Am I earning too much for Carer's Allowance?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It works out your weekly figure and warns you before you go over.
 
@@ -26785,11 +26745,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/complaint-chaser/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # When can I take a complaint to the ombudsman?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It works out the date and drafts the chase or escalation.
 
@@ -26955,11 +26915,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/contract-end-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # When does my broadband or mobile contract end?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It finds end dates and price rises, then drafts a message to haggle or leave.
 
@@ -27120,11 +27080,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/council-penalty-appeal/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Can I fight this council parking or bus lane fine?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It works out the dates and the grounds, then drafts the free challenge.
 
@@ -27310,11 +27270,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/council-tax-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Am I paying too much council tax?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It checks for missing discounts and a high band, and explains the risk of challenging.
 
@@ -27483,11 +27443,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/data-access-request/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I get the data a company holds on me?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It drafts the free request and notes when the reply is due.
 
@@ -27628,11 +27588,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/delay-repay-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Can I get money back for a late train?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It checks recent journeys against each train firm's rules and prepares the claims.
 
@@ -27763,11 +27723,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/delay-repay-monthly-task/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I stop missing Delay Repay claims?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It sets up a repeating check for late trains and drafts claims for you to approve.
 
@@ -27940,11 +27900,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/deposit-protection-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I get my rental deposit back?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It checks the deposit was protected and drafts the claim or dispute.
 
@@ -28122,11 +28082,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/energy-catch-up-bill-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Do I have to pay this energy catch-up bill?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It checks the 12-month back-billing rule and drafts the complaint.
 
@@ -28295,11 +28255,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/energy-compensation-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Does my energy supplier owe me compensation?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It looks for missed supplier deadlines and drafts the request.
 
@@ -28487,11 +28447,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/energy-tariff-brief/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Is my energy tariff still any good?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It compares gas and electricity separately from your own bills, with every sum shown.
 
@@ -28624,11 +28584,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/expiring-points-check/
-Updated: 2026-12-23
+Updated: 2026-12-28
 
 # Which points and vouchers are about to expire?
 
-Updated 23 Dec 2026
+Updated 28 Dec 2026
 
 It lists points, gift cards and vouchers, soonest to lapse first.
 
@@ -28749,11 +28709,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/faulty-item-refund/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Can I get a refund for a faulty item?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It works out your legal remedy and drafts the letter to the seller.
 
@@ -28916,11 +28876,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/find-money-owed/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # What money am I owed that I never chased?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It finds missed refunds and credit, drafts the chase, and names the free finders for old pensions and accounts.
 
@@ -29043,11 +29003,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/flexible-working-request/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I ask for flexible working?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It checks your right to ask and drafts the request.
 
@@ -29210,11 +29170,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/flight-claim-chaser/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # The airline won't pay my delay claim: what next?
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 It checks the reason they gave and drafts the free next step.
 
@@ -29383,11 +29343,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/flight-delay-claim-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Is my delayed flight owed compensation?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It checks past flights against UK rules and prepares the claim, with no claims firm.
 
@@ -29524,11 +29484,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/free-ai-plan-picker/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Do I need to pay for an AI assistant?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It checks whether a free plan covers what you actually do.
 
@@ -29720,11 +29680,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/household-renewals-calendar/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I stop missing renewal dates?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It builds one dated calendar with reminders early enough to act.
 
@@ -29883,11 +29843,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/is-this-a-scam/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Is this message a scam?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It shows the warning signs it can see and how to check safely.
 
@@ -30026,11 +29986,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/job-application-helper/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I make my CV fit this job?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It matches your real experience to the advert, with nothing made up.
 
@@ -30200,11 +30160,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/making-tax-digital-ready/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Do I have to do Making Tax Digital?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It checks your income against the limits and says from when.
 
@@ -30377,11 +30337,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/marriage-allowance-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Can we claim Marriage Allowance?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It checks who can claim, which years and how.
 
@@ -30540,11 +30500,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/moving-house-checklist/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Who do I tell when I move house?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It builds a dated to-do list and drafts the messages.
 
@@ -30701,11 +30661,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/official-letter-decoder/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # What does this official letter want from me?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It says what the letter means, what to do and the last day to do it.
 
@@ -30858,11 +30818,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/old-accounts-sweep/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Which old accounts still hold my details?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It finds them from your emails and helps close the ones you choose.
 
@@ -31009,11 +30969,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/package-holiday-changes/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # My package holiday was changed: what are my rights?
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 It sets out your choices, what you can get back and drafts the reply.
 
@@ -31206,11 +31166,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/parcel-claim/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # Who pays when a parcel goes missing?
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 It works out whether the shop or the courier owes you, and the last day to claim.
 
@@ -31411,11 +31371,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/parking-charge-appeal/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # Do I have to pay this private parking charge?
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 It checks the notice against the rules and drafts the free appeal.
 
@@ -31625,11 +31585,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/pip-form-helper/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I fill in the PIP form?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It helps you describe your bad days clearly, using only what you tell it.
 
@@ -31798,11 +31758,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/prescription-prepayment-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Would a prescription certificate save me money?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It compares paying per item with a prepayment certificate.
 
@@ -31949,11 +31909,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/price-drop-claim/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # The price dropped after I bought: can I claim?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It checks the shop price promise or cancel and rebuy, then drafts the request.
 
@@ -32098,11 +32058,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/prize-draw-finder/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Where can I find free prize draws?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It lists free draws after reading the rules. You enter yourself.
 
@@ -32245,11 +32205,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/prompt-maker/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # What should I ask my AI to do?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It turns a household task into a prompt with clear limits.
 
@@ -32430,11 +32390,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/redundancy-pay-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How much redundancy pay should I get?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It works out the legal minimum, notice pay and the claim dates.
 
@@ -32621,11 +32581,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/renewal-radar/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Which of my contracts renews soon?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It lists end dates and prices, then drafts the message asking for a better deal.
 
@@ -32748,11 +32708,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/rent-increase-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Is my rent increase allowed?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It checks the notice, the dates and how to challenge it.
 
@@ -32925,11 +32885,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/rented-home-repairs-letter/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I get my landlord to do repairs?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It drafts the letter and says who to go to if nothing happens.
 
@@ -33115,11 +33075,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/returns-window-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # What can I still return, and by when?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It lists recent buys with last return dates and drafts the message.
 
@@ -33291,11 +33251,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/sale-price-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Is this sale price a real discount?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It checks price history you have, then says buy, wait, skip or can't tell.
 
@@ -33442,11 +33402,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/second-opinion/
-Updated: 2026-12-23
+Updated: 2026-12-28
 
 # How do I check an AI answer before I act?
 
-Updated 23 Dec 2026
+Updated 28 Dec 2026
 
 Have a different assistant check it and settle facts from the official source.
 
@@ -33567,11 +33527,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/self-assessment-january-pack/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # What do I need for my January tax return?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It gathers the figures, the gaps and the dates, ready for you to file.
 
@@ -33794,11 +33754,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/side-income-tax-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Do I need to tell HMRC about my side income?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It adds up sales and side income by tax year against the trading allowance.
 
@@ -33963,11 +33923,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/sign-up-bonus-finder/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Which sign-up bonuses can I still get?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It checks offer terms. Bank, card, investing and insurance offers are left out.
 
@@ -34108,11 +34068,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/simple-assessment-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Is this Simple Assessment tax bill right?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It checks HMRC's sums against your papers and gives the date to query it.
 
@@ -34287,11 +34247,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/small-claim-letter/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I write a letter before small claims?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It drafts the letter, with the sum, the proof and the reply date.
 
@@ -34454,11 +34414,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/solar-battery-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Is my solar and battery actually paying off?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It looks for missed export payments, costly charging and faults.
 
@@ -34605,11 +34565,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/spending-guard/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I stop my AI spending money without asking?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 Spending limits, a clear yes for each purchase and scam checks before paying.
 
@@ -34758,11 +34718,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/split-and-check/
-Updated: 2026-12-23
+Updated: 2026-12-28
 
 # How do I give AI a big task?
 
-Updated 23 Dec 2026
+Updated 28 Dec 2026
 
 It splits the task into pieces, checks each one, then puts them together.
 
@@ -34885,11 +34845,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/standby-power-cost/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # What does standby cost me a year?
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 It turns plug or meter readings and your unit rate into a yearly cost.
 
@@ -35032,11 +34992,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/subscription-audit/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # What subscriptions am I paying for and not using?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It lists what you pay for on repeat and helps cancel the ones you pick.
 
@@ -35179,11 +35139,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/tax-code-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Is my tax code right?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It explains the code, flags problems and shows how to fix it on GOV.UK.
 
@@ -35353,11 +35313,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/trip-shortlist/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # What will this hotel or hire car really cost?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It shortlists three with fees, deposit and cancellation dates. You book.
 
@@ -35504,11 +35464,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/unsubscribe-sweep/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I get rid of email I never read?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It groups senders and unsubscribes only from the ones you approve.
 
@@ -35665,11 +35625,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/voice-sheet-builder/
-Updated: 2026-12-23
+Updated: 2026-12-28
 
 # How do I make AI write like me?
 
-Updated 23 Dec 2026
+Updated 28 Dec 2026
 
 It turns samples of your writing into a short voice sheet.
 
@@ -35814,11 +35774,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/warranty-tracker/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Is it still under warranty?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It lists guarantee and legal-rights dates and drafts fault claims.
 
@@ -35967,11 +35927,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/water-meter-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Would a water meter save me money?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It weighs up a meter, whether you can switch back, and drafts the request.
 
@@ -36118,11 +36078,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 ---
 
 Source: https://lefttoit.com/guides/skills/work-expenses-relief-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Can I claim tax relief on work costs?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It finds costs worth claiming and prepares the free GOV.UK claim.
 
@@ -37440,53 +37400,30 @@ In Northern Ireland, household water charges are [still deferred](https://www.ni
 
 These are for people who asked for the meter themselves. If your company fitted it under a compulsory programme, assume you can't go back. Each name links to the source, checked 22 Dec 2026.
 
-|
-
-| Company | Can you switch back?
-
-| [Affinity, East region](https://www.affinitywater.co.uk/docs/charges/202627/charges-scheme-2026-27.pdf) | Yes: 12 months, or 30 days after your second metered bill if later
-
-| [Affinity, Central and South East](https://www.affinitywater.co.uk/docs/charges/202627/charges-scheme-2026-27.pdf) | No
-
-| [Anglian](https://anglianwater.co.uk/switching) | Yes: 24 months, until its switching programme reaches your area
-
-| [Anglian, Hartlepool](https://www.anglianwater.co.uk/siteassets/household/account--bill/household-charges-scheme-2026-2027.pdf) | Yes: at least 24 months
-
-| [Bournemouth](https://www.bournemouthwater.co.uk/siteassets/documents/charges/household-charges/202627/bw-household-charges-scheme-2026-27-v1.1.pdf) | Yes: 24 months
-
-| [Bristol](https://www.bristolwater.co.uk/hubfs/BRL%20Household%20Charges%20Scheme%202026-27.pdf) | Yes: 24 months, or a month after your fourth bill if later
-
-| [Cambridge](https://www.cambridge-water.co.uk/household/my-water-meter/meters-faqs) | No
-
-| [Essex and Suffolk](https://www.eswater.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-esw.pdf) | We couldn't confirm it: ask first and get it in writing
-
-| [Hafren Dyfrdwy](https://www.hdcymru.co.uk/content/dam/stw/my-account/our-charges/2026/hd-end-user-charges-scheme-hh-2026-27.pdf) | Ask first and get it in writing: this scheme says 12 months, but the company's [metering policy](https://www.hdcymru.co.uk/help-and-contact/legal/metering-installation-policy/) says 24
-
-| [Northumbrian](https://www.nwl.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-nw.pdf) | Yes: about 24 months
-
-| [Portsmouth](https://www.portsmouthwater.co.uk/wp-content/uploads/2026/03/Scheme-of-charges-Household-2026-27-Final.pdf) | Ask first and get it in writing: its [2026-27 charges scheme](https://www.portsmouthwater.co.uk/wp-content/uploads/2026/03/Scheme-of-charges-Household-2026-27-Final.pdf) mentions a right to switch back but gives no time limit, and it is metering its whole area. Its [2024 code](https://www.portsmouthwater.co.uk/wp-content/uploads/2025/02/COP-DOMESTIC-CUSTOMERS.pdf) said 24 months
-
-| [SES](https://www.seswater.co.uk/siteassets/documents/your-account/our-charges-explained/ses-hh-retail-2026-27.pdf) | Yes: 24 months, not where metering is compulsory
-
-| [Severn Trent](https://www.stwater.co.uk/content/dam/stw/my-account/our-charges/2026/st-end-user-charges-scheme-2026-27-hh.pdf) | Yes: 12 months, or 30 days after your second bill if later
-
-| [South East](https://www.southeastwater.co.uk/help/how-to/price-increase/) | No, says the company's own page. Its [charges scheme](https://cdn.southeastwater.co.uk/Publications/Our+charges/SEW_HH_Charges_Scheme_26_27.pdf) describes a narrow 12-month route, so ask first and get it in writing
-
-| [South Staffs](https://www.south-staffs-water.co.uk/household/my-water-meter/meters-faqs) | No, including if you asked for the meter
-
-| [South West](https://www.southwestwater.co.uk/siteassets/documents/charges/household-charges/202627/sww-household-charges-scheme-2026-27.pdf) | Yes: 24 months, or a month after a metered bill if later
-
-| [Southern](https://www.southernwater.co.uk/media/a3yagef1/household-charges-scheme-2026-27.pdf) | No, unless Southern itself decides to
-
-| [Thames](https://www.thameswater.co.uk/media-library/toecnx2l/charges-scheme-2026-27.pdf) | Yes: 12 months, or a month after your second bill if later, not where metering is compulsory
-
-| [United Utilities](https://www.unitedutilities.com/faq/water-meters/after-the-meter-has-been-fitted-can-i-change-my-mind) | Yes: 24 months
-
-| [Welsh Water](https://contact.dwrcymru.com/en/online-services/request-to-revert-back-to-unmeasured-charges) | Yes: two years
-
-| [Wessex](https://www.wessexwater.co.uk/water-meters/going-back-to-unmetered-charges) | Yes: two years, ending 30 days after your year-two bill
-
-| [Yorkshire](https://www.yorkshirewater.com/bill-account/water-meters/request-a-meter/) | Yes: two years
+| Company | Can you switch back? |
+| --- | --- |
+| [Affinity, East region](https://www.affinitywater.co.uk/docs/charges/202627/charges-scheme-2026-27.pdf) | Yes: 12 months, or 30 days after your second metered bill if later |
+| [Affinity, Central and South East](https://www.affinitywater.co.uk/docs/charges/202627/charges-scheme-2026-27.pdf) | No |
+| [Anglian](https://anglianwater.co.uk/switching) | Yes: 24 months, until its switching programme reaches your area |
+| [Anglian, Hartlepool](https://www.anglianwater.co.uk/siteassets/household/account--bill/household-charges-scheme-2026-2027.pdf) | Yes: at least 24 months |
+| [Bournemouth](https://www.bournemouthwater.co.uk/siteassets/documents/charges/household-charges/202627/bw-household-charges-scheme-2026-27-v1.1.pdf) | Yes: 24 months |
+| [Bristol](https://www.bristolwater.co.uk/hubfs/BRL%20Household%20Charges%20Scheme%202026-27.pdf) | Yes: 24 months, or a month after your fourth bill if later |
+| [Cambridge](https://www.cambridge-water.co.uk/household/my-water-meter/meters-faqs) | No |
+| [Essex and Suffolk](https://www.eswater.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-esw.pdf) | We couldn't confirm it: ask first and get it in writing |
+| [Hafren Dyfrdwy](https://www.hdcymru.co.uk/content/dam/stw/my-account/our-charges/2026/hd-end-user-charges-scheme-hh-2026-27.pdf) | Ask first and get it in writing: this scheme says 12 months, but the company's [metering policy](https://www.hdcymru.co.uk/help-and-contact/legal/metering-installation-policy/) says 24 |
+| [Northumbrian](https://www.nwl.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-nw.pdf) | Yes: about 24 months |
+| [Portsmouth](https://www.portsmouthwater.co.uk/wp-content/uploads/2026/03/Scheme-of-charges-Household-2026-27-Final.pdf) | Ask first and get it in writing: its [2026-27 charges scheme](https://www.portsmouthwater.co.uk/wp-content/uploads/2026/03/Scheme-of-charges-Household-2026-27-Final.pdf) mentions a right to switch back but gives no time limit, and it is metering its whole area. Its [2024 code](https://www.portsmouthwater.co.uk/wp-content/uploads/2025/02/COP-DOMESTIC-CUSTOMERS.pdf) said 24 months |
+| [SES](https://www.seswater.co.uk/siteassets/documents/your-account/our-charges-explained/ses-hh-retail-2026-27.pdf) | Yes: 24 months, not where metering is compulsory |
+| [Severn Trent](https://www.stwater.co.uk/content/dam/stw/my-account/our-charges/2026/st-end-user-charges-scheme-2026-27-hh.pdf) | Yes: 12 months, or 30 days after your second bill if later |
+| [South East](https://www.southeastwater.co.uk/help/how-to/price-increase/) | No, says the company's own page. Its [charges scheme](https://cdn.southeastwater.co.uk/Publications/Our+charges/SEW_HH_Charges_Scheme_26_27.pdf) describes a narrow 12-month route, so ask first and get it in writing |
+| [South Staffs](https://www.south-staffs-water.co.uk/household/my-water-meter/meters-faqs) | No, including if you asked for the meter |
+| [South West](https://www.southwestwater.co.uk/siteassets/documents/charges/household-charges/202627/sww-household-charges-scheme-2026-27.pdf) | Yes: 24 months, or a month after a metered bill if later |
+| [Southern](https://www.southernwater.co.uk/media/a3yagef1/household-charges-scheme-2026-27.pdf) | No, unless Southern itself decides to |
+| [Thames](https://www.thameswater.co.uk/media-library/toecnx2l/charges-scheme-2026-27.pdf) | Yes: 12 months, or a month after your second bill if later, not where metering is compulsory |
+| [United Utilities](https://www.unitedutilities.com/faq/water-meters/after-the-meter-has-been-fitted-can-i-change-my-mind) | Yes: 24 months |
+| [Welsh Water](https://contact.dwrcymru.com/en/online-services/request-to-revert-back-to-unmeasured-charges) | Yes: two years |
+| [Wessex](https://www.wessexwater.co.uk/water-meters/going-back-to-unmetered-charges) | Yes: two years, ending 30 days after your year-two bill |
+| [Yorkshire](https://www.yorkshirewater.com/bill-account/water-meters/request-a-meter/) | Yes: two years |
 
 Thames's own [questions page](https://www.thameswater.co.uk/help/account-and-billing/understand-your-bill/value/frequently-asked-charges-questions) says you can't go back. Its 2026-27 charges scheme, section 7.2, says you can. Quote the scheme if you ask.
 
@@ -37856,15 +37793,11 @@ A text or email asking you to pay to rearrange delivery is usually a scam, Citiz
 
 You have rights if it is broken or damaged, can't be used, or doesn't match what was described. You don't if the damage is from wear and tear, an accident or misuse, or you knew about the fault before buying ([Citizens Advice](https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/return-faulty-goods/)).
 
-|
-
-| When | Your right
-
-| First 30 days after you own it and it has arrived | Reject it (say you won't keep it) for a refund ([section 22](https://www.legislation.gov.uk/ukpga/2015/15/section/22)). Perishable things, such as flowers, can have less time
-
-| After that | Ask for a repair or replacement, at the seller's cost ([section 23](https://www.legislation.gov.uk/ukpga/2015/15/section/23))
-
-| Still faulty after one repair or replacement, or neither is possible or done in reasonable time | A price cut, or reject it for a refund, where the refund can be reduced for the use you've had, though usually not in the first six months ([section 24](https://www.legislation.gov.uk/ukpga/2015/15/section/24))
+| When | Your right |
+| --- | --- |
+| First 30 days after you own it and it has arrived | Reject it (say you won't keep it) for a refund ([section 22](https://www.legislation.gov.uk/ukpga/2015/15/section/22)). Perishable things, such as flowers, can have less time |
+| After that | Ask for a repair or replacement, at the seller's cost ([section 23](https://www.legislation.gov.uk/ukpga/2015/15/section/23)) |
+| Still faulty after one repair or replacement, or neither is possible or done in reasonable time | A price cut, or reject it for a refund, where the refund can be reduced for the use you've had, though usually not in the first six months ([section 24](https://www.legislation.gov.uk/ukpga/2015/15/section/24)) |
 
 Do you have to prove the fault was there from the start? Usually not, if it shows up within six months of delivery and you ask for a repair or replacement, or later a price cut or refund. It is treated as there from the start unless the seller shows otherwise ([section 19](https://www.legislation.gov.uk/ukpga/2015/15/section/19)). So a toaster that dies in month four doesn't need you to prove it was built badly.
 

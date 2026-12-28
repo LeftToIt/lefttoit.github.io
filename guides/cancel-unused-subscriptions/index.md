@@ -366,3 +366,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Clear the junk mail too](https://lefttoit.com/guides/unsubscribe-sweep/)
 
 [Find money you're owed](https://lefttoit.com/guides/find-money-owed/)
+
+Free AI file: [Subscription audit](https://lefttoit.com/guides/skills/subscription-audit/)

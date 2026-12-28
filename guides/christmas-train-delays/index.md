@@ -365,3 +365,5 @@ More guides
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Claim missed Delay Repay](https://lefttoit.com/guides/delay-repay-monthly/)
+
+Free AI file: [Delay Repay check](https://lefttoit.com/guides/skills/delay-repay-check/)

@@ -123,15 +123,11 @@ It can miss a price, or read the wrong size, seller or members-only price. Open 
 
 ## What can you do when the price drops?
 
-|
-
-| Choice | What to know
-
-| Ask the shop for the difference | Only if it has a price promise. John Lewis, for one, gives [7 days from when you order](https://www.johnlewis.com/customer-services/prices-and-payment/price-promise), not from delivery
-
-| Return it and buy again | For most online orders from a business. You pay for the new one before the old refund arrives, and the lower price may not last
-
-| Keep it | If the saving is smaller than the postage, or not worth the trouble
+| Choice | What to know |
+| --- | --- |
+| Ask the shop for the difference | Only if it has a price promise. John Lewis, for one, gives [7 days from when you order](https://www.johnlewis.com/customer-services/prices-and-payment/price-promise), not from delivery |
+| Return it and buy again | For most online orders from a business. You pay for the new one before the old refund arrives, and the lower price may not last |
+| Keep it | If the saving is smaller than the postage, or not worth the trouble |
 
 -
 
@@ -402,3 +398,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Your refund rights](https://www.citizensadvice.org.uk/consumer/)
 
 [Sending something back? Check the deadline](https://lefttoit.com/guides/return-refund-deadlines/)
+
+Free AI file: [Price drop claim](https://lefttoit.com/guides/skills/price-drop-claim/)

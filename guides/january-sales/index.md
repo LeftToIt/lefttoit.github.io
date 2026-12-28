@@ -298,3 +298,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Watch a price daily](https://lefttoit.com/guides/price-drop-watch/)
 
 [Your refund rights](https://www.citizensadvice.org.uk/consumer/)
+
+Free AI file: [Sale price check](https://lefttoit.com/guides/skills/sale-price-check/)

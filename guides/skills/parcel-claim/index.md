@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/parcel-claim/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # Who pays when a parcel goes missing?
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 It works out whether the shop or the courier owes you, and the last day to claim.
 

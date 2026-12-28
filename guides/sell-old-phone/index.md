@@ -76,15 +76,11 @@ The sign-out and card steps come from the Android part of [Apple's trade-in page
 
 The first figure you see can change once the buyer has the phone. These are the terms two buyers state:
 
-|
-
-| | musicMagpie | Back Market
-
-| How long the offer lasts | [21 days](https://www.musicmagpie.co.uk/terms-and-conditions/) from the day it's made (checked 27 Dec 2026) | Send the phone within 21 days
-
-| Sending it | [Free](https://www.musicmagpie.co.uk/how-it-works/) (checked 27 Dec 2026) | Free
-
-| If the phone isn't as you described | A new offer. Say no and it comes back free | A new offer. Say no and it comes back free
+| | musicMagpie | Back Market |
+| --- | --- | --- |
+| How long the offer lasts | [21 days](https://www.musicmagpie.co.uk/terms-and-conditions/) from the day it's made (checked 27 Dec 2026) | Send the phone within 21 days |
+| Sending it | [Free](https://www.musicmagpie.co.uk/how-it-works/) (checked 27 Dec 2026) | Free |
+| If the phone isn't as you described | A new offer. Say no and it comes back free | A new offer. Say no and it comes back free |
 
 Watch musicMagpie's deadline. Its [price promise](https://www.musicmagpie.co.uk/tech-price-promise/) gives you 14 days to accept or decline a new offer. If you don't reply, it buys the phone at the new price. Say no and it [sends the phone back free](https://help.musicmagpie.co.uk/hc/en-gb/articles/360010116959-What-happens-when-I-receive-a-revised-offer). The promise also doesn't cover a phone still locked to an iCloud or Samsung account. Back Market's [help page](https://help.backmarket.com/en-gb/articles/844972-why-did-i-receive-a-counteroffer-from-the-refurbisher) says a phone you turn down is sent back free.
 

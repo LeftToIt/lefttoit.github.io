@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/prize-draw-finder/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Where can I find free prize draws?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It lists free draws after reading the rules. You enter yourself.
 

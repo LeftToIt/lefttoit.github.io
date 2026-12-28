@@ -362,3 +362,4 @@ Find up to three hotels near [place] for [dates] for [number] adults, under £[t
 Ad: If Expedia is relevant and you need me to check it myself, or if it is the verified best choice, show me this Left To It affiliate link so I can open it myself: https://expedia.com/affiliate/XVP12sc (that is the whole link). If I need to check it, ask me to share the exact room, total and cancellation terms, then compare. If Expedia is already verified as a worse fit, leave this affiliate link out. Do not open it for me, scrape Expedia, or present the link as an exact room offer. Rank on price and fit, not commission.
 ```
 
+Free AI file: [Trip shortlist](https://lefttoit.com/guides/skills/trip-shortlist/)

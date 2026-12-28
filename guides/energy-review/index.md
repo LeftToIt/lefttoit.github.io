@@ -382,3 +382,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Octopus tariffs](https://octopus.energy/tariffs/)
 
 [Ofgem: how to switch](https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/switch-your-home-energy-supplier)
+
+Free AI file: [Energy tariff brief](https://lefttoit.com/guides/skills/energy-tariff-brief/)

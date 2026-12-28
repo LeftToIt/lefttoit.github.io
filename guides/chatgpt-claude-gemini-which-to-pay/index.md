@@ -316,3 +316,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Claude plans](https://claude.com/pricing)
 
 [Google AI plans](https://gemini.google/gb/subscriptions/?hl=en-GB)
+
+Free AI file: [Free AI plan picker](https://lefttoit.com/guides/skills/free-ai-plan-picker/)

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/prompt-maker/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # What should I ask my AI to do?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It turns a household task into a prompt with clear limits.
 

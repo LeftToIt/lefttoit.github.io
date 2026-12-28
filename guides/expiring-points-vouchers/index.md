@@ -371,3 +371,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Find money you're owed](https://lefttoit.com/guides/find-money-owed/)
 
 [Open Muse](https://muse.ai/)
+
+Free AI file: [Expiring points check](https://lefttoit.com/guides/skills/expiring-points-check/)

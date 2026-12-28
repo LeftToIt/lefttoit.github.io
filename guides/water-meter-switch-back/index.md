@@ -57,53 +57,30 @@ In Northern Ireland, household water charges are [still deferred](https://www.ni
 
 These are for people who asked for the meter themselves. If your company fitted it under a compulsory programme, assume you can't go back. Each name links to the source, checked 22 Dec 2026.
 
-|
-
-| Company | Can you switch back?
-
-| [Affinity, East region](https://www.affinitywater.co.uk/docs/charges/202627/charges-scheme-2026-27.pdf) | Yes: 12 months, or 30 days after your second metered bill if later
-
-| [Affinity, Central and South East](https://www.affinitywater.co.uk/docs/charges/202627/charges-scheme-2026-27.pdf) | No
-
-| [Anglian](https://anglianwater.co.uk/switching) | Yes: 24 months, until its switching programme reaches your area
-
-| [Anglian, Hartlepool](https://www.anglianwater.co.uk/siteassets/household/account--bill/household-charges-scheme-2026-2027.pdf) | Yes: at least 24 months
-
-| [Bournemouth](https://www.bournemouthwater.co.uk/siteassets/documents/charges/household-charges/202627/bw-household-charges-scheme-2026-27-v1.1.pdf) | Yes: 24 months
-
-| [Bristol](https://www.bristolwater.co.uk/hubfs/BRL%20Household%20Charges%20Scheme%202026-27.pdf) | Yes: 24 months, or a month after your fourth bill if later
-
-| [Cambridge](https://www.cambridge-water.co.uk/household/my-water-meter/meters-faqs) | No
-
-| [Essex and Suffolk](https://www.eswater.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-esw.pdf) | We couldn't confirm it: ask first and get it in writing
-
-| [Hafren Dyfrdwy](https://www.hdcymru.co.uk/content/dam/stw/my-account/our-charges/2026/hd-end-user-charges-scheme-hh-2026-27.pdf) | Ask first and get it in writing: this scheme says 12 months, but the company's [metering policy](https://www.hdcymru.co.uk/help-and-contact/legal/metering-installation-policy/) says 24
-
-| [Northumbrian](https://www.nwl.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-nw.pdf) | Yes: about 24 months
-
-| [Portsmouth](https://www.portsmouthwater.co.uk/wp-content/uploads/2026/03/Scheme-of-charges-Household-2026-27-Final.pdf) | Ask first and get it in writing: its [2026-27 charges scheme](https://www.portsmouthwater.co.uk/wp-content/uploads/2026/03/Scheme-of-charges-Household-2026-27-Final.pdf) mentions a right to switch back but gives no time limit, and it is metering its whole area. Its [2024 code](https://www.portsmouthwater.co.uk/wp-content/uploads/2025/02/COP-DOMESTIC-CUSTOMERS.pdf) said 24 months
-
-| [SES](https://www.seswater.co.uk/siteassets/documents/your-account/our-charges-explained/ses-hh-retail-2026-27.pdf) | Yes: 24 months, not where metering is compulsory
-
-| [Severn Trent](https://www.stwater.co.uk/content/dam/stw/my-account/our-charges/2026/st-end-user-charges-scheme-2026-27-hh.pdf) | Yes: 12 months, or 30 days after your second bill if later
-
-| [South East](https://www.southeastwater.co.uk/help/how-to/price-increase/) | No, says the company's own page. Its [charges scheme](https://cdn.southeastwater.co.uk/Publications/Our+charges/SEW_HH_Charges_Scheme_26_27.pdf) describes a narrow 12-month route, so ask first and get it in writing
-
-| [South Staffs](https://www.south-staffs-water.co.uk/household/my-water-meter/meters-faqs) | No, including if you asked for the meter
-
-| [South West](https://www.southwestwater.co.uk/siteassets/documents/charges/household-charges/202627/sww-household-charges-scheme-2026-27.pdf) | Yes: 24 months, or a month after a metered bill if later
-
-| [Southern](https://www.southernwater.co.uk/media/a3yagef1/household-charges-scheme-2026-27.pdf) | No, unless Southern itself decides to
-
-| [Thames](https://www.thameswater.co.uk/media-library/toecnx2l/charges-scheme-2026-27.pdf) | Yes: 12 months, or a month after your second bill if later, not where metering is compulsory
-
-| [United Utilities](https://www.unitedutilities.com/faq/water-meters/after-the-meter-has-been-fitted-can-i-change-my-mind) | Yes: 24 months
-
-| [Welsh Water](https://contact.dwrcymru.com/en/online-services/request-to-revert-back-to-unmeasured-charges) | Yes: two years
-
-| [Wessex](https://www.wessexwater.co.uk/water-meters/going-back-to-unmetered-charges) | Yes: two years, ending 30 days after your year-two bill
-
-| [Yorkshire](https://www.yorkshirewater.com/bill-account/water-meters/request-a-meter/) | Yes: two years
+| Company | Can you switch back? |
+| --- | --- |
+| [Affinity, East region](https://www.affinitywater.co.uk/docs/charges/202627/charges-scheme-2026-27.pdf) | Yes: 12 months, or 30 days after your second metered bill if later |
+| [Affinity, Central and South East](https://www.affinitywater.co.uk/docs/charges/202627/charges-scheme-2026-27.pdf) | No |
+| [Anglian](https://anglianwater.co.uk/switching) | Yes: 24 months, until its switching programme reaches your area |
+| [Anglian, Hartlepool](https://www.anglianwater.co.uk/siteassets/household/account--bill/household-charges-scheme-2026-2027.pdf) | Yes: at least 24 months |
+| [Bournemouth](https://www.bournemouthwater.co.uk/siteassets/documents/charges/household-charges/202627/bw-household-charges-scheme-2026-27-v1.1.pdf) | Yes: 24 months |
+| [Bristol](https://www.bristolwater.co.uk/hubfs/BRL%20Household%20Charges%20Scheme%202026-27.pdf) | Yes: 24 months, or a month after your fourth bill if later |
+| [Cambridge](https://www.cambridge-water.co.uk/household/my-water-meter/meters-faqs) | No |
+| [Essex and Suffolk](https://www.eswater.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-esw.pdf) | We couldn't confirm it: ask first and get it in writing |
+| [Hafren Dyfrdwy](https://www.hdcymru.co.uk/content/dam/stw/my-account/our-charges/2026/hd-end-user-charges-scheme-hh-2026-27.pdf) | Ask first and get it in writing: this scheme says 12 months, but the company's [metering policy](https://www.hdcymru.co.uk/help-and-contact/legal/metering-installation-policy/) says 24 |
+| [Northumbrian](https://www.nwl.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-nw.pdf) | Yes: about 24 months |
+| [Portsmouth](https://www.portsmouthwater.co.uk/wp-content/uploads/2026/03/Scheme-of-charges-Household-2026-27-Final.pdf) | Ask first and get it in writing: its [2026-27 charges scheme](https://www.portsmouthwater.co.uk/wp-content/uploads/2026/03/Scheme-of-charges-Household-2026-27-Final.pdf) mentions a right to switch back but gives no time limit, and it is metering its whole area. Its [2024 code](https://www.portsmouthwater.co.uk/wp-content/uploads/2025/02/COP-DOMESTIC-CUSTOMERS.pdf) said 24 months |
+| [SES](https://www.seswater.co.uk/siteassets/documents/your-account/our-charges-explained/ses-hh-retail-2026-27.pdf) | Yes: 24 months, not where metering is compulsory |
+| [Severn Trent](https://www.stwater.co.uk/content/dam/stw/my-account/our-charges/2026/st-end-user-charges-scheme-2026-27-hh.pdf) | Yes: 12 months, or 30 days after your second bill if later |
+| [South East](https://www.southeastwater.co.uk/help/how-to/price-increase/) | No, says the company's own page. Its [charges scheme](https://cdn.southeastwater.co.uk/Publications/Our+charges/SEW_HH_Charges_Scheme_26_27.pdf) describes a narrow 12-month route, so ask first and get it in writing |
+| [South Staffs](https://www.south-staffs-water.co.uk/household/my-water-meter/meters-faqs) | No, including if you asked for the meter |
+| [South West](https://www.southwestwater.co.uk/siteassets/documents/charges/household-charges/202627/sww-household-charges-scheme-2026-27.pdf) | Yes: 24 months, or a month after a metered bill if later |
+| [Southern](https://www.southernwater.co.uk/media/a3yagef1/household-charges-scheme-2026-27.pdf) | No, unless Southern itself decides to |
+| [Thames](https://www.thameswater.co.uk/media-library/toecnx2l/charges-scheme-2026-27.pdf) | Yes: 12 months, or a month after your second bill if later, not where metering is compulsory |
+| [United Utilities](https://www.unitedutilities.com/faq/water-meters/after-the-meter-has-been-fitted-can-i-change-my-mind) | Yes: 24 months |
+| [Welsh Water](https://contact.dwrcymru.com/en/online-services/request-to-revert-back-to-unmeasured-charges) | Yes: two years |
+| [Wessex](https://www.wessexwater.co.uk/water-meters/going-back-to-unmetered-charges) | Yes: two years, ending 30 days after your year-two bill |
+| [Yorkshire](https://www.yorkshirewater.com/bill-account/water-meters/request-a-meter/) | Yes: two years |
 
 Thames's own [questions page](https://www.thameswater.co.uk/help/account-and-billing/understand-your-bill/value/frequently-asked-charges-questions) says you can't go back. Its 2026-27 charges scheme, section 7.2, says you can. Quote the scheme if you ask.
 
@@ -363,3 +340,5 @@ More guides
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Find other money you're owed](https://lefttoit.com/guides/find-money-owed/)
+
+Free AI file: [Water meter check](https://lefttoit.com/guides/skills/water-meter-check/)

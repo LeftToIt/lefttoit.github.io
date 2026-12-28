@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/standby-power-cost/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # What does standby cost me a year?
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 It turns plug or meter readings and your unit rate into a yearly cost.
 

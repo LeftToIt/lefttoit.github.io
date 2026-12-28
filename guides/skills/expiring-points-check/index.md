@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/expiring-points-check/
-Updated: 2026-12-23
+Updated: 2026-12-28
 
 # Which points and vouchers are about to expire?
 
-Updated 23 Dec 2026
+Updated 28 Dec 2026
 
 It lists points, gift cards and vouchers, soonest to lapse first.
 

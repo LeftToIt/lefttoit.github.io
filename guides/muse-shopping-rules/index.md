@@ -302,3 +302,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 **Done? Next:**[Open Muse](https://muse.ai/)
 
 [Find money you're owed](https://lefttoit.com/guides/find-money-owed/)
+
+Free AI file: [Spending guard](https://lefttoit.com/guides/skills/spending-guard/)

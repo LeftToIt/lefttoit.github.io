@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/split-and-check/
-Updated: 2026-12-23
+Updated: 2026-12-28
 
 # How do I give AI a big task?
 
-Updated 23 Dec 2026
+Updated 28 Dec 2026
 
 It splits the task into pieces, checks each one, then puts them together.
 

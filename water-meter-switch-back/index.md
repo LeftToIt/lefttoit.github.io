@@ -35,53 +35,31 @@ Is the meter cheaper? [Try the Consumer Council for Water calculator](https://ww
 
 **Every company**
 
-| [Affinity Water, East region](https://www.affinitywater.co.uk/docs/charges/202627/charges-scheme-2026-27.pdf) | Yes: 12 months, or longer by your billsFrom its 2026-27 charges scheme
-
-| [Affinity Water, Central or South East](https://www.affinitywater.co.uk/docs/charges/202627/charges-scheme-2026-27.pdf) | NoFrom its 2026-27 charges scheme
-
-| [Anglian Water](https://anglianwater.co.uk/switching) | Yes: 24 months, or longer by your billsFrom its website and 2026-27 scheme
-
-| [Anglian Water, Hartlepool](https://www.anglianwater.co.uk/siteassets/household/account--bill/household-charges-scheme-2026-2027.pdf) | Yes: 24 months, or longer by your billsFrom its 2026-27 charges scheme
-
-| [Bournemouth Water](https://www.bournemouthwater.co.uk/siteassets/documents/charges/household-charges/202627/bw-household-charges-scheme-2026-27-v1.1.pdf) | Yes: 24 monthsFrom its 2026-27 charges scheme
-
-| [Bristol Water](https://www.bristolwater.co.uk/hubfs/BRL%20Household%20Charges%20Scheme%202026-27.pdf) | Yes: 24 months, or longer by your billsFrom its 2026-27 charges scheme
-
-| [Cambridge Water](https://www.cambridge-water.co.uk/household/my-water-meter/meters-faqs) | NoFrom its website, read 26 December 2026
-
-| [Essex & Suffolk Water](https://www.eswater.co.uk/globalassets/customer-pdfs/gss/your_water_meter_esw-may_2026.pdf) | Yes: 24 months, or longer by your billsFrom its May 2026 booklet and 2026-27 scheme
-
-| [Hafren Dyfrdwy](https://www.hdcymru.co.uk/content/dam/stw/my-account/our-charges/2026/hd-end-user-charges-scheme-hh-2026-27.pdf) | Ask firstFrom its 2026-27 scheme and metering policy
-
-| [Northumbrian Water](https://www.nwl.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-nw.pdf) | Yes: 24 months, or longer by your billsFrom its 2026-27 charges scheme
-
-| [Portsmouth Water](https://www.portsmouthwater.co.uk/wp-content/uploads/2025/02/COP-DOMESTIC-CUSTOMERS.pdf) | Ask firstFrom its code of practice and 2026-27 scheme
-
-| [SES Water](https://www.seswater.co.uk/siteassets/documents/your-account/our-charges-explained/ses-hh-retail-2026-27.pdf) | Yes: 24 monthsFrom its 2026-27 charges scheme
-
-| [Severn Trent](https://www.stwater.co.uk/content/dam/stw/my-account/our-charges/2026/st-end-user-charges-scheme-2026-27-hh.pdf) | Yes: 12 months, or longer by your billsFrom its 2026-27 charges scheme
-
-| [South East Water](https://cdn.southeastwater.co.uk/Publications/Our+charges/SEW_HH_Charges_Scheme_26_27.pdf) | Ask firstFrom its website and 2026-27 scheme
-
-| [South Staffs Water](https://www.south-staffs-water.co.uk/household/my-water-meter/meters-faqs) | NoFrom its website, read 26 December 2026
-
-| [South West Water](https://www.southwestwater.co.uk/siteassets/documents/charges/household-charges/202627/sww-household-charges-scheme-2026-27.pdf) | Yes: 24 months, or longer by your billsFrom its 2026-27 charges scheme
-
-| [Southern Water](https://www.southernwater.co.uk/media/a3yagef1/household-charges-scheme-2026-27.pdf) | NoFrom its 2026-27 charges scheme
-
-| [Thames Water](https://www.thameswater.co.uk/media-library/toecnx2l/charges-scheme-2026-27.pdf) | Yes: 12 months, or longer by your billsFrom its 2026-27 scheme and website
-
-| [United Utilities](https://www.unitedutilities.com/faq/water-meters/after-the-meter-has-been-fitted-can-i-change-my-mind) | Yes: 24 monthsFrom its website and 2026-27 scheme
-
-| [Welsh Water (Dŵr Cymru)](https://contact.dwrcymru.com/en/online-services/request-to-revert-back-to-unmeasured-charges) | Yes: 24 months, or longer by your billsFrom its website and 2026-27 scheme
-
-| [Wessex Water](https://www.wessexwater.co.uk/water-meters/going-back-to-unmetered-charges) | Yes: 24 months, or longer by your billsFrom its website, read 26 December 2026
-
-| [Yorkshire Water](https://www.yorkshirewater.com/bill-account/water-meters/request-a-meter/) | Yes: 24 months, or longer by your billsFrom its website and 2026-27 scheme
-
-| [NI Water (Northern Ireland)](https://www.niwater.com/about-us/news/ni-water-announce-2026-27-charges) | No household chargesFrom its website, read 26 December 2026
-
-| [Scottish Water](https://www.scottishwater.co.uk/-/media/scottishwater/document-hub/your-home/charges/2026/your-charges-explained-2026-27.pdf) | Yes: ask in writing, no time limit givenFrom its 2026-27 charges guide
+| [Affinity Water, East region](https://www.affinitywater.co.uk/docs/charges/202627/charges-scheme-2026-27.pdf) | Yes: 12 months, or longer by your billsFrom its 2026-27 charges scheme |
+| --- | --- |
+| [Affinity Water, Central or South East](https://www.affinitywater.co.uk/docs/charges/202627/charges-scheme-2026-27.pdf) | NoFrom its 2026-27 charges scheme |
+| [Anglian Water](https://anglianwater.co.uk/switching) | Yes: 24 months, or longer by your billsFrom its website and 2026-27 scheme |
+| [Anglian Water, Hartlepool](https://www.anglianwater.co.uk/siteassets/household/account--bill/household-charges-scheme-2026-2027.pdf) | Yes: 24 months, or longer by your billsFrom its 2026-27 charges scheme |
+| [Bournemouth Water](https://www.bournemouthwater.co.uk/siteassets/documents/charges/household-charges/202627/bw-household-charges-scheme-2026-27-v1.1.pdf) | Yes: 24 monthsFrom its 2026-27 charges scheme |
+| [Bristol Water](https://www.bristolwater.co.uk/hubfs/BRL%20Household%20Charges%20Scheme%202026-27.pdf) | Yes: 24 months, or longer by your billsFrom its 2026-27 charges scheme |
+| [Cambridge Water](https://www.cambridge-water.co.uk/household/my-water-meter/meters-faqs) | NoFrom its website, read 26 December 2026 |
+| [Essex & Suffolk Water](https://www.eswater.co.uk/globalassets/customer-pdfs/gss/your_water_meter_esw-may_2026.pdf) | Yes: 24 months, or longer by your billsFrom its May 2026 booklet and 2026-27 scheme |
+| [Hafren Dyfrdwy](https://www.hdcymru.co.uk/content/dam/stw/my-account/our-charges/2026/hd-end-user-charges-scheme-hh-2026-27.pdf) | Ask firstFrom its 2026-27 scheme and metering policy |
+| [Northumbrian Water](https://www.nwl.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-nw.pdf) | Yes: 24 months, or longer by your billsFrom its 2026-27 charges scheme |
+| [Portsmouth Water](https://www.portsmouthwater.co.uk/wp-content/uploads/2025/02/COP-DOMESTIC-CUSTOMERS.pdf) | Ask firstFrom its code of practice and 2026-27 scheme |
+| [SES Water](https://www.seswater.co.uk/siteassets/documents/your-account/our-charges-explained/ses-hh-retail-2026-27.pdf) | Yes: 24 monthsFrom its 2026-27 charges scheme |
+| [Severn Trent](https://www.stwater.co.uk/content/dam/stw/my-account/our-charges/2026/st-end-user-charges-scheme-2026-27-hh.pdf) | Yes: 12 months, or longer by your billsFrom its 2026-27 charges scheme |
+| [South East Water](https://cdn.southeastwater.co.uk/Publications/Our+charges/SEW_HH_Charges_Scheme_26_27.pdf) | Ask firstFrom its website and 2026-27 scheme |
+| [South Staffs Water](https://www.south-staffs-water.co.uk/household/my-water-meter/meters-faqs) | NoFrom its website, read 26 December 2026 |
+| [South West Water](https://www.southwestwater.co.uk/siteassets/documents/charges/household-charges/202627/sww-household-charges-scheme-2026-27.pdf) | Yes: 24 months, or longer by your billsFrom its 2026-27 charges scheme |
+| [Southern Water](https://www.southernwater.co.uk/media/a3yagef1/household-charges-scheme-2026-27.pdf) | NoFrom its 2026-27 charges scheme |
+| [Thames Water](https://www.thameswater.co.uk/media-library/toecnx2l/charges-scheme-2026-27.pdf) | Yes: 12 months, or longer by your billsFrom its 2026-27 scheme and website |
+| [United Utilities](https://www.unitedutilities.com/faq/water-meters/after-the-meter-has-been-fitted-can-i-change-my-mind) | Yes: 24 monthsFrom its website and 2026-27 scheme |
+| [Welsh Water (Dŵr Cymru)](https://contact.dwrcymru.com/en/online-services/request-to-revert-back-to-unmeasured-charges) | Yes: 24 months, or longer by your billsFrom its website and 2026-27 scheme |
+| [Wessex Water](https://www.wessexwater.co.uk/water-meters/going-back-to-unmetered-charges) | Yes: 24 months, or longer by your billsFrom its website, read 26 December 2026 |
+| [Yorkshire Water](https://www.yorkshirewater.com/bill-account/water-meters/request-a-meter/) | Yes: 24 months, or longer by your billsFrom its website and 2026-27 scheme |
+| [NI Water (Northern Ireland)](https://www.niwater.com/about-us/news/ni-water-announce-2026-27-charges) | No household chargesFrom its website, read 26 December 2026 |
+| [Scottish Water](https://www.scottishwater.co.uk/-/media/scottishwater/document-hub/your-home/charges/2026/your-charges-explained-2026-27.pdf) | Yes: ask in writing, no time limit givenFrom its 2026-27 charges guide |
 
 ## Questions
 

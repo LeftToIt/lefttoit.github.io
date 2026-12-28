@@ -274,3 +274,5 @@ More guides
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Find when your term ends](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+Free AI files: [Council tax check](https://lefttoit.com/guides/skills/council-tax-check/), [Renewal radar](https://lefttoit.com/guides/skills/renewal-radar/)

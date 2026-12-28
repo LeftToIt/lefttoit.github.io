@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/work-expenses-relief-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Can I claim tax relief on work costs?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It finds costs worth claiming and prepares the free GOV.UK claim.
 

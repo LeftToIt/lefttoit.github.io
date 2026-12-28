@@ -329,3 +329,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 **Done? Next:**[Find money you're owed](https://lefttoit.com/guides/find-money-owed/)
 
 [Check your energy bill](https://lefttoit.com/energy/)
+
+Free AI files: [Official letter decoder](https://lefttoit.com/guides/skills/official-letter-decoder/), [Is this a scam](https://lefttoit.com/guides/skills/is-this-a-scam/)

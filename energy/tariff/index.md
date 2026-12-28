@@ -269,3 +269,5 @@ Use lefttoit.com/energy/tariff/ to check my energy costs. Find my usage and tari
 [How one household used Octopus Agile and Flux with Predbat](https://lefttoit.com/guides/solar-battery-predbat/)
 
 > This page is an interactive checker that works in the browser. Assistants can enter values in the form or use the browser tool. Never put personal inputs in a URL. See https://lefttoit.com/energy/tools.json.
+
+Free AI file: [Energy tariff brief](https://lefttoit.com/guides/skills/energy-tariff-brief/)

@@ -64,3 +64,5 @@ Copy one prompt into Muse (Meta's free AI assistant), Claude, ChatGPT or Gemini.
 Use lefttoit.com/energy/compare/ to check my energy costs. Find my usage and tariff in my email or bills, run the numbers, and tell me in one line what it means for me. Check in with me before changing anything.
 
 > This page makes a local details sheet. Fill the form and copy the sheet when requested; no automatic comparison or browser tool. Never put personal inputs in a URL.
+
+Free AI file: [Energy tariff brief](https://lefttoit.com/guides/skills/energy-tariff-brief/)

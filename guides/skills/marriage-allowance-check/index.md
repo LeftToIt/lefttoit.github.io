@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/marriage-allowance-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Can we claim Marriage Allowance?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It checks who can claim, which years and how.
 

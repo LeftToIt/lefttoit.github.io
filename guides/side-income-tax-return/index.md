@@ -315,3 +315,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 **Done? Next:**[Find money you're owed](https://lefttoit.com/guides/find-money-owed/)
 
 [Married? Check Marriage Allowance](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
+
+Free AI files: [Side income tax check](https://lefttoit.com/guides/skills/side-income-tax-check/), [Self assessment january pack](https://lefttoit.com/guides/skills/self-assessment-january-pack/)

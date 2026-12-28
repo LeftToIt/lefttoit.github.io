@@ -348,3 +348,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 **Done? Next:**[Open Claude](https://claude.ai/)
 
 [Prompt maker](https://lefttoit.com/prompt-maker/)
+
+Free AI file: [Voice sheet builder](https://lefttoit.com/guides/skills/voice-sheet-builder/)

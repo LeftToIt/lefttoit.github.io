@@ -316,3 +316,5 @@ More guides
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Draft a complaint](https://lefttoit.com/guides/write-a-complaint/)
+
+Free AI file: [Parking charge appeal](https://lefttoit.com/guides/skills/parking-charge-appeal/)

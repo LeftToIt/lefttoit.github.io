@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/benefit-decision-challenge/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I challenge a benefit decision?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It gives the last day to ask and drafts the reasons in your words.
 

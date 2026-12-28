@@ -43,10 +43,10 @@ function done(){b.textContent='Copied';say('Copied '+n+'. Paste it into your cha
 function fail(){if(old(t))done();else say('Copy did not work. Use Download instead.')}
 if(navigator.clipboard)navigator.clipboard.writeText(t).then(done,fail);else fail()});
 var q=document.getElementById('q');
-if(q){var find=function(){var v=q.value.trim().toLowerCase(),n=0;
-document.querySelectorAll('.sk-card[data-find]').forEach(function(c){var hit=c.dataset.find.indexOf(v)>-1;c.hidden=!hit;n+=hit});document.querySelectorAll('.sk-pack').forEach(function(p){p.hidden=!!v});
+if(q){var find=function(){var v=q.value.trim().toLowerCase(),w=v.split(' ').filter(Boolean),n=0;
+document.querySelectorAll('.sk-card[data-find]').forEach(function(c){var hit=w.every(function(x){return c.dataset.find.indexOf(x)>-1});c.hidden=!hit;n+=hit});document.querySelectorAll('.sk-pack').forEach(function(p){p.hidden=!!v});
 document.querySelectorAll('details.sk-group').forEach(function(d){var any=d.querySelector('.sk-card:not([hidden])');d.hidden=!any;if(v)d.open=true});
-document.getElementById('count').textContent=n+(n==1?' file':' files')+(v?' for "'+q.value.trim()+'"':'')};
+document.getElementById('count').textContent=n+(n==1?' file':' files')+(v?' for "'+q.value.trim()+'"'+(n?'':'. Try one word, like refund, or tap Reset'):'')};
 q.addEventListener('input',find);document.getElementById('reset').addEventListener('click',function(){q.value='';find();
 document.querySelectorAll('details.sk-group').forEach(function(d,i){d.open=!i})})}
 function open_(){var d=document.getElementById(location.hash.slice(1));if(d&&d.tagName=='DETAILS'){d.open=true;d.scrollIntoView()}}

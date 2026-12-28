@@ -344,3 +344,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Check your energy bill](https://lefttoit.com/energy/)
 
 [Check for benefits you could be missing](https://lefttoit.com/guides/benefits-grants-check/)
+
+Free AI file: [Benefits grants check](https://lefttoit.com/guides/skills/benefits-grants-check/)

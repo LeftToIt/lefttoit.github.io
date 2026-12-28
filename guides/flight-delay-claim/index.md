@@ -391,3 +391,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [CAA: delays](https://www.caa.co.uk/passengers-and-public/resolving-travel-problems/delays-and-cancellations/)
 
 [Open Muse](https://muse.ai/)
+
+Free AI files: [Flight delay claim check](https://lefttoit.com/guides/skills/flight-delay-claim-check/), [Flight claim chaser](https://lefttoit.com/guides/skills/flight-claim-chaser/)

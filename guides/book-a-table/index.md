@@ -318,3 +318,5 @@ More guides
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Open Muse](https://muse.ai/)
+
+Free AI file: [Book a table](https://lefttoit.com/guides/skills/book-a-table/)

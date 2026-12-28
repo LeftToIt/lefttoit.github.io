@@ -63,7 +63,7 @@ A guide is marked "Tried at home" only when I have run the task myself and the r
 
 **How: written with Claude, Anthropic's AI. Run by me.**
 
-"Tried" means I ran the task on my own accounts and the money showed up (or was approved, which the page says). Separately, a script re-checks the links and prices each morning, and each page shows the date it last really changed.
+"Tried" means I ran the task on my own accounts and the money showed up (or was approved, which the page says). Separately, a script re-checks the SIM-only prices each morning, and each page shows the date it last really changed.
 
 **Money: how this site pays its way.**
 

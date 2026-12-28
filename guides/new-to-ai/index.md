@@ -201,17 +201,12 @@ Meta launched Muse in the UK for over-18s (Meta's UK launch announcement, Novemb
 
 Paid plans also add features, so read [what the free plans do](https://lefttoit.com/guides/ai-free-plans-enough/) before you decide. Monthly prices, read on each firm's page on 22 December 2026. Muse and Claude list theirs in US dollars, so the pounds on your card may differ.
 
-|
-
-| Assistant | Free plan | If you choose to pay, a month
-
-| Muse | Yes, and it does tasks for you. The allowance refills | $20 or $100 ([Meta](https://www.meta.com/help/subscriptions/1021145227643680/))
-
-| ChatGPT | Yes. Everyday text messages are unlimited; other tools have limits | Go £7, Plus £20 ([OpenAI](https://chatgpt.com/pricing/))
-
-| Claude | Yes, with limits | Pro $20 plus tax, and you may be shown a pound price instead ([Anthropic](https://claude.com/pricing))
-
-| Gemini | Yes, with limits | AI Plus £4.49, AI Pro £18.99 ([Google](https://gemini.google/gb/subscriptions/?hl=en-GB))
+| Assistant | Free plan | If you choose to pay, a month |
+| --- | --- | --- |
+| Muse | Yes, and it does tasks for you. The allowance refills | $20 or $100 ([Meta](https://www.meta.com/help/subscriptions/1021145227643680/)) |
+| ChatGPT | Yes. Everyday text messages are unlimited; other tools have limits | Go £7, Plus £20 ([OpenAI](https://chatgpt.com/pricing/)) |
+| Claude | Yes, with limits | Pro $20 plus tax, and you may be shown a pound price instead ([Anthropic](https://claude.com/pricing)) |
+| Gemini | Yes, with limits | AI Plus £4.49, AI Pro £18.99 ([Google](https://gemini.google/gb/subscriptions/?hl=en-GB)) |
 
 [Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/).
 
@@ -426,3 +421,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Compare the assistants](https://lefttoit.com/guides/ai-assistants-compared/)
 
 [Get a confusing letter explained](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
+Free AI files: [Prompt maker](https://lefttoit.com/guides/skills/prompt-maker/), [Spending guard](https://lefttoit.com/guides/skills/spending-guard/)

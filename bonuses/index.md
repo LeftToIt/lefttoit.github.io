@@ -522,3 +522,5 @@ Read lefttoit.com/bonuses/, then check my email for which of these companies I a
 [Find money you're owed](https://lefttoit.com/guides/find-money-owed/)
 
 [Easy wins](https://lefttoit.com/easy/)
+
+Free AI file: [Sign up bonus finder](https://lefttoit.com/guides/skills/sign-up-bonus-finder/)

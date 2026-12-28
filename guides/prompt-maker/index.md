@@ -313,3 +313,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Open Muse](https://muse.ai/)
 
 [Every task](https://lefttoit.com/guides/)
+
+Free AI file: [Prompt maker](https://lefttoit.com/guides/skills/prompt-maker/)

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/pip-form-helper/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I fill in the PIP form?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It helps you describe your bad days clearly, using only what you tell it.
 

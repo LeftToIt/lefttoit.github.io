@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/flight-claim-chaser/
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 # The airline won't pay my delay claim: what next?
 
-Updated 27 Dec 2026
+Updated 28 Dec 2026
 
 It checks the reason they gave and drafts the free next step.
 

@@ -352,3 +352,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Check your SIM deal](https://lefttoit.com/phone/)
 
 [Leaving early? Check the exit fee](https://lefttoit.com/guides/leaving-contract-fees/)
+
+Free AI file: [Renewal radar](https://lefttoit.com/guides/skills/renewal-radar/)

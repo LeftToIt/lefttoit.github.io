@@ -308,3 +308,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 **Done? Next:**[Google's UK AI plans](https://gemini.google/gb/subscriptions/?hl=en-GB)
 
 [Which £20 plan?](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
+
+Free AI file: [Free AI plan picker](https://lefttoit.com/guides/skills/free-ai-plan-picker/)

@@ -97,15 +97,12 @@ Also: [EV charging cost](https://lefttoit.com/energy/ev/) · [your rates vs the 
 
 ## Where to find your numbers
 
-| You have | Where to look
-
-| A bill or annual statement | "Annual consumption" or "estimated annual usage", in kWh, for each fuel
-
-| Your supplier's app or account | The usage page shows yearly kWh; most let you download readings as a CSV file
-
-| Any smart meter | Any app that reads your meter and exports a file, for example the free [Bright app](https://glowmarkt.com/bright)
-
-| An Octopus account | The [tariff checker](https://lefttoit.com/energy/tariff/) can fetch your readings itself with your API key
+| You have | Where to look |
+| --- | --- |
+| A bill or annual statement | "Annual consumption" or "estimated annual usage", in kWh, for each fuel |
+| Your supplier's app or account | The usage page shows yearly kWh; most let you download readings as a CSV file |
+| Any smart meter | Any app that reads your meter and exports a file, for example the free [Bright app](https://glowmarkt.com/bright) |
+| An Octopus account | The [tariff checker](https://lefttoit.com/energy/tariff/) can fetch your readings itself with your API key |
 
 **Not in the UK yet:** Smart Data, a [government plan](https://www.gov.uk/government/consultations/energy-smart-data-legislative-framework) that could let you share your readings in one tap.
 

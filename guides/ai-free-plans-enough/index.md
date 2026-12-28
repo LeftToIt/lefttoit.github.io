@@ -296,3 +296,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Try Gemini free](https://gemini.google.com/)
 
 [Try ChatGPT free](https://chatgpt.com/)
+
+Free AI file: [Free AI plan picker](https://lefttoit.com/guides/skills/free-ai-plan-picker/)

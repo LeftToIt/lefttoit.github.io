@@ -367,3 +367,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Check your energy bill](https://lefttoit.com/energy/)
 
 [£100 energy payment: who gets it](https://lefttoit.com/guides/household-energy-payment/)
+
+Free AI file: [Benefits grants check](https://lefttoit.com/guides/skills/benefits-grants-check/)

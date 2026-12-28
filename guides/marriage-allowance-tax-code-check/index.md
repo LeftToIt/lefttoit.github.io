@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/marriage-allowance-tax-code-check/
-Updated: 2026-12-22
+Updated: 2026-12-28
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 One prompt looks for tax money you may be owed. Claim by 5 April 2027 to include 2022 to 2023.
 
-Updated 22 Dec 2026
+Updated 28 Dec 2026
 
 Copy this into any AI assistant
 
@@ -71,7 +71,7 @@ Marriage Allowance lets the lower earner pass £1,260 of their tax-free amount t
 
 The one giving up the allowance may then pay some tax, so look at what you gain as a couple. GOV.UK's example: one partner earns £11,500 and the other £20,000, and together they save £214 in a year.
 
-**Next:** [apply on GOV.UK](https://www.gov.uk/apply-marriage-allowance). To claim for earlier years, [use form MATCF by post](https://www.gov.uk/guidance/apply-for-marriage-allowance-by-post), and post it in good time for 5 April 2027. If you send a Self Assessment tax return, read [how to apply](https://www.gov.uk/marriage-allowance/how-to-apply) first.
+**Next:** the lower earner should make the claim if neither of you has income other than wages ([GOV.UK](https://www.gov.uk/marriage-allowance/how-to-apply), checked 28 Dec 2026). If one of you also has dividends, savings or other income, you may need to work out who should claim. [Apply on GOV.UK](https://www.gov.uk/apply-marriage-allowance). To claim for earlier years, [use form MATCF by post](https://www.gov.uk/guidance/apply-for-marriage-allowance-by-post), and post it in good time for 5 April 2027. If your partner has died, call the Income Tax helpline instead. If you send a Self Assessment tax return, read [how to apply](https://www.gov.uk/marriage-allowance/how-to-apply) first.
 
 -
 
@@ -322,3 +322,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Find other money you're owed](https://lefttoit.com/guides/find-money-owed/)
 
 [Sell things online? Check if you need a tax return](https://lefttoit.com/guides/side-income-tax-return/)
+
+Free AI files: [Tax code check](https://lefttoit.com/guides/skills/tax-code-check/), [Marriage allowance check](https://lefttoit.com/guides/skills/marriage-allowance-check/)

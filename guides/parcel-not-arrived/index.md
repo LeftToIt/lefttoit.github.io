@@ -303,3 +303,5 @@ More guides
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Find money you are owed](https://lefttoit.com/guides/find-money-owed/)
+
+Free AI file: [Parcel claim](https://lefttoit.com/guides/skills/parcel-claim/)

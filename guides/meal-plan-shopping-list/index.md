@@ -286,3 +286,5 @@ More guides
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[See more tasks](https://lefttoit.com/guides/)
+
+Free AI file: [Budget meal plan](https://lefttoit.com/guides/skills/budget-meal-plan/)

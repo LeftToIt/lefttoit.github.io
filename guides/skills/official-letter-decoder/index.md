@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/official-letter-decoder/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # What does this official letter want from me?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It says what the letter means, what to do and the last day to do it.
 

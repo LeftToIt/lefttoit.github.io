@@ -360,3 +360,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Open Muse](https://muse.ai/)
 
 [Check for benefits you could be missing](https://lefttoit.com/guides/benefits-grants-check/)
+
+Free AI file: [Council tax check](https://lefttoit.com/guides/skills/council-tax-check/)

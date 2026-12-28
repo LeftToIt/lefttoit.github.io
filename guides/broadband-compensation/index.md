@@ -372,3 +372,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Open Muse](https://muse.ai/)
 
 [Leaving early? Check the exit fee](https://lefttoit.com/guides/leaving-contract-fees/)
+
+Free AI file: [Broadband compensation check](https://lefttoit.com/guides/skills/broadband-compensation-check/)

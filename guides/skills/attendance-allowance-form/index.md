@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/attendance-allowance-form/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I fill in the Attendance Allowance form?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It helps you put day and night care needs into plain words.
 

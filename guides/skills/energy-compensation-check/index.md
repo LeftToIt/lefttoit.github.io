@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/energy-compensation-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Does my energy supplier owe me compensation?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It looks for missed supplier deadlines and drafts the request.
 

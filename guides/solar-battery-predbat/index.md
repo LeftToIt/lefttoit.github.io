@@ -375,3 +375,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Predbat docs](https://springfall2008.github.io/batpred/)
 
 [Cheapest hours today](https://lefttoit.com/energy/agile-today/)
+
+Free AI file: [Solar battery check](https://lefttoit.com/guides/skills/solar-battery-check/)

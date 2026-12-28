@@ -71,17 +71,12 @@ The problem
 
 ## Which ombudsman takes my complaint?
 
-|
-
-| Your complaint | Who to go to | When you can go | Last date
-
-| Gas or electricity supplier in Great Britain | [Energy Ombudsman (free to use)](https://www.energyombudsman.org/) | After 8 weeks, or on a deadlock letter | [12 months from the deadlock letter](https://www.energyombudsman.org/faqs)
-
-| Mobile, broadband, landline or pay TV | [Communications Ombudsman or CISAS](https://www.ofcom.org.uk/phones-and-broadband/service-quality/adr-schemes), whichever your provider uses | After 6 weeks, or on a deadlock letter | [12 months from the deadlock letter](https://www.ofcom.org.uk/phones-and-broadband/service-quality/adr-schemes)
-
-| Rail company or other rail service | [Rail Ombudsman (free to use)](https://www.railombudsman.org/en) | After 40 working days, or on a final response | [Generally 12 months from the final response](https://www.railombudsman.org/en/faq)
-
-| Bank, card, payments, insurance or other financial business | [Financial Ombudsman Service](https://www.financial-ombudsman.org.uk/consumers/how-to-complain) | On a final response, or after 8 weeks for most complaints and 15 days for some, such as payments and fraud | [6 months from the date on the final response](https://www.financial-ombudsman.org.uk/consumers/expect/time-limits)
+| Your complaint | Who to go to | When you can go | Last date |
+| --- | --- | --- | --- |
+| Gas or electricity supplier in Great Britain | [Energy Ombudsman (free to use)](https://www.energyombudsman.org/) | After 8 weeks, or on a deadlock letter | [12 months from the deadlock letter](https://www.energyombudsman.org/faqs) |
+| Mobile, broadband, landline or pay TV | [Communications Ombudsman or CISAS](https://www.ofcom.org.uk/phones-and-broadband/service-quality/adr-schemes), whichever your provider uses | After 6 weeks, or on a deadlock letter | [12 months from the deadlock letter](https://www.ofcom.org.uk/phones-and-broadband/service-quality/adr-schemes) |
+| Rail company or other rail service | [Rail Ombudsman (free to use)](https://www.railombudsman.org/en) | After 40 working days, or on a final response | [Generally 12 months from the final response](https://www.railombudsman.org/en/faq) |
+| Bank, card, payments, insurance or other financial business | [Financial Ombudsman Service](https://www.financial-ombudsman.org.uk/consumers/how-to-complain) | On a final response, or after 8 weeks for most complaints and 15 days for some, such as payments and fraud | [6 months from the date on the final response](https://www.financial-ombudsman.org.uk/consumers/expect/time-limits) |
 
 Complain to the business first and give it the time shown. The money ombudsman's page says "15 days" without saying whether weekends count, so ask the business for its date.
 
@@ -330,3 +325,5 @@ More guides
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Find money you are owed](https://lefttoit.com/guides/find-money-owed/)
+
+Free AI file: [Complaint chaser](https://lefttoit.com/guides/skills/complaint-chaser/)

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/second-opinion/
-Updated: 2026-12-23
+Updated: 2026-12-28
 
 # How do I check an AI answer before I act?
 
-Updated 23 Dec 2026
+Updated 28 Dec 2026
 
 Have a different assistant check it and settle facts from the official source.
 

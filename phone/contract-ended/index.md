@@ -35,15 +35,9 @@ When did you join or last upgrade with Vodafone?
 
 Cheapest deals we verified for your data, up to your contract length. 213 deals from 34 providers checked 27 Dec 2026.
 
-Cheapest verified offers |
-
-| Data needed | Deal | Average and actual bills | Total | Links
-
-| 30GB | **Talkmobile 30GB**
-
-30-day plan | **£5.95/month**
-
-£5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £71.40 over 12 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals)
+| Data needed | Deal | Average and actual bills | Total | Links |
+| --- | --- | --- | --- | --- |
+| 30GB | Talkmobile 30GB30-day plan | £5.95/month£5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £71.40 over 12 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) |
 
 213 deals from 34 providers checked 27 Dec 2026.
 
@@ -114,3 +108,5 @@ My phone contract has ended. Check my email for my end date and what I pay. Then
 Checked 27 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
 
 **Done? Next:**[Compare SIM-only plans](https://lefttoit.com/phone/)
+
+Free AI file: [Contract end check](https://lefttoit.com/guides/skills/contract-end-check/)

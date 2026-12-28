@@ -11,7 +11,7 @@
  --lti-disp:"Plus Jakarta Sans","Arial Narrow",Impact,sans-serif;--lti-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--lti-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
  --lti-w:1180px;--lti-pad:clamp(16px,4vw,40px)}
 html{scroll-padding-top:84px}
-.lti-skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--hl-slate,#2E2B38);color:var(--lti-y);font:600 14px/1 "Plus Jakarta Sans",system-ui,sans-serif;padding:12px 14px;border-radius:8px;text-decoration:none}
+.lti-skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--hl-slate,#2E2B38);color:var(--lti-y);font:600 14px/1 "Plus Jakarta Sans",system-ui,sans-serif;padding:15px 14px;border-radius:8px;text-decoration:none}
 .lti-skip:focus{top:12px}
 .lti *,.lti *::before,.lti *::after{box-sizing:border-box}
 .lti :focus-visible{outline:3px solid var(--lti-ink);outline-offset:3px;border-radius:6px}
@@ -22,7 +22,7 @@ html{scroll-padding-top:84px}
 .lti-h-in{max-width:var(--lti-w);margin:0 auto;padding:0 var(--lti-pad);height:64px;display:flex;align-items:center;gap:28px}
 .lti-logo{display:flex;align-items:center;color:var(--lti-ink);text-decoration:none;flex:none}
 .lti-logo svg{height:24px;width:auto;display:block}
-.lti-nav{display:flex;gap:4px;margin:0 0 0 auto;padding:0;list-style:none}
+.lti-nav{display:flex;gap:8px;margin:0 0 0 auto;padding:0;list-style:none}
 .lti-nav a{display:flex;align-items:center;gap:8px;color:var(--lti-ink);text-decoration:none;font:700 16px/1 var(--lti-sans);padding:10px 12px;border-radius:999px;white-space:nowrap}
 .lti-nav a:hover{background:var(--lti-dim)}
 /* the signal dot: a solid dot marks where you are */
@@ -72,7 +72,7 @@ html{scroll-padding-top:84px}
 .lti-find-top{display:flex;align-items:center;gap:12px;padding:6px 8px 6px 18px;border-bottom:3px solid var(--lti-ink)}
 .lti-find-top svg{width:20px;height:20px;flex:none}
 .lti-find-top input{flex:1;border:0;outline:0;font:600 20px/1.2 var(--lti-sans);padding:14px 0;background:none;color:var(--lti-ink);min-width:0}
-.lti-find-top button{background:var(--hl-slate,#2E2B38);color:var(--lti-y);border:0;border-radius:999px;padding:9px 14px;font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
+.lti-find-top button{background:var(--hl-slate,#2E2B38);color:var(--lti-y);border:0;border-radius:999px;padding:9px 14px;min-width:44px;min-height:44px;font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
 .lti-find ul{list-style:none;margin:0;padding:8px;max-height:56vh;overflow-y:auto}
 .lti-find li{margin:0}
 .lti-find li a{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;padding:12px;border-radius:12px;color:var(--lti-ink);text-decoration:none}

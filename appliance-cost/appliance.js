@@ -108,6 +108,12 @@
     keys().forEach(function (k) { if (typed[k] !== undefined && !fault(k)) h += '&' + k + '=' + encodeURIComponent(typed[k]); });
     return h;
   }
+  // A shared figure says which price it used, so it still makes sense after the price changes.
+  function priced() {
+    if (typed.r !== undefined) return 'at my own price per kWh';
+    var to = L.capRate(day).to;
+    return 'price cap average until ' + new Date(to + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  }
   function save() { history.replaceState(null, '', hash()); }
 
   function read() {
@@ -146,7 +152,7 @@
       var url = 'https://lefttoit.com/appliance-cost/' + (touched ? hash() : '');
       var said = $('ac-said');
       if ($('ac-big').getAttribute('data-bad') === 'true') { said.textContent = 'Fix the marked box first, then share.'; return; }
-      var line = (touched ? '' : 'Example. ') + named + ': ' + $('ac-big').textContent + ' in electricity (' + $('ac-text').textContent.slice(0, -1) + ').';
+      var line = (touched ? '' : 'Example. ') + named + ': ' + $('ac-big').textContent + ' in electricity (' + $('ac-text').textContent.slice(0, -1) + ', ' + priced() + ').';
       var copy = function () {
         if (!navigator.clipboard) { said.textContent = url; return; }
         navigator.clipboard.writeText(line + ' ' + url).then(function () { said.textContent = 'Copied: paste it anywhere.'; }, function () { said.textContent = url; });

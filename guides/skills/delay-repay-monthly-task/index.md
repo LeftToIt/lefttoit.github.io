@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/delay-repay-monthly-task/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How do I stop missing Delay Repay claims?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It sets up a repeating check for late trains and drafts claims for you to approve.
 

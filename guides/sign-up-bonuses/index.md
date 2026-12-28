@@ -334,3 +334,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Easy wins](https://lefttoit.com/easy/)
 
 [Find money you're owed](https://lefttoit.com/guides/find-money-owed/)
+
+Free AI file: [Sign up bonus finder](https://lefttoit.com/guides/skills/sign-up-bonus-finder/)

@@ -150,9 +150,9 @@ What it finds
 
 Made-up example of the format:
 
-- **Train delay, 8 Dec:** £12.40. Claim within 28 days of 8 Dec. Proof: booking email.
-- **Cashback:** £6.15 tracked, not paid. Proof: confirmation, 2 Sep.
-- **Charged twice:** £7.99 in March. Proof: two receipts.
+- **Train delay, 8 Dec:** £12.40. Found in: booking email, 8 Dec. Deadline: 28 days from 8 Dec with most train companies. Check first: was the train late enough for that company to pay?
+- **Cashback:** £6.15 tracked, not paid. Found in: tracking email, 2 Sep. No deadline given. Check first: is it due yet?
+- **Charged twice:** £7.99 in March. Found in: two receipts, 4 March. No fixed deadline. Check first: did both payments leave your account?
 
 -
 
@@ -433,3 +433,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Train delay refunds](https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/)
 
 [Has your energy supplier missed a deadline?](https://lefttoit.com/guides/energy-supplier-compensation/)
+
+Free AI file: [Find money owed](https://lefttoit.com/guides/skills/find-money-owed/)

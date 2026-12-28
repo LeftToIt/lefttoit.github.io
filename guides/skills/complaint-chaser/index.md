@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/complaint-chaser/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # When can I take a complaint to the ombudsman?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It works out the date and drafts the chase or escalation.
 

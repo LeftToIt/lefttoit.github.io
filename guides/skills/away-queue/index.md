@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/away-queue/
-Updated: 2026-12-23
+Updated: 2026-12-28
 
 # Can AI work through my list while I'm away?
 
-Updated 23 Dec 2026
+Updated 28 Dec 2026
 
 It works an agreed reading and drafting list and leaves one report.
 

@@ -343,3 +343,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [GOV.UK: MOT history](https://www.gov.uk/check-mot-history)
 
 [Your other renewals](https://lefttoit.com/guides/renewal-haggler/)
+
+Free AI file: [Car insurance renewal brief](https://lefttoit.com/guides/skills/car-insurance-renewal-brief/)

@@ -411,3 +411,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Ofcom: switching broadband](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-broadband-provider)
 
 [Haggle instead](https://lefttoit.com/guides/renewal-haggler/)
+
+Free AI file: [Contract end check](https://lefttoit.com/guides/skills/contract-end-check/)

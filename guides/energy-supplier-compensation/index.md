@@ -364,3 +364,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Open Muse](https://muse.ai/)
 
 [£100 energy payment: who gets it](https://lefttoit.com/guides/household-energy-payment/)
+
+Free AI file: [Energy compensation check](https://lefttoit.com/guides/skills/energy-compensation-check/)

@@ -97,3 +97,5 @@ Use the plain prompt unless the reader explicitly chooses the affiliate version.
 ## Home Assistant prompts
 
 [See all five Home Assistant prompts](https://lefttoit.com/guides/#smart-home-series).
+
+Free AI file: [Prompt maker](https://lefttoit.com/guides/skills/prompt-maker/)

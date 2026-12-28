@@ -78,27 +78,17 @@ The problem
 
 Consumer contracts only, checked 22 Dec 2026. Phone or device repayments are usually still owed on top. Your own contract wins.
 
-|
-
-| Provider | How the early fee is worked out
-
-| [EE](https://ee.co.uk/help/profile/leaving-ee/leaving-ee-what-you-need-to-know) | **Mobile:** what's left, less 4% (worked without VAT, then VAT added). £30 × 3 months = £86.40. **Broadband:** what's left, less costs EE saves and an early payment amount, so ask EE
-
-| [O2](https://www.o2.co.uk/help/account/joining-and-leaving-o2/leaving-o2) | **SIM only and combined plans:** monthly price × months left, less 4%. **O2 Refresh:** no early fee on airtime, but pay off the device
-
-| [Three](https://www.three.co.uk/content/dam/threedigital/terms-and-conditions/price-guides/latest-price-guides/homebroadbandplans-priceguide-post9nov2025-09112025.pdf) | **[Mobile](https://www.three.co.uk/content/dam/threedigital/terms-and-conditions/price-guides/latest-price-guides/threeyourwayplans-priceguide-post19apr2026-12102026.pdf) and broadband:** what's left, less 3%, which Three can change. £25 × 6 months = £145.50. Newer plans checked; older ones have their own guide
-
-| [Vodafone](https://binaries.vodafone.co.uk/gbnnsauqav4t/3JU0gPtPz554K0zlM3LKcv/4ed0fdc703239ddf5c8b657c29d3a98b/hbb-price-plan-121126.pdf) | **Broadband:** 80% of your price after discounts × months left. £25 a month × 5 = £100. **Mobile:** ask for your figure. An [older guide](https://binaries.vodafone.co.uk/gbnnsauqav4t/2AK8XZnhuw8hqjwWBfeBlt/9e0ed275ad1b7b63c09fea570b592e8e/evo-paym-direct-june-2022.pdf) used 98% of what's left. [Pay off a Vodafone device plan early](https://binaries.vodafone.co.uk/gbnnsauqav4t/21BGUpysMSvIyiRSsAZio4/ccdd5360f0e49a3743ce5b135fec8b39/Pay_Monthly_Airtime_Agreement___GigaCube_Terms_-_12_November_2025.pdf) and there's no airtime exit fee
-
-| [BT](https://www.bt.com/terms/home-phone-and-broadband) | **Broadband:** what's left to the end of your term, less costs BT saves. Ask for your figure. We didn't check BT mobile
-
-| [Sky](https://www.sky.com/help/articles/charges-for-ending-your-sky-contract-early) | What's left, less costs Sky saves, an early payment discount and then your offer discount. Sky's example: £38 broadband and line rental, 3 months left = £68
-
-| [Virgin Media](https://www.virginmedia.com/legal/fibre-optic-services-terms-conditions/early-disconnection-fees) | A share of your monthly price for each month left, plus 30 days' notice at full price if you cancel without switching. [Broadband only](https://prod.ctassets.virginmedia.com/uploads/edf_how_to_estimate_44841bf90b.pdf): 93 to 96%, or 90 to 95% on an offer
-
-| [TalkTalk](https://help-centre.talktalk.co.uk/Manage_account/Leave_TalkTalk/Cancel_your_TalkTalk_service) | A flat amount for each month left: £10.20 on Fibre 35 to 900, £10.80 on Fast Broadband
-
-| [Plusnet](https://www.plus.net/help/my-account/early-termination-charges/) | **Broadband and phone:** your price without VAT, less costs saved and 1%, × time left, then VAT. Plusnet's example: £23.99 a month, 3 months and 20 days left = £34.84
+| Provider | How the early fee is worked out |
+| --- | --- |
+| [EE](https://ee.co.uk/help/profile/leaving-ee/leaving-ee-what-you-need-to-know) | Mobile: what's left, less 4% (worked without VAT, then VAT added). £30 × 3 months = £86.40. Broadband: what's left, less costs EE saves and an early payment amount, so ask EE |
+| [O2](https://www.o2.co.uk/help/account/joining-and-leaving-o2/leaving-o2) | SIM only and combined plans: monthly price × months left, less 4%. O2 Refresh: no early fee on airtime, but pay off the device |
+| [Three](https://www.three.co.uk/content/dam/threedigital/terms-and-conditions/price-guides/latest-price-guides/homebroadbandplans-priceguide-post9nov2025-09112025.pdf) | [Mobile](https://www.three.co.uk/content/dam/threedigital/terms-and-conditions/price-guides/latest-price-guides/threeyourwayplans-priceguide-post19apr2026-12102026.pdf) and broadband: what's left, less 3%, which Three can change. £25 × 6 months = £145.50. Newer plans checked; older ones have their own guide |
+| [Vodafone](https://binaries.vodafone.co.uk/gbnnsauqav4t/3JU0gPtPz554K0zlM3LKcv/4ed0fdc703239ddf5c8b657c29d3a98b/hbb-price-plan-121126.pdf) | Broadband: 80% of your price after discounts × months left. £25 a month × 5 = £100. Mobile: ask for your figure. An [older guide](https://binaries.vodafone.co.uk/gbnnsauqav4t/2AK8XZnhuw8hqjwWBfeBlt/9e0ed275ad1b7b63c09fea570b592e8e/evo-paym-direct-june-2022.pdf) used 98% of what's left. [Pay off a Vodafone device plan early](https://binaries.vodafone.co.uk/gbnnsauqav4t/21BGUpysMSvIyiRSsAZio4/ccdd5360f0e49a3743ce5b135fec8b39/Pay_Monthly_Airtime_Agreement___GigaCube_Terms_-_12_November_2025.pdf) and there's no airtime exit fee |
+| [BT](https://www.bt.com/terms/home-phone-and-broadband) | Broadband: what's left to the end of your term, less costs BT saves. Ask for your figure. We didn't check BT mobile |
+| [Sky](https://www.sky.com/help/articles/charges-for-ending-your-sky-contract-early) | What's left, less costs Sky saves, an early payment discount and then your offer discount. Sky's example: £38 broadband and line rental, 3 months left = £68 |
+| [Virgin Media](https://www.virginmedia.com/legal/fibre-optic-services-terms-conditions/early-disconnection-fees) | A share of your monthly price for each month left, plus 30 days' notice at full price if you cancel without switching. [Broadband only](https://prod.ctassets.virginmedia.com/uploads/edf_how_to_estimate_44841bf90b.pdf): 93 to 96%, or 90 to 95% on an offer |
+| [TalkTalk](https://help-centre.talktalk.co.uk/Manage_account/Leave_TalkTalk/Cancel_your_TalkTalk_service) | A flat amount for each month left: £10.20 on Fibre 35 to 900, £10.80 on Fast Broadband |
+| [Plusnet](https://www.plus.net/help/my-account/early-termination-charges/) | Broadband and phone: your price without VAT, less costs saved and 1%, × time left, then VAT. Plusnet's example: £23.99 a month, 3 months and 20 days left = £34.84 |
 
 For a rough comparison, take £30 a month with 6 whole months left (our sums, price held flat): EE mobile £172.80, O2 SIM only £172.80, Three £174.60, Vodafone broadband £144. TalkTalk on Fibre 35 would be £61.20 whatever you pay. These are different products, so don't shop by these figures.
 
@@ -108,31 +98,19 @@ For a rough comparison, take £30 a month with 6 whole months left (our sums, pr
 
 The date you signed up, or took a new contract, usually decides it. Amounts are per month. If your date or plan isn't listed, we have no figure for it: check your contract.
 
-|
-
-| Provider | April 2027 rise
-
-| [BT](https://www.bt.com/content/dam/bt/storefront/pdfs/BT_PhoneTariff_Residential.pdf) (31 March) | Signed from 31 Jul 2025: broadband £4, mobile £2.50. From 10 Apr 2024 to 30 Jul 2025: broadband £3, mobile £1.50. Fixed price broadband doesn't rise during the minimum term
-
-| [EE mobile](https://ee.co.uk/prices-explained) (31 March, or 1 March once your minimum term has ended) | SIM only: £2.50 from 31 Jul 2025, £1.50 from 10 Apr 2024 to 30 Jul 2025. Handset: £4 from 10 Sep 2024, £1.50 from 10 Apr to 9 Sep 2024. [Minimum term over, or a 30-day plan](https://ee.co.uk/help/billing-payments/guide-to-bill/price-change-explained): £2.50 SIM only, £4 handset, whenever you joined
-
-| [EE broadband](https://ee.co.uk/prices-explained) (31 March, or 1 March once your minimum term has ended) | £4 from 6 Aug 2025; £3 from 10 Apr 2024 to 5 Aug 2025. [Minimum term over](https://ee.co.uk/help/billing-payments/guide-to-bill/price-change-explained): £4. 4G and 5G home broadband has different dates
-
-| [O2](https://www.o2.co.uk/prices) (April) | Airtime £2.50; data-only and watch 75p; device plan unchanged. The page gives no sign-up dates
-
-| [Three mobile](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25) (1 April) | Joined or upgraded from 9 Nov 2025: £1.80 (up to 4GB), £1.90 (over 4GB, under 100GB), £2.30 (100GB or more). [From 8 Sep 2024 to 8 Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase): £1.00, £1.25, £1.50. Joined before that? [Three has separate rules](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/changes-to-your-monthly-charge-annual-price-change)
-
-| [Three broadband](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25) (1 April) | Joined or upgraded from 9 Nov 2025: £3.50. [From 8 Sep 2024 to 8 Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase): £2.00
-
-| [Vodafone](https://www.vodafone.co.uk/pricechanges) (1 April) | Bought [from 12 Nov 2025](https://binaries.vodafone.co.uk/gbnnsauqav4t/21BGUpysMSvIyiRSsAZio4/ccdd5360f0e49a3743ce5b135fec8b39/Pay_Monthly_Airtime_Agreement___GigaCube_Terms_-_12_November_2025.pdf): airtime £2.50, Basics £1.50, [home broadband](https://binaries.vodafone.co.uk/gbnnsauqav4t/cgjm8oM2grG9KaD7cQaCM/dec4a3f3ad6223d6204efe17109057e8/hbb-price-plan-121125.pdf) £3.50. [From 2 Jul 2024 to 11 Nov 2025](https://binaries.vodafone.co.uk/gbnnsauqav4t/14NacfTq2oSQS6axxzkQFc/73bff7d6aeeca33e472ec9fe6a03bb44/evo-paym-direct.pdf), during your minimum term: airtime £1.80, Basics £1, [home broadband](https://binaries.vodafone.co.uk/gbnnsauqav4t/7aUWqHkLC05tizMQ1rOHdL/807306bfc7bc6ca6e61d029a6a5d243e/hbb-phone-terms-jul-24.pdf) £3. Bought through Currys? Check your contract
-
-| [Virgin Media](https://www.virginmedia.com/help/annual-price-change) (April) | £4 after 2 Oct 2025; £3.50 from 9 Jan 2025. Joined on 2 Oct 2025 itself? Ask
-
-| [TalkTalk](https://www.talktalk.co.uk/legal/annual-price-change) (April) | £4 from 16 Nov 2025; £3 from 12 Aug 2024 to 15 Nov 2025
-
-| [Plusnet](https://www.plus.net/help/legal/about-annual-price-changes/) broadband (31 March) | £4 from 5 Aug 2025; £3 from 11 Jul 2024 to 4 Aug 2025
-
-| [Sky](https://www.sky.com/broadband) | We found no 2027 figure. Sky says prices may change during your term
+| Provider | April 2027 rise |
+| --- | --- |
+| [BT](https://www.bt.com/content/dam/bt/storefront/pdfs/BT_PhoneTariff_Residential.pdf) (31 March) | Signed from 31 Jul 2025: broadband £4, mobile £2.50. From 10 Apr 2024 to 30 Jul 2025: broadband £3, mobile £1.50. Fixed price broadband doesn't rise during the minimum term |
+| [EE mobile](https://ee.co.uk/prices-explained) (31 March, or 1 March once your minimum term has ended) | SIM only: £2.50 from 31 Jul 2025, £1.50 from 10 Apr 2024 to 30 Jul 2025. Handset: £4 from 10 Sep 2024, £1.50 from 10 Apr to 9 Sep 2024. [Minimum term over, or a 30-day plan](https://ee.co.uk/help/billing-payments/guide-to-bill/price-change-explained): £2.50 SIM only, £4 handset, whenever you joined |
+| [EE broadband](https://ee.co.uk/prices-explained) (31 March, or 1 March once your minimum term has ended) | £4 from 6 Aug 2025; £3 from 10 Apr 2024 to 5 Aug 2025. [Minimum term over](https://ee.co.uk/help/billing-payments/guide-to-bill/price-change-explained): £4. 4G and 5G home broadband has different dates |
+| [O2](https://www.o2.co.uk/prices) (April) | Airtime £2.50; data-only and watch 75p; device plan unchanged. The page gives no sign-up dates |
+| [Three mobile](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25) (1 April) | Joined or upgraded from 9 Nov 2025: £1.80 (up to 4GB), £1.90 (over 4GB, under 100GB), £2.30 (100GB or more). [From 8 Sep 2024 to 8 Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase): £1.00, £1.25, £1.50. Joined before that? [Three has separate rules](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/changes-to-your-monthly-charge-annual-price-change) |
+| [Three broadband](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25) (1 April) | Joined or upgraded from 9 Nov 2025: £3.50. [From 8 Sep 2024 to 8 Nov 2025](https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase): £2.00 |
+| [Vodafone](https://www.vodafone.co.uk/pricechanges) (1 April) | Bought [from 12 Nov 2025](https://binaries.vodafone.co.uk/gbnnsauqav4t/21BGUpysMSvIyiRSsAZio4/ccdd5360f0e49a3743ce5b135fec8b39/Pay_Monthly_Airtime_Agreement___GigaCube_Terms_-_12_November_2025.pdf): airtime £2.50, Basics £1.50, [home broadband](https://binaries.vodafone.co.uk/gbnnsauqav4t/cgjm8oM2grG9KaD7cQaCM/dec4a3f3ad6223d6204efe17109057e8/hbb-price-plan-121125.pdf) £3.50. [From 2 Jul 2024 to 11 Nov 2025](https://binaries.vodafone.co.uk/gbnnsauqav4t/14NacfTq2oSQS6axxzkQFc/73bff7d6aeeca33e472ec9fe6a03bb44/evo-paym-direct.pdf), during your minimum term: airtime £1.80, Basics £1, [home broadband](https://binaries.vodafone.co.uk/gbnnsauqav4t/7aUWqHkLC05tizMQ1rOHdL/807306bfc7bc6ca6e61d029a6a5d243e/hbb-phone-terms-jul-24.pdf) £3. Bought through Currys? Check your contract |
+| [Virgin Media](https://www.virginmedia.com/help/annual-price-change) (April) | £4 after 2 Oct 2025; £3.50 from 9 Jan 2025. Joined on 2 Oct 2025 itself? Ask |
+| [TalkTalk](https://www.talktalk.co.uk/legal/annual-price-change) (April) | £4 from 16 Nov 2025; £3 from 12 Aug 2024 to 15 Nov 2025 |
+| [Plusnet](https://www.plus.net/help/legal/about-annual-price-changes/) broadband (31 March) | £4 from 5 Aug 2025; £3 from 11 Jul 2024 to 4 Aug 2025 |
+| [Sky](https://www.sky.com/broadband) | We found no 2027 figure. Sky says prices may change during your term |
 
 **Joined before the dates in the table?** Some older contracts and web pages still mention inflation-linked rises. The government's [Telecoms Consumer Charter](https://www.gov.uk/government/publications/telecoms-consumer-charter/telecoms-consumer-charter) says April 2026 is the last one on core subscriptions, and that those contracts then move to pounds and pence. The groups behind BT, EE, Plusnet, Sky, TalkTalk, Three, Virgin Media and Vodafone signed it. We found no April 2027 figure for those customers, so check your letter.
 
@@ -377,3 +355,5 @@ More guides
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Find when your term ends](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+Free AI file: [Contract end check](https://lefttoit.com/guides/skills/contract-end-check/)

@@ -113,3 +113,5 @@ Read lefttoit.com/flight-delay/, then search my email for flights in the last si
 [Train late too? Delay Repay](https://lefttoit.com/guides/delay-repay-monthly/)
 
 [CAA: delays and how to complain](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/)
+
+Free AI files: [Flight delay claim check](https://lefttoit.com/guides/skills/flight-delay-claim-check/), [Flight claim chaser](https://lefttoit.com/guides/skills/flight-claim-chaser/)

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/energy-catch-up-bill-check/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # Do I have to pay this energy catch-up bill?
 
-Updated 26 Dec 2026
+Updated 28 Dec 2026
 
 It checks the 12-month back-billing rule and drafts the complaint.
 

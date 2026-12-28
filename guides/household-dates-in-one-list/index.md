@@ -286,3 +286,5 @@ More guides
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Check your contract end date](https://lefttoit.com/guides/broadband-mobile-contract-end/)
+
+Free AI file: [Household renewals calendar](https://lefttoit.com/guides/skills/household-renewals-calendar/)

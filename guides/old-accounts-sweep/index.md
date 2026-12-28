@@ -314,3 +314,5 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [or go to Proton directly](https://proton.me/)
 
 [Open Muse](https://muse.ai/)
+
+Free AI file: [Old accounts sweep](https://lefttoit.com/guides/skills/old-accounts-sweep/)

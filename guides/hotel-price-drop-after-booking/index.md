@@ -294,3 +294,5 @@ More guides
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Know what a late flight pays](https://lefttoit.com/guides/flight-delay-claim/)
+
+Free AI file: [Price drop claim](https://lefttoit.com/guides/skills/price-drop-claim/)
