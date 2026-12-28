@@ -858,8 +858,10 @@ function extras(){
 // <div data-cheeky="router"></div> anywhere on a page becomes a scene. Buttons with data-lti-pause stop and start them all.
 const start=()=>{// the tax return calendar is only shown from October to 31 January; the rest of the year it takes itself off the page
   const mo=new Date().getMonth();document.querySelectorAll('[data-cheeky]').forEach(b=>{if(b.dataset.cheeky==='cal'&&mo>0&&mo<9&&!window.CHEEKY_TEST)(b.closest('figure')||b).remove();else mount(b,b.dataset.cheeky)});
-  const set=p=>{PAUSED=p;LIVE.forEach(o=>o.mark());document.querySelectorAll('[data-lti-pause]').forEach(b=>{b.setAttribute('aria-pressed',String(p));const w=p?'Play the animations':'Pause the animations';b.dataset.icon==null?b.textContent=w:b.setAttribute('aria-label',w)})};
-  document.querySelectorAll('[data-lti-pause]').forEach(b=>b.addEventListener('click',()=>set(!PAUSED)));set(matchMedia('(prefers-reduced-motion: reduce)').matches);
+  let byOS=false;const set=p=>{PAUSED=p;byOS=false;LIVE.forEach(o=>o.mark());document.querySelectorAll('[data-lti-pause]').forEach(b=>{b.setAttribute('aria-pressed',String(p));const w=p?'Play the animations':'Pause the animations';b.dataset.icon==null?b.textContent=w:b.setAttribute('aria-label',w)})};
+  document.addEventListener('click',e=>{if(e.target.closest('[data-lti-pause]'))set(!PAUSED)},true);// on the document, so a pause button that a page adds later counts too
+  const M=matchMedia('(prefers-reduced-motion: reduce)');set(M.matches||[...document.querySelectorAll('[data-lti-pause]')].some(b=>/^Play/.test(b.getAttribute('aria-label'))));byOS=M.matches;M.addEventListener('change',()=>{if(M.matches){if(!PAUSED){set(true);byOS=true}}else if(byOS)set(false)});// the device setting counts at once, but never undoes a pause the visitor chose, also one made before this script started
+  
   if(!window.CHEEKY_TEST)requestAnimationFrame(frame);window.CHEEKY={LIVE,SCENES,extras,season:z=>{window.CHEEKY_SEASON=z;LIVE.forEach(o=>o.paint())}}};
 document.fonts.load('800 40px LTIWords','£Aa').finally(()=>{start();if(document.documentElement.hasAttribute('data-cheeky-extras'))extras()});
 
