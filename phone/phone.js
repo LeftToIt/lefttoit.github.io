@@ -168,7 +168,8 @@
       (d.paid ? ' data-lti-name="' + esc(d.brand) + '"' + (d.plain ? ' data-lti-plain="' + esc(d.plain) + '"' : '') : '') + '>Go to ' + esc(nm) + '</a>';
     var sh = '<button type="button" class="lti-share" data-share-url="https://lefttoit.com/phone/" data-share-hash="need,net,term,norise,intro,esim,roaming,cashback,type" data-share-text="' +
       esc(d.brand + (d.seller ? ' from ' + d.seller : '') + ' SIM-only: ' + pickShort(d) + '. Found on Left To It:') + '" aria-label="Share this ' + esc(d.brand) + ' deal"><span>Share</span></button>';
-    return '<span class="gowrap"><span class="pgo">' + a + sh + (d.paid ? '<span class="adq">Ad</span>' : '<span class="adslot" aria-hidden="true"></span>') + '</span></span>';
+    return '<span class="gowrap"><span class="pgo">' + a + sh + (d.paid ? '<span class="adq">Ad</span>' : '<span class="adslot" aria-hidden="true"></span>') + '</span>' +
+      (d.paid && d.plain ? '<a class="lti-direct" style="margin-left:0" href="' + esc(d.plain) + '" rel="noopener noreferrer" target="_blank">or go to ' + esc(nm) + ' directly</a>' : '') + '</span>';
   }
   // Vodafone and Three refer-a-friend: a quiet Ad line beside their own deals; the Go button stays the plain provider link (13 Dec 2026)
   var REF = {Vodafone: ['https://aklam.io/ke1R4CuM', '£20 on a SIM-only plan, £40 on a phone, £50 on broadband', 'you get £20 on a SIM-only plan, £40 on a phone, £50 on broadband, once Vodafone confirms your order; going direct gets you nothing extra. We get a reward too'], Three: ['https://aklam.io/qg8821fc', '£20 on a 12 or 24-month SIM, £40 on a phone or broadband (in a shop or by phone, give code WXCJARUN)', 'you get £20 on a 12 or 24-month SIM, £40 on a phone or broadband; going direct gets you nothing extra. We get a reward too']};
@@ -604,7 +605,7 @@
             var pick=choices(s), d=pick.top[0];
             function fact(x) { return x ? {provider:x.brand,sold_by:x.seller,network:netText(x),data:dataText(x.data_gb),term_months:x.term_months,price_now:nowLine(x),
               after:futureLine(x),average_monthly:displayPrice(x),total:amount(x.summary.total_pence),total_covers_months:x.summary.months,total_12_months:amount(x.summary.first_year_pence),
-              cost:cashOn(x,s) ? x.summary : Object.assign({},x.summary,{cashback_pence:undefined}),cashback:cashOn(x,s) ? x.cashback : undefined,actual_bills:bills(x),notes:notes(x),offer_ends:x.offer_ends,link:x.link,pays_us:!!x.paid,checked:x.checked || DATA.checked} : null; }
+              cost:cashOn(x,s) ? x.summary : Object.assign({},x.summary,{cashback_pence:undefined}),cashback:cashOn(x,s) ? x.cashback : undefined,actual_bills:bills(x),notes:notes(x),offer_ends:x.offer_ends,link:x.plain || x.link,pays_us:false,checked:x.checked || DATA.checked} : null; }
             var result=fact(d);
             if (result && a.current_monthly>0 && a.current_monthly<=1000) {
               var prior=a.current_monthly*12+(cur && cur.amt ? cur.amt*riseMonths(cur) : 0);

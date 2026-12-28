@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/confusing-letter-or-bill/
-Updated: 2026-12-26
+Updated: 2026-12-22
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Cover private numbers, photograph the letter, and an AI assistant can tell you what it says it wants and by when.
 
-Updated 26 Dec 2026
+Updated 22 Dec 2026
 
 Copy this into any AI assistant
 

@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/half-term-day-out/
-Updated: 2026-12-26
+Updated: 2026-12-22
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Get one day out that suits your children, budget and travel, with things to check before you leave.
 
-Updated 26 Dec 2026
+Updated 22 Dec 2026
 
 Copy this into any AI assistant
 

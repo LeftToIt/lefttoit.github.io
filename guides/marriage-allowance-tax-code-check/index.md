@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/marriage-allowance-tax-code-check/
-Updated: 2026-12-26
+Updated: 2026-12-22
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 One prompt looks for tax money you may be owed. Claim by 5 April 2027 to include 2022 to 2023.
 
-Updated 26 Dec 2026
+Updated 22 Dec 2026
 
 Copy this into any AI assistant
 

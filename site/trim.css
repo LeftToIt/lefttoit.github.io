@@ -58,3 +58,6 @@ main .ag-nums span,main .ez-act .lti-copy,main fieldset>legend,main .tfind label
 main.lti-guide table th{font-size:14px}
 .tt-answer .stat b{white-space:normal!important;overflow-wrap:anywhere}
 @media(min-width:900px){.lti-tooltl:has(#own-bill) #f{height:auto!important;min-height:0!important;align-self:start}}
+/* A warning above the prompt */
+.tt-warn{margin:0 0 14px;padding:12px 14px;border:3px solid #17161C;border-radius:16px;background:#fff;color:#17161C;font-size:16px;line-height:1.45}
+.tt-warn a{color:inherit;font-weight:700}

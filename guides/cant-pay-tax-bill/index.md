@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/cant-pay-tax-bill/
-Updated: 2026-12-26
+Updated: 2026-12-23
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Usually around half of what you have left each month. Paste this into an AI assistant to work out your own rough figure.
 
-Updated 26 Dec 2026
+Updated 23 Dec 2026
 
 Copy this into any AI assistant
 

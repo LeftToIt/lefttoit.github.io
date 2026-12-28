@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/cold-weather-payment/
-Updated: 2026-12-26
+Updated: 2026-12-23
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Paste this into an AI assistant. It sends you to the official postcode checker and matches what you find to your benefit.
 
-Updated 26 Dec 2026
+Updated 23 Dec 2026
 
 Copy this into any AI assistant
 

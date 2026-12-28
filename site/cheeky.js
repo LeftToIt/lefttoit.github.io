@@ -836,8 +836,8 @@ function bumper(){let b,o,sy=0;addEventListener('scroll',()=>{if(b&&b.style.posi
    if(alive){const m=rr0.right-47,top=rr0.top+3;k=1;
     // as big as fits without touching a line of words above the picker
     const L=[],w=document.createTreeWalker(document.body,4);for(let q;q=w.nextNode();){if(!q.data.trim()||rw.contains(q)||!q.parentElement.checkVisibility?.())continue;const R=document.createRange();R.selectNodeContents(q);for(const r of R.getClientRects())if(r.width&&r.bottom>top-100&&r.top<top&&r.right>m-60)L.push(r)}
-    const big=min(.85,(W-m-1)/88),n=[big,.75,.67,.6,.54,.48].find(n=>n<=big&&!L.some(r=>r.right>m-39*n&&r.left<m+36*n&&r.bottom>top-96*n&&r.top<top-4))||.44;Object.assign(b.style,{position:'absolute',width:143*n+'px',height:110*n+'px',left:m-55*n+scrollX+'px',top:rr0.top+3-110*n+scrollY+'px'})}
-   else for(const n of[1,.68]){const w=143*n,h=110*n,clash=(x,y,R)=>R.some(r=>r.left<x+w-8&&r.right>x+12*n&&r.top<y+h-4&&r.bottom>y+8),P=[];
+    const big=min(.85,(W-m-1)/88),n=[big,.75,.67,.6,.54,.48,.44].find(n=>n<=big&&!L.some(r=>r.right>m-39*n&&r.left<m+36*n&&r.bottom>top-96*n&&r.top<top-4));if(!n){k=0;document.documentElement.classList.remove('lti-bumping')}else Object.assign(b.style,{position:'absolute',width:143*n+'px',height:110*n+'px',left:m-55*n+scrollX+'px',top:rr0.top+3-110*n+scrollY+'px'})}
+   if(!k)for(const n of[1,.68]){const w=143*n,h=110*n,clash=(x,y,R)=>R.some(r=>r.left<x+w-8&&r.right>x+12*n&&r.top<y+h-4&&r.bottom>y+8),P=[];
     for(let y=74;y<innerHeight-h-2;y+=22)for(let x=4;x<W-w-3;x+=22)if(!clash(x,y,T))P.push([dist([x+w/2,y+h*.7],[q.left+q.width/2,q.top]),x,y]);
     k=P.sort((a,b)=>a[0]-b[0])[0];if(k)Object.assign(b.style,{position:'absolute',left:k[1]+scrollX+'px',top:k[2]+scrollY+'px'});
     if(k){b.style.width=w+'px';b.style.height=h+'px';break}}

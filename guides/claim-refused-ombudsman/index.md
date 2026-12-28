@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/claim-refused-ombudsman/
-Updated: 2026-12-26
+Updated: 2026-12-23
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Find the free ombudsman route first, without missing the date it opens to you or the date it closes.
 
-Updated 26 Dec 2026
+Updated 23 Dec 2026
 
 Copy this into your AI assistant Do it once, or have it keep watching?
 

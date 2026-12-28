@@ -14,7 +14,8 @@
   function checkThrough(v){return new Date(Date.parse(v+'T00:00:00Z')+7*86400000).toISOString().slice(0,10);}
   function freshState(){return {to:null,days:7,use:'normal',gb:10,manual:false};}
   var AWIN = 'https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3185726&ued=';
-  var REDUCED = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var MQ = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)'), REDUCED = !!MQ && MQ.matches;
+  if (MQ && MQ.addEventListener) MQ.addEventListener('change', function () { REDUCED = MQ.matches; });   // a change while the page is open counts too
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function gbp(n) { return '£' + (Math.round(n * 100) % 100 ? n.toFixed(2) : String(Math.round(n))); }
   function gbText(g) { return g >= UNL ? 'Unlimited' : (g % 1 ? String(g) : g) + 'GB'; }
@@ -575,7 +576,7 @@
       if (pinch) { if (n() < 2) pinch = null; if (!n()) svg.classList.remove('grab'); return; }
       if (!down) return; svg.classList.remove('grab');
       var tap = moved < 8; down = null; if (e.type === 'pointercancel') { vel = [0, 0]; return; }
-      if (!tap) { loop(); return; }
+      if (!tap) { if (REDUCED) vel = [0, 0]; else loop(); return; }
       vel = [0, 0];
       var w = hitAt(e.clientX, e.clientY); if (!w) { tip.hidden = true; return; }
       tipFor(w, e.clientX, e.clientY); clearTimeout(tipT); tipT = setTimeout(hideTip, 2200);

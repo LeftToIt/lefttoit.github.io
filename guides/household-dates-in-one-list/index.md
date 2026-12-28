@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/household-dates-in-one-list/
-Updated: 2026-12-26
+Updated: 2026-12-23
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Get your MOT, car tax, bin day and school term dates into one list, with a warning date for each, so you can act before one slips.
 
-Updated 26 Dec 2026
+Updated 23 Dec 2026
 
 Copy this into your AI assistant Do it once, or have it keep watching?
 

@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/pothole-damage-claim/
-Updated: 2026-12-26
+Updated: 2026-12-23
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Paste this into an AI assistant and answer its questions. You get a draft to check and send yourself.
 
-Updated 26 Dec 2026
+Updated 23 Dec 2026
 
 Copy this into any AI assistant
 
