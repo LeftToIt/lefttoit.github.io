@@ -371,10 +371,10 @@ html :is(body,#hl#hl) main:has(>.ez),html :is(body,#hl#hl) main>div:has(>.ez){di
 html :is(body,#hl#hl) main:has(>.ez)>*,html :is(body,#hl#hl) main>div:has(>.ez)>*{flex:1 1 100%;min-width:0}
 html :is(body,#hl#hl) main:has(>.ez)>.ez,html :is(body,#hl#hl) main>div:has(>.ez)>.ez{box-sizing:border-box;flex:1 1 calc(50% - 24px)}
 html :is(body,#hl#hl) .lti-v2>:is(#quiz,#story,.lti-v2sec){width:1100px;max-width:calc(100vw - 80px)!important;margin-left:50%!important;transform:translateX(-50%);box-sizing:border-box}
-html :is(body,#hl#hl) #quiz{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);grid-template-rows:auto 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) #quiz{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);grid-template-rows:auto auto auto 1fr;column-gap:32px;align-items:start}
 html :is(body,#hl#hl) #quiz>*{grid-column:2;min-width:0}
-html :is(body,#hl#hl) #quiz>.hq-wrap{grid-column:1;grid-row:1/span 2}
-html :is(body,#hl#hl) #quiz>.hq-out{margin-top:0}
+html :is(body,#hl#hl) #quiz>.hq-wrap{grid-column:1;grid-row:1/span 4}
+html :is(body,#hl#hl) #quiz>.hq-out{margin-top:16px}
 html :is(body,#hl#hl) .lti-v2sec .lti-v2tasks,html :is(body,#hl#hl) .lti-v2sec:has(>details){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 28px}
 html :is(body,#hl#hl) .lti-v2sec:has(>details){row-gap:0}
 html :is(body,#hl#hl) .lti-v2sec:has(>details)>:not(details){grid-column:1/-1}

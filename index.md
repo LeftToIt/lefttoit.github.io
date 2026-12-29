@@ -53,50 +53,6 @@ Tap something above to see its tasks.
 
 [2 tasks picked as an example Your prompt is ready below↓](https://lefttoit.com/#hq-prompt)
 
-### 3 Your prompt
-
-```
-Hi. I'd like your help with 2 tasks.
-
-1. Get back the money I'm owed
-   - Search my email from the last 2 years for refunds, cashback, delay pay, deposits and credits I never claimed or that never arrived. For late trains, only the last 28 days.
-   - Work out what each is worth and the deadline to claim it. Leave out any that have closed.
-   - Draft the claim or chase message for each one.
-   Show me: A list with the amount, who owes it and the deadline, biggest first.
-
-2. Find missed Delay Repay claims in my email
-   - Find my train tickets and journeys from the last 28 days in my email.
-   - Check each one against the train company's Delay Repay rules (15 or 30 minutes late, depending on the company).
-   - Draft eligible claims for my review. Never submit them.
-   Show me: Each late journey with the amount I can claim and its deadline.
-
-Do them one at a time, starting with the one worth the most to me. Show me what you found before moving on. Ask me before you send, buy or sign up to anything.
-```
-
-Works in any AI, free. It does the task now, while you wait. Connect your email there first.
-
-Open: [Muse](https://muse.ai/)
-
-[ChatGPT](https://chatgpt.com/)
-
-[Claude](https://claude.ai/new)
-
-[Gemini](https://gemini.google.com/app)
-
-Open: [Muse](https://muse.ai/)
-
-[ChatGPT Dots](https://chatgpt.com/)
-
-[New to AI, or rather not connect your email? Start here](https://lefttoit.com/guides/new-to-ai/)
-
-New to Muse? Optional: this code gets you 1 billion extra tokens, which means more free use. The code owner, someone we know, gets the same.
-
-Ad DT9RC2 [or join at Meta without a code](https://muse.ai/join)
-
-Add it in Settings within 48 hours of joining.
-
-Want more tasks like these? [Get new ones by email](https://lefttoit.beehiiv.com/subscribe)
-
 ### Your pages
 
 - **Find money I'm owed**[Money owed guide](https://lefttoit.com/guides/find-money-owed/)
@@ -183,6 +139,50 @@ Ad [DiscoverCars AI Search with our link](https://www.discovercars.com/uk/ai-sea
 - **Which AI assistant to use**[AI assistants compared](https://lefttoit.com/guides/ai-assistants-compared/)
 
 We don't want your data: nothing you tick leaves this page, unless you share your picks.
+
+### 3 Your prompt
+
+[New to AI, or rather not connect your email? Start here](https://lefttoit.com/guides/new-to-ai/)
+
+```
+Hi. I'd like your help with 2 tasks.
+
+1. Get back the money I'm owed
+   - Search my email from the last 2 years for refunds, cashback, delay pay, deposits and credits I never claimed or that never arrived. For late trains, only the last 28 days.
+   - Work out what each is worth and the deadline to claim it. Leave out any that have closed.
+   - Draft the claim or chase message for each one.
+   Show me: A list with the amount, who owes it and the deadline, biggest first.
+
+2. Find missed Delay Repay claims in my email
+   - Find my train tickets and journeys from the last 28 days in my email.
+   - Check each one against the train company's Delay Repay rules (15 or 30 minutes late, depending on the company).
+   - Draft eligible claims for my review. Never submit them.
+   Show me: Each late journey with the amount I can claim and its deadline.
+
+Do them one at a time, starting with the one worth the most to me. Show me what you found before moving on. Ask me before you send, buy or sign up to anything.
+```
+
+Works in any AI, free. It does the task now, while you wait. Connect your email there first.
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT](https://chatgpt.com/)
+
+[Claude](https://claude.ai/new)
+
+[Gemini](https://gemini.google.com/app)
+
+Open: [Muse](https://muse.ai/)
+
+[ChatGPT Dots](https://chatgpt.com/)
+
+New to Muse? Optional: this code gets you 1 billion extra tokens, which means more free use. The code owner, someone we know, gets the same.
+
+Ad DT9RC2 [or join at Meta without a code](https://muse.ai/join)
+
+Add it in Settings within 48 hours of joining.
+
+Want more tasks like these? [Get new ones by email](https://lefttoit.beehiiv.com/subscribe)
 
 ## What does it actually do?
 

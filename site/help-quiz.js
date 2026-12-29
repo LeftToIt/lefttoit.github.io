@@ -62,6 +62,7 @@
     all('.hq-links li').forEach(function (li) { li.hidden = !picks[li.getAttribute('data-id')]; });
     all('[data-for]').forEach(function (p) { p.hidden = p.getAttribute('data-for') !== now; });
     $('.hq-go').hidden = !n;
+    $('.hq-sharebox').hidden = !n;
     if (main === false) return;   // switching the kind of prompt leaves the bar as it is
     var bar = $('.hq-bar');
     $('.hq-main').textContent = main || (n ? count(c) + ' picked' + (example ? ' as an example' : '') : 'No tasks picked yet');
