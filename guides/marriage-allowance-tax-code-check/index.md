@@ -85,7 +85,7 @@ A different code is not automatically wrong. An M means your partner passed you 
 
 **Next:** find the code on your payslip, then [check your Income Tax for this year](https://www.gov.uk/check-income-tax-current-year) and correct anything missing or out of date. You will need to sign in yourself.
 
-Think last year's code was wrong too? [Check what you paid for 2025 to 2026](https://www.gov.uk/check-income-tax-last-year). If HMRC has sent you a tax calculation letter (a P800) saying you are owed a refund, don't assume the money will come by itself: [most of these refunds now have to be claimed](https://www.icaew.com/insights/tax-news/2026/apr-2026/thousands-of-taxpayers-could-be-missing-out-on-tax-refunds). [Claim it free on GOV.UK](https://www.gov.uk/tax-overpayments-and-underpayments/if-youre-due-a-refund), unless your letter says a cheque is coming. The 5 April 2027 date in this guide is for Marriage Allowance and uniform claims.
+Think last year's code was wrong too? [Check what you paid for 2025 to 2026](https://www.gov.uk/check-income-tax-last-year). If HMRC has sent you a tax calculation letter (a P800) saying you are owed a refund, don't assume the money will come by itself: [most of these refunds now have to be claimed](https://www.gov.uk/government/publications/employer-bulletin-december-2026/december-2026-issue-of-the-employer-bulletin). [Claim it free on GOV.UK](https://www.gov.uk/tax-overpayments-and-underpayments/if-youre-due-a-refund), unless your letter says a cheque is coming. The 5 April 2027 date in this guide is for Marriage Allowance and uniform claims.
 
 -
 
