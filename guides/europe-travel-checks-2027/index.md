@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/europe-travel-checks-2027/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 Left To It guide · written with AI help (Claude)
 
@@ -35,7 +35,7 @@ Open: [Muse](https://muse.ai/)
 
 [Key facts](https://lefttoit.com/guides/europe-travel-checks-2027/#facts)
 
-Updated 28 Dec 2026
+Updated 29 Dec 2026
 
 Not tried at home yet
 
@@ -78,6 +78,12 @@ The EU's Entry/Exit System (EES), a digital border check, is live. You may have 
 ## Do I need ETIAS yet?
 
 No. ETIAS will be an online permit that UK visitors apply for before travelling. The EU is expected to introduce it in 2027, with a fee expected to be €20, and will announce the start date first. [GOV.UK](https://www.gov.uk/guidance/eu-entryexit-system) says any website selling ETIAS now is doing so fraudulently (checked 22 Dec). Run the prompt again before you travel.
+
+-
+
+## Do I need an ETA for Spain?
+
+No. An ETA is the UK's own permit, for people [coming to the UK](https://www.gov.uk/eta). With a British passport you don't need one, for Spain or for coming home. The EU's version is ETIAS, and it [isn't running yet](https://travel-europe.europa.eu/en/etias). Once it starts, you'll need it for Spain. For now, a British citizen can visit Spain [without a visa for up to 90 days in any 180](https://www.gov.uk/foreign-travel-advice/spain/entry-requirements), if the passport meets the date rules above (all checked 29 Dec).
 
 -
 

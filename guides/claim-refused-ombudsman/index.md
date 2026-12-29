@@ -51,9 +51,17 @@ We haven't tried this prompt yet. Check the dates it gives against the ombudsman
 
 [Which ombudsman takes my complaint](https://lefttoit.com/guides/claim-refused-ombudsman/#which-ombudsman-takes-my-complaint)
 
-[What is a deadlock letter](https://lefttoit.com/guides/claim-refused-ombudsman/#what-is-a-deadlock-letter)
+[How long does an](https://lefttoit.com/guides/claim-refused-ombudsman/#how-long-does-an-ombudsman-investigation-take)
 
-[Is it free, and](https://lefttoit.com/guides/claim-refused-ombudsman/#is-it-free-and-do-i-have-to-accept-the-answer)
+[Is the ombudsman free](https://lefttoit.com/guides/claim-refused-ombudsman/#is-the-ombudsman-free)
+
+[What power does the](https://lefttoit.com/guides/claim-refused-ombudsman/#what-power-does-the-ombudsman-have)
+
+[Is the ombudsman's decision](https://lefttoit.com/guides/claim-refused-ombudsman/#is-the-ombudsman-s-decision-legally-binding)
+
+[What if I disagree](https://lefttoit.com/guides/claim-refused-ombudsman/#what-if-i-disagree-with-the-decision)
+
+[What is a deadlock letter](https://lefttoit.com/guides/claim-refused-ombudsman/#what-is-a-deadlock-letter)
 
 [What if none of](https://lefttoit.com/guides/claim-refused-ombudsman/#what-if-none-of-these-covers-it)
 
@@ -80,21 +88,60 @@ The problem
 
 Complain to the business first and give it the time shown. The money ombudsman's page says "15 days" without saying whether weekends count, so ask the business for its date.
 
-Ofcom lists NOW, O2, Sky, SMARTY, TalkTalk, Three, Virgin Media, Vodafone and VOXI as [CISAS members](https://www.ofcom.org.uk/phones-and-broadband/service-quality/adr-schemes). CISAS is an independent scheme that works the same way as an ombudsman here.
+Ofcom lists NOW, O2, Sky, SMARTY, TalkTalk, Three, Virgin Media, Vodafone and VOXI as [CISAS members](https://www.ofcom.org.uk/phones-and-broadband/service-quality/adr-schemes). It lists BT, EE, giffgaff, iD Mobile, Lebara, Lyca Mobile, Plusnet, Tesco Mobile and Utility Warehouse under the Communications Ombudsman. CISAS is an independent scheme that does the same work as an ombudsman.
+
+**Has your energy supplier gone bust?** The Energy Ombudsman may not be able to help with the old one. It [isn't accepting new complaints about PFP Energy](https://www.energyombudsman.org/raise-dispute/pfp-energy), for example. British Gas took on those customers, so complain to British Gas about its own service.
 
 -
+
+## How long does an ombudsman investigation take?
+
+About 6 weeks on average for phone, broadband and energy complaints. That comes after the 6 or 8 weeks your provider gets to answer you first.
+
+| Scheme | How long it says |
+| --- | --- |
+| [Communications Ombudsman](https://www.commsombudsman.org/what-to-expect) (phone, broadband, pay TV) | On average, under 6 weeks |
+| [CISAS](https://www.cedr-assist.com/consumer/cisas/help-guides/) (phone, broadband, pay TV) | More than 9 in 10 cases should be decided within 6 weeks of being accepted |
+| [Energy Ombudsman](https://www.energyombudsman.org/what-to-expect) (gas, electricity) | On average, within 6 weeks of getting both sides' evidence |
+
+Complex cases can take longer. With the two ombudsmen you have up to 14 days to send your evidence, so have it ready.
+
+-
+
+## Is the ombudsman free?
+
+Yes. The Energy, Communications, Rail and Financial Ombudsman services say they are free to use, and so does CISAS. You don't need a lawyer.
+
+-
+
+## What power does the ombudsman have?
+
+It can tell the company to fix the problem, credit your account, cancel a contract, say sorry or pay you. For a household complaint, the Communications Ombudsman, CISAS and Energy Ombudsman can each award up to £10,000. Most payments for the trouble caused are far smaller: the Communications Ombudsman says £50 to £100 is typical. The two ombudsmen say they can't fine or punish a company.
+
+-
+
+## Is the ombudsman's decision legally binding?
+
+Only if you accept it. Then the company has to do what it says: within 28 days for the [Communications](https://www.commsombudsman.org/our-process) and [Energy](https://www.energyombudsman.org/our-process) Ombudsman, or 20 working days for CISAS. For rail, you have [20 working days to accept](https://www.railombudsman.org/en/faq). With the Financial Ombudsman, [if you accept its findings, the business must follow them](https://www.financial-ombudsman.org.uk/consumers/expect).
+
+-
+
+## What if I disagree with the decision?
+
+You can turn it down and still go to court.
+
+- **Communications or Energy Ombudsman:** you can ask for a review, but only if there's a factual mistake or new evidence that could change the result.
+- **CISAS:** there's no appeal. You have 30 working days to accept the whole decision. After that it's too late ([its rules, April 2026](https://www.cedr-assist.com/hubfs/CISAS/CISAS%20Scheme%20Rules%20-%20April%202026.pdf)).
+
+-
+
+The problem
 
 ## What is a deadlock letter?
 
 It is the business saying it can't do anything more, and that you can now take the dispute to the ombudsman. If a reply reads like a final "no" but doesn't say so, ask them for a deadlock letter or final response.
 
 Not sure whether their reply is a final no? If it's text you can copy, [Show it the letter](https://lefttoit.com/show-it-the-letter/) lets you cover your details and ask your assistant what it says.
-
--
-
-## Is it free, and do I have to accept the answer?
-
-The Energy, Communications, Rail and Financial Ombudsman services say they are free. You can turn down an [Energy](https://www.energyombudsman.org/faqs), [Communications](https://www.commsombudsman.org/faqs) or [Rail Ombudsman](https://www.railombudsman.org/en/faq) decision and take another route. For rail, the decision binds the company once you accept it, and you have 20 working days to do that. With the Financial Ombudsman, [if you accept its findings, the business must follow them](https://www.financial-ombudsman.org.uk/consumers/expect).
 
 -
 
@@ -122,7 +169,7 @@ You decide
 
 Look up when you first complained, then copy the prompt above. If you haven't complained yet, do that today so the clock starts.
 
-We read the linked pages on 22 Dec 2026.
+We read the phone, broadband and energy scheme pages on 29 Dec 2026. We read the advice on using AI on 23 Dec, and the other linked pages on 22 Dec.
 
 Written with Claude, Anthropic's AI assistant.
 

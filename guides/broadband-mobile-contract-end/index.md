@@ -49,7 +49,7 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 [Key facts](https://lefttoit.com/guides/broadband-mobile-contract-end/#facts)
 
-When does your broadband or mobile contract end? Look for your provider's end-of-contract email, text or letter: it must reach you 10 to 40 days before the end, with the price you will pay after (Ofcom, checked 22 Dec 2026). To find out sooner, ask your provider. Nothing in your email? It may have come by text or letter: give your assistant your price and end date instead.
+When does your broadband or mobile contract end? Look for your provider's end-of-contract email, text or letter: it must reach you 10 to 40 days before the end, with the price you will pay after (Ofcom, checked 22 Dec 2026). To find out sooner, ask your provider. On a mobile, text INFO to 85075: it tells you whether you're still in contract ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider), checked 29 Dec 2026). Nothing in your email? It may have come by text or letter: give your assistant your price and end date instead.
 
 Ad **[Vodafone through our link](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
@@ -141,7 +141,7 @@ Know someone who needs this?
 
 ### 2 Approve the deal and start the switch
 
-**Check the end date first.** If your minimum term hasn't ended, leaving can cost an early exit fee: [work out yours](https://lefttoit.com/guides/leaving-contract-fees/).
+**Check the end date first.** If your minimum term hasn't ended, leaving can cost an early exit fee: [work out yours](https://lefttoit.com/guides/leaving-contract-fees/). On a mobile, text INFO to 85075 to check first. It doesn't start a switch.
 
 **Broadband:** once you approve the deal, ask your assistant to place the order if it can use the provider’s checkout. One Touch Switch means the new provider moves you, so you don't call the old one. Your old service should stop by itself once the new one works ([Ofcom](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-broadband-provider), checked 22 Dec 2026).
 
