@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/marriage-allowance-tax-code-check/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 One prompt looks for tax money you may be owed. Claim by 5 April 2027 to include 2022 to 2023.
 
-Updated 28 Dec 2026
+Updated 29 Dec 2026
 
 Rather do it yourself? [Check your tax money back](https://lefttoit.com/tax-money-back/)
 
@@ -85,7 +85,7 @@ A different code is not automatically wrong. An M means your partner passed you 
 
 **Next:** find the code on your payslip, then [check your Income Tax for this year](https://www.gov.uk/check-income-tax-current-year) and correct anything missing or out of date. You will need to sign in yourself.
 
-Think last year's code was wrong too? [Check what you paid for 2025 to 2026](https://www.gov.uk/check-income-tax-last-year). If HMRC has sent you a tax calculation letter (a P800) saying you are owed a refund, that page may let you claim it. The 5 April 2027 date in this guide is for Marriage Allowance and uniform claims.
+Think last year's code was wrong too? [Check what you paid for 2025 to 2026](https://www.gov.uk/check-income-tax-last-year). If HMRC has sent you a tax calculation letter (a P800) saying you are owed a refund, don't assume the money will come by itself: [most of these refunds now have to be claimed](https://www.icaew.com/insights/tax-news/2026/apr-2026/thousands-of-taxpayers-could-be-missing-out-on-tax-refunds). [Claim it free on GOV.UK](https://www.gov.uk/tax-overpayments-and-underpayments/if-youre-due-a-refund), unless your letter says a cheque is coming. The 5 April 2027 date in this guide is for Marriage Allowance and uniform claims.
 
 -
 
@@ -161,7 +161,7 @@ More guides
 
 [Related Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
-**Show all 79**
+**Show all 82**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -252,6 +252,12 @@ More guides
 [Guide £100 energy payment: cash in your bank or council tax credit?](https://lefttoit.com/guides/household-energy-payment/)
 
 [Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
+
+[Guide Someone in your home on benefits? Your broadband could cost from £12](https://lefttoit.com/guides/cheaper-broadband-on-benefits/)
+
+[Guide Moved house? Your old energy firm may owe you money](https://lefttoit.com/guides/old-energy-account-refund/)
+
+[Guide Can your water bill be capped? Three quick checks for WaterSure](https://lefttoit.com/guides/watersure-water-bill-cap/)
 
 [Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 

@@ -5,7 +5,7 @@ Tasks · Bills · Energy payment · written with AI help
 
 # £100 energy payment: cash in your bank or council tax credit?
 
-Your assistant looks through your email for your council's letters, so you know if you need to send bank details by 1 March 2027.
+For your main home in England on 4 January 2027, in council tax band A to D (or E with a disabled band reduction). No Direct Debit? Give your council your bank details by 1 March.
 
 Rather do it yourself? [Read the GOV.UK factsheet](https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households)
 
@@ -201,7 +201,7 @@ More guides
 
 [Related Let an AI assistant fill in your council tax discount form](https://lefttoit.com/guides/council-tax-check/)
 
-**Show all 79**
+**Show all 82**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -286,6 +286,12 @@ More guides
 [Guide April 2027 price rise: should you pay to escape it?](https://lefttoit.com/guides/leaving-contract-fees/)
 
 [Guide 12 months without using Nectar could cost you all your points](https://lefttoit.com/guides/nectar-points-expiry/)
+
+[Guide Someone in your home on benefits? Your broadband could cost from £12](https://lefttoit.com/guides/cheaper-broadband-on-benefits/)
+
+[Guide Moved house? Your old energy firm may owe you money](https://lefttoit.com/guides/old-energy-account-refund/)
+
+[Guide Can your water bill be capped? Three quick checks for WaterSure](https://lefttoit.com/guides/watersure-water-bill-cap/)
 
 [Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 

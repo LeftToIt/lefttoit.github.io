@@ -70,7 +70,7 @@ Right now
 - [Bills ### Car insurance renewal Our Admiral link. Since 1 Jan 2022 your insurer can't charge you more to renew than a new customer buying the same way (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
 - [Bills ### Let an AI assistant fill in your council tax discount form Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
 
-**Show all 16**
+**Show all 18**
 
 - [Bills & tax ### Find the price rises already sitting in your inbox Copy one prompt to list April 2027 price rises from your own emails.Bills & tax](https://lefttoit.com/guides/april-bill-rises/)
 - [Bills ### Universal Credit, council tax, energy bills Your assistant asks a few questions, names a free calculator GOV.UK lists and explains it while you fill it in, then lists what you could get.Bills](https://lefttoit.com/guides/benefits-grants-check/)
@@ -83,6 +83,8 @@ Right now
 - [Bills ### Let your AI assistant add up your sales before the tax deadline Sold things or did gigs for over £1,000 in a tax year? What counts, and the 31 January deadline.Bills](https://lefttoit.com/guides/side-income-tax-return/)
 - [Bills ### Some water companies won't let you switch back from a meter Water meter switch-back rules, company by company for England and Wales, checked at source 22 Dec 2026.Bills](https://lefttoit.com/guides/water-meter-switch-back/)
 - [Bills ### £100 energy payment England's £100 Household Energy Payment: who gets it, who is paid automatically.Bills](https://lefttoit.com/guides/household-energy-payment/)
+- [Bills ### Cheaper broadband on benefits Social tariffs are cheaper broadband for people on Universal Credit, Pension Credit and some other benefits.Bills](https://lefttoit.com/guides/cheaper-broadband-on-benefits/)
+- [Bills ### Can your water bill be capped? Three quick checks for WaterSure WaterSure caps water bills in England for homes with a meter, a qualifying benefit and either three children or a health condition.Bills](https://lefttoit.com/guides/watersure-water-bill-cap/)
 - [Bills & tax ### A new year money reset Four copy-and-paste prompts for a January money reset in the UK.Bills & tax](https://lefttoit.com/guides/new-year-money-reset/)
 
 ## Money back & consumer rights
@@ -92,7 +94,7 @@ Right now
 - [Travel ### Flight delay claim Landed 3+ hours late and it was the airline's fault? UK law pays £220 to £520 per person.Travel](https://lefttoit.com/guides/flight-delay-claim/)
 - [Money back ### Your Christmas return window may close before Christmas Christmas present to return? Online orders give 14 days to cancel, faulty goods 30 days for a refund.Money back](https://lefttoit.com/guides/return-refund-deadlines/)
 
-**Show all 11**
+**Show all 12**
 
 - [Money back ### Check what your broadband provider owes you, in a minute Broadband down, engineer no-show or late start? Ofcom's scheme pays £10.34 a day, £32.31 a missed visit or £6.46 a day.Money back](https://lefttoit.com/guides/broadband-compensation/)
 - [Money back ### Draft a complaint Parcel never came or item broken? Copy a prompt and your assistant drafts the complaint using your UK consumer rights.Money back](https://lefttoit.com/guides/write-a-complaint/)
@@ -101,6 +103,7 @@ Right now
 - [Bills ### Turn a photo of your parking charge into an appeal you can send You have 28 days to appeal a private parking charge to the firm. Copy a prompt to check your deadline and draft the appeal before you pay.Bills](https://lefttoit.com/guides/private-parking-charge-appeal/)
 - [Money back ### Turn your pothole photos and receipts into a claim letter Pothole damaged your car? Copy one prompt to find who looks after the road, list your evidence and draft a claim. You check it and send it.Money back](https://lefttoit.com/guides/pothole-damage-claim/)
 - [Money back ### You may not need court to challenge a refused refund Refund or complaint refused? Copy a prompt and your assistant finds the right ombudsman, the date you can take your case there and the deadline.Money back](https://lefttoit.com/guides/claim-refused-ombudsman/)
+- [Money back ### Moved house? Your old energy firm may owe you money Moved or switched energy supplier? The old account could still hold your money.Money back](https://lefttoit.com/guides/old-energy-account-refund/)
 
 ## Travel & days out
 
