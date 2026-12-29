@@ -196,7 +196,7 @@ More guides
 
 [Related Muse starts on every renewal 6 weeks early. The catch: some contracts never email you the date](https://lefttoit.com/guides/renewal-haggler/)
 
-**Show all 78**
+**Show all 79**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -331,6 +331,8 @@ More guides
 [Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
 
 [Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide A new year money reset: four tasks for your AI assistant (UK, January)](https://lefttoit.com/guides/new-year-money-reset/)
 
 [Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
 

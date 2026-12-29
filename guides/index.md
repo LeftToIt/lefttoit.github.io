@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 Left To It guides · written with AI help (Claude)
 
@@ -31,7 +31,7 @@ Left To It guides · written with AI help (Claude)
 
 Choose a task, copy the prompt and check the result before you act. Some sections and guides are specific to an assistant, such as Muse; use the instructions that fit your setup.
 
-Updated 28 Dec 2026
+Updated 29 Dec 2026
 
 Right now
 
@@ -70,7 +70,7 @@ Right now
 - [Bills ### Car insurance renewal Our Admiral link. Since 1 Jan 2022 your insurer can't charge you more to renew than a new customer buying the same way (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
 - [Bills ### Let an AI assistant fill in your council tax discount form Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
 
-**Show all 15**
+**Show all 16**
 
 - [Bills & tax ### Find the price rises already sitting in your inbox Copy one prompt to list April 2027 price rises from your own emails.Bills & tax](https://lefttoit.com/guides/april-bill-rises/)
 - [Bills ### Universal Credit, council tax, energy bills Your assistant asks a few questions, names a free calculator GOV.UK lists and explains it while you fill it in, then lists what you could get.Bills](https://lefttoit.com/guides/benefits-grants-check/)
@@ -83,6 +83,7 @@ Right now
 - [Bills ### Let your AI assistant add up your sales before the tax deadline Sold things or did gigs for over £1,000 in a tax year? What counts, and the 31 January deadline.Bills](https://lefttoit.com/guides/side-income-tax-return/)
 - [Bills ### Some water companies won't let you switch back from a meter Water meter switch-back rules, company by company for England and Wales, checked at source 22 Dec 2026.Bills](https://lefttoit.com/guides/water-meter-switch-back/)
 - [Bills ### £100 energy payment England's £100 Household Energy Payment: who gets it, who is paid automatically.Bills](https://lefttoit.com/guides/household-energy-payment/)
+- [Bills & tax ### A new year money reset Four copy-and-paste prompts for a January money reset in the UK.Bills & tax](https://lefttoit.com/guides/new-year-money-reset/)
 
 ## Money back & consumer rights
 

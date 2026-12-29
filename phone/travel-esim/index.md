@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/phone/travel-esim/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 # Travel eSIM finder
 

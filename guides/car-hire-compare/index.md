@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/car-hire-compare/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 Tasks · Compare car hire · written with AI help (Claude)
 
@@ -67,7 +67,7 @@ Source: [Which?, June 2024](https://www.which.co.uk/policy-and-insight/article/w
 
 Ad DiscoverCars link **[discovercars.com/?a_aid=lefttoit](https://www.discovercars.com/?a_aid=lefttoit)** [or go to DiscoverCars directly](https://www.discovercars.com/)
 
-Updated 28 Dec 2026
+Updated 29 Dec 2026
 
 The total price is what you pay. The deposit is money the supplier may hold, and the excess is what you may owe on a covered claim. Check all three separately.
 
@@ -93,7 +93,7 @@ Ad: [Try Discover Cars’ own AI Search](https://www.discovercars.com/uk/ai-sear
 
 ### 2 You book, it keeps watch
 
-- Book your pick (Ad: through our link, [discovercars.com](https://www.discovercars.com/?a_aid=lefttoit), if you like).
+- Book your pick (Ad: through our link, [discovercars.com](https://www.discovercars.com/?a_aid=lefttoit), if you like, or [go to DiscoverCars directly](https://www.discovercars.com/)).
 - Let your assistant find the confirmation email.
 - Check the exact local cancellation cutoff and refund terms on your offer and voucher. For Discover Cars bookings, use My Booking and check whether you’ll get booking credit or can request a refund.
 
@@ -188,7 +188,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 78**
+**Show all 79**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -321,6 +321,8 @@ More guides
 [Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
 
 [Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide A new year money reset: four tasks for your AI assistant (UK, January)](https://lefttoit.com/guides/new-year-money-reset/)
 
 [Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
 

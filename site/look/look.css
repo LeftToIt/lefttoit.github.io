@@ -171,6 +171,8 @@ html :is(body,#hl#hl) main select:not(:where(#energy-house *),#hl):active{transf
 
 html :is(body,#hl#hl) main :focus-visible:not(:where(#energy-house *)){outline:3px solid var(--hl-ink);outline-offset:4px}
 html :is(body,#hl#hl) main :is(.lti-gbox,.lti-ask,.ac-res,.card.black,.card.next) :focus-visible:not(:where(#energy-house *)){outline-color:var(--hl-sun)}
+html :is(body,#hl#hl) main nav.lti-onpage a:not(#hl):focus-visible{outline:3px solid var(--hl-ink)!important;outline-offset:-7px!important}
+html :is(body,#hl#hl) main nav.lti-onpage a:is([aria-current],.on,.is-on):not(#hl):focus-visible{outline-color:var(--hl-sun)!important}
 
 html :is(body,#hl#hl) main :is([class$="-opts"],.opts,.dr-grid,.dr-row,.tregs,.ltp-row,.hq-wants,.hq-list,.pmtasks,.pmgrps,.pmwhos,.tabs.routes,.sizes,.how,.sl-whos,.sl-by,.wn-nets):not(:where(#energy-house *)){row-gap:14px!important}
 html :is(body,#hl#hl) main .tzoom{gap:10px}

@@ -644,19 +644,12 @@
     var duo = document.createElement('div'); duo.className = 'tduo'; duo.setAttribute('aria-hidden', 'true'); duo.innerHTML = pals('lee');   // Lee waits on the ticket once a place is picked
     var s1 = root.querySelector('.ts1'), lc = root.querySelector('.tlistc');   // the globe stays when a place is picked, with the ticket right under it (beside it on a laptop)
     s1.insertBefore(picked, lc); s1.insertBefore(duo, picked);
-    if (!REDUCED && 'IntersectionObserver' in window) {   // the cartoon loops, but only on screen, and one button stops it all
-      var loops = [svg.parentNode, duo].concat(lf ? [lf] : []), seen = [], stopped = false, bySetting = false, zp = document.createElement('button');
-      var setLoops = function () { loops.forEach(function (l, i) { l.classList.toggle('on', !!seen[i] && !stopped); });
-        zp.setAttribute('aria-label', stopped ? 'Play the cartoon' : 'Pause the cartoon');
-        zp.innerHTML = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="' + (stopped ? 'M4 2l10 6-10 6Z' : 'M3 2h4v12H3ZM9 2h4v12H9Z') + '"/></svg>'; };
-      zp.type = 'button'; zp.className = 'tzpause'; zp.setAttribute('data-lti-pause', ''); zp.setAttribute('data-icon', '');
-      zp.addEventListener('click', function () { stopped = !stopped; bySetting = false; setLoops(); });
-      var tz = svg.parentNode.querySelector('.tzoom'); if (tz) { tz.appendChild(zp); setLoops();
-        var lio = new IntersectionObserver(function (es) { es.forEach(function (x) { seen[loops.indexOf(x.target)] = x.isIntersecting; }); setLoops(); });
-        if (MQ && MQ.addEventListener) MQ.addEventListener('change', function () {   // the device setting never undoes a pause the visitor chose
-          if (MQ.matches ? stopped : !bySetting) return;
-          stopped = bySetting = MQ.matches; setLoops(); });
-        loops.forEach(function (l) { l.classList.add('lti-loop'); lio.observe(l); }); }
+    if ('IntersectionObserver' in window) {   // the cartoon loops, but only on screen, and never when the device asks for less motion. No pause button anywhere on the site (28 Dec 2026)
+      var loops = [svg.parentNode, duo].concat(lf ? [lf] : []), seen = [];
+      var setLoops = function () { loops.forEach(function (l, i) { l.classList.toggle('on', !!seen[i] && !(MQ && MQ.matches)); }); };
+      var lio = new IntersectionObserver(function (es) { es.forEach(function (x) { seen[loops.indexOf(x.target)] = x.isIntersecting; }); setLoops(); });
+      if (MQ && MQ.addEventListener) MQ.addEventListener('change', setLoops);
+      loops.forEach(function (l) { l.classList.add('lti-loop'); lio.observe(l); });
     }
   }
   var gs = document.querySelector('script[data-globe]');

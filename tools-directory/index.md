@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/tools-directory/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 # Free tools that do the sums
 

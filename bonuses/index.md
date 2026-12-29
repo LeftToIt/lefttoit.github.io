@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/bonuses/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 # You could claim about £83 in sign-up bonuses
 
@@ -186,7 +186,7 @@ Travel eSIM
 
 You get £2.50 off your first eSIM
 
-New Airalo customers; type the code at checkout on your first eSIM. We get Airalo credit too. **Better offer?** Airalo's own code HAPPY50 takes 50% off, up to US$10, until 28 December or sooner once 250,000 new customers have bought. Better on plans over about £5. [See it](https://www.airalo.com/campaign-terms/winter-promo-2026).
+New Airalo customers; type the code at checkout on your first eSIM. We get Airalo credit too. **Better offer?** Airalo's own code HAPPY50 takes 50% off, up to US$10, until 30 December or sooner once 250,000 new customers have bought. Better on plans over about £5. [See it](https://www.airalo.com/campaign-terms/winter-promo-2026).
 
 DANIEL67516 [Copy code and open Airalo](https://www.airalo.com/) Ad [Go direct](https://www.airalo.com/)
 

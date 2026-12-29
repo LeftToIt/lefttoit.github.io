@@ -1,7 +1,7 @@
 {
  "name": "Left To It SIM-only checker",
  "page": "https://lefttoit.com/phone/",
- "checked": "2026-12-27",
+ "checked": "2026-12-29",
  "how": "Open the page with settings after the #. Nothing is sent to Left To It; the page works it out in the browser.",
  "settings": {
   "need": "least GB a month (9999 = unlimited)",
@@ -20,7 +20,7 @@
  "networks": "https://lefttoit.com/phone/networks.json",
  "all_deals": "https://lefttoit.com/phone/deals.json",
  "verified_winners": "https://lefttoit.com/phone/deals.json",
- "scope": "Cheapest deals we verified for your data, up to your contract length. 213 deals from 34 providers checked 27 Dec 2026.",
+ "scope": "Cheapest deals we verified for your data, up to your contract length. 210 deals from 33 providers checked 29 Dec 2026.",
  "totals_note": "Every total covers the same months: 12, or 24 for a 24-month search. It counts upfront cost, starter prices ending and known price rises. first_year_pence is the 12-month total. A deal with a price of 0 and an upfront cost is paid for once: that one payment at the start covers every month of the plan. A plan shorter than that can win, because you can leave sooner; its total assumes the price stays the same. same_length is the cheapest contract of the exact length asked for, when that is not the winner.",
  "cashback_note": "The deals listed here are ranked by full bills, before any cashback. Deals that cost less only after cashback, and those where the buyer must claim it, are not in this file: use the page or its compare_sim_only_deals tool, which lists them under after_cashback with the terms when include_cashback is true.",
  "example": "https://lefttoit.com/phone/#need=30&term=rolling",

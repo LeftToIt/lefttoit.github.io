@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/do-i-need-an-esim-abroad/
-Updated: 2026-12-27
+Updated: 2026-12-29
 
 Left To It guide · written with AI help
 
@@ -9,7 +9,7 @@ Left To It guide · written with AI help
 
 A week's roaming cost £30 to £56, against £7.50 to £12.50 for a 10GB Airalo eSIM. Check your plan first: some already include roaming.
 
-Updated 27 Dec 2026
+Updated 29 Dec 2026
 
 Copy this into any AI assistant
 
@@ -102,7 +102,7 @@ Install the eSIM at home while you have a good connection, then switch it on whe
 
 ## Is there money off an eSIM?
 
-Yes. Until 28 December, Airalo's own code HAPPY50 takes half off a new customer's first eSIM, up to US$10 ([Airalo's terms](https://www.airalo.com/campaign-terms/winter-promo-2026), checked 22 Dec). It ends sooner once 250,000 new customers have bought. It beats our code on every Airalo plan in the table above, but if it's refused, use ours.
+Yes. Until 30 December, Airalo's own code HAPPY50 takes half off a new customer's first eSIM, up to US$10 ([Airalo's terms](https://www.airalo.com/campaign-terms/winter-promo-2026), checked 29 Dec). It ends sooner once 250,000 new customers have bought. It beats our code on every Airalo plan in the table above, but if it's refused, use ours.
 
 Ad: our code **DANIEL67516** takes £2.50 off your first Airalo purchase, and we get Airalo credit too ([Airalo's referral page](https://www.airalo.com/refer-and-earn)). You can't use it with Airalo's own codes, so pick whichever saves you more. Here's [how to use an Airalo code at checkout](https://lefttoit.com/guides/airalo-referral-code/), or go [straight to Airalo](https://www.airalo.com/) without one.
 
@@ -160,7 +160,7 @@ More guides
 
 [Related Hotel got cheaper after you booked? Book the new rate before you cancel the old one](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
 
-**Show all 78**
+**Show all 79**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -295,6 +295,8 @@ More guides
 [Guide Seven dinners, one shopping list: copy this into an AI assistant](https://lefttoit.com/guides/meal-plan-shopping-list/)
 
 [Guide Signed up before 1 January? The new subscription rules won't cover it](https://lefttoit.com/guides/new-subscription-rules/)
+
+[Guide A new year money reset: four tasks for your AI assistant (UK, January)](https://lefttoit.com/guides/new-year-money-reset/)
 
 [Guide Parcel never turned up? Your assistant finds the order and drafts the message to the shop](https://lefttoit.com/guides/parcel-not-arrived/)
 

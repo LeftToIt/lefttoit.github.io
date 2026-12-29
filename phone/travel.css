@@ -278,9 +278,6 @@ html :is(body,#ts#ts#ts) main .tzoom{position:static;display:block;z-index:auto}
 html :is(body,#ts#ts#ts) main .tzoom :is(.tzin,.tzout){position:absolute;top:10px;margin:0;z-index:2}
 html :is(body,#ts#ts#ts) main .tzoom .tzin{right:10px}
 html :is(body,#ts#ts#ts) main .tzoom .tzout{left:10px}
-html :is(body,#ts#ts#ts) main .tzoom .tzpause{position:absolute;top:64px;right:10px;margin:0;padding:0;z-index:2;display:flex;align-items:center;justify-content:center}
-.tzoom .tzpause svg{width:16px;height:16px;fill:currentColor;filter:none;border-radius:0;pointer-events:none}
-@media (prefers-reduced-motion:reduce){html :is(body,#ts#ts#ts) main .tzoom .tzpause{display:none}}
 html :is(body,#ts#ts#ts) main .tzoom .tzall{padding:0 6px;border-radius:12px;font-size:14px;z-index:2}
 html :is(body,#ts#ts#ts) main .tzoom .tzall:active{transform:translate(-50%,3px)}
 /* the two of them: three drawings each (open eyes, blink, happy), feet on the floor line */
@@ -291,7 +288,7 @@ html :is(body,#ts#ts#ts) main .tzoom .tzall:active{transform:translate(-50%,3px)
 .tfront .tlefty{left:0;bottom:10.1%;width:27.2%;aspect-ratio:330/315}
 .tcheer .tpal .tjoy{visibility:visible}.tcheer .tpal img:not(.tjoy){visibility:hidden}
 @media (prefers-reduced-motion:no-preference){
- /* these loop: only while .on (on screen, not paused), which travel.js sets; the pause button stops them (UI-RULES E6) */
+ /* these loop: only while .on (on screen, not paused), which travel.js sets (UI-RULES E6) */
  .lti-loop.on .tpal>img:first-child{animation:tbre 3.2s ease-in-out infinite;transform-origin:50% 100%}
  .lti-loop.on .tpal .tblink{animation:tbl 4.7s steps(1) infinite}
  .lti-loop.on .tlefty .tblink{animation-duration:5.9s;animation-delay:-2s}
