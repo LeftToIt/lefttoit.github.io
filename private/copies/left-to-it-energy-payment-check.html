@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<!--
+  £100 energy payment: will it arrive by itself?. A copy from Left To It, saved 29 December 2026.
+
+  WHAT THIS IS
+  The working part of https://lefttoit.com/energy-payment-check/ in one file. The code that works out
+  your answer is the same, line for line. We left out the menu, the pictures,
+  the visit counter and any paid link.
+
+  HOW TO CHECK IT IS PRIVATE
+  1. Turn off your internet. Open this file. It still works.
+  2. Look at the line below that says Content-Security-Policy. The words
+     connect-src 'none' tell your browser to refuse any background send.
+  3. Give this file to an AI assistant you trust. Ask: "Does this file send
+     what I type anywhere?"
+
+  A link you tap still opens a website, as any link does.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://lefttoit.com/energy-payment-check/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>£100 energy payment: will it arrive by itself? (saved copy) | Left To It</title>
+<style>
+html{-webkit-tap-highlight-color:transparent}
+body{background:#FFD23F;color:#17161C;font:500 17px/1.45 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:0}
+main.ep{max-width:620px;margin:0 auto;padding:8px 16px 56px;box-sizing:border-box}
+.ep h1{font:800 30px/1.08 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:4px 0 12px}
+.ep h2{font:800 24px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:24px 0 8px}
+.ep h3{font-size:19px;margin:0 0 4px}
+.ep p{margin:0 0 8px}
+.ep a{color:inherit}
+.ep-card{background:#fff;border:2px solid #17161C;border-radius:22px;box-shadow:0 5px 0 #17161C;padding:10px 12px 14px;margin:0 0 14px}
+.ep-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+#ep-next{padding-bottom:8px}
+.ep-top .ep-ex{flex:1;min-width:0;margin:0;font-size:14px;line-height:1.3;font-weight:700}
+.ep .ep-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#FFD23F;font-size:22px;line-height:1;cursor:pointer}
+.ep-row{border:0;margin:6px 0 0;padding:0;min-width:0}
+.ep-row legend{font-weight:800;font-size:15px;padding:0;margin:0 0 6px}
+.ep-opts{display:flex;gap:8px;padding-bottom:5px}
+html body main .ep-chip, html body main .ep-btn{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;padding:6px 12px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#17161C;text-decoration:none;cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C}
+html body main .ep-chip{flex:1 1 0;min-width:0;padding-left:4px;padding-right:4px;white-space:nowrap}
+html body main .ep-p .ep-chip[data-v=none]{flex-grow:2}
+@media(max-width:379px){
+html body main .ep-b .ep-chip[data-v=dk]{flex-grow:1.5}
+}
+html body main .ep-chip[aria-pressed=true], html body main .ep-btn.dk{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F}
+html body main :is(.ep-chip,.ep-btn,.lti-reset):active{transform:translateY(3px)}
+.ep :is(button,a,summary):focus-visible{outline:3px solid #B3261A;outline-offset:3px}
+.ep-res{background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#fff;border-radius:18px;padding:14px 16px 16px;margin:0 0 10px}
+.ep-res .ep-big{font:900 27px/1.1 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#FFD23F;margin:0 0 6px}
+#ep-text{min-height:5.8em}
+.ep-res .ep-acts{display:flex;flex-wrap:wrap;gap:12px 8px;margin:10px 0 0;padding-bottom:4px}
+html body main .ep-btn[hidden]{display:none}
+html body main .ep-acts .ep-btn{flex:1 1 0;min-width:0;padding-left:6px;padding-right:6px}
+html body main .ep-acts #ep-go3{flex-basis:100%}
+html body main .ep-acts #ep-go2:not([hidden])~#ep-share{flex-basis:100%}
+.ep-said{font-size:14px;margin:6px 0 0!important;overflow-wrap:anywhere}
+.ep-said:empty{display:none}
+.ep-priv, .ep-small{font-size:14px}
+.ep-scam h3{margin-top:2px}
+.ep-fold{border-top:2px solid #17161C;padding:4px 0}
+.ep-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
+.ep-fold li{margin:0 0 8px}
+@media(prefers-reduced-motion:reduce){
+.ep *{transition:none!important}
+}
+:root{--lti-y:#FFD23F;--lti-ink:#17161C;--lti-card:#FFFFFF;--lti-cream:#FFF5CF;--lti-dim:#F5C22B;--lti-soft:#4D4000;--lti-brake:#B3261A;
+ --lti-disp:"Plus Jakarta Sans","Arial Narrow",Impact,sans-serif;--lti-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--lti-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+ --lti-w:1180px;--lti-pad:clamp(16px,4vw,40px)}
+html{scroll-padding-top:84px}
+@media(max-width:900px){
+html{scroll-padding-top:116px}
+}
+:root{--lti-ease:cubic-bezier(.2,.8,.2,1);--lti-fast:150ms;--lti-med:220ms}
+html{-webkit-tap-highlight-color:transparent}
+::view-transition-old(root), ::view-transition-new(root){animation-duration:180ms;animation-timing-function:var(--lti-ease)}
+main a, main button, main summary{transition:background-color var(--lti-fast) var(--lti-ease),color var(--lti-fast) var(--lti-ease),border-color var(--lti-fast) var(--lti-ease),box-shadow var(--lti-fast) var(--lti-ease),transform var(--lti-fast) var(--lti-ease),opacity var(--lti-fast) var(--lti-ease)}
+.copy, main button{touch-action:manipulation}
+.copy:active, main button:active{transform:scale(.96)}
+:root{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow-y:clip;transition:block-size var(--lti-med) var(--lti-ease),content-visibility var(--lti-med) allow-discrete}
+details[open]::details-content{block-size:auto}
+summary::after, summary::marker{transition:transform var(--lti-med) var(--lti-ease)}
+main :focus-visible{transition:outline-offset var(--lti-fast) var(--lti-ease)}
+@media (prefers-reduced-motion:reduce){
+*, *::before, *::after, ::details-content{transition-duration:0s !important;animation-duration:0s !important;animation-iteration-count:1 !important}
+main button:active{transform:none}
+}
+:root{color-scheme:only light}
+@media(max-width:600px){
+main:has(>.lti-adnote)>h1{font-size:clamp(28px,8vw,36px)}
+}
+main .copy button{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:44px}
+.lti-tl{position:relative;margin:8px 0 24px}
+.lti-steps{list-style:none;margin:0;padding:0 0 0 30px;position:relative}
+.lti-steps::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:3px;border-radius:2px;background:rgba(0,0,0,.18)}
+.lti-step{position:relative;margin:0 0 22px}
+.lti-step::before{content:"";position:absolute;box-sizing:border-box;left:-28px;top:6px;width:16px;height:16px;border-radius:50%;background:#FFD23F;border:3px solid #17161C;z-index:2}
+.lti-step.in::before, html:not(.lti-tljs) .lti-step::before{background:#2E2B38}
+.lti-step h3{font:800 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 10px;letter-spacing:-.3px}
+@media(max-width:600px){
+.lti-steps{padding-left:26px}
+.lti-steps::before{left:7px}
+.lti-step::before{left:-26px}
+}
+@media (prefers-reduced-motion:reduce){
+html body main a, html body main button{transition:none}
+}
+html body main button.pick{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C;border:0;border-radius:16px;min-height:44px;padding:10px 14px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  font-weight:800;margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main button.pick:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+html body main button.pick[aria-pressed="true"], html body main button.pick.on{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c))}
+html body main button.copy, html body main .how>button[role=tab]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;
+  padding:10px 16px;font-weight:800;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
+  margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main button.copy:active, html body main .how>button[role=tab]:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
+html body main .how>button[role=tab][aria-selected="true"]{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main button[data-set]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;margin-bottom:8px}
+html body main button[data-set][aria-pressed="true"]{--c:#2E2B38;--c2:#5c5c5c;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main details.help{background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-bottom:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:10px 0!important}
+html body main details.help>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.help>summary::-webkit-details-marker{display:none}
+html body main details.help>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.help[open]>summary::after{content:"\2212"}
+html body main details.help[open]{padding-bottom:14px!important}
+@media (max-width:560px){
+html body main .how{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:8px}
+html body main .how>button[role=tab]{width:100%!important;max-width:none!important}
+}
+@media (scripting:none){
+html body main :is(button.lti-prompt-all,.copy .bar button,button[data-lti-copy]):not(#_){display:none!important}
+}
+html body main a.g{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;border:0!important;color:#17161C!important;text-decoration:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;border-radius:18px!important;margin-bottom:10px}
+[id]{scroll-margin-top:calc(var(--lti-hdr,64px) + 16px)}
+html body{font-family:var(--lti-sans);background-color:var(--lti-y);margin:0}
+html body main h1{font-family:var(--lti-sans)!important;font-weight:800!important;text-transform:none!important;letter-spacing:-.02em!important;
+  font-size:clamp(30px,2.4vw + 21px,52px)!important;line-height:1.08!important}
+html body main h2{text-transform:none!important}
+html body main details:not(.lti-showall)>summary{display:flex!important;align-items:center;
+  justify-content:space-between;gap:12px;min-height:44px;list-style:none!important;cursor:pointer;font-weight:800}
+html body main details:not(.lti-showall)>summary::-webkit-details-marker{display:none}
+html body main details:not(.lti-showall)>summary::after{content:"+"!important;display:block!important;
+  flex:none;margin-left:auto;width:24px;text-align:center;font:800 26px/1 var(--lti-sans)!important;position:static!important;transform:none!important;
+  border:0!important;background:none!important;box-shadow:none!important;height:auto!important}
+html body main details:not(.lti-showall)[open]>summary::after{content:"\2212"!important}
+html body main a.g{--c:#2E2B38!important;--c2:#2E2B38!important;--c3:#17161C!important;
+ background:linear-gradient(#2E2B38,#2E2B38) #2E2B38!important;
+ color:#FFD23F!important;border:0!important;border-radius:18px!important;
+ box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important}
+html body main a.g b, html body main a.g h2, html body main a.g h3{color:#FFD23F!important}
+html body main a.g:focus-visible{outline:3px solid #17161C!important;outline-offset:3px}
+html body main .lti-reset{margin:0;width:48px;height:48px;border:0;border-radius:50%;cursor:pointer;color:#FFD23F;flex:none;
+  display:inline-flex;align-items:center;justify-content:center;font:800 22px/1 var(--lti-sans);padding:0;
+  background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;-webkit-tap-highlight-color:transparent}
+html body main .lti-reset:active{transform:translateY(3px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+:where(main a:not([class])){color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+html body main :is(.ez-act,.bar,.lti-next,.lr-row,.lti-codebar){align-items:center}
+html body main a.g b{text-transform:none!important}
+html body main :is(.copy,.promptbox,.ag-prompt,pre)+:is(button.copy,button.ag-btn){margin-top:14px!important}
+html body main p.next.next{display:block!important;line-height:1.9}
+html body main p.next.next>a{display:inline-flex!important;width:auto!important;margin:2px 4px 10px!important;vertical-align:middle}
+html body main .how:has(>button[role=tab]){gap:8px!important;border:0!important;border-radius:0!important;overflow:visible!important}
+html body main p.next.next{margin-bottom:20px}
+html body main details>summary:has(>b:first-child){justify-content:flex-start!important;gap:4px}
+html body main details>summary:has(>b:first-child)::after{margin-left:auto!important}
+html body main :is(.copy,.lti-action)+p{margin-top:16px!important}
+html body main :is(.three3,.three){gap:12px!important}
+html body main :is(a.l,div.l){margin-bottom:12px}
+html body main p:has(+.card.faq){margin-bottom:18px!important}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto!important}
+}
+html body main :is(p,li,dd,blockquote){overflow-wrap:break-word}
+html body main :is(.lti-ai-opens,.lti-ai-br)[hidden]{display:none!important}
+html:root body main :is(.lti-ai-chip.lti-ai-chip,.pmkind.pmkind,.hq-who.hq-who)[data-kind][aria-pressed]::before{content:none!important}
+@media(max-width:350px){
+html:root body main :is(.pmkinds,.hq-whos){display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+}
+:root{--hl-ink:#17161C;--hl-slate:#2E2B38;--hl-slate2:#3D394A;--hl-sun:#FFD23F;--hl-cream:#FFF5CF;--hl-tile:#FFECAA;--hl-on:#F4EDD6;--hl-soft:#3A3000;--hl-ring:inset 0 0 0 2.5px var(--hl-ink);--hl-lip:0 4px 0 var(--hl-ink);--hl-spring:cubic-bezier(.34,1.56,.64,1);
+--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.95'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip):not(.black,.next,.lti-gbox,.lti-gbox *){background:var(--hl-cream);border:3px solid var(--hl-ink)!important;border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.ac-res,.lti-panel,.lti-ask,.hq-out,.card.black,.card.next){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.lti-ghost,.lti-prompt-all,.lti-v2task,a.g,.lti-showall>summary,.hq-share,button.showall):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-tile),var(--hl-tile))!important;color:var(--hl-ink)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g) :is(b,span,em):not(.chip){color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a){transition:transform .22s var(--hl-spring),box-shadow .12s}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a):active{transform:translateY(3px);transition-duration:.05s}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{content:""!important;box-sizing:border-box;flex:none;width:34px!important;height:34px!important;margin:0 2px 4px auto!important;border-radius:50%;box-shadow:var(--hl-ring),0 3px 0 var(--hl-ink)!important;transform:none!important;rotate:none;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M17 11.500v11M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))[open]>summary::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main :is(.card,.lti-v2card,.lti-gbox,.lti-ask){--fold:var(--hl-sun)}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.dr-top,.lti-receipt,.lv-bar,.wn-row,div.l,table.static){background-color:var(--hl-cream)}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.lv-bar,.pmacts,.sl-acts){box-shadow:0 -3px 0 var(--hl-ink)}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main *{transition:none!important}
+}
+:root{--hl-tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.ac-chip,.copy .bar button,.lti-copy,.lti-ghost,.lti-prompt-all,.lti-next a,.lti-ai-chip,nav.lti-onpage a,.lti-showall>summary,button.showall,.hq-share,button[type=submit]):not(#hl){border-radius:999px!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g):not(#hl){border-radius:18px}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.lti-copy,.lti-next a:first-of-type):not(.lti-ghost,.lti-reset,[aria-pressed],[aria-current],.on,.is-on,#hl){background:var(--hl-gl),linear-gradient(var(--hl-sun),var(--hl-sun))!important;color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip,.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.lti-ai-rows):not(.black,.next,.lti-gbox,.lti-gbox *){background-color:#fff}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{--fold:var(--hl-sun);width:25px!important;height:25px!important;box-shadow:var(--hl-ring),0 2px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ai-chip,.ac-chip,.btn)[aria-pressed=true]:not(:where(#energy-house *))::before{content:"";flex:none;display:inline-block;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is([class*="-chip"],.pmbtn,.pick,.size,.sl-btn,.ltp-tile,.how button,.opts button):is([aria-pressed=true],[aria-checked=true]):not(.lti-ai-chip,.ac-chip,:where(#energy-house *))::before{content:"";flex:none;display:inline-block;position:static;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is(.dk,.sl-dark,button.copy,.go,.lti-freetools a.lti-bk,.cd-btn,.wm-btn,button.lti-share.lti-bk):not([aria-pressed=true],[aria-current],.on,.is-on,:where(#energy-house *)) :is(b,span,em,small,i):not(.chip){color:var(--hl-ink)!important}
+:root{--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(7 3.5) scale(.773)' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(button,a,label,summary):is([aria-pressed=true],[aria-checked=true],.on):not(:where(#energy-house *)){animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main details[open]:not(:where(#energy-house *))>summary::after{animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main :is(input,textarea):not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :focus-visible:not(:where(#energy-house *)){outline:3px solid var(--hl-ink);outline-offset:4px}
+html :is(body,#hl#hl) main :is(.lti-gbox,.lti-ask,.ac-res,.card.black,.card.next) :focus-visible:not(:where(#energy-house *)){outline-color:var(--hl-sun)}
+html :is(body,#hl#hl) main :is([class$="-opts"],.opts,.dr-grid,.dr-row,.tregs,.ltp-row,.hq-wants,.hq-list,.pmtasks,.pmgrps,.pmwhos,.tabs.routes,.sizes,.how,.sl-whos,.sl-by,.wn-nets):not(:where(#energy-house *)){row-gap:14px!important}
+html :is(body,#hl#hl) main :is(.ac-res,.rx-res){margin-bottom:23px}
+html :is(body,#hl#hl) main .ep-btn.dk+*, html :is(body,#hl#hl) main .ep-scam{margin-top:23px}
+html :is(body,#hl#hl) main :is(.hq-reset,.lv-round):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+:root{--hl-knob:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 13' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/svg%3E");
+--hl-ticked:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFD23F' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+--hl-plus:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%2317161C' stroke-width='3.6' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *),[role=combobox]){border:2.5px solid var(--hl-ink)!important;border-radius:14px;background-color:var(--hl-cream)!important;color:var(--hl-ink);min-height:48px;font-weight:700}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main :is(select,input:not([type=range])):not(:where(#energy-house *)):disabled{border-style:dashed!important;background-color:transparent!important;box-shadow:none!important;color:#544500;cursor:default;-webkit-text-fill-color:currentColor;opacity:1}
+html :is(body,#hl#hl) main :is(.lti-gbox,.black,.lti-ask) :is(input,select):focus-visible{outline-color:var(--hl-sun)}
+html :is(body,#hl#hl) main :is(.btn.trs,.rx-reset):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl){gap:6px}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl):not(#hm){gap:8px}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main:not(.lti):not(:where(.eh-main)){max-width:1140px!important;width:auto;padding-left:20px!important;padding-right:20px!important;box-sizing:border-box;margin-left:auto!important;margin-right:auto!important}
+html :is(body,#hl#hl) main .below{max-width:none!important}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page){display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(11,auto) 1fr;column-gap:28px;align-items:start}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>*{grid-column:1/-1;min-width:0}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(p,h1,ul,ol,.lti-mf):not(.lti-tl~*,.sk-fold~*,.sk-group~*,.lti-ask~*,section~*){grid-column:1/span 3}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(.lti-ask,.lti-follow-box,.card.ad,.lti-facts,a.g){grid-column:span 3;align-self:stretch}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(14,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>:is(h1,.lti-next){grid-column:1/-1}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>h1+*{grid-column:1;grid-row:2/span 14}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto) 1fr;column-gap:44px;align-items:start}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>:first-child{grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .below{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main .below>*{min-width:0;grid-column:1/-1}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure)){grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main:has(>.ez), html :is(body,#hl#hl) main>div:has(>.ez){display:flex;flex-wrap:wrap;column-gap:24px;align-items:stretch}
+html :is(body,#hl#hl) main:has(>.ez)>*, html :is(body,#hl#hl) main>div:has(>.ez)>*{flex:1 1 100%;min-width:0}
+html :is(body,#hl#hl) main:has(>.codebox){display:flex;flex-wrap:wrap;column-gap:28px;align-items:flex-start}
+html :is(body,#hl#hl) main:has(>.codebox)>*{flex:1 1 100%;min-width:0;box-sizing:border-box}
+html :is(body,#hl#hl) main:has(>.rx-res){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(12,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:has(>.rx-res)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>.rx-res)>:is(h1,.lti-next){grid-column:1/-1}
+}
+main details.how>summary, main fieldset>legend{font-size:14px!important}
+html :is(body,#hl#hl) main>h2, html :is(body,#hl#hl) main section>h2{margin-bottom:16px}
+html :is(body,#hl#hl) main details+h2, html :is(body,#hl#hl) main details+:is(section,div)>h2:first-child{margin-top:32px}
+[data-pic]{display:block;background:#FFECAA;overflow:hidden;line-height:0;flex:none}
+.lti-picht>:last-child{margin-bottom:0}
+html :is(body,#hl#hl) main .lti-picht>h1+p{margin-top:8px}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main>.lti-pich:not(#hl){grid-column:1/-1!important;max-width:none}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>.lti-pich+*{grid-column:1;grid-row:2/span 14}
+.lti-pich{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:36px;align-items:center;margin-bottom:20px}
+}
+
+/* Only for this saved copy */
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0}
+main{max-width:760px!important;margin:0 auto!important;padding:16px!important}
+main .lti-pich{margin-bottom:14px}
+.copy-note{background:#17161C;color:#fff;padding:14px 16px;font:600 16px/1.45 system-ui,sans-serif}
+.copy-note div{max-width:728px;margin:auto}.copy-note a{color:#FFD23F}.copy-note p{margin:4px 0 0;font-weight:400}
+[id$="-share"],.lti-toonpause,.lti-picp,#results-json{display:none!important}
+</style>
+</head>
+<body>
+<div class="copy-note"><div>Your own copy. It works with the internet off.<p>Saved 29 December 2026. Rules and prices change: <a href="https://lefttoit.com/energy-payment-check/" rel="noopener noreferrer">get the latest</a>.</p></div></div>
+<main class="ep" id="main">
+<div class="lti-pich"><div class="lti-picht"><h1>£100 energy payment: will it arrive by itself?</h1></div></div>
+<div id="ep-tool"><section aria-label="Three taps" class="ep-card">
+<div class="ep-top"><p class="ep-ex" id="ep-for">Example shown: tap yours</p><button aria-label="Reset" class="lti-reset" id="ep-reset" title="Reset" type="button">↺</button></div>
+<fieldset class="ep-row ep-e"><legend>Is the home in England?</legend><div class="ep-opts"><button aria-pressed="true" class="ep-chip" data-k="e" data-v="y" type="button">Yes</button><button aria-pressed="false" class="ep-chip" data-k="e" data-v="n" type="button">No</button></div></fieldset><fieldset class="ep-row ep-b"><legend>Council tax band?</legend><div class="ep-opts"><button aria-pressed="true" class="ep-chip" data-k="b" data-v="ad" type="button">A to D</button><button aria-pressed="false" class="ep-chip" data-k="b" data-v="eh" type="button">E to H</button><button aria-pressed="false" class="ep-chip" data-k="b" data-v="dk" type="button">Don’t know</button></div></fieldset><fieldset class="ep-row ep-p"><legend>Council tax by direct debit?</legend><div class="ep-opts"><button aria-pressed="true" class="ep-chip" data-k="p" data-v="dd" type="button">Yes</button><button aria-pressed="false" class="ep-chip" data-k="p" data-v="no" type="button">No</button><button aria-pressed="false" class="ep-chip" data-k="p" data-v="none" type="button">I don’t pay it</button></div></fieldset>
+</section>
+<div aria-live="polite" class="ep-res" id="ep-out">
+<p class="ep-big" id="ep-big">Usually by itself</p>
+<p id="ep-text">£100 to your bank from 4 January 2027, if it’s your only or main home that day and the direct debit is in the name of the person who owes the council tax. If someone else pays it, or the details don’t match, send bank details by <b>1 March 2027</b>. Look for <b>GOV ENERGY PAYMENT</b>.</p>
+<p class="ep-acts"><a class="ep-btn" href="https://www.gov.uk/find-local-council" id="ep-go" rel="noopener noreferrer" target="_blank">Find your council</a><a class="ep-btn" hidden="" href="https://lefttoit.com/guides/benefits-grants-check/" id="ep-go2" rel="noopener noreferrer">Check for other help</a><a class="ep-btn" hidden="" href="https://www.nidirect.gov.uk/information-and-services/environment-and-outdoors/energy-advice" id="ep-go3" rel="noopener noreferrer" target="_blank">Northern Ireland’s help</a><button class="ep-btn" id="ep-share" type="button">Share answer</button></p>
+<p class="ep-said" id="ep-said" role="status"></p>
+</div>
+<p class="ep-priv">We don’t want your data: nothing you pick is sent to us.</p></div>
+<template id="ep-closed"><div class="ep-res">
+<p class="ep-big">The bank details date (1 March) has passed</p>
+<p>Payments run until 31 May 2027, with none after that. If you didn’t send bank details, your council can put the £100 on your council tax account: check your bill. Expected it by direct debit and not had it? Ask your council.</p>
+<p class="ep-acts"><a class="ep-btn" href="https://www.gov.uk/find-local-council" rel="noopener noreferrer" target="_blank">Find your council</a></p>
+</div></template>
+<div id="ep-next"><h2 id="what-to-do-next">What to do next</h2>
+<div class="lti-tl"><ol class="lti-steps">
+<li class="lti-step"><h3 id="open-your-council-s-page">Open your council’s page</h3><p>Find it through GOV.UK, not a link in a message.</p><p><a class="ep-btn dk" href="https://www.gov.uk/find-local-council" rel="noopener noreferrer" target="_blank">Find your council</a></p></li>
+<li class="lti-step"><div id="ep-remind"><h3 id="set-the-reminder">Set the reminder</h3><p>1 March 2027, with a nudge a week before.</p><p><a class="ep-btn dk" download="by-1-march.ics" href="data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL0xlZnQgVG8gSXQvL0VuZXJneSBwYXltZW50Ly9FTg0KQkVHSU46VkVWRU5UDQpVSUQ6ZW5lcmd5LXBheW1lbnQtMjAyNzAzMDFAbGVmdHRvaXQuY29tDQpEVFNUQU1QOjIwMjYxMjIyVDAwMDAwMFoNCkRUU1RBUlQ7VkFMVUU9REFURToyMDI3MDMwMQ0KRFRFTkQ7VkFMVUU9REFURToyMDI3MDMwMg0KU1VNTUFSWTrCozEwMCBlbmVyZ3kgcGF5bWVudDogbGFzdCBkYXkgZm9yIGJhbmsgZGV0YWlscw0KREVTQ1JJUFRJT046Tm90IG9uIGRpcmVjdCBkZWJpdCBpbiB5b3VyIG93biBuYW1lPyBTZW5kIGJhbmsgZGV0YWlscw0KICBhcyB5b3VyIGNvdW5jaWwgc2F5cy4gVHlwZSB5b3VyIGNvdW5jaWzigJlzIHdlYiBhZGRyZXNzIHlvdXJzZWxmLA0KICBvciBmaW5kIGl0IG9uIEdPVi5VSy4NClVSTDpodHRwczovL3d3dy5nb3YudWsvZmluZC1sb2NhbC1jb3VuY2lsDQpCRUdJTjpWQUxBUk0NCkFDVElPTjpESVNQTEFZDQpERVNDUklQVElPTjpPbmUgd2VlayBsZWZ0OiDCozEwMCBlbmVyZ3kgcGF5bWVudCBiYW5rIGRldGFpbHMNClRSSUdHRVI6LVA3RA0KRU5EOlZBTEFSTQ0KRU5EOlZFVkVOVA0KRU5EOlZDQUxFTkRBUg0K">Add 1 March to calendar</a></p></div><div hidden="" id="ep-fund"><h3 id="check-for-the-separate-fund">Check for the separate fund</h3><p>Bands E to H: look on your council’s page after 12 February 2027. Nothing is promised.</p></div></li>
+<li class="lti-step"><h3 id="check-january-s-price-cap">Check January’s price cap</h3><p>See what it does to your bill.</p><p><a class="ep-btn dk" href="https://lefttoit.com/energy/price-cap/" rel="noopener noreferrer">Check the price cap</a></p></li>
+</ol></div></div>
+<section class="ep-card ep-scam"><h3 id="watch-for-scams">Watch for scams</h3>
+<p>Never give bank details through a link in a message you weren’t expecting. Forward scam texts to <b>7726</b> (free). <a href="https://www.gov.uk/report-suspicious-emails-websites-phishing" rel="noopener noreferrer" target="_blank">GOV.UK: report a suspicious email or text</a>.</p></section>
+<details class="ep-fold"><summary>Rules that catch people out</summary><ul>
+<li>Your band and home are judged as they are on <b>4 January 2027</b>. A band change after that does not count, even if backdated.</li>
+<li>One £100 per household. Joint bill payers: one gets it, you share it as you agree.</li>
+<li>It must be your only or main home. Second homes and empty homes get nothing.</li>
+<li>If the person who owes the council tax does not live there, nobody gets it.</li>
+<li>Shared house (HMO) where the landlord pays council tax: nobody gets it.</li>
+<li>New build not banded yet: it can still qualify if banded between 5 January and 31 May 2027.</li>
+<li>Don’t know your band? <a href="https://www.gov.uk/council-tax-bands" rel="noopener noreferrer" target="_blank">Look it up on GOV.UK</a>.</li>
+<li>Military homes exempt from council tax: the Ministry of Defence funds equivalent support.</li>
+</ul></details>
+<section aria-label="Questions"><h2 id="questions">Questions</h2><details class="ep-fold"><summary>Do I have to apply for the £100 energy payment?</summary><p>Not if you pay by direct debit in the name of the person who owes the council tax: payments start from 4 January 2027. If someone else pays it, the details don’t match or you pay another way, give your bank details when your council says how, by 1 March 2027, or the council can credit your council tax account instead.</p></details><details class="ep-fold"><summary>Who can get it?</summary><p>In England, homes in council tax bands A to D that are your only or main home on 4 January 2027. One payment per household.</p></details><details class="ep-fold"><summary>Who is left out?</summary><p>Bands E to H (except a band E home reduced to band D by the disabled band reduction), second homes, empty homes, and homes where the person who owes the council tax does not live there, such as some shared houses (HMOs) and care homes. Councils have a separate fund for people who miss out and are asked to publish details by 12 February 2027. Nothing from it is promised.</p></details></section>
+<p class="ep-small">Rules read 22 December 2026: <a href="https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households" rel="noopener noreferrer" target="_blank">GOV.UK: Household Energy Payment 2027 factsheet</a> (published 24 November 2026) and <a href="https://www.gov.uk/government/publications/household-energy-payment-2027-guidance-for-billing-authorities/household-energy-payment-2027-guidance-for-billing-authorities" rel="noopener noreferrer" target="_blank">guidance for councils</a>.</p>
+</main>
+
+<script>
+/* ===== /energy-payment-check/check.js on lefttoit.com ===== */
+/* £100 energy payment check. Rules: GOV.UK factsheet and council guidance, Scottish and Welsh Government pages, nidirect, read 22 December 2026. Nothing leaves the page. */
+(function () {
+  'use strict';
+  var LAST_DAY = '2027-03-01';
+  var tool = document.getElementById('ep-tool');
+  var now = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/London' });
+  if (now > LAST_DAY) {
+    var closed = document.getElementById('ep-closed'), after = document.getElementById('ep-next');
+    if (tool && closed) tool.innerHTML = closed.innerHTML;
+    if (after) after.innerHTML = '';
+    return;
+  }
+  var out = document.getElementById('ep-out');
+  if (!out) return;
+  var START = { e: 'y', b: 'ad', p: 'dd' };
+  var OK = { e: { y: 1, n: 1 }, b: { ad: 1, eh: 1, dk: 1 }, p: { dd: 1, no: 1, none: 1 } };
+  var BAND_URL = 'https://www.gov.uk/council-tax-bands', COUNCIL = 'https://www.gov.uk/find-local-council';
+  var state = { e: START.e, b: START.b, p: START.p }, touched = false;
+  function $(id) { return document.getElementById(id); }
+  var SCOT = 'https://www.gov.scot/news/support-with-energy-costs-2/', WALES = 'https://www.gov.wales/household-energy-payment-scheme-wales-2026';
+  var NI = 'https://www.nidirect.gov.uk/information-and-services/environment-and-outdoors/energy-advice';
+  var HELP = '/guides/benefits-grants-check/';
+  /* An answer is [heading, text, first link, its label, second link, its label, third link, its label]; no first link means Find your council. */
+
+  function answer(s) {
+    if (s.e === 'n') return ['Outside this scheme', 'This one is England only. Scotland: £100 off council tax, no application, for bands A to D, or E to H with Council Tax Reduction. Wales: £100 from January 2027 for your main home on 28 October 2026, bands A to D, or any band with Council Tax Reduction or a disability band reduction; without direct debit you may need to register by 30 June 2027. Northern Ireland: we found no scheme like this one. A £63 electricity discount is automatic, and homes heated mainly by oil may get £100 if you apply by 31 March 2027.', SCOT, 'Scotland’s scheme', WALES, 'Wales’s scheme', NI, 'Northern Ireland’s help'];
+    if (s.b === 'eh') return ['Not the main £100', 'Bands E to H are left out, except a band E home reduced to band D by the disabled band reduction (if that’s yours, tap A to D). Councils are asked to publish details of a separate fund by 12 February 2027. Nothing is promised.', COUNCIL, 'Find your council', HELP, 'Check for other help'];
+    if (s.b === 'dk') {
+      var then = { dd: 'it should arrive by itself if it’s your only or main home on 4 January and the direct debit is in the name of the person who owes the council tax', no: 'send bank details by 1 March 2027 to get it in your bank', none: 'it depends who owes the council tax: tap A to D once you know' }[s.p];
+      return ['Check your band first', 'If it’s A to D, ' + then + '.', BAND_URL, 'Look up your band'];
+    }
+    if (s.p === 'dd') return ['Usually by itself', '£100 to your bank from 4 January 2027, if it’s your only or main home that day and the direct debit is in the name of the person who owes the council tax. If someone else pays it, or the details don’t match, send bank details by <b>1 March 2027</b>. Look for <b>GOV&nbsp;ENERGY&nbsp;PAYMENT</b>.'];
+    if (s.p === 'no') return ['Send bank details', 'To get it in your bank, send them when your council says how, by <b>1 March 2027</b>. If not, it may be credited to your council tax account. It must be your only or main home on 4 January.'];
+    return ['It depends', 'If the person who owes the council tax doesn’t live there, nobody gets it. You may qualify if it’s your only or main home on 4 January and you have 100% council tax support, or it’s exempt: all students, under 18 or severely mentally impaired, or a dependent relative’s annexe. Then send bank details by <b>1 March 2027</b>, or it may go on a council tax account, which can be refunded. If someone you live with pays it, answer for them.'];
+  }
+
+  function hash() { return '#e=' + state.e + '&b=' + state.b + '&p=' + state.p; }
+
+  function show() {
+    var a = answer(state);
+    $('ep-big').textContent = a[0];
+    $('ep-text').innerHTML = a[1];
+    var go = $('ep-go');
+    go.href = a[2] || COUNCIL;
+    go.textContent = a[3] || 'Find your council';
+    var go2 = $('ep-go2');
+    go2.hidden = !a[4];
+    if (a[4]) {
+      go2.href = a[4]; go2.textContent = a[5];
+      if (a[4].charAt(0) === '/') { go2.removeAttribute('target'); go2.removeAttribute('rel'); }
+      else { go2.setAttribute('target', '_blank'); go2.setAttribute('rel', 'noopener'); }
+    }
+    var go3 = $('ep-go3');
+    go3.hidden = !a[6];
+    if (a[6]) { go3.href = a[6]; go3.textContent = a[7]; }
+    // Outside England the England next steps do not apply.
+    var next = $('ep-next');
+    if (next) next.hidden = state.e === 'n';
+    // Bands E to H are left out: the 1 March bank details date is not theirs, the fund is.
+    var remind = $('ep-remind'), fund = $('ep-fund');
+    if (remind) remind.hidden = state.b === 'eh';
+    if (fund) fund.hidden = state.b !== 'eh';
+    $('ep-for').textContent = touched ? 'Your answer is below' : 'Example shown: tap yours';
+    $('ep-said').textContent = '';
+    var btns = tool.querySelectorAll('.ep-chip');
+    for (var i = 0; i < btns.length; i++) btns[i].setAttribute('aria-pressed', String(state[btns[i].getAttribute('data-k')] === btns[i].getAttribute('data-v')));
+  }
+
+  function read() {
+    var found = false;
+    location.hash.slice(1).split('&').forEach(function (bit) {
+      var kv = bit.split('=');
+      if (OK[kv[0]] && Object.prototype.hasOwnProperty.call(OK[kv[0]], kv[1])) { state[kv[0]] = kv[1]; found = true; }
+    });
+    touched = found;
+  }
+
+  tool.addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('button') : null;
+    if (!b) return;
+    if (b.id === 'ep-reset') {
+      state = { e: START.e, b: START.b, p: START.p }; touched = false;
+      history.replaceState(null, '', location.pathname + location.search); show();
+    } else if (b.classList.contains('ep-chip')) {
+      state[b.getAttribute('data-k')] = b.getAttribute('data-v'); touched = true;
+      history.replaceState(null, '', hash()); show();
+    } else if (b.id === 'ep-share') {
+      var url = 'https://lefttoit.com/energy-payment-check/' + (touched ? hash() : '');
+      // An untouched example is nobody's answer: share the question instead.
+      var line = touched ? '£100 energy payment: ' + $('ep-big').textContent + '. ' + $('ep-text').textContent.replace(/\u00a0/g, ' ')
+        : '£100 energy payment: will it arrive by itself? Check in three taps.';
+      var said = $('ep-said');
+      var copy = function () {
+        if (!navigator.clipboard) { said.textContent = url; return; }
+        navigator.clipboard.writeText(line + ' ' + url).then(function () { said.textContent = 'Copied: paste it anywhere.'; }, function () { said.textContent = url; });
+      };
+      if (navigator.share) navigator.share({ title: '£100 energy payment', text: line, url: url }).catch(function (e) { if (e.name !== 'AbortError') copy(); });
+      else copy();
+    }
+  });
+  window.addEventListener('hashchange', function () { read(); show(); });
+  read();
+  if (touched) show();
+})();
+
+</script>
+<script>
+/* Only for this saved copy: a link you tap opens the page on lefttoit.com. Nothing runs until you tap. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="/"]');
+  if (a) a.href = 'https://lefttoit.com' + a.getAttribute('href');
+}, true);
+</script>
+</body>
+</html>

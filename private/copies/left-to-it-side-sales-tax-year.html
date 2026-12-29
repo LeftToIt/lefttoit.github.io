@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<!--
+  Vinted, eBay and Etsy sales by tax year: over £1,000?. A copy from Left To It, saved 29 December 2026.
+
+  WHAT THIS IS
+  The working part of https://lefttoit.com/side-sales-tax-year/ in one file. The code that works out
+  your answer is the same, except one line we took out: it could load a list from our
+  site, and this checker does not use it. We left out the menu, the pictures,
+  the visit counter and any paid link.
+
+  HOW TO CHECK IT IS PRIVATE
+  1. Turn off your internet. Open this file. It still works.
+  2. Look at the line below that says Content-Security-Policy. The words
+     connect-src 'none' tell your browser to refuse any background send.
+  3. Give this file to an AI assistant you trust. Ask: "Does this file send
+     what I type anywhere?"
+
+  A link you tap still opens a website, as any link does.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://lefttoit.com/side-sales-tax-year/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vinted, eBay and Etsy sales by tax year: over £1,000? (saved copy) | Left To It</title>
+<style>
+.ltp{margin:4px 0 2px}
+.ltp-q{display:block;font:600 12px/1.3 var(--lti-mono,"Plus Jakarta Sans",system-ui,sans-serif);letter-spacing:1px;text-transform:uppercase;margin:12px 0 6px;color:var(--lti-ink,#17161C)}
+.ltp-row{display:flex;flex-wrap:wrap;gap:8px}
+.ltp-tile{font:700 15px/1.15 var(--lti-sans,"Plus Jakarta Sans",sans-serif);border:2px solid var(--lti-ink,#17161C);border-radius:44px;padding:10px 14px;background:var(--lti-card,#fff);color:var(--lti-ink,#17161C);cursor:pointer;text-align:left}
+.ltp-tile small{display:block;font:600 12px/1.3 var(--lti-mono,"Plus Jakarta Sans",system-ui,sans-serif);margin-top:3px}
+.ltp-kid{border-radius:16px}
+.ltp-tile[aria-pressed="true"], .ltp-tile[aria-expanded="true"]{background:var(--lti-ink,#2E2B38);color:var(--lti-y,#FFD23F)}
+.ltp-soft{border-style:dashed}
+.ltp-tile:focus-visible, .ltp-change:focus-visible, .ltp-in:focus-visible{outline:3px solid var(--lti-ink,#17161C);outline-offset:2px}
+.ltp-box{position:relative;margin-top:10px;max-width:420px}
+.ltp-in{width:100%;font:600 17px var(--lti-sans,"Plus Jakarta Sans",sans-serif);padding:11px 12px;border:2px solid var(--lti-ink,#17161C);border-radius:14px;background:var(--lti-card,#fff);color:var(--lti-ink,#17161C)}
+.ltp-list{list-style:none;margin:6px 0 0;padding:4px;border:2px solid var(--lti-ink,#17161C);border-radius:14px;background:var(--lti-card,#fff)}
+.ltp-list li{padding:9px 10px;border-radius:10px;cursor:pointer;font-weight:700;color:var(--lti-ink,#17161C)}
+.ltp-list li[aria-selected="true"], .ltp-list li:hover{background:var(--lti-ink,#2E2B38);color:var(--lti-y,#FFD23F)}
+.ltp-list li.ltp-none, .ltp-list li.ltp-none:hover{cursor:default;font-weight:600;background:none;color:var(--lti-ink,#17161C)}
+.ltp-list li.ltp-soft{font-weight:600;border-top:1px dashed var(--lti-ink,#17161C);border-radius:0 0 10px 10px}
+.ltp-chosen{display:flex;align-items:center;gap:10px;font-size:18px;color:var(--lti-ink,#17161C)}
+.ltp-change{font:600 13px var(--lti-mono,"Plus Jakarta Sans",system-ui,sans-serif);background:none;border:0;border-bottom:2px solid var(--lti-ink,#17161C);padding:0;cursor:pointer;color:var(--lti-ink,#17161C)}
+.ltp-help{font-size:14px;margin-top:8px;color:var(--lti-ink,#17161C)}
+.ltp-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:root{--lti-y:#FFD23F;--lti-ink:#17161C;--lti-card:#FFFFFF;--lti-cream:#FFF5CF;--lti-dim:#F5C22B;--lti-soft:#4D4000;--lti-brake:#B3261A;
+ --lti-disp:"Plus Jakarta Sans","Arial Narrow",Impact,sans-serif;--lti-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--lti-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+ --lti-w:1180px;--lti-pad:clamp(16px,4vw,40px)}
+html{scroll-padding-top:84px}
+.lti-copy{background:var(--lti-y);color:var(--lti-ink);border:0;border-radius:999px;padding:9px 14px;font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer;flex:none}
+.lti-btn{display:inline-flex;align-items:center;gap:10px;background:var(--hl-slate,#2E2B38);color:var(--lti-y);text-decoration:none;border-radius:999px;padding:15px 22px;font:700 17px/1 var(--lti-sans);border:2.5px solid var(--lti-ink)}
+.lti-btn:hover{background:var(--lti-card);color:var(--lti-ink)}
+@media(max-width:900px){
+html{scroll-padding-top:116px}
+}
+:root{--lti-ease:cubic-bezier(.2,.8,.2,1);--lti-fast:150ms;--lti-med:220ms}
+html{-webkit-tap-highlight-color:transparent}
+::view-transition-old(root), ::view-transition-new(root){animation-duration:180ms;animation-timing-function:var(--lti-ease)}
+main a, main button, main summary{transition:background-color var(--lti-fast) var(--lti-ease),color var(--lti-fast) var(--lti-ease),border-color var(--lti-fast) var(--lti-ease),box-shadow var(--lti-fast) var(--lti-ease),transform var(--lti-fast) var(--lti-ease),opacity var(--lti-fast) var(--lti-ease)}
+.lti-btn, .btn, .lti-copy, .copy, main button{touch-action:manipulation}
+.lti-btn:active, .btn:active, .lti-copy:active, .copy:active, main button:active{transform:scale(.96)}
+@media (hover:hover){
+a.card:hover{transform:translateY(-2px)}
+}
+a.card:active{transform:translateY(1px) scale(.99)}
+main button.ok{animation:lti-pop 260ms var(--lti-ease)}
+:root{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow-y:clip;transition:block-size var(--lti-med) var(--lti-ease),content-visibility var(--lti-med) allow-discrete}
+details[open]::details-content{block-size:auto}
+summary::after, summary::marker{transition:transform var(--lti-med) var(--lti-ease)}
+main :focus-visible{transition:outline-offset var(--lti-fast) var(--lti-ease)}
+@media (prefers-reduced-motion:reduce){
+*, *::before, *::after, ::details-content{transition-duration:0s !important;animation-duration:0s !important;animation-iteration-count:1 !important}
+.lti-btn:active, .btn:active, main button:active, a.card:active{transform:none}
+}
+:root{color-scheme:only light}
+@media(max-width:600px){
+main:not(:has(.lti-goal)):has(>p.lead+.lti-mf+.copy,>p.lead+.lti-mf+p+.copy)>p.lead{display:block}
+main:has(>.lti-adnote)>h1{font-size:clamp(28px,8vw,36px)}
+main:has(>.lti-adnote)>.lead{font-size:17px;line-height:1.35}
+}
+.lti-copy{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:44px}
+main .copy button{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:44px}
+.lti-tl{position:relative;margin:8px 0 24px}
+.lti-steps{list-style:none;margin:0;padding:0 0 0 30px;position:relative}
+.lti-steps::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:3px;border-radius:2px;background:rgba(0,0,0,.18)}
+.lti-step{position:relative;margin:0 0 22px}
+.lti-step::before{content:"";position:absolute;box-sizing:border-box;left:-28px;top:6px;width:16px;height:16px;border-radius:50%;background:#FFD23F;border:3px solid #17161C;z-index:2}
+.lti-step.in::before, html:not(.lti-tljs) .lti-step::before{background:#2E2B38}
+.lti-steplbl{font:800 14px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.5px;margin:0 0 8px;color:#4D4000}
+.lti-step>section.card{margin-top:0;margin-bottom:0}
+.lti-step h3{font:800 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 10px;letter-spacing:-.3px}
+@media(max-width:600px){
+.lti-steps{padding-left:26px}
+.lti-steps::before{left:7px}
+.lti-step::before{left:-26px}
+}
+html body main a.btn, html body main .lti-btn:not(.lti-ghost), html body main .copy .bar button, html body main button.lti-copy:not(.ez-btn){--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  color:#17161C;text-decoration:none;font-family:Plus Jakarta Sans,system-ui,sans-serif;font-weight:800;border:0;border-radius:16px;min-height:44px;
+  padding:10px 16px;box-sizing:border-box;cursor:pointer;line-height:1.15;vertical-align:middle;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  transition:transform .12s,box-shadow .12s;margin-bottom:5px}
+html body main a.btn::after, html body main .lti-btn:not(.lti-ghost)::after, html body main .copy .bar button::after, html body main button.lti-copy:not(.ez-btn)::after{content:"";position:absolute;left:10%;right:10%;top:4px;height:40%;border-radius:999px;
+  background:none;pointer-events:none}
+html body main a.btn:active, html body main .lti-btn:not(.lti-ghost):active, html body main .copy .bar button:active, html body main button.lti-copy:not(.ez-btn):active{transform:translateY(4px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+@media (prefers-reduced-motion:reduce){
+html body main a, html body main button{transition:none}
+}
+html body main details.fold>summary{display:flex;align-items:center;gap:10px;list-style:none;min-height:44px}
+html body main details.fold>summary::-webkit-details-marker{display:none}
+html body main details.fold>summary::before{content:"+";flex:0 0 auto;font:800 22px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.fold[open]>summary::before{content:"\2212"}
+html body main details.fold>summary h2{margin:0;font-size:22px;line-height:1.1}
+html body main .copy .bar button, html body main button.lti-copy:not(.ez-btn){font-size:15px}
+html body main .ltp-tile, html body main button.pick{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C;border:0;border-radius:16px;min-height:44px;padding:10px 14px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  font-weight:800;margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main .ltp-tile:active, html body main button.pick:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+html body main .ltp-tile[aria-pressed="true"], html body main .ltp-tile[aria-expanded="true"], html body main button.pick[aria-pressed="true"], html body main button.pick.on, html body main button.pick.sel{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c))}
+html body main .ltp-tile.ltp-soft{--c:#fff;--c2:#fff;--c3:#999;background:#fff;border:2px dashed #17161C;box-shadow:0 4px 0 #17161C}
+html body main button.pick small{color:inherit;opacity:.8}
+html body main form.card>button:not([class]), html body main button.copy, html body main button.try, html body main .how>button[role=tab]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;
+  padding:10px 16px;font-weight:800;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
+  margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main form.card>button:not([class]):active, html body main button.copy:active, html body main button.try:active, html body main .how>button[role=tab]:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
+html body main .how>button[role=tab][aria-selected="true"]{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main .ltp-change{border:2.5px solid #17161C!important;border-radius:16px!important;background:#fff!important;color:#17161C!important;box-shadow:0 4px 0 #17161C!important;
+  min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:8px 14px;font-weight:800;text-decoration:none;margin-bottom:6px}
+html body main .ltp-change:active{transform:translateY(3px);box-shadow:0 1px 0 #17161C!important}
+html body main .ltp-change, html body main .ltp-tile.ltp-soft{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;display:inline-flex;align-items:center;justify-content:center;
+  color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;padding:10px 16px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
+  margin-bottom:6px;list-style:none;transition:transform .12s,box-shadow .12s}
+html body main .ltp-change:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
+html body main details.fold, html body main details.more:not(.aifoot){background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;
+  padding:0!important;margin:0!important}
+html body main details.fold:last-of-type, html body main details.more:not(.aifoot):last-of-type{border-bottom:2.5px solid #17161C!important}
+html body main details.fold>summary, html body main details.more:not(.aifoot)>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;
+  list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.fold>summary::-webkit-details-marker, html body main details.more:not(.aifoot)>summary::-webkit-details-marker{display:none}
+html body main details.fold>summary::before, html body main details.fold>summary h2::after, html body main details.fold>summary h2::before, html body main details.more:not(.aifoot)>summary::before{content:none!important;display:none!important}
+html body main details.fold>summary::after, html body main details.more:not(.aifoot)>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.fold[open]>summary::after, html body main details.more:not(.aifoot)[open]>summary::after{content:"\2212"}
+html body main details.fold>summary h2{margin:0}
+html body main details.fold[open], html body main details.more:not(.aifoot)[open]{padding-bottom:14px!important}
+html body main button[data-set]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;margin-bottom:8px}
+html body main button[data-set][aria-pressed="true"]{--c:#2E2B38;--c2:#5c5c5c;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main details.help{background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-bottom:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:10px 0!important}
+html body main details.help>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.help>summary::-webkit-details-marker{display:none}
+html body main details.help>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.help[open]>summary::after{content:"\2212"}
+html body main details.help[open]{padding-bottom:14px!important}
+@media (max-width:560px){
+html body main .how{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:8px}
+html body main .how>button[role=tab]{width:100%!important;max-width:none!important}
+}
+@media (scripting:none){
+html body main :is(button.lti-prompt-all,.copy .bar button,button[data-lti-copy]):not(#_){display:none!important}
+}
+html body main a.g{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;border:0!important;color:#17161C!important;text-decoration:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;border-radius:18px!important;margin-bottom:10px}
+html body main .lti-gbox{background-image:linear-gradient(#2E2B38,#2E2B38)!important;
+  box-shadow:inset 0 0 0 3px #17161C,0 5px 0 #17161C!important}
+[id]{scroll-margin-top:calc(var(--lti-hdr,64px) + 16px)}
+html body main .lti-gbox, html body .lti-gbox{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+html body{font-family:var(--lti-sans);background-color:var(--lti-y);margin:0}
+html body main h1{font-family:var(--lti-sans)!important;font-weight:800!important;text-transform:none!important;letter-spacing:-.02em!important;
+  font-size:clamp(30px,2.4vw + 21px,52px)!important;line-height:1.08!important}
+html body main h2{text-transform:none!important}
+html body main details:not(.lti-showall)>summary{display:flex!important;align-items:center;
+  justify-content:space-between;gap:12px;min-height:44px;list-style:none!important;cursor:pointer;font-weight:800}
+html body main details:not(.lti-showall)>summary::-webkit-details-marker{display:none}
+html body main details:not(.lti-showall)>summary::after{content:"+"!important;display:block!important;
+  flex:none;margin-left:auto;width:24px;text-align:center;font:800 26px/1 var(--lti-sans)!important;position:static!important;transform:none!important;
+  border:0!important;background:none!important;box-shadow:none!important;height:auto!important}
+html body main details:not(.lti-showall)[open]>summary::after{content:"\2212"!important}
+html body main select, html body main input:is([type=text],[type=number],[type=email],[type=tel],[type=month],:not([type])):not([role=combobox]):not(#pmx):not([inputmode=numeric][min="1"][max="90"]){-webkit-appearance:none!important;appearance:none!important;border:2px solid #17161C!important;border-radius:14px!important;color:#17161C!important;
+  font:600 17px/1.2 var(--lti-sans)!important;min-height:48px;padding:10px 12px!important;box-sizing:border-box}
+html body main select{padding-right:42px!important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 9l7 7 7-7' fill='none' stroke='%23111' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center/16px #FFF5CF!important;cursor:pointer}
+html body main a.g{--c:#2E2B38!important;--c2:#2E2B38!important;--c3:#17161C!important;
+ background:linear-gradient(#2E2B38,#2E2B38) #2E2B38!important;
+ color:#FFD23F!important;border:0!important;border-radius:18px!important;
+ box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important}
+html body main a.g span:not(.chip){color:#f2f2f2!important}
+html body main a.g b, html body main a.g h2, html body main a.g h3{color:#FFD23F!important}
+html body main a.g:focus-visible{outline:3px solid #17161C!important;outline-offset:3px}
+html body main .lti-reset{margin:0;width:48px;height:48px;border:0;border-radius:50%;cursor:pointer;color:#FFD23F;flex:none;
+  display:inline-flex;align-items:center;justify-content:center;font:800 22px/1 var(--lti-sans);padding:0;
+  background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;-webkit-tap-highlight-color:transparent}
+html body main .lti-reset:active{transform:translateY(3px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+:where(main a:not([class])){color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+html body main :is(.ez-act,.bar,.lti-next,.lr-row,.lti-codebar){align-items:center}
+html body main a.g b{text-transform:none!important}
+html body main>a.btn+a.btn{margin-left:10px!important}
+html body main .lti-step>.lti-btn{margin-top:14px!important}
+html body main :is(.copy,.promptbox,.ag-prompt,pre)+:is(button.copy,button.ag-btn){margin-top:14px!important}
+html body main p.next.next{display:block!important;line-height:1.9}
+html body main p.next.next>a{display:inline-flex!important;width:auto!important;margin:2px 4px 10px!important;vertical-align:middle}
+html body main .how:has(>button[role=tab]){gap:8px!important;border:0!important;border-radius:0!important;overflow:visible!important}
+html body main p.next.next{margin-bottom:20px}
+html body main details>summary:has(>b:first-child){justify-content:flex-start!important;gap:4px}
+html body main details>summary:has(>b:first-child)::after{margin-left:auto!important}
+html body main :is(.copy,.lti-action)+p{margin-top:16px!important}
+html body main :is(.three3,.three){gap:12px!important}
+html body main :is(.size,.how,.checks) span.t, html body main span.tag{padding-left:7px!important;padding-right:7px!important}
+html body main :is(a.l,div.l){margin-bottom:12px}
+html body main p:has(+.card.faq){margin-bottom:18px!important}
+html body main ol.rank{gap:12px!important}
+html body main input[name=need_custom]{margin-right:8px}
+html body main .tag{margin-top:4px}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{display:block}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{font:700 16px/1.28 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 4px}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto!important}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{display:block}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{font:700 16px/1.28 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 4px}
+}
+html body main :is(p,li,dd,blockquote){overflow-wrap:break-word}
+html body main :is(.lti-ai-opens,.lti-ai-br)[hidden]{display:none!important}
+html:root body main :is(.lti-ai-chip.lti-ai-chip,.pmkind.pmkind,.hq-who.hq-who)[data-kind][aria-pressed]::before{content:none!important}
+html:root body main button[data-kind][aria-pressed=true] small::before{content:"";display:inline-block;width:13px;height:13px;margin:0 5px 0 0;vertical-align:-1px;background:currentColor;-webkit-mask:var(--lti-tk) center/contain no-repeat;mask:var(--lti-tk) center/contain no-repeat;--lti-tk:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+@media(max-width:350px){
+html:root body main :is(.pmkinds,.hq-whos){display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+}
+html{-webkit-tap-highlight-color:transparent}
+body{background:#FFD23F;color:#17161C;font:500 17px/1.5 var(--lti-sans,"Plus Jakarta Sans",sans-serif);margin:0}
+main:has(:is(input,select,textarea):focus){overflow-anchor:none}
+main{max-width:720px;margin:0 auto;padding:16px 16px 64px}
+h1{margin:0 0 8px}
+h2{font:800 22px/1.2 var(--lti-sans,"Plus Jakarta Sans",sans-serif);margin:20px 0 10px}
+h3{display:inline;font-size:17px}
+p{margin:0 0 10px}
+.sub{font-weight:800;font-size:18px;line-height:1.3;margin:0 0 6px}
+.lead{font-weight:600;margin:0 0 12px}
+.card{background:#fff;border:3px solid #17161C;border-radius:18px;padding:14px;margin:0;box-shadow:0 5px 0 #17161C}
+.res{color:#fff;border-radius:16px;padding:14px 16px;background:#2E2B38}
+.res p{margin:4px 0 0}
+.res p.tag{margin:0 0 6px;color:#FFD23F;font-weight:800;font-size:14px}
+.res b{display:block;font:800 46px/48px var(--lti-sans,"Plus Jakarta Sans",sans-serif);font-size:min(46px,calc((100vw - 100px)/(var(--n,6)*.58)));color:#FFD23F;font-variant-numeric:tabular-nums}
+.res p.sm{font-size:14px;color:#eee;margin-top:8px}
+.rep{margin-top:16px}
+.rep h2{margin:0 0 6px;font-size:18px}
+ul{padding-left:20px;margin:0 0 8px}
+.small{font-size:15px}
+.tool-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.tool-top h2{margin:0}
+.q{display:block;font-weight:800;font-size:15px;margin:14px 0 8px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+button.pick{font:800 15px/1.2 var(--lti-sans,"Plus Jakarta Sans",sans-serif);min-height:52px;cursor:pointer}
+.row.one{grid-template-columns:1fr}
+.row.three{grid-template-columns:1fr 1fr 1fr}
+.ltp .ltp-q{font-size:14px}
+.ltp .ltp-in{box-sizing:border-box}
+html body main .ltp-change{font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}
+.ss-cell{display:block;font-weight:700;font-size:15px}
+.ss-cell.bad::after{content:"Pounds, like 25.50";display:block;margin-top:7px;line-height:1.3;color:#B3261A;font-size:13px;font-weight:800}
+.ss-cell input, #ss-count, #ss-fees{display:block;width:100%;margin-top:4px;box-sizing:border-box}
+input, textarea{font:600 17px var(--lti-sans,"Plus Jakarta Sans",sans-serif);border:2px solid #17161C;border-radius:14px;background:#fff;color:#17161C;padding:10px 12px;min-height:48px}
+input[aria-invalid=true]{background:#FFD9D4}
+textarea{width:100%;box-sizing:border-box;min-height:120px;font-size:16px;margin-bottom:8px}
+input:focus-visible, textarea:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible{outline:3px solid #17161C;outline-offset:2px}
+.err{color:#B3261A;font-weight:700;font-size:15px;margin:8px 0 0}
+.err:empty{display:none}
+.check{display:flex;gap:10px;align-items:center;min-height:44px;margin:12px 0 8px;font-weight:700;font-size:15px}
+.check input{width:24px;height:24px;min-height:0;flex:none;accent-color:#17161C}
+.bar{position:sticky;bottom:8px;z-index:5;margin:14px 0 0;padding:10px 12px;border-radius:14px;background:#2E2B38;color:#FFD23F;font-weight:800;font-size:15px;text-align:center;font-variant-numeric:tabular-nums}
+main button, main input, main select{scroll-margin-bottom:76px}
+@media(max-height:480px){
+.bar{position:static}
+}
+#ss-badlist{overflow-wrap:anywhere}
+#ss-read{font-weight:700;overflow-wrap:anywhere}
+#ss-read:empty{display:none}
+#ss-from{width:100%;box-sizing:border-box;font:600 17px var(--lti-sans,"Plus Jakarta Sans",sans-serif)}
+button.pick:disabled{cursor:default;text-decoration:line-through}
+html:has(#ss :focus){scroll-padding-bottom:90px}
+#ss :is(input,select,textarea,button){scroll-margin-bottom:12px}
+.ltp .ltp-box{z-index:6}
+.res a.lti-btn{margin:10px 0 6px}
+.note{background:#FFF5CF;border:2px solid #17161C;border-radius:14px;padding:10px 12px;margin:10px 0;font-size:15px}
+.fold{border-top:2px solid #17161C;padding:6px 0}
+.fold summary{cursor:pointer}
+.go{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin:12px 0}
+main a{color:inherit}
+main .go a.lti-btn{color:#17161C}
+html body main .go a.lti-btn, html body main .go button.lti-copy, html body main button.lti-copy{min-height:48px;font-size:15px;margin-bottom:5px}
+html body main button.ltp-change{background:#FFD23F!important}
+.inline{display:inline-flex;align-items:center;min-height:44px}
+.prompt{white-space:pre-wrap;background:#FFF5CF;border:2px solid #17161C;border-radius:14px;padding:12px 16px;font:500 14px/1.5 "IBM Plex Mono",ui-monospace,monospace;margin:8px 0 12px}
+html body main [hidden][hidden][hidden][hidden]{display:none!important}
+:root{--hl-ink:#17161C;--hl-slate:#2E2B38;--hl-slate2:#3D394A;--hl-sun:#FFD23F;--hl-cream:#FFF5CF;--hl-tile:#FFECAA;--hl-on:#F4EDD6;--hl-soft:#3A3000;--hl-ring:inset 0 0 0 2.5px var(--hl-ink);--hl-lip:0 4px 0 var(--hl-ink);--hl-spring:cubic-bezier(.34,1.56,.64,1);
+--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.95'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip):not(.black,.next,.lti-gbox,.lti-gbox *){background:var(--hl-cream);border:3px solid var(--hl-ink)!important;border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main .card :is(.lvl,tr){background:#fff}
+html :is(body,#hl#hl) main .strip div{border-color:#E5D9A8}
+html :is(body,#hl#hl) main :is(.ac-res,.lti-panel,.lti-ask,.hq-out,.card.black,.card.next){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main .lti-gbox:is(.card,.hq-out,.lti-ask,.lti-panel){box-shadow:0 5px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ghost,.lti-prompt-all,.lti-v2task,a.g,.lti-showall>summary,.hq-share,button.showall):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-tile),var(--hl-tile))!important;color:var(--hl-ink)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g) :is(b,span,em):not(.chip){color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a){transition:transform .22s var(--hl-spring),box-shadow .12s}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a):active{transform:translateY(3px);transition-duration:.05s}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{content:""!important;box-sizing:border-box;flex:none;width:34px!important;height:34px!important;margin:0 2px 4px auto!important;border-radius:50%;box-shadow:var(--hl-ring),0 3px 0 var(--hl-ink)!important;transform:none!important;rotate:none;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M17 11.500v11M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))[open]>summary::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main :is(.card,.lti-v2card,.lti-gbox,.lti-ask){--fold:var(--hl-sun)}
+html :is(body,#hl#hl) main details>summary>span[aria-hidden=true]:last-child:not(.lti-ico){display:none}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.dr-top,.lti-receipt,.lv-bar,.wn-row,div.l,table.static){background-color:var(--hl-cream)}
+html :is(body,#hl#hl) main a.l:not(:hover):not(:active){background-color:var(--hl-cream)}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.lv-bar,.pmacts,.sl-acts){box-shadow:0 -3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main .best:has(>.simwinner){row-gap:0}
+@media (min-width:860px){
+html :is(body,#hl#hl) main .best:has(>.simwinner)::before{height:170px;margin-top:0}
+}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main *{transition:none!important}
+}
+:root{--hl-tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.ac-chip,.copy .bar button,.lti-copy,.lti-ghost,.lti-prompt-all,.lti-next a,.lti-ai-chip,nav.lti-onpage a,.lti-showall>summary,button.showall,.hq-share,button[type=submit]):not(#hl){border-radius:999px!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g):not(#hl){border-radius:18px}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.lti-copy,.lti-next a:first-of-type):not(.lti-ghost,.lti-reset,[aria-pressed],[aria-current],.on,.is-on,#hl){background:var(--hl-gl),linear-gradient(var(--hl-sun),var(--hl-sun))!important;color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip,.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.lti-ai-rows):not(.black,.next,.lti-gbox,.lti-gbox *){background-color:#fff}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{--fold:var(--hl-sun);width:25px!important;height:25px!important;box-shadow:var(--hl-ring),0 2px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ai-chip,.ac-chip,.btn)[aria-pressed=true]:not(:where(#energy-house *))::before{content:"";flex:none;display:inline-block;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is([class*="-chip"],.pmbtn,.pick,.size,.sl-btn,.ltp-tile,.how button,.opts button):is([aria-pressed=true],[aria-checked=true]):not(.lti-ai-chip,.ac-chip,:where(#energy-house *))::before{content:"";flex:none;display:inline-block;position:static;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is(.dk,.sl-dark,button.copy,.go,.lti-freetools a.lti-bk,.cd-btn,.wm-btn,button.lti-share.lti-bk):not([aria-pressed=true],[aria-current],.on,.is-on,:where(#energy-house *)) :is(b,span,em,small,i):not(.chip){color:var(--hl-ink)!important}
+:root{--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(7 3.5) scale(.773)' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(button,a,label,summary):is([aria-pressed=true],[aria-checked=true],.on):not(:where(#energy-house *)){animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main details[open]:not(:where(#energy-house *))>summary::after{animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main .lti-step>.card+.card{margin-top:23px}
+html :is(body,#hl#hl) main :is(input,textarea):not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :focus-visible:not(:where(#energy-house *)){outline:3px solid var(--hl-ink);outline-offset:4px}
+html :is(body,#hl#hl) main :is(.lti-gbox,.lti-ask,.ac-res,.card.black,.card.next) :focus-visible:not(:where(#energy-house *)){outline-color:var(--hl-sun)}
+html :is(body,#hl#hl) main :is([class$="-opts"],.opts,.dr-grid,.dr-row,.tregs,.ltp-row,.hq-wants,.hq-list,.pmtasks,.pmgrps,.pmwhos,.tabs.routes,.sizes,.how,.sl-whos,.sl-by,.wn-nets):not(:where(#energy-house *)){row-gap:14px!important}
+html :is(body,#hl#hl) main ol.rank{row-gap:18px}
+html :is(body,#hl#hl) main :is(.ac-res,.rx-res){margin-bottom:23px}
+html :is(body,#hl#hl) main>.card+.card{margin-top:23px}
+html :is(body,#hl#hl) main :is(.hq-reset,.lv-round):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main ol.rank{row-gap:20px!important}
+html :is(body,#hl#hl) main .lti-step>.card+.card{margin-top:26px!important}
+html :is(body,#hl#hl) main .card>p+h2{margin-top:18px}
+html :is(body,#hl#hl) main button.lti-reset+select{margin-top:14px}
+:root{--hl-knob:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 13' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/svg%3E");
+--hl-ticked:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFD23F' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+--hl-plus:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%2317161C' stroke-width='3.6' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;height:48px;margin:0;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;cursor:pointer;touch-action:pan-y;--hl-at:var(--p,var(--at,0%))}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-runnable-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-progress{background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;box-sizing:border-box;width:36px;height:36px;margin-top:-12px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-thumb{box-sizing:border-box;width:36px;height:36px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-webkit-slider-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-moz-range-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:-2px;border-radius:14px}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-webkit-slider-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-moz-range-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;box-sizing:border-box;flex:none;width:30px;height:30px;min-height:0;margin:0 12px 3px 0;padding:0;border:2.5px solid var(--hl-ink);border-radius:10px;background:#fff;box-shadow:0 3px 0 var(--hl-ink);vertical-align:middle;cursor:pointer}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)){border-radius:50%}
+html :is(body,#hl#hl) main input[type=checkbox]:not(:where(#energy-house *)):checked{background:var(--hl-ticked) center/20px 20px no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)):checked{background:radial-gradient(circle,var(--hl-sun) 5.5px,transparent 6px) center/100% 100% no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main label:has(>input:is([type=checkbox],[type=radio])):not(:where(#energy-house *)){cursor:pointer;min-height:44px;gap:0}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *),[role=combobox]){border:2.5px solid var(--hl-ink)!important;border-radius:14px;background-color:var(--hl-cream)!important;color:var(--hl-ink);min-height:48px;font-weight:700}
+html :is(body,#hl#hl) main select:not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;padding-right:42px;background:var(--hl-plus) right 11px center/21px 21px no-repeat var(--hl-cream)!important;box-shadow:var(--hl-lip)!important;margin-bottom:4px;text-overflow:ellipsis;cursor:pointer}
+html :is(body,#hl#hl) main select:not(:where(#energy-house *),:disabled):active{transform:translateY(3px);box-shadow:0 1px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main input:not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :is(select,input:not([type=range])):not(:where(#energy-house *)):disabled{border-style:dashed!important;background-color:transparent!important;box-shadow:none!important;color:#544500;cursor:default;-webkit-text-fill-color:currentColor;opacity:1}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled{cursor:default}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-runnable-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main :is(.lti-gbox,.black,.lti-ask) :is(input,select):focus-visible{outline-color:var(--hl-sun)}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main input{animation:none!important}
+html :is(body,#hl#hl) main input[type=range]::-webkit-slider-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-webkit-slider-thumb{transform:none!important}
+html :is(body,#hl#hl) main input[type=range]::-moz-range-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-moz-range-thumb{transform:none!important}
+}
+html :is(body,#hl#hl) main :is(.btn.trs,.rx-reset):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl){gap:6px}
+@media(max-width:430px){
+html :is(body,#hl#hl) main button.ltp-tile[data-bcx]:not(#hl):not(#hm){padding-left:3px!important;padding-right:3px!important;font-size:13px!important}
+}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl):not(#hm){gap:8px}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main:not(.lti):not(:where(.eh-main)){max-width:1140px!important;width:auto;padding-left:20px!important;padding-right:20px!important;box-sizing:border-box;margin-left:auto!important;margin-right:auto!important}
+html :is(body,#hl#hl) main .below{max-width:none!important}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page){display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(11,auto) 1fr;column-gap:28px;align-items:start}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>*{grid-column:1/-1;min-width:0}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(p,h1,ul,ol,.lti-mf):not(.lti-tl~*,.sk-fold~*,.sk-group~*,.lti-ask~*,section~*){grid-column:1/span 3}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(.lti-ask,.lti-follow-box,.card.ad,.lti-facts,a.g){grid-column:span 3;align-self:stretch}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(14,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>:is(h1,.lti-next){grid-column:1/-1}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>h1+*{grid-column:1;grid-row:2/span 14}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto) 1fr;column-gap:44px;align-items:start}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>:first-child{grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .below{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main .below>*{min-width:0;grid-column:1/-1}
+html :is(body,#hl#hl) main .below>.fold{grid-column:auto;max-width:none}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure)){grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure))~.fold{grid-column:2}
+html :is(body,#hl#hl) main:has(>.ez), html :is(body,#hl#hl) main>div:has(>.ez){display:flex;flex-wrap:wrap;column-gap:24px;align-items:stretch}
+html :is(body,#hl#hl) main:has(>.ez)>*, html :is(body,#hl#hl) main>div:has(>.ez)>*{flex:1 1 100%;min-width:0}
+html :is(body,#hl#hl) .pm .lti-tl>.lti-steps:has(>#prompt){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto 1fr;column-gap:44px;align-items:start}
+html :is(body,#hl#hl) .pm .lti-steps>*{grid-column:1;min-width:0}
+html :is(body,#hl#hl) .pm .lti-steps>#prompt{grid-column:2;grid-row:1/span 2}
+html :is(body,#hl#hl) main:has(>.codebox){display:flex;flex-wrap:wrap;column-gap:28px;align-items:flex-start}
+html :is(body,#hl#hl) main:has(>.codebox)>*{flex:1 1 100%;min-width:0;box-sizing:border-box}
+html :is(body,#hl#hl) main:has(>.rx-res){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(12,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:has(>.rx-res)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>.rx-res)>:is(h1,.lti-next){grid-column:1/-1}
+}
+.tt-fold{margin:10px 0 0;border:0!important;border-top:2px solid #17161C!important;border-radius:0!important;background:none!important;box-shadow:none!important;padding:0!important}
+.tt-fold>summary{list-style:none;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700;font-size:16px;cursor:pointer}
+.tt-fold>summary::-webkit-details-marker{display:none}
+.tt-fold>summary::before{content:none!important}
+.tt-fold>summary::after{content:"+"!important;flex:none;width:24px;height:24px;box-sizing:border-box;border:2px solid #17161C;border-radius:50%;background:#FFD23F;color:#17161C;display:grid;place-items:center;font:800 17px/1 "Plus Jakarta Sans",sans-serif;box-shadow:0 2px 0 #17161C;position:static;transform:none}
+.tt-fold[open]>summary::after{content:"\2212"!important}
+main .copy .bar>span, main form .label, main label.label, main details.how>summary, main .ltp-q, main .ltp-change, main .kind{font-size:14px!important}
+main .card.next :is(p,ul)+:is(a,button,.btn,.lti-btn), main .card.next p+p:has(>:is(a.btn,.lti-btn,button)){margin-top:16px}
+html :is(body,#hl#hl) main .lti-steplbl{margin:0 0 12px}
+html :is(body,#hl#hl) main>h2, html :is(body,#hl#hl) main section>h2{margin-bottom:16px}
+html :is(body,#hl#hl) main details+h2, html :is(body,#hl#hl) main details+:is(section,div)>h2:first-child{margin-top:32px}
+[data-pic]{display:block;background:#FFECAA;overflow:hidden;line-height:0;flex:none}
+.lti-picht>:last-child{margin-bottom:0}
+html :is(body,#hl#hl) main .lti-picht>h1+p{margin-top:8px}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main>.lti-pich:not(#hl){grid-column:1/-1!important;max-width:none}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>.lti-pich+*{grid-column:1;grid-row:2/span 14}
+.lti-pich{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:36px;align-items:center;margin-bottom:20px}
+}
+
+/* Only for this saved copy */
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0}
+main{max-width:760px!important;margin:0 auto!important;padding:16px!important}
+main .lti-pich{margin-bottom:14px}
+.copy-note{background:#17161C;color:#fff;padding:14px 16px;font:600 16px/1.45 system-ui,sans-serif}
+.copy-note div{max-width:728px;margin:auto}.copy-note a{color:#FFD23F}.copy-note p{margin:4px 0 0;font-weight:400}
+[id$="-share"],.lti-toonpause,.lti-picp,#results-json{display:none!important}
+</style>
+</head>
+<body>
+<div class="copy-note"><div>Your own copy. It works with the internet off.<p>Saved 29 December 2026. Rules and prices change: <a href="https://lefttoit.com/side-sales-tax-year/" rel="noopener noreferrer">get the latest</a>.</p></div></div>
+<main class="lti-toolfirst" id="main">
+<div class="lti-pich"><div class="lti-picht"><h1>Do your online sales pass £1,000?</h1>
+<p class="lead">Vinted, eBay and Etsy sales, re-totalled by tax year.</p></div></div>
+<div class="lti-tl">
+<ol class="lti-steps">
+<li class="lti-step"><p class="lti-steplbl">Your answer</p>
+<div aria-live="polite" class="res lti-gbox"><p class="tag" id="ss-tag">Example figures, not yours</p>
+<p>6 April 2025 to 5 April 2026</p><b id="ss-big">£1,200</b>
+<p id="ss-verdict">Trading sales: over the £1,000 line.</p>
+<a class="lti-btn" href="#your-sales" id="ss-start">Put in my sales</a>
+<p class="sm" id="ss-next-ty">6 April 2026 to 5 April 2027, so far: £560, not over £1,000.</p>
+<p class="sm" id="ss-own">Own used things, left out: £405 (2025/26), £0 (2026/27).</p>
+<p class="sm" hidden="" id="ss-early"></p></div></li>
+<li class="lti-step"><p class="lti-steplbl">Put in your figures</p>
+<form aria-label="Tax-year adder" autocomplete="off" class="card" data-lti-action="" id="ss" novalidate="">
+<div class="tool-top"><h2 id="your-sales">Your sales</h2><button aria-label="Reset" class="lti-reset" id="ss-reset" type="button">↺</button></div>
+<p class="small">Type a total for each month, or paste a list below. Put in what you were paid, before any fees taken from you. Add postage only if the buyer paid it to you. Take refunds off.</p><details class="tt-fold"><summary>What to include</summary><p class="small">What you were paid for your sales, in pounds, before any fees taken from you. Include postage only if the buyer paid it to you. Leave out fees and postage the buyer paid to the platform. Take refunds off.</p></details>
+<div id="ss-who"></div>
+<div id="ss-kinds"><span class="q">What were they?</span><div class="row one">
+<button aria-pressed="true" class="pick" data-kind="own" type="button">My own used things</button>
+<button aria-pressed="false" class="pick" data-kind="trade" type="button">Bought or made to sell</button></div></div>
+<span class="q">Which calendar year?</span>
+<div class="row"><button aria-pressed="true" class="pick" data-year="2025" type="button">2025</button><button aria-pressed="false" class="pick" data-year="2026" type="button">2026</button><button aria-pressed="false" class="pick" data-year="2027" hidden="" type="button">2027</button></div>
+<span aria-live="polite" class="q" id="ss-showing">Vinted, 2025, own used things</span>
+<div class="grid"><label class="ss-cell">Jan<input aria-describedby="ss-err" autocomplete="off" data-slot="" id="ss-jan" inputmode="decimal" placeholder="£0" type="text"/></label><label class="ss-cell">Feb<input aria-describedby="ss-err" autocomplete="off" data-slot="" id="ss-feb" inputmode="decimal" placeholder="£0" type="text"/></label><label class="ss-cell">Mar<input aria-describedby="ss-err" autocomplete="off" data-slot="" id="ss-mar" inputmode="decimal" placeholder="£0" type="text"/></label><label class="ss-cell">1 to 5 Apr<input aria-describedby="ss-err" autocomplete="off" data-slot="" id="ss-a1" inputmode="decimal" placeholder="£0" type="text"/></label><label class="ss-cell">6 to 30 Apr<input aria-describedby="ss-err" autocomplete="off" data-slot="" id="ss-a6" inputmode="decimal" placeholder="£0" type="text"/></label><label class="ss-cell">May<input aria-describedby="ss-err" autocomplete="off" data-slot="" id="ss-may" inputmode="decimal" placeholder="£0" type="text"/></label><label class="ss-cell">Jun<input aria-describedby="ss-err" autocomplete="off" data-slot="" id="ss-jun" inputmode="decimal" placeholder="£0" type="text"/></label><label class="ss-cell">Jul<input aria-describedby="ss-err" autocomplete="off" data-slot="" id="ss-jul" inputmode="decimal" placeholder="£0" type="text"/></label><label class="ss-cell">Aug<input aria-describedby="ss-err" autocomplete="off" data-slot="" id="ss-aug" inputmode="decimal" placeholder="£0" type="text"/></label><label class="ss-cell">Sep<input aria-describedby="ss-err" autocomplete="off" data-slot="" id="ss-sep" inputmode="decimal" placeholder="£0" type="text"/></label><label class="ss-cell">Oct<input aria-describedby="ss-err" autocomplete="off" data-slot="" id="ss-oct" inputmode="decimal" placeholder="£0" type="text"/></label><label class="ss-cell">Nov<input aria-describedby="ss-err" autocomplete="off" data-slot="" id="ss-nov" inputmode="decimal" placeholder="£0" type="text"/></label><label class="ss-cell">Dec<input aria-describedby="ss-err" autocomplete="off" data-slot="" id="ss-dec" inputmode="decimal" placeholder="£0" type="text"/></label></div>
+<p class="err" id="ss-err" role="alert"></p>
+<div id="ss-countwrap"><label class="q" for="ss-count">Number of sales that year (optional)</label><input aria-describedby="ss-count-err" id="ss-count" inputmode="numeric" min="0" placeholder="e.g. 12" step="1" type="number"/><p class="err" id="ss-count-err" role="alert"></p>
+<label class="q" for="ss-fees">Fees the platform took from you that year (optional)</label><input aria-describedby="ss-fees-err" autocomplete="off" id="ss-fees" inputmode="decimal" placeholder="£0" type="text"/><p class="err" id="ss-fees-err" role="alert"></p></div>
+<label class="q" for="ss-paste">Or paste a list, one sale a line</label>
+<textarea id="ss-paste" placeholder="3 April 2025, £12.50
+9 May 2025, eBay, £80, trade" spellcheck="false"></textarea>
+<p aria-live="polite" class="small" id="ss-read"></p>
+<div class="note" hidden="" id="ss-bad"><b>Not counted. Fix these lines:</b><ul id="ss-badlist"></ul></div>
+<p class="small">Pasted lines add to the boxes, and each counts as one sale. Lines can name the platform, and say "own" or "trade".</p>
+<label class="q" for="ss-from">Lines with no platform are from</label>
+<select id="ss-from"><option value="vinted">Vinted</option><option value="ebay">eBay</option><option value="etsy">Etsy</option><option value="depop">Depop</option><option value="gumtree">Gumtree</option><option value="amazon">Amazon</option><option value="work">Other work</option></select>
+<span class="q" id="ss-pkq">Lines without "own" or "trade" are</span>
+<div aria-labelledby="ss-pkq" class="row one" role="group"><button aria-pressed="true" class="pick" data-pastekind="own" type="button">My own used things</button>
+<button aria-pressed="false" class="pick" data-pastekind="trade" type="button">Bought or made to sell</button></div>
+<label class="check"><input id="ss-6k" type="checkbox"/>I sold one item or set for more than £6,000</label>
+<p class="note" hidden="" id="ss-6k-note">That has its own tax test. <a class="inline" href="https://www.gov.uk/capital-gains-tax-personal-possessions" rel="noopener noreferrer" target="_blank">Check it on GOV.UK</a> (read 26 Dec 2026).</p>
+<p class="small"><b>We don't want your data:</b> it stays in your browser and is gone when you close the page.</p>
+<p aria-live="polite" class="bar lti-gbox" id="ss-bar">Example, 2025/26: £1,200, over £1,000</p>
+</form>
+<div aria-live="polite" class="card rep"><h2 id="separate-test-what-platforms-report">Separate test: what platforms report</h2>
+<ul class="small" id="ss-report"><li><b>eBay 2025:</b> £900, under £1,700: add your number of sales.</li><li><b>Vinted 2025:</b> £540, 34 sales, likely reported to HMRC.</li><li><b>eBay 2026:</b> £860, under £1,700: add your number of sales.</li></ul>
+<p class="small"><b>Being reported does not mean tax is due.</b> Goods are not reported if there are under 30 sales and under 2,000 euros (about £1,700), after the platform's fees, commission and taxes, in a calendar year (GOV.UK, read 26 Dec 2026).</p></div></li>
+<li class="lti-step"><p class="lti-steplbl">What to do next</p>
+<div class="card"><h2 id="your-next-step" style="margin-top:0">Your next step</h2>
+<div id="ss-over"><p aria-level="3" class="sub" role="heading">Over £1,000: check with GOV.UK</p>
+<p>Open the page and press "Check now".</p>
+<div class="go"><a class="lti-btn" href="https://www.gov.uk/guidance/check-if-you-need-to-tell-hmrc-about-your-income-from-online-platforms" rel="noopener noreferrer" target="_blank">GOV.UK: Check now tool</a></div>
+<div class="note"><b>5 October 2026, the date to register, has passed.</b> If you need a return and have not registered, or need to reactivate, do it now. <span id="ss-due">If you register after 5 October 2026, HMRC sends a letter or email with your date to file: 3 months from the date on it. Any tax is still due by 11:59pm on 31 January 2027. If you told HMRC in time, file online by 31 January 2027 too. Registering late can bring a penalty (GOV.UK, read 26 Dec 2026).</span></div>
+<div class="go"><a class="lti-btn" href="https://www.gov.uk/register-for-self-assessment" rel="noopener noreferrer" target="_blank">Register on GOV.UK</a>
+<span id="ss-ics"><a class="lti-btn" download="self-assessment-31-jan-2027.ics" href="data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL0xlZnQgVG8gSXQvL1NpZGUgc2FsZXMgdGF4IHllYXIvL0VODQpCRUdJTjpWRVZFTlQNClVJRDpzZWxmLWFzc2Vzc21lbnQtMjAyNy0wMS0zMUBsZWZ0dG9pdC5jb20NCkRUU1RBTVA6MjAyNjEyMjZUMDAwMDAwWg0KRFRTVEFSVDtWQUxVRT1EQVRFOjIwMjcwMTMxDQpEVEVORDtWQUxVRT1EQVRFOjIwMjcwMjAxDQpTVU1NQVJZOlNlbGYgQXNzZXNzbWVudDogcGF5IGFuZCBmaWxlIG9ubGluZSAodGF4IHllYXIgMjAyNSB0byAyMDI2KQ0KREVTQ1JJUFRJT046QW55IHRheCBkdWUgYnkgMTE6NTlwbS4gT25saW5lIHJldHVybiB0b29cLCB1bmxlc3MgeW91IHJlZ2lzdGVyZWQgYWZ0ZXIgNSBPY3RvYmVyIDIwMjYgYW5kIEhNUkMgZ2F2ZSB5b3UgYSBsYXRlciBkYXRlIHRvIGZpbGUuIENoZWNrIG9uIEdPVi5VSzogaHR0cHM6Ly93d3cuZ292LnVrL3NlbGYtYXNzZXNzbWVudC10YXgtcmV0dXJucy9kZWFkbGluZXMNCkJFR0lOOlZBTEFSTQ0KVFJJR0dFUjotUDE0RA0KQUNUSU9OOkRJU1BMQVkNCkRFU0NSSVBUSU9OOlNlbGYgQXNzZXNzbWVudCBpcyBkdWUgaW4gdHdvIHdlZWtzDQpFTkQ6VkFMQVJNDQpFTkQ6VkVWRU5UDQpFTkQ6VkNBTEVOREFSDQo=">Add 31 January to calendar</a></span></div></div>
+<div hidden="" id="ss-later"><p aria-level="3" class="sub" role="heading">2026/27 is already over £1,000</p>
+<p>If you need to register for it, the date is 5 October 2027.</p>
+<div class="go"><a class="lti-btn" href="https://www.gov.uk/guidance/check-if-you-need-to-tell-hmrc-about-your-income-from-online-platforms" rel="noopener noreferrer" target="_blank">GOV.UK: Check now tool</a></div></div>
+<div hidden="" id="ss-under"><p aria-level="3" class="sub" role="heading">Not over £1,000: keep the record</p>
+<p>GOV.UK says to keep a record of this income. Some people still need a return: <a class="inline" href="https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income" rel="noopener noreferrer" target="_blank">see the cases</a>.</p></div>
+<div hidden="" id="ss-open"><p aria-level="3" class="sub" id="ss-open-h" role="heading">No answer yet</p>
+<p id="ss-open-why"></p>
+<div class="go"><a class="lti-btn" href="#your-sales">Back to my sales</a></div></div>
+<div class="go"><button class="lti-copy" id="ss-record" type="button">Copy my totals to keep</button></div>
+</div>
+<div class="card" style="margin-top:16px"><h2 id="let-your-assistant-add-it-up" style="margin-top:0">Let your assistant add it up</h2>
+<p class="small">For an assistant that can read your email, such as Meta's Muse. It totals, and sends nothing.</p>
+<p class="prompt" data-lti-prompt="" id="ss-prompt">Find the sale, payout and refund emails from Vinted, eBay and Etsy in my email, dated 1 January 2025 to today (stop at 5 April 2027). List each sale with its date and what I was paid for it before any fees taken from me. Add postage only if the buyer paid it to me. Leave out fees and postage the buyer paid to the platform. If an email only shows the payout after my fees, say so. List separately the fees each platform took from me in each calendar year. Total them by UK tax year (6 April to 5 April) and by calendar year, with April split into 1 to 5 and 6 to 30. Then give me one line per sale like this: 3 April 2025, Vinted, £12.50, own. End every line with "own" for my own used things or "trade" for things I bought or made to sell, and add "refund" for refunds. Ask me if unsure. List any email you could not read. Only read: do not send, reply, file or submit anything.</p>
+<button class="lti-copy" id="ss-copy" type="button">Copy the prompt</button></div></li>
+</ol></div>
+<section aria-label="Questions"><h2 id="questions">Questions</h2><details class="fold"><summary><h3 id="is-the-1-000-before-or-after-costs">Is the £1,000 before or after costs?</h3></summary><p>Before. GOV.UK calls it gross income: the total before any allowances or expenses. So enter what you were paid for your sales, before any fees taken from you (read 26 Dec 2026). Include postage only if the buyer paid it to you. Leave out fees and postage the buyer paid to the platform.</p></details><details class="fold"><summary><h3 id="why-is-april-split">Why is April split?</h3></summary><p>The tax year ends on 5 April. A sale on 5 April belongs to one tax year and a sale on 6 April to the next.</p></details><details class="fold"><summary><h3 id="why-not-use-the-total-in-the-platform-report">Why not use the total in the platform report?</h3></summary><p>It covers January to December, and GOV.UK says it is shown less the fees, commission and taxes the platform took (read 26 Dec 2026).</p></details><details class="fold"><summary><h3 id="what-about-my-own-used-things">What about my own used things?</h3></summary><p>Selling your own loft or wardrobe items is unlikely to mean tax. Things bought or made to sell for a profit are likely trading. GOV.UK has the test.</p></details><details class="fold"><summary><h3 id="can-i-be-under-1-000-and-still-need-a-return">Can I be under £1,000 and still need a return?</h3></summary><p>Yes, some people do, for example to claim a loss or Tax-Free Childcare. GOV.UK lists the cases (read 26 Dec 2026).</p></details><details class="fold"><summary><h3 id="does-the-3-000-change-help-with-this-return">Does the £3,000 change help with this return?</h3></summary><p>No. A £3,000 allowance is planned from 6 April 2027, for tax year 2027 to 2028 onwards. The law has still to be changed by Finance Bill 2026-27 (GOV.UK, read 26 Dec 2026). It changes nothing for 2025/26 or 2026/27.</p></details></section>
+<details class="fold"><summary><h2 id="sources-read-26-dec-2026">Sources, read 26 Dec 2026</h2></summary>
+<ul class="small">
+<li><a class="inline" href="https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income" rel="noopener noreferrer" target="_blank">£1,000 trading allowance, before costs</a></li>
+<li><a class="inline" href="https://www.gov.uk/guidance/selling-goods-or-services-on-a-digital-platform" rel="noopener noreferrer" target="_blank">30 sales and about £1,700 reporting line</a></li>
+<li><a class="inline" href="https://www.gov.uk/guidance/check-if-you-need-to-tell-hmrc-about-your-income-from-online-platforms" rel="noopener noreferrer" target="_blank">Own things or trading, and £6,000</a></li>
+<li><a class="inline" href="https://www.legislation.gov.uk/ukpga/1992/12/section/262" rel="noopener noreferrer" target="_blank">Possessions: Capital Gains Tax only over £6,000 (the law)</a></li>
+<li><a class="inline" href="https://www.gov.uk/self-assessment-tax-returns/deadlines" rel="noopener noreferrer" target="_blank">5 October 2026 and 31 January 2027</a></li>
+<li><a class="inline" href="https://www.gov.uk/government/publications/income-tax-increasing-the-trading-allowance/increasing-the-trading-allowance" rel="noopener noreferrer" target="_blank">£3,000 planned from 6 April 2027 (paper of 28 Oct 2026)</a></li>
+</ul></details>
+<p class="small">This adds up sales. It does not work out tax and is not tax advice.</p>
+<script id="ss-example" type="application/json">{"rows": [{"platform": "ebay", "kind": "trade", "year": 2025, "slot": "a6", "amount": 60}, {"platform": "ebay", "kind": "trade", "year": 2025, "slot": "may", "amount": 105}, {"platform": "ebay", "kind": "trade", "year": 2025, "slot": "jun", "amount": 105}, {"platform": "ebay", "kind": "trade", "year": 2025, "slot": "jul", "amount": 105}, {"platform": "ebay", "kind": "trade", "year": 2025, "slot": "aug", "amount": 105}, {"platform": "ebay", "kind": "trade", "year": 2025, "slot": "sep", "amount": 105}, {"platform": "ebay", "kind": "trade", "year": 2025, "slot": "oct", "amount": 105}, {"platform": "ebay", "kind": "trade", "year": 2025, "slot": "nov", "amount": 105}, {"platform": "ebay", "kind": "trade", "year": 2025, "slot": "dec", "amount": 105}, {"platform": "ebay", "kind": "trade", "year": 2026, "slot": "jan", "amount": 100}, {"platform": "ebay", "kind": "trade", "year": 2026, "slot": "feb", "amount": 100}, {"platform": "ebay", "kind": "trade", "year": 2026, "slot": "mar", "amount": 100}, {"platform": "ebay", "kind": "trade", "year": 2026, "slot": "a6", "amount": 70}, {"platform": "ebay", "kind": "trade", "year": 2026, "slot": "may", "amount": 70}, {"platform": "ebay", "kind": "trade", "year": 2026, "slot": "jun", "amount": 70}, {"platform": "ebay", "kind": "trade", "year": 2026, "slot": "jul", "amount": 70}, {"platform": "ebay", "kind": "trade", "year": 2026, "slot": "aug", "amount": 70}, {"platform": "ebay", "kind": "trade", "year": 2026, "slot": "sep", "amount": 70}, {"platform": "ebay", "kind": "trade", "year": 2026, "slot": "oct", "amount": 70}, {"platform": "ebay", "kind": "trade", "year": 2026, "slot": "nov", "amount": 70}, {"platform": "vinted", "kind": "own", "year": 2025, "slot": "jan", "amount": 45}, {"platform": "vinted", "kind": "own", "year": 2025, "slot": "feb", "amount": 45}, {"platform": "vinted", "kind": "own", "year": 2025, "slot": "mar", "amount": 45}, {"platform": "vinted", "kind": "own", "year": 2025, "slot": "a6", "amount": 45}, {"platform": "vinted", "kind": "own", "year": 2025, "slot": "may", "amount": 45}, {"platform": "vinted", "kind": "own", "year": 2025, "slot": "jun", "amount": 45}, {"platform": "vinted", "kind": "own", "year": 2025, "slot": "jul", "amount": 45}, {"platform": "vinted", "kind": "own", "year": 2025, "slot": "aug", "amount": 45}, {"platform": "vinted", "kind": "own", "year": 2025, "slot": "sep", "amount": 45}, {"platform": "vinted", "kind": "own", "year": 2025, "slot": "oct", "amount": 45}, {"platform": "vinted", "kind": "own", "year": 2025, "slot": "nov", "amount": 45}, {"platform": "vinted", "kind": "own", "year": 2025, "slot": "dec", "amount": 45}], "counts": {"vinted|2025": 34}}</script>
+</main>
+
+<script>
+/* ===== /site/picker.js on lefttoit.com ===== */
+/* Left To It picker: "Who are you with now?" for any checker (phone networks, energy suppliers, ...).
+   Served at /site/picker.js (+ /site/picker.css). Plain ES5, no dependencies, no eval, no inline scripts,
+   no network calls except loading its own JSON from the same site, so it runs under a strict CSP
+   (script-src 'self'; connect-src 'self' if items is a URL). Nothing the visitor types leaves the page.
+
+   HOW IT LOOKS (copied from how the big comparison sites do it, in our own design):
+     1. A row of name tiles for the biggest names, then "Other" and "Not sure".
+     2. "Other" opens a type-ahead box (ARIA combobox): the closest 5 matches as you type,
+        "Not sure / not listed" always last. Arrow keys, Enter, Escape all work.
+     3. After a pick, that item's own options ("children": plans, tariffs) show as tiles,
+        plus "Something else: I'll type it". One row at a time; "Change" goes back.
+
+   USE
+     <div id="who"></div>
+     <link rel="stylesheet" href="/site/picker.css"><script src="/site/picker.js"><\/script>
+     var p = LTIPicker.mount(document.getElementById('who'), {
+       items: '/phone/networks.json',     // URL (same site) or an array; a URL may return {items:[...]} or [...]
+       label: 'Who are you with now?',    // question shown above the tiles
+       topTiles: ['ee', 'o2', 'vodafone', 'three'],  // ids shown as tiles (default: first 8 items)
+       notSure: 'Not sure',               // label for the not-sure tile/option; false to hide it
+       notFound: 'Not found. ...',          // line shown when nothing matches and notSure is false
+       childLabel: 'Which plan?',         // question above the child tiles
+       childOther: 'Something else: I’ll type it',
+       initial: { id: 'o2', child: 'o2-unl' },        // optional, e.g. read from the address after #
+       onPick: function (item, child, how) {}          // see EVENTS
+     });
+     p.get()  -> {item, child}      p.set(id, childId)      p.clear()
+
+   DATA (one object per item)
+     { "id": "vodafone",                       // stable, lower case, used after the #
+       "name": "Vodafone",                     // what people see
+       "aliases": ["vodaphone", "voda"],       // other names and common misspellings
+       "group": "Vodafone",                    // optional (phone: host network; energy: anything)
+       "help": "Where to find your plan ...",  // optional one line shown under the picker after a pick
+       "children": [ { "id": "voda-unl", "label": "Unlimited", "sub": "£23 a month", "values": {...} } ] }
+     Any other fields ride along untouched and come back in onPick.
+
+   MATCHING what people type: lower-case, strip everything but a-z and 0-9 (so "O 2", "o2." and "02" style
+   slips are close), then rank: exact name or alias, then starts with, then contains, then a typo allowance
+   (edit distance 1 for 3-5 letters, 2 for 6+). Ties go to the shorter name. LTIPicker.match(items, text, n)
+   is exported for tests and other pages.
+
+   EVENTS: onPick(item, child, how) and a bubbling 'lti-pick' CustomEvent on el with detail {item, child, how}.
+     how = 'tile' | 'search' | 'child' | 'child-other' | 'not-sure' | 'clear' | 'initial'.
+     item is null for "Not sure"; child is null until a child tile is picked.
+*/
+(function (root) {
+  'use strict';
+  function norm(t) { return String(t || '').toLowerCase().replace(/[^a-z0-9]/g, ''); }
+  function esc(t) { return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function dist(a, b) {
+    if (Math.abs(a.length - b.length) > 2) return 9;
+    var prev = [], cur, i, j;
+    for (j = 0; j <= b.length; j++) prev[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      cur = [i];
+      for (j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = cur;
+    }
+    return prev[b.length];
+  }
+  function match(items, text, n) {
+    var q = norm(text); if (!q) return [];
+    var out = [];
+    items.forEach(function (it) {
+      var keys = [it.name].concat(it.aliases || []).map(norm).filter(Boolean), best = 99;
+      keys.forEach(function (k) {
+        var s = 99;
+        if (k === q) s = 0;
+        else if (k.indexOf(q) === 0) s = 1;
+        else if (q.length >= 2 && k.indexOf(q) > 0) s = 2;
+        else if (q.length >= 3) {
+          var lim = q.length >= 6 ? 2 : 1, d = Math.min(dist(q, k), dist(q, k.slice(0, q.length)));
+          if (d <= lim) s = 3 + d;
+        }
+        if (s < best) best = s;
+      });
+      if (best < 99) out.push({ it: it, s: best });
+    });
+    out.sort(function (a, b) { return (a.s - b.s) || (a.it.name.length - b.it.name.length); });
+    return out.slice(0, n || 5).map(function (o) { return o.it; });
+  }
+
+  var uid = 0;
+  function mount(el, o) {
+    o = o || {}; var n = ++uid, items = [], state = { item: null, child: null, notSure: false }, api;
+    var notSure = o.notSure === false ? '' : (o.notSure || 'Not sure');
+    el.classList.add('ltp');
+    function fire(how) {
+      if (o.onPick) o.onPick(state.item, state.child, how);
+      var ev; try { ev = new CustomEvent('lti-pick', { bubbles: true, detail: { item: state.item, child: state.child, how: how } }); } catch (e) { ev = document.createEvent('CustomEvent'); ev.initCustomEvent('lti-pick', true, false, { item: state.item, child: state.child, how: how }); }
+      el.dispatchEvent(ev);
+    }
+    function byId(id) { for (var i = 0; i < items.length; i++) if (items[i].id === id) return items[i]; return null; }
+    function tiles() {
+      var top = (o.topTiles || items.slice(0, 8).map(function (i) { return i.id; })).map(byId).filter(Boolean);
+      return top.map(function (it) { return '<button type="button" class="ltp-tile" data-id="' + esc(it.id) + '">' + esc(it.name) + '</button>'; }).join('') +
+        '<button type="button" class="ltp-tile ltp-other" aria-expanded="false" aria-controls="ltp-box-' + n + '">' + esc(o.otherLabel || 'Other') + '</button>' +
+        (notSure ? '<button type="button" class="ltp-tile ltp-soft" data-id="">' + esc(notSure) + '</button>' : '');
+    }
+    function render() {
+      var h = '<span class="ltp-q" id="ltp-q-' + n + '">' + esc(o.label || 'Who are you with now?') + '</span>';
+      if (!state.item && !state.notSure) {
+        h += '<div class="ltp-row" role="group" aria-labelledby="ltp-q-' + n + '">' + tiles() + '</div>' +
+          '<div class="ltp-box" id="ltp-box-' + n + '" hidden><label class="ltp-sr" for="ltp-in-' + n + '">Type a name</label>' +
+          '<input id="ltp-in-' + n + '" class="ltp-in" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ltp-list-' + n + '" autocomplete="off" spellcheck="false" placeholder="Start typing, e.g. ' + esc((items[items.length - 1] || { name: '' }).name) + '">' +
+          '<ul class="ltp-list" id="ltp-list-' + n + '" role="listbox" hidden></ul></div>';
+      } else {
+        var it = state.item, kids = it && it.children || [];
+        h += '<div class="ltp-chosen"><b>' + esc(it ? it.name : notSure) + '</b> <button type="button" class="ltp-change">Change</button></div>';
+        if (kids.length) {
+          h += '<span class="ltp-q" id="ltp-c-' + n + '">' + esc(o.childLabel || 'Which one?') + '</span><div class="ltp-row" role="group" aria-labelledby="ltp-c-' + n + '">' +
+            kids.map(function (c) { return '<button type="button" class="ltp-tile ltp-kid" data-kid="' + esc(c.id) + '" aria-pressed="' + (state.child && state.child.id === c.id) + '">' + esc(c.label) + (c.sub ? '<small>' + esc(c.sub) + '</small>' : '') + '</button>'; }).join('') +
+            '<button type="button" class="ltp-tile ltp-soft ltp-kid" data-kid="">' + esc(o.childOther || 'Something else: I’ll type it') + '</button></div>';
+        }
+        if (it && it.help) h += '<p class="ltp-help">' + esc(it.help) + '</p>';
+      }
+      el.innerHTML = h; wire();
+    }
+    function pick(it, how) { state.item = it; state.child = null; state.notSure = !it; render(); fire(how); var f = el.querySelector('.ltp-kid,.ltp-change'); if (f && how !== 'initial') f.focus(); }
+    function wire() {
+      Array.prototype.forEach.call(el.querySelectorAll('[data-id]'), function (b) { b.addEventListener('click', function () { var id = b.getAttribute('data-id'); pick(id ? byId(id) : null, id ? 'tile' : 'not-sure'); }); });
+      Array.prototype.forEach.call(el.querySelectorAll('[data-kid]'), function (b) {
+        b.addEventListener('click', function () {
+          var id = b.getAttribute('data-kid'), kids = state.item && state.item.children || [];
+          state.child = null; for (var i = 0; i < kids.length; i++) if (kids[i].id === id) state.child = kids[i];
+          Array.prototype.forEach.call(el.querySelectorAll('[data-kid]'), function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+          fire(id ? 'child' : 'child-other');
+        });
+      });
+      var ch = el.querySelector('.ltp-change');
+      if (ch) ch.addEventListener('click', function () { state = { item: null, child: null, notSure: false }; render(); fire('clear'); var t = el.querySelector('.ltp-tile'); if (t) t.focus(); });
+      var other = el.querySelector('.ltp-other'), box = el.querySelector('.ltp-box'), input = el.querySelector('.ltp-in'), list = el.querySelector('.ltp-list');
+      if (!other) return;
+      var opts = [], active = -1;
+      other.addEventListener('click', function () { box.hidden = !box.hidden; other.setAttribute('aria-expanded', String(!box.hidden)); if (!box.hidden) input.focus(); });
+      function show() {
+        opts = match(items, input.value, 5);
+        var rows = opts.map(function (it, i) { return '<li role="option" id="ltp-o-' + n + '-' + i + '" data-i="' + i + '" aria-selected="false">' + esc(it.name) + '</li>'; });
+        if (notSure) rows.push('<li role="option" id="ltp-o-' + n + '-x" data-i="-1" aria-selected="false" class="ltp-soft">' + esc(notSure + ' / not listed') + '</li>');
+        if (!rows.length && o.notFound) rows.push('<li role="presentation" class="ltp-none">' + esc(o.notFound) + '</li>');
+        list.innerHTML = input.value ? rows.join('') : ''; list.hidden = !input.value; input.setAttribute('aria-expanded', String(!!input.value)); active = -1; input.removeAttribute('aria-activedescendant');
+        Array.prototype.forEach.call(list.querySelectorAll('[data-i]'), function (li) { li.addEventListener('mousedown', function (e) { e.preventDefault(); choose(+li.getAttribute('data-i')); }); });
+      }
+      function move(d) {
+        var lis = list.querySelectorAll('[role=option]'); if (!lis.length) return;
+        active = (active + d + lis.length) % lis.length;
+        Array.prototype.forEach.call(lis, function (li, i) { li.setAttribute('aria-selected', String(i === active)); });
+        input.setAttribute('aria-activedescendant', lis[active].id);
+      }
+      function choose(i) { pick(i >= 0 ? opts[i] : null, i >= 0 ? 'search' : 'not-sure'); }
+      input.addEventListener('input', show);
+      input.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowDown') { e.preventDefault(); move(1); }
+        else if (e.key === 'ArrowUp') { e.preventDefault(); move(-1); }
+        else if (e.key === 'Enter') { e.preventDefault(); var lis = list.children; if (active >= 0) choose(+lis[active].getAttribute('data-i')); else if (opts.length) choose(0); }
+        else if (e.key === 'Escape') { list.hidden = true; input.setAttribute('aria-expanded', 'false'); }
+      });
+    }
+    function start(data) {
+      items = (data && data.items) || data || [];
+      render();
+      if (o.initial && (o.initial.id || o.initial.notSure)) api.set(o.initial.id, o.initial.child, 'initial');
+    }
+    api = {
+      get: function () { return { item: state.item, child: state.child }; },
+      set: function (id, childId, how) {
+        var it = id ? byId(id) : null; if (id && !it) return;
+        state.item = it; state.notSure = !it; state.child = null;
+        (it && it.children || []).forEach(function (c) { if (c.id === childId) state.child = c; });
+        render(); fire(how || 'tile');
+      },
+      clear: function () { state = { item: null, child: null, notSure: false }; render(); fire('clear'); },
+      items: function () { return items; }
+    };
+    if (typeof o.items === 'string') {
+      start([]); /* Changed in this copy: the line that loads a list from our site is taken out. */
+    } else start(o.items);
+    return api;
+  }
+  root.LTIPicker = { mount: mount, match: match, norm: norm };
+})(window);
+
+</script>
+<script>
+/* ===== /side-sales-tax-year/tax.js on lefttoit.com ===== */
+/* Side sales by tax year. Everything runs in this browser: nothing is sent or saved. */
+(function (root) {
+  'use strict';
+  var LINE = 1000, REP_N = 30, REP_GBP = 1700, NEAR = 100;   // GOV.UK, read 26 Dec 2026
+  var SLOTS = ['jan', 'feb', 'mar', 'a1', 'a6', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+  var MON = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+  var LABEL = { jan: 'Jan', feb: 'Feb', mar: 'Mar', a1: '1 to 5 Apr', a6: '6 to 30 Apr', may: 'May', jun: 'Jun', jul: 'Jul', aug: 'Aug', sep: 'Sep', oct: 'Oct', nov: 'Nov', dec: 'Dec' };
+  var NAMES = { vinted: 'Vinted', ebay: 'eBay', etsy: 'Etsy', depop: 'Depop', gumtree: 'Gumtree', amazon: 'Amazon', work: 'Other work', unnamed: 'Unnamed sales' };
+
+  function money(n) {
+    var s = (Math.round(Math.abs(n) * 100) / 100).toFixed(2).replace(/\.00$/, '');
+    s = s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return (n < -0.004 ? '-£' : '£') + s;
+  }
+  function capped(n) { return Math.abs(n) <= 1000000 ? n : null; }   // over £1 million in one box is a slip, and no total can run to infinity
+  function amount(text) {   // one typed box: pounds only
+    var t = String(text || '').replace(/[£\s]/g, '');
+    if (!t) return 0;
+    var k = /^-?\d+(\.\d{1,3})?k$/i.test(t);   // 1.2k is £1,200
+    if (k) return capped(Math.round(parseFloat(t) * 1000));
+    if (t.indexOf(',') >= 0 && !/^-?\d{1,3}(,\d{3})+(\.\d{0,2})?$/.test(t)) return null;   // 12,50 is not 1250
+    t = t.replace(/,/g, '');
+    return /^-?(\d+(\.\d{0,2})?|\.\d{1,2})$/.test(t) ? capped(parseFloat(t)) : null;
+  }
+  function slotOf(month, day) { return month === 4 ? (day <= 5 ? 'a1' : 'a6') : SLOTS[month <= 3 ? month - 1 : month]; }
+  function taxYear(year, slot) { return SLOTS.indexOf(slot) >= 4 ? year : year - 1; }
+
+  var M = '(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)';
+  var DATES = [
+    [/\b(\d{4})-(\d{1,2})-(\d{1,2})\b/, function (m) { return [m[1], m[2], m[3]]; }],
+    [/\b(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4}|\d{2})\b/, function (m) { return [m[3], m[2], m[1]]; }],
+    [new RegExp('\\b(\\d{1,2})(?:st|nd|rd|th)?[ -]' + M + '\\b[ ,-]*(\\d{4}|\\d{2}\\b(?![.,]\\d))', 'i'), function (m) { return [m[3], m[2], m[1]]; }],
+    [new RegExp('\\b' + M + ' (\\d{1,2})(?:st|nd|rd|th)?,? (\\d{4})\\b', 'i'), function (m) { return [m[3], m[1], m[2]]; }],
+    [new RegExp('\\b' + M + '\\b[ ,-]*(\\d{4})\\b', 'i'), function (m) { return [m[2], m[1], null]; }]
+  ];
+  var FOREIGN = /[€$¥₹]|zł|\b(eur|usd|euros?|dollars?|chf|francs?|sek|nok|dkk|kron(?:a|e|or|er)|pln|zloty|aud|cad|nzd|hkd|sgd|jpy|yen|cny|inr|zar|czk|huf)\b/i;
+  /* "x3", "3x", "qty 3", "3 sales": the words that say so, or '' for one item. Sizes such as 4x4 are left alone. */
+  function several(rest) {
+    var t = rest.replace(/(^|[^\w.£])(1\s*[x×](?!\w)|[x×]\s*1(?![\w.,])|(?:qty|quantity)\s*[:=.]?\s*1(?![\w.,]))/gi, '$1 ');
+    var m = /(?:^|[^\w.])([x×]\s*\d+)(?![\w.])/i.exec(t) || /(?:^|[^\w.£])(\d+\s*[x×])(?!\w)/i.exec(t) || /£[\d.,]+([x×]\d+)\b/i.exec(t) ||
+      /\b((?:qty|quantity)\s*[:=.]?\s*\d+)\b/i.exec(t) || /(?:^|[^\w.£])(\d+\s*(?:sales|sold|items|orders|@))/i.exec(t);
+    if (!m && (t.match(/£/g) || []).length === 1) m = /(?:^|[,;\t])\s*([2-9]|[1-9]\d)\s*(?=$|[,;\t])/.exec(t);   // a quantity column beside a £ amount
+    return m ? m[1].trim() : '';
+  }
+  /* as: {platform, kind} for a line that names neither; without it, such a line is an unnamed trading sale */
+  function parseLine(line, as) {
+    if (FOREIGN.test(line)) return { bad: 'not in pounds: type the pounds you received' };
+    var rest = line, date = null, i, m;
+    for (i = 0; i < DATES.length && !date; i++) {
+      m = DATES[i][0].exec(rest);
+      if (m) { date = DATES[i][1](m); rest = rest.slice(0, m.index) + ' ' + rest.slice(m.index + m[0].length); }
+    }
+    if (!date) return { bad: 'no date with a year found' };
+    var year = +date[0], month = isNaN(+date[1]) ? MON.indexOf(date[1].slice(0, 3).toLowerCase()) + 1 : +date[1];
+    var day = date[2] === null ? null : +date[2];
+    if (year < 100) year += 2000;
+    if (month < 1 || month > 12 || (day !== null && (day < 1 || day > new Date(year, month, 0).getDate()))) return { bad: 'that date does not exist' };
+    if (day === null && month === 4) return { bad: 'April needs a day: 1 to 5 April is the earlier tax year' };
+    if (year < 2025) return { bad: 'before 2025, so not in the tax years here', off: year >= 2010 };   // off: it cannot change these totals
+    if (year > 2026 && new Date(year, month - 1, day === null ? 1 : day) > new Date()) return { bad: 'that date has not come yet: check the year' };
+    if (year > 2027 || (year === 2027 && taxYear(year, slotOf(month, day === null ? 1 : day)) > 2026)) return { bad: 'after 5 April 2027, so not in the tax years here', off: true };
+    var platform = 'unnamed', p = /\b(vinted|ebay|etsy|depop|gumtree|amazon|other work)\b/i.exec(rest);
+    if (p) { platform = p[1].toLowerCase() === 'other work' ? 'work' : p[1].toLowerCase(); rest = rest.replace(p[0], ' '); }
+    var own = /\bown\b/i.test(rest), trade = /\b(trade|trading|to sell)\b/i.test(rest), refund = /\brefund(ed)?\b/i.test(rest);
+    if (own && trade) return { bad: 'says both own and trade: keep one' };
+    var many = several(rest);
+    if (many) return { bad: 'more than one item (' + many + '): type one line per sale. If one buyer took them all, type the total without “' + many + '”' };
+    if (/(^|[^\d.])\d+,\d{1,2}(?![\d,.])/.test(rest)) return { bad: 'comma before the pence: use a full stop, such as 12.50' };
+    var re = /(^|[\s,;:|(="“”])(-?£?-?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d{1,2})?)(?=$|[\s,;:|)"“”])/g, all = [], x;
+    while ((x = re.exec(rest))) { all.push(x[2]); re.lastIndex = x.index + x[0].length; }
+    var pounds = all.filter(function (a) { return a.indexOf('£') >= 0; });
+    var pick = pounds.length === 1 ? pounds : all;
+    if (!pick.length) return { bad: 'no amount found' };
+    if (pick.length > 1) return { bad: 'more than one number: keep one amount on the line' };
+    var v = capped(parseFloat(pick[0].replace(/[£,]/g, '')));
+    if (v === null) return { bad: 'amount over £1 million' };
+    if (refund && v > 0) v = -v;
+    if (!p && as && !(own && as.platform === 'work')) platform = as.platform;
+    var kind = platform === 'work' ? 'trade' : own ? 'own' : trade ? 'trade' : as ? as.kind : 'trade';
+    return { year: year, slot: slotOf(month, day === null ? 1 : day), platform: platform, kind: kind, amount: v, sale: v > 0,   // one line, one sale
+      noShop: !p, noKind: !own && !trade && platform !== 'work' };
+  }
+  function parse(text, as) {
+    var ok = [], early = [], bad = [];
+    String(text || '').split(/\r?\n/).forEach(function (l, i) {
+      if (!l.trim()) return;
+      var r = parseLine(l.trim(), as);
+      if (r.bad) bad.push({ n: i + 1, text: l.trim().slice(0, 60), why: r.bad, off: !!r.off }); else (taxYear(r.year, r.slot) < 2025 ? early : ok).push(r);
+    });
+    return { ok: ok, early: early, bad: bad };   // early: tax year 2024/25
+  }
+  /* rows: {year, slot, platform, kind, amount, sale}; counts: {'vinted|2025': 34}; fees: {'vinted|2025': 12.5}, taken from the seller */
+  function totals(rows, counts, fees) {
+    var ty = { 2025: { trade: 0, own: 0 }, 2026: { trade: 0, own: 0 } }, before = { trade: 0, own: 0 }, cal = {}, sold = {};
+    rows.forEach(function (r) {
+      var t = taxYear(r.year, r.slot);
+      if (ty[t]) ty[t][r.kind] += r.amount; else if (t === 2024) before[r.kind] += r.amount;
+      if (r.sale) sold[r.platform + '|' + r.year] = (sold[r.platform + '|' + r.year] || 0) + 1;
+      if (r.platform !== 'work' && r.platform !== 'unnamed') cal[r.platform + '|' + r.year] = (cal[r.platform + '|' + r.year] || 0) + r.amount;
+    });
+    Object.keys(counts || {}).forEach(function (k) { if (counts[k] > 0 && k.indexOf('work|') !== 0 && !(k in cal)) cal[k] = 0; });
+    var report = Object.keys(cal).sort(function (a, b) { var x = a.split('|'), y = b.split('|'); return x[1] - y[1] || (x[0] < y[0] ? -1 : 1); }).map(function (k) {
+      var typed = counts && counts[k] != null ? counts[k] : null, pasted = sold[k] || 0, s;
+      var n = typed !== null ? Math.max(typed, pasted) : pasted >= REP_N ? pasted : null;   // under 30 pasted: there may be more
+      var f = fees && fees[k] != null ? fees[k] : null, a = Math.round((cal[k] - (f || 0)) * 100) / 100;   // the 2,000 euro test is after fees
+      if (n !== null && n >= REP_N) s = 'yes';
+      else if (a >= REP_GBP + NEAR) s = f === null ? 'fees' : 'yes';
+      else if (a > REP_GBP - NEAR) s = 'close';
+      else s = +k.split('|')[1] === 2027 ? 'part' : n === null ? 'count' : 'no';   // 2027 stops at 5 April here, and the test is for the whole calendar year
+      return { platform: k.split('|')[0], year: +k.split('|')[1], amount: a, fees: f, n: n, status: s };
+    });
+    [2025, 2026].forEach(function (y) { ty[y].trade = Math.round(ty[y].trade * 100) / 100; ty[y].own = Math.round(ty[y].own * 100) / 100; ty[y].over = ty[y].trade > LINE; });
+    before.trade = Math.round(before.trade * 100) / 100; before.own = Math.round(before.own * 100) / 100;
+    return { ty: ty, before: before, report: report };
+  }
+  if (typeof module !== 'undefined' && module.exports) { module.exports = { money: money, amount: amount, parseLine: parseLine, parse: parse, totals: totals }; return; }
+
+  /* ---------- the page ---------- */
+  var $ = function (id) { return document.getElementById(id); };
+  var form = $('ss'); if (!form) return;
+  var example = JSON.parse($('ss-example').textContent);
+  var state, platform = 'vinted', year = 2025, kind = 'own', picker, last;
+  var pasteAs = { platform: 'vinted', kind: 'own' }, asSet = false;   // what a pasted line is when it does not say
+  function fresh() { return { cells: {}, counts: {}, fees: {} }; }
+  function count(text) { var t = String(text || '').trim(); return /^\d{1,6}$/.test(t) ? +t : null; }   // whole sales only
+  function view(p, k, y) { return NAMES[p] + ', ' + y + (p === 'work' || !k ? '' : k === 'own' ? ', own used things' : ', trading'); }
+  /* Every box that cannot be counted, on screen or not. here: it is on screen now. */
+  function wrongs() {
+    var out = [], now = key() + '|', shown = platform + '|' + year;
+    Object.keys(state.cells).forEach(function (k) {
+      var p = k.split('|');
+      if (amount(state.cells[k]) === null) out.push({ view: view(p[0], p[1], p[2]), box: LABEL[p[3]], at: SLOTS.indexOf(p[3]), here: k.indexOf(now) === 0, trade: p[1] === 'trade', ty: taxYear(+p[2], p[3]) });
+    });
+    function extra(list, box, isBad) { Object.keys(list).forEach(function (k) { var p = k.split('|'); if (String(list[k]).trim() && isBad(list[k])) out.push({ view: view(p[0], '', p[1]), box: box, at: 99, here: k === shown }); }); }
+    extra(state.counts, 'number of sales', function (v) { return count(v) === null; });
+    extra(state.fees, 'fees', function (v) { v = amount(v); return v === null || v < 0; });
+    return out.sort(function (a, b) { return a.at - b.at; });
+  }
+  /* "Vinted, 2025, trading: May, Aug; eBay, 2026, trading: Jun" */
+  function where(list) {
+    var by = {}; list.forEach(function (w) { (by[w.view] = by[w.view] || []).push(w.box); });
+    return Object.keys(by).map(function (v) { return v + ': ' + by[v].join(', '); }).join('; ');
+  }
+  function key() { return platform + '|' + (platform === 'work' ? 'trade' : kind) + '|' + year; }
+  function each(sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
+  /* An empty paste box follows the choices at the top. Once it holds lines, or was set by hand, it stays: pasted sales never change side unseen. */
+  function follow() { if (!asSet && !$('ss-paste').value.trim()) pasteAs = { platform: platform, kind: kind }; paintAs(); }
+  function paintAs() {
+    var work = pasteAs.platform === 'work';
+    $('ss-from').value = pasteAs.platform;
+    each('[data-pastekind]', function (b) { var v = b.getAttribute('data-pastekind'); b.setAttribute('aria-pressed', String(v === (work ? 'trade' : pasteAs.kind))); b.disabled = work && v === 'own'; });
+  }
+  function fill() {
+    var k = key();
+    follow();
+    SLOTS.forEach(function (s) { var el = $('ss-' + s), v = state.cells[k + '|' + s]; el.value = v === undefined ? '' : v; });
+    var c = state.counts[platform + '|' + year]; $('ss-count').value = c === undefined ? '' : c;
+    var f = state.fees[platform + '|' + year]; $('ss-fees').value = f === undefined ? '' : f;
+    $('ss-countwrap').hidden = platform === 'work';
+    $('ss-kinds').hidden = platform === 'work';
+    SLOTS.forEach(function (s, i) { var cell = $('ss-' + s).parentNode; if (cell) cell.hidden = year === 2027 && i > 3; });   // 2027 stops at 5 April, the end of 2026/27
+    $('ss-showing').textContent = view(platform, kind, year);
+    each('[data-year]', function (b) { b.setAttribute('aria-pressed', String(+b.getAttribute('data-year') === year)); });
+    each('[data-kind]', function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-kind') === kind)); });
+    check();
+  }
+  function mark(el, no) { if (no) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid'); }
+  function check() {
+    var bad = [];
+    SLOTS.forEach(function (s) { var el = $('ss-' + s), no = amount(el.value) === null; mark(el, no); if (no) bad.push(LABEL[s]); if (el.parentNode && el.parentNode.classList) el.parentNode.classList.toggle('bad', no); });
+    var fee = amount($('ss-fees').value), noFee = fee === null || fee < 0;
+    mark($('ss-fees'), noFee);
+    $('ss-fees-err').textContent = noFee ? 'Not counted. Type pounds only, up to £1 million, such as 25.50.' : '';
+    var n = $('ss-count'), noCount = (n.value !== '' && count(n.value) === null) || !!(n.validity && n.validity.badInput);
+    mark(n, noCount);
+    $('ss-count-err').textContent = noCount ? 'Not counted. Type a whole number, such as 12.' : '';
+    var away = where(wrongs().filter(function (w) { return !w.here; }));   // left behind under another platform, kind or year
+    var err = (bad.length ? 'Not counted: ' + bad.join(', ') + '. Type pounds only, up to £1 million, such as 25.50.' : '') +
+      (away ? (bad.length ? ' Also not counted: ' : 'Not counted: ') + away + '. Use the choices above to go back and fix that.' : '');
+    if ($('ss-err').textContent !== err) $('ss-err').textContent = err;   // unchanged: not read out again
+  }
+  /* Is the box in use half typed, or wrong? Then nothing is said until the visitor leaves it or pauses. */
+  function unfinished(el) {
+    if (el.id === 'ss-count') return (el.value !== '' && count(el.value) === null) || !!(el.validity && el.validity.badInput);
+    if (el.id === 'ss-paste') return parse(el.value, pasteAs).bad.length > 0;
+    var v = amount(el.value); return v === null || (el.id === 'ss-fees' && v < 0);
+  }
+  /* Half-typed: the last good answer stays and nothing is marked wrong until the visitor leaves the box or pauses. */
+  var waiting = 0;
+  function hold(ms) { clearTimeout(waiting); waiting = setTimeout(settle, ms); }
+  function settle() { if (waiting) { clearTimeout(waiting); waiting = 0; redraw(); } }
+  /* The box in use stays put on the screen when text above it changes length. */
+  function steady(draw) {
+    var f = document.activeElement, on = !!f && f !== document.body && form.contains(f), was = on ? f.getBoundingClientRect().top : 0;
+    draw();
+    var by = on && f.getClientRects().length ? f.getBoundingClientRect().top - was : 0;
+    if (by) window.scrollBy({ top: by, behavior: 'instant' });
+  }
+  function redraw(boxes) { clearTimeout(waiting); waiting = 0; typing = false; steady(function () { if (boxes) fill(); else check(); render(); }); }
+  var typing = false, FEES_HIGH = 'These fees are more than the sales you have put in. Check both.';
+  function rows() {
+    var out = [];
+    Object.keys(state.cells).forEach(function (k) { var p = k.split('|'), v = amount(state.cells[k]); if (v) out.push({ platform: p[0], kind: p[1], year: +p[2], slot: p[3], amount: v }); });
+    return out;
+  }
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  /* How the pasted lines were counted, in words: " (2 own used things, £1,300)" */
+  function tally(list) {
+    var out = [['own', 'own used things'], ['trade', 'trading']].map(function (w) {
+      var l = list.filter(function (r) { return r.kind === w[0]; });
+      return l.length ? l.length + ' ' + w[1] + ', ' + money(l.reduce(function (n, r) { return n + r.amount; }, 0)) : '';
+    }).filter(Boolean);
+    return out.length ? ' (' + out.join('; ') + ')' : '';
+  }
+  function unsaid(list) {
+    var shop = list.filter(function (r) { return r.noShop && r.platform !== 'unnamed'; }).length, k = list.filter(function (r) { return r.noKind; }).length, out = [];
+    if (shop) out.push(shop + ' as ' + NAMES[pasteAs.platform]);
+    if (k) out.push(k + ' as ' + (pasteAs.kind === 'own' ? 'own used things' : 'trading'));
+    return out.length ? ' Did not say, so counted as chosen here: ' + out.join(', ') + '.' : '';
+  }
+  function render() {
+    var pasted = parse($('ss-paste').value, pasteAs);
+    // Theirs only once something typed or pasted can be counted: a box of nonsense must not read as "Your figures £0".
+    var cells = Object.keys(state.cells).filter(function (k) { return String(state.cells[k]).trim(); });
+    var wrong = wrongs(), lost = wrong.length + pasted.bad.length;
+    var used = cells.some(function (k) { return amount(state.cells[k]) !== null; }) || pasted.ok.length + pasted.early.length > 0;
+    var counts = {}; Object.keys(state.counts).forEach(function (k) { var n = count(state.counts[k]); if (n !== null) counts[k] = n; });
+    var fees = {}; Object.keys(state.fees).forEach(function (k) { var v = amount(state.fees[k]); if (String(state.fees[k]).trim() && v !== null && v >= 0) fees[k] = v; });
+    var data = used ? totals(rows().concat(pasted.ok, pasted.early), counts, fees) : totals(example.rows, example.counts);
+    var a = data.ty[2025], b = data.ty[2026]; last = data;
+    $('ss-tag').textContent = used ? 'Your figures' + (lost ? ': ' + lost + ' not counted, see below' : '') : 'Example figures, not yours' + (lost ? ': what you put in is not counted, see below' : '');
+    var high = !$('ss-fees-err').textContent && used && data.report.some(function (r) { return r.platform === platform && r.year === year && r.fees && r.amount < 0 && r.amount + r.fees > 0; });
+    if (high && typing) hold(1200); else if (high) $('ss-fees-err').textContent = FEES_HIGH;   // 19 on the way to 190 is not a fault yet
+    $('ss-big').textContent = money(a.trade); $('ss-big').style.setProperty('--n', money(a.trade).length);   // long sums shrink to fit a small phone
+    /* "Not over" is only said when everything was counted and that tax year has something in it. */
+    var typedIn = cells.filter(function (k) { return amount(state.cells[k]) !== null; }).map(function (k) { var p = k.split('|'); return { year: +p[2], slot: p[3] }; }).concat(pasted.ok);
+    var none = function (t) { return used && !typedIn.some(function (r) { return taxYear(r.year, r.slot) === t; }); };
+    var badLines = pasted.bad.some(function (x) { return !x.off; });
+    var hold25 = wrong.filter(function (w) { return w.trade && w.ty === 2025; }), hold26 = wrong.filter(function (w) { return w.trade && w.ty === 2026; });
+    var miss = function (list) { return used && (badLines || list.length > 0); };
+    var missed = miss(hold25), missedB = miss(hold26), noneA = none(2025), noneB = none(2026), open = !a.over && !b.over && (missed || missedB || noneA);
+    $('ss-verdict').textContent = a.over ? 'Trading sales: over the £1,000 line.' : missed ? 'No answer yet: some sales are not counted.' : noneA ? 'No answer yet: no sales put in for this tax year.' : 'Trading sales: not over the £1,000 line.';
+    $('ss-next-ty').textContent = '6 April 2026 to 5 April 2027' + (new Date() < new Date(2027, 3, 6) ? ', so far' : '') + ': ' + money(b.trade) + (b.over ? ', over £1,000.' : missedB ? ', but some sales are not counted.' : noneB ? ', none put in.' : ', not over £1,000.');
+    $('ss-own').textContent = 'Own used things, left out: ' + money(a.own) + ' (2025/26), ' + money(b.own) + ' (2026/27).';
+    var e = data.before;
+    $('ss-early').hidden = !(used && (e.trade || e.own));
+    $('ss-early').textContent = $('ss-early').hidden ? '' : 'Dated 1 January to 5 April 2025: ' + money(e.trade) + ' trading and ' + money(e.own) + ' own things. That is tax year 2024/25, so it is not in the tax-year totals here. If your trading sales for the whole of 2024/25 were over £1,000, its deadline has passed: check GOV.UK and send anything due as soon as possible.';
+    var holes = {}; cells.forEach(function (k) { var p = k.split('|'); if (amount(state.cells[k]) === null) holes[p[0] + '|' + p[2]] = 1; });
+    var words = { fees: 'likely reported, unless platform fees bring it under about £1,700: add your fees', yes: 'likely reported to HMRC', close: 'close to the line: check with the platform', count: 'under £1,700: add your number of sales', no: 'under the reporting line', part: 'only 1 January to 5 April is counted here, so no answer for the full year' };
+    $('ss-report').innerHTML = data.report.length ? data.report.map(function (r) {
+      var hole = used && (badLines || holes[r.platform + '|' + r.year]), said = words[r.status];
+      if (hole && r.status === 'part') said = 'some sales are not counted, and ' + said; else if (hole && (r.status === 'no' || r.status === 'count')) said = 'no answer yet: some sales are not counted';
+      return '<li><b>' + esc(NAMES[r.platform]) + ' ' + r.year + ':</b> ' + money(r.amount) + (r.fees ? ' after ' + money(r.fees) + ' fees' : '') + (r.n === null ? '' : ', ' + r.n + ' sales') + ', ' + said + '.</li>';
+    }).join('') : '<li>No sales with a platform name yet.</li>';
+    $('ss-bar').textContent = (used ? '' : 'Example, ') + '2025/26: ' + money(a.trade) + (a.over ? ', over £1,000' : missed ? ', not all counted' : !a.trade && a.own ? ' trading, ' + money(a.own) + ' own things' : noneA ? ', none put in' : ', not over £1,000');
+    $('ss-over').hidden = !a.over;
+    $('ss-later').hidden = a.over || !b.over;
+    $('ss-under').hidden = a.over || b.over || open;
+    $('ss-open').hidden = !open;
+    var fix = function (list) { return [where(list), badLines ? 'the pasted lines listed as not counted' : ''].filter(Boolean).join('; ') + '.'; };
+    $('ss-open-h').textContent = missed || noneA ? 'No answer yet' : '2025/26 is not over £1,000';   // the last: only 2026/27 is held up
+    $('ss-open-why').textContent = missed ? 'Fix these: ' + fix(hold25.concat(hold26)) + ' The answer then shows here.' :
+      (noneA ? 'Put in your sales from 6 April 2025 to 5 April 2026. If you had none, type 0 in May 2025.' : 'No answer yet for 2026/27.') + (missedB ? (noneA ? ' For 2026/27, fix' : ' Fix') + ' these: ' + fix(hold26) : '');
+    $('ss-bad').hidden = !pasted.bad.length;
+    $('ss-badlist').innerHTML = pasted.bad.map(function (x) { return '<li>Line ' + x.n + ' “' + esc(x.text) + '”: ' + esc(x.why) + '.</li>'; }).join('');
+    $('ss-read').textContent = $('ss-paste').value.trim() ? 'Lines added: ' + pasted.ok.length + tally(pasted.ok) + '. Not read: ' + pasted.bad.length + '.' +
+      (pasted.early.length ? ' Dated 1 January to 5 April 2025, so 2024/25 and not added to the tax years: ' + pasted.early.length + ' (still in the 2025 platform test).' : '') + unsaid(pasted.ok.concat(pasted.early)) : '';
+    var big = pasted.ok.concat(pasted.early).some(function (r) { return r.amount > 6000; });   // single sales only: a month box is a total
+    $('ss-6k-note').hidden = !($('ss-6k').checked || big);
+  }
+  function copy(text, btn) {
+    var was = btn.getAttribute('data-was') || btn.textContent; btn.setAttribute('data-was', was);
+    function done(ok) { btn.textContent = ok ? 'Copied' : 'Select and copy'; setTimeout(function () { btn.textContent = was; }, 1600); }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+    else done(false);
+  }
+  /* Scrolls just enough that el is not under the total bar (or a phone keyboard). */
+  function clear(el) {
+    if (!el) return;
+    var v = window.visualViewport, low = Math.min($('ss-bar').getBoundingClientRect().top, v ? v.offsetTop + v.height : 1e9), over = el.getBoundingClientRect().bottom + 10 - low;
+    if (over > 0) window.scrollBy({ top: over, behavior: 'instant' });
+  }
+  $('ss-who').addEventListener('click', function (e) { if (e.target.closest('.ltp-other')) clear(document.querySelector('#ss-who .ltp-box:not([hidden])')); });
+  form.addEventListener('keyup', function (e) { if (e.key === 'Tab') clear(e.target); });   // a tall box is only scrolled to its typing line by the browser
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  form.addEventListener('input', function (e) {
+    var id = e.target.id;
+    if (e.target.hasAttribute('data-slot')) { state.cells[key() + '|' + id.slice(3)] = e.target.value; }
+    if (id === 'ss-count') state.counts[platform + '|' + year] = e.target.value;
+    if (id === 'ss-fees') state.fees[platform + '|' + year] = e.target.value;
+    if (!/^ss-/.test(id || '')) { clear(document.querySelector('#ss-who .ltp-list:not([hidden])')); return; }   // the shop picker's own search box
+    if (id === 'ss-from') { pasteAs.platform = e.target.value; asSet = true; paintAs(); redraw(); return; }
+    if (id === 'ss-paste') follow();
+    if (id !== 'ss-6k' && !(id === 'ss-paste' && e.inputType === 'insertFromPaste') && unfinished(e.target)) { hold(1200); return; }
+    clearTimeout(waiting); waiting = 0; typing = id !== 'ss-6k';
+    var said = $('ss-fees-err').textContent === FEES_HIGH;
+    if (said) typing = false;   // already said: it goes when it is put right
+    steady(function () { check(); render(); }); typing = false;
+  });
+  form.addEventListener('focusout', function () { if (waiting) hold(200); });   // a beat, so a button being tapped does not move first
+  each('[data-year]', function (b) { b.addEventListener('click', function () { year = +b.getAttribute('data-year'); redraw(true); }); });
+  each('[data-kind]', function (b) { b.addEventListener('click', function () { kind = b.getAttribute('data-kind'); redraw(true); }); });
+  each('[data-pastekind]', function (b) { b.addEventListener('click', function () { pasteAs.kind = b.getAttribute('data-pastekind'); asSet = true; paintAs(); redraw(); }); });
+  $('ss-reset').addEventListener('click', function () {
+    asSet = false;
+    state = fresh(); year = 2025; kind = 'own'; platform = 'vinted'; form.reset(); picker.set('vinted'); redraw(true);
+  });
+  $('ss-copy').addEventListener('click', function () { copy($('ss-prompt').textContent, this); });
+  $('ss-record').addEventListener('click', function () {
+    settle();
+    var t = [$('ss-tag').textContent, '6 April 2025 to 5 April 2026, trading sales before costs: ' + money(last.ty[2025].trade), $('ss-next-ty').textContent, $('ss-own').textContent]
+      .concat($('ss-early').hidden ? [] : [$('ss-early').textContent])
+      .concat(Array.prototype.map.call($('ss-report').children, function (li) { return li.textContent; }));
+    var w = wrongs(); if (w.length) t.push('Not counted: ' + where(w) + '.');
+    if ($('ss-paste').value.trim()) t = t.concat(['', $('ss-read').textContent, 'Pasted lines:', $('ss-paste').value.trim()]);
+    copy(t.join('\n'), this);
+  });
+  each('[data-year="2027"]', function (b) { b.hidden = new Date() < new Date(2027, 0, 1); if (!b.hidden) b.parentNode.classList.add('three'); });   // from 1 January 2027
+  if (new Date() > new Date(2027, 0, 31, 23, 59)) {
+    $('ss-ics').textContent = '31 January 2027 has passed. If you have not paid, or your date to file has passed, do it now.';
+    $('ss-due').textContent = 'Any tax for 2025/26 was due by 11:59pm on 31 January 2027. If HMRC told you in a letter or email to file later, that date is 3 months from the date on it. Being late can bring a penalty (GOV.UK, read 26 Dec 2026).';
+  }
+  state = fresh();
+  picker = root.LTIPicker.mount($('ss-who'), {
+    label: 'Where did you sell?', notSure: false, topTiles: ['vinted', 'ebay', 'etsy'], otherLabel: 'Other', notFound: 'Not listed? Type "other work": it still counts towards £1,000.',
+    items: [{ id: 'vinted', name: 'Vinted' }, { id: 'ebay', name: 'eBay' }, { id: 'etsy', name: 'Etsy' }, { id: 'depop', name: 'Depop' }, { id: 'gumtree', name: 'Gumtree' }, { id: 'amazon', name: 'Amazon' },
+      { id: 'work', name: 'Other work', aliases: ['dog walking', 'cleaning', 'tutoring', 'delivery', 'side job', 'gardening'] }],
+    onPick: function (item) { if (item) { platform = item.id; redraw(true); } }
+  });
+  picker.set(platform);
+  fill(); render();
+})(typeof window !== 'undefined' ? window : this);
+
+</script>
+<script>
+/* Only for this saved copy: a link you tap opens the page on lefttoit.com. Nothing runs until you tap. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="/"]');
+  if (a) a.href = 'https://lefttoit.com' + a.getAttribute('href');
+}, true);
+</script>
+</body>
+</html>

@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<!--
+  Can you switch back from a water meter? Check your date. A copy from Left To It, saved 29 December 2026.
+
+  WHAT THIS IS
+  The working part of https://lefttoit.com/water-meter-switch-back/ in one file. The code that works out
+  your answer is the same, line for line. We left out the menu, the pictures,
+  the visit counter and any paid link.
+
+  HOW TO CHECK IT IS PRIVATE
+  1. Turn off your internet. Open this file. It still works.
+  2. Look at the line below that says Content-Security-Policy. The words
+     connect-src 'none' tell your browser to refuse any background send.
+  3. Give this file to an AI assistant you trust. Ask: "Does this file send
+     what I type anywhere?"
+
+  A link you tap still opens a website, as any link does.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://lefttoit.com/water-meter-switch-back/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can you switch back from a water meter? Check your date (saved copy) | Left To It</title>
+<style>
+:root{--lti-y:#FFD23F;--lti-ink:#17161C;--lti-card:#FFFFFF;--lti-cream:#FFF5CF;--lti-dim:#F5C22B;--lti-soft:#4D4000;--lti-brake:#B3261A;
+ --lti-disp:"Plus Jakarta Sans","Arial Narrow",Impact,sans-serif;--lti-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--lti-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+ --lti-w:1180px;--lti-pad:clamp(16px,4vw,40px)}
+html{scroll-padding-top:84px}
+.lti-h{position:sticky;top:0;z-index:50;background:var(--lti-y);border-bottom:3px solid var(--lti-ink);margin:0;padding:0}
+@media(max-width:900px){
+html{scroll-padding-top:116px}
+}
+:root{--lti-ease:cubic-bezier(.2,.8,.2,1);--lti-fast:150ms;--lti-med:220ms}
+html{-webkit-tap-highlight-color:transparent}
+::view-transition-old(root), ::view-transition-new(root){animation-duration:180ms;animation-timing-function:var(--lti-ease)}
+.lti-h{view-transition-name:lti-header}
+main a, main button, main summary{transition:background-color var(--lti-fast) var(--lti-ease),color var(--lti-fast) var(--lti-ease),border-color var(--lti-fast) var(--lti-ease),box-shadow var(--lti-fast) var(--lti-ease),transform var(--lti-fast) var(--lti-ease),opacity var(--lti-fast) var(--lti-ease)}
+.copy, main button{touch-action:manipulation}
+.copy:active, main button:active{transform:scale(.96)}
+:root{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow-y:clip;transition:block-size var(--lti-med) var(--lti-ease),content-visibility var(--lti-med) allow-discrete}
+details[open]::details-content{block-size:auto}
+summary::after, summary::marker{transition:transform var(--lti-med) var(--lti-ease)}
+main :focus-visible{transition:outline-offset var(--lti-fast) var(--lti-ease)}
+@media (prefers-reduced-motion:reduce){
+*, *::before, *::after, ::details-content{transition-duration:0s !important;animation-duration:0s !important;animation-iteration-count:1 !important}
+main button:active{transform:none}
+}
+:root{color-scheme:only light}
+@media(max-width:600px){
+main table{min-width:0!important;max-width:100%}
+main table th, main table td{white-space:normal;overflow-wrap:anywhere}
+main table th{overflow-wrap:normal;word-break:keep-all}
+main table[data-lti-stack=stack], main table[data-lti-stack=stack]>tbody, main table[data-lti-stack=stack]>tbody>tr, main table[data-lti-stack=stack]>tbody>tr>td, main table[data-lti-stack=stack]>tr, main table[data-lti-stack=stack]>tr>td{display:block;width:auto}
+main table[data-lti-stack=stack] tr{border:2px solid #17161C;border-radius:12px;padding:8px 12px;margin:0 0 10px;background:#fff;color:#17161C}
+main table[data-lti-stack=stack] td{display:flex!important;justify-content:space-between;align-items:baseline;gap:12px;border:0!important;padding:4px 0!important;text-align:right;background:none}
+main table[data-lti-stack=stack] td::before{content:attr(data-label);font-weight:700;text-align:left;flex:0 0 auto;max-width:55%}
+main table[data-lti-stack=stack] td:first-child{display:block!important;text-align:left;font-weight:800;font-size:1.05em;padding-bottom:6px!important}
+main table[data-lti-stack=stack] td:first-child::before{content:none}
+}
+@media(max-width:600px){
+main:has(>.lti-adnote)>h1{font-size:clamp(28px,8vw,36px)}
+}
+.lti-next{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0 12px}
+.lti-next b{font:900 15px/1 var(--lti-disp);text-transform:uppercase;margin-right:2px}
+.lti-next a{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:2px solid #17161C;border-radius:999px;background:#2E2B38;color:#FFD23F;font-weight:700;font-size:15px;text-decoration:none}
+.lti-next a+a{background:#fff;color:#17161C}
+.lti-next a:focus-visible{outline:3px solid #17161C;outline-offset:2px}
+main .copy button{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:44px}
+@media(max-width:600px){
+.lti-next a{min-height:44px}
+}
+html body main .lti-next a:first-of-type{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  color:#17161C;text-decoration:none;font-family:Plus Jakarta Sans,system-ui,sans-serif;font-weight:800;border:0;border-radius:16px;min-height:44px;
+  padding:10px 16px;box-sizing:border-box;cursor:pointer;line-height:1.15;vertical-align:middle;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  transition:transform .12s,box-shadow .12s;margin-bottom:5px}
+html body main .lti-next a:first-of-type::after{content:"";position:absolute;left:10%;right:10%;top:4px;height:40%;border-radius:999px;
+  background:none;pointer-events:none}
+html body main .lti-next a:first-of-type:active{transform:translateY(4px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+html body main .lti-next a+a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border-radius:16px;box-sizing:border-box;
+  background:#fff;color:#17161C;border:2.5px solid #17161C;box-shadow:0 4px 0 #17161C;font-weight:800;text-decoration:none;margin-bottom:5px}
+html body main .lti-next a+a:active{transform:translateY(3px);box-shadow:0 1px 0 #17161C}
+html body main .lti-next a{font-size:15px}
+@media (prefers-reduced-motion:reduce){
+html body main a, html body main button{transition:none}
+}
+html body main button.pick{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C;border:0;border-radius:16px;min-height:44px;padding:10px 14px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  font-weight:800;margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main button.pick:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+html body main button.pick[aria-pressed="true"], html body main button.pick.on{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c))}
+html body main button.pick small{color:inherit;opacity:.8}
+html body main button.copy, html body main .how>button[role=tab]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;
+  padding:10px 16px;font-weight:800;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
+  margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main button.copy:active, html body main .how>button[role=tab]:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
+html body main .how>button[role=tab][aria-selected="true"]{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+@media(max-width:600px){
+main table[data-lti-stack=stack] td{align-items:flex-start!important;gap:14px!important;line-height:1.4!important;padding:6px 0!important}
+main table[data-lti-stack=stack] td::before{line-height:1.4;padding-right:2px}
+main table[data-lti-stack=stack] td>*{margin:0}
+}
+html body main .lti-next a+a{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;display:inline-flex;align-items:center;justify-content:center;
+  color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;padding:10px 16px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
+  margin-bottom:6px;list-style:none;transition:transform .12s,box-shadow .12s}
+html body main .lti-next a+a:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
+html body main details.more:not(.aifoot){background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;
+  padding:0!important;margin:0!important}
+html body main details.more:not(.aifoot):last-of-type{border-bottom:2.5px solid #17161C!important}
+html body main details.more:not(.aifoot)>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;
+  list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.more:not(.aifoot)>summary::-webkit-details-marker{display:none}
+html body main details.more:not(.aifoot)>summary::before{content:none!important;display:none!important}
+html body main details.more:not(.aifoot)>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.more:not(.aifoot)[open]>summary::after{content:"\2212"}
+html body main details.more:not(.aifoot)[open]{padding-bottom:14px!important}
+html body main button[data-set]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;margin-bottom:8px}
+html body main button[data-set][aria-pressed="true"]{--c:#2E2B38;--c2:#5c5c5c;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main details.help{background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-bottom:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:10px 0!important}
+html body main details.help>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.help>summary::-webkit-details-marker{display:none}
+html body main details.help>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.help[open]>summary::after{content:"\2212"}
+html body main details.help[open]{padding-bottom:14px!important}
+@media (max-width:560px){
+html body main .how{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:8px}
+html body main .how>button[role=tab]{width:100%!important;max-width:none!important}
+}
+@media (scripting:none){
+html body main :is(button.lti-prompt-all,.copy .bar button,button[data-lti-copy]):not(#_){display:none!important}
+}
+html body main nav.lti-next{display:flex;flex-wrap:wrap;align-items:center;gap:8px 8px}
+html body main nav.lti-next a+a:not(.lti-direct){min-height:36px!important;padding:6px 12px!important;font-size:14px!important;border-radius:12px!important;margin-bottom:4px!important}
+@media(max-width:600px){
+main table[data-lti-stack=stack] td:last-child:not(:first-child){display:block!important;text-align:left}
+main table[data-lti-stack=stack] td:last-child:not(:first-child)::before{display:block;max-width:none;margin-bottom:2px}
+main table[data-lti-stack=stack] td:not(:first-child):not(:last-child){display:flow-root!important}
+main table[data-lti-stack=stack] td:not(:first-child):not(:last-child)::before{float:left;margin-right:14px}
+main table[data-lti-stack=stack] td:last-child:not(:first-child)::before{float:none}
+}
+html body main .lti-gbox{background-image:linear-gradient(#2E2B38,#2E2B38)!important;
+  box-shadow:inset 0 0 0 3px #17161C,0 5px 0 #17161C!important}
+[id]{scroll-margin-top:calc(var(--lti-hdr,64px) + 16px)}
+html body main .lti-gbox, html body .lti-gbox{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+html body{font-family:var(--lti-sans);background-color:var(--lti-y);margin:0}
+html body main h1{font-family:var(--lti-sans)!important;font-weight:800!important;text-transform:none!important;letter-spacing:-.02em!important;
+  font-size:clamp(30px,2.4vw + 21px,52px)!important;line-height:1.08!important}
+html body main h2{text-transform:none!important}
+html body main details:not(.lti-showall)>summary{display:flex!important;align-items:center;
+  justify-content:space-between;gap:12px;min-height:44px;list-style:none!important;cursor:pointer;font-weight:800}
+html body main details:not(.lti-showall)>summary::-webkit-details-marker{display:none}
+html body main details:not(.lti-showall)>summary::after{content:"+"!important;display:block!important;
+  flex:none;margin-left:auto;width:24px;text-align:center;font:800 26px/1 var(--lti-sans)!important;position:static!important;transform:none!important;
+  border:0!important;background:none!important;box-shadow:none!important;height:auto!important}
+html body main details:not(.lti-showall)[open]>summary::after{content:"\2212"!important}
+html body main select, html body main input:is([type=text],[type=number],[type=email],[type=tel],[type=month],:not([type])):not([role=combobox]):not(#pmx):not([inputmode=numeric][min="1"][max="90"]){-webkit-appearance:none!important;appearance:none!important;border:2px solid #17161C!important;border-radius:14px!important;color:#17161C!important;
+  font:600 17px/1.2 var(--lti-sans)!important;min-height:48px;padding:10px 12px!important;box-sizing:border-box}
+html body main select{padding-right:42px!important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 9l7 7 7-7' fill='none' stroke='%23111' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center/16px #FFF5CF!important;cursor:pointer}
+html body main .lti-reset{margin:0;width:48px;height:48px;border:0;border-radius:50%;cursor:pointer;color:#FFD23F;flex:none;
+  display:inline-flex;align-items:center;justify-content:center;font:800 22px/1 var(--lti-sans);padding:0;
+  background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;-webkit-tap-highlight-color:transparent}
+html body main .lti-reset:active{transform:translateY(3px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+:where(main a:not([class])){color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+html body main nav.lti-next a+a:not(.lti-direct), html body main nav.lti-next a:not(.lti-direct){min-height:48px!important;padding-top:4px!important;padding-bottom:4px!important}
+html body main :is(.ez-act,.bar,.lti-next,.lr-row,.lti-codebar){align-items:center}
+html body main :is(.copy,.promptbox,.ag-prompt,pre)+:is(button.copy,button.ag-btn){margin-top:14px!important}
+html body main p.next.next{display:block!important;line-height:1.9}
+html body main p.next.next>a{display:inline-flex!important;width:auto!important;margin:2px 4px 10px!important;vertical-align:middle}
+html body main .how:has(>button[role=tab]){gap:8px!important;border:0!important;border-radius:0!important;overflow:visible!important}
+html body main p.next.next{margin-bottom:20px}
+html body main details>summary:has(>b:first-child){justify-content:flex-start!important;gap:4px}
+html body main details>summary:has(>b:first-child)::after{margin-left:auto!important}
+html body main :is(.copy,.lti-action)+p{margin-top:16px!important}
+html body main :is(.three3,.three){gap:12px!important}
+html body main :is(.size,.how,.checks) span.t{padding-left:7px!important;padding-right:7px!important}
+html body main :is(a.l,div.l){margin-bottom:12px}
+html body main p:has(+.card.faq){margin-bottom:18px!important}
+html body main input[name=need_custom]{margin-right:8px}
+html body main .copy pre{padding-right:20px}
+main table td:first-child{overflow-wrap:break-word;word-break:normal}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto!important}
+}
+html body main :is(p,li,dd,blockquote){overflow-wrap:break-word}
+html body main :is(.lti-ai-opens,.lti-ai-br)[hidden]{display:none!important}
+html:root body main :is(.lti-ai-chip.lti-ai-chip,.pmkind.pmkind,.hq-who.hq-who)[data-kind][aria-pressed]::before{content:none!important}
+html:root body main button[data-kind][aria-pressed=true] small::before{content:"";display:inline-block;width:13px;height:13px;margin:0 5px 0 0;vertical-align:-1px;background:currentColor;-webkit-mask:var(--lti-tk) center/contain no-repeat;mask:var(--lti-tk) center/contain no-repeat;--lti-tk:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+@media(max-width:350px){
+html:root body main :is(.pmkinds,.hq-whos){display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+}
+html{-webkit-tap-highlight-color:transparent}
+body{background:#FFD23F;color:#17161C;font:500 17px/1.45 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);margin:0}
+main.wm:has(:is(input,select,textarea):focus){overflow-anchor:none}
+main.wm{max-width:620px;margin:0 auto;padding:8px 16px 56px;box-sizing:border-box}
+.wm h1{font:800 clamp(30px,8vw,52px)/1.08 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);margin:4px 0 12px}
+.wm h2{font:800 24px/1.15 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);margin:24px 0 8px}
+.wm p{margin:0 0 8px}
+.wm a{color:inherit}
+html body main [hidden][hidden][hidden][hidden]{display:none!important}
+.wm .wm-err{color:#B3261A;font-size:14px;font-weight:800;margin:6px 0 0}
+.wm-res{background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#fff;border-radius:16px;padding:10px 16px 12px;margin:0 0 16px;position:sticky;top:calc(var(--wm-hdr,0px) + 6px);z-index:3}
+.wm .wm-small{font-size:14px;line-height:1.35;min-height:2.7em;margin:0 0 4px;display:flex;align-items:center}
+.wm .wm-big{font:900 clamp(17px,5.4vw,27px)/1.2 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);color:#FFD23F;margin:0;white-space:nowrap}
+.wm .wm-more .wm-basis{font-size:14px;line-height:1.35;margin:12px 0}
+.wm .wm-hint{font-size:14px;line-height:1.35;min-height:2.7em;margin:8px 0 0}
+.wm-card :is(input,select,button){scroll-margin-top:calc(var(--wm-hdr,0px) + 32px)}
+.wm td small{display:block;font-size:14px;margin-top:4px}
+.wm-acts{display:flex;gap:8px;padding-bottom:4px}
+.wm-srcs{flex-direction:column;gap:12px}
+.wm .wm-more .wm-srcs{margin:12px 0 0}
+html body main .wm-chip, html body main .wm-btn{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;padding:6px 8px;border:0;border-radius:999px;font:800 15px/1.2 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);color:#17161C;text-decoration:none;cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C}
+html body main .wm-acts .wm-btn{flex:1 1 0;min-width:0}
+html body main .wm-srcs .wm-btn{flex:1 1 auto}
+html body main .wm-chip[aria-pressed=true], html body main :is(#wm-copy,#wm-help){--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F}
+html body main :is(.wm-chip,.wm-btn,.lti-reset):active{transform:translateY(3px)}
+.wm :is(button,a,summary,input,select):focus-visible{outline:3px solid #B3261A;outline-offset:3px}
+.wm-card{background:#fff;border:2px solid #17161C;border-radius:24px;box-shadow:0 5px 0 #17161C;padding:12px 12px 16px;margin:0 0 16px}
+.wm-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.wm .wm-top p{margin:0;font-size:14px;font-weight:700}
+.wm .wm-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#FFD23F;font-size:22px;line-height:1;cursor:pointer}
+.wm label, .wm legend{display:block;font-weight:800;font-size:15px;padding:0;margin:12px 0 8px}
+.wm fieldset{border:0;margin:0;padding:0;min-width:0}
+html body main .wm-card :is(input,select){display:block;width:100%;min-width:0;height:48px;box-sizing:border-box;border:2px solid #17161C;border-radius:14px;background:#fff;color:#17161C;padding:0 12px;font:700 16px var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);-webkit-appearance:none;appearance:none;text-align:left}
+html body main .wm-card select{padding-right:32px;background-image:linear-gradient(45deg,transparent 50%,#2E2B38 50%),linear-gradient(135deg,#2E2B38 50%,transparent 50%);background-position:right 18px center,right 12px center;background-size:6px 6px;background-repeat:no-repeat}
+.wm fieldset{margin-top:14px}
+.wm legend{margin-top:0}
+.wm-opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-bottom:4px}
+.wm .wm-priv, .wm .wm-src, .wm .wm-said{font-size:14px}
+.wm .wm-priv{margin:12px 0 0}
+.wm-said:empty{display:none}
+.wm-next{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:24px 0 8px}
+.wm-next b{font-size:15px}
+html body main #wm-help{padding:6px 16px;border-radius:999px}
+.wm-more{background:#FFF5CF;border:2px solid #17161C;border-radius:14px;padding:12px;margin:0 0 16px;font-size:15px}
+.wm .wm-more p:last-child{margin:0}
+.wm .wm-msg{margin:0 0 14px}
+.wm-msg{background:#FFFEF7;border:2px solid #17161C;border-radius:14px;padding:12px;font:500 14px/1.45 "Plus Jakarta Sans",system-ui,sans-serif}
+.wm-fold{border-top:2px solid #17161C;padding:4px 0}
+.wm-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
+.wm table{width:100%;border-collapse:collapse;font-size:15px}
+.wm th, .wm td{border-bottom:1px solid #17161C;padding:12px 4px;text-align:left;vertical-align:top}
+.wm td{width:42%}
+@media(max-width:359px){
+.wm :is(.wm-small,.wm-hint){min-height:4.05em}
+}
+@media(min-width:600px){
+.wm :is(.wm-small,.wm-hint){min-height:1.35em}
+.wm-srcs{flex-direction:row}
+}
+@media(prefers-reduced-motion:reduce){
+.wm *{transition:none!important}
+}
+:root{--hl-ink:#17161C;--hl-slate:#2E2B38;--hl-slate2:#3D394A;--hl-sun:#FFD23F;--hl-cream:#FFF5CF;--hl-tile:#FFECAA;--hl-on:#F4EDD6;--hl-soft:#3A3000;--hl-ring:inset 0 0 0 2.5px var(--hl-ink);--hl-lip:0 4px 0 var(--hl-ink);--hl-spring:cubic-bezier(.34,1.56,.64,1);
+--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.95'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip):not(.black,.next,.lti-gbox,.lti-gbox *){background:var(--hl-cream);border:3px solid var(--hl-ink)!important;border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.ac-res,.lti-panel,.lti-ask,.hq-out,.card.black,.card.next){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main .lti-gbox:is(.card,.hq-out,.lti-ask,.lti-panel){box-shadow:0 5px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ghost,.lti-prompt-all,.lti-v2task,a.g,.lti-showall>summary,.hq-share,button.showall):not(#hl), html :is(body,#hl#hl) main .lti-next a:not(:first-of-type):not(.lti-direct){background:var(--hl-gl),linear-gradient(var(--hl-tile),var(--hl-tile))!important;color:var(--hl-ink)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g) :is(b,span,em):not(.chip){color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a){transition:transform .22s var(--hl-spring),box-shadow .12s}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a):active{transform:translateY(3px);transition-duration:.05s}
+html :is(body,#hl#hl) .lti-h :is(.lti-btn-find,.lti-btn-menu){box-shadow:var(--hl-ring),0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{content:""!important;box-sizing:border-box;flex:none;width:34px!important;height:34px!important;margin:0 2px 4px auto!important;border-radius:50%;box-shadow:var(--hl-ring),0 3px 0 var(--hl-ink)!important;transform:none!important;rotate:none;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M17 11.500v11M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))[open]>summary::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main :is(.card,.lti-v2card,.lti-gbox,.lti-ask){--fold:var(--hl-sun)}
+html :is(body,#hl#hl) main details>summary>span[aria-hidden=true]:last-child:not(.lti-ico){display:none}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.dr-top,.lti-receipt,.lv-bar,.wn-row,div.l,table.static){background-color:var(--hl-cream)}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.lv-bar,.pmacts,.sl-acts){box-shadow:0 -3px 0 var(--hl-ink)}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main *{transition:none!important}
+}
+:root{--hl-tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.ac-chip,.copy .bar button,.lti-copy,.lti-ghost,.lti-prompt-all,.lti-next a,.lti-ai-chip,nav.lti-onpage a,.lti-showall>summary,button.showall,.hq-share,button[type=submit]):not(#hl){border-radius:999px!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g):not(#hl){border-radius:18px}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.lti-copy,.lti-next a:first-of-type):not(.lti-ghost,.lti-reset,[aria-pressed],[aria-current],.on,.is-on,#hl){background:var(--hl-gl),linear-gradient(var(--hl-sun),var(--hl-sun))!important;color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip,.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.lti-ai-rows):not(.black,.next,.lti-gbox,.lti-gbox *){background-color:#fff}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{--fold:var(--hl-sun);width:25px!important;height:25px!important;box-shadow:var(--hl-ring),0 2px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ai-chip,.ac-chip,.btn)[aria-pressed=true]:not(:where(#energy-house *))::before{content:"";flex:none;display:inline-block;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is([class*="-chip"],.pmbtn,.pick,.size,.sl-btn,.ltp-tile,.how button,.opts button):is([aria-pressed=true],[aria-checked=true]):not(.lti-ai-chip,.ac-chip,:where(#energy-house *))::before{content:"";flex:none;display:inline-block;position:static;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is(.dk,.sl-dark,button.copy,.go,.lti-freetools a.lti-bk,.cd-btn,.wm-btn,button.lti-share.lti-bk):not([aria-pressed=true],[aria-current],.on,.is-on,:where(#energy-house *)) :is(b,span,em,small,i):not(.chip){color:var(--hl-ink)!important}
+:root{--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(7 3.5) scale(.773)' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(button,a,label,summary):is([aria-pressed=true],[aria-checked=true],.on):not(:where(#energy-house *)){animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main details[open]:not(:where(#energy-house *))>summary::after{animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main :is(input,textarea):not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :focus-visible:not(:where(#energy-house *)){outline:3px solid var(--hl-ink);outline-offset:4px}
+html :is(body,#hl#hl) main :is(.lti-gbox,.lti-ask,.ac-res,.card.black,.card.next) :focus-visible:not(:where(#energy-house *)){outline-color:var(--hl-sun)}
+html :is(body,#hl#hl) main :is([class$="-opts"],.opts,.dr-grid,.dr-row,.tregs,.ltp-row,.hq-wants,.hq-list,.pmtasks,.pmgrps,.pmwhos,.tabs.routes,.sizes,.how,.sl-whos,.sl-by,.wn-nets):not(:where(#energy-house *)){row-gap:14px!important}
+html :is(body,#hl#hl) main :is(.ac-res,.rx-res){margin-bottom:23px}
+html :is(body,#hl#hl) main .two{row-gap:23px}
+html :is(body,#hl#hl) main :is(.hq-reset,.lv-round):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main .wm-more{margin-top:22px!important}
+html :is(body,#hl#hl) main button.lti-reset+select{margin-top:14px}
+:root{--hl-knob:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 13' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/svg%3E");
+--hl-ticked:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFD23F' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+--hl-plus:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%2317161C' stroke-width='3.6' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;height:48px;margin:0;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;cursor:pointer;touch-action:pan-y;--hl-at:var(--p,var(--at,0%))}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-runnable-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-progress{background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;box-sizing:border-box;width:36px;height:36px;margin-top:-12px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-thumb{box-sizing:border-box;width:36px;height:36px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-webkit-slider-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-moz-range-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:-2px;border-radius:14px}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-webkit-slider-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-moz-range-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;box-sizing:border-box;flex:none;width:30px;height:30px;min-height:0;margin:0 12px 3px 0;padding:0;border:2.5px solid var(--hl-ink);border-radius:10px;background:#fff;box-shadow:0 3px 0 var(--hl-ink);vertical-align:middle;cursor:pointer}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)){border-radius:50%}
+html :is(body,#hl#hl) main input[type=checkbox]:not(:where(#energy-house *)):checked{background:var(--hl-ticked) center/20px 20px no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)):checked{background:radial-gradient(circle,var(--hl-sun) 5.5px,transparent 6px) center/100% 100% no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main label:has(>input:is([type=checkbox],[type=radio])):not(:where(#energy-house *)){cursor:pointer;min-height:44px;gap:0}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *),[role=combobox]){border:2.5px solid var(--hl-ink)!important;border-radius:14px;background-color:var(--hl-cream)!important;color:var(--hl-ink);min-height:48px;font-weight:700}
+html :is(body,#hl#hl) main select:not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;padding-right:42px;background:var(--hl-plus) right 11px center/21px 21px no-repeat var(--hl-cream)!important;box-shadow:var(--hl-lip)!important;margin-bottom:4px;text-overflow:ellipsis;cursor:pointer}
+html :is(body,#hl#hl) main select:not(:where(#energy-house *),:disabled):active{transform:translateY(3px);box-shadow:0 1px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main input:not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :is(select,input:not([type=range])):not(:where(#energy-house *)):disabled{border-style:dashed!important;background-color:transparent!important;box-shadow:none!important;color:#544500;cursor:default;-webkit-text-fill-color:currentColor;opacity:1}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled{cursor:default}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-runnable-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main :is(.lti-gbox,.black,.lti-ask) :is(input,select):focus-visible{outline-color:var(--hl-sun)}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main input{animation:none!important}
+html :is(body,#hl#hl) main input[type=range]::-webkit-slider-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-webkit-slider-thumb{transform:none!important}
+html :is(body,#hl#hl) main input[type=range]::-moz-range-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-moz-range-thumb{transform:none!important}
+}
+html :is(body,#hl#hl) main :is(.btn.trs,.rx-reset):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl){gap:6px}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl):not(#hm){gap:8px}
+html :is(body,#hl#hl) .bill.right:has(>.static-answer){min-height:0!important}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main:not(.lti):not(:where(.eh-main)){max-width:1140px!important;width:auto;padding-left:20px!important;padding-right:20px!important;box-sizing:border-box;margin-left:auto!important;margin-right:auto!important}
+html :is(body,#hl#hl) main .below, html :is(body,#hl#hl) main .faq{max-width:none!important}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page){display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(11,auto) 1fr;column-gap:28px;align-items:start}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>*{grid-column:1/-1;min-width:0}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(p,h1,ul,ol,.lti-mf):not(.lti-tl~*,.sk-fold~*,.sk-group~*,.lti-ask~*,section~*){grid-column:1/span 3}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(.lti-ask,.lti-follow-box,.card.ad,.lti-facts,a.g){grid-column:span 3;align-self:stretch}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(14,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>:is(h1,.lti-next){grid-column:1/-1}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>h1+*{grid-column:1;grid-row:2/span 14}
+html :is(body,#hl#hl) main .below{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main .below>*{min-width:0;grid-column:1/-1}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure)){grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .faq:has(>details){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main .faq:has(>details)>:not(details){grid-column:1/-1}
+html :is(body,#hl#hl) main:has(>.ez), html :is(body,#hl#hl) main>div:has(>.ez){display:flex;flex-wrap:wrap;column-gap:24px;align-items:stretch}
+html :is(body,#hl#hl) main:has(>.ez)>*, html :is(body,#hl#hl) main>div:has(>.ez)>*{flex:1 1 100%;min-width:0}
+html :is(body,#hl#hl) main:has(>.codebox){display:flex;flex-wrap:wrap;column-gap:28px;align-items:flex-start}
+html :is(body,#hl#hl) main:has(>.codebox)>*{flex:1 1 100%;min-width:0;box-sizing:border-box}
+html :is(body,#hl#hl) main:has(>.rx-res){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(12,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:has(>.rx-res)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>.rx-res)>:is(h1,.lti-next){grid-column:1/-1}
+}
+main label.label, main details.how>summary, main .kind, main fieldset>legend{font-size:14px!important}
+html :is(body,#hl#hl) main>h2, html :is(body,#hl#hl) main section>h2{margin-bottom:16px}
+html :is(body,#hl#hl) main details+h2, html :is(body,#hl#hl) main details+:is(section,div)>h2:first-child{margin-top:32px}
+[data-pic]{display:block;background:#FFECAA;overflow:hidden;line-height:0;flex:none}
+.lti-picht>:last-child{margin-bottom:0}
+html :is(body,#hl#hl) main .lti-picht>h1+p{margin-top:8px}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main>.lti-pich:not(#hl){grid-column:1/-1!important;max-width:none}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>.lti-pich+*{grid-column:1;grid-row:2/span 14}
+.lti-pich{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:36px;align-items:center;margin-bottom:20px}
+}
+
+/* Only for this saved copy */
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0}
+main{max-width:760px!important;margin:0 auto!important;padding:16px!important}
+main .lti-pich{margin-bottom:14px}
+.copy-note{background:#17161C;color:#fff;padding:14px 16px;font:600 16px/1.45 system-ui,sans-serif}
+.copy-note div{max-width:728px;margin:auto}.copy-note a{color:#FFD23F}.copy-note p{margin:4px 0 0;font-weight:400}
+[id$="-share"],.lti-toonpause,.lti-picp,#results-json{display:none!important}
+</style>
+</head>
+<body>
+<div class="copy-note"><div>Your own copy. It works with the internet off.<p>Saved 29 December 2026. Rules and prices change: <a href="https://lefttoit.com/water-meter-switch-back/" rel="noopener noreferrer">get the latest</a>.</p></div></div>
+<main class="wm" id="main">
+<div class="lti-pich"><div class="lti-picht"><h1>Can you switch back from a water meter?</h1></div></div>
+<div id="wm-tool">
+<section aria-label="Your answer" aria-live="polite" class="wm-res lti-gbox">
+<p class="wm-small" id="wm-for">Example: United Utilities, meter fitted 1 March 2026. Change to yours.</p>
+<p class="wm-big" id="wm-big">Yes, until 29 February 2028</p>
+</section>
+<section aria-label="Your meter" class="wm-card">
+<div class="wm-top"><p>Your details change the answer above.</p><button aria-label="Reset" class="lti-reset" id="wm-reset" title="Reset" type="button">↺</button></div>
+<label for="wm-company">Water company</label>
+<select aria-describedby="wm-hint" id="wm-company"><option value="affe">Affinity Water, East region</option><option value="affc">Affinity Water, Central or South East</option><option value="ang">Anglian Water</option><option value="angh">Anglian Water, Hartlepool</option><option value="bou">Bournemouth Water</option><option value="bri">Bristol Water</option><option value="cam">Cambridge Water</option><option value="ess">Essex &amp; Suffolk Water</option><option value="haf">Hafren Dyfrdwy</option><option value="nor">Northumbrian Water</option><option value="por">Portsmouth Water</option><option value="ses">SES Water</option><option value="sev">Severn Trent</option><option value="sew">South East Water</option><option value="sst">South Staffs Water</option><option value="sww">South West Water</option><option value="sou">Southern Water</option><option value="tha">Thames Water</option><option selected="" value="uu">United Utilities</option><option value="wel">Welsh Water (Dŵr Cymru)</option><option value="wes">Wessex Water</option><option value="yor">Yorkshire Water</option><option value="ni">NI Water (Northern Ireland)</option><option value="sco">Scottish Water</option></select>
+<p class="wm-hint" id="wm-hint"><span hidden="" id="wm-region"></span><span id="wm-find">It’s on your water bill. No bill? <a href="https://www.ccw.org.uk/advice-and-support/households/water-companies/" rel="noopener noreferrer" target="_blank">Find your water company</a>.</span></p>
+<label for="wm-date" id="wm-dl">Date the meter was fitted</label>
+<input aria-describedby="wm-date-err" id="wm-date" type="date" value="2026-03-01"/><p class="wm-err" hidden="" id="wm-date-err" role="alert"></p>
+<fieldset><legend>Who asked for the meter?</legend><div class="wm-opts"><button aria-pressed="true" class="wm-chip" data-v="me" type="button">Me</button><button aria-pressed="false" class="wm-chip" data-v="firm" type="button">Company</button><button aria-pressed="false" class="wm-chip" data-v="home" type="button">Before me</button></div></fieldset>
+<p class="wm-priv">We don’t want your data: it stays in your browser.</p>
+</section>
+<section aria-label="The detail" aria-live="polite" class="wm-more" data-ui-free=""><p><b>The detail</b></p><p id="wm-text">Ask by then. Read the catch below.</p>
+<div hidden="" id="wm-more"><p><b>The catch</b></p><p id="wm-more-text"></p></div>
+<p class="wm-basis" id="wm-basis">From its website and 2026-27 scheme. New rules can start 1 April 2027.</p>
+<p class="wm-acts wm-srcs"><a class="wm-btn" href="https://www.unitedutilities.com/faq/water-meters/after-the-meter-has-been-fitted-can-i-change-my-mind" id="wm-src" rel="noopener noreferrer" target="_blank">Company’s rule</a><a class="wm-btn" hidden="" href="https://www.unitedutilities.com/faq/water-meters/after-the-meter-has-been-fitted-can-i-change-my-mind" id="wm-src2" rel="noopener noreferrer" target="_blank">Company’s rule</a></p></section>
+
+</div>
+<div id="wm-ask"><h2 id="then-ask-in-writing">Then ask in writing</h2>
+<p class="wm-msg" data-ui-free="" id="wm-msg">I have a water meter, fitted on 1 March 2026. I asked for it. Can I switch back to unmetered charges? If so, by what date must I ask, and what would stop me? If not, which rule says so? Please reply in writing.</p>
+<p class="wm-acts"><button class="wm-btn" id="wm-copy" type="button">Copy message</button></p>
+<p class="wm-said" id="wm-said" role="status"></p>
+<p>Is the meter cheaper? <a href="https://www.ccw.org.uk/save-money-and-water/water-meter-calculator/" rel="noopener noreferrer" target="_blank">Try the Consumer Council for Water calculator</a>.</p></div>
+<details class="wm-fold"><summary>Every company</summary><table><tbody><tr><th scope="row"><a href="https://www.affinitywater.co.uk/docs/charges/202627/charges-scheme-2026-27.pdf" rel="noopener noreferrer" target="_blank">Affinity Water, East region</a></th><td>Yes: 12 months, or longer by your bills<small>From its 2026-27 charges scheme</small></td></tr><tr><th scope="row"><a href="https://www.affinitywater.co.uk/docs/charges/202627/charges-scheme-2026-27.pdf" rel="noopener noreferrer" target="_blank">Affinity Water, Central or South East</a></th><td>No<small>From its 2026-27 charges scheme</small></td></tr><tr><th scope="row"><a href="https://anglianwater.co.uk/switching" rel="noopener noreferrer" target="_blank">Anglian Water</a></th><td>Yes: 24 months, or longer by your bills<small>From its website and 2026-27 scheme</small></td></tr><tr><th scope="row"><a href="https://www.anglianwater.co.uk/siteassets/household/account--bill/household-charges-scheme-2026-2027.pdf" rel="noopener noreferrer" target="_blank">Anglian Water, Hartlepool</a></th><td>Yes: 24 months, or longer by your bills<small>From its 2026-27 charges scheme</small></td></tr><tr><th scope="row"><a href="https://www.bournemouthwater.co.uk/siteassets/documents/charges/household-charges/202627/bw-household-charges-scheme-2026-27-v1.1.pdf" rel="noopener noreferrer" target="_blank">Bournemouth Water</a></th><td>Yes: 24 months<small>From its 2026-27 charges scheme</small></td></tr><tr><th scope="row"><a href="https://www.bristolwater.co.uk/hubfs/BRL%20Household%20Charges%20Scheme%202026-27.pdf" rel="noopener noreferrer" target="_blank">Bristol Water</a></th><td>Yes: 24 months, or longer by your bills<small>From its 2026-27 charges scheme</small></td></tr><tr><th scope="row"><a href="https://www.cambridge-water.co.uk/household/my-water-meter/meters-faqs" rel="noopener noreferrer" target="_blank">Cambridge Water</a></th><td>No<small>From its website, read 26 December 2026</small></td></tr><tr><th scope="row"><a href="https://www.eswater.co.uk/globalassets/customer-pdfs/gss/your_water_meter_esw-may_2026.pdf" rel="noopener noreferrer" target="_blank">Essex &amp; Suffolk Water</a></th><td>Yes: 24 months, or longer by your bills<small>From its May 2026 booklet and 2026-27 scheme</small></td></tr><tr><th scope="row"><a href="https://www.hdcymru.co.uk/content/dam/stw/my-account/our-charges/2026/hd-end-user-charges-scheme-hh-2026-27.pdf" rel="noopener noreferrer" target="_blank">Hafren Dyfrdwy</a></th><td>Ask first<small>From its 2026-27 scheme and metering policy</small></td></tr><tr><th scope="row"><a href="https://www.nwl.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-nw.pdf" rel="noopener noreferrer" target="_blank">Northumbrian Water</a></th><td>Yes: 24 months, or longer by your bills<small>From its 2026-27 charges scheme</small></td></tr><tr><th scope="row"><a href="https://www.portsmouthwater.co.uk/wp-content/uploads/2025/02/COP-DOMESTIC-CUSTOMERS.pdf" rel="noopener noreferrer" target="_blank">Portsmouth Water</a></th><td>Ask first<small>From its code of practice and 2026-27 scheme</small></td></tr><tr><th scope="row"><a href="https://www.seswater.co.uk/siteassets/documents/your-account/our-charges-explained/ses-hh-retail-2026-27.pdf" rel="noopener noreferrer" target="_blank">SES Water</a></th><td>Yes: 24 months<small>From its 2026-27 charges scheme</small></td></tr><tr><th scope="row"><a href="https://www.stwater.co.uk/content/dam/stw/my-account/our-charges/2026/st-end-user-charges-scheme-2026-27-hh.pdf" rel="noopener noreferrer" target="_blank">Severn Trent</a></th><td>Yes: 12 months, or longer by your bills<small>From its 2026-27 charges scheme</small></td></tr><tr><th scope="row"><a href="https://cdn.southeastwater.co.uk/Publications/Our+charges/SEW_HH_Charges_Scheme_26_27.pdf" rel="noopener noreferrer" target="_blank">South East Water</a></th><td>Ask first<small>From its website and 2026-27 scheme</small></td></tr><tr><th scope="row"><a href="https://www.south-staffs-water.co.uk/household/my-water-meter/meters-faqs" rel="noopener noreferrer" target="_blank">South Staffs Water</a></th><td>No<small>From its website, read 26 December 2026</small></td></tr><tr><th scope="row"><a href="https://www.southwestwater.co.uk/siteassets/documents/charges/household-charges/202627/sww-household-charges-scheme-2026-27.pdf" rel="noopener noreferrer" target="_blank">South West Water</a></th><td>Yes: 24 months, or longer by your bills<small>From its 2026-27 charges scheme</small></td></tr><tr><th scope="row"><a href="https://www.southernwater.co.uk/media/a3yagef1/household-charges-scheme-2026-27.pdf" rel="noopener noreferrer" target="_blank">Southern Water</a></th><td>No<small>From its 2026-27 charges scheme</small></td></tr><tr><th scope="row"><a href="https://www.thameswater.co.uk/media-library/toecnx2l/charges-scheme-2026-27.pdf" rel="noopener noreferrer" target="_blank">Thames Water</a></th><td>Yes: 12 months, or longer by your bills<small>From its 2026-27 scheme and website</small></td></tr><tr><th scope="row"><a href="https://www.unitedutilities.com/faq/water-meters/after-the-meter-has-been-fitted-can-i-change-my-mind" rel="noopener noreferrer" target="_blank">United Utilities</a></th><td>Yes: 24 months<small>From its website and 2026-27 scheme</small></td></tr><tr><th scope="row"><a href="https://contact.dwrcymru.com/en/online-services/request-to-revert-back-to-unmeasured-charges" rel="noopener noreferrer" target="_blank">Welsh Water (Dŵr Cymru)</a></th><td>Yes: 24 months, or longer by your bills<small>From its website and 2026-27 scheme</small></td></tr><tr><th scope="row"><a href="https://www.wessexwater.co.uk/water-meters/going-back-to-unmetered-charges" rel="noopener noreferrer" target="_blank">Wessex Water</a></th><td>Yes: 24 months, or longer by your bills<small>From its website, read 26 December 2026</small></td></tr><tr><th scope="row"><a href="https://www.yorkshirewater.com/bill-account/water-meters/request-a-meter/" rel="noopener noreferrer" target="_blank">Yorkshire Water</a></th><td>Yes: 24 months, or longer by your bills<small>From its website and 2026-27 scheme</small></td></tr><tr><th scope="row"><a href="https://www.niwater.com/about-us/news/ni-water-announce-2026-27-charges" rel="noopener noreferrer" target="_blank">NI Water (Northern Ireland)</a></th><td>No household charges<small>From its website, read 26 December 2026</small></td></tr><tr><th scope="row"><a href="https://www.scottishwater.co.uk/-/media/scottishwater/document-hub/your-home/charges/2026/your-charges-explained-2026-27.pdf" rel="noopener noreferrer" target="_blank">Scottish Water</a></th><td>Yes: ask in writing, no time limit given<small>From its 2026-27 charges guide</small></td></tr></tbody></table></details>
+<section aria-label="Questions"><h2 id="questions">Questions</h2><details class="wm-fold"><summary>Can I switch back from a water meter?</summary><p>It depends on your company. Many in England and Wales give two years, some 12 months, and some none. Moving into a metered home rarely gives a way back.</p></details><details class="wm-fold"><summary>Will they take the meter out?</summary><p>No. Switching back changes how you are billed. The meter stays, and the next people there may be charged by it.</p></details><details class="wm-fold"><summary>What can stop me switching back?</summary><p>Watering the garden with anything not held in the hand, an automatically filled pool or pond over 10,000 litres, a very large bath, some showers, a reverse osmosis unit, or having switched back once before.</p></details></section>
+<p class="wm-src">These answers are for homes. Read 26 December 2026: each company’s page or charges scheme (linked above), <a href="https://www.legislation.gov.uk/ukpga/1991/56/section/144A" rel="noopener noreferrer" target="_blank">Water Industry Act 1991, section 144A</a>, <a href="https://www.legislation.gov.uk/uksi/1999/3442/regulation/2" rel="noopener noreferrer" target="_blank">the conditions</a>, <a href="https://www.legislation.gov.uk/uksi/2007/2457/made" rel="noopener noreferrer" target="_blank">the 2007 water-shortage change</a>. These are the rules for April 2026 to March 2027. Not legal advice.</p>
+<nav aria-label="Next step" class="wm-next lti-next" id="wm-next"><b>Next:</b><a class="wm-btn" href="https://lefttoit.com/guides/water-meter-switch-back/" id="wm-help" rel="noopener noreferrer">Get help asking your water company</a></nav>
+<pre hidden="" id="results-json"></pre>
+</main>
+
+<script>
+/* ===== /water-meter-switch-back/water.js on lefttoit.com ===== */
+/* Water meter switch-back: company + meter date -> whether, and until when. Sources in README.md, opened 26 December 2026.
+   Plain ES5. Nothing typed leaves the page. The same file is read by node for the build and the test. */
+(function () {
+  'use strict';
+  var READ = '2026-12-26';
+  var ENDS = '2027-03-31'; /* last day of the 2026-27 charges year: new schemes start on 1 April 2027 */
+  var EXAMPLE = { c: 'uu', d: '2026-03-01', w: 'me' };
+  var WEB = 'its website, read 26 December 2026';
+  var LAW = 'https://www.legislation.gov.uk/ukpga/1991/56/section/144A';
+  var AFF = 'https://www.affinitywater.co.uk/docs/charges/202627/charges-scheme-2026-27.pdf';
+
+  /* kind: yes | no | ask | none. months: counted from the day the meter was fitted (the earliest clock any of them uses).
+     open: the answer of a company that gives a right with no time limit (no months).
+     later: a bill-based route that can run past that date. after: a route left once the date has passed.
+     from: what the rule was read in (left out: the company's 2026-27 charges scheme).
+     name1, name2: what the two source buttons open (left out: Company’s rule).
+     long: a second, longer published figure for an 'ask' company. warn: what can take the right away. */
+  var C = [
+    { id: 'affe', name: 'Affinity Water, East region', kind: 'yes', months: 12, later: '30 days after your second metered bill', warn: 'Not if you use a sprinkler or other automatic garden watering, or have a pool or pond over 10,000 litres that refills itself.', url: AFF },
+    { id: 'affc', name: 'Affinity Water, Central or South East', kind: 'no', why: 'Both are compulsory metering areas.', url: AFF },
+    { id: 'ang', name: 'Anglian Water', kind: 'yes', months: 24, later: 'one month after the reading that completes 24 months of use', warn: 'It ends sooner if Anglian’s switching programme reaches your area. Ask first if you have a sprinkler, or a pool or pond over 10,000 litres that refills itself: Anglian can insist on a meter.', from: 'its website and 2026-27 scheme', url: 'https://anglianwater.co.uk/switching', url2: 'https://www.anglianwater.co.uk/siteassets/household/account--bill/household-charges-scheme-2026-2027.pdf', name1: 'Its switching page', name2: 'Its 2026-27 scheme' },
+    { id: 'angh', name: 'Anglian Water, Hartlepool', kind: 'yes', months: 24, later: 'one month after the reading that completes 24 months of use', warn: 'Ask first if you use a sprinkler or other automatic garden watering, or have a pool or pond over 10,000 litres that refills itself, a bath over 230 litres or a reverse osmosis unit. Anglian can insist on a meter for those homes.', url: 'https://www.anglianwater.co.uk/siteassets/household/account--bill/household-charges-scheme-2026-2027.pdf' },
+    { id: 'bou', name: 'Bournemouth Water', kind: 'yes', months: 24, after: 'For recently fitted meters its lowest bill guarantee may still help: if the final 24-month review shows the metered bill is higher than your old unmetered charge, it refunds the difference and you can choose to switch back.', warn: 'Not if you have a sprinkler or other automatic garden watering, a pool or pond over 10,000 litres that refills itself, a bath over 230 litres or a reverse osmosis unit (some water softeners).', url: 'https://www.bournemouthwater.co.uk/siteassets/documents/charges/household-charges/202627/bw-household-charges-scheme-2026-27-v1.1.pdf' },
+    { id: 'bri', name: 'Bristol Water', kind: 'yes', months: 24, later: 'one month after your fourth metered bill', warn: 'Not if you water the garden other than by hand, have a pool, lake or pond over 10,000 litres, a bath over 230 litres, a power shower, or a reverse osmosis or similar water treatment unit.', url: 'https://www.bristolwater.co.uk/hubfs/BRL%20Household%20Charges%20Scheme%202026-27.pdf' },
+    { id: 'cam', name: 'Cambridge Water', kind: 'no', why: 'Its meter questions page says you can’t revert once a meter is in, even if you asked for it.', from: WEB, url: 'https://www.cambridge-water.co.uk/household/my-water-meter/meters-faqs' },
+    { id: 'ess', name: 'Essex & Suffolk Water', kind: 'yes', months: 24, later: 'one month after the bills for your first 24 months of use', warn: 'Not for meters fitted under its change-of-occupier programme or when the home was built, or if you use a sprinkler or have a pool of 10,000 litres or more. Its area is short of water and being metered throughout, which can remove the right: get it confirmed in writing.', from: 'its May 2026 booklet and 2026-27 scheme', url: 'https://www.eswater.co.uk/globalassets/customer-pdfs/gss/your_water_meter_esw-may_2026.pdf', url2: 'https://www.eswater.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-esw.pdf', name1: 'Its May 2026 booklet', name2: 'Its 2026-27 scheme' },
+    { id: 'haf', name: 'Hafren Dyfrdwy', kind: 'ask', months: 12, long: 24, why: 'Its 2026-27 scheme says 12 months, or 30 days after your second bill. Its metering policy says 24 months, or 30 days after your fourth bill.', from: 'its 2026-27 scheme and metering policy', url: 'https://www.hdcymru.co.uk/content/dam/stw/my-account/our-charges/2026/hd-end-user-charges-scheme-hh-2026-27.pdf', url2: 'https://www.hdcymru.co.uk/help-and-contact/legal/metering-installation-policy/', name1: 'Its 2026-27 scheme', name2: 'Its metering policy' },
+    { id: 'nor', name: 'Northumbrian Water', kind: 'yes', months: 24, later: 'one month after the bill that covers your first 24 months', warn: 'Not if you use a sprinkler or other automatic garden watering, or have a pool or pond over 10,000 litres that refills itself. Northumbrian keeps those homes on a meter.', url: 'https://www.nwl.co.uk/globalassets/customer-pdfs/charges-2026/charges-scheme-2026-27---hh-nw.pdf' },
+    { id: 'por', name: 'Portsmouth Water', kind: 'ask', months: 12, long: 24, why: 'Its code of practice gives one chance: up to one month after your fourth bill, or 24 months after fitting, whichever is longer, unless compulsory metering applies. Its 2026-27 scheme gives no time limit and says it is now metering its whole area.', from: 'its code of practice and 2026-27 scheme', url: 'https://www.portsmouthwater.co.uk/wp-content/uploads/2025/02/COP-DOMESTIC-CUSTOMERS.pdf', url2: 'https://www.portsmouthwater.co.uk/wp-content/uploads/2026/03/Scheme-of-charges-Household-2026-27-Final.pdf', name1: 'Its code of practice', name2: 'Its 2026-27 scheme' },
+    { id: 'ses', name: 'SES Water', kind: 'yes', months: 24, warn: 'Not where metering is compulsory or its area is officially short of water, or if you have a sprinkler, a pool or pond over 10,000 litres that refills itself, a bath over 230 litres or a reverse osmosis unit. Get it confirmed in writing.', url: 'https://www.seswater.co.uk/siteassets/documents/your-account/our-charges-explained/ses-hh-retail-2026-27.pdf' },
+    { id: 'sev', name: 'Severn Trent', kind: 'yes', months: 12, later: '30 days after your second six-monthly bill', warn: 'Not if you use a sprinkler or other automatic garden watering, or have a pool over 10,000 litres that refills itself. Building work such as an extension can end the right too.', url: 'https://www.stwater.co.uk/content/dam/stw/my-account/our-charges/2026/st-end-user-charges-scheme-2026-27-hh.pdf' },
+    { id: 'sew', name: 'South East Water', kind: 'ask', months: 12, why: 'Its website says you can’t go back once a meter is in. Its 2026-27 scheme says the same for homes metered in its programme, which covered its whole area by March 2020, but gives some people who asked for a meter later 12 months to go back.', from: 'its website and 2026-27 scheme', name1: 'Its 2026-27 scheme', name2: 'Its website answer', url2: 'https://www.southeastwater.co.uk/help/how-to/price-increase/', url: 'https://cdn.southeastwater.co.uk/Publications/Our+charges/SEW_HH_Charges_Scheme_26_27.pdf' },
+    { id: 'sst', name: 'South Staffs Water', kind: 'no', why: 'Its meter questions page says you can’t revert once a meter is in, even if you asked for it.', from: WEB, url: 'https://www.south-staffs-water.co.uk/household/my-water-meter/meters-faqs' },
+    { id: 'sww', name: 'South West Water', kind: 'yes', months: 24, later: 'one month after a metered bill covering use in those 24 months', warn: 'Not if you have a sprinkler or other automatic garden watering, a pool or pond over 10,000 litres that refills itself, a bath over 230 litres or a reverse osmosis unit (some water softeners).', url: 'https://www.southwestwater.co.uk/siteassets/documents/charges/household-charges/202627/sww-household-charges-scheme-2026-27.pdf' },
+    { id: 'sou', name: 'Southern Water', kind: 'no', why: 'Its whole area is officially short of water. Metered charges stay unless Southern itself decides otherwise.', url: 'https://www.southernwater.co.uk/media/a3yagef1/household-charges-scheme-2026-27.pdf' },
+    { id: 'tha', name: 'Thames Water', kind: 'yes', months: 12, later: 'one month after your second metered bill', warn: 'Not where metering is compulsory, or if you have a sprinkler, a pool or pond over 10,000 litres, a bath over 230 litres or a reverse osmosis unit. Its questions page says you can’t go back; section 7.2 of its 2026-27 scheme says you can.', from: 'its 2026-27 scheme and website', url: 'https://www.thameswater.co.uk/media-library/toecnx2l/charges-scheme-2026-27.pdf', url2: 'https://www.thameswater.co.uk/help/account-and-billing/understand-your-bill/value/frequently-asked-charges-questions', name1: 'Its 2026-27 scheme', name2: 'Its questions page' },
+    { id: 'uu', name: 'United Utilities', kind: 'yes', months: 24, warn: 'Homes that must have a meter can’t switch back: ones with a sprinkler, a pool or pond over 10,000 litres that refills itself, a bath over 230 litres, a high-use shower or a reverse osmosis unit, and some that were substantially altered, split or merged. Nor can a home that has switched back before.', from: 'its website and 2026-27 scheme', url: 'https://www.unitedutilities.com/faq/water-meters/after-the-meter-has-been-fitted-can-i-change-my-mind', url2: 'https://www.unitedutilities.com/globalassets/documents/pdf/household-charges-scheme.pdf', name1: 'Its switch-back answer', name2: 'Its 2026-27 scheme' },
+    { id: 'wel', name: 'Welsh Water (Dŵr Cymru)', kind: 'yes', months: 24, later: 'one month after the bills for your first 24 months', warn: 'Not if you have a pool that refills itself or automatic garden watering: those homes must have a meter. Nor if you have had a meter fitted before.', from: 'its website and 2026-27 scheme', url: 'https://contact.dwrcymru.com/en/online-services/request-to-revert-back-to-unmeasured-charges', url2: 'https://corporate.dwrcymru.com/-/media/project/files/page-documents/corporate/library/our-charges/scheme-of-charges/scheme-of-charges-2026-2027.ashx', name1: 'Its switch-back form', name2: 'Its 2026-27 scheme' },
+    { id: 'wes', name: 'Wessex Water', kind: 'yes', months: 24, later: '30 days after your bill at the end of year two', warn: 'Keep the meter the full two years or you lose its money-back guarantee. You can’t switch back at all if you use a sprinkler or automatic watering, top up a pool or pond over 10,000 litres automatically, or have asked for a meter here twice.', from: WEB, url: 'https://www.wessexwater.co.uk/water-meters/going-back-to-unmetered-charges' },
+    { id: 'yor', name: 'Yorkshire Water', kind: 'yes', months: 24, later: '28 days after the last bill for your first 24 months', warn: 'Don’t expect to if you have a sprinkler or a swimming pool: Yorkshire’s policy is to keep those homes on a meter. You can only switch back once.', from: 'its website and 2026-27 scheme', url: 'https://www.yorkshirewater.com/bill-account/water-meters/request-a-meter/', url2: 'https://www.yorkshirewater.com/media/bjcdy5ih/48694_yw_charges-scheme-book_26-27_accessible_aw.pdf', name1: 'Its meter page', name2: 'Its 2026-27 scheme' },
+    { id: 'ni', name: 'NI Water (Northern Ireland)', kind: 'none', from: WEB, url: 'https://www.niwater.com/about-us/news/ni-water-announce-2026-27-charges' },
+    { id: 'sco', name: 'Scottish Water', kind: 'yes', open: 'Its guide says you are entitled to go back to unmetered charges and must tell Scottish Water in writing. It gives no time limit. If you don’t own the home, you need the owner’s permission.', why: 'Its guide says people who choose a meter can go back if they ask in writing. It doesn’t say what happens if the meter wasn’t your choice.', from: 'its 2026-27 charges guide', url: 'https://www.scottishwater.co.uk/-/media/scottishwater/document-hub/your-home/charges/2026/your-charges-explained-2026-27.pdf' }
+  ];
+
+  function company(id) { for (var i = 0; i < C.length; i++) if (C[i].id === id) return C[i]; return null; }
+  function ms(iso) {
+    var m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(iso || '');
+    if (!m || +m[1] < 1990 || +m[1] > 2100) return null;
+    var t = Date.UTC(+m[1], +m[2] - 1, +m[3]);
+    return new Date(t).toISOString().slice(0, 10) === iso ? t : null;
+  }
+  /* The day before the anniversary; a day the month lacks clamps to its last day, so never later than the rule. */
+  function lastDay(iso, months) {
+    var p = iso.split('-'), y = +p[0], m = +p[1] - 1 + months, d = +p[2];
+    var len = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+    return new Date(Date.UTC(y, m, Math.min(d, len)) - 864e5).toISOString().slice(0, 10);
+  }
+  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  function long(iso) { var p = iso.split('-'); return +p[2] + ' ' + MONTHS[+p[1] - 1] + ' ' + p[0]; }
+
+  /* st: {c: company id, d: date fitted, w: me | firm | home}. today: YYYY-MM-DD.
+     Returns {status: yes|passed|no|ask|none|need, big, text, more?, until?, days?, law?}
+     big stays on screen over the form; text and more (the catch) sit under it. law: the general rule, not the company's own words. */
+  var CATCH = ' Read the catch below.';
+  function answer(st, today) {
+    var f = company(st.c);
+    if (!f) return { status: 'need', big: 'Pick your company', text: 'It is the name on your water bill.' };
+    if (f.kind === 'none') return { status: 'none', big: 'Nothing to switch', text: 'Household water charges are still deferred in Northern Ireland.' };
+    if (f.kind === 'no') return { status: 'no', big: 'No', text: f.why };
+    if (!f.months) return st.w === 'me' ? { status: 'yes', big: 'Yes, ask in writing', text: f.open } : { status: 'ask', big: 'Ask them now', text: f.why };
+    if (st.w === 'home') return { status: 'no', law: true, big: 'Don’t expect to', text: 'Moving into a metered home rarely gives a way back.' + ' The law makes one narrow exception.' + CATCH,
+      more: 'The law allows it within 12 months of metered charging starting, if the person who asked for the meter has left, neither they nor the new bill payer had asked for one before, someone who lived there then still does, and the usual conditions are met. A water-shortage metering programme or compulsory metering can remove this. Ask your company in writing.' };
+    /* Welsh Water's form also gives two years to people metered by its programme, counted from opting in. */
+    var welsh = st.w === 'firm' && f.id === 'wel';
+    if (st.w === 'firm' && !welsh) return { status: 'no', law: true, big: 'Assume not', text: 'The legal right to go back is for homes that asked for the meter. One the company fitted under a compulsory programme usually can’t be switched back. Ask it in writing if you were never told.' };
+    var fitted = ms(st.d) === null ? null : st.d;
+    if (!fitted) return { status: 'need', big: welsh ? 'Add the date you opted in' : 'Add the meter date', text: 'The time limit is counted from it.' };
+    if (fitted > today) return { status: 'need', big: 'Check the date', text: 'That date is in the future. Enter ' + (welsh ? 'the day you opted in.' : 'the day the meter was fitted.') };
+    var until = lastDay(fitted, f.months), days = Math.round((ms(until) - ms(today)) / 864e5);
+    var left = days === 0 ? 'that’s today' : days + (days === 1 ? ' day' : ' days') + ' left';
+    if (f.kind === 'ask') {
+      return { status: 'ask', big: 'Ask them now', until: until, days: days, more: f.why,
+        text: 'Its own documents don’t match. ' + (days < 0 ? '12 months from fitting ended on ' + long(until) + (f.long && today <= lastDay(fitted, f.long) ? ', but the longer period may still be open.' : ', so it may be too late.') : 'To be safe, ask by ' + long(until) + ' (' + left + ').') + CATCH };
+    }
+    if (days < 0) {
+      return { status: 'passed', big: (f.later && !welsh) || f.after ? 'Probably too late' : 'Too late', until: until, days: days, more: f.after || '',
+        text: f.months + ' months ended on ' + long(until) + '.' + (f.later && !welsh ? ' There is still time only if it is no more than ' + f.later + '.' : '') + (f.after ? ' One other route may help: read it below.' : '') };
+    }
+    return { status: 'yes', big: 'Yes, until ' + long(until), until: until, days: days, more: f.warn || '',
+      text: 'Ask by then: ' + left + '.' + (welsh ? ' Count from the date you opted in to metered billing.' : '') + (f.later && !welsh ? ' You may have longer: up to ' + f.later + '.' : '') + (f.warn ? CATCH : f.later ? '' : ' Ask in writing. The meter stays: only the way you are billed changes.') };
+  }
+
+  /* Where the rule came from and when it can change. After the charges year ends the page says so instead. */
+  function basis(f, today, a) {
+    if (!f || !f.url) return '';
+    if (a && a.law) return 'This is the general rule in the Water Industry Act, read 26 December 2026, not ' + f.name + '’s own words. ' + (today > ENDS ? 'It may have changed: check the company’s page too.' : 'Check the company’s page too.');
+    return today > ENDS ? 'These are the April 2026 to March 2027 rules, and that year has ended. Check the company’s page first.'
+      : 'From ' + (f.from || 'its 2026-27 charges scheme') + '. New rules can start 1 April 2027.';
+  }
+
+  /* The one or two source buttons: [address, words]. A general answer links the law first, then the company as the place to check. */
+  function sources(f, a) {
+    if (!f || !f.url) return [];
+    var own = [f.url, f.name1 || 'Company’s rule'];
+    return a && a.law ? [[LAW, 'The law: section 144A'], own] : f.url2 ? [own, [f.url2, f.name2]] : [own];
+  }
+  /* Two companies are listed by region: how to tell which one you are in (regions as named in their schemes). */
+  function regions(id) {
+    return /^aff/.test(id) ? 'East: Tendring, Essex. South East: Folkestone and Dover. Central: the rest.'
+      : /^ang/.test(id) ? 'Pick Hartlepool only if your home is there. It has its own charges scheme.' : '';
+  }
+
+  /* The message the visitor copies. */
+  var ASKED = { me: ' I asked for it.', firm: ' You fitted it; I did not ask for it.', home: ' It was already here when I moved in.' };
+  function message(st, today) {
+    var opted = st.c === 'wel' && st.w === 'firm';
+    var fact = opted ? ['I opted in to metered billing', ' on '] : ['I have a water meter', ', fitted on '];
+    return fact[0] + (ms(st.d) === null || st.d > today ? '' : fact[1] + long(st.d)) +
+      '.' + (opted ? '' : ASKED[st.w]) + ' Can I switch back to unmetered charges? If so, by what date must I ask, and what would stop me? If not, which rule says so? Please reply in writing.';
+  }
+
+  if (typeof module !== 'undefined') { module.exports = { message: message, sources: sources, regions: regions, LAW: LAW, READ: READ, ENDS: ENDS, basis: basis, EXAMPLE: EXAMPLE, COMPANIES: C, company: company, lastDay: lastDay, long: long, answer: answer }; return; }
+
+  var tool = document.getElementById('wm-tool');
+  if (!tool) return;
+  var today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/London' });
+  var state = copy(EXAMPLE), touched = false, mine = {}; /* mine: whether the company and the date are the visitor's */
+  function copy(o) { return { c: o.c, d: o.d, w: o.w }; }
+  function $(id) { return document.getElementById(id); }
+
+  /* Whether the answer is worked out from the date. */
+  function dated(f) { return !!f && !!f.months && f.kind !== 'none' && f.kind !== 'no' && (state.w === 'me' || (state.w === 'firm' && f.id === 'wel')); }
+  function heading(f) {
+    if (!touched) return 'Example: United Utilities, meter fitted 1 March 2026. Change to yours.';
+    if (!f) return 'Your answer';
+    if (!mine.c) return 'Still our example company, ' + f.name + ': pick yours.';
+    return dated(f) && !mine.d ? f.name + ': our example date, ' + long(state.d) + '. Add yours.' : f.name;
+  }
+  /* Half-typed: the last good answer stays and nothing is marked wrong until the visitor leaves the box or pauses. */
+  var waiting = 0;
+  function hold(ms) { clearTimeout(waiting); waiting = setTimeout(settle, ms); }
+  function settle() { if (waiting) { clearTimeout(waiting); waiting = 0; show(); } }
+  /* The box in use stays put on the screen when text above it changes length. */
+  function steady(draw) {
+    var f = document.activeElement, on = !!f && f !== document.body && tool.contains(f), was = on ? f.getBoundingClientRect().top : 0;
+    draw();
+    var by = on && f.getClientRects().length ? f.getBoundingClientRect().top - was : 0;
+    if (by) window.scrollBy({ top: by, behavior: 'instant' });
+  }
+  function dateFault() {
+    return $('wm-date').validity.badInput || (state.d && ms(state.d) === null) ? 'Pick a real date, like 1 March 2026.'
+      : state.d > today ? 'That date is in the future. Put the day it happened.' : '';
+  }
+  function show() { steady(draw); }
+  function draw() {
+    clearTimeout(waiting); waiting = 0;
+    var a = answer(state, today), f = company(state.c), example = !touched || !!f && (!mine.c || (dated(f) && !mine.d));
+    $('wm-for').textContent = heading(f);
+    $('wm-big').textContent = a.big;
+    $('wm-text').textContent = a.text;
+    $('wm-more').hidden = !a.more; $('wm-more-text').textContent = a.more || '';
+    var from = basis(f, today, a); $('wm-basis').textContent = from; $('wm-basis').hidden = !from;
+    var links = sources(f, a);
+    [$('wm-src'), $('wm-src2')].forEach(function (b, i) {
+      b.hidden = !links[i]; if (links[i]) { b.href = links[i][0]; b.textContent = links[i][1]; }
+    });
+    var where = regions(state.c); $('wm-region').textContent = where; $('wm-region').hidden = !where; $('wm-find').hidden = !!where;
+    $('wm-msg').textContent = message(touched && !mine.d ? { c: state.c, d: '', w: state.w } : state, today); /* our example date never goes into their message */
+    /* Northern Ireland has no household water charge, so there is no company to ask. */
+    $('wm-ask').hidden = $('wm-next').hidden = a.status === 'none';
+    $('wm-company').value = state.c;
+    if ($('wm-date').value !== state.d) $('wm-date').value = state.d;
+    var opted = state.w === 'firm' && state.c === 'wel', wrong = dateFault();
+    $('wm-dl').textContent = opted ? 'Date you opted in' : 'Date the meter was fitted';
+    $('wm-date-err').textContent = wrong; $('wm-date-err').hidden = !wrong; $('wm-date').setAttribute('aria-invalid', String(!!wrong));
+    var b = tool.querySelectorAll('.wm-chip');
+    for (var i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', String(b[i].getAttribute('data-v') === state.w));
+    $('results-json').textContent = JSON.stringify({ company: state.c, meter_date: state.d, who: state.w, example: example, status: a.status, answer: a.big, source: links.length ? links[0][0] : null, general_rule: !!a.law, ask_by: a.until || null, detail: a.text, 'catch': a.more || null, rules_read: READ, rules_year_ends: ENDS, rules_year_over: today > ENDS });
+  }
+  /* The hash (never sent to a server) lets a link or an assistant fill the tool in. */
+  function changed(typing) {
+    touched = true; $('wm-said').textContent = '';
+    history.replaceState(null, '', '#' + (mine.c ? 'company=' + state.c + '&' : '') + (mine.d && ms(state.d) !== null ? 'date=' + state.d + '&' : '') + 'who=' + state.w);
+    if (typing && dateFault()) hold(1200); else show();
+  }
+  function read() {
+    state = copy(EXAMPLE); touched = false; mine = {};
+    location.hash.slice(1).split('&').forEach(function (bit) {
+      var kv = bit.split('='), k = kv[0], v = kv[1];
+      if (k === 'company' && company(v)) { state.c = v; touched = mine.c = true; }
+      else if (k === 'date' && ms(v) !== null) { state.d = v; touched = mine.d = true; }
+      else if (k === 'who' && /^(me|firm|home)$/.test(v)) { state.w = v; touched = true; }
+    });
+  }
+  $('wm-company').addEventListener('change', function () { state.c = this.value; mine.c = true; changed(); });
+  function day() { if (state.d !== this.value) { state.d = this.value; mine.d = true; changed(true); } }
+  $('wm-date').addEventListener('input', day);
+  $('wm-date').addEventListener('change', day);
+  tool.addEventListener('focusout', function () { if (waiting) hold(200); }); // a beat, so a button being tapped does not move first
+  function tap(e) {
+    var b = e.target.closest ? e.target.closest('button') : null;
+    if (!b) return;
+    settle();
+    if (b.id === 'wm-reset') {
+      state = copy(EXAMPLE); touched = false; mine = {}; $('wm-said').textContent = $('wm-date').value = '';
+      history.replaceState(null, '', location.pathname + location.search); show();
+    } else if (b.classList.contains('wm-chip')) {
+      state.w = b.getAttribute('data-v'); changed();
+    } else if (b.id === 'wm-copy') {
+      var said = $('wm-said'), t = $('wm-msg').textContent, no = function () { said.textContent = 'Select the message and copy it.'; };
+      if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { said.textContent = 'Copied.'; }, no); else no();
+    }
+  }
+  tool.addEventListener('click', tap);
+  $('wm-ask').addEventListener('click', tap); // Copy message sits outside the tool box
+  window.addEventListener('hashchange', function () { read(); show(); });
+  /* The short answer sticks just under the site header, never behind it. */
+  function header() {
+    var h = document.querySelector('.lti-h');
+    if (h && h.getBoundingClientRect) tool.style.setProperty('--wm-hdr', Math.round(h.getBoundingClientRect().height) + 'px');
+  }
+  header(); window.addEventListener('resize', header); window.addEventListener('load', header);
+  read();
+  show();
+})();
+
+</script>
+<script>
+/* Only for this saved copy: a link you tap opens the page on lefttoit.com. Nothing runs until you tap. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="/"]');
+  if (a) a.href = 'https://lefttoit.com' + a.getAttribute('href');
+}, true);
+</script>
+</body>
+</html>

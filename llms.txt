@@ -93,6 +93,7 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 
 ## More free tools
 
+- [Private. And you can check.](https://lefttoit.com/private/): Private, and you can check: 14 checkers keep what you type on your device. Three ways to test it, and one-file copies to download.
 - [Free tools that do the sums](https://lefttoit.com/tools-directory/): Find Prompt maker, Sign-up bonuses, Easy wins and Flight delay money.
 - [Easy wins](https://lefttoit.com/easy/): Easy wins: codes and freebies that take 5 minutes (Airalo, Tapo, Myprotein, cashback sites, a free SIM, flight and train delay money). Paid links are marked Ad.
 - [Agile prices today](https://lefttoit.com/energy/agile-today/): Octopus Agile prices today: today's half-hourly prices for every region, the cheapest hours and the day's average. Plain data: [/energy/agile-today/today.json](https://lefttoit.com/energy/agile-today/today.json).

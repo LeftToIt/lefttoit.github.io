@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<!--
+  Leave now or wait? Phone and broadband exit cost. A copy from Left To It, saved 29 December 2026.
+
+  WHAT THIS IS
+  The working part of https://lefttoit.com/leave-or-stay/ in one file. The code that works out
+  your answer is the same, except one line we took out: it could load a list from our
+  site, and this checker does not use it. We left out the menu, the pictures,
+  the visit counter and any paid link.
+
+  HOW TO CHECK IT IS PRIVATE
+  1. Turn off your internet. Open this file. It still works.
+  2. Look at the line below that says Content-Security-Policy. The words
+     connect-src 'none' tell your browser to refuse any background send.
+  3. Give this file to an AI assistant you trust. Ask: "Does this file send
+     what I type anywhere?"
+
+  A link you tap still opens a website, as any link does.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://lefttoit.com/leave-or-stay/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leave now or wait? Phone and broadband exit cost (saved copy) | Left To It</title>
+<style>
+.ltp{margin:4px 0 2px}
+.ltp-q{display:block;font:600 12px/1.3 var(--lti-mono,"Plus Jakarta Sans",system-ui,sans-serif);letter-spacing:1px;text-transform:uppercase;margin:12px 0 6px;color:var(--lti-ink,#17161C)}
+.ltp-row{display:flex;flex-wrap:wrap;gap:8px}
+.ltp-tile{font:700 15px/1.15 var(--lti-sans,"Plus Jakarta Sans",sans-serif);border:2px solid var(--lti-ink,#17161C);border-radius:44px;padding:10px 14px;background:var(--lti-card,#fff);color:var(--lti-ink,#17161C);cursor:pointer;text-align:left}
+.ltp-tile small{display:block;font:600 12px/1.3 var(--lti-mono,"Plus Jakarta Sans",system-ui,sans-serif);margin-top:3px}
+.ltp-kid{border-radius:16px}
+.ltp-tile[aria-pressed="true"], .ltp-tile[aria-expanded="true"]{background:var(--lti-ink,#2E2B38);color:var(--lti-y,#FFD23F)}
+.ltp-soft{border-style:dashed}
+.ltp-tile:focus-visible, .ltp-change:focus-visible, .ltp-in:focus-visible{outline:3px solid var(--lti-ink,#17161C);outline-offset:2px}
+.ltp-box{position:relative;margin-top:10px;max-width:420px}
+.ltp-in{width:100%;font:600 17px var(--lti-sans,"Plus Jakarta Sans",sans-serif);padding:11px 12px;border:2px solid var(--lti-ink,#17161C);border-radius:14px;background:var(--lti-card,#fff);color:var(--lti-ink,#17161C)}
+.ltp-list{list-style:none;margin:6px 0 0;padding:4px;border:2px solid var(--lti-ink,#17161C);border-radius:14px;background:var(--lti-card,#fff)}
+.ltp-list li{padding:9px 10px;border-radius:10px;cursor:pointer;font-weight:700;color:var(--lti-ink,#17161C)}
+.ltp-list li[aria-selected="true"], .ltp-list li:hover{background:var(--lti-ink,#2E2B38);color:var(--lti-y,#FFD23F)}
+.ltp-list li.ltp-none, .ltp-list li.ltp-none:hover{cursor:default;font-weight:600;background:none;color:var(--lti-ink,#17161C)}
+.ltp-list li.ltp-soft{font-weight:600;border-top:1px dashed var(--lti-ink,#17161C);border-radius:0 0 10px 10px}
+.ltp-chosen{display:flex;align-items:center;gap:10px;font-size:18px;color:var(--lti-ink,#17161C)}
+.ltp-change{font:600 13px var(--lti-mono,"Plus Jakarta Sans",system-ui,sans-serif);background:none;border:0;border-bottom:2px solid var(--lti-ink,#17161C);padding:0;cursor:pointer;color:var(--lti-ink,#17161C)}
+.ltp-help{font-size:14px;margin-top:8px;color:var(--lti-ink,#17161C)}
+.ltp-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+html{-webkit-tap-highlight-color:transparent;background:#FFD23F}
+body{background:#FFD23F;color:#17161C;font:500 17px/1.45 "Plus Jakarta Sans",system-ui,sans-serif;margin:0}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+main{max-width:680px;margin:0 auto;padding:12px 16px 64px}
+h1{font:800 clamp(30px,8vw,52px)/1.08 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:-.5px;margin:4px 0}
+h2, h3{font:800 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:28px 0 8px}
+p{margin:8px 0}
+a{color:#17161C;font-weight:700}
+.trust{font-size:14px;margin:0 0 10px}
+.card{background:#fff;border:2px solid #17161C;border-radius:22px;box-shadow:0 5px 0 #17161C;padding:14px;margin:0 0 20px}
+.verdict{background:#fff;border:2px solid #17161C;border-radius:18px;box-shadow:0 4px 0 #17161C;padding:10px 14px;margin:0 0 14px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0 8px}
+.opt{border:2px solid #17161C;border-radius:14px;padding:8px 6px;text-align:center;line-height:1.25;background:#FFF5CF;color:#17161C}
+.opt span{display:block}
+.opt .nm{font-weight:800;font-size:16px}
+.opt .amt{font-weight:800;font-size:20px;font-variant-numeric:tabular-nums}
+.opt .cap{font-weight:800;font-size:14px}
+.opt.even .amt{font-size:clamp(15px,4.8vw,20px);line-height:25px}
+.opt.win{background:#11692C;border-color:#11692C;color:#fff}
+.opt.lose{background:#fff;border-color:#B00020}
+.opt.lose .cap{color:#B00020}
+.verdict p{margin:0}
+.lbar{position:sticky;bottom:8px;z-index:5;margin:14px 0 0;padding:10px 12px;border-radius:14px;background:#2E2B38;color:#FFD23F;font-weight:800;font-size:15px;line-height:1.3;text-align:center}
+main button, main input, main select{scroll-margin-bottom:76px}
+@media(max-height:480px){
+.lbar{position:static}
+}
+.lbar span{display:block;overflow-wrap:anywhere}
+.lbar.off{visibility:hidden}
+#lv-calrow[hidden], #nx-ad[hidden]{display:none!important}
+#lv-tag{font-size:14px;line-height:1.3}
+#lv-big{font-weight:800;font-size:clamp(22px,7.1vw,30px);line-height:1.15;letter-spacing:-.3px;min-height:1.15em}
+#lv-sub{font-weight:700;font-size:16px;line-height:1.3;min-height:2.6em}
+#lv-exit{font-size:14px;line-height:1.3;min-height:2.6em}
+#nx-do{font-weight:800}
+.btn, .ltp-tile{font:800 15px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;color:#17161C;border:0;border-radius:999px;min-height:48px;padding:10px 18px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(#FFD23F,#FFD23F) #FFD23F;box-shadow:inset 0 0 0 1px #8a6d0a,0 4px 0 #8a6d0a;transition:transform .12s}
+.btn:active, .ltp-tile:active{transform:translateY(3px)}
+.ltp-tile[aria-pressed="true"], .btn[aria-pressed="true"]{color:#FFD23F;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;box-shadow:inset 0 0 0 1px #17161C,0 4px 0 #17161C}
+.trs{width:48px;min-width:48px;height:48px;padding:0;font-size:22px}
+.svc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 48px;gap:8px;margin:0 0 12px}
+.ltp-q, label, summary{font:700 15px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;text-transform:none;letter-spacing:0}
+.ltp-row{gap:10px 8px;margin-bottom:6px}
+.ltp-row .ltp-other{display:none}
+.f{margin:12px 0 0;min-width:0}
+.f label{display:block;margin:0 0 5px}
+.f small{display:block;font-size:14px;line-height:1.3;margin-top:4px;min-height:1.3em}
+.two .f small{min-height:2.6em}
+.f small.err{color:#B00020;font-weight:800}
+input[aria-invalid=true]{border-color:#B00020;box-shadow:0 0 0 2px #B00020}
+.f input, .f select, .tick{scroll-margin-bottom:96px}
+input[type=number], input[type=date], select{width:100%;min-width:0;height:48px;font:700 16px "Plus Jakarta Sans",system-ui,sans-serif;color:#17161C;background:#FFF5CF;border:2px solid #17161C;border-radius:14px;padding:0 12px}
+input[type=date]{-webkit-appearance:none;appearance:none;display:block}
+select{-webkit-appearance:none;appearance:none;padding-right:34px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23111' stroke-width='2.5'/%3E%3C/svg%3E") no-repeat right 12px center #FFF5CF}
+.two{display:grid;grid-template-columns:1fr 1fr;column-gap:10px;align-items:start}
+.two .f label{min-height:2.6em;display:flex;align-items:flex-end}
+.tick{display:flex;gap:10px;align-items:center;min-height:48px;margin-top:12px;font-weight:600}
+.tick input{width:26px;height:26px;flex:none;accent-color:#17161C;margin:0}
+:focus-visible{outline:3px solid #17161C;outline-offset:2px}
+details.fold{background:#FFD23F;border-top:2px solid #17161C;margin:14px 0 0}
+details.fold summary{list-style:none;cursor:pointer;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 10px}
+details.fold summary::-webkit-details-marker{display:none}
+details.fold summary::after{content:"+";font:800 22px/1 "Plus Jakarta Sans",system-ui,sans-serif}
+details.fold[open] summary::after{content:"\2212"}
+details.fold>p, details.fold>.two, details.fold>.f, details.fold>.tick, details.fold>ul{margin-left:10px;margin-right:10px}
+details.fold{padding-bottom:1px}
+.tots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 12px}
+.tots div{border:2px solid #17161C;border-radius:18px;padding:12px 10px;text-align:center;background:#FFF5CF}
+.tots span{display:block;font-size:14px;line-height:1.3}
+.tots em{display:block;font:800 14px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:#11692C}
+.tots b{display:block;font-size:clamp(18px,5.7vw,24px);line-height:1.3;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ul{padding-left:20px}
+li{margin:0 0 8px}
+.acts{display:flex;flex-wrap:wrap;gap:12px 8px;align-items:center;margin:12px 0}
+.acts a:not(.btn){display:inline-flex;align-items:center;min-height:48px}
+.prompt{background:#fff;border:2px solid #17161C;border-radius:14px;padding:12px;font:500 15px/1.5 ui-monospace,monospace}
+#sources li a{display:inline-block;padding:11px 0}
+#sources li span{font-size:14px}
+.say{font-size:14px;min-height:1.45em;margin:4px 0}
+@media (max-width:359px){
+.svc{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) 48px}
+.svc .btn:not(.trs){padding:10px 4px;font-size:14px}
+.tots div{padding:12px 6px}
+}
+@media (prefers-reduced-motion:reduce){
+.btn, .ltp-tile{transition:none}
+}
+:root{--lti-y:#FFD23F;--lti-ink:#17161C;--lti-card:#FFFFFF;--lti-cream:#FFF5CF;--lti-dim:#F5C22B;--lti-soft:#4D4000;--lti-brake:#B3261A;
+ --lti-disp:"Plus Jakarta Sans","Arial Narrow",Impact,sans-serif;--lti-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--lti-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+ --lti-w:1180px;--lti-pad:clamp(16px,4vw,40px)}
+html{scroll-padding-top:84px}
+@media(max-width:900px){
+html{scroll-padding-top:116px}
+}
+:root{--lti-ease:cubic-bezier(.2,.8,.2,1);--lti-fast:150ms;--lti-med:220ms}
+html{-webkit-tap-highlight-color:transparent}
+::view-transition-old(root), ::view-transition-new(root){animation-duration:180ms;animation-timing-function:var(--lti-ease)}
+main a, main button, main summary{transition:background-color var(--lti-fast) var(--lti-ease),color var(--lti-fast) var(--lti-ease),border-color var(--lti-fast) var(--lti-ease),box-shadow var(--lti-fast) var(--lti-ease),transform var(--lti-fast) var(--lti-ease),opacity var(--lti-fast) var(--lti-ease)}
+.btn, .copy, main button{touch-action:manipulation}
+.btn:active, .copy:active, main button:active{transform:scale(.96)}
+@media (hover:hover){
+a.card:hover{transform:translateY(-2px)}
+}
+a.card:active{transform:translateY(1px) scale(.99)}
+main button.ok{animation:lti-pop 260ms var(--lti-ease)}
+:root{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow-y:clip;transition:block-size var(--lti-med) var(--lti-ease),content-visibility var(--lti-med) allow-discrete}
+details[open]::details-content{block-size:auto}
+summary::after, summary::marker{transition:transform var(--lti-med) var(--lti-ease)}
+main :focus-visible{transition:outline-offset var(--lti-fast) var(--lti-ease)}
+@media (prefers-reduced-motion:reduce){
+*, *::before, *::after, ::details-content{transition-duration:0s !important;animation-duration:0s !important;animation-iteration-count:1 !important}
+.btn:active, main button:active, a.card:active{transform:none}
+}
+:root{color-scheme:only light}
+@media(max-width:600px){
+main:has(>.lti-adnote)>h1{font-size:clamp(28px,8vw,36px)}
+}
+main .copy button{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:44px}
+.lti-tl{position:relative;margin:8px 0 24px}
+.lti-steps{list-style:none;margin:0;padding:0 0 0 30px;position:relative}
+.lti-steps::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:3px;border-radius:2px;background:rgba(0,0,0,.18)}
+.lti-step{position:relative;margin:0 0 22px}
+.lti-step::before{content:"";position:absolute;box-sizing:border-box;left:-28px;top:6px;width:16px;height:16px;border-radius:50%;background:#FFD23F;border:3px solid #17161C;z-index:2}
+.lti-step.in::before, html:not(.lti-tljs) .lti-step::before{background:#2E2B38}
+.lti-steplbl{font:800 14px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.5px;margin:0 0 8px;color:#4D4000}
+.lti-step>section.card{margin-top:0;margin-bottom:0}
+.lti-step h3{font:800 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 10px;letter-spacing:-.3px}
+@media(max-width:600px){
+.lti-steps{padding-left:26px}
+.lti-steps::before{left:7px}
+.lti-step::before{left:-26px}
+}
+html body main a.btn, html body main .copy .bar button{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  color:#17161C;text-decoration:none;font-family:Plus Jakarta Sans,system-ui,sans-serif;font-weight:800;border:0;border-radius:16px;min-height:44px;
+  padding:10px 16px;box-sizing:border-box;cursor:pointer;line-height:1.15;vertical-align:middle;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  transition:transform .12s,box-shadow .12s;margin-bottom:5px}
+html body main a.btn::after, html body main .copy .bar button::after{content:"";position:absolute;left:10%;right:10%;top:4px;height:40%;border-radius:999px;
+  background:none;pointer-events:none}
+html body main a.btn:active, html body main .copy .bar button:active{transform:translateY(4px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+@media (prefers-reduced-motion:reduce){
+html body main a, html body main button{transition:none}
+}
+html body main details.fold>summary{display:flex;align-items:center;gap:10px;list-style:none;min-height:44px}
+html body main details.fold>summary::-webkit-details-marker{display:none}
+html body main details.fold>summary::before{content:"+";flex:0 0 auto;font:800 22px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.fold[open]>summary::before{content:"\2212"}
+html body main details.fold>summary h2{margin:0;font-size:22px;line-height:1.1}
+html body main .copy .bar button{font-size:15px}
+html body main .ltp-tile, html body main button.pick, html body main button.size{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C;border:0;border-radius:16px;min-height:44px;padding:10px 14px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  font-weight:800;margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main .ltp-tile:active, html body main button.pick:active, html body main button.size:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+html body main .ltp-tile[aria-pressed="true"], html body main .ltp-tile[aria-expanded="true"], html body main button.pick[aria-pressed="true"], html body main button.size[aria-pressed="true"], html body main button.pick.on{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c))}
+html body main .ltp-tile.ltp-soft{--c:#fff;--c2:#fff;--c3:#999;background:#fff;border:2px dashed #17161C;box-shadow:0 4px 0 #17161C}
+html body main button.pick small{color:inherit;opacity:.8}
+html body main form.card>button:not([class]), html body main button.copy, html body main button.try, html body main .how>button[role=tab]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;
+  padding:10px 16px;font-weight:800;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
+  margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main form.card>button:not([class]):active, html body main button.copy:active, html body main button.try:active, html body main .how>button[role=tab]:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
+html body main .how>button[role=tab][aria-selected="true"]{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main .ltp-change{border:2.5px solid #17161C!important;border-radius:16px!important;background:#fff!important;color:#17161C!important;box-shadow:0 4px 0 #17161C!important;
+  min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:8px 14px;font-weight:800;text-decoration:none;margin-bottom:6px}
+html body main .ltp-change:active{transform:translateY(3px);box-shadow:0 1px 0 #17161C!important}
+html body main .ltp-change, html body main .ltp-tile.ltp-soft{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;display:inline-flex;align-items:center;justify-content:center;
+  color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;padding:10px 16px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
+  margin-bottom:6px;list-style:none;transition:transform .12s,box-shadow .12s}
+html body main .ltp-change:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
+html body main details.fold, html body main details.more:not(.aifoot){background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;
+  padding:0!important;margin:0!important}
+html body main details.fold:last-of-type, html body main details.more:not(.aifoot):last-of-type{border-bottom:2.5px solid #17161C!important}
+html body main details.fold>summary, html body main details.more:not(.aifoot)>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;
+  list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.fold>summary::-webkit-details-marker, html body main details.more:not(.aifoot)>summary::-webkit-details-marker{display:none}
+html body main details.fold>summary::before, html body main details.fold>summary h2::after, html body main details.fold>summary h2::before, html body main details.more:not(.aifoot)>summary::before{content:none!important;display:none!important}
+html body main details.fold>summary::after, html body main details.more:not(.aifoot)>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.fold[open]>summary::after, html body main details.more:not(.aifoot)[open]>summary::after{content:"\2212"}
+html body main details.fold>summary h2{margin:0}
+html body main details.fold[open], html body main details.more:not(.aifoot)[open]{padding-bottom:14px!important}
+html body main button[data-set]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;margin-bottom:8px}
+html body main button[data-set][aria-pressed="true"]{--c:#2E2B38;--c2:#5c5c5c;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main details.help{background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-bottom:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:10px 0!important}
+html body main details.help>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.help>summary::-webkit-details-marker{display:none}
+html body main details.help>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.help[open]>summary::after{content:"\2212"}
+html body main details.help[open]{padding-bottom:14px!important}
+@media (max-width:560px){
+html body main .how{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:8px}
+html body main .how>button[role=tab]{width:100%!important;max-width:none!important}
+}
+@media (scripting:none){
+html body main :is(button.lti-prompt-all,.copy .bar button,button[data-lti-copy]):not(#_){display:none!important}
+}
+html body main a.g{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;border:0!important;color:#17161C!important;text-decoration:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;border-radius:18px!important;margin-bottom:10px}
+[id]{scroll-margin-top:calc(var(--lti-hdr,64px) + 16px)}
+html body{font-family:var(--lti-sans);background-color:var(--lti-y);margin:0}
+html body main h1{font-family:var(--lti-sans)!important;font-weight:800!important;text-transform:none!important;letter-spacing:-.02em!important;
+  font-size:clamp(30px,2.4vw + 21px,52px)!important;line-height:1.08!important}
+html body main h2{text-transform:none!important}
+html body main details:not(.lti-showall)>summary{display:flex!important;align-items:center;
+  justify-content:space-between;gap:12px;min-height:44px;list-style:none!important;cursor:pointer;font-weight:800}
+html body main details:not(.lti-showall)>summary::-webkit-details-marker{display:none}
+html body main details:not(.lti-showall)>summary::after{content:"+"!important;display:block!important;
+  flex:none;margin-left:auto;width:24px;text-align:center;font:800 26px/1 var(--lti-sans)!important;position:static!important;transform:none!important;
+  border:0!important;background:none!important;box-shadow:none!important;height:auto!important}
+html body main details:not(.lti-showall)[open]>summary::after{content:"\2212"!important}
+html body main select, html body main input:is([type=text],[type=number],[type=email],[type=tel],[type=month],:not([type])):not([role=combobox]):not(#pmx):not([inputmode=numeric][min="1"][max="90"]){-webkit-appearance:none!important;appearance:none!important;border:2px solid #17161C!important;border-radius:14px!important;color:#17161C!important;
+  font:600 17px/1.2 var(--lti-sans)!important;min-height:48px;padding:10px 12px!important;box-sizing:border-box}
+html body main select{padding-right:42px!important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 9l7 7 7-7' fill='none' stroke='%23111' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center/16px #FFF5CF!important;cursor:pointer}
+html body main a.g{--c:#2E2B38!important;--c2:#2E2B38!important;--c3:#17161C!important;
+ background:linear-gradient(#2E2B38,#2E2B38) #2E2B38!important;
+ color:#FFD23F!important;border:0!important;border-radius:18px!important;
+ box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important}
+html body main a.g span:not(.chip){color:#f2f2f2!important}
+html body main a.g b, html body main a.g h2, html body main a.g h3{color:#FFD23F!important}
+html body main a.g:focus-visible{outline:3px solid #17161C!important;outline-offset:3px}
+:where(main a:not([class])){color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+html body main :is(.ez-act,.bar,.lti-next,.lr-row,.lti-codebar){align-items:center}
+html body main a.g b{text-transform:none!important}
+html body main>a.btn+a.btn{margin-left:10px!important}
+html body main :is(.copy,.promptbox,.ag-prompt,pre)+:is(button.copy,button.ag-btn){margin-top:14px!important}
+html body main p.next.next{display:block!important;line-height:1.9}
+html body main p.next.next>a{display:inline-flex!important;width:auto!important;margin:2px 4px 10px!important;vertical-align:middle}
+html body main .how:has(>button[role=tab]){gap:8px!important;border:0!important;border-radius:0!important;overflow:visible!important}
+html body main p.next.next{margin-bottom:20px}
+html body main details>summary:has(>b:first-child){justify-content:flex-start!important;gap:4px}
+html body main details>summary:has(>b:first-child)::after{margin-left:auto!important}
+html body main :is(.copy,.lti-action)+p{margin-top:16px!important}
+html body main :is(.three3,.three){gap:12px!important}
+html body main :is(.size,.how,.checks) span.t{padding-left:7px!important;padding-right:7px!important}
+html body main :is(a.l,div.l){margin-bottom:12px}
+html body main p:has(+.card.faq){margin-bottom:18px!important}
+html body main ol.rank{gap:12px!important}
+html body main input[name=need_custom]{margin-right:8px}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto!important}
+}
+html body main :is(p,li,dd,blockquote){overflow-wrap:break-word}
+html body main :is(.lti-ai-opens,.lti-ai-br)[hidden]{display:none!important}
+html:root body main :is(.lti-ai-chip.lti-ai-chip,.pmkind.pmkind,.hq-who.hq-who)[data-kind][aria-pressed]::before{content:none!important}
+html:root body main button[data-kind][aria-pressed=true] small::before{content:"";display:inline-block;width:13px;height:13px;margin:0 5px 0 0;vertical-align:-1px;background:currentColor;-webkit-mask:var(--lti-tk) center/contain no-repeat;mask:var(--lti-tk) center/contain no-repeat;--lti-tk:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+@media(max-width:350px){
+html:root body main :is(.pmkinds,.hq-whos){display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+}
+:root{--hl-ink:#17161C;--hl-slate:#2E2B38;--hl-slate2:#3D394A;--hl-sun:#FFD23F;--hl-cream:#FFF5CF;--hl-tile:#FFECAA;--hl-on:#F4EDD6;--hl-soft:#3A3000;--hl-ring:inset 0 0 0 2.5px var(--hl-ink);--hl-lip:0 4px 0 var(--hl-ink);--hl-spring:cubic-bezier(.34,1.56,.64,1);
+--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.95'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip):not(.black,.next,.lti-gbox,.lti-gbox *){background:var(--hl-cream);border:3px solid var(--hl-ink)!important;border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main .card :is(.lvl,tr){background:#fff}
+html :is(body,#hl#hl) main .strip div{border-color:#E5D9A8}
+html :is(body,#hl#hl) main :is(.ac-res,.lti-panel,.lti-ask,.hq-out,.card.black,.card.next){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.lti-ghost,.lti-prompt-all,.lti-v2task,a.g,.lti-showall>summary,.hq-share,button.showall):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-tile),var(--hl-tile))!important;color:var(--hl-ink)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g) :is(b,span,em):not(.chip){color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a){transition:transform .22s var(--hl-spring),box-shadow .12s}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a):active{transform:translateY(3px);transition-duration:.05s}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{content:""!important;box-sizing:border-box;flex:none;width:34px!important;height:34px!important;margin:0 2px 4px auto!important;border-radius:50%;box-shadow:var(--hl-ring),0 3px 0 var(--hl-ink)!important;transform:none!important;rotate:none;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M17 11.500v11M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))[open]>summary::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main :is(.card,.lti-v2card,.lti-gbox,.lti-ask){--fold:var(--hl-sun)}
+html :is(body,#hl#hl) main details>summary>span[aria-hidden=true]:last-child:not(.lti-ico){display:none}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.dr-top,.lti-receipt,.lv-bar,.wn-row,div.l,table.static){background-color:var(--hl-cream)}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.lv-bar,.pmacts,.sl-acts){box-shadow:0 -3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main .best:has(>.simwinner){row-gap:0}
+@media (min-width:860px){
+html :is(body,#hl#hl) main .best:has(>.simwinner)::before{height:170px;margin-top:0}
+}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main *{transition:none!important}
+}
+:root{--hl-tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.ac-chip,.copy .bar button,.lti-copy,.lti-ghost,.lti-prompt-all,.lti-next a,.lti-ai-chip,nav.lti-onpage a,.lti-showall>summary,button.showall,.hq-share,button[type=submit]):not(#hl){border-radius:999px!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g):not(#hl){border-radius:18px}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.lti-copy,.lti-next a:first-of-type):not(.lti-ghost,.lti-reset,[aria-pressed],[aria-current],.on,.is-on,#hl){background:var(--hl-gl),linear-gradient(var(--hl-sun),var(--hl-sun))!important;color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip,.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.lti-ai-rows):not(.black,.next,.lti-gbox,.lti-gbox *){background-color:#fff}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{--fold:var(--hl-sun);width:25px!important;height:25px!important;box-shadow:var(--hl-ring),0 2px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ai-chip,.ac-chip,.btn)[aria-pressed=true]:not(:where(#energy-house *))::before{content:"";flex:none;display:inline-block;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is([class*="-chip"],.pmbtn,.pick,.size,.sl-btn,.ltp-tile,.how button,.opts button):is([aria-pressed=true],[aria-checked=true]):not(.lti-ai-chip,.ac-chip,:where(#energy-house *))::before{content:"";flex:none;display:inline-block;position:static;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is(.dk,.sl-dark,button.copy,.go,.lti-freetools a.lti-bk,.cd-btn,.wm-btn,button.lti-share.lti-bk):not([aria-pressed=true],[aria-current],.on,.is-on,:where(#energy-house *)) :is(b,span,em,small,i):not(.chip){color:var(--hl-ink)!important}
+:root{--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(7 3.5) scale(.773)' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(button,a,label,summary):is([aria-pressed=true],[aria-checked=true],.on):not(:where(#energy-house *)){animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main details[open]:not(:where(#energy-house *))>summary::after{animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main .lti-step>.card+.card{margin-top:23px}
+html :is(body,#hl#hl) main :is(input,textarea):not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :focus-visible:not(:where(#energy-house *)){outline:3px solid var(--hl-ink);outline-offset:4px}
+html :is(body,#hl#hl) main :is(.lti-gbox,.lti-ask,.ac-res,.card.black,.card.next) :focus-visible:not(:where(#energy-house *)){outline-color:var(--hl-sun)}
+html :is(body,#hl#hl) main :is([class$="-opts"],.opts,.dr-grid,.dr-row,.tregs,.ltp-row,.hq-wants,.hq-list,.pmtasks,.pmgrps,.pmwhos,.tabs.routes,.sizes,.how,.sl-whos,.sl-by,.wn-nets):not(:where(#energy-house *)){row-gap:14px!important}
+html :is(body,#hl#hl) main ol.rank{row-gap:18px}
+html :is(body,#hl#hl) main :is(.ac-res,.rx-res){margin-bottom:23px}
+html :is(body,#hl#hl) main>.card+.card{margin-top:23px}
+html :is(body,#hl#hl) main .two{row-gap:23px}
+html :is(body,#hl#hl) main :is(.hq-reset,.lv-round):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main ol.rank{row-gap:20px!important}
+html :is(body,#hl#hl) main .checker>.best+.others{margin-top:26px!important}
+html :is(body,#hl#hl) main .lti-step>.card+.card{margin-top:26px!important}
+html :is(body,#hl#hl) main .card>p+h2{margin-top:18px}
+:root{--hl-knob:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 13' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/svg%3E");
+--hl-ticked:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFD23F' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+--hl-plus:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%2317161C' stroke-width='3.6' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;height:48px;margin:0;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;cursor:pointer;touch-action:pan-y;--hl-at:var(--p,var(--at,0%))}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-runnable-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-progress{background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;box-sizing:border-box;width:36px;height:36px;margin-top:-12px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-thumb{box-sizing:border-box;width:36px;height:36px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-webkit-slider-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-moz-range-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:-2px;border-radius:14px}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-webkit-slider-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-moz-range-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;box-sizing:border-box;flex:none;width:30px;height:30px;min-height:0;margin:0 12px 3px 0;padding:0;border:2.5px solid var(--hl-ink);border-radius:10px;background:#fff;box-shadow:0 3px 0 var(--hl-ink);vertical-align:middle;cursor:pointer}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)){border-radius:50%}
+html :is(body,#hl#hl) main input[type=checkbox]:not(:where(#energy-house *)):checked{background:var(--hl-ticked) center/20px 20px no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)):checked{background:radial-gradient(circle,var(--hl-sun) 5.5px,transparent 6px) center/100% 100% no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main label:has(>input:is([type=checkbox],[type=radio])):not(:where(#energy-house *)){cursor:pointer;min-height:44px;gap:0}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *),[role=combobox]){border:2.5px solid var(--hl-ink)!important;border-radius:14px;background-color:var(--hl-cream)!important;color:var(--hl-ink);min-height:48px;font-weight:700}
+html :is(body,#hl#hl) main select:not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;padding-right:42px;background:var(--hl-plus) right 11px center/21px 21px no-repeat var(--hl-cream)!important;box-shadow:var(--hl-lip)!important;margin-bottom:4px;text-overflow:ellipsis;cursor:pointer}
+html :is(body,#hl#hl) main select:not(:where(#energy-house *),:disabled):active{transform:translateY(3px);box-shadow:0 1px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main input:not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :is(select,input:not([type=range])):not(:where(#energy-house *)):disabled{border-style:dashed!important;background-color:transparent!important;box-shadow:none!important;color:#544500;cursor:default;-webkit-text-fill-color:currentColor;opacity:1}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled{cursor:default}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-runnable-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main :is(.lti-gbox,.black,.lti-ask) :is(input,select):focus-visible{outline-color:var(--hl-sun)}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main input{animation:none!important}
+html :is(body,#hl#hl) main input[type=range]::-webkit-slider-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-webkit-slider-thumb{transform:none!important}
+html :is(body,#hl#hl) main input[type=range]::-moz-range-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-moz-range-thumb{transform:none!important}
+}
+html :is(body,#hl#hl) main :is(.btn.trs,.rx-reset):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl){gap:6px}
+html :is(body,#hl#hl) main p.verdict:not(#hl), html :is(body,#hl#hl) main p.verdict:not(#hl) :is(b,strong,em,span){color:var(--hl-ink)}
+@media(max-width:430px){
+html :is(body,#hl#hl) main button.ltp-tile[data-bcx]:not(#hl):not(#hm){padding-left:3px!important;padding-right:3px!important;font-size:13px!important}
+}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl):not(#hm){gap:8px}
+html :is(body,#hl#hl) main .size:not(#hl):not(#hm){height:auto;min-height:62px;padding-top:10px;padding-bottom:10px}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main:not(.lti):not(:where(.eh-main)){max-width:1140px!important;width:auto;padding-left:20px!important;padding-right:20px!important;box-sizing:border-box;margin-left:auto!important;margin-right:auto!important}
+html :is(body,#hl#hl) main .below{max-width:none!important}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page){display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(11,auto) 1fr;column-gap:28px;align-items:start}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>*{grid-column:1/-1;min-width:0}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(p,h1,ul,ol,.lti-mf):not(.lti-tl~*,.sk-fold~*,.sk-group~*,.lti-ask~*,section~*){grid-column:1/span 3}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(.lti-ask,.lti-follow-box,.card.ad,.lti-facts,a.g){grid-column:span 3;align-self:stretch}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(14,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>:is(h1,.lti-next){grid-column:1/-1}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>h1+*{grid-column:1;grid-row:2/span 14}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto) 1fr;column-gap:44px;align-items:start}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>:first-child{grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .below{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main .below>*{min-width:0;grid-column:1/-1}
+html :is(body,#hl#hl) main .below>.fold{grid-column:auto;max-width:none}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure)){grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure))~.fold{grid-column:2}
+html :is(body,#hl#hl) main:has(>.ez), html :is(body,#hl#hl) main>div:has(>.ez){display:flex;flex-wrap:wrap;column-gap:24px;align-items:stretch}
+html :is(body,#hl#hl) main:has(>.ez)>*, html :is(body,#hl#hl) main>div:has(>.ez)>*{flex:1 1 100%;min-width:0}
+html :is(body,#hl#hl) main:has(>.codebox){display:flex;flex-wrap:wrap;column-gap:28px;align-items:flex-start}
+html :is(body,#hl#hl) main:has(>.codebox)>*{flex:1 1 100%;min-width:0;box-sizing:border-box}
+html :is(body,#hl#hl) main:has(>.rx-res){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(12,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:has(>.rx-res)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>.rx-res)>:is(h1,.lti-next){grid-column:1/-1}
+}
+main .copy .bar>span, main form .label, main label.label, main details.opt>summary, main details.how>summary, main .ltp-q, main .ltp-change, main button.size small, main .kind{font-size:14px!important}
+main .card.next :is(p,ul)+:is(a,button,.btn,.lti-btn), main .card.next p+p:has(>:is(a.btn,.lti-btn,button)){margin-top:16px}
+html :is(body,#hl#hl) main .lti-steplbl{margin:0 0 12px}
+html :is(body,#hl#hl) main>h2, html :is(body,#hl#hl) main section>h2{margin-bottom:16px}
+html :is(body,#hl#hl) main details+h2, html :is(body,#hl#hl) main details+:is(section,div)>h2:first-child{margin-top:32px}
+html :is(body,#hl#hl) main :is(.lti-cal,.nextline) br+a{margin-top:14px}
+
+/* Only for this saved copy */
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0}
+main{max-width:760px!important;margin:0 auto!important;padding:16px!important}
+main .lti-pich{margin-bottom:14px}
+.copy-note{background:#17161C;color:#fff;padding:14px 16px;font:600 16px/1.45 system-ui,sans-serif}
+.copy-note div{max-width:728px;margin:auto}.copy-note a{color:#FFD23F}.copy-note p{margin:4px 0 0;font-weight:400}
+[id$="-share"],.lti-toonpause,.lti-picp,#results-json{display:none!important}
+</style>
+</head>
+<body>
+<div class="copy-note"><div>Your own copy. It works with the internet off.<p>Saved 29 December 2026. Rules and prices change: <a href="https://lefttoit.com/leave-or-stay/" rel="noopener noreferrer">get the latest</a>.</p></div></div>
+<main id="main">
+<h1>Leave now or wait?</h1>
+<p class="trust">Free. We don’t want your data. Prices read 22 Dec 2026.</p>
+<div aria-live="polite" class="verdict" id="lv-box"><p id="lv-tag">Example: change to yours</p><p id="lv-big">Best: stay</p><p id="lv-sub">Staying saves you about £53. Switch when your contract ends.</p>
+<div class="pick"><div class="opt lose" id="op-l"><span class="nm">Leave now</span><span class="amt" id="op-l-amt">£237.12</span><span class="cap" id="op-l-cap">£53 more</span></div><div class="opt win" id="op-s"><span class="nm">Stay</span><span class="amt" id="op-s-amt">£184.50</span><span class="cap" id="op-s-cap">✓ Best</span></div></div>
+<p id="lv-exit">Cost to contract end. Exit fee now: about £177.</p></div>
+<div class="lti-tl"><ol class="lti-steps"><li class="lti-step"><p class="lti-steplbl">1. Your contract</p>
+<form aria-label="Exit cost checker" class="card" data-lti-action="" id="lf" novalidate="">
+<div aria-label="Service" class="svc" role="group"><button aria-pressed="true" class="btn" data-svc="mobile" type="button">Mobile</button><button aria-pressed="false" class="btn" data-svc="broadband" type="button">Broadband</button><button aria-label="Reset" class="btn trs" id="lf-reset" title="Reset" type="button">↺</button></div>
+<div id="lf-who"></div>
+
+<div class="f" id="w-eeplan"><label for="lf-eeplan">Your EE plan</label><select id="lf-eeplan"><option value="sim">SIM only</option><option value="phone">Phone included</option></select></div><div class="f" hidden="" id="w-o2plan"><label for="lf-o2plan">Your O2 plan</label><select aria-describedby="h-o2plan" id="lf-o2plan"><option value="sim">SIM only or one bill</option><option value="refresh">O2 Refresh</option><option value="data">Data or smartwatch</option><option value="datarefresh">Refresh data/watch</option></select><small id="h-o2plan">O2 Refresh bills the device separately from airtime.</small></div><div class="f" hidden="" id="w-eebb"><label for="lf-eebb">Your EE broadband</label><select id="lf-eebb"><option value="fixed">Fibre or phone line</option><option value="mobile">4G or 5G home</option></select></div><div class="f" hidden="" id="w-vmob"><label for="lf-vmob">Your Vodafone mobile plan</label><select id="lf-vmob"><option value="std">Standard</option><option value="basics">Basics</option></select></div><div class="f" hidden="" id="w-vplan"><label for="lf-vplan">Your Vodafone plan</label><select aria-describedby="h-vplan" id="lf-vplan"><option value="std">Standard</option><option value="ess">Essentials</option></select><small id="h-vplan">Essentials is for people on benefits.</small></div><div class="f" hidden="" id="w-sky"><label for="lf-sky">Your Sky package</label><select aria-describedby="h-sky" id="lf-sky"><option value="other">Other or not sure</option><optgroup label="Name starts “Full Fibre”"><option value="ff75">Full Fibre 75</option><option value="ff100">Full Fibre 100</option><option value="ff150">Full Fibre 150</option><option value="ff300">Full Fibre 300</option><option value="ff500">Full Fibre 500</option><option value="giga">Full Fibre Gigafast</option></optgroup><optgroup label="Name starts “Sky Broadband”"><option value="ess">Sky Essential</option><option value="essp">Sky Essential Plus</option><option value="bff100">Sky Full Fibre 100</option><option value="bff300">Sky Full Fibre 300</option><option value="bgiga">Sky Gigafast</option><option value="sf35">Sky Superfast 35</option><option value="sf">Sky Superfast</option><option value="uf">Sky Ultrafast</option><option value="ufp">Sky Ultrafast Plus</option></optgroup><optgroup label="Sky Fibre, taken after 15 May 2019"><option value="fupro">Fibre Unlimited Pro</option></optgroup></select><small id="h-sky">Bill says “Sky Broadband”? Pick a name starting “Sky”. Unlimited Pro: only if taken after 15 May 2019.</small></div><div class="f" hidden="" id="w-data"><label for="lf-data">Your data allowance</label><select id="lf-data"><option value="0">4GB or less</option><option value="1">5GB to 99GB</option><option value="2">100GB or more</option></select></div><div class="f" hidden="" id="w-tt"><label for="lf-tt">Your TalkTalk package</label><select aria-describedby="h-tt" id="lf-tt"><option value="10.2">Fibre or TalkTalk U</option><option value="10.8">Fast Broadband</option><option value="other">Something else</option></select><small id="h-tt">Fibre means Fibre 35 to Fibre 900.</small></div><div class="two"><div class="f" id="w-price"><label for="lf-price">Monthly price now (£)</label><input aria-describedby="e-price" id="lf-price" inputmode="decimal" min="0" step="any" type="number" value="30"/><small aria-live="polite" id="e-price">After discounts. No phone payments.</small></div><div class="f" id="w-months"><label for="lf-months">Months left</label><input aria-describedby="e-months" id="lf-months" inputmode="decimal" max="36" min="0" step="1" type="number" value="6"/><small aria-live="polite" id="e-months">0 if your term has ended.</small></div><div class="f" id="w-new"><label for="lf-new">New deal, a month (£)</label><input aria-describedby="e-new" id="lf-new" inputmode="decimal" min="0" step="any" type="number" value="10"/><small aria-live="polite" id="e-new">What you would pay instead.</small></div><div class="f" id="w-setup"><label for="lf-setup">New deal setup (£)</label><input aria-describedby="e-setup" id="lf-setup" inputmode="decimal" min="0" step="any" type="number" value="0"/><small aria-live="polite" id="e-setup">0 if there is none.</small></div></div><div class="f" id="w-signed"><label for="lf-signed">Date you signed up</label><input aria-describedby="e-signed" id="lf-signed" type="date" value="2025-06-20"/><small aria-live="polite" id="e-signed">It decides your yearly rise.</small></div><details class="fold" id="lf-more"><summary>More: your quote, credit, phone, end date</summary><div class="two"><div class="f" id="w-quote"><label for="lf-quote">Fee your provider quoted (£)</label><input aria-describedby="e-quote" id="lf-quote" inputmode="decimal" min="0" placeholder="optional" step="any" type="number" value=""/><small aria-live="polite" id="e-quote"></small></div><div class="f" id="w-credit"><label for="lf-credit">Switching credit (£)</label><input aria-describedby="e-credit" id="lf-credit" inputmode="decimal" min="0" placeholder="optional" step="any" type="number" value=""/><small aria-live="polite" id="e-credit"></small></div><div class="f" id="w-hand"><label for="lf-hand">Phone payments owed (£)</label><input aria-describedby="e-hand" id="lf-hand" inputmode="decimal" min="0" placeholder="optional" step="any" type="number" value=""/><small aria-live="polite" id="e-hand"></small></div></div><div class="f" id="w-end"><label for="lf-end">Exact end date</label><input aria-describedby="e-end" id="lf-end" type="date" value=""/><small aria-live="polite" id="e-end">Your last month is then counted by days.</small></div><label class="tick"><input id="lf-unstated" type="checkbox"/><span>In the last 30 days I was told of a price rise that is not in my contract, or is bigger than it says</span></label><label class="tick"><input id="lf-social" type="checkbox"/><span>I am moving to my own provider’s social tariff (on benefits)</span></label><p>A percentage or inflation rise written into a contract from before 17 January 2025 does not count.</p></details>
+<p aria-hidden="true" class="lbar off" id="lv-bar"><span id="lv-bar1">Best: stay</span><span id="lv-bar2">Saves about £53</span></p>
+</form></li>
+<li class="lti-step"><p class="lti-steplbl">2. What it finds</p>
+<section aria-label="Result" class="card">
+<div class="tots"><div><span id="lv-swl">Leave now</span><b id="lv-sw">£237.12</b><em id="lv-swb"> </em></div><div><span id="lv-stl">Stay to the end</span><b id="lv-st">£184.50</b><em id="lv-stb">✓ Best</em></div></div>
+<p data-ui-free="" data-until="2027-04-30" id="lv-rise">2027 rise: £1.50 a month from 31 March 2027. It adds £4.50 to staying.</p>
+<p id="lv-even">Break-even: not before your term ends.</p>
+<h3 id="the-sum">The sum</h3>
+<ul aria-live="polite" id="lv-sum"><li>£184.50 left to pay (£30.00 × 6, plus £4.50 in yearly rises).</li><li>Less EE’s 4% early payment discount: −£7.38.</li><li>Estimated exit fee: £177.12.</li><li>New deal: £10.00 × 6 months = £60.00.</li><li>Leave now: £177.12 + £60.00 = £237.12.</li><li>Stay: £30.00 × 6 + £4.50 rise = £184.50.</li></ul>
+<ul hidden="" id="lv-notes"></ul>
+<p>An estimate for home contracts, not business ones: your contract and your provider’s figure win.</p>
+<p aria-live="polite" id="lv-end">Your term end date shows here.</p>
+<div class="acts" id="lv-calrow"><button class="btn" id="lv-cal" type="button">Add end date to calendar</button></div>
+<p class="say" id="lv-calsaid" role="status"></p>
+</section></li>
+<li class="lti-step"><p class="lti-steplbl">3. Your next step</p>
+<section aria-label="Next step" class="card">
+<p id="nx-do">Best: stay. Add your end date to your calendar, then switch.</p>
+<div id="nx-mobile"><p>Text <b>INFO</b> to <b>85075</b>. It is free and shows any leaving fee.</p>
+<div class="acts"><a class="btn" href="sms:85075?&amp;body=INFO">Text INFO to 85075</a><a href="https://lefttoit.com/phone/contract-ended/" rel="noopener noreferrer">Compare SIM-only deals</a></div></div>
+<div hidden="" id="nx-bb"><p id="nx-ask">Ask your provider for your leaving fee in writing.</p>
+<div class="acts" id="nx-ofcom"><a class="btn" href="https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-broadband-provider" rel="noopener noreferrer" target="_blank">How to switch broadband (Ofcom)</a><a href="https://lefttoit.com/guides/broadband-mobile-contract-end/" rel="noopener noreferrer">Find your contract end date</a></div>
+<div hidden="" id="nx-ad"></div></div>
+<h2 id="or-ask-your-assistant">Or ask Muse, Claude or ChatGPT</h2>
+<p class="prompt" id="lv-prompt">Find my latest mobile or broadband bill and the contract email. Show my sign-up date, end date, monthly price after discounts, any phone payments left and what it says about price rises, quoting the line each came from. Then use lefttoit.com/leave-or-stay to work out whether leaving now pays. Cancel nothing and change nothing.</p>
+<div class="acts"><button class="btn" id="lv-copy" type="button">Copy prompt</button></div>
+</section></li></ol></div>
+<details class="fold" id="sources"><summary>Where the figures come from</summary><ul><li><a href="https://ee.co.uk/help/profile/leaving-ee/leaving-ee-what-you-need-to-know" rel="noopener noreferrer" target="_blank">EE: leaving EE</a><br/><span>mobile exit sum (4% off, none in the last 30 days); broadband depends on costs EE saves. Read 22 Dec 2026.</span></li><li><a href="https://www.o2.co.uk/help/account/joining-and-leaving-o2/leaving-o2" rel="noopener noreferrer" target="_blank">O2: leaving O2</a><br/><span>SIM only: left to pay less 4%; Refresh: no airtime fee, phone balance owed. Read 22 Dec 2026.</span></li><li><a href="https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase" rel="noopener noreferrer" target="_blank">Three: April rise, joined 8 Sep 2024 to 8 Nov 2025</a><br/><span>£1.00, £1.25 or £1.50 mobile; £2.00 home broadband. Read 22 Dec 2026.</span></li><li><a href="https://www.three.co.uk/support/bills-and-contracts/your-monthly-plan-and-usage/price-increase-9nov25" rel="noopener noreferrer" target="_blank">Three: April rise, joined from 9 Nov 2025 or out of contract</a><br/><span>£1.80, £1.90 or £2.30 mobile; £3.50 home broadband. Read 22 Dec 2026.</span></li><li><a href="https://www.three.co.uk/content/dam/threedigital/terms-and-conditions/price-guides/latest-price-guides/threeyourwayplans-priceguide-post19apr2026-12102026.pdf" rel="noopener noreferrer" target="_blank">Three: mobile price guide from 12 Oct 2026 (joined from 18 Apr 2026)</a><br/><span>charges left, less 3%. Read 22 Dec 2026.</span></li><li><a href="https://www.three.co.uk/content/dam/threedigital/terms-and-conditions/price-guides/latest-price-guides/homebroadbandplans-priceguide-post9nov2025-09112025.pdf" rel="noopener noreferrer" target="_blank">Three: home broadband price guide, joined from 9 Nov 2025</a><br/><span>charges left, less 3%; £3.50 April rise. Read 22 Dec 2026.</span></li><li><a href="https://binaries.vodafone.co.uk/gbnnsauqav4t/3JU0gPtPz554K0zlM3LKcv/4ed0fdc703239ddf5c8b657c29d3a98b/hbb-price-plan-121126.pdf" rel="noopener noreferrer" target="_blank">Vodafone: broadband price plan from 12 Nov 2026</a><br/><span>exit fee is 80% of monthly price after discounts; £3.50 April rise; Essentials has neither. Read 22 Dec 2026.</span></li><li><a href="https://binaries.vodafone.co.uk/gbnnsauqav4t/cgjm8oM2grG9KaD7cQaCM/dec4a3f3ad6223d6204efe17109057e8/hbb-price-plan-121125.pdf" rel="noopener noreferrer" target="_blank">Vodafone: broadband price plan from 12 Nov 2025</a><br/><span>£3.50 each 1 April during your minimum period; none on Essentials; exit fee takes off costs Vodafone saves. Read 22 Dec 2026.</span></li><li><a href="https://binaries.vodafone.co.uk/gbnnsauqav4t/2xlkt6eRT1JGSY3AgMg1jM/2e14e156116c136c7b72c4b484093b8c/hbb-price-plan-131124.pdf" rel="noopener noreferrer" target="_blank">Vodafone: broadband price plan from 13 Nov 2024</a><br/><span>bought from 2 Jul 2024: £3 each 1 April during your minimum period; none on Essentials; Currys plans differ. Read 22 Dec 2026.</span></li><li><a href="https://binaries.vodafone.co.uk/gbnnsauqav4t/7aUWqHkLC05tizMQ1rOHdL/807306bfc7bc6ca6e61d029a6a5d243e/hbb-phone-terms-jul-24.pdf" rel="noopener noreferrer" target="_blank">Vodafone: broadband terms from 2 Jul 2024</a><br/><span>£3 each 1 April during your minimum period; Currys plans differ. Read 22 Dec 2026.</span></li><li><a href="https://binaries.vodafone.co.uk/gbnnsauqav4t/21BGUpysMSvIyiRSsAZio4/ccdd5360f0e49a3743ce5b135fec8b39/Pay_Monthly_Airtime_Agreement___GigaCube_Terms_-_12_November_2025.pdf" rel="noopener noreferrer" target="_blank">Vodafone: mobile terms from 12 Nov 2025</a><br/><span>£2.50 each 1 April, £1.50 on Basics; phone payments do not rise. Read 22 Dec 2026.</span></li><li><a href="https://binaries.vodafone.co.uk/gbnnsauqav4t/14NacfTq2oSQS6axxzkQFc/73bff7d6aeeca33e472ec9fe6a03bb44/evo-paym-direct.pdf" rel="noopener noreferrer" target="_blank">Vodafone: mobile terms, July 2024</a><br/><span>bought from 2 Jul 2024: £1.80 each 1 April during your minimum period, £1 on Basics; phone payments do not rise. Read 22 Dec 2026.</span></li><li><a href="https://www.gov.uk/government/publications/telecoms-consumer-charter/telecoms-consumer-charter" rel="noopener noreferrer" target="_blank">Telecoms Consumer Charter (gov.uk)</a><br/><span>April 2026 was the last inflation-linked rise on the main subscription; signed by BT Group, VMO2, VodafoneThree, Sky, TalkTalk and others. Read 22 Dec 2026.</span></li><li><a href="https://help-centre.talktalk.co.uk/Manage_account/Leave_TalkTalk/Cancel_your_TalkTalk_service" rel="noopener noreferrer" target="_blank">TalkTalk: cancel your service</a><br/><span>£10.80 or £10.20 per month left, by package. Read 22 Dec 2026.</span></li><li><a href="https://www.bt.com/content/dam/bt/help/pcics/bt-mobile-15gb-sim-only-5g-plan-pcics.pdf" rel="noopener noreferrer" target="_blank">BT: mobile contract summary</a><br/><span>charges left, less costs BT saves and 1%; 1 March rise on a 1-month plan. Read 22 Dec 2026.</span></li><li><a href="https://www.sky.com/help/articles/charges-for-ending-your-sky-contract-early" rel="noopener noreferrer" target="_blank">Sky: ending your contract early</a><br/><span>links the Early Termination Charges table. Read 22 Dec 2026.</span></li><li><a href="https://static.skyassets.com/contentstack/assets/blt7f2b03fd02c7fe60/blt3e7922aa60ffe07e/6a63333f0db04728e444519d/download?disposition=inline" rel="noopener noreferrer" target="_blank">Sky: Early Termination Charges table</a><br/><span>monthly charge for each broadband package and Sky Mobile plan. Read 22 Dec 2026.</span></li><li><a href="https://www.plus.net/help/my-account/early-termination-charges/" rel="noopener noreferrer" target="_blank">Plusnet: early termination charges</a><br/><span>depends on costs Plusnet saves. Read 22 Dec 2026.</span></li><li><a href="https://www.virginmedia.com/legal/fibre-optic-services-terms-conditions/early-disconnection-fees" rel="noopener noreferrer" target="_blank">Virgin Media: early disconnection fees</a><br/><span>estimate tables; not used here. Read 22 Dec 2026.</span></li><li><a href="https://ee.co.uk/prices-explained" rel="noopener noreferrer" target="_blank">EE: prices explained</a><br/><span>EE yearly rise by sign-up date. Read 22 Dec 2026.</span></li><li><a href="https://ee.co.uk/help/billing-payments/guide-to-bill/about-annual-prices-changes" rel="noopener noreferrer" target="_blank">EE: annual price changes</a><br/><span>4G and 5G home broadband bands; 1 March out of contract. Read 22 Dec 2026.</span></li><li><a href="https://ee.co.uk/help/billing-payments/guide-to-bill/price-change-explained" rel="noopener noreferrer" target="_blank">EE: price change explained</a><br/><span>minimum term over or a 30-day plan: £2.50 SIM only, £4 handset, £4 broadband, whenever you joined. Read 23 Dec 2026.</span></li><li><a href="https://www.o2.co.uk/prices" rel="noopener noreferrer" target="_blank">O2: prices</a><br/><span>£2.50 voice, 75p data-only and smartwatch, from April 2027. Read 22 Dec 2026.</span></li><li><a href="https://www.vodafone.co.uk/refer-a-friend" rel="noopener noreferrer" target="_blank">Vodafone: refer a friend</a><br/><span>£50 cash for you on broadband (the Ad link). Read 22 Dec 2026.</span></li><li><a href="https://www.vodafone.co.uk/pricechanges" rel="noopener noreferrer" target="_blank">Vodafone: price changes</a><br/><span>new plans: £2.50 mobile, £3.50 broadband each 1 April. Read 22 Dec 2026.</span></li><li><a href="https://www.bt.com/tell-me-more" rel="noopener noreferrer" target="_blank">BT: price rises</a><br/><span>£4 broadband, £2.50 mobile. Read 22 Dec 2026.</span></li><li><a href="https://www.talktalk.co.uk/legal/annual-price-change" rel="noopener noreferrer" target="_blank">TalkTalk: annual price change</a><br/><span>£4 or £3 by sign-up date. Read 22 Dec 2026.</span></li><li><a href="https://www.plus.net/help/legal/about-annual-price-changes/" rel="noopener noreferrer" target="_blank">Plusnet: annual price changes</a><br/><span>£4 or £3 by sign-up date. Read 22 Dec 2026.</span></li><li><a href="https://www.virginmedia.com/help/annual-price-change" rel="noopener noreferrer" target="_blank">Virgin Media: annual price change</a><br/><span>£4 or £3.50 by sign-up date. Read 22 Dec 2026.</span></li><li><a href="https://www.sky.com/broadband" rel="noopener noreferrer" target="_blank">Sky broadband</a><br/><span>prices may change during the term; no 2027 figure. Read 22 Dec 2026.</span></li><li><a href="https://www.ofcom.org.uk/phones-and-broadband/saving-money/telecoms-price-rises-what-are-your-rights" rel="noopener noreferrer" target="_blank">Ofcom: price rises and your rights</a><br/><span>30 days to leave after an unstated or bigger rise; social tariffs. Read 22 Dec 2026.</span></li><li><a href="https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider" rel="noopener noreferrer" target="_blank">Ofcom: switching mobile</a><br/><span>INFO to 85075; no notice charge after the switch. Read 22 Dec 2026.</span></li><li><a href="https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-broadband-provider" rel="noopener noreferrer" target="_blank">Ofcom: switching broadband</a><br/><span>told your exit charges before you switch. Read 22 Dec 2026.</span></li></ul></details>
+<h2 id="questions">Questions</h2>
+<details class="fold"><summary>How much does it cost to leave my phone contract early?</summary><p>EE mobile charges what is left to pay less 4%, with no early termination fee in the last 30 days. O2 SIM only does the same less 4%. On O2 Refresh there is no early fee on airtime: you pay off the phone. Three takes off 3%. Phone repayments are still owed. Read 22 Dec 2026.</p></details><details class="fold"><summary>Can I leave free when prices go up?</summary><p>Not for a rise written in pounds in your contract. If it was not stated, or is bigger, you get 30 days to leave without exit fees (Ofcom).</p></details><details class="fold"><summary>How much will Vodafone go up in April 2027?</summary><p>Mobile: £2.50 a month if you signed up from 12 November 2025 (Basics £1.50), or £1.80 from 2 July 2024 to 11 November 2025 (Basics £1). Home broadband: £3.50 or £3 on the same dates, and none on Essentials. The £1.80, £1, £3.50 and £3 are for your minimum term: after that, check your letter (broadband from 12 November 2026 is £3.50 every year). Before 2 July 2024: no figure found, check your letter. Read 22 Dec 2026.</p></details><details class="fold"><summary>Does this cover business contracts?</summary><p>No. Home and personal contracts only: business terms differ.</p></details>
+
+</main>
+
+<script>
+/* ===== /site/picker.js on lefttoit.com ===== */
+/* Left To It picker: "Who are you with now?" for any checker (phone networks, energy suppliers, ...).
+   Served at /site/picker.js (+ /site/picker.css). Plain ES5, no dependencies, no eval, no inline scripts,
+   no network calls except loading its own JSON from the same site, so it runs under a strict CSP
+   (script-src 'self'; connect-src 'self' if items is a URL). Nothing the visitor types leaves the page.
+
+   HOW IT LOOKS (copied from how the big comparison sites do it, in our own design):
+     1. A row of name tiles for the biggest names, then "Other" and "Not sure".
+     2. "Other" opens a type-ahead box (ARIA combobox): the closest 5 matches as you type,
+        "Not sure / not listed" always last. Arrow keys, Enter, Escape all work.
+     3. After a pick, that item's own options ("children": plans, tariffs) show as tiles,
+        plus "Something else: I'll type it". One row at a time; "Change" goes back.
+
+   USE
+     <div id="who"></div>
+     <link rel="stylesheet" href="/site/picker.css"><script src="/site/picker.js"><\/script>
+     var p = LTIPicker.mount(document.getElementById('who'), {
+       items: '/phone/networks.json',     // URL (same site) or an array; a URL may return {items:[...]} or [...]
+       label: 'Who are you with now?',    // question shown above the tiles
+       topTiles: ['ee', 'o2', 'vodafone', 'three'],  // ids shown as tiles (default: first 8 items)
+       notSure: 'Not sure',               // label for the not-sure tile/option; false to hide it
+       notFound: 'Not found. ...',          // line shown when nothing matches and notSure is false
+       childLabel: 'Which plan?',         // question above the child tiles
+       childOther: 'Something else: I’ll type it',
+       initial: { id: 'o2', child: 'o2-unl' },        // optional, e.g. read from the address after #
+       onPick: function (item, child, how) {}          // see EVENTS
+     });
+     p.get()  -> {item, child}      p.set(id, childId)      p.clear()
+
+   DATA (one object per item)
+     { "id": "vodafone",                       // stable, lower case, used after the #
+       "name": "Vodafone",                     // what people see
+       "aliases": ["vodaphone", "voda"],       // other names and common misspellings
+       "group": "Vodafone",                    // optional (phone: host network; energy: anything)
+       "help": "Where to find your plan ...",  // optional one line shown under the picker after a pick
+       "children": [ { "id": "voda-unl", "label": "Unlimited", "sub": "£23 a month", "values": {...} } ] }
+     Any other fields ride along untouched and come back in onPick.
+
+   MATCHING what people type: lower-case, strip everything but a-z and 0-9 (so "O 2", "o2." and "02" style
+   slips are close), then rank: exact name or alias, then starts with, then contains, then a typo allowance
+   (edit distance 1 for 3-5 letters, 2 for 6+). Ties go to the shorter name. LTIPicker.match(items, text, n)
+   is exported for tests and other pages.
+
+   EVENTS: onPick(item, child, how) and a bubbling 'lti-pick' CustomEvent on el with detail {item, child, how}.
+     how = 'tile' | 'search' | 'child' | 'child-other' | 'not-sure' | 'clear' | 'initial'.
+     item is null for "Not sure"; child is null until a child tile is picked.
+*/
+(function (root) {
+  'use strict';
+  function norm(t) { return String(t || '').toLowerCase().replace(/[^a-z0-9]/g, ''); }
+  function esc(t) { return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function dist(a, b) {
+    if (Math.abs(a.length - b.length) > 2) return 9;
+    var prev = [], cur, i, j;
+    for (j = 0; j <= b.length; j++) prev[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      cur = [i];
+      for (j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = cur;
+    }
+    return prev[b.length];
+  }
+  function match(items, text, n) {
+    var q = norm(text); if (!q) return [];
+    var out = [];
+    items.forEach(function (it) {
+      var keys = [it.name].concat(it.aliases || []).map(norm).filter(Boolean), best = 99;
+      keys.forEach(function (k) {
+        var s = 99;
+        if (k === q) s = 0;
+        else if (k.indexOf(q) === 0) s = 1;
+        else if (q.length >= 2 && k.indexOf(q) > 0) s = 2;
+        else if (q.length >= 3) {
+          var lim = q.length >= 6 ? 2 : 1, d = Math.min(dist(q, k), dist(q, k.slice(0, q.length)));
+          if (d <= lim) s = 3 + d;
+        }
+        if (s < best) best = s;
+      });
+      if (best < 99) out.push({ it: it, s: best });
+    });
+    out.sort(function (a, b) { return (a.s - b.s) || (a.it.name.length - b.it.name.length); });
+    return out.slice(0, n || 5).map(function (o) { return o.it; });
+  }
+
+  var uid = 0;
+  function mount(el, o) {
+    o = o || {}; var n = ++uid, items = [], state = { item: null, child: null, notSure: false }, api;
+    var notSure = o.notSure === false ? '' : (o.notSure || 'Not sure');
+    el.classList.add('ltp');
+    function fire(how) {
+      if (o.onPick) o.onPick(state.item, state.child, how);
+      var ev; try { ev = new CustomEvent('lti-pick', { bubbles: true, detail: { item: state.item, child: state.child, how: how } }); } catch (e) { ev = document.createEvent('CustomEvent'); ev.initCustomEvent('lti-pick', true, false, { item: state.item, child: state.child, how: how }); }
+      el.dispatchEvent(ev);
+    }
+    function byId(id) { for (var i = 0; i < items.length; i++) if (items[i].id === id) return items[i]; return null; }
+    function tiles() {
+      var top = (o.topTiles || items.slice(0, 8).map(function (i) { return i.id; })).map(byId).filter(Boolean);
+      return top.map(function (it) { return '<button type="button" class="ltp-tile" data-id="' + esc(it.id) + '">' + esc(it.name) + '</button>'; }).join('') +
+        '<button type="button" class="ltp-tile ltp-other" aria-expanded="false" aria-controls="ltp-box-' + n + '">' + esc(o.otherLabel || 'Other') + '</button>' +
+        (notSure ? '<button type="button" class="ltp-tile ltp-soft" data-id="">' + esc(notSure) + '</button>' : '');
+    }
+    function render() {
+      var h = '<span class="ltp-q" id="ltp-q-' + n + '">' + esc(o.label || 'Who are you with now?') + '</span>';
+      if (!state.item && !state.notSure) {
+        h += '<div class="ltp-row" role="group" aria-labelledby="ltp-q-' + n + '">' + tiles() + '</div>' +
+          '<div class="ltp-box" id="ltp-box-' + n + '" hidden><label class="ltp-sr" for="ltp-in-' + n + '">Type a name</label>' +
+          '<input id="ltp-in-' + n + '" class="ltp-in" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ltp-list-' + n + '" autocomplete="off" spellcheck="false" placeholder="Start typing, e.g. ' + esc((items[items.length - 1] || { name: '' }).name) + '">' +
+          '<ul class="ltp-list" id="ltp-list-' + n + '" role="listbox" hidden></ul></div>';
+      } else {
+        var it = state.item, kids = it && it.children || [];
+        h += '<div class="ltp-chosen"><b>' + esc(it ? it.name : notSure) + '</b> <button type="button" class="ltp-change">Change</button></div>';
+        if (kids.length) {
+          h += '<span class="ltp-q" id="ltp-c-' + n + '">' + esc(o.childLabel || 'Which one?') + '</span><div class="ltp-row" role="group" aria-labelledby="ltp-c-' + n + '">' +
+            kids.map(function (c) { return '<button type="button" class="ltp-tile ltp-kid" data-kid="' + esc(c.id) + '" aria-pressed="' + (state.child && state.child.id === c.id) + '">' + esc(c.label) + (c.sub ? '<small>' + esc(c.sub) + '</small>' : '') + '</button>'; }).join('') +
+            '<button type="button" class="ltp-tile ltp-soft ltp-kid" data-kid="">' + esc(o.childOther || 'Something else: I’ll type it') + '</button></div>';
+        }
+        if (it && it.help) h += '<p class="ltp-help">' + esc(it.help) + '</p>';
+      }
+      el.innerHTML = h; wire();
+    }
+    function pick(it, how) { state.item = it; state.child = null; state.notSure = !it; render(); fire(how); var f = el.querySelector('.ltp-kid,.ltp-change'); if (f && how !== 'initial') f.focus(); }
+    function wire() {
+      Array.prototype.forEach.call(el.querySelectorAll('[data-id]'), function (b) { b.addEventListener('click', function () { var id = b.getAttribute('data-id'); pick(id ? byId(id) : null, id ? 'tile' : 'not-sure'); }); });
+      Array.prototype.forEach.call(el.querySelectorAll('[data-kid]'), function (b) {
+        b.addEventListener('click', function () {
+          var id = b.getAttribute('data-kid'), kids = state.item && state.item.children || [];
+          state.child = null; for (var i = 0; i < kids.length; i++) if (kids[i].id === id) state.child = kids[i];
+          Array.prototype.forEach.call(el.querySelectorAll('[data-kid]'), function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+          fire(id ? 'child' : 'child-other');
+        });
+      });
+      var ch = el.querySelector('.ltp-change');
+      if (ch) ch.addEventListener('click', function () { state = { item: null, child: null, notSure: false }; render(); fire('clear'); var t = el.querySelector('.ltp-tile'); if (t) t.focus(); });
+      var other = el.querySelector('.ltp-other'), box = el.querySelector('.ltp-box'), input = el.querySelector('.ltp-in'), list = el.querySelector('.ltp-list');
+      if (!other) return;
+      var opts = [], active = -1;
+      other.addEventListener('click', function () { box.hidden = !box.hidden; other.setAttribute('aria-expanded', String(!box.hidden)); if (!box.hidden) input.focus(); });
+      function show() {
+        opts = match(items, input.value, 5);
+        var rows = opts.map(function (it, i) { return '<li role="option" id="ltp-o-' + n + '-' + i + '" data-i="' + i + '" aria-selected="false">' + esc(it.name) + '</li>'; });
+        if (notSure) rows.push('<li role="option" id="ltp-o-' + n + '-x" data-i="-1" aria-selected="false" class="ltp-soft">' + esc(notSure + ' / not listed') + '</li>');
+        if (!rows.length && o.notFound) rows.push('<li role="presentation" class="ltp-none">' + esc(o.notFound) + '</li>');
+        list.innerHTML = input.value ? rows.join('') : ''; list.hidden = !input.value; input.setAttribute('aria-expanded', String(!!input.value)); active = -1; input.removeAttribute('aria-activedescendant');
+        Array.prototype.forEach.call(list.querySelectorAll('[data-i]'), function (li) { li.addEventListener('mousedown', function (e) { e.preventDefault(); choose(+li.getAttribute('data-i')); }); });
+      }
+      function move(d) {
+        var lis = list.querySelectorAll('[role=option]'); if (!lis.length) return;
+        active = (active + d + lis.length) % lis.length;
+        Array.prototype.forEach.call(lis, function (li, i) { li.setAttribute('aria-selected', String(i === active)); });
+        input.setAttribute('aria-activedescendant', lis[active].id);
+      }
+      function choose(i) { pick(i >= 0 ? opts[i] : null, i >= 0 ? 'search' : 'not-sure'); }
+      input.addEventListener('input', show);
+      input.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowDown') { e.preventDefault(); move(1); }
+        else if (e.key === 'ArrowUp') { e.preventDefault(); move(-1); }
+        else if (e.key === 'Enter') { e.preventDefault(); var lis = list.children; if (active >= 0) choose(+lis[active].getAttribute('data-i')); else if (opts.length) choose(0); }
+        else if (e.key === 'Escape') { list.hidden = true; input.setAttribute('aria-expanded', 'false'); }
+      });
+    }
+    function start(data) {
+      items = (data && data.items) || data || [];
+      render();
+      if (o.initial && (o.initial.id || o.initial.notSure)) api.set(o.initial.id, o.initial.child, 'initial');
+    }
+    api = {
+      get: function () { return { item: state.item, child: state.child }; },
+      set: function (id, childId, how) {
+        var it = id ? byId(id) : null; if (id && !it) return;
+        state.item = it; state.notSure = !it; state.child = null;
+        (it && it.children || []).forEach(function (c) { if (c.id === childId) state.child = c; });
+        render(); fire(how || 'tile');
+      },
+      clear: function () { state = { item: null, child: null, notSure: false }; render(); fire('clear'); },
+      items: function () { return items; }
+    };
+    if (typeof o.items === 'string') {
+      start([]); /* Changed in this copy: the line that loads a list from our site is taken out. */
+    } else start(o.items);
+    return api;
+  }
+  root.LTIPicker = { mount: mount, match: match, norm: norm };
+})(window);
+
+</script>
+<script>
+/* ===== /leave-or-stay/leave.js on lefttoit.com ===== */
+window.LOS={"vodafone": [2.5, 1.8], "basics": [1.5, 1.0], "ee": [2.5, 1.5], "eePhone": [4.0, 1.5], "eeOver": [2.5, 4.0], "o2": [2.5, 0.75], "three": [1.8, 1.9, 2.3, 1.0, 1.25, 1.5]};
+/* Leave now or wait? Runs in the browser only; nothing typed is sent or stored.
+   Built by build_leave.py, which puts window.LOS (every mobile rise figure for EE, O2, Vodafone and Three, read from phone-checker/src/rises.json) in front. */
+(function () {
+  'use strict';
+  var D = window.LOS, $ = function (id) { return document.getElementById(id); };
+  var form = $('lf'), service = 'mobile', provider = 'ee', picker = null, dirty = false;
+  var PROVIDERS = {
+    mobile: [['ee', 'EE'], ['o2', 'O2'], ['three', 'Three'], ['vodafone', 'Vodafone'], ['bt', 'BT'], ['sky', 'Sky']],
+    broadband: [['ee', 'EE'], ['bt', 'BT'], ['sky', 'Sky'], ['virgin', 'Virgin Media'], ['vodafone', 'Vodafone'], ['talktalk', 'TalkTalk'], ['plusnet', 'Plusnet'], ['three', 'Three']]
+  };
+  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  function iso(s) { var p = String(s || '').split('-'); return p.length === 3 ? new Date(+p[0], +p[1] - 1, +p[2]) : null; }
+  function nice(d) { return d.getDate() + ' ' + MONTHS[d.getMonth()] + ' ' + d.getFullYear(); }
+  function addMonths(d, n) { var x = new Date(d.getFullYear(), d.getMonth() + n, 1); x.setDate(Math.min(d.getDate(), new Date(x.getFullYear(), x.getMonth() + 1, 0).getDate())); return x; }
+  function today() { var n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); }
+  function gbp(n) { return (n < 0 ? '-£' : '£') + Math.abs(n).toFixed(2); }
+  function mths(n) { return n + (n === 1 ? ' month' : ' months'); }
+  function days(a, b) { return Math.round((b - a) / 864e5); }
+  function about(n) { n = Math.abs(n); return n >= 0.005 && n < 1 ? gbp(n) : '£' + Math.round(n); }   /* pence under £1, so a real saving never reads £0 */
+  /* K7: a box we cannot use gets a message beside it and no verdict. Nothing typed is changed or cleared. */
+  var LABEL = { price: 'Monthly price now', months: 'Months left', 'new': 'New deal price', setup: 'New deal setup', signed: 'Date you signed up',
+    quote: 'Fee your provider quoted', credit: 'Switching credit', hand: 'Phone payments owed', end: 'Exact end date' };
+  var hints = {}, bad = [];
+  function flag(k, msg) { bad.push({ k: k, msg: msg }); return 0; }
+  /* o.blank: empty counts as 0. o.pos: must be more than 0. o.max, o.whole. "abc" in a number box reads as empty, or as badInput. */
+  function num(k, o, msg) {
+    var el = $('lf-' + k), s = String(el.value == null ? '' : el.value).replace(/^\s+|\s+$/g, ''), junk = !!(el.validity && el.validity.badInput);
+    if (s === '' && !junk) return o.blank ? 0 : flag(k, msg);
+    var v = Number(s);
+    if (junk || !isFinite(v) || v < 0 || (o.pos && v <= 0) || (o.max != null && v > o.max) || (o.whole && v % 1)) return flag(k, msg);
+    return v;
+  }   /* the limits (£1,000 a month, £10,000 one-off) catch slips such as 3000 for 30.00, and stop a sum running to infinity */
+  function showErrors() {
+    Object.keys(LABEL).forEach(function (k) {
+      var e = $('e-' + k), hit = bad.filter(function (b) { return b.k === k; })[0];
+      if (hints[k] === undefined) hints[k] = e.textContent;
+      var say = hit ? hit.msg : hints[k];
+      if (e.textContent !== say) e.textContent = say;   /* only on a change, so a screen reader hears it once */
+      e.className = hit ? 'err' : ''; $('lf-' + k).setAttribute('aria-invalid', hit ? 'true' : 'false');
+    });
+    if (bad.length && /^(quote|credit|hand|end)$/.test(bad[0].k)) $('lf-more').open = true;
+  }
+  function nameOf() { var r = PROVIDERS[service].filter(function (p) { return p[0] === provider; })[0]; return r ? r[1] : 'your provider'; }
+
+  /* Inflation-linked terms: the Telecoms Consumer Charter (gov.uk, 19 June 2026) says April 2026 was the last such rise on the core
+     subscription. It gives no pounds figure for those contracts, so none is shown until a letter or a provider page does. */
+  var NOFIG = 'No figure found: check your letter.';
+
+  /* the day the term ends: the exact date if given, else m months from today */
+  function termEnd(m) { return iso($('lf-end').value) || addMonths(today(), m); }
+
+  /* Vodafone: set amounts by sign-up date, from its terms (FACT-CHECK.md, "Vodafone rises by sign-up date"). Terms that say "during your
+     minimum period" give no figure for a term that is over by 1 April: all before 12 Nov 2025, and broadband until 11 Nov 2026. */
+  function vodafoneRise(m, from, R) {
+    var bb = service === 'broadband', now = from('2025-11-12'), basics = $('lf-vmob').value === 'basics';
+    if (bb && $('lf-vplan').value === 'ess') return R(null, 3, 1, '', 'Vodafone Essentials Broadband has no yearly rise.');
+    if (!from('2024-07-02')) return R(null, 3, 1, '', NOFIG);
+    if (!now || (bb && !from('2026-11-12'))) {
+      if (m === 0) return R(null, 3, 1, '', 'Vodafone gives no figure once your term has ended: check your letter.');
+      if (termEnd(m) < new Date(2027, 3, 1)) return R(null, 3, 1, '', 'Your term ends before 1 April 2027 and Vodafone gives no figure after that: check your letter.');
+    }
+    return R(bb ? (now ? 3.5 : 3) : (basics ? D.basics : D.vodafone)[now ? 0 : 1], 3, 1);
+  }
+
+  /* April 2027 rise: {amt, month, day, why, note}. amt null = nothing to add for this contract. m = months left. */
+  function riseFor(m) {
+    var s = iso($('lf-signed').value) || today();
+    function from(d) { return s >= iso(d); }
+    /* EE and BT mobile: 31 March during the minimum term, 1 March once it has ended (EE’s annual price changes page) */
+    var over = m === 0 || termEnd(m) < new Date(2027, 2, 1);
+    function R(amt, month, day, note, why) { return { amt: amt, month: month, day: day, note: note || '', why: why || '' }; }
+    /* EE, term over by 1 March or a 30-day plan: its latest amount, whenever you signed up (price-change-explained page, read 23 Dec 2026).
+       Signed before 10 Apr 2024: only if the term is over today, because EE gives no figure for one still running at the March 2026 change. */
+    function eeOver(latest, own) {
+      if (!from('2024-04-10')) return m === 0 ? R(latest, 2, 1, 'EE’s latest amount. If you were still in contract in March 2026, yours may differ.') : R(null, 2, 1, '', NOFIG);
+      return R(latest, 2, 1, own === latest ? '' : 'Once your term is over, EE uses its latest amount.');
+    }
+    if (service === 'mobile') {
+      if (provider === 'ee') {
+        var phone = $('lf-eeplan').value === 'phone', eeAmt = phone ? D.eePhone[from('2024-09-10') ? 0 : 1] : D.ee[from('2025-07-31') ? 0 : 1];
+        if (over) return eeOver(D.eeOver[phone ? 1 : 0], eeAmt);
+        return from('2024-04-10') ? R(eeAmt, 2, 31) : R(null, 2, 31, '', NOFIG);
+      }
+      if (provider === 'o2') return R(/^data/.test($('lf-o2plan').value) ? D.o2[1] : D.o2[0], 3, 1, 'O2 does not say which sign-up dates this covers: your contract wins.');
+      if (provider === 'three') return threeRise(m, from, R, D.three[+$('lf-data').value], D.three[3 + +$('lf-data').value]);
+      if (provider === 'vodafone') return vodafoneRise(m, from, R);
+      if (provider === 'bt') return from('2024-04-10') ? (over ? R(2.5, 2, 1, 'BT’s summary for a 1-month plan gives 1 March.') : R(2.5, 2, 31)) : R(null, 2, 31, '', 'BT’s set amount is for products bought from 10 April 2024.');
+      return R(null, 3, 1, '', 'We found no confirmed 2027 figure for Sky.');
+    }
+    if (provider === 'ee') {
+      var bbAmt = $('lf-eebb').value === 'mobile' ? (from('2025-07-31') ? 4 : from('2024-09-10') ? 3 : 1.5) : from('2025-08-06') ? 4 : 3;
+      if (over) return eeOver(4, bbAmt);
+      return from('2024-04-10') ? R(bbAmt, 2, 31) : R(null, 2, 31, '', NOFIG);
+    }
+    if (provider === 'bt') return from('2024-04-10') ? R(4, 2, 31) : R(null, 2, 31, '', 'BT’s set amount is for products bought from 10 April 2024.');
+    if (provider === 'sky') return R(null, 3, 1, '', 'We found no confirmed 2027 figure for Sky. Sky says prices may change.');
+    if (provider === 'virgin') {
+      if (!from('2025-01-09')) return R(null, 3, 1, '', NOFIG);
+      return R(from('2025-10-03') ? 4 : 3.5, 3, 1, $('lf-signed').value === '2025-10-02' ? 'Virgin’s page gives both £3.50 and £4 for 2 October 2025: your contract wins.' : '');
+    }
+    if (provider === 'vodafone') return vodafoneRise(m, from, R);
+    if (provider === 'talktalk') return from('2025-11-16') ? R(4, 3, 1) : from('2024-08-12') ? R(3, 3, 1) : R(null, 3, 1, '', m === 0 ? 'TalkTalk’s page gives £4 if you are out of contract: check your letter.' : NOFIG);
+    if (provider === 'plusnet') return from('2025-08-05') ? R(4, 2, 31) : from('2024-07-11') ? R(3, 2, 31) : R(null, 2, 31, '', NOFIG);
+    return threeRise(m, from, R, 3.5, 2);
+  }
+
+  /* Three: set amounts by sign-up date. Before 8 Sep 2024 they apply only once out of the minimum term. */
+  function threeRise(m, from, R, newer, older) {
+    if (from('2025-11-09')) return R(newer, 3, 1);
+    if (from('2024-09-08')) return R(older, 3, 1);
+    if (m === 0) return R(newer, 3, 1, 'This is Three’s figure if you were out of your minimum term on 31 March 2026.');
+    return R(null, 3, 1, '', NOFIG);
+  }
+
+  /* Sky’s monthly early termination charge, broadband with line rental, ending on or after 1 April 2026 (standard prices). */
+  var SKY = { ff75: ['Full Fibre 75', 26.79], ff100: ['Full Fibre 100', 21.43], ff150: ['Full Fibre 150', 22.89], ff300: ['Full Fibre 300', 20.21], ff500: ['Full Fibre 500', 22.69],
+    giga: ['Full Fibre Gigafast', 23.12], ess: ['Sky Broadband Essential', 32.64], essp: ['Sky Broadband Essential Plus', 35.12], bff100: ['Sky Broadband Full Fibre 100', 27.38],
+    bff300: ['Sky Broadband Full Fibre 300', 18.07], bgiga: ['Sky Broadband Gigafast', 29.98], sf35: ['Sky Broadband Superfast 35', 26.89], sf: ['Sky Broadband Superfast', 27.52],
+    uf: ['Sky Broadband Ultrafast', 28.01], ufp: ['Sky Broadband Ultrafast Plus', 32.60], fupro: ['Sky Fibre Unlimited Pro (taken after 15 May 2019)', 48.48] };
+
+  /* days to the exact end date, or null */
+  function daysLeft() { var e = iso($('lf-end').value); return e ? days(today(), e) : null; }
+
+  /* The term left when an exact end date falls inside a month: n = months with the part month by days (1 day = about 0.03),
+     part = the size of that last month, say = "2 months 5 days". Otherwise n = m and say is empty. */
+  function termLeft(m) {
+    var now = today(), e = iso($('lf-end').value), from = addMonths(now, m - 1), to = addMonths(now, m);
+    if (!m || !e || !(e > from && e < to)) return { n: m, part: 1, say: '' };
+    var d = days(from, e), part = d / days(from, to);
+    return { n: m - 1 + part, part: part, say: (m > 1 ? mths(m - 1) + ' ' : '') + d + (d === 1 ? ' day' : ' days') };
+  }
+
+  /* A part month: EE (daily rate) and Sky charge by days. The rest publish a sum per month left and do not say, so it counts as
+     a whole month and the fee is shown as the most it should be. rem and riseIn count whole months; byDay has both by days. */
+  /* Exit fee. kind: calc (published sum), ask (most it could be), quote, free, social, ended. most = an upper figure. */
+  function feeFor(m, price, rem, riseIn, t, byDay) {
+    var q = $('lf-quote').value;
+    if (m === 0) return { kind: 'ended', fee: 0, lines: ['Your minimum term has ended: no exit fee.'] };
+    if (String(q).replace(/\s/g, '') !== '' && isFinite(+q) && +q >= 0) return { kind: 'quote', fee: +q, lines: ['Exit fee your provider quoted: ' + gbp(+q) + ' (used instead of our estimate).'] };
+    if ($('lf-unstated').checked) return { kind: 'free', fee: 0, lines: ['A rise that was not in your contract, or is bigger than it says: you get 30 days from when you are told to leave without exit fees. Exit fee £0.00.'] };
+    if ($('lf-social').checked) return { kind: 'social', fee: 0, lines: ['Moving to your own provider’s social tariff because you are eligible: you should be able to switch without a penalty. Exit fee £0.00 (confirm first).'] };
+    var whole = 'You have ' + t.say + ' left. We count the part month as a whole one, so this is the most it should be.';
+    function monthly(f) { if (t.say) { f.most = true; f.low = f.fee * t.n / m; f.lines.push(whole); } return f; }
+    var daily = t.say && provider === 'ee' && (service === 'mobile' || $('lf-eebb').value === 'mobile');
+    if (daily) { rem = byDay.rem; riseIn = byDay.riseIn; }
+    var times = gbp(price) + (daily ? ' a month for ' + t.say : ' × ' + m);
+    var sum = gbp(rem) + ' left to pay' + (riseIn ? ' (' + times + ', plus ' + gbp(riseIn) + ' in yearly rises)' : ' (' + times + ')');
+    function pct(off, who) { return { kind: 'calc', fee: rem * (1 - off / 100), lines: [sum + '.', 'Less ' + who + '’s ' + off + '% early payment discount: −' + gbp(rem * off / 100) + '.', 'Estimated exit fee: ' + gbp(rem * (1 - off / 100)) + '.'] }; }
+    if (service === 'mobile' && provider === 'ee') {
+      var left = daysLeft();
+      if (left === null ? m <= 1 : left <= 30) return { kind: 'calc', fee: 0, lines: ['EE charges no early termination fee with 30 days or fewer left. You still pay for service up to the day you switch.'] };
+      return pct(4, 'EE');
+    }
+    if (service === 'broadband' && provider === 'ee' && $('lf-eebb').value === 'mobile') return pct(4, 'EE');
+    if (provider === 'o2') {
+      if (/refresh$/.test($('lf-o2plan').value)) return { kind: 'calc', fee: 0, lines: ['O2 Refresh: no early termination charge on the airtime plan. You still pay off the phone or device (in full within its first 24 months): put that under More, Phone payments owed.'] };
+      return monthly(pct(4, 'O2'));
+    }
+    if (provider === 'three') return monthly(pct(3, 'Three'));
+    if (service === 'broadband' && provider === 'vodafone') {
+      if ($('lf-vplan').value === 'ess') return { kind: 'calc', fee: 0, lines: ['Vodafone Essentials Broadband: no early termination charge.'] };
+      /* 80% is in the price plan from 12 Nov 2026. The Nov 2024 and Nov 2025 plans take off savings Vodafone gives no figure for: see "ask" below. */
+      if (iso($('lf-signed').value) >= iso('2026-11-12')) return monthly({ kind: 'calc', fee: price * 0.8 * m, lines: ['80% of ' + gbp(price) + ' × ' + mths(m) + ' = ' + gbp(price * 0.8 * m) + '.'] });
+    }
+    if (service === 'broadband' && provider === 'talktalk' && $('lf-tt').value !== 'other') {
+      var f = +$('lf-tt').value;
+      return monthly({ kind: 'calc', fee: f * m, lines: ['TalkTalk’s listed charge ' + gbp(f) + ' × ' + mths(m) + ' = ' + gbp(f * m) + '.'] });
+    }
+    if (service === 'broadband' && provider === 'sky' && SKY[$('lf-sky').value]) {
+      var p = SKY[$('lf-sky').value], sky = Math.ceil(Math.round(p[1] * t.n * 100) / 25) / 4;
+      return { kind: 'calc', most: true, fee: sky, lines: ['Sky’s listed charge for ' + p[0] + ': ' + gbp(p[1]) + (t.say ? ' a month for ' + t.say : ' × ' + mths(m)) + ', rounded up to the next 25p = ' + gbp(sky) + '.', 'This is at standard price. Sky charges less if you pay an offer price, and works it out by days.'] };
+    }
+    var most = rem, less = '';
+    if (service === 'mobile' && provider === 'bt') { most = rem * 0.99; less = ', less BT’s 1% discount = ' + gbp(most); }
+    var why = provider === 'sky' ? (service === 'mobile' ? 'Sky lists a monthly charge for each Sky Mobile plan in its Early Termination Charges table (linked below).' : 'Find your package in Sky’s Early Termination Charges table (linked below).') :
+      provider === 'vodafone' ? (service === 'mobile' ? 'Vodafone’s current mobile sum is not confirmed.' : 'Vodafone plans from before 12 November 2026 take off costs it saves, which we have no figure for.') :
+      provider === 'virgin' ? 'Virgin’s estimate table is dated July 2023, so we do not use it.' :
+      provider === 'talktalk' ? 'TalkTalk lists no charge for your package here.' :
+      nameOf() + ' takes off costs it saves, which we have no figure for.';
+    return { kind: 'ask', fee: most, lines: [why, 'Ask ' + nameOf() + ' for your exit fee and type it in. Until then we use the most it could be: ' + sum + less + '.'].concat(t.say ? [whole] : [],
+      provider === 'vodafone' && riseFor(m).why === NOFIG && termEnd(m) >= new Date(2027, 3, 1) ? ['This leaves out any April 2027 rise: no figure found.'] : []) };
+  }
+
+  function calc() {
+    bad = [];
+    var price = num('price', { pos: true, max: 1000 }, 'Type your monthly price, e.g. 30.'), m = num('months', { max: 36, whole: true }, 'Type whole months, 0 to 36.'),
+      nu = num('new', { pos: true, max: 1000 }, 'Type the new deal price, e.g. 10.'), setup = num('setup', { blank: true, max: 10000 }, 'Type 0 or more.'),
+      sg = iso($('lf-signed').value), ed = $('lf-end').value ? iso($('lf-end').value) : null;
+    if (!sg || isNaN(sg)) flag('signed', 'Pick the date you signed up.');
+    else if (sg > today()) flag('signed', 'That date is in the future.');
+    else if (sg.getFullYear() < 1990) flag('signed', 'Check the year.');
+    var quote = num('quote', { blank: true, max: 10000 }, 'Type 0 or more, or leave blank.'), credit = num('credit', { blank: true, max: 10000 }, 'Type 0 or more, or leave blank.'),
+      hand = service === 'mobile' ? num('hand', { blank: true, max: 10000 }, 'Type 0 or more, or leave blank.') : 0;
+    if (ed && addMonths(today(), 36) < ed) flag('end', 'Over 36 months away. Check it.');
+    var now = today(), rise = riseFor(m), t = termLeft(m), stay = [], riseIn = 0, riseDays = 0, share, years = [], until = iso($('lf-end').value), i, k, y;
+    for (i = 1; i <= m; i++) {
+      var bill = addMonths(now, i), count = 0;
+      if (until && until < bill) bill = until;
+      if (rise.amt != null) for (y = 2027; y <= bill.getFullYear(); y++) { var rd = new Date(y, rise.month, rise.day); if (rd > now && rd <= bill) { count++; if (years.indexOf(y) < 0) years.push(y); } }
+      k = count * (rise.amt || 0);
+      share = i === m ? t.part : 1;   /* a part month is paid for by days */
+      riseIn += k; riseDays += k * share; stay.push((price + k) * share);
+    }
+    var rem = price * t.n + riseDays, fee = feeFor(m, price, price * m + riseIn, riseIn, t, { rem: rem, riseIn: riseDays });
+    var stayT = rem + hand, swT = fee.fee + setup - credit + nu * t.n + hand, diff = stayT - swT, even = 0, cs = 0, cw = fee.fee + setup - credit;
+    for (i = 0; i < m; i++) { cs += stay[i]; cw += nu * (i === m - 1 ? t.part : 1); if (cw <= cs + 0.001) { even = i + 1; break; } }
+    return { bad: bad[0] || null, m: m, t: t, price: price, nu: nu, setup: setup, credit: credit, hand: hand, rise: rise, riseIn: riseDays, years: years, rem: rem, fee: fee, stayT: stayT, swT: swT, diff: diff, even: even, end: $('lf-end').value ? iso($('lf-end').value) : addMonths(now, m) };
+  }
+
+  var SAME = 1;   /* under £1 either way is "about the same", never a saving */
+  function text(id, t) { $(id).textContent = t; }
+  function list(id, rows) { var u = $(id); u.textContent = ''; rows.forEach(function (r) { var li = document.createElement('li'); li.textContent = r; u.appendChild(li); }); }
+
+  /* The one answer: leave, stay, same (under £1 either way) or ask (we only hold the most the fee could be, and the real one decides it).
+     at = the exit fee at which both sides cost the same. saves = pounds saved by the best option (a month once the term has ended). */
+  function bestOf(r) {
+    if (r.fee.kind === 'ended') {
+      var mo = r.price - r.nu, back = r.setup - r.credit;
+      if (Math.abs(mo) <= 0.004) return { best: back > 0.004 ? 'stay' : 'same', saves: 0 };
+      if (mo > 0 && back > mo * 24) return { best: 'stay', saves: 0, slow: Math.ceil(back / mo - 1e-9) };
+      return { best: mo > 0 ? 'leave' : 'stay', saves: Math.abs(mo), pay: mo > 0 && back > 0.004 ? Math.ceil(back / mo - 1e-9) : 0 };
+    }
+    var most = r.fee.kind === 'ask' || !!r.fee.most, at = r.fee.fee + r.diff, low = r.fee.low || 0;
+    if (r.diff >= SAME) return { best: 'leave', saves: r.diff, least: most };
+    if (!most) return Math.abs(r.diff) < SAME ? { best: 'same', saves: 0 } : { best: 'stay', saves: -r.diff };
+    if (at - low < SAME) return { best: 'stay', saves: Math.max(0, low - at), least: true };
+    return { best: 'ask', saves: 0, at: at };   /* at the lowest fee it could be, leaving would save £1 or more */
+  }
+  /* The two options side by side: the best one green with a tick and the word, the other red with what it costs you. */
+  function option(id, amount, note, how) { text(id + '-amt', amount); text(id + '-cap', note); $(id).className = 'opt ' + how; }
+
+  function render() {
+    var r = calc(), big, sub, k = r.fee.kind, most = k === 'ask' || !!r.fee.most, bb = service === 'broadband';
+    showErrors();
+    $('nx-mobile').hidden = bb; $('nx-bb').hidden = !bb;
+    if (r.bad) {   /* no verdict from a box we cannot use */
+      option('op-l', '–', 'Fix the box', 'even'); option('op-s', '–', 'to see it', 'even'); text('lv-exit', 'No answer until that box is fixed.'); text('nx-do', 'Fix the box marked above first.');
+      text('lv-swl', 'Leave now'); text('lv-stl', 'Stay to the end'); text('lv-swb', '\u00a0'); text('lv-stb', '\u00a0');
+      text('lv-tag', 'Check “' + LABEL[r.bad.k] + '”'); text('lv-big', 'One box to fix'); text('lv-sub', r.bad.msg);
+      text('lv-bar1', 'One box needs fixing'); text('lv-bar2', LABEL[r.bad.k]);
+      text('lv-sw', '–'); text('lv-st', '–');
+      text('lv-rise', '2027 rise: shows when the box is fixed.'); text('lv-even', 'Break-even: shows when the box is fixed.');
+      list('lv-sum', ['Fix the box marked above to see the sum.']); list('lv-notes', []); $('lv-notes').hidden = true;
+      text('lv-end', 'Your term end date shows here.'); $('lv-calrow').hidden = true;
+      $('nx-ad').hidden = true;
+      return;
+    }
+    var b = bestOf(r), best = b.best, ended = k === 'ended', nofee = !ended && r.fee.fee < 0.005 && !most, win = '✓ Best', at = b.at ? about(b.at) : '';
+    big = best === 'leave' ? 'Best: leave now' : best === 'stay' ? 'Best: stay' : best === 'ask' ? 'Ask for your fee' : 'Same cost either way';
+    if (ended) {
+      sub = best === 'leave' ? 'Saves about ' + about(b.saves) + ' a month.' + (b.pay > 1 ? ' Setup paid back by month ' + b.pay + '.' : '') :
+        b.slow ? 'The setup cost takes ' + b.slow + ' months to earn back.' : best === 'stay' ? (b.saves ? 'The new deal costs ' + about(b.saves) + ' a month more.' : 'The new deal costs the same, plus setup.') : 'Both cost the same each month.';
+    } else {
+      sub = best === 'ask' ? 'Under ' + at + ', leave now. Over ' + at + ', stay.' : best === 'same' ? 'There’s under £1 in it, so it’s your call.' :
+        best === 'leave' ? (b.least ? 'Even at the highest fee, leaving saves you ' + about(b.saves) + '.' : 'Leaving saves you about ' + about(b.saves) + '.') :
+        (b.least ? (b.saves >= SAME ? 'Staying saves at least ' + about(b.saves) + '. Switch when your contract ends.' : 'Staying is cheaper, even with no exit fee.') : 'Staying saves you about ' + about(b.saves) + '. Switch when your contract ends.');
+    }
+    text('lv-big', big); text('lv-sub', sub);
+    var more = b.slow ? 'slow to pay back' : ended && !b.saves ? 'plus setup' : b.saves >= 0.005 ? (b.least ? 'at least ' : '') + about(b.saves) + ' more' : 'costs more';
+    if (best === 'ask') { option('op-l', 'Under ' + at, 'exit fee', 'even'); option('op-s', 'Over ' + at, 'exit fee', 'even'); }
+    else {
+      option('op-l', gbp(ended ? r.nu : r.swT), best === 'leave' ? win : best === 'same' ? 'about the same' : more, best === 'leave' ? 'win' : best === 'same' ? 'even' : 'lose');
+      option('op-s', gbp(ended ? r.price : r.stayT), best === 'stay' ? win : best === 'same' ? 'about the same' : more, best === 'stay' ? 'win' : best === 'same' ? 'even' : 'lose');
+    }
+    /* phone payments are owed if you leave, so this line counts them */
+    text('lv-exit', (best === 'ask' ? '' : ended ? 'Cost a month. ' : 'Cost to contract end. ') +
+      (ended || nofee ? (r.hand ? 'No exit fee, but ' + about(r.hand) + ' phone still owed.' : ended ? 'No exit fee: your term has ended.' : 'No exit fee if you leave now.') :
+        'Exit fee now: ' + (most ? 'at most ' : '') + 'about ' + about(r.fee.fee) + (r.hand ? ', plus ' + about(r.hand) + ' phone.' : '.')));
+    text('lv-bar1', big);
+    text('lv-bar2', best === 'ask' ? 'Under ' + at + ' leave, over ' + at + ' stay' : best === 'same' ? 'Under £1 in it' : b.saves >= 0.005 ? 'Saves ' + (b.least ? 'at least ' : 'about ') + about(b.saves) + (ended ? ' a month' : '') : ended ? 'Setup cancels the saving' : 'Leaving costs more');
+    text('lv-tag', dirty ? 'Your figures' : 'Example: change to yours');
+    text('lv-sw', gbp(ended ? r.nu + 0 : r.swT)); text('lv-st', gbp(ended ? r.price : r.stayT));
+    text('lv-swl', ended ? 'New deal, a month' : 'Leave now'); text('lv-swb', best === 'leave' ? win : '\u00a0');
+    text('lv-stl', ended ? 'Now, a month' : 'Stay to the end'); text('lv-stb', best === 'stay' ? win : '\u00a0');
+    text('nx-do', best === 'leave' ? 'Best: leave now. Check your exit fee, then switch.' : best === 'stay' ? (ended ? 'Best: stay, unless you find a cheaper deal.' : 'Best: stay. Add your end date to your calendar, then switch.') :
+      best === 'ask' ? 'Get your exit fee, then type it in above.' : 'Stay or go: the cost is about the same.');
+    var rl;
+    if (r.rise.amt == null) rl = '2027 rise: not added. ' + r.rise.why;
+    else {
+      var day = r.rise.day + ' ' + MONTHS[r.rise.month] + ' ', adds;
+      if (r.years.length > 1) adds = 'Your term also reaches ' + r.years.slice(1).map(function (y) { return day + y; }).join(' and ') + ': we assume the same rise again. Together they add ' + gbp(r.riseIn) + ' to staying.';
+      else adds = r.riseIn ? 'It adds ' + gbp(r.riseIn) + ' to staying.' : r.m ? 'Your term ends before it bites.' : 'Out of contract, check your own letter.';
+      rl = '2027 rise: ' + gbp(r.rise.amt) + ' a month from ' + day + '2027. ' + adds + (r.rise.note ? ' ' + r.rise.note : '');
+    }
+    text('lv-rise', rl);
+    var back = r.setup - r.credit, gain = r.price - r.nu;
+    text('lv-even', ended ? (gain <= 0.004 ? 'Break-even: never, the new deal is not cheaper.' : back <= 0 ? 'Break-even: straight away.' : 'Break-even: month ' + Math.ceil(back / gain - 1e-9) + ' on the new deal.') :
+      r.even && r.diff > -0.5 ? (r.t.say ? 'Break-even: within month ' + r.even + '.' : 'Break-even: month ' + r.even + ' of ' + r.m + '.') : 'Break-even: not before your term ends.');
+    var rows = r.fee.lines.slice();
+    if (!ended) {
+      var nd = r.nu * r.t.n, forT = r.t.say ? ' a month for ' + r.t.say : '';
+      rows.push('New deal: ' + gbp(r.nu) + (forT || ' × ' + mths(r.m)) + ' = ' + gbp(nd) + '.');
+      if (r.setup) rows.push('Setup cost: +' + gbp(r.setup) + ' (counted on the switching side only).');
+      if (r.credit) rows.push('Switching credit: −' + gbp(r.credit) + '.');
+      if (r.hand) rows.push('Phone payments still owed: +' + gbp(r.hand) + ' on both sides.');
+      rows.push('Leave now: ' + gbp(r.fee.fee) + ' + ' + gbp(nd) + (r.setup ? ' + ' + gbp(r.setup) : '') + (r.credit ? ' − ' + gbp(r.credit) : '') + (r.hand ? ' + ' + gbp(r.hand) : '') + ' = ' + gbp(r.swT) + '.');
+      rows.push('Stay: ' + gbp(r.price) + (forT || ' × ' + r.m) + (r.riseIn ? ' + ' + gbp(r.riseIn) + (r.years.length > 1 ? ' rises' : ' rise') : '') + (r.hand ? ' + ' + gbp(r.hand) + ' phone' : '') + ' = ' + gbp(r.stayT) + '.');
+    } else if (r.hand) rows.push('Phone payments still owed: ' + gbp(r.hand) + ', whether you switch or stay.');
+    list('lv-sum', rows);
+    var notes = [];
+    if (provider === 'sky') notes.push('Sky: the 2027 price change is not confirmed.' + (service === 'mobile' ? ' A Sky Mobile 30-day plan has no exit fee.' : ''));
+    if (service === 'mobile' && provider === 'vodafone') notes.push('Vodafone mobile: current leaving terms are not confirmed. Ask for your figure.');
+    if (provider === 'vodafone') notes.push('Bought your Vodafone plan at Currys? Your dates and rise can differ: check your letter.');
+    if (ended) notes.push('If you only cancel, you may still pay up to 30 days’ notice. Switching with a code or One Touch Switch stops charges on the switch date.');
+    list('lv-notes', notes); $('lv-notes').hidden = !notes.length;
+    text('lv-end', r.m ? 'Term ends about ' + nice(r.end) + '.' : 'Your term has already ended.');
+    $('lv-calrow').hidden = !r.m;   /* the whole row: the shell forces a bare hidden button back on screen */
+    /* the plain Ofcom link is always the first next step; the Vodafone lines join it below only when the result says leaving pays */
+    var pays = best === 'leave' && k !== 'ask';   /* never beside a fee we do not know (README) */
+    $('nx-ad').hidden = !(bb && provider !== 'vodafone' && pays);
+  }
+
+  function fields() {
+    $('w-hand').hidden = service !== 'mobile';
+    $('w-eeplan').hidden = !(service === 'mobile' && provider === 'ee');
+    $('w-data').hidden = !(service === 'mobile' && provider === 'three');
+    $('w-tt').hidden = !(service === 'broadband' && provider === 'talktalk');
+    $('w-o2plan').hidden = provider !== 'o2';
+    $('w-eebb').hidden = !(service === 'broadband' && provider === 'ee');
+    $('w-vmob').hidden = !(service === 'mobile' && provider === 'vodafone');
+    $('w-vplan').hidden = !(service === 'broadband' && provider === 'vodafone');
+    $('w-sky').hidden = !(service === 'broadband' && provider === 'sky');
+    Array.prototype.forEach.call(document.querySelectorAll('[data-svc]'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-svc') === service)); });
+  }
+  function mountPicker() {
+    var old = $('lf-who'), el = document.createElement('div'); el.id = 'lf-who'; old.parentNode.replaceChild(el, old);
+    var items = PROVIDERS[service].map(function (p) { return { id: p[0], name: p[1] }; });
+    picker = window.LTIPicker.mount(el, {
+      items: items, topTiles: items.map(function (i) { return i.id; }), notSure: false, label: 'Who are you with now?',
+      onPick: function (item, child, how) { if (how === 'clear') return; if (item) { provider = item.id; } if (how !== 'initial') { dirty = true; text('lv-calsaid', ''); } mark(); fields(); render(); },
+    });
+    mark();
+  }
+  /* every name stays on screen with the chosen one pressed, so the row never changes size */
+  function mark() {
+    var el = $('lf-who'), row = el.querySelector('.ltp-row');
+    if (!row) { picker.clear(); row = el.querySelector('.ltp-row'); }
+    Array.prototype.forEach.call(row.querySelectorAll('[data-id]'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-id') === provider)); });
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-svc]'), function (b) {
+    b.addEventListener('click', function () { var v = b.getAttribute('data-svc'); if (v === service) return; service = v; provider = 'ee'; dirty = true; text('lv-calsaid', ''); mountPicker(); fields(); render(); });
+  });
+  function changed(e) {
+    dirty = true; text('lv-calsaid', '');   /* the saved file was for the old figures */
+    if (e.target.id === 'lf-end' && e.target.value) {
+      var end = iso(e.target.value), now = today(), n = 0; while (n < 36 && addMonths(now, n) < end) n++;  /* part months round up */
+      if (end && !isNaN(end) && !(addMonths(now, 36) < end)) $('lf-months').value = n;   /* a date over 36 months away is flagged in calc() */
+    }
+    if (e.target.id === 'lf-months') $('lf-end').value = '';
+    render();
+  }
+  form.addEventListener('input', changed); form.addEventListener('change', changed);
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  $('lf-reset').addEventListener('click', function () { form.reset(); service = 'mobile'; provider = 'ee'; dirty = false; mountPicker(); fields(); render(); text('lv-calsaid', ''); });
+  $('lv-cal').addEventListener('click', function () {
+    var r = calc(); if (r.bad || !r.m) return;   /* never a calendar file for a term that has ended */
+    var p = function (n) { return (n < 10 ? '0' : '') + n; }, d = function (x) { return '' + x.getFullYear() + p(x.getMonth() + 1) + p(x.getDate()); };
+    var next = new Date(r.end.getFullYear(), r.end.getMonth(), r.end.getDate() + 1);
+    var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Left To It//Leave or stay//EN', 'BEGIN:VEVENT', 'UID:' + d(r.end) + '-' + service + '-' + provider + '@lefttoit.com',
+      'DTSTAMP:' + d(today()) + 'T000000Z', 'DTSTART;VALUE=DATE:' + d(r.end), 'DTEND;VALUE=DATE:' + d(next),
+      'SUMMARY:' + nameOf() + ' ' + service + ' contract ends', 'DESCRIPTION:Compare deals and switch. https://lefttoit.com/leave-or-stay/',
+      'BEGIN:VALARM', 'TRIGGER:-P30D', 'ACTION:DISPLAY', 'DESCRIPTION:Contract ends in 30 days', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR', ''].join('\r\n');
+    var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' })); a.download = 'contract-end.ics'; document.body.appendChild(a); a.click(); a.remove();
+    text('lv-calsaid', 'Calendar file saved. Open it to add the date.');
+  });
+  $('lv-copy').addEventListener('click', function () {
+    var b = this, t = $('lv-prompt').textContent;
+    function done(ok) { b.textContent = ok ? 'Copied' : 'Select and copy'; setTimeout(function () { b.textContent = 'Copy prompt'; }, 2000); }
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { done(true); }, function () { done(false); }); else done(false);
+  });
+  /* the bar repeats the answer only once the answer box has gone off screen or under the pinned site header,
+     so it never covers the first screen and there is never a moment with no answer in view */
+  function bar(on) { $('lv-bar').className = on ? 'lbar' : 'lbar off'; }
+  var head = document.querySelector ? document.querySelector('header') : null, under = head && head.offsetHeight ? head.offsetHeight : 0;
+  if (window.IntersectionObserver) new window.IntersectionObserver(function (es) { bar(es[es.length - 1].intersectionRatio < 0.6); }, { rootMargin: '-' + under + 'px 0px 0px 0px', threshold: 0.6 }).observe($('lv-box')); else bar(true);
+  mountPicker(); fields(); render();
+})();
+
+</script>
+<script>
+/* Only for this saved copy: a link you tap opens the page on lefttoit.com. Nothing runs until you tap. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="/"]');
+  if (a) a.href = 'https://lefttoit.com' + a.getAttribute('href');
+}, true);
+</script>
+</body>
+</html>

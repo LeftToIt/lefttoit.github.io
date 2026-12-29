@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<!--
+  Meter reading day: when to read yours. A copy from Left To It, saved 29 December 2026.
+
+  WHAT THIS IS
+  The working part of https://lefttoit.com/meter-reading-day/ in one file. The code that works out
+  your answer is the same, line for line. We left out the menu, the pictures,
+  the visit counter and any paid link.
+
+  HOW TO CHECK IT IS PRIVATE
+  1. Turn off your internet. Open this file. It still works.
+  2. Look at the line below that says Content-Security-Policy. The words
+     connect-src 'none' tell your browser to refuse any background send.
+  3. Give this file to an AI assistant you trust. Ask: "Does this file send
+     what I type anywhere?"
+
+  A link you tap still opens a website, as any link does.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://lefttoit.com/meter-reading-day/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meter reading day: when to read yours (saved copy) | Left To It</title>
+<style>
+html{-webkit-tap-highlight-color:transparent}
+body{background:#FFD23F;color:#17161C;font:500 17px/1.45 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:0}
+main.md:has(:is(input,select,textarea):focus){overflow-anchor:none}
+main.md{max-width:620px;margin:0 auto;padding:8px 16px 56px;box-sizing:border-box}
+.md h1{font:800 30px/1.08 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:4px 0 12px}
+.md h2{font:800 24px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:24px 0 8px}
+.md h3{font-size:19px;margin:0 0 4px}
+.md p{margin:0 0 8px}
+.md a{color:inherit}
+html body main [hidden][hidden][hidden][hidden]{display:none!important}
+.md .md-err{color:#B3261A;font-size:14px;font-weight:800;margin:6px 0 0}
+.md-card{background:#fff;border:2px solid #17161C;border-radius:22px;box-shadow:0 5px 0 #17161C;padding:10px 12px 14px;margin:0}
+.md-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.md-top .md-ex{flex:1;min-width:0;margin:0;font-size:14px;line-height:1.3;font-weight:700}
+.md .md-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#FFD23F;font-size:22px;line-height:1;cursor:pointer}
+.md-ex span{display:block}
+.md-row{border:0;margin:10px 0 0;padding:0;min-width:0}
+.md-row legend, .md-fix label{display:block;font-weight:800;font-size:15px;padding:0;margin:0 0 6px}
+.md-opts{display:flex;flex-wrap:wrap;gap:12px 8px;padding-bottom:5px}
+.md-fix{margin:8px 0 0}
+.md-fix input{width:100%;min-height:48px;box-sizing:border-box;border:2px solid #17161C;border-radius:14px;padding:8px 12px;background:#fff;color:#17161C;font:600 16px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif)}
+html body main .md-chip, html body main .md-btn{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;padding:6px 8px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#17161C;text-decoration:none;cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C}
+html body main .md-chip{flex:1 1 0;min-width:0;padding-left:4px;padding-right:4px}
+html body main .md-s .md-chip{flex:1 1 40%}
+html body main .md-chip[aria-pressed=true], html body main .md-btn.dk{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F}
+html body main :is(.md-chip,.md-btn,.lti-reset):active{transform:translateY(3px)}
+.md :is(button,a,input,summary):focus-visible{outline:3px solid #B3261A;outline-offset:3px}
+.md-res{background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#fff;border-radius:18px;padding:14px 16px 16px;margin:0 0 14px}
+.md-res .md-lead{font-weight:700;margin:0;min-height:1.45em}
+.md-res .md-big{font:900 24px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#FFD23F;margin:0 0 6px;min-height:1.15em}
+#md-text{min-height:4.35em}
+#md-quote{font-size:14px;min-height:4.35em}
+@media(max-width:350px){
+.md-res .md-big{min-height:2.3em}
+#md-text{min-height:5.8em}
+#md-quote{min-height:5.8em}
+}
+html body main .md-bar.stick{position:sticky;bottom:8px;z-index:5}
+html body main .md-bar{margin:20px 0 14px;padding:10px 8px;border-radius:14px;background:#2E2B38;color:#FFD23F;font-weight:800;font-size:15px;line-height:1.3;text-align:center;font-variant-numeric:tabular-nums}
+.md-card :is(button,input){scroll-margin-bottom:72px}
+.md-res .md-acts{display:flex;gap:8px;margin:10px 0 0;padding-bottom:4px}
+html body main .md-acts .md-btn{flex:1 1 0;min-width:0}
+.md-res .md-calp{margin:12px 0 0;padding-bottom:4px;min-height:52px}
+html body main .md-calp .md-btn{width:100%}
+.md-said{font-size:14px;margin:6px 0 0!important;overflow-wrap:anywhere}
+.md-said:empty{display:none}
+.md-priv, .md-small{font-size:14px}
+.md-fold{border-top:2px solid #17161C;padding:4px 0}
+html body main.md .lti-tl{margin-bottom:40px}
+.md-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
+.md-fold li{margin:0 0 8px}
+@media(prefers-reduced-motion:reduce){
+.md *{transition:none!important}
+}
+:root{--lti-y:#FFD23F;--lti-ink:#17161C;--lti-card:#FFFFFF;--lti-cream:#FFF5CF;--lti-dim:#F5C22B;--lti-soft:#4D4000;--lti-brake:#B3261A;
+ --lti-disp:"Plus Jakarta Sans","Arial Narrow",Impact,sans-serif;--lti-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--lti-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+ --lti-w:1180px;--lti-pad:clamp(16px,4vw,40px)}
+html{scroll-padding-top:84px}
+@media(max-width:900px){
+html{scroll-padding-top:116px}
+}
+:root{--lti-ease:cubic-bezier(.2,.8,.2,1);--lti-fast:150ms;--lti-med:220ms}
+html{-webkit-tap-highlight-color:transparent}
+::view-transition-old(root), ::view-transition-new(root){animation-duration:180ms;animation-timing-function:var(--lti-ease)}
+main a, main button, main summary{transition:background-color var(--lti-fast) var(--lti-ease),color var(--lti-fast) var(--lti-ease),border-color var(--lti-fast) var(--lti-ease),box-shadow var(--lti-fast) var(--lti-ease),transform var(--lti-fast) var(--lti-ease),opacity var(--lti-fast) var(--lti-ease)}
+.copy, main button{touch-action:manipulation}
+.copy:active, main button:active{transform:scale(.96)}
+main button.ok{animation:lti-pop 260ms var(--lti-ease)}
+:root{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow-y:clip;transition:block-size var(--lti-med) var(--lti-ease),content-visibility var(--lti-med) allow-discrete}
+details[open]::details-content{block-size:auto}
+summary::after, summary::marker{transition:transform var(--lti-med) var(--lti-ease)}
+main :focus-visible{transition:outline-offset var(--lti-fast) var(--lti-ease)}
+@media (prefers-reduced-motion:reduce){
+*, *::before, *::after, ::details-content{transition-duration:0s !important;animation-duration:0s !important;animation-iteration-count:1 !important}
+main button:active{transform:none}
+}
+:root{color-scheme:only light}
+@media(max-width:600px){
+main:not(:has(.lti-goal)):has(>p.lead+.lti-mf+.copy,>p.lead+.lti-mf+p+.copy)>p.lead{display:block}
+main:has(>.lti-adnote)>h1{font-size:clamp(28px,8vw,36px)}
+main:has(>.lti-adnote)>.lead{font-size:17px;line-height:1.35}
+}
+main .copy button{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:44px}
+.lti-tl{position:relative;margin:8px 0 24px}
+.lti-steps{list-style:none;margin:0;padding:0 0 0 30px;position:relative}
+.lti-steps::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:3px;border-radius:2px;background:rgba(0,0,0,.18)}
+.lti-step{position:relative;margin:0 0 22px}
+.lti-step::before{content:"";position:absolute;box-sizing:border-box;left:-28px;top:6px;width:16px;height:16px;border-radius:50%;background:#FFD23F;border:3px solid #17161C;z-index:2}
+.lti-step.in::before, html:not(.lti-tljs) .lti-step::before{background:#2E2B38}
+.lti-step h3{font:800 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 10px;letter-spacing:-.3px}
+@media(max-width:600px){
+.lti-steps{padding-left:26px}
+.lti-steps::before{left:7px}
+.lti-step::before{left:-26px}
+}
+html body main .copy .bar button{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  color:#17161C;text-decoration:none;font-family:Plus Jakarta Sans,system-ui,sans-serif;font-weight:800;border:0;border-radius:16px;min-height:44px;
+  padding:10px 16px;box-sizing:border-box;cursor:pointer;line-height:1.15;vertical-align:middle;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  transition:transform .12s,box-shadow .12s;margin-bottom:5px}
+html body main .copy .bar button::after{content:"";position:absolute;left:10%;right:10%;top:4px;height:40%;border-radius:999px;
+  background:none;pointer-events:none}
+html body main .copy .bar button:active{transform:translateY(4px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+@media (prefers-reduced-motion:reduce){
+html body main a, html body main button{transition:none}
+}
+html body main details.fold>summary{display:flex;align-items:center;gap:10px;list-style:none;min-height:44px}
+html body main details.fold>summary::-webkit-details-marker{display:none}
+html body main details.fold>summary::before{content:"+";flex:0 0 auto;font:800 22px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.fold[open]>summary::before{content:"\2212"}
+html body main details.fold>summary h2{margin:0;font-size:22px;line-height:1.1}
+html body main .copy .bar button{font-size:15px}
+html body main button.pick{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C;border:0;border-radius:16px;min-height:44px;padding:10px 14px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  font-weight:800;margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main button.pick:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+html body main button.pick[aria-pressed="true"], html body main button.pick.on{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c))}
+html body main button.copy, html body main button.try{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;
+  padding:10px 16px;font-weight:800;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
+  margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main button.copy:active, html body main button.try:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
+html body main details.fold{background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;
+  padding:0!important;margin:0!important}
+html body main details.fold:last-of-type{border-bottom:2.5px solid #17161C!important}
+html body main details.fold>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;
+  list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.fold>summary::-webkit-details-marker{display:none}
+html body main details.fold>summary::before, html body main details.fold>summary h2::after, html body main details.fold>summary h2::before{content:none!important;display:none!important}
+html body main details.fold>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.fold[open]>summary::after{content:"\2212"}
+html body main details.fold>summary h2{margin:0}
+html body main details.fold[open]{padding-bottom:14px!important}
+html body main button[data-set]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;margin-bottom:8px}
+html body main button[data-set][aria-pressed="true"]{--c:#2E2B38;--c2:#5c5c5c;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main details.help{background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-bottom:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:10px 0!important}
+html body main details.help>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.help>summary::-webkit-details-marker{display:none}
+html body main details.help>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.help[open]>summary::after{content:"\2212"}
+html body main details.help[open]{padding-bottom:14px!important}
+@media (scripting:none){
+html body main :is(button.lti-prompt-all,.copy .bar button,button[data-lti-copy]):not(#_){display:none!important}
+}
+html body main a.g{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;border:0!important;color:#17161C!important;text-decoration:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;border-radius:18px!important;margin-bottom:10px}
+html body main .lti-gbox{background-image:linear-gradient(#2E2B38,#2E2B38)!important;
+  box-shadow:inset 0 0 0 3px #17161C,0 5px 0 #17161C!important}
+[id]{scroll-margin-top:calc(var(--lti-hdr,64px) + 16px)}
+html body main .lti-gbox, html body .lti-gbox{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+html body{font-family:var(--lti-sans);background-color:var(--lti-y);margin:0}
+html body main h1{font-family:var(--lti-sans)!important;font-weight:800!important;text-transform:none!important;letter-spacing:-.02em!important;
+  font-size:clamp(30px,2.4vw + 21px,52px)!important;line-height:1.08!important}
+html body main h2{text-transform:none!important}
+html body main details:not(.lti-showall)>summary{display:flex!important;align-items:center;
+  justify-content:space-between;gap:12px;min-height:44px;list-style:none!important;cursor:pointer;font-weight:800}
+html body main details:not(.lti-showall)>summary::-webkit-details-marker{display:none}
+html body main details:not(.lti-showall)>summary::after{content:"+"!important;display:block!important;
+  flex:none;margin-left:auto;width:24px;text-align:center;font:800 26px/1 var(--lti-sans)!important;position:static!important;transform:none!important;
+  border:0!important;background:none!important;box-shadow:none!important;height:auto!important}
+html body main details:not(.lti-showall)[open]>summary::after{content:"\2212"!important}
+html body main input:is([type=text],[type=number],[type=email],[type=tel],[type=month],:not([type])):not([role=combobox]):not(#pmx):not([inputmode=numeric][min="1"][max="90"]){-webkit-appearance:none!important;appearance:none!important;border:2px solid #17161C!important;border-radius:14px!important;color:#17161C!important;
+  font:600 17px/1.2 var(--lti-sans)!important;min-height:48px;padding:10px 12px!important;box-sizing:border-box}
+html body main a.g{--c:#2E2B38!important;--c2:#2E2B38!important;--c3:#17161C!important;
+ background:linear-gradient(#2E2B38,#2E2B38) #2E2B38!important;
+ color:#FFD23F!important;border:0!important;border-radius:18px!important;
+ box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important}
+html body main a.g span:not(.chip){color:#f2f2f2!important}
+html body main a.g h2, html body main a.g h3{color:#FFD23F!important}
+html body main a.g:focus-visible{outline:3px solid #17161C!important;outline-offset:3px}
+html body main .lti-reset{margin:0;width:48px;height:48px;border:0;border-radius:50%;cursor:pointer;color:#FFD23F;flex:none;
+  display:inline-flex;align-items:center;justify-content:center;font:800 22px/1 var(--lti-sans);padding:0;
+  background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;-webkit-tap-highlight-color:transparent}
+html body main .lti-reset:active{transform:translateY(3px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+:where(main a:not([class])){color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+html body main :is(.ez-act,.bar,.lti-next,.lr-row,.lti-codebar){align-items:center}
+html body main :is(.copy,.promptbox,.ag-prompt,pre)+:is(button.copy,button.ag-btn){margin-top:14px!important}
+html body main p.next.next{display:block!important;line-height:1.9}
+html body main p.next.next>a{display:inline-flex!important;width:auto!important;margin:2px 4px 10px!important;vertical-align:middle}
+html body main p.next.next{margin-bottom:20px}
+html body main details>summary:has(>b:first-child){justify-content:flex-start!important;gap:4px}
+html body main details>summary:has(>b:first-child)::after{margin-left:auto!important}
+html body main :is(.copy,.lti-action)+p{margin-top:16px!important}
+html body main :is(.three3,.three){gap:12px!important}
+html body main :is(.size,.how,.checks) span.t{padding-left:7px!important;padding-right:7px!important}
+html body main :is(a.l,div.l){margin-bottom:12px}
+html body main p:has(+.card.faq){margin-bottom:18px!important}
+html body main input[name=need_custom]{margin-right:8px}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{display:block}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{font:700 16px/1.28 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 4px}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto!important}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{display:block}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{font:700 16px/1.28 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 4px}
+}
+html body main :is(p,li,dd,blockquote){overflow-wrap:break-word}
+html body main :is(.lti-ai-opens,.lti-ai-br)[hidden]{display:none!important}
+html:root body main :is(.lti-ai-chip.lti-ai-chip,.pmkind.pmkind,.hq-who.hq-who)[data-kind][aria-pressed]::before{content:none!important}
+@media(max-width:350px){
+html:root body main :is(.pmkinds,.hq-whos){display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+}
+:root{--hl-ink:#17161C;--hl-slate:#2E2B38;--hl-slate2:#3D394A;--hl-sun:#FFD23F;--hl-cream:#FFF5CF;--hl-tile:#FFECAA;--hl-on:#F4EDD6;--hl-soft:#3A3000;--hl-ring:inset 0 0 0 2.5px var(--hl-ink);--hl-lip:0 4px 0 var(--hl-ink);--hl-spring:cubic-bezier(.34,1.56,.64,1);
+--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.95'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip):not(.black,.next,.lti-gbox,.lti-gbox *){background:var(--hl-cream);border:3px solid var(--hl-ink)!important;border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.ac-res,.lti-panel,.lti-ask,.hq-out,.card.black,.card.next){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main .lti-gbox:is(.card,.hq-out,.lti-ask,.lti-panel){box-shadow:0 5px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ghost,.lti-prompt-all,.lti-v2task,a.g,.lti-showall>summary,.hq-share,button.showall):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-tile),var(--hl-tile))!important;color:var(--hl-ink)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g) :is(b,span,em):not(.chip){color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a){transition:transform .22s var(--hl-spring),box-shadow .12s}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a):active{transform:translateY(3px);transition-duration:.05s}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{content:""!important;box-sizing:border-box;flex:none;width:34px!important;height:34px!important;margin:0 2px 4px auto!important;border-radius:50%;box-shadow:var(--hl-ring),0 3px 0 var(--hl-ink)!important;transform:none!important;rotate:none;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M17 11.500v11M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))[open]>summary::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main :is(.card,.lti-v2card,.lti-gbox,.lti-ask){--fold:var(--hl-sun)}
+html :is(body,#hl#hl) main details>summary>span[aria-hidden=true]:last-child:not(.lti-ico){display:none}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.dr-top,.lti-receipt,.lv-bar,.wn-row,div.l,table.static){background-color:var(--hl-cream)}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.lv-bar,.pmacts,.sl-acts){box-shadow:0 -3px 0 var(--hl-ink)}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main *{transition:none!important}
+}
+:root{--hl-tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.ac-chip,.copy .bar button,.lti-copy,.lti-ghost,.lti-prompt-all,.lti-next a,.lti-ai-chip,nav.lti-onpage a,.lti-showall>summary,button.showall,.hq-share,button[type=submit]):not(#hl){border-radius:999px!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g):not(#hl){border-radius:18px}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.lti-copy,.lti-next a:first-of-type):not(.lti-ghost,.lti-reset,[aria-pressed],[aria-current],.on,.is-on,#hl){background:var(--hl-gl),linear-gradient(var(--hl-sun),var(--hl-sun))!important;color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip,.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.lti-ai-rows):not(.black,.next,.lti-gbox,.lti-gbox *){background-color:#fff}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{--fold:var(--hl-sun);width:25px!important;height:25px!important;box-shadow:var(--hl-ring),0 2px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ai-chip,.ac-chip,.btn)[aria-pressed=true]:not(:where(#energy-house *))::before{content:"";flex:none;display:inline-block;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is([class*="-chip"],.pmbtn,.pick,.size,.sl-btn,.ltp-tile,.how button,.opts button):is([aria-pressed=true],[aria-checked=true]):not(.lti-ai-chip,.ac-chip,:where(#energy-house *))::before{content:"";flex:none;display:inline-block;position:static;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is(.dk,.sl-dark,button.copy,.go,.lti-freetools a.lti-bk,.cd-btn,.wm-btn,button.lti-share.lti-bk):not([aria-pressed=true],[aria-current],.on,.is-on,:where(#energy-house *)) :is(b,span,em,small,i):not(.chip){color:var(--hl-ink)!important}
+:root{--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(7 3.5) scale(.773)' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(button,a,label,summary):is([aria-pressed=true],[aria-checked=true],.on):not(:where(#energy-house *)){animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main details[open]:not(:where(#energy-house *))>summary::after{animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main :is(input,textarea):not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :focus-visible:not(:where(#energy-house *)){outline:3px solid var(--hl-ink);outline-offset:4px}
+html :is(body,#hl#hl) main :is(.lti-gbox,.lti-ask,.ac-res,.card.black,.card.next) :focus-visible:not(:where(#energy-house *)){outline-color:var(--hl-sun)}
+html :is(body,#hl#hl) main :is([class$="-opts"],.opts,.dr-grid,.dr-row,.tregs,.ltp-row,.hq-wants,.hq-list,.pmtasks,.pmgrps,.pmwhos,.tabs.routes,.sizes,.how,.sl-whos,.sl-by,.wn-nets):not(:where(#energy-house *)){row-gap:14px!important}
+html :is(body,#hl#hl) main :is(.ac-res,.rx-res){margin-bottom:23px}
+html :is(body,#hl#hl) main .two{row-gap:23px}
+html :is(body,#hl#hl) main :is(.hq-reset,.lv-round):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+:root{--hl-knob:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 13' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/svg%3E");
+--hl-ticked:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFD23F' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+--hl-plus:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%2317161C' stroke-width='3.6' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;height:48px;margin:0;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;cursor:pointer;touch-action:pan-y;--hl-at:var(--p,var(--at,0%))}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-runnable-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-progress{background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;box-sizing:border-box;width:36px;height:36px;margin-top:-12px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-thumb{box-sizing:border-box;width:36px;height:36px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-webkit-slider-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-moz-range-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:-2px;border-radius:14px}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-webkit-slider-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-moz-range-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;box-sizing:border-box;flex:none;width:30px;height:30px;min-height:0;margin:0 12px 3px 0;padding:0;border:2.5px solid var(--hl-ink);border-radius:10px;background:#fff;box-shadow:0 3px 0 var(--hl-ink);vertical-align:middle;cursor:pointer}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)){border-radius:50%}
+html :is(body,#hl#hl) main input[type=checkbox]:not(:where(#energy-house *)):checked{background:var(--hl-ticked) center/20px 20px no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)):checked{background:radial-gradient(circle,var(--hl-sun) 5.5px,transparent 6px) center/100% 100% no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main label:has(>input:is([type=checkbox],[type=radio])):not(:where(#energy-house *)){cursor:pointer;min-height:44px;gap:0}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *),[role=combobox]){border:2.5px solid var(--hl-ink)!important;border-radius:14px;background-color:var(--hl-cream)!important;color:var(--hl-ink);min-height:48px;font-weight:700}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main input:not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :is(select,input:not([type=range])):not(:where(#energy-house *)):disabled{border-style:dashed!important;background-color:transparent!important;box-shadow:none!important;color:#544500;cursor:default;-webkit-text-fill-color:currentColor;opacity:1}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled{cursor:default}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-runnable-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main :is(.lti-gbox,.black,.lti-ask) :is(input,select):focus-visible{outline-color:var(--hl-sun)}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main input{animation:none!important}
+html :is(body,#hl#hl) main input[type=range]::-webkit-slider-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-webkit-slider-thumb{transform:none!important}
+html :is(body,#hl#hl) main input[type=range]::-moz-range-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-moz-range-thumb{transform:none!important}
+}
+html :is(body,#hl#hl) main :is(.btn.trs,.rx-reset):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl){gap:6px}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl):not(#hm){gap:8px}
+html :is(body,#hl#hl) .bill.right:has(>.static-answer){min-height:0!important}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main:not(.lti):not(:where(.eh-main)){max-width:1140px!important;width:auto;padding-left:20px!important;padding-right:20px!important;box-sizing:border-box;margin-left:auto!important;margin-right:auto!important}
+html :is(body,#hl#hl) main .below{max-width:none!important}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page){display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(11,auto) 1fr;column-gap:28px;align-items:start}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>*{grid-column:1/-1;min-width:0}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(p,h1,ul,ol,.lti-mf):not(.lti-tl~*,.sk-fold~*,.sk-group~*,.lti-ask~*,section~*){grid-column:1/span 3}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(.lti-ask,.lti-follow-box,.card.ad,.lti-facts,a.g){grid-column:span 3;align-self:stretch}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(14,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>:is(h1,.lti-next){grid-column:1/-1}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>h1+*{grid-column:1;grid-row:2/span 14}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto) 1fr;column-gap:44px;align-items:start}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>:first-child{grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .below{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main .below>*{min-width:0;grid-column:1/-1}
+html :is(body,#hl#hl) main .below>.fold{grid-column:auto;max-width:none}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure)){grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure))~.fold{grid-column:2}
+html :is(body,#hl#hl) main:has(>.ez), html :is(body,#hl#hl) main>div:has(>.ez){display:flex;flex-wrap:wrap;column-gap:24px;align-items:stretch}
+html :is(body,#hl#hl) main:has(>.ez)>*, html :is(body,#hl#hl) main>div:has(>.ez)>*{flex:1 1 100%;min-width:0}
+html :is(body,#hl#hl) main:has(>.codebox){display:flex;flex-wrap:wrap;column-gap:28px;align-items:flex-start}
+html :is(body,#hl#hl) main:has(>.codebox)>*{flex:1 1 100%;min-width:0;box-sizing:border-box}
+html :is(body,#hl#hl) main:has(>.rx-res){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(12,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:has(>.rx-res)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>.rx-res)>:is(h1,.lti-next){grid-column:1/-1}
+}
+main .copy .bar>span, main label.label, main fieldset>legend{font-size:14px!important}
+html :is(body,#hl#hl) main>h2, html :is(body,#hl#hl) main section>h2{margin-bottom:16px}
+html :is(body,#hl#hl) main details+h2, html :is(body,#hl#hl) main details+:is(section,div)>h2:first-child{margin-top:32px}
+[data-pic]{display:block;background:#FFECAA;overflow:hidden;line-height:0;flex:none}
+.lti-picht>:last-child{margin-bottom:0}
+html :is(body,#hl#hl) main .lti-picht>h1+p{margin-top:8px}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main>.lti-pich:not(#hl){grid-column:1/-1!important;max-width:none}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>.lti-pich+*{grid-column:1;grid-row:2/span 14}
+.lti-pich{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:36px;align-items:center;margin-bottom:20px}
+}
+
+/* Only for this saved copy */
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0}
+main{max-width:760px!important;margin:0 auto!important;padding:16px!important}
+main .lti-pich{margin-bottom:14px}
+.copy-note{background:#17161C;color:#fff;padding:14px 16px;font:600 16px/1.45 system-ui,sans-serif}
+.copy-note div{max-width:728px;margin:auto}.copy-note a{color:#FFD23F}.copy-note p{margin:4px 0 0;font-weight:400}
+[id$="-share"],.lti-toonpause,.lti-picp,#results-json{display:none!important}
+</style>
+</head>
+<body>
+<div class="copy-note"><div>Your own copy. It works with the internet off.<p>Saved 29 December 2026. Rules and prices change: <a href="https://lefttoit.com/meter-reading-day/" rel="noopener noreferrer">get the latest</a>.</p></div></div>
+<main class="md" id="main">
+<div class="lti-pich"><div class="lti-picht"><h1>Meter reading day: when to read yours</h1></div></div>
+<div id="md-tool"><div aria-live="polite" class="md-res">
+<p class="md-lead" id="md-lead">Read your meter on</p>
+<p class="md-big" id="md-big">Thursday 31 December</p>
+<p id="md-text">Energy prices go up on 1 January. A reading helps you pay the old price for what you use before then.</p>
+<p id="md-quote">E.ON Next says: “from 5 days before the price cap changes to 5 days after”</p>
+<p class="md-acts"><a class="md-btn" href="https://www.eonnext.com/dashboard/dashboard-services/meter-reading" id="md-go" rel="noopener noreferrer" target="_blank">Send reading</a><button class="md-btn" id="md-share" type="button">Share answer</button></p>
+<p class="md-calp"><a class="md-btn" download="meter-reading-day.ics" hidden="" id="md-cal">Add to calendar</a></p>
+<p class="md-said" id="md-said" role="status"></p>
+</div>
+<div class="md-pick"><section aria-label="Your supplier, meter and tariff" class="md-card">
+<div class="md-top"><p class="md-ex"><span id="md-for">Example: E.ON Next</span> <span id="md-set">Tap yours below</span></p><button aria-label="Reset" class="lti-reset" id="md-reset" title="Reset" type="button">↺</button></div>
+<fieldset class="md-row md-s"><legend>Your supplier</legend><div class="md-opts"><button aria-pressed="true" class="md-chip" data-k="s" data-v="eon" type="button">E.ON Next</button><button aria-pressed="false" class="md-chip" data-k="s" data-v="bg" type="button">British Gas</button><button aria-pressed="false" class="md-chip" data-k="s" data-v="octopus" type="button">Octopus</button><button aria-pressed="false" class="md-chip" data-k="s" data-v="edf" type="button">EDF</button><button aria-pressed="false" class="md-chip" data-k="s" data-v="ovo" type="button">OVO</button><button aria-pressed="false" class="md-chip" data-k="s" data-v="so" type="button">So Energy</button><button aria-pressed="false" class="md-chip" data-k="s" data-v="uw" type="button">Utility Warehouse</button><button aria-pressed="false" class="md-chip" data-k="s" data-v="other" type="button">Another</button></div></fieldset><fieldset class="md-row md-m"><legend>Your meter</legend><div class="md-opts"><button aria-pressed="true" class="md-chip" data-k="m" data-v="normal" type="button">Normal</button><button aria-pressed="false" class="md-chip" data-k="m" data-v="smart" type="button">Smart</button><button aria-pressed="false" class="md-chip" data-k="m" data-v="prepay" type="button">Prepay</button></div></fieldset><fieldset class="md-row md-t"><legend>Your tariff</legend><div class="md-opts"><button aria-pressed="true" class="md-chip" data-k="t" data-v="var" type="button">Not fixed</button><button aria-pressed="false" class="md-chip" data-k="t" data-v="fixed" type="button">Fixed</button></div></fieldset>
+<div class="md-fix" hidden="" id="md-fix"><label for="md-f">Fix ends on (if you know)</label><input aria-describedby="md-f-err" id="md-f" type="date"/><p class="md-err" hidden="" id="md-f-err" role="alert"></p></div>
+</section>
+<p class="md-bar lti-gbox" id="md-bar">Example: Thu 31 December</p></div>
+<p class="md-priv">We don’t want your data: nothing you pick is sent to us. Great Britain only.</p></div>
+<h2 id="what-to-do-next">What to do next</h2>
+<div class="lti-tl"><ol class="lti-steps">
+<li class="lti-step"><h3 id="photograph-the-meter">Photograph the meter</h3><p>Gas and electricity, with the numbers clear. Keep the photos.</p></li>
+<li class="lti-step"><h3 id="send-it-the-same-day">Send it the same day</h3><p>Send it to <a href="https://www.eonnext.com/dashboard/dashboard-services/meter-reading" rel="noopener noreferrer" target="_blank">E.ON Next</a>, <a href="https://www.britishgas.co.uk/meterreads" rel="noopener noreferrer" target="_blank">British Gas</a>, <a href="https://octopus.energy/dashboard/" rel="noopener noreferrer" target="_blank">Octopus</a>, <a href="https://edfenergy.com/myaccount/meter-readings" rel="noopener noreferrer" target="_blank">EDF</a>, <a href="https://www.ovoenergy.com/help/article/how-to-submit-your-gas-and-electricity-readings" rel="noopener noreferrer" target="_blank">OVO</a>, <a href="https://www.so.energy/myaccount/readings" rel="noopener noreferrer" target="_blank">So Energy</a>, <a href="https://myaccount.uw.co.uk/energy/submit-meter-reading" rel="noopener noreferrer" target="_blank">Utility Warehouse</a>, <a href="https://help.utilita.co.uk/submitting-meter-readings" rel="noopener noreferrer" target="_blank">Utilita</a>. Some ask you to sign in.</p><p>With someone else? Use your supplier’s app or website.</p></li>
+<li class="lti-step"><h3 id="check-the-price-cap">Check the price cap</h3><p>See what it does to your bill.</p><p><a class="md-btn dk" href="https://lefttoit.com/energy/price-cap/" rel="noopener noreferrer">Check the price cap</a></p></li>
+</ol></div>
+<details class="md-fold"><summary>Good to know</summary><ul>
+<li>Ofgem’s cap for a typical direct debit home with gas and electricity goes from £1,723 to £2,166 a year on 1 January 2027 (up £443, 26%). It covers 1 January to 31 March 2027. <a href="https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027" rel="noopener noreferrer" target="_blank">Ofgem’s announcement</a>.</li>
+<li>A fixed deal isn’t affected while it lasts.</li>
+<li>Prices under the cap can change on 1 January, 1 April, 1 July and 1 October.</li>
+<li>The day shown is our pick from your supplier’s words. It is not a cut-off they have set.</li>
+<li>Where each supplier says when to read: <a href="https://www.eonnext.com/electricity-and-gas/price-cap" rel="noopener noreferrer" target="_blank">E.ON Next</a>, <a href="https://www.britishgas.co.uk/energy/guides/when-to-send-meter-readings.html" rel="noopener noreferrer" target="_blank">British Gas</a>, <a href="https://octopus.energy/help-and-faqs/articles/when-should-i-send-a-meter-reading/" rel="noopener noreferrer" target="_blank">Octopus</a>, <a href="https://www.edfenergy.com/gas-and-electricity/energy-price-cap" rel="noopener noreferrer" target="_blank">EDF</a>, <a href="https://www.ovoenergy.com/price-cap" rel="noopener noreferrer" target="_blank">OVO</a>, <a href="https://www.so.energy/article/when-to-submit-a-meter-read" rel="noopener noreferrer" target="_blank">So Energy</a>, <a href="https://uw.co.uk/energy/the-energy-price-cap" rel="noopener noreferrer" target="_blank">Utility Warehouse</a>.</li>
+<li><a href="https://utilita.co.uk/blog/january-2027-energy-price-cap" rel="noopener noreferrer" target="_blank">Utilita</a>’s price cap page gives no day to read, so we show none from it.</li>
+</ul></details>
+<section aria-label="Questions"><h2 id="questions">Questions</h2><details class="md-fold"><summary>When should I read my meter for the January price change?</summary><p>On or around 31 December 2026. Supplier wording differs: Octopus says on or close to the date your prices change, so we show 1 January for it. Photograph the meter and send the reading. Missed it? Read it and send it now.</p></details><details class="md-fold"><summary>Do I need to send a reading?</summary><p>Not with a smart meter that is sending readings, a prepayment meter, or a fixed deal that is not ending. EDF says tracker customers do need to send one unless they have a smart meter.</p></details><details class="md-fold"><summary>What if my smart meter cannot be read?</summary><p>E.ON Next says it will estimate your usage up to 1 January at the old prices and from then at the new prices. Sending a reading yourself avoids relying on an estimate.</p></details></section>
+<p class="md-small">Supplier pages and Ofgem figures read 26 December 2026. Each supplier’s page is linked above.</p>
+</main>
+
+<script>
+/* ===== /meter-reading-day/logic.js on lefttoit.com ===== */
+/* Meter reading day. Pure functions; figures and sources in DATA.md (read 26 December 2026). Dates are 'YYYY-MM-DD'. */
+(function (root) {
+  'use strict';
+  // url = the page with their words on when to read; send = where a reading goes in (DATA.md says which need a sign-in).
+  // day, from, to: days relative to the change date. from null = no start stated.
+  var SUPPLIERS = {
+    eon: { name: 'E.ON Next', day: -1, from: -5, to: 5, url: 'https://www.eonnext.com/electricity-and-gas/price-cap',
+      send: 'https://www.eonnext.com/dashboard/dashboard-services/meter-reading' },
+    bg: { name: 'British Gas', day: -1, from: null, to: 14, url: 'https://www.britishgas.co.uk/energy/guides/when-to-send-meter-readings.html',
+      send: 'https://www.britishgas.co.uk/meterreads' },
+    so: { name: 'So Energy', day: -1, from: -7, to: 0, url: 'https://www.so.energy/article/when-to-submit-a-meter-read',
+      send: 'https://www.so.energy/myaccount/readings' },
+    uw: { name: 'Utility Warehouse', day: -1, from: -1, to: 0, url: 'https://uw.co.uk/energy/the-energy-price-cap',
+      send: 'https://myaccount.uw.co.uk/energy/submit-meter-reading' },
+    octopus: { name: 'Octopus', day: 0, from: null, to: 0, url: 'https://octopus.energy/help-and-faqs/articles/when-should-i-send-a-meter-reading/',
+      send: 'https://octopus.energy/dashboard/' },
+    edf: { name: 'EDF', day: -1, from: null, to: -1, url: 'https://www.edfenergy.com/gas-and-electricity/energy-price-cap',
+      send: 'https://edfenergy.com/myaccount/meter-readings' },
+    ovo: { name: 'OVO', day: -1, from: null, to: -1, url: 'https://www.ovoenergy.com/price-cap',
+      send: 'https://www.ovoenergy.com/help/article/how-to-submit-your-gas-and-electricity-readings' },
+    other: { name: 'Another supplier', day: -1, from: null, to: null, url: null, send: null }
+  };
+  var CHECKED_CHANGE = '2027-01-01';
+  var LATE_DAYS = 14; // our choice: for this long after a change, say "send it now" and do not jump to the next one
+
+  function ms(iso) {
+    var m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(iso || '');
+    if (!m) return null;
+    var t = Date.UTC(+m[1], +m[2] - 1, +m[3]);
+    return new Date(t).toISOString().slice(0, 10) === iso ? t : null;
+  }
+  function add(iso, days) { return new Date(ms(iso) + days * 864e5).toISOString().slice(0, 10); }
+  function need(iso) { if (ms(iso) === null) throw new Error('Bad date: ' + iso); }
+
+  /* The change being dealt with: a recent one (within LATE_DAYS) or else the next one. */
+  function changeDate(today) {
+    need(today);
+    var from = add(today, -LATE_DAYS), y = +from.slice(0, 4);
+    for (;; y++) {
+      var q = ['01', '04', '07', '10'];
+      for (var i = 0; i < 4; i++) {
+        var d = y + '-' + q[i] + '-01';
+        if (d >= from) return d;
+      }
+    }
+  }
+
+  /* opts: {supplier, today, fixed, fixEnds, smart, prepay}. smart = a smart meter that is sending readings. */
+  function plan(opts) {
+    var today = opts.today;
+    need(today);
+    var id = Object.prototype.hasOwnProperty.call(SUPPLIERS, opts.supplier) ? opts.supplier : 'other';
+    var s = SUPPLIERS[id], c = changeDate(today);
+    var r = { supplier: id, name: s.name, url: s.url, send: s.send, change: c, checked: c === CHECKED_CHANGE && id !== 'other' };
+    if (opts.smart) { r.status = 'not-needed'; r.why = 'smart'; return r; }
+    if (opts.prepay) { r.status = 'not-needed'; r.why = 'prepay'; return r; }
+    if (opts.fixed) {
+      // A fix that has not ended yet: the day it ends is the date that matters.
+      if (opts.fixEnds) need(opts.fixEnds);
+      if (opts.fixEnds && opts.fixEnds >= today) {
+        r.status = 'fix-ending'; r.change = null; r.checked = false; r.day = opts.fixEnds; return r;
+      }
+      if (!opts.fixEnds) { r.status = 'not-needed'; r.why = 'fixed'; return r; }
+    }
+    r.from = s.from === null ? null : add(c, s.from);
+    r.to = s.to === null ? null : add(c, s.to);
+    var day = add(c, s.day), last = r.to || day;
+    if (today > last) { r.status = 'late'; r.day = today; }
+    else if (today >= day) { r.status = 'now'; r.day = today; }
+    else { r.status = 'wait'; r.day = day; }
+    return r;
+  }
+
+  function esc(t) { return String(t).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n'); }
+  function fold(line) { // 75 octets; ASCII only is emitted here
+    var out = line.slice(0, 75);
+    for (var i = 75; i < line.length; i += 74) out += '\r\n ' + line.slice(i, i + 74);
+    return out;
+  }
+
+  /* Calendar file for a plan() result; null when there is nothing to remind. */
+  function ics(r, today) {
+    need(today);
+    if (!r || !r.day) return null;
+    var d = r.day.replace(/-/g, ''), n = add(r.day, 1).replace(/-/g, '');
+    var desc = 'Read your gas and electricity meters, take a photo, and send the readings to your supplier today.';
+    if (r.send) desc += '\nSend it here: ' + r.send;
+    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Left To It//Meter reading day//EN', 'BEGIN:VEVENT',
+      'UID:meter-' + r.supplier + '-' + d + '@lefttoit.com', 'DTSTAMP:' + today.replace(/-/g, '') + 'T000000Z',
+      'DTSTART;VALUE=DATE:' + d, 'DTEND;VALUE=DATE:' + n,
+      'SUMMARY:' + esc('Meter reading day' + (r.supplier === 'other' ? '' : ' (' + r.name + ')')),
+      'DESCRIPTION:' + esc(desc),
+      'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Read your meter today', 'TRIGGER:PT9H', 'END:VALARM',
+      'END:VEVENT', 'END:VCALENDAR'].map(fold).join('\r\n') + '\r\n';
+  }
+
+  var api = { SUPPLIERS: SUPPLIERS, add: add, changeDate: changeDate, plan: plan, ics: ics };
+  if (typeof module !== 'undefined') module.exports = api; else root.MeterDay = api;
+})(this);
+
+</script>
+<script>
+/* ===== /meter-reading-day/meter.js on lefttoit.com ===== */
+/* Meter reading day: the page. Dates come from logic.js; supplier words from DATA.md (read 26 December 2026). Nothing leaves the page. */
+(function () {
+  'use strict';
+  var M = typeof module !== 'undefined' ? require('./logic.js') : window.MeterDay;
+  var START = { s: 'eon', m: 'normal', t: 'var', f: '' };
+  var SAID = {
+    eon: 'from 5 days before the price cap changes to 5 days after',
+    bg: 'a few days before, or up to 14 days after a new price cap is set',
+    so: 'Any time in the week before the change works well.',
+    uw: 'submit a meter reading on 31 December or 1 January',
+    octopus: 'on - or close to - the date your prices change',
+    edf: 'make sure your meter readings are up to date before your prices change on 1 January',
+    ovo: 'Send a reading before the price cap changes'
+  };
+  var CAP = '/energy/price-cap/', COMPARE = '/energy/compare/';
+
+  function long(iso, year, short) {
+    var o = { timeZone: 'UTC', weekday: year || short ? 'short' : 'long', day: 'numeric', month: 'long' };
+    if (year) o.year = 'numeric';
+    return new Intl.DateTimeFormat('en-GB', o).format(Date.parse(iso + 'T00:00:00Z')).replace(',', '');
+  }
+  function plan(st, today) {
+    return M.plan({ supplier: st.s, today: today, smart: st.m === 'smart', prepay: st.m === 'prepay', fixed: st.t === 'fixed', fixEnds: st.t === 'fixed' ? st.f : '' });
+  }
+
+  /* Why bother, in one line. "Go up" is only known for 1 January 2027 (DATA.md); any other change may go either way. */
+  function reason(change, today) {
+    var on = new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', day: 'numeric', month: 'long' }).format(Date.parse(change + 'T00:00:00Z'));
+    var past = today >= change, up = change === '2027-01-01';
+    return 'Energy prices ' + (up ? (past ? 'went up' : 'go up') : past ? 'may have changed' : 'can change') + ' on ' + on +
+      '. A reading helps you pay the ' + (up ? 'old' : 'right') + ' price for what you ' + (past ? 'used' : 'use') + ' before then.';
+  }
+
+  /* Every result: {lead, big, text, said, href, go, cal, bar}. bar = the answer in a few words, on screen beside the choices. */
+  function words(r, today) {
+    var page = r.send ? { href: r.send, go: 'Send reading' } : { href: CAP, go: 'Check price cap' };
+    var o = { lead: '', big: '', text: '', said: '', bar: '', href: page.href, go: page.go, cal: false };
+    if (r.status === 'not-needed') {
+      o.lead = 'For this price change';
+      o.big = 'No reading needed';
+      o.href = CAP; o.go = 'Check price cap'; o.bar = 'No reading needed';
+      if (r.why === 'smart') o.text = 'A smart meter that is sending readings does it for you.', o.said = 'If it has stopped sending, tap “Normal”.';
+      else if (r.why === 'prepay') { o.big = o.bar = 'Nothing to send'; o.text = 'A prepayment meter has no reading to send.'; o.said = 'On a traditional prepayment meter, OVO says new prices start with the first top-up on or after the change.'; }
+      else o.text = 'A fixed deal isn’t affected while it lasts.', o.said = 'Add its end date below to get that day.';
+      return o;
+    }
+    if (r.status === 'fix-ending') {
+      o.lead = 'Fix ends: read your meter on';
+      o.big = long(r.day, true); o.bar = 'Read it ' + o.big;
+      o.text = 'Your price can change when your fix ends. A reading helps you pay the fixed price until then.';
+      o.href = COMPARE; o.go = 'Compare tariffs'; o.cal = true;
+      return o;
+    }
+    if (r.status === 'wait') {
+      o.lead = 'Read your meter on';
+      o.big = long(r.day); o.bar = 'Read it ' + long(r.day, false, true);
+      o.cal = true;
+    } else if (r.status === 'now') {
+      o.lead = 'Read your meter and send it';
+      o.big = 'Today'; o.bar = 'Read it today';
+    } else {
+      o.lead = 'Our suggested day has passed';
+      o.big = 'Read and send it now'; o.bar = 'Read and send it now';
+    }
+    o.text = reason(r.change, today);
+    if (r.checked) o.said = r.name + ' says: “' + SAID[r.supplier] + '”';
+    else if (r.supplier === 'other') o.said = 'Send it in your supplier’s app or website. The day is our general advice, not its words.';
+    else o.said = 'For the change on ' + long(r.change, true) + ' we haven’t read ' + r.name + '’s advice yet. Its page is in “Good to know”.';
+    return o;
+  }
+
+  if (typeof module !== 'undefined') { module.exports = { words: words, plan: plan, START: START }; return; }
+
+  var tool = document.getElementById('md-tool');
+  if (!tool) return;
+  var today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/London' });
+  var state = copy(START), touched = false, mine = false, blob = null; // mine: they picked the supplier
+  function copy(o) { var r = {}; for (var k in o) r[k] = o[k]; return r; }
+  function $(id) { return document.getElementById(id); }
+  function has(o, k) { return Object.prototype.hasOwnProperty.call(o, k); }
+  function goodDate(v) { try { M.add(v, 0); M.changeDate(v); return v >= '2020-01-01' && v <= '2100-12-31'; } catch (e) { return false; } } // 0202 is a year half typed
+  function bad() { var f = $('md-f'); return f.validity.badInput || (!!f.value && !goodDate(f.value)); }
+
+  /* Half-typed: the last good answer stays and nothing is marked wrong until the visitor leaves the box or pauses. */
+  var waiting = 0;
+  function hold(ms) { clearTimeout(waiting); waiting = setTimeout(settle, ms); }
+  function settle() { if (waiting) { clearTimeout(waiting); waiting = 0; show(); } }
+  /* The box in use stays put on the screen when text above it changes length. */
+  function steady(draw) {
+    var f = document.activeElement, on = !!f && f !== document.body && tool.contains(f), was = on ? f.getBoundingClientRect().top : 0;
+    draw();
+    var by = on && f.getClientRects().length ? f.getBoundingClientRect().top - was : 0;
+    if (by) window.scrollBy({ top: by, behavior: 'instant' });
+  }
+
+  /* The date box and its red line sit clear of the answer bar whenever one of them has just appeared. */
+  function clear() {
+    var fix = $('md-fix'), bar = $('md-bar');
+    if (fix.hidden || !fix.getBoundingClientRect) return;
+    var by = fix.getBoundingClientRect().bottom - (window.innerHeight - bar.offsetHeight - 24);
+    if (by > 0) window.scrollBy({ top: by, behavior: 'instant' });
+  }
+  function seen() { return $('md-fix').hidden ? '' : 'box' + $('md-f-err').textContent; }
+  function show() {
+    var was = seen();
+    steady(draw);
+    if (touched && seen().length > was.length) clear();
+  }
+  function draw() {
+    clearTimeout(waiting); waiting = 0;
+    // A wrong date never sits beside an answer: the old date is dropped and the box says what to do.
+    if (bad() && state.f) { state.f = ''; history.replaceState(null, '', hash()); }
+    var wrong = bad() && state.t === 'fixed' && state.m === 'normal';
+    var r = plan(state, today), a = wrong ? { lead: 'When does your fix end?', big: 'Check the date', text: 'Put a real date below and we’ll show the day to read your meter.', said: '', bar: 'Check the date', href: CAP, go: 'Check price cap', cal: false } : words(r, today);
+    $('md-lead').textContent = a.lead;
+    $('md-big').textContent = a.big;
+    $('md-text').textContent = a.text;
+    $('md-quote').textContent = a.said;
+    $('md-bar').textContent = wrong || mine || (touched && (r.status === 'not-needed' || r.status === 'fix-ending')) ? a.bar : 'Example: ' + a.bar.replace('Read it ', '');
+    var go = $('md-go');
+    go.href = a.href; go.textContent = a.go;
+    var cal = $('md-cal');
+    if (blob) { URL.revokeObjectURL(blob); blob = null; }
+    cal.hidden = !a.cal;
+    $('md-share').hidden = wrong; // no answer to share
+    if (a.cal) { blob = URL.createObjectURL(new Blob([M.ics(r, today)], { type: 'text/calendar' })); cal.href = blob; }
+    // Two short lines, always two: a longer supplier name never moves the choices below.
+    var set = { normal: 'Normal meter', smart: 'Smart meter', prepay: 'Prepay' }[state.m] + (state.m !== 'normal' ? '' : state.t === 'fixed' ? ', fixed' : ', not fixed');
+    $('md-for').textContent = !touched ? 'Example: E.ON Next' : mine ? 'For ' + (state.s === 'other' ? 'another supplier' : r.name) : 'Our example: E.ON Next';
+    $('md-set').textContent = !touched ? 'Tap yours below' : mine ? set : 'Tap your supplier';
+    dateError(bad() ? 'Pick a real date, like 31 March 2027.' : state.f && state.f < today ? 'That date has passed, so this is the day for a tariff that isn’t fixed. Fixed again? Put the new end date.' : '');
+    $('md-said').textContent = '';
+    var btns = tool.querySelectorAll('.md-chip');
+    for (var i = 0; i < btns.length; i++) btns[i].setAttribute('aria-pressed', String(state[btns[i].getAttribute('data-k')] === btns[i].getAttribute('data-v')));
+    $('md-fix').hidden = !(state.t === 'fixed' && state.m === 'normal');
+    if ($('md-f').value !== state.f && !bad()) $('md-f').value = state.f; // never wipe what is being typed
+  }
+
+  function dateError(text) {
+    var p = $('md-f-err');
+    p.textContent = text; p.hidden = !text; $('md-f').setAttribute('aria-invalid', String(!!text));
+  }
+  // The supplier goes in the address only once picked, so a reload never passes our example off as theirs.
+  function hash() { return '#' + (mine ? 's=' + state.s + '&' : '') + 'm=' + state.m + '&t=' + state.t + (state.f ? '&f=' + state.f : ''); }
+  function changed() { touched = true; history.replaceState(null, '', hash()); show(); }
+
+  function read() {
+    var found = false;
+    mine = false;
+    state = copy(START);
+    location.hash.slice(1).split('&').forEach(function (bit) {
+      var kv = bit.split('='), k = kv[0], v = kv[1];
+      var ok = (k === 's' && has(M.SUPPLIERS, v)) || (k === 'm' && (v === 'normal' || v === 'smart' || v === 'prepay')) ||
+        (k === 't' && (v === 'var' || v === 'fixed')) || (k === 'f' && goodDate(v));
+      if (ok) { state[k] = v; found = true; if (k === 's') mine = true; }
+    });
+    touched = found;
+  }
+
+  function date(ev) {
+    if (ev.target.id !== 'md-f') return;
+    var v = ev.target.value;
+    if (bad()) { hold(1200); return; }
+    if (v === state.f) { show(); return; }
+    state.f = v;
+    if (v && v < today) { touched = true; history.replaceState(null, '', hash()); hold(1200); } else changed();
+  }
+  tool.addEventListener('input', date);
+  tool.addEventListener('change', date);
+  /* Leaving the date box always looks again: with nothing good in it before, Chrome says nothing (no input or change)
+     when an impossible date is typed, or when one is rubbed out. A beat first, so a button being tapped does not move. */
+  tool.addEventListener('focusout', function (ev) { if (waiting || ev.target.id === 'md-f') hold(200); });
+  tool.addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('button,#md-cal') : null;
+    if (!b) return;
+    settle();
+    if (b.hidden) { ev.preventDefault(); return; } // settle() has just taken it away
+    if (b.id === 'md-cal') return;
+    if (b.id === 'md-reset') {
+      $('md-f').value = '';
+      state = copy(START); touched = mine = false;
+      history.replaceState(null, '', location.pathname + location.search); show();
+    } else if (b.classList.contains('md-chip')) {
+      state[b.getAttribute('data-k')] = b.getAttribute('data-v');
+      if (b.getAttribute('data-k') === 's') mine = true;
+      changed();
+    } else if (b.id === 'md-share') {
+      var url = 'https://lefttoit.com/meter-reading-day/' + (touched ? hash() : '');
+      var line = (mine ? '' : 'Example, E.ON Next. ') + $('md-lead').textContent + ': ' + $('md-big').textContent + '.';
+      var said = $('md-said');
+      var put = function () {
+        if (!navigator.clipboard) { said.textContent = url; return; }
+        navigator.clipboard.writeText(line + ' ' + url).then(function () { said.textContent = 'Copied: paste it anywhere.'; }, function () { said.textContent = url; });
+      };
+      if (navigator.share) navigator.share({ title: 'Meter reading day', text: line, url: url }).catch(function (e) { if (e.name !== 'AbortError') put(); });
+      else put();
+    }
+  });
+  window.addEventListener('hashchange', function () { read(); $('md-f').value = state.f; show(); });
+  // The short answer follows the choices only while the full one is off screen, so it never covers the first screen.
+  if (window.IntersectionObserver) new IntersectionObserver(function (e) { $('md-bar').classList.toggle('stick', !e[e.length - 1].isIntersecting); }, { rootMargin: '-110px 0px 0px 0px' }).observe($('md-big'));
+  read();
+  show();
+})();
+
+</script>
+<script>
+/* Only for this saved copy: a link you tap opens the page on lefttoit.com. Nothing runs until you tap. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="/"]');
+  if (a) a.href = 'https://lefttoit.com' + a.getAttribute('href');
+}, true);
+</script>
+</body>
+</html>

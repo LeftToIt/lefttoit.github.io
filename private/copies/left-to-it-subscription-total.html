@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<!--
+  Subscription cost calculator: your yearly total. A copy from Left To It, saved 29 December 2026.
+
+  WHAT THIS IS
+  The working part of https://lefttoit.com/subscription-total/ in one file. The code that works out
+  your answer is the same, line for line. We left out the menu, the pictures,
+  the visit counter and any paid link.
+
+  HOW TO CHECK IT IS PRIVATE
+  1. Turn off your internet. Open this file. It still works.
+  2. Look at the line below that says Content-Security-Policy. The words
+     connect-src 'none' tell your browser to refuse any background send.
+  3. Give this file to an AI assistant you trust. Ask: "Does this file send
+     what I type anywhere?"
+
+  A link you tap still opens a website, as any link does.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://lefttoit.com/subscription-total/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subscription cost calculator: your yearly total (saved copy) | Left To It</title>
+<style>
+html{-webkit-tap-highlight-color:transparent}
+body{background:#FFD23F;color:#17161C;font:500 17px/1.45 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:0}
+main.st:has(:is(input,select,textarea):focus){overflow-anchor:none}
+main.st{max-width:620px;margin:0 auto;padding:8px 16px 96px;box-sizing:border-box}
+.st h1{font:800 30px/1.08 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:4px 0 12px}
+.st h2{font:800 24px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:24px 0 8px}
+.st h3{font-size:19px;margin:0 0 4px}
+.st p{margin:0 0 8px}
+.st a{color:inherit}
+html body main [hidden][hidden][hidden][hidden]{display:none!important}
+.st-res{background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#fff;border-radius:18px;padding:12px 16px 14px;margin:0 0 14px}
+.st-res p{margin:0 0 4px}
+.st .st-small{font-size:14px;line-height:1.35}
+.st-res .st-lead{font-weight:800}
+.st-res .st-big{font:900 30px/35px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);font-size:min(30px,calc((100vw - 64px)/(var(--n,14)*.55)));color:#FFD23F;font-variant-numeric:tabular-nums}
+#st-for, #st-top{min-height:2.7em;overflow-wrap:anywhere}
+#st-for{display:flex;align-items:flex-end}
+.st .st-rows+#st-next{margin:8px 0 0;overflow-wrap:anywhere}
+.st .st-priv{margin:12px 0 0}
+.st .st-acts{display:flex;gap:8px;margin:8px 0 0;padding-bottom:4px}
+html body main .st-chip, html body main .st-btn{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;padding:6px 8px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#17161C;text-decoration:none;cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C}
+html body main .st-acts .st-btn{flex:1 1 0;min-width:0}
+html body main .st-chip[aria-pressed=true], html body main .st-btn.dk{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F}
+html body main :is(.st-chip,.st-btn,.lti-reset):active{transform:translateY(3px)}
+.st :is(button,a,summary,input):focus-visible{outline:3px solid #B3261A;outline-offset:3px}
+.st-card{background:#fff;border:2px solid #17161C;border-radius:22px;box-shadow:0 5px 0 #17161C;padding:10px 12px 14px;margin:0 0 14px}
+.st-top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-bottom:12px}
+.st .st-top p{margin:0;font-size:14px;font-weight:700;line-height:1.3;min-height:2.6em;display:flex;align-items:center}
+.st .st-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#FFD23F;font-size:22px;line-height:1;cursor:pointer}
+.st .st-rows{list-style:none;margin:8px 0 0;padding:0}
+.st-row{border-top:2px solid #17161C;padding:10px 0 8px;overflow-wrap:anywhere}
+.st .st-name{font-weight:800;margin:0}
+.st .st-price{margin:0;font-variant-numeric:tabular-nums}
+.st-edit{padding-top:8px}
+.st-opts{display:grid;grid-template-columns:1fr 1fr;gap:12px 8px;padding-bottom:5px}
+.st-field{margin:12px 0 0}
+.st .st-err{font-weight:700;font-size:14px;line-height:1.35;min-height:1.35em;margin:6px 0 0}
+.st .st-err.bad{color:#B3261A}
+.st .st-add{font:800 24px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:16px 0 8px}
+.st-list{display:grid;gap:12px;padding:4px 0 12px}
+html body main .st-pick{width:100%;justify-content:space-between;gap:8px;text-align:left;padding:8px 12px}
+html body main .st-pick::before{content:"\2713";flex:none;width:14px;margin-left:-4px;visibility:hidden}
+html body main .st-pick[aria-pressed=true]::before{visibility:visible}
+.st-pick .st-cost{flex:none;font-weight:700}
+.st .st-own{margin:12px 0}
+html body main .st-own .st-btn{width:100%}
+.st-fold{border-top:2px solid #17161C;padding:4px 0}
+.st-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
+.st-fold li{margin:0 0 8px;overflow-wrap:anywhere}
+.st-bar{position:fixed;left:8px;right:8px;bottom:8px;z-index:5;max-width:600px;margin:0 auto;display:flex;align-items:center;gap:8px;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#FFD23F;border-radius:16px;padding:8px 12px 10px;box-sizing:border-box}
+.st-bar p{flex:1;min-width:0;margin:0!important;font-weight:800;font-size:15px;line-height:1.3;overflow-wrap:anywhere}
+html body main .st-bar .st-btn{flex:none;padding:6px 16px}
+@media(max-width:340px){
+#st-top{min-height:4.05em}
+.st-res #st-month{font-size:15px}
+html body main .st-acts .st-btn, .st-pick .st-cost{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){
+.st *{transition:none!important}
+}
+:root{--lti-y:#FFD23F;--lti-ink:#17161C;--lti-card:#FFFFFF;--lti-cream:#FFF5CF;--lti-dim:#F5C22B;--lti-soft:#4D4000;--lti-brake:#B3261A;
+ --lti-disp:"Plus Jakarta Sans","Arial Narrow",Impact,sans-serif;--lti-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--lti-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+ --lti-w:1180px;--lti-pad:clamp(16px,4vw,40px)}
+html{scroll-padding-top:84px}
+@media(max-width:900px){
+html{scroll-padding-top:116px}
+}
+:root{--lti-ease:cubic-bezier(.2,.8,.2,1);--lti-fast:150ms;--lti-med:220ms}
+html{-webkit-tap-highlight-color:transparent}
+::view-transition-old(root), ::view-transition-new(root){animation-duration:180ms;animation-timing-function:var(--lti-ease)}
+main a, main button, main summary{transition:background-color var(--lti-fast) var(--lti-ease),color var(--lti-fast) var(--lti-ease),border-color var(--lti-fast) var(--lti-ease),box-shadow var(--lti-fast) var(--lti-ease),transform var(--lti-fast) var(--lti-ease),opacity var(--lti-fast) var(--lti-ease)}
+.copy, main button{touch-action:manipulation}
+.copy:active, main button:active{transform:scale(.96)}
+:root{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow-y:clip;transition:block-size var(--lti-med) var(--lti-ease),content-visibility var(--lti-med) allow-discrete}
+details[open]::details-content{block-size:auto}
+summary::after, summary::marker{transition:transform var(--lti-med) var(--lti-ease)}
+main :focus-visible{transition:outline-offset var(--lti-fast) var(--lti-ease)}
+@media (prefers-reduced-motion:reduce){
+*, *::before, *::after, ::details-content{transition-duration:0s !important;animation-duration:0s !important;animation-iteration-count:1 !important}
+main button:active{transform:none}
+}
+:root{color-scheme:only light}
+@media(max-width:600px){
+main:has(>.lti-adnote)>h1{font-size:clamp(28px,8vw,36px)}
+}
+main .copy button{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:44px}
+.lti-tl{position:relative;margin:8px 0 24px}
+.lti-steps{list-style:none;margin:0;padding:0 0 0 30px;position:relative}
+.lti-steps::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:3px;border-radius:2px;background:rgba(0,0,0,.18)}
+.lti-step{position:relative;margin:0 0 22px}
+.lti-step::before{content:"";position:absolute;box-sizing:border-box;left:-28px;top:6px;width:16px;height:16px;border-radius:50%;background:#FFD23F;border:3px solid #17161C;z-index:2}
+.lti-step.in::before, html:not(.lti-tljs) .lti-step::before{background:#2E2B38}
+.lti-step h3{font:800 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 10px;letter-spacing:-.3px}
+@media(max-width:600px){
+.lti-steps{padding-left:26px}
+.lti-steps::before{left:7px}
+.lti-step::before{left:-26px}
+}
+html body main .copy .bar button{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  color:#17161C;text-decoration:none;font-family:Plus Jakarta Sans,system-ui,sans-serif;font-weight:800;border:0;border-radius:16px;min-height:44px;
+  padding:10px 16px;box-sizing:border-box;cursor:pointer;line-height:1.15;vertical-align:middle;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  transition:transform .12s,box-shadow .12s;margin-bottom:5px}
+html body main .copy .bar button::after{content:"";position:absolute;left:10%;right:10%;top:4px;height:40%;border-radius:999px;
+  background:none;pointer-events:none}
+html body main .copy .bar button:active{transform:translateY(4px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+@media (prefers-reduced-motion:reduce){
+html body main a, html body main button{transition:none}
+}
+html body main details.fold>summary{display:flex;align-items:center;gap:10px;list-style:none;min-height:44px}
+html body main details.fold>summary::-webkit-details-marker{display:none}
+html body main details.fold>summary::before{content:"+";flex:0 0 auto;font:800 22px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.fold[open]>summary::before{content:"\2212"}
+html body main details.fold>summary h2{margin:0;font-size:22px;line-height:1.1}
+html body main .copy .bar button{font-size:15px}
+html body main button.pick, html body main button.size{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C;border:0;border-radius:16px;min-height:44px;padding:10px 14px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  font-weight:800;margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main button.pick:active, html body main button.size:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+html body main button.pick[aria-pressed="true"], html body main button.size[aria-pressed="true"], html body main button.pick.on{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c))}
+html body main button.copy{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;
+  padding:10px 16px;font-weight:800;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
+  margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main button.copy:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
+html body main details.fold{background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;
+  padding:0!important;margin:0!important}
+html body main details.fold:last-of-type{border-bottom:2.5px solid #17161C!important}
+html body main details.fold>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;
+  list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.fold>summary::-webkit-details-marker{display:none}
+html body main details.fold>summary::before, html body main details.fold>summary h2::after, html body main details.fold>summary h2::before{content:none!important;display:none!important}
+html body main details.fold>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.fold[open]>summary::after{content:"\2212"}
+html body main details.fold>summary h2{margin:0}
+html body main details.fold[open]{padding-bottom:14px!important}
+html body main button[data-set]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;margin-bottom:8px}
+html body main button[data-set][aria-pressed="true"]{--c:#2E2B38;--c2:#5c5c5c;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main details.help{background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-bottom:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:10px 0!important}
+html body main details.help>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.help>summary::-webkit-details-marker{display:none}
+html body main details.help>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.help[open]>summary::after{content:"\2212"}
+html body main details.help[open]{padding-bottom:14px!important}
+@media (scripting:none){
+html body main :is(button.lti-prompt-all,.copy .bar button,button[data-lti-copy]):not(#_){display:none!important}
+}
+html body main a.g{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;border:0!important;color:#17161C!important;text-decoration:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;border-radius:18px!important;margin-bottom:10px}
+[id]{scroll-margin-top:calc(var(--lti-hdr,64px) + 16px)}
+html body{font-family:var(--lti-sans);background-color:var(--lti-y);margin:0}
+html body main h1{font-family:var(--lti-sans)!important;font-weight:800!important;text-transform:none!important;letter-spacing:-.02em!important;
+  font-size:clamp(30px,2.4vw + 21px,52px)!important;line-height:1.08!important}
+html body main h2{text-transform:none!important}
+html body main details:not(.lti-showall)>summary{display:flex!important;align-items:center;
+  justify-content:space-between;gap:12px;min-height:44px;list-style:none!important;cursor:pointer;font-weight:800}
+html body main details:not(.lti-showall)>summary::-webkit-details-marker{display:none}
+html body main details:not(.lti-showall)>summary::after{content:"+"!important;display:block!important;
+  flex:none;margin-left:auto;width:24px;text-align:center;font:800 26px/1 var(--lti-sans)!important;position:static!important;transform:none!important;
+  border:0!important;background:none!important;box-shadow:none!important;height:auto!important}
+html body main details:not(.lti-showall)[open]>summary::after{content:"\2212"!important}
+html body main a.g{--c:#2E2B38!important;--c2:#2E2B38!important;--c3:#17161C!important;
+ background:linear-gradient(#2E2B38,#2E2B38) #2E2B38!important;
+ color:#FFD23F!important;border:0!important;border-radius:18px!important;
+ box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important}
+html body main a.g b, html body main a.g h2, html body main a.g h3{color:#FFD23F!important}
+html body main a.g:focus-visible{outline:3px solid #17161C!important;outline-offset:3px}
+html body main .lti-reset{margin:0;width:48px;height:48px;border:0;border-radius:50%;cursor:pointer;color:#FFD23F;flex:none;
+  display:inline-flex;align-items:center;justify-content:center;font:800 22px/1 var(--lti-sans);padding:0;
+  background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;-webkit-tap-highlight-color:transparent}
+html body main .lti-reset:active{transform:translateY(3px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+:where(main a:not([class])){color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+html body main :is(.ez-act,.bar,.lti-next,.lr-row,.lti-codebar){align-items:center}
+html body main a.g b{text-transform:none!important}
+html body main :is(.copy,.promptbox,.ag-prompt,pre)+:is(button.copy,button.ag-btn){margin-top:14px!important}
+html body main p.next.next{display:block!important;line-height:1.9}
+html body main p.next.next>a{display:inline-flex!important;width:auto!important;margin:2px 4px 10px!important;vertical-align:middle}
+html body main p.stamp+.answer{margin-top:14px}
+html body main p.next.next{margin-bottom:20px}
+html body main details>summary:has(>b:first-child){justify-content:flex-start!important;gap:4px}
+html body main details>summary:has(>b:first-child)::after{margin-left:auto!important}
+html body main :is(.copy,.lti-action)+p{margin-top:16px!important}
+html body main :is(.three3,.three){gap:12px!important}
+html body main :is(a.l,div.l){margin-bottom:12px}
+html body main p:has(+.card.faq){margin-bottom:18px!important}
+html body main .tag{margin-top:4px}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto!important}
+}
+html body main :is(p,li,dd,blockquote){overflow-wrap:break-word}
+html body main :is(.lti-ai-opens,.lti-ai-br)[hidden]{display:none!important}
+html:root body main :is(.lti-ai-chip.lti-ai-chip,.pmkind.pmkind,.hq-who.hq-who)[data-kind][aria-pressed]::before{content:none!important}
+@media(max-width:350px){
+html:root body main :is(.pmkinds,.hq-whos){display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+}
+:root{--hl-ink:#17161C;--hl-slate:#2E2B38;--hl-slate2:#3D394A;--hl-sun:#FFD23F;--hl-cream:#FFF5CF;--hl-tile:#FFECAA;--hl-on:#F4EDD6;--hl-soft:#3A3000;--hl-ring:inset 0 0 0 2.5px var(--hl-ink);--hl-lip:0 4px 0 var(--hl-ink);--hl-spring:cubic-bezier(.34,1.56,.64,1);
+--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.95'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip):not(.black,.next,.lti-gbox,.lti-gbox *){background:var(--hl-cream);border:3px solid var(--hl-ink)!important;border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.ac-res,.lti-panel,.lti-ask,.hq-out,.card.black,.card.next){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.lti-ghost,.lti-prompt-all,.lti-v2task,a.g,.lti-showall>summary,.hq-share,button.showall):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-tile),var(--hl-tile))!important;color:var(--hl-ink)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g) :is(b,span,em):not(.chip){color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a){transition:transform .22s var(--hl-spring),box-shadow .12s}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a):active{transform:translateY(3px);transition-duration:.05s}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{content:""!important;box-sizing:border-box;flex:none;width:34px!important;height:34px!important;margin:0 2px 4px auto!important;border-radius:50%;box-shadow:var(--hl-ring),0 3px 0 var(--hl-ink)!important;transform:none!important;rotate:none;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M17 11.500v11M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))[open]>summary::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main :is(.card,.lti-v2card,.lti-gbox,.lti-ask){--fold:var(--hl-sun)}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.dr-top,.lti-receipt,.lv-bar,.wn-row,div.l,table.static){background-color:var(--hl-cream)}
+html :is(body,#hl#hl) main a.l:not(:hover):not(:active){background-color:var(--hl-cream)}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.lv-bar,.pmacts,.sl-acts){box-shadow:0 -3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main p.stamp{background:none}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main *{transition:none!important}
+}
+:root{--hl-tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.ac-chip,.copy .bar button,.lti-copy,.lti-ghost,.lti-prompt-all,.lti-next a,.lti-ai-chip,nav.lti-onpage a,.lti-showall>summary,button.showall,.hq-share,button[type=submit]):not(#hl){border-radius:999px!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g):not(#hl){border-radius:18px}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.lti-copy,.lti-next a:first-of-type):not(.lti-ghost,.lti-reset,[aria-pressed],[aria-current],.on,.is-on,#hl){background:var(--hl-gl),linear-gradient(var(--hl-sun),var(--hl-sun))!important;color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip,.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.lti-ai-rows):not(.black,.next,.lti-gbox,.lti-gbox *){background-color:#fff}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{--fold:var(--hl-sun);width:25px!important;height:25px!important;box-shadow:var(--hl-ring),0 2px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ai-chip,.ac-chip,.btn)[aria-pressed=true]:not(:where(#energy-house *))::before{content:"";flex:none;display:inline-block;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is(.dk,.sl-dark,button.copy,.go,.lti-freetools a.lti-bk,.cd-btn,.wm-btn,.tzall):is(a,button):not([aria-pressed=true],[aria-current],.on,.is-on,:where(#energy-house *),#hl){background:var(--hl-gl),linear-gradient(var(--hl-sun),var(--hl-sun))!important;color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is([class*="-chip"],.pmbtn,.pick,.size,.sl-btn,.ltp-tile,.how button,.opts button):is([aria-pressed=true],[aria-checked=true]):not(.lti-ai-chip,.ac-chip,:where(#energy-house *))::before{content:"";flex:none;display:inline-block;position:static;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is(.dk,.sl-dark,button.copy,.go,.lti-freetools a.lti-bk,.cd-btn,.wm-btn,button.lti-share.lti-bk):not([aria-pressed=true],[aria-current],.on,.is-on,:where(#energy-house *)) :is(b,span,em,small,i):not(.chip){color:var(--hl-ink)!important}
+:root{--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(7 3.5) scale(.773)' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(button,a,label,summary):is([aria-pressed=true],[aria-checked=true],.on):not(:where(#energy-house *)){animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main details[open]:not(:where(#energy-house *))>summary::after{animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.lti-ghost,.go,button.copy,.lti-copycode,.lti-ai-chip,.ac-chip,[class*="-btn"],[class*="-chip"],.pick,.pmbtn,.lv-pill,.opts button):not(pre,.hq-btn,:where(#energy-house *),#hl){font-weight:800;line-height:1.15}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.go,[class*="-btn"],[class*="-chip"],.lti-ghost,.lti-job,a.g):not(:disabled,:where(#energy-house *),#hl):active{transform:translateY(3px);box-shadow:var(--hl-ring),0 1px 0 var(--hl-ink)!important;transition-duration:.05s}
+html :is(body,#hl#hl) main .lti-reset:not(:where(#energy-house *),#hl){border-radius:50%;background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main :is(input,textarea):not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :focus-visible:not(:where(#energy-house *)){outline:3px solid var(--hl-ink);outline-offset:4px}
+html :is(body,#hl#hl) main :is(.lti-gbox,.lti-ask,.ac-res,.card.black,.card.next) :focus-visible:not(:where(#energy-house *)){outline-color:var(--hl-sun)}
+html :is(body,#hl#hl) main :is([class$="-opts"],.opts,.dr-grid,.dr-row,.tregs,.ltp-row,.hq-wants,.hq-list,.pmtasks,.pmgrps,.pmwhos,.tabs.routes,.sizes,.how,.sl-whos,.sl-by,.wn-nets):not(:where(#energy-house *)){row-gap:14px!important}
+html :is(body,#hl#hl) main :is(.ac-res,.rx-res){margin-bottom:23px}
+html :is(body,#hl#hl) main :is(.hq-reset,.lv-round):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+:root{--hl-knob:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 13' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/svg%3E");
+--hl-ticked:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFD23F' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+--hl-plus:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%2317161C' stroke-width='3.6' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *),[role=combobox]){border:2.5px solid var(--hl-ink)!important;border-radius:14px;background-color:var(--hl-cream)!important;color:var(--hl-ink);min-height:48px;font-weight:700}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main :is(select,input:not([type=range])):not(:where(#energy-house *)):disabled{border-style:dashed!important;background-color:transparent!important;box-shadow:none!important;color:#544500;cursor:default;-webkit-text-fill-color:currentColor;opacity:1}
+html :is(body,#hl#hl) main :is(.lti-gbox,.black,.lti-ask) :is(input,select):focus-visible{outline-color:var(--hl-sun)}
+html :is(body,#hl#hl) main .opts.opts>button:has(>b+small):not(:where(#energy-house *),#hl){border-radius:18px!important;position:relative}
+html :is(body,#hl#hl) main .opts.opts>button:has(>b+small):is([aria-pressed=true],[aria-checked=true]):not(:where(#energy-house *),#hl)::before{position:absolute;right:9px;top:8px;margin:0}
+html :is(body,#hl#hl) main :is(.btn,.lti-share,.lti-btn):not([aria-pressed=true],:where(#energy-house *),#hl){box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main :is(.btn.trs,.rx-reset):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main button[aria-label^="Reset"]:not(:where(#energy-house *),#hl#hl#hl){border-radius:50%!important;background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl){gap:6px}
+html :is(body,#hl#hl) main p.verdict:not(#hl), html :is(body,#hl#hl) main p.verdict:not(#hl) :is(b,strong,em,span){color:var(--hl-ink)}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl):not(#hm){gap:8px}
+html :is(body,#hl#hl) main .size:not(#hl):not(#hm){height:auto;min-height:62px;padding-top:10px;padding-bottom:10px}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main:not(.lti):not(:where(.eh-main)){max-width:1140px!important;width:auto;padding-left:20px!important;padding-right:20px!important;box-sizing:border-box;margin-left:auto!important;margin-right:auto!important}
+html :is(body,#hl#hl) main .below{max-width:none!important}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page){display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(11,auto) 1fr;column-gap:28px;align-items:start}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>*{grid-column:1/-1;min-width:0}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(p,h1,ul,ol,.lti-mf):not(.lti-tl~*,.sk-fold~*,.sk-group~*,.lti-ask~*,section~*){grid-column:1/span 3}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(.lti-ask,.lti-follow-box,.card.ad,.lti-facts,a.g){grid-column:span 3;align-self:stretch}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(14,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>:is(h1,.lti-next){grid-column:1/-1}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>h1+*{grid-column:1;grid-row:2/span 14}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto) 1fr;column-gap:44px;align-items:start}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>:first-child{grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .below{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main .below>*{min-width:0;grid-column:1/-1}
+html :is(body,#hl#hl) main .below>.fold{grid-column:auto;max-width:none}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure)){grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure))~.fold{grid-column:2}
+html :is(body,#hl#hl) main:has(>.ez), html :is(body,#hl#hl) main>div:has(>.ez){display:flex;flex-wrap:wrap;column-gap:24px;align-items:stretch}
+html :is(body,#hl#hl) main:has(>.ez)>*, html :is(body,#hl#hl) main>div:has(>.ez)>*{flex:1 1 100%;min-width:0}
+html :is(body,#hl#hl) main:has(>.codebox){display:flex;flex-wrap:wrap;column-gap:28px;align-items:flex-start}
+html :is(body,#hl#hl) main:has(>.codebox)>*{flex:1 1 100%;min-width:0;box-sizing:border-box}
+html :is(body,#hl#hl) main:has(>.rx-res){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(12,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:has(>.rx-res)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>.rx-res)>:is(h1,.lti-next){grid-column:1/-1}
+}
+main p.stamp{font-size:14px!important}
+html :is(body,#hl#hl) main>h2, html :is(body,#hl#hl) main section>h2{margin-bottom:16px}
+html :is(body,#hl#hl) main details+h2, html :is(body,#hl#hl) main details+:is(section,div)>h2:first-child{margin-top:32px}
+
+/* Only for this saved copy */
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0}
+main{max-width:760px!important;margin:0 auto!important;padding:16px!important}
+main .lti-pich{margin-bottom:14px}
+.copy-note{background:#17161C;color:#fff;padding:14px 16px;font:600 16px/1.45 system-ui,sans-serif}
+.copy-note div{max-width:728px;margin:auto}.copy-note a{color:#FFD23F}.copy-note p{margin:4px 0 0;font-weight:400}
+[id$="-share"],.lti-toonpause,.lti-picp,#results-json{display:none!important}
+</style>
+</head>
+<body>
+<div class="copy-note"><div>Your own copy. It works with the internet off.<p>Saved 29 December 2026. Rules and prices change: <a href="https://lefttoit.com/subscription-total/" rel="noopener noreferrer">get the latest</a>.</p></div></div>
+<main class="st" id="main">
+<h1>What your subscriptions cost a year</h1>
+<div id="st-tool">
+<section aria-label="Your total" aria-live="polite" class="st-res" id="st-res">
+<p class="st-small" id="st-for">Example: 3 subscriptions, prices read 26 December 2026</p>
+<p class="st-big" id="st-big">£418.76 a year</p>
+<p class="st-lead" id="st-month">£34.90 a month on average</p>
+<p class="st-small" id="st-top">Biggest: Netflix Standard, £167.88 a year</p>
+<p class="st-acts"><a class="st-btn" href="https://lefttoit.com/guides/cancel-unused-subscriptions/" rel="noopener noreferrer" target="_blank">Cancel unused</a><button class="st-btn" id="st-share" type="button">Share total</button></p>
+</section>
+<section aria-label="Your subscriptions" class="st-card">
+<div class="st-top"><p id="st-hint">Tap what you pay for. It replaces the example.</p><button aria-label="Reset" class="lti-reset" id="st-reset" title="Reset" type="button">↺</button></div>
+<div id="st-picks"></div>
+<p class="st-own"><button class="st-btn dk" id="st-own" type="button">Add something else</button></p>
+<p class="st-add" id="st-mine">Your list</p>
+<ul aria-labelledby="st-mine" class="st-rows" data-ui-free="" id="st-rows"><li class="st-row"><p class="st-name">Netflix Standard</p><p class="st-price">£13.99 a month</p></li><li class="st-row"><p class="st-name">Spotify Premium Individual</p><p class="st-price">£12.99 a month</p></li><li class="st-row"><p class="st-name">Amazon Prime</p><p class="st-price">£95.00 a year</p></li></ul>
+<p class="st-small" id="st-next">Tap Change to add a payment date and get a reminder.</p>
+<p class="st-acts" hidden="" id="st-calrow"><a class="st-btn" download="subscriptions.ics" href="#st-tool" id="st-cal">Add dates to calendar</a></p>
+<p class="st-small st-priv">Prices read 26 December 2026. Yours may differ: tap Change to fix one.</p>
+<p class="st-small"><b>We don’t want your data:</b> it stays in your browser.</p>
+</section>
+<div class="st-bar" hidden="" id="st-bar"><p id="st-barsay" role="status"></p><button class="st-btn" hidden="" id="st-undo" type="button">Undo</button></div>
+
+</div>
+<h2 id="then-do-this">Then do this</h2>
+<div class="lti-tl"><ol class="lti-steps">
+<li class="lti-step"><h3 id="start-with-the-biggest">Start with the biggest</h3><p>Used it in the last month? If not, it can go.</p></li>
+<li class="lti-step"><h3 id="find-the-ones-you-forgot">Find the ones you forgot</h3><p>Muse, Claude or ChatGPT can list them from your email.</p><p><a class="st-btn dk" href="https://lefttoit.com/guides/cancel-unused-subscriptions/" rel="noopener noreferrer" target="_blank">Get the subscriptions prompt</a></p></li>
+<li class="lti-step"><h3 id="cancel-before-it-renews">Cancel before it renews</h3><p>Tap Change on a row, set the payment date, then tap Add dates to calendar under your list. It reminds you 3 days before.</p></li>
+</ol></div>
+<details class="st-fold"><summary>Prices used and where they came from</summary>
+<p class="st-small">Read 26 December 2026 on each firm’s UK page, after any trial or offer.</p><ul><li><a href="https://help.netflix.com/en/node/24926/gb" rel="noopener noreferrer" target="_blank">Netflix</a>: Standard with adverts 7.99, Standard 13.99, Premium 20.99 a month</li><li><a href="https://help.disneyplus.com/en-GB/article/disneyplus-price" rel="noopener noreferrer" target="_blank">Disney+</a>: With Ads 6.99 a month; Standard 11.99 a month or 119.90 a year; Premium 15.99 a month or 159.90 a year</li><li><a href="https://www.amazon.co.uk/amazonprime" rel="noopener noreferrer" target="_blank">Amazon Prime</a>: 8.99 a month or 95.00 a year; student or 18 to 24: 4.49 a month</li><li><a href="https://www.apple.com/uk/apple-tv/" rel="noopener noreferrer" target="_blank">Apple TV</a>: 9.99 a month</li><li><a href="https://www.nowtv.com/" rel="noopener noreferrer" target="_blank">NOW</a>: Entertainment 7.99, Entertainment and HBO Max 9.99, Cinema 9.99, All Sky Sports 34.99 a month (flexible monthly; 6-month offers are lower and not used)</li><li><a href="https://www.hbomax.com/gb/en" rel="noopener noreferrer" target="_blank">HBO Max</a>: Standard With Ads 5.99, Standard 9.99, Premium 14.99 a month</li><li><a href="https://www.paramountplus.com/gb/" rel="noopener noreferrer" target="_blank">Paramount+</a>: "Plans start from" 5.99 a month. Only the cheapest price is on the firm's page, so only that is offered</li><li><a href="https://www.spotify.com/uk/premium/" rel="noopener noreferrer" target="_blank">Spotify</a>: Individual 12.99, Duo 17.99, Family 21.99, Student 5.99 a month</li><li><a href="https://www.apple.com/uk/apple-music/" rel="noopener noreferrer" target="_blank">Apple Music</a>: Individual 11.99, Family 19.99 a month</li><li><a href="https://www.youtube.com/premium?gl=GB&amp;hl=en-GB" rel="noopener noreferrer" target="_blank">YouTube</a>: Premium Lite 7.99, Individual 12.99, Family 19.99 a month</li><li><a href="https://www.audible.co.uk/ep/memberbenefits" rel="noopener noreferrer" target="_blank">Audible</a>: Standard 5.99, Premium 8.99 a month (after any offer or trial)</li><li><a href="https://support.apple.com/en-gb/108047" rel="noopener noreferrer" target="_blank">iCloud+</a>: 50 GB 0.99, 200 GB 2.99, 2 TB 8.99 a month</li><li><a href="https://one.google.com/about/plans?hl=en-GB&amp;gl=GB" rel="noopener noreferrer" target="_blank">Google One</a>: Basic 100 GB 1.59 a month or 15.99 a year; AI Plus 2 TB 7.99 a month</li><li><a href="https://www.microsoft.com/en-gb/microsoft-365/buy/compare-all-microsoft-365-products" rel="noopener noreferrer" target="_blank">Microsoft 365</a>: Personal 8.49 a month or 84.99 a year; Family 10.49 a month or 104.99 a year (first-month and first-year offers not used)</li><li><a href="https://www.xbox.com/en-GB/games/store/xbox-game-pass-essential/cfq7ttc0k5dj" rel="noopener noreferrer" target="_blank">Xbox Game Pass Essential</a>: 6.99 a month</li><li><a href="https://www.xbox.com/en-GB/games/store/game-pass-premium/cfq7ttc0p85b" rel="noopener noreferrer" target="_blank">Xbox Game Pass Premium</a>: 10.99 a month</li><li><a href="https://www.xbox.com/en-GB/games/store/game-pass/CFQ7TTC0KGQ8" rel="noopener noreferrer" target="_blank">PC Game Pass</a>: 10.99 a month</li><li><a href="https://www.xbox.com/en-GB/games/store/xbox-game-pass-ultimate/cfq7ttc0khs0" rel="noopener noreferrer" target="_blank">Xbox Game Pass Ultimate</a>: 16.99 a month</li><li><a href="https://www.playstation.com/en-gb/ps-plus/" rel="noopener noreferrer" target="_blank">PS Plus</a>: Essential 7.99 a month, 59.99 a year; Extra 11.99, 99.99; Premium 14.99, 119.99</li><li><a href="https://www.nintendo.com/en-gb/Nintendo-Switch-Online/Nintendo-Switch-Online-Overview-1183143.html" rel="noopener noreferrer" target="_blank">Nintendo Switch Online</a>: 17.99 a year, family 31.49; + Expansion Pack 34.99, family 59.99</li><li><a href="https://deliveroo.co.uk/plus" rel="noopener noreferrer" target="_blank">Deliveroo Plus Gold</a>: 4.99 a month</li></ul></details>
+<section aria-label="Questions"><h2 id="questions">Questions</h2><details class="st-fold"><summary>How is the yearly total worked out?</summary><p>Weekly prices are counted 52 times, every 4 weeks 13 times, monthly 12 times, every 3 months 4 times and yearly once. A month is the year divided by 12. Trials, offers and price rises are not counted.</p></details><details class="st-fold"><summary>Are these the prices I pay?</summary><p>Maybe not. They are the prices for someone joining on 26 December 2026. Check your bank statement or the app, then tap Change on the row.</p></details><details class="st-fold"><summary>Is anything saved or sent?</summary><p>No. The sums run in your browser and the list is gone when you close the page.</p></details></section>
+</main>
+
+<script>
+/* ===== /subscription-total/logic.js on lefttoit.com ===== */
+/* Subscription total: pure functions, no DOM, no network. Money is whole pence, dates are 'YYYY-MM-DD'.
+   Presets: every figure is sourced in DATA.md, read on PRICES_READ. */
+(function (root) {
+  'use strict';
+  var PRICES_READ = '2026-12-26';
+  var PER_YEAR = { week: 52, fourweeks: 13, month: 12, quarter: 4, year: 1 };
+
+  /* [id, group, name, pence, cycle] */
+  var PRESETS = [
+    ['netflix-ads', 'TV and film', 'Netflix Standard with adverts', 799, 'month'],
+    ['netflix-std', 'TV and film', 'Netflix Standard', 1399, 'month'],
+    ['netflix-prem', 'TV and film', 'Netflix Premium', 2099, 'month'],
+    ['disney-ads', 'TV and film', 'Disney+ Standard with Ads', 699, 'month'],
+    ['disney-std', 'TV and film', 'Disney+ Standard', 1199, 'month'],
+    ['disney-std-y', 'TV and film', 'Disney+ Standard', 11990, 'year'],
+    ['disney-prem', 'TV and film', 'Disney+ Premium', 1599, 'month'],
+    ['disney-prem-y', 'TV and film', 'Disney+ Premium', 15990, 'year'],
+    ['prime', 'TV and film', 'Amazon Prime', 899, 'month'],
+    ['prime-y', 'TV and film', 'Amazon Prime', 9500, 'year'],
+    ['prime-young', 'TV and film', 'Amazon Prime student or 18 to 24', 449, 'month'],
+    ['appletv', 'TV and film', 'Apple TV', 999, 'month'],
+    ['now-ent', 'TV and film', 'NOW Entertainment', 799, 'month'],
+    ['now-enthbo', 'TV and film', 'NOW Entertainment and HBO Max', 999, 'month'],
+    ['now-cinema', 'TV and film', 'NOW Cinema', 999, 'month'],
+    ['now-sports', 'TV and film', 'NOW All Sky Sports', 3499, 'month'],
+    ['hbo-ads', 'TV and film', 'HBO Max Standard With Ads', 599, 'month'],
+    ['hbo-std', 'TV and film', 'HBO Max Standard', 999, 'month'],
+    ['hbo-prem', 'TV and film', 'HBO Max Premium', 1499, 'month'],
+    ['paramount', 'TV and film', 'Paramount+ cheapest plan', 599, 'month'],
+    ['spotify', 'Music and books', 'Spotify Premium Individual', 1299, 'month'],
+    ['spotify-duo', 'Music and books', 'Spotify Premium Duo', 1799, 'month'],
+    ['spotify-fam', 'Music and books', 'Spotify Premium Family', 2199, 'month'],
+    ['spotify-stu', 'Music and books', 'Spotify Premium Student', 599, 'month'],
+    ['applemusic', 'Music and books', 'Apple Music Individual', 1199, 'month'],
+    ['applemusic-fam', 'Music and books', 'Apple Music Family', 1999, 'month'],
+    ['youtube-lite', 'Music and books', 'YouTube Premium Lite', 799, 'month'],
+    ['youtube', 'Music and books', 'YouTube Premium Individual', 1299, 'month'],
+    ['youtube-fam', 'Music and books', 'YouTube Premium Family', 1999, 'month'],
+    ['audible', 'Music and books', 'Audible Standard', 599, 'month'],
+    ['audible-prem', 'Music and books', 'Audible Premium', 899, 'month'],
+    ['icloud-50', 'Storage and software', 'iCloud+ 50 GB', 99, 'month'],
+    ['icloud-200', 'Storage and software', 'iCloud+ 200 GB', 299, 'month'],
+    ['icloud-2tb', 'Storage and software', 'iCloud+ 2 TB', 899, 'month'],
+    ['google-100', 'Storage and software', 'Google One Basic 100 GB', 159, 'month'],
+    ['google-100-y', 'Storage and software', 'Google One Basic 100 GB', 1599, 'year'],
+    ['google-ai-plus', 'Storage and software', 'Google AI Plus 2 TB', 799, 'month'],
+    ['ms-personal', 'Storage and software', 'Microsoft 365 Personal', 849, 'month'],
+    ['ms-personal-y', 'Storage and software', 'Microsoft 365 Personal', 8499, 'year'],
+    ['ms-family', 'Storage and software', 'Microsoft 365 Family', 1049, 'month'],
+    ['ms-family-y', 'Storage and software', 'Microsoft 365 Family', 10499, 'year'],
+    ['xbox-ess', 'Games', 'Xbox Game Pass Essential', 699, 'month'],
+    ['xbox-prem', 'Games', 'Xbox Game Pass Premium', 1099, 'month'],
+    ['xbox-pc', 'Games', 'PC Game Pass', 1099, 'month'],
+    ['xbox-ult', 'Games', 'Xbox Game Pass Ultimate', 1699, 'month'],
+    ['ps-ess', 'Games', 'PS Plus Essential', 799, 'month'],
+    ['ps-ess-y', 'Games', 'PS Plus Essential', 5999, 'year'],
+    ['ps-extra', 'Games', 'PS Plus Extra', 1199, 'month'],
+    ['ps-extra-y', 'Games', 'PS Plus Extra', 9999, 'year'],
+    ['ps-prem', 'Games', 'PS Plus Premium', 1499, 'month'],
+    ['ps-prem-y', 'Games', 'PS Plus Premium', 11999, 'year'],
+    ['nso', 'Games', 'Nintendo Switch Online', 1799, 'year'],
+    ['nso-fam', 'Games', 'Nintendo Switch Online family', 3149, 'year'],
+    ['nso-exp', 'Games', 'Nintendo Switch Online + Expansion Pack', 3499, 'year'],
+    ['nso-exp-fam', 'Games', 'Nintendo Switch Online + Expansion Pack family', 5999, 'year'],
+    ['deliveroo', 'Delivery', 'Deliveroo Plus Gold', 499, 'month']
+  ].map(function (p) { return { id: p[0], group: p[1], name: p[2], pence: p[3], cycle: p[4] }; });
+
+  /* Shown before the visitor adds anything, labelled as an example. */
+  var EXAMPLE = ['netflix-std', 'spotify', 'prime-y'];
+
+  function preset(id) {
+    for (var i = 0; i < PRESETS.length; i++) if (PRESETS[i].id === id) {
+      var p = PRESETS[i];
+      return { name: p.name, pence: p.pence, cycle: p.cycle, next: '' };
+    }
+    return null;
+  }
+
+  /* '£13.99', '13.99', '1,200', '1.2k', '99p' -> pence; anything else, zero or over £100,000 -> null */
+  function pence(text) {
+    var s = String(text == null ? '' : text).trim().replace(/[£\s]/g, '');
+    var n;
+    if (/^\d{1,3}p$/i.test(s)) n = +s.slice(0, -1);
+    else if (/^\d{1,2}(\.\d{1,3})?k$/i.test(s)) n = Math.round(parseFloat(s) * 1e5);
+    else if (/^(\d+|\d{1,3}(,\d{3})+)(\.\d{0,2})?$/.test(s) || /^\.\d{1,2}$/.test(s)) n = Math.round(parseFloat(s.replace(/,/g, '')) * 100);
+    else return null;
+    return n > 0 && n <= 1e7 ? n : null;
+  }
+
+  function money(p) {
+    var s = (p / 100).toFixed(2).split('.');
+    return '£' + s[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',') + '.' + s[1];
+  }
+
+  function valid(item) {
+    return !!item && Number.isInteger(item.pence) && item.pence > 0 && Object.prototype.hasOwnProperty.call(PER_YEAR, item.cycle);
+  }
+  function yearly(item) { return valid(item) ? item.pence * PER_YEAR[item.cycle] : 0; }
+
+  /* {count, year, month}: month is the year shared over 12, to the nearest penny. */
+  function totals(items) {
+    var good = (items || []).filter(valid);
+    var year = good.reduce(function (t, i) { return t + yearly(i); }, 0);
+    return { count: good.length, year: year, month: Math.round(year / 12) };
+  }
+  /* Most expensive first, for the list under the total. */
+  function ranked(items) {
+    return (items || []).filter(valid).map(function (i) { return { name: i.name, pence: i.pence, cycle: i.cycle, next: i.next, year: yearly(i) }; })
+      .sort(function (a, b) { return b.year - a.year || String(a.name).localeCompare(String(b.name)); });
+  }
+
+  function ms(iso) {
+    var m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(iso || '');
+    if (!m || +m[1] < 2000 || +m[1] > 2100) return null;
+    var t = Date.UTC(+m[1], +m[2] - 1, +m[3]);
+    return new Date(t).toISOString().slice(0, 10) === iso ? t : null;
+  }
+  function iso(t) { return new Date(t).toISOString().slice(0, 10); }
+  /* Always counted from the anchor, so 31 Jan gives 28 Feb then 31 Mar. */
+  function step(anchor, cycle, n) {
+    if (cycle === 'week' || cycle === 'fourweeks') return iso(ms(anchor) + n * (cycle === 'week' ? 7 : 28) * 864e5);
+    var y = +anchor.slice(0, 4), m = +anchor.slice(5, 7) - 1, d = +anchor.slice(8);
+    m += n * (cycle === 'month' ? 1 : cycle === 'quarter' ? 3 : 12);
+    var last = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+    return iso(Date.UTC(y, m, Math.min(d, last)));
+  }
+  /* The first renewal on or after today, or null if there is no usable date. */
+  function nextDate(item, today) {
+    if (!valid(item) || ms(item.next) === null || ms(today) === null) return null;
+    var out = item.next;
+    for (var n = 1; out < today; n++) out = step(item.next, item.cycle, n);
+    return out;
+  }
+  /* Dated subscriptions, soonest first. */
+  function upcoming(items, today) {
+    return (items || []).map(function (i) { return { name: i.name, pence: i.pence, cycle: i.cycle, date: nextDate(i, today) }; })
+      .filter(function (r) { return r.date; })
+      .sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+  }
+
+  /* Calendar repeat rule. Days 29 to 31 fall back to the month's last day instead of skipping months. */
+  function rrule(anchor, cycle) {
+    if (cycle === 'week') return 'FREQ=WEEKLY';
+    if (cycle === 'fourweeks') return 'FREQ=WEEKLY;INTERVAL=4';
+    var d = +anchor.slice(8), m = +anchor.slice(5, 7);
+    if (cycle === 'year') return m === 2 && d === 29 ? 'FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=28,29;BYSETPOS=-1' : 'FREQ=YEARLY';
+    var base = cycle === 'quarter' ? 'FREQ=MONTHLY;INTERVAL=3' : 'FREQ=MONTHLY';
+    if (d < 29) return base;
+    var days = [];
+    for (var x = 28; x <= d; x++) days.push(x);
+    return base + ';BYMONTHDAY=' + days.join(',') + ';BYSETPOS=-1';
+  }
+
+  function esc(s) { return String(s).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r\n|\r|\n/g, '\\n'); }
+  /* Lines of at most 75 bytes, never splitting a character. */
+  function fold(line) {
+    var out = '', size = 0;
+    Array.from(line).forEach(function (ch) {
+      var c = ch.codePointAt(0), b = c < 128 ? 1 : c < 2048 ? 2 : c < 65536 ? 3 : 4;
+      if (size + b > 75) { out += '\r\n '; size = 1; }
+      out += ch; size += b;
+    });
+    return out;
+  }
+  function hash(s) {
+    var h = 5381;
+    for (var i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0;
+    return h.toString(36);
+  }
+
+  /* One repeating all-day event per dated subscription. '' if none has a date.
+     warnDays: reminder that many days before (default 3, 0 for none). */
+  function ics(items, today, warnDays) {
+    var warn = warnDays === undefined ? 3 : warnDays, stamp = String(today).replace(/-/g, '') + 'T000000Z', seen = {}, events = [];
+    (items || []).forEach(function (i) {
+      var date = nextDate(i, today);
+      if (!date) return;
+      var key = hash([i.name, i.pence, i.cycle, i.next].join('|'));
+      seen[key] = (seen[key] || 0) + 1;
+      var title = i.name + ' renews: ' + money(i.pence);
+      events.push('BEGIN:VEVENT', 'UID:sub-' + key + '-' + seen[key] + '@lefttoit.com', 'DTSTAMP:' + stamp,
+        'DTSTART;VALUE=DATE:' + date.replace(/-/g, ''), 'DTEND;VALUE=DATE:' + iso(ms(date) + 864e5).replace(/-/g, ''),
+        'RRULE:' + rrule(i.next, i.cycle), 'TRANSP:TRANSPARENT', 'SUMMARY:' + esc(title),
+        'DESCRIPTION:' + esc('Still using it? If not, cancel before this date. Check the price with the firm: it can change.'));
+      if (warn > 0) events.push('BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + esc(title), 'TRIGGER:-P' + Math.floor(warn) + 'D', 'END:VALARM');
+      events.push('END:VEVENT');
+    });
+    if (!events.length) return '';
+    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Left To It//Subscription total//EN', 'CALSCALE:GREGORIAN']
+      .concat(events, 'END:VCALENDAR').map(fold).join('\r\n') + '\r\n';
+  }
+
+  var api = { PRICES_READ: PRICES_READ, PER_YEAR: PER_YEAR, PRESETS: PRESETS, EXAMPLE: EXAMPLE, preset: preset, pence: pence, money: money,
+    yearly: yearly, totals: totals, ranked: ranked, nextDate: nextDate, upcoming: upcoming, rrule: rrule, ics: ics };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.SubTotal = api;
+})(this);
+
+</script>
+<script>
+/* ===== /subscription-total/subtotal.js on lefttoit.com ===== */
+/* Subscription total: the page. Sums and prices are logic.js (window.SubTotal). Nothing is sent or stored. */
+(function () {
+  'use strict';
+  var S = window.SubTotal, tool = document.getElementById('st-tool');
+  if (!S || !tool) return;
+  var PER = { week: 'a week', fourweeks: 'every 4 weeks', month: 'a month', quarter: 'every 3 months', year: 'a year' };
+  var READ = day(S.PRICES_READ, 'long'), today;
+  /* Asked for each time, so a page left open past midnight is right the next day. */
+  function clock() { today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/London' }); }
+  var rows, example, gone = null, serial = 0, blob = null, offTop = false, byHand = '';
+  function $(id) { return document.getElementById(id); }
+  function make(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+  function button(cls, text, act, key) {
+    var b = make('button', cls, text);
+    b.type = 'button';
+    b.setAttribute('data-act', act);
+    if (key !== undefined) b.setAttribute('data-key', key);
+    return b;
+  }
+  function row(id) {
+    var r = S.preset(id) || { name: '', pence: null, cycle: 'month', next: '' };
+    r.id = id;
+    r.key = 'r' + (++serial);
+    r.text = r.pence ? (r.pence / 100).toFixed(2) : '';
+    return r;
+  }
+  function start() { rows = S.EXAMPLE.map(row); rows.forEach(function (r) { r.ex = true; }); example = true; gone = null; }
+  function find(key) { for (var i = 0; i < rows.length; i++) if (rows[i].key === key) return rows[i]; return null; }
+  function label(r) { return r.name.trim() || 'Something else'; }
+  function named() { return rows.map(function (r) { return { name: label(r), pence: r.pence, cycle: r.cycle, next: r.next }; }); }
+  function price(r) { return r.pence ? S.money(r.pence) + ' ' + PER[r.cycle] : 'Add the price'; }
+  function count(n) { return n + (n === 1 ? ' subscription' : ' subscriptions'); }
+  /* Rows the visitor kept from our example without changing them, and rows left out of the total. */
+  function kept() { var n = rows.filter(function (r) { return r.ex && r.pence; }).length; return n ? ', ' + n + ' from our example' : ''; }
+  function missed() { var n = rows.filter(function (r) { return !r.pence; }).length; return n ? ', ' + n + (n === 1 ? ' has' : ' have') + ' no price' : ''; }
+  function day(iso, month) {
+    return new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', day: 'numeric', month: month || 'short', year: 'numeric' }).format(new Date(iso + 'T00:00:00Z'));
+  }
+
+  /* The total, biggest, next payment, calendar and bar. Safe to run while someone is typing. */
+  function sums() {
+    clock();
+    var items = named(), t = S.totals(items), top = S.ranked(items)[0], soon = S.upcoming(items, today)[0];
+    $('st-for').textContent = example ? 'Example: ' + count(t.count) + ', prices read ' + READ : 'Your total: ' + count(t.count) + kept() + missed();
+    var big = yearText(t);
+    $('st-big').textContent = big; $('st-big').style.setProperty('--n', big.length);   // long sums shrink to fit a small phone
+    $('st-month').textContent = t.count ? S.money(t.month) + ' a month on average' : 'Nothing is counted so far.';
+    $('st-top').textContent = top ? 'Biggest: ' + top.name + ', ' + S.money(top.year) + ' a year' : rows.length ? 'Type a price in your list below.' : 'Tap what you pay for below.';
+    $('st-next').textContent = soon ? 'Next: ' + soon.name + ', ' + day(soon.date) : rows.length ? 'Tap Change to add a payment date and get a reminder.' : '';
+    var file = S.ics(items, today);
+    if (blob) { URL.revokeObjectURL(blob); blob = null; }
+    $('st-calrow').hidden = !file;
+    if (file) { blob = URL.createObjectURL(new Blob([file], { type: 'text/calendar' })); $('st-cal').href = blob; }
+    $('st-hint').textContent = example ? 'Tap what you pay for. It replaces the example.' : 'Tap what you pay for. Tap again to take it off.';
+    byHand = ''; shared('Share total');
+    bar();
+  }
+  function yearText(t) { return t.count ? S.money(t.year) + ' a year' : 'No total yet'; }
+  /* Under the price box: what is wrong with it, or what it comes to. One line, always there. */
+  function comes(r) { return r.pence ? 'That is ' + S.money(S.yearly(r)) + ' a year' : r.text ? 'Type a price like 9.99' : 'Not counted until you add a price'; }
+  function verdict(r) {
+    var e = $('st-err-' + r.key), bad = !!r.text && !r.pence;
+    if (!e) return;
+    e.textContent = comes(r); e.className = bad ? 'st-err bad' : 'st-err';
+    $('st-price-' + r.key).setAttribute('aria-invalid', String(bad));
+    $('st-due-' + r.key).textContent = due(r);
+  }
+  /* Under the date box, for the same reason. */
+  function due(r) {
+    var on = S.nextDate({ pence: 1, cycle: r.cycle, next: r.next }, today);
+    return on ? 'Next one: ' + day(on) + (r.pence ? '. Calendar button is under your list.' : '. Add a price too.') : r.next ? 'Pick a date between 2000 and 2100' : 'Add a date to get a reminder';
+  }
+  /* Stays on screen once the total has scrolled away, and says what was removed, or the line to copy when the browser will not copy it. */
+  function bar() {
+    var t = S.totals(named()), total = yearText(t);
+    $('st-barsay').textContent = byHand ? byHand : gone ? 'Removed ' + label(gone.row) + '. ' + total : (example ? 'Example: ' : '') + total + ', ' + count(t.count) + (example ? '' : kept() + missed());
+    $('st-undo').hidden = !gone;
+    $('st-bar').hidden = !gone && !offTop && !byHand;
+  }
+
+  function field(r, name, text, input) {
+    var box = make('div', 'st-field'), l = make('label', '', text);
+    input.id = 'st-' + name + '-' + r.key;
+    input.setAttribute('data-field', name);
+    input.setAttribute('data-key', r.key);
+    l.htmlFor = input.id;
+    box.appendChild(l);
+    box.appendChild(input);
+    return box;
+  }
+  function input(type, value) { var i = make('input'); i.type = type; i.value = value; return i; }
+  function editor(r) {
+    var box = make('div', 'st-edit');
+    var n = input('text', r.name);
+    n.maxLength = 30; n.placeholder = 'e.g. Gym'; n.autocomplete = 'off';
+    box.appendChild(field(r, 'name', 'Name', n));
+    var p = input('text', r.text);
+    p.inputMode = 'decimal'; p.placeholder = 'e.g. 9.99'; p.autocomplete = 'off';
+    box.appendChild(field(r, 'price', 'Price in pounds', p));
+    var err = make('p', r.text && !r.pence ? 'st-err bad' : 'st-err', comes(r));
+    err.id = 'st-err-' + r.key; err.setAttribute('role', 'status');
+    p.setAttribute('aria-describedby', err.id); p.setAttribute('aria-invalid', String(!!r.text && !r.pence));
+    box.appendChild(err);
+    var often = make('fieldset');
+    often.appendChild(make('legend', '', 'How often?'));
+    var opts = make('div', 'st-opts');
+    Object.keys(PER).forEach(function (c) {
+      var b = button('st-chip', PER[c], 'cycle', r.key);
+      b.setAttribute('data-cycle', c);
+      b.setAttribute('aria-pressed', String(r.cycle === c));
+      opts.appendChild(b);
+    });
+    often.appendChild(opts);
+    box.appendChild(often);
+    box.appendChild(field(r, 'next', 'Next payment (optional)', input('date', r.next)));
+    var when = make('p', 'st-err', due(r));
+    when.id = 'st-due-' + r.key; when.setAttribute('role', 'status');
+    box.appendChild(when);
+    return box;
+  }
+
+  function list() {
+    var ul = $('st-rows');
+    ul.textContent = '';
+    rows.forEach(function (r) {
+      var li = make('li', 'st-row');
+      var name = make('p', 'st-name', label(r)), cost = make('p', 'st-price', price(r));
+      name.id = 'st-n-' + r.key; cost.id = 'st-p-' + r.key;
+      li.appendChild(name);
+      li.appendChild(cost);
+      var acts = make('div', 'st-acts');
+      var change = button('st-btn dk', r.open ? 'Done' : 'Change', 'change', r.key);
+      change.setAttribute('aria-expanded', String(!!r.open));
+      change.setAttribute('aria-describedby', name.id);
+      var remove = button('st-btn', 'Remove', 'remove', r.key);
+      remove.setAttribute('data-ui-removes', '');
+      remove.setAttribute('aria-describedby', name.id);
+      acts.appendChild(change);
+      acts.appendChild(remove);
+      li.appendChild(acts);
+      if (r.open) li.appendChild(editor(r));
+      ul.appendChild(li);
+    });
+    if (!rows.length) ul.appendChild(make('li', 'st-row', 'Nothing on your list yet.'));
+  }
+
+  /* One fold per group, one button per price. Built once; only the pressed marks change. */
+  function picks() {
+    var box = $('st-picks'), groups = {};
+    box.textContent = '';
+    S.PRESETS.forEach(function (p) {
+      if (!groups[p.group]) {
+        var d = make('details', 'st-fold');
+        d.appendChild(make('summary', '', p.group));
+        groups[p.group] = make('div', 'st-list');
+        d.appendChild(groups[p.group]);
+        box.appendChild(d);
+      }
+      var b = button('st-chip st-pick', undefined, 'pick');
+      b.setAttribute('data-id', p.id);
+      b.appendChild(make('span', '', p.name));
+      b.appendChild(make('span', 'st-cost', S.money(p.pence) + ' ' + PER[p.cycle]));
+      groups[p.group].appendChild(b);
+    });
+  }
+  function marks() {
+    var on = {};
+    if (!example) rows.forEach(function (r) { on[r.id] = true; });
+    var all = tool.querySelectorAll('.st-pick');
+    for (var i = 0; i < all.length; i++) all[i].setAttribute('aria-pressed', String(!!on[all[i].getAttribute('data-id')]));
+  }
+  function show() { clearTimeout(waiting); waiting = 0; edited = null; steady(function () { list(); marks(); sums(); }); }
+
+  /* Half-typed: the last good answer stays and nothing is marked wrong until the visitor leaves the box or pauses. */
+  var waiting = 0;
+  function hold(ms) { clearTimeout(waiting); waiting = setTimeout(settle, ms); }
+  function settle() { if (waiting) { clearTimeout(waiting); waiting = 0; redraw(); } }
+  /* The box in use stays put on the screen when text above it changes length. */
+  function steady(draw) {
+    var f = document.activeElement, on = !!f && f !== document.body && tool.contains(f), was = on ? f.getBoundingClientRect().top : 0;
+    draw();
+    var by = on && f.getClientRects().length ? f.getBoundingClientRect().top - was : 0;
+    if (by) window.scrollBy({ top: by, behavior: 'instant' });
+  }
+  /* The row being typed in, brought up to date without rebuilding its boxes. */
+  var edited = null;
+  function redraw() {
+    clearTimeout(waiting); waiting = 0;
+    steady(function () {
+      var r = edited;
+      if (r && find(r.key) && r.open) {
+        $('st-n-' + r.key).textContent = label(r);
+        $('st-p-' + r.key).textContent = price(r);
+        verdict(r);
+      }
+      marks(); sums();
+    });
+  }
+  /* Scrolls just far enough for a box to sit clear of the bottom bar and any open keyboard. The bar may still be
+     hidden here and turn up because of this scroll, so its room is always kept. */
+  function clear(box) {
+    var b = $('st-bar'), was = b.hidden, v = window.visualViewport;
+    b.hidden = false;
+    var end = b.getBoundingClientRect().top;
+    b.hidden = was;
+    if (v) end = Math.min(end, v.offsetTop + v.height);
+    var by = Math.ceil(box.getBoundingClientRect().bottom + 8 - end);
+    if (by > 0) window.scrollBy({ top: by, behavior: 'instant' });
+  }
+  function focus(act, key) {
+    var b = tool.querySelector('[data-act="' + act + '"][data-key="' + key + '"]');
+    if (b) b.focus({ preventScroll: true });
+  }
+  function drop(key) {
+    var r = find(key);
+    if (!r) return;
+    gone = { row: r, at: rows.indexOf(r), example: example };
+    rows.splice(gone.at, 1);
+    example = false;
+    show();
+  }
+
+  /* What sharing did is said on the button itself, which keeps its size, so nothing below it moves. */
+  var sharing = 0;
+  function shared(text, ms) {
+    clearTimeout(sharing);
+    if ($('st-share').textContent !== text) $('st-share').textContent = text;   // read out only when it changes
+    if (ms) sharing = setTimeout(function () { shared('Share total'); }, ms);
+  }
+  function share() {
+    var t = S.totals(named()), url = 'https://lefttoit.com/subscription-total/';
+    var line = t.count ? (example ? 'Example: ' : 'My ') + count(t.count) + (example ? '' : kept()) + ': ' + S.money(t.year) + ' a year.' : 'See what your subscriptions cost a year.';
+    var put = function () {
+      var no = function () { byHand = 'Copy this: ' + line + ' ' + url; bar(); };
+      if (!navigator.clipboard) { no(); return; }
+      navigator.clipboard.writeText(line + ' ' + url).then(function () { byHand = ''; bar(); shared('Copied', 2000); }, no);
+    };
+    if (navigator.share) navigator.share({ title: 'Subscription total', text: line, url: url }).catch(function (e) { if (e.name !== 'AbortError') put(); });
+    else put();
+  }
+
+  tool.addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('button') : null;
+    if (!b) return;
+    settle();
+    var act = b.getAttribute('data-act'), key = b.getAttribute('data-key');
+    if (b.id === 'st-reset') {
+      start();
+      var folds = tool.querySelectorAll('.st-fold');
+      for (var i = 0; i < folds.length; i++) folds[i].open = false;
+      show();
+    } else if (b.id === 'st-share') {
+      share();
+    } else if (b.id === 'st-undo') {
+      if (!gone) return;
+      rows.splice(gone.at, 0, gone.row);
+      example = gone.example && rows.every(function (r) { return r.ex; });
+      gone = null;
+      show();
+    } else if (b.id === 'st-own') {
+      if (example) { rows = []; example = false; }
+      var mine = row('own');
+      mine.open = true;
+      rows.unshift(mine);   // newest first, so it opens right under the button
+      gone = null;
+      show();
+      var first = $('st-name-' + mine.key);
+      if (first) { first.focus({ preventScroll: true }); clear(first); }
+    } else if (act === 'pick') {
+      var id = b.getAttribute('data-id'), had = false;
+      if (example) { rows = []; example = false; }
+      else had = rows.some(function (r) { return r.id === id; });
+      if (had) rows = rows.filter(function (r) { return r.id !== id; });
+      else rows.unshift(row(id));
+      gone = null;
+      show();
+    } else if (act === 'change') {
+      var it = find(key);
+      if (!it) return;
+      it.open = !it.open;   // each row on its own: closing another one above would move this button
+      show();
+      focus('change', key);
+    } else if (act === 'cycle') {
+      var r = find(key);
+      if (!r) return;
+      r.cycle = b.getAttribute('data-cycle'); r.ex = false;
+      example = false;
+      var all = b.parentNode.querySelectorAll('button');
+      for (var j = 0; j < all.length; j++) all[j].setAttribute('aria-pressed', String(all[j] === b));
+      $('st-p-' + key).textContent = price(r);
+      verdict(r);
+      marks(); sums();
+    } else if (act === 'remove') {
+      if (b.disabled) return;
+      b.disabled = true;
+      b.textContent = 'Removed';
+      setTimeout(function () { drop(key); }, 400);
+    }
+  });
+
+  /* Update in place, so the field being typed in is never rebuilt. */
+  function typed(ev) {
+    var f = ev.target.getAttribute('data-field'), r = find(ev.target.getAttribute('data-key'));
+    if (!f || !r) return;
+    var v = ev.target.value, was = f === 'price' ? r.text : f === 'name' ? r.name : r.next;
+    if (v === was) return;
+    /* A name waits, so the line above its box does not grow with each letter. So does a price or date that is not whole yet. */
+    var half = f === 'name';
+    if (f === 'name') r.name = v;
+    else if (f === 'next') { r.next = v; half = !S.nextDate({ pence: 1, cycle: 'month', next: v }, today); }
+    else { r.text = v; r.pence = S.pence(v); half = !r.pence; }
+    r.ex = false;
+    example = false;
+    edited = r;
+    if (half) hold(1200); else redraw();
+  }
+  tool.addEventListener('input', typed);
+  tool.addEventListener('change', typed);
+  tool.addEventListener('focusout', function () { if (waiting) hold(200); }); // a beat, so a button being tapped does not move first
+
+  document.addEventListener('visibilitychange', function () { var was = today; clock(); if (today !== was) sums(); });
+
+  clock();
+  start();
+  picks();
+  show();
+  /* The bar takes over as soon as any of the yearly figure is under the page header, which stays on screen. */
+  if (window.IntersectionObserver) {
+    var head = document.querySelector('header'), tall = head ? Math.round(head.getBoundingClientRect().height) : 0;
+    new IntersectionObserver(function (seen) { offTop = seen[seen.length - 1].intersectionRatio < 0.98; bar(); },
+      { rootMargin: '-' + tall + 'px 0px 0px 0px', threshold: [0, 0.98, 1] }).observe($('st-big'));
+  }
+})();
+
+</script>
+<script>
+/* Only for this saved copy: a link you tap opens the page on lefttoit.com. Nothing runs until you tap. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="/"]');
+  if (a) a.href = 'https://lefttoit.com' + a.getAttribute('href');
+}, true);
+</script>
+</body>
+</html>

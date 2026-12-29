@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<!--
+  Money dates and reminders: days left, in your calendar. A copy from Left To It, saved 29 December 2026.
+
+  WHAT THIS IS
+  The working part of https://lefttoit.com/deadline-reminders/ in one file. The code that works out
+  your answer is the same, except one line we took out: it could load a list from our
+  site, and this checker does not use it. We left out the menu, the pictures,
+  the visit counter and any paid link.
+
+  HOW TO CHECK IT IS PRIVATE
+  1. Turn off your internet. Open this file. It still works.
+  2. Look at the line below that says Content-Security-Policy. The words
+     connect-src 'none' tell your browser to refuse any background send.
+  3. Give this file to an AI assistant you trust. Ask: "Does this file send
+     what I type anywhere?"
+
+  A link you tap still opens a website, as any link does.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://lefttoit.com/deadline-reminders/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Money dates and reminders: days left, in your calendar (saved copy) | Left To It</title>
+<style>
+.ltp{margin:4px 0 2px}
+.ltp-q{display:block;font:600 12px/1.3 var(--lti-mono,"Plus Jakarta Sans",system-ui,sans-serif);letter-spacing:1px;text-transform:uppercase;margin:12px 0 6px;color:var(--lti-ink,#17161C)}
+.ltp-row{display:flex;flex-wrap:wrap;gap:8px}
+.ltp-tile{font:700 15px/1.15 var(--lti-sans,"Plus Jakarta Sans",sans-serif);border:2px solid var(--lti-ink,#17161C);border-radius:44px;padding:10px 14px;background:var(--lti-card,#fff);color:var(--lti-ink,#17161C);cursor:pointer;text-align:left}
+.ltp-tile small{display:block;font:600 12px/1.3 var(--lti-mono,"Plus Jakarta Sans",system-ui,sans-serif);margin-top:3px}
+.ltp-kid{border-radius:16px}
+.ltp-tile[aria-pressed="true"], .ltp-tile[aria-expanded="true"]{background:var(--lti-ink,#2E2B38);color:var(--lti-y,#FFD23F)}
+.ltp-soft{border-style:dashed}
+.ltp-tile:focus-visible, .ltp-change:focus-visible, .ltp-in:focus-visible{outline:3px solid var(--lti-ink,#17161C);outline-offset:2px}
+.ltp-box{position:relative;margin-top:10px;max-width:420px}
+.ltp-in{width:100%;font:600 17px var(--lti-sans,"Plus Jakarta Sans",sans-serif);padding:11px 12px;border:2px solid var(--lti-ink,#17161C);border-radius:14px;background:var(--lti-card,#fff);color:var(--lti-ink,#17161C)}
+.ltp-list{list-style:none;margin:6px 0 0;padding:4px;border:2px solid var(--lti-ink,#17161C);border-radius:14px;background:var(--lti-card,#fff)}
+.ltp-list li{padding:9px 10px;border-radius:10px;cursor:pointer;font-weight:700;color:var(--lti-ink,#17161C)}
+.ltp-list li[aria-selected="true"], .ltp-list li:hover{background:var(--lti-ink,#2E2B38);color:var(--lti-y,#FFD23F)}
+.ltp-list li.ltp-none, .ltp-list li.ltp-none:hover{cursor:default;font-weight:600;background:none;color:var(--lti-ink,#17161C)}
+.ltp-list li.ltp-soft{font-weight:600;border-top:1px dashed var(--lti-ink,#17161C);border-radius:0 0 10px 10px}
+.ltp-chosen{display:flex;align-items:center;gap:10px;font-size:18px;color:var(--lti-ink,#17161C)}
+.ltp-change{font:600 13px var(--lti-mono,"Plus Jakarta Sans",system-ui,sans-serif);background:none;border:0;border-bottom:2px solid var(--lti-ink,#17161C);padding:0;cursor:pointer;color:var(--lti-ink,#17161C)}
+.ltp-help{font-size:14px;margin-top:8px;color:var(--lti-ink,#17161C)}
+.ltp-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+html{-webkit-tap-highlight-color:transparent}
+body{background:#FFD23F;color:#17161C;font:500 17px/1.45 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:0}
+main.dr{max-width:620px;margin:0 auto;padding:8px 16px 56px;box-sizing:border-box}
+html body main [hidden][hidden][hidden][hidden]{display:none!important}
+.dr h1{font:800 30px/1.08 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:4px 0 10px}
+.dr h2{font:800 24px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:24px 0 8px}
+.dr h3{font-size:19px;margin:0 0 4px}
+.dr p{margin:0 0 8px}
+.dr a{color:inherit}
+.dr-card{background:#fff;border:2px solid #17161C;border-radius:22px;box-shadow:0 5px 0 #17161C;padding:8px 10px 12px;margin:0 0 14px}
+.dr-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px}
+.dr-top .dr-note{margin:0;font-size:14px;font-weight:700}
+.dr .dr-top .lti-reset{width:48px;height:48px;flex:none;margin:0;border:0;border-radius:50%;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#FFD23F;font-size:22px;line-height:1;cursor:pointer}
+.dr-row{display:grid;gap:8px;margin:0 0 8px;padding-bottom:4px}
+.dr-two{grid-template-columns:1fr 1fr}
+.dr-four{grid-template-columns:repeat(4,1fr)}
+.dr-grid>*{grid-column:span 4}
+@media(min-width:351px){
+.dr-grid:has(>:nth-child(4):last-child)>*, .dr-grid:has(>:nth-child(7):last-child)>:nth-child(n+4), .dr-grid:has(>:nth-child(8))>*{grid-column:span 3}
+}
+@media(max-width:350px){
+.dr-grid>*{grid-column:span 6}
+}
+.dr-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px;margin:0 0 10px;padding-bottom:4px}
+html body main .dr-chip, html body main .dr-btn{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-width:0;min-height:48px;margin:0;padding:4px 6px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#17161C;text-decoration:none;cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C}
+html body main .dr-d{flex-direction:column;padding:4px 6px}
+.dr-d span{white-space:nowrap}
+.dr-d small{font-size:14px;font-weight:600;letter-spacing:-.01em}
+html body main .dr-four .dr-chip{font-size:14px;white-space:nowrap;padding:4px 1px}
+@media(max-width:350px){
+.dr-four{gap:6px}
+html body main .dr-four .dr-chip{padding:4px 0;letter-spacing:-.02em}
+}
+html body main .dr-chip[aria-pressed=true]{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F}
+html body main :is(.dr-chip,.dr-btn,.lti-reset):active{transform:translateY(3px)}
+.dr :is(button,a,summary,input):focus-visible{outline:3px solid #B3261A;outline-offset:3px}
+.dr label, .dr-lbl{display:block;font-weight:800;font-size:15px;margin:8px 0 4px}
+.dr input[type=date], .dr input[type=number], .dr input[type=text]{-webkit-appearance:none;appearance:none;display:block;width:100%;min-width:0;min-height:48px;box-sizing:border-box;margin:0 0 6px;padding:8px 12px;font:600 16px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#17161C;background:#FFF5CF;border:2px solid #17161C;border-radius:14px}
+.dr-short{position:sticky;top:calc(var(--dr-hdr,0px) + 6px);z-index:3;height:62px;box-sizing:border-box;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#fff;border-radius:16px;padding:7px 14px;margin:0 0 10px}
+.dr .dr-short p{margin:0;white-space:nowrap;overflow:hidden}
+.dr .dr-sbig{font:900 24px/28px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#FFD23F}
+.dr .dr-ssub{font-size:14px;line-height:20px;font-weight:700}
+.dr .dr-err{font-size:14px;font-weight:800;color:#B3261A;margin:0 0 6px}
+.dr .dr-says{font-size:14px;font-weight:800;margin:0 0 6px}
+.dr .dr-says:empty{margin:0}
+.dr input{scroll-margin-top:calc(var(--dr-hdr,0px) + 104px);scroll-margin-bottom:64px}
+.dr-res{background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#fff;border-radius:18px;padding:12px 14px 6px;margin:4px 0 10px}
+.dr-res .dr-ex{font-size:14px;font-weight:700;color:#FFD23F;margin:0}
+.dr-res .dr-big{font:900 36px/1.1 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#FFD23F;margin:0 0 4px}
+.dr-res .dr-title{font-weight:800;overflow-wrap:anywhere}
+.dr-res .dr-date{font-size:15px}
+.dr-acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;padding-bottom:4px}
+.dr-acts .dr-btn{white-space:nowrap}
+html body main #dr-cal .dr-btn{font-size:14px}
+.dr-small{font-size:14px}
+.dr #dr-when{min-height:1.45em;font-weight:700}
+html body main .dr-next a{display:inline-flex;align-items:center;min-height:44px;font-weight:800;color:#FFD23F;text-decoration:underline}
+.dr .dr-oplink a{display:inline-flex;align-items:center;min-height:44px;font-weight:800;font-size:15px;text-decoration:underline}
+.dr-letter{background:#FFF5CF;border:2px solid #17161C;border-radius:14px;padding:10px 12px;font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere}
+.dr-fold{border-top:2px solid #17161C;padding:4px 0}
+.dr-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
+.dr-fold li{margin:0 0 10px}
+.dr-fold li a{display:inline-block;padding:12px 0;min-width:44px}
+.dr-src{font-size:14px}
+@media(prefers-reduced-motion:reduce){
+.dr *{transition:none!important}
+}
+:root{--lti-y:#FFD23F;--lti-ink:#17161C;--lti-card:#FFFFFF;--lti-cream:#FFF5CF;--lti-dim:#F5C22B;--lti-soft:#4D4000;--lti-brake:#B3261A;
+ --lti-disp:"Plus Jakarta Sans","Arial Narrow",Impact,sans-serif;--lti-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--lti-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+ --lti-w:1180px;--lti-pad:clamp(16px,4vw,40px)}
+html{scroll-padding-top:84px}
+.lti-h{position:sticky;top:0;z-index:50;background:var(--lti-y);border-bottom:3px solid var(--lti-ink);margin:0;padding:0}
+@media(max-width:900px){
+html{scroll-padding-top:116px}
+}
+:root{--lti-ease:cubic-bezier(.2,.8,.2,1);--lti-fast:150ms;--lti-med:220ms}
+html{-webkit-tap-highlight-color:transparent}
+::view-transition-old(root), ::view-transition-new(root){animation-duration:180ms;animation-timing-function:var(--lti-ease)}
+.lti-h{view-transition-name:lti-header}
+main a, main button, main summary{transition:background-color var(--lti-fast) var(--lti-ease),color var(--lti-fast) var(--lti-ease),border-color var(--lti-fast) var(--lti-ease),box-shadow var(--lti-fast) var(--lti-ease),transform var(--lti-fast) var(--lti-ease),opacity var(--lti-fast) var(--lti-ease)}
+.btn, .copy, main button{touch-action:manipulation}
+.btn:active, .copy:active, main button:active{transform:scale(.96)}
+@media (hover:hover){
+a.card:hover{transform:translateY(-2px)}
+}
+a.card:active{transform:translateY(1px) scale(.99)}
+:root{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow-y:clip;transition:block-size var(--lti-med) var(--lti-ease),content-visibility var(--lti-med) allow-discrete}
+details[open]::details-content{block-size:auto}
+summary::after, summary::marker{transition:transform var(--lti-med) var(--lti-ease)}
+main :focus-visible{transition:outline-offset var(--lti-fast) var(--lti-ease)}
+@media (prefers-reduced-motion:reduce){
+*, *::before, *::after, ::details-content{transition-duration:0s !important;animation-duration:0s !important;animation-iteration-count:1 !important}
+.btn:active, main button:active, a.card:active{transform:none}
+}
+:root{color-scheme:only light}
+@media(max-width:600px){
+main:has(>.lti-adnote)>h1{font-size:clamp(28px,8vw,36px)}
+}
+main .copy button{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:44px}
+.lti-tl{position:relative;margin:8px 0 24px}
+.lti-steps{list-style:none;margin:0;padding:0 0 0 30px;position:relative}
+.lti-steps::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:3px;border-radius:2px;background:rgba(0,0,0,.18)}
+.lti-step{position:relative;margin:0 0 22px}
+.lti-step::before{content:"";position:absolute;box-sizing:border-box;left:-28px;top:6px;width:16px;height:16px;border-radius:50%;background:#FFD23F;border:3px solid #17161C;z-index:2}
+.lti-step.in::before, html:not(.lti-tljs) .lti-step::before{background:#2E2B38}
+.lti-step>section.card{margin-top:0;margin-bottom:0}
+.lti-step h3{font:800 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 10px;letter-spacing:-.3px}
+@media(max-width:600px){
+.lti-steps{padding-left:26px}
+.lti-steps::before{left:7px}
+.lti-step::before{left:-26px}
+}
+html body main a.btn{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  color:#17161C;text-decoration:none;font-family:Plus Jakarta Sans,system-ui,sans-serif;font-weight:800;border:0;border-radius:16px;min-height:44px;
+  padding:10px 16px;box-sizing:border-box;cursor:pointer;line-height:1.15;vertical-align:middle;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  transition:transform .12s,box-shadow .12s;margin-bottom:5px}
+html body main a.btn::after{content:"";position:absolute;left:10%;right:10%;top:4px;height:40%;border-radius:999px;
+  background:none;pointer-events:none}
+html body main a.btn:active{transform:translateY(4px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+@media (prefers-reduced-motion:reduce){
+html body main a, html body main button{transition:none}
+}
+html body main details.fold>summary{display:flex;align-items:center;gap:10px;list-style:none;min-height:44px}
+html body main details.fold>summary::-webkit-details-marker{display:none}
+html body main details.fold>summary::before{content:"+";flex:0 0 auto;font:800 22px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.fold[open]>summary::before{content:"\2212"}
+html body main details.fold>summary h2{margin:0;font-size:22px;line-height:1.1}
+html body main .ltp-tile, html body main button.pick{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C;border:0;border-radius:16px;min-height:44px;padding:10px 14px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  font-weight:800;margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main .ltp-tile:active, html body main button.pick:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+html body main .ltp-tile[aria-pressed="true"], html body main .ltp-tile[aria-expanded="true"], html body main button.pick[aria-pressed="true"], html body main button.pick.on, html body main button.pick.sel{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c))}
+html body main .ltp-tile.ltp-soft{--c:#fff;--c2:#fff;--c3:#999;background:#fff;border:2px dashed #17161C;box-shadow:0 4px 0 #17161C}
+html body main button.pick small{color:inherit;opacity:.8}
+html body main button.copy, html body main button.try, html body main .how>button[role=tab]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;
+  padding:10px 16px;font-weight:800;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
+  margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main button.copy:active, html body main button.try:active, html body main .how>button[role=tab]:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
+html body main .how>button[role=tab][aria-selected="true"]{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main .ltp-change{border:2.5px solid #17161C!important;border-radius:16px!important;background:#fff!important;color:#17161C!important;box-shadow:0 4px 0 #17161C!important;
+  min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:8px 14px;font-weight:800;text-decoration:none;margin-bottom:6px}
+html body main .ltp-change:active{transform:translateY(3px);box-shadow:0 1px 0 #17161C!important}
+html body main .ltp-change, html body main .ltp-tile.ltp-soft{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;display:inline-flex;align-items:center;justify-content:center;
+  color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;padding:10px 16px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
+  margin-bottom:6px;list-style:none;transition:transform .12s,box-shadow .12s}
+html body main .ltp-change:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
+html body main details.fold, html body main details.more:not(.aifoot){background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;
+  padding:0!important;margin:0!important}
+html body main details.fold:last-of-type, html body main details.more:not(.aifoot):last-of-type{border-bottom:2.5px solid #17161C!important}
+html body main details.fold>summary, html body main details.more:not(.aifoot)>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;
+  list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.fold>summary::-webkit-details-marker, html body main details.more:not(.aifoot)>summary::-webkit-details-marker{display:none}
+html body main details.fold>summary::before, html body main details.fold>summary h2::after, html body main details.fold>summary h2::before, html body main details.more:not(.aifoot)>summary::before{content:none!important;display:none!important}
+html body main details.fold>summary::after, html body main details.more:not(.aifoot)>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.fold[open]>summary::after, html body main details.more:not(.aifoot)[open]>summary::after{content:"\2212"}
+html body main details.fold>summary h2{margin:0}
+html body main details.fold[open], html body main details.more:not(.aifoot)[open]{padding-bottom:14px!important}
+html body main button[data-set]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;margin-bottom:8px}
+html body main button[data-set][aria-pressed="true"]{--c:#2E2B38;--c2:#5c5c5c;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main details.help{background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-bottom:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:10px 0!important}
+html body main details.help>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.help>summary::-webkit-details-marker{display:none}
+html body main details.help>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.help[open]>summary::after{content:"\2212"}
+html body main details.help[open]{padding-bottom:14px!important}
+@media (max-width:560px){
+html body main .how{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:8px}
+html body main .how>button[role=tab]{width:100%!important;max-width:none!important}
+}
+@media (scripting:none){
+html body main :is(button.lti-prompt-all,.copy .bar button,button[data-lti-copy]):not(#_){display:none!important}
+}
+html body main a.g{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;border:0!important;color:#17161C!important;text-decoration:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;border-radius:18px!important;margin-bottom:10px}
+[id]{scroll-margin-top:calc(var(--lti-hdr,64px) + 16px)}
+html body{font-family:var(--lti-sans);background-color:var(--lti-y);margin:0}
+html body main h1{font-family:var(--lti-sans)!important;font-weight:800!important;text-transform:none!important;letter-spacing:-.02em!important;
+  font-size:clamp(30px,2.4vw + 21px,52px)!important;line-height:1.08!important}
+html body main h2{text-transform:none!important}
+html body main details:not(.lti-showall)>summary{display:flex!important;align-items:center;
+  justify-content:space-between;gap:12px;min-height:44px;list-style:none!important;cursor:pointer;font-weight:800}
+html body main details:not(.lti-showall)>summary::-webkit-details-marker{display:none}
+html body main details:not(.lti-showall)>summary::after{content:"+"!important;display:block!important;
+  flex:none;margin-left:auto;width:24px;text-align:center;font:800 26px/1 var(--lti-sans)!important;position:static!important;transform:none!important;
+  border:0!important;background:none!important;box-shadow:none!important;height:auto!important}
+html body main details:not(.lti-showall)[open]>summary::after{content:"\2212"!important}
+html body main input:is([type=text],[type=number],[type=email],[type=tel],[type=month],:not([type])):not([role=combobox]):not(#pmx):not([inputmode=numeric][min="1"][max="90"]){-webkit-appearance:none!important;appearance:none!important;border:2px solid #17161C!important;border-radius:14px!important;color:#17161C!important;
+  font:600 17px/1.2 var(--lti-sans)!important;min-height:48px;padding:10px 12px!important;box-sizing:border-box}
+html body main a.g{--c:#2E2B38!important;--c2:#2E2B38!important;--c3:#17161C!important;
+ background:linear-gradient(#2E2B38,#2E2B38) #2E2B38!important;
+ color:#FFD23F!important;border:0!important;border-radius:18px!important;
+ box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important}
+html body main a.g span:not(.chip){color:#f2f2f2!important}
+html body main a.g b, html body main a.g h2, html body main a.g h3{color:#FFD23F!important}
+html body main a.g:focus-visible{outline:3px solid #17161C!important;outline-offset:3px}
+html body main .lti-reset{margin:0;width:48px;height:48px;border:0;border-radius:50%;cursor:pointer;color:#FFD23F;flex:none;
+  display:inline-flex;align-items:center;justify-content:center;font:800 22px/1 var(--lti-sans);padding:0;
+  background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;-webkit-tap-highlight-color:transparent}
+html body main .lti-reset:active{transform:translateY(3px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+:where(main a:not([class])){color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+html body main :is(.ez-act,.bar,.lti-next,.lr-row,.lti-codebar){align-items:center}
+html body main a.g b{text-transform:none!important}
+html body main>a.btn+a.btn{margin-left:10px!important}
+html body main :is(.copy,.promptbox,.ag-prompt,pre)+:is(button.copy,button.ag-btn){margin-top:14px!important}
+html body main .card>p.private{display:flow-root;margin-bottom:14px}
+html body main p.next.next{display:block!important;line-height:1.9}
+html body main p.next.next>a{display:inline-flex!important;width:auto!important;margin:2px 4px 10px!important;vertical-align:middle}
+html body main .how:has(>button[role=tab]){gap:8px!important;border:0!important;border-radius:0!important;overflow:visible!important}
+html body main p.next.next{margin-bottom:20px}
+html body main details>summary:has(>b:first-child){justify-content:flex-start!important;gap:4px}
+html body main details>summary:has(>b:first-child)::after{margin-left:auto!important}
+html body main :is(.copy,.lti-action)+p{margin-top:16px!important}
+html body main :is(.three3,.three){gap:12px!important}
+html body main :is(input,select)+p.private, html body main .row+p.private{margin-top:14px!important}
+html body main :is(.size,.how,.checks) span.t{padding-left:7px!important;padding-right:7px!important}
+html body main p.custom input{margin-right:8px}
+html body main :is(a.l,div.l){margin-bottom:12px}
+html body main p:has(+.card.faq){margin-bottom:18px!important}
+html body main ol.rank{gap:12px!important}
+html body main .row+p.private.private{margin-top:14px!important}
+html body main input[name=need_custom]{margin-right:8px}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto!important}
+}
+html body main :is(p,li,dd,blockquote){overflow-wrap:break-word}
+html body main :is(.lti-ai-opens,.lti-ai-br)[hidden]{display:none!important}
+html:root body main :is(.lti-ai-chip.lti-ai-chip,.pmkind.pmkind,.hq-who.hq-who)[data-kind][aria-pressed]::before{content:none!important}
+html:root body main button[data-kind][aria-pressed=true] small::before{content:"";display:inline-block;width:13px;height:13px;margin:0 5px 0 0;vertical-align:-1px;background:currentColor;-webkit-mask:var(--lti-tk) center/contain no-repeat;mask:var(--lti-tk) center/contain no-repeat;--lti-tk:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+@media(max-width:350px){
+html:root body main :is(.pmkinds,.hq-whos){display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+}
+:root{--hl-ink:#17161C;--hl-slate:#2E2B38;--hl-slate2:#3D394A;--hl-sun:#FFD23F;--hl-cream:#FFF5CF;--hl-tile:#FFECAA;--hl-on:#F4EDD6;--hl-soft:#3A3000;--hl-ring:inset 0 0 0 2.5px var(--hl-ink);--hl-lip:0 4px 0 var(--hl-ink);--hl-spring:cubic-bezier(.34,1.56,.64,1);
+--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.95'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip):not(.black,.next,.lti-gbox,.lti-gbox *){background:var(--hl-cream);border:3px solid var(--hl-ink)!important;border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main .card :is(.lvl,tr){background:#fff}
+html :is(body,#hl#hl) main .strip div{border-color:#E5D9A8}
+html :is(body,#hl#hl) main :is(.ac-res,.lti-panel,.lti-ask,.hq-out,.card.black,.card.next){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.lti-ghost,.lti-prompt-all,.lti-v2task,a.g,.lti-showall>summary,.hq-share,button.showall):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-tile),var(--hl-tile))!important;color:var(--hl-ink)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g) :is(b,span,em):not(.chip){color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a){transition:transform .22s var(--hl-spring),box-shadow .12s}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a):active{transform:translateY(3px);transition-duration:.05s}
+html :is(body,#hl#hl) .lti-h :is(.lti-btn-find,.lti-btn-menu){box-shadow:var(--hl-ring),0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{content:""!important;box-sizing:border-box;flex:none;width:34px!important;height:34px!important;margin:0 2px 4px auto!important;border-radius:50%;box-shadow:var(--hl-ring),0 3px 0 var(--hl-ink)!important;transform:none!important;rotate:none;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M17 11.500v11M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))[open]>summary::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main :is(.card,.lti-v2card,.lti-gbox,.lti-ask){--fold:var(--hl-sun)}
+html :is(body,#hl#hl) main details>summary>span[aria-hidden=true]:last-child:not(.lti-ico){display:none}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.dr-top,.lti-receipt,.lv-bar,.wn-row,div.l,table.static){background-color:var(--hl-cream)}
+html :is(body,#hl#hl) main a.l:not(:hover):not(:active){background-color:var(--hl-cream)}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.lv-bar,.pmacts,.sl-acts){box-shadow:0 -3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main .best:has(>.simwinner){row-gap:0}
+@media (min-width:860px){
+html :is(body,#hl#hl) main .best:has(>.simwinner)::before{height:170px;margin-top:0}
+}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main *{transition:none!important}
+}
+:root{--hl-tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.ac-chip,.copy .bar button,.lti-copy,.lti-ghost,.lti-prompt-all,.lti-next a,.lti-ai-chip,nav.lti-onpage a,.lti-showall>summary,button.showall,.hq-share,button[type=submit]):not(#hl){border-radius:999px!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g):not(#hl){border-radius:18px}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.lti-copy,.lti-next a:first-of-type):not(.lti-ghost,.lti-reset,[aria-pressed],[aria-current],.on,.is-on,#hl){background:var(--hl-gl),linear-gradient(var(--hl-sun),var(--hl-sun))!important;color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip,.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.lti-ai-rows):not(.black,.next,.lti-gbox,.lti-gbox *){background-color:#fff}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{--fold:var(--hl-sun);width:25px!important;height:25px!important;box-shadow:var(--hl-ring),0 2px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ai-chip,.ac-chip,.btn)[aria-pressed=true]:not(:where(#energy-house *))::before{content:"";flex:none;display:inline-block;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is([class*="-chip"],.pmbtn,.pick,.size,.sl-btn,.ltp-tile,.how button,.opts button):is([aria-pressed=true],[aria-checked=true]):not(.lti-ai-chip,.ac-chip,:where(#energy-house *))::before{content:"";flex:none;display:inline-block;position:static;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main button.dr-d:not(#hl){border-radius:16px!important}
+html :is(body,#hl#hl) main button.dr-d.dr-d.dr-d::before{content:none!important}
+html :is(body,#hl#hl) main .dr-card .dr-top{background:none}
+html :is(body,#hl#hl) main :is(.dk,.sl-dark,button.copy,.go,.lti-freetools a.lti-bk,.cd-btn,.wm-btn,button.lti-share.lti-bk):not([aria-pressed=true],[aria-current],.on,.is-on,:where(#energy-house *)) :is(b,span,em,small,i):not(.chip){color:var(--hl-ink)!important}
+:root{--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(7 3.5) scale(.773)' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(button,a,label,summary):is([aria-pressed=true],[aria-checked=true],.on):not(:where(#energy-house *)){animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main details[open]:not(:where(#energy-house *))>summary::after{animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main .lti-step>.card+.card{margin-top:23px}
+html :is(body,#hl#hl) main :is(input,textarea):not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :focus-visible:not(:where(#energy-house *)){outline:3px solid var(--hl-ink);outline-offset:4px}
+html :is(body,#hl#hl) main :is(.lti-gbox,.lti-ask,.ac-res,.card.black,.card.next) :focus-visible:not(:where(#energy-house *)){outline-color:var(--hl-sun)}
+html :is(body,#hl#hl) main :is([class$="-opts"],.opts,.dr-grid,.dr-row,.tregs,.ltp-row,.hq-wants,.hq-list,.pmtasks,.pmgrps,.pmwhos,.tabs.routes,.sizes,.how,.sl-whos,.sl-by,.wn-nets):not(:where(#energy-house *)){row-gap:14px!important}
+html :is(body,#hl#hl) main ol.rank{row-gap:18px}
+html :is(body,#hl#hl) main :is(.ac-res,.rx-res){margin-bottom:23px}
+html :is(body,#hl#hl) main>.card+.card{margin-top:23px}
+html :is(body,#hl#hl) main :is(.hq-reset,.lv-round):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main ol.rank{row-gap:20px!important}
+html :is(body,#hl#hl) main .checker>.best+.others{margin-top:26px!important}
+html :is(body,#hl#hl) main .dr-top{margin-bottom:12px}
+html :is(body,#hl#hl) main .lti-step>.card+.card{margin-top:26px!important}
+html :is(body,#hl#hl) main .card>.private+:is(h2,h3), html :is(body,#hl#hl) main .card>p+h2{margin-top:18px}
+:root{--hl-knob:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 13' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/svg%3E");
+--hl-ticked:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFD23F' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+--hl-plus:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%2317161C' stroke-width='3.6' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;height:48px;margin:0;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;cursor:pointer;touch-action:pan-y;--hl-at:var(--p,var(--at,0%))}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-runnable-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-progress{background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;box-sizing:border-box;width:36px;height:36px;margin-top:-12px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-thumb{box-sizing:border-box;width:36px;height:36px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-webkit-slider-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-moz-range-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:-2px;border-radius:14px}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-webkit-slider-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-moz-range-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;box-sizing:border-box;flex:none;width:30px;height:30px;min-height:0;margin:0 12px 3px 0;padding:0;border:2.5px solid var(--hl-ink);border-radius:10px;background:#fff;box-shadow:0 3px 0 var(--hl-ink);vertical-align:middle;cursor:pointer}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)){border-radius:50%}
+html :is(body,#hl#hl) main input[type=checkbox]:not(:where(#energy-house *)):checked{background:var(--hl-ticked) center/20px 20px no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)):checked{background:radial-gradient(circle,var(--hl-sun) 5.5px,transparent 6px) center/100% 100% no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main label:has(>input:is([type=checkbox],[type=radio])):not(:where(#energy-house *)){cursor:pointer;min-height:44px;gap:0}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *),[role=combobox]){border:2.5px solid var(--hl-ink)!important;border-radius:14px;background-color:var(--hl-cream)!important;color:var(--hl-ink);min-height:48px;font-weight:700}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main input:not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :is(select,input:not([type=range])):not(:where(#energy-house *)):disabled{border-style:dashed!important;background-color:transparent!important;box-shadow:none!important;color:#544500;cursor:default;-webkit-text-fill-color:currentColor;opacity:1}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled{cursor:default}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-runnable-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main :is(.lti-gbox,.black,.lti-ask) :is(input,select):focus-visible{outline-color:var(--hl-sun)}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main input{animation:none!important}
+html :is(body,#hl#hl) main input[type=range]::-webkit-slider-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-webkit-slider-thumb{transform:none!important}
+html :is(body,#hl#hl) main input[type=range]::-moz-range-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-moz-range-thumb{transform:none!important}
+}
+html :is(body,#hl#hl) main :is(.btn.trs,.rx-reset):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl){gap:6px}
+@media(max-width:430px){
+html :is(body,#hl#hl) main button.ltp-tile[data-bcx]:not(#hl):not(#hm){padding-left:3px!important;padding-right:3px!important;font-size:13px!important}
+}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl):not(#hm){gap:8px}
+html :is(body,#hl#hl) .bill.right:has(>.static-answer){min-height:0!important}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main:not(.lti):not(:where(.eh-main)){max-width:1140px!important;width:auto;padding-left:20px!important;padding-right:20px!important;box-sizing:border-box;margin-left:auto!important;margin-right:auto!important}
+html :is(body,#hl#hl) main .below{max-width:none!important}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page){display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(11,auto) 1fr;column-gap:28px;align-items:start}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>*{grid-column:1/-1;min-width:0}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(p,h1,ul,ol,.lti-mf):not(.lti-tl~*,.sk-fold~*,.sk-group~*,.lti-ask~*,section~*){grid-column:1/span 3}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(.lti-ask,.lti-follow-box,.card.ad,.lti-facts,a.g){grid-column:span 3;align-self:stretch}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(14,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>:is(h1,.lti-next){grid-column:1/-1}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>h1+*{grid-column:1;grid-row:2/span 14}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto) 1fr;column-gap:44px;align-items:start}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>:first-child{grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .below{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main .below>*{min-width:0;grid-column:1/-1}
+html :is(body,#hl#hl) main .below>.fold{grid-column:auto;max-width:none}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure)){grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure))~.fold{grid-column:2}
+html :is(body,#hl#hl) main:has(>.ez), html :is(body,#hl#hl) main>div:has(>.ez){display:flex;flex-wrap:wrap;column-gap:24px;align-items:stretch}
+html :is(body,#hl#hl) main:has(>.ez)>*, html :is(body,#hl#hl) main>div:has(>.ez)>*{flex:1 1 100%;min-width:0}
+html :is(body,#hl#hl) .pm .lti-tl>.lti-steps:has(>#prompt){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto 1fr;column-gap:44px;align-items:start}
+html :is(body,#hl#hl) .pm .lti-steps>*{grid-column:1;min-width:0}
+html :is(body,#hl#hl) .pm .lti-steps>#prompt{grid-column:2;grid-row:1/span 2}
+html :is(body,#hl#hl) main:has(>.codebox){display:flex;flex-wrap:wrap;column-gap:28px;align-items:flex-start}
+html :is(body,#hl#hl) main:has(>.codebox)>*{flex:1 1 100%;min-width:0;box-sizing:border-box}
+html :is(body,#hl#hl) main:has(>.rx-res){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(12,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:has(>.rx-res)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>.rx-res)>:is(h1,.lti-next){grid-column:1/-1}
+}
+main p.private, main label.label, main details.how>summary, main .ltp-q, main .ltp-change, main .kind{font-size:14px!important}
+main .card.next :is(p,ul)+:is(a,button,.btn,.lti-btn), main .card.next p+p:has(>:is(a.btn,.lti-btn,button)){margin-top:16px}
+html :is(body,#hl#hl) main>h2, html :is(body,#hl#hl) main section>h2{margin-bottom:16px}
+html :is(body,#hl#hl) main details+h2, html :is(body,#hl#hl) main details+:is(section,div)>h2:first-child{margin-top:32px}
+html :is(body,#hl#hl) main :is(.lti-cal,.nextline) br+a{margin-top:14px}
+
+/* Only for this saved copy */
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0}
+main{max-width:760px!important;margin:0 auto!important;padding:16px!important}
+main .lti-pich{margin-bottom:14px}
+.copy-note{background:#17161C;color:#fff;padding:14px 16px;font:600 16px/1.45 system-ui,sans-serif}
+.copy-note div{max-width:728px;margin:auto}.copy-note a{color:#FFD23F}.copy-note p{margin:4px 0 0;font-weight:400}
+[id$="-share"],.lti-toonpause,.lti-picp,#results-json{display:none!important}
+</style>
+</head>
+<body>
+<div class="copy-note"><div>Your own copy. It works with the internet off.<p>Saved 29 December 2026. Rules and prices change: <a href="https://lefttoit.com/deadline-reminders/" rel="noopener noreferrer">get the latest</a>.</p></div></div>
+<main class="dr" id="main">
+<h1>Money dates and reminders</h1>
+<section aria-label="Days left tool" class="dr-card">
+<div class="dr-top"><p class="dr-note">We don’t want your data.</p><button aria-label="Reset" class="lti-reset" id="dr-reset" title="Reset" type="button">↺</button></div>
+<div aria-label="Which date" class="dr-row dr-two" role="group"><button aria-pressed="true" class="dr-chip" data-tab="nat" type="button">Money dates</button><button aria-pressed="false" class="dr-chip" data-tab="own" type="button">My own date</button></div>
+<div class="dr-grid" id="dr-nat"><button aria-pressed="false" class="dr-chip dr-d" data-id="tax-code" type="button"><span>30 Dec</span><small>Tax code</small></button><button aria-pressed="true" class="dr-chip dr-d" data-id="price-cap" type="button"><span>1 Jan</span><small>Energy</small></button><button aria-pressed="false" class="dr-chip dr-d" data-id="subscriptions" type="button"><span>1 Jan</span><small>Subscriptions</small></button><button aria-pressed="false" class="dr-chip dr-d" data-id="energy-payment" type="button"><span>4 Jan</span><small>£100</small></button><button aria-pressed="false" class="dr-chip dr-d" data-id="self-assessment" type="button"><span>31 Jan</span><small>Tax bill</small></button><button aria-pressed="false" class="dr-chip dr-d" data-id="bank-details" type="button"><span>1 Mar</span><small>£100 form</small></button><button aria-pressed="false" class="dr-chip dr-d" data-id="marriage-allowance" type="button"><span>5 Apr</span><small>Marriage</small></button></div>
+<div class="dr-short" hidden="" id="dr-short"><p class="dr-sbig" id="dr-sbig"></p><p class="dr-ssub" id="dr-ssub"></p></div>
+<div hidden="" id="dr-own">
+<div aria-label="What is it" class="dr-row dr-two" role="group"><button aria-pressed="true" class="dr-chip" data-type="ret" type="button">Return</button><button aria-pressed="false" class="dr-chip" data-type="gift" type="button">Gift card</button><button aria-pressed="false" class="dr-chip" data-type="train" type="button">Train delay</button><button aria-pressed="false" class="dr-chip" data-type="end" type="button">Contract end</button></div>
+<div data-for="ret">
+<div aria-label="How you bought it" class="dr-row dr-two" role="group"><button aria-pressed="true" class="dr-chip" data-how="online" type="button">Online</button><button aria-pressed="false" class="dr-chip" data-how="shop" type="button">In a shop</button><button aria-pressed="false" class="dr-chip" data-how="faulty" type="button">Faulty</button><button aria-pressed="false" class="dr-chip" data-how="custom" type="button">Exceptions</button></div>
+<p class="dr-small" data-hows="online faulty custom">Bought from a business. A private seller (on eBay, Vinted or Marketplace, say) gives no 14 or 30 day right.</p>
+<label for="dr-got">Date you got it</label><input id="dr-got" type="date"/>
+<div data-hows="online shop"><label for="dr-window">Shop’s own days, if longer</label><input aria-describedby="dr-window-err dr-window-note" id="dr-window" inputmode="numeric" max="730" min="1" placeholder="e.g. 35" type="number"/><p class="dr-err" hidden="" id="dr-window-err" role="alert"></p><p class="dr-says" id="dr-window-note" role="status"></p></div>
+<div data-hows="online"><label for="dr-told">Date you told the shop, if you have</label><input aria-describedby="dr-told-err" id="dr-told" type="date"/><p class="dr-err" hidden="" id="dr-told-err" role="alert"></p></div>
+</div>
+<div data-for="gift" hidden="">
+<label for="dr-shop">Shop (optional)</label><input autocomplete="off" id="dr-shop" maxlength="40" placeholder="e.g. Boots" type="text"/>
+<label for="dr-expiry">Expiry date on the card</label><input id="dr-expiry" type="date"/>
+</div>
+<div data-for="train" hidden="">
+<div id="dr-op"></div>
+<label for="dr-journey">Date of the journey</label><input id="dr-journey" type="date"/>
+<div hidden="" id="dr-other"><label for="dr-opdays">Claim days, from your operator</label><input aria-describedby="dr-opdays-err" id="dr-opdays" inputmode="numeric" max="365" min="1" placeholder="from its website" type="number"/><p class="dr-err" hidden="" id="dr-opdays-err" role="alert"></p><p class="dr-oplink" id="dr-oplink"></p></div>
+</div>
+<div data-for="end" hidden="">
+<label for="dr-ends">Date the contract or insurance ends</label><input id="dr-ends" type="date"/>
+</div>
+</div>
+<div aria-live="polite" class="dr-res">
+<p class="dr-ex" id="dr-ex">Next money date</p>
+<p class="dr-big" id="dr-big">1 Jan</p>
+<p class="dr-title" id="dr-title">Energy price cap goes up (Great Britain)</p>
+<div id="dr-cal"><p class="dr-acts"><a class="dr-btn" download="reminder.ics" href="#dr-cal" id="dr-ics">Add to calendar</a><a class="dr-btn" href="https://calendar.google.com/calendar/render" id="dr-gcal" rel="noopener noreferrer" target="_blank">Google Calendar</a></p>
+<p class="dr-small" id="dr-when"></p>
+<p class="dr-small">Google Calendar sends the reminder, including anything you typed, to Google.</p>
+<p class="dr-small" hidden="" id="dr-today"></p>
+</div>
+<p class="dr-date" id="dr-date">Friday 1 January 2027</p>
+<p id="dr-detail">Gas and electricity, typical Direct Debit home not on a fixed deal: £1,723 to £2,166 a year, until 31 March. Fixed deals do not rise while they last.</p>
+<p class="dr-small dr-next" hidden="" id="dr-longer">Longer if the shop never told you about your right to cancel: up to 12 months more. Some items are left out: tap “Exceptions”.<br/><a href="https://www.legislation.gov.uk/uksi/2013/3134/regulation/31/made" rel="noopener noreferrer" target="_blank">The rule: regulation 31</a></p>
+<p class="dr-next" id="dr-next"><a href="https://lefttoit.com/energy/" rel="noopener noreferrer">Check your energy bill</a></p>
+<p class="dr-next" hidden="" id="dr-next2"></p>
+</div>
+<div id="dr-again">
+<div hidden="" id="dr-reps">
+<p class="dr-lbl" id="dr-rl">Repeat the reminder</p>
+<div aria-labelledby="dr-rl" class="dr-row dr-four" role="group"><button aria-pressed="true" class="dr-chip" data-rep="0" type="button">Once</button><button aria-pressed="false" class="dr-chip" data-rep="1" type="button">Monthly</button><button aria-pressed="false" class="dr-chip" data-rep="3" type="button">3 months</button><button aria-pressed="false" class="dr-chip" data-rep="12" type="button">Yearly</button></div>
+</div>
+<p class="dr-small" id="dr-inapp">Calendar file not opening inside an app? Use Google Calendar, or open this page in Safari or Chrome.</p>
+</div>
+<div hidden="" id="dr-msg"><p class="dr-lbl">Message to send the shop</p><p class="dr-letter" id="dr-letter"></p><p class="dr-acts"><button class="dr-btn" id="dr-copy" type="button">Copy message</button></p><p class="dr-small" id="dr-copied" role="status"></p></div>
+
+</section>
+<h2 id="what-to-do-next">What to do next</h2>
+<div class="lti-tl"><ol class="lti-steps">
+<li class="lti-step"><h3 id="add-the-reminder">Add the reminder</h3><p>It goes into your own calendar. We keep nothing.</p></li>
+<li class="lti-step"><h3 id="then-do-the-task">Then do the task</h3><p>The link under your date opens the matching guide, checker or official page.</p></li>
+</ol></div>
+<details class="dr-fold"><summary>All the money dates</summary><ul><li data-until="2026-12-30"><b>Wednesday 30 December 2026</b>: Last day to file if you want HMRC to take the bill from your pay. File online by 11:59pm (paper returns: 31 October). Only if you owe under £3,000 (a part payment to get under does not count) and already pay tax through PAYE (wages or company pension). It can be refused if your PAYE income is too low, it would take over 50% of it, or you would pay more than twice your usual tax. <a href="https://www.gov.uk/pay-self-assessment-tax-bill/through-your-tax-code" rel="noopener noreferrer" target="_blank">GOV.UK: paying through your tax code</a><br/><span class="dr-src">Source: <a href="https://www.gov.uk/pay-self-assessment-tax-bill/through-your-tax-code" rel="noopener noreferrer" target="_blank">GOV.UK: who can pay through their tax code</a>, <a href="https://www.gov.uk/self-assessment-tax-returns/deadlines" rel="noopener noreferrer" target="_blank">GOV.UK: Self Assessment deadlines</a>. Checked 26 December 2026.</span></li><li data-until="2027-01-01"><b>Friday 1 January 2027</b>: Energy price cap goes up (Great Britain). Gas and electricity, typical Direct Debit home not on a fixed deal: £1,723 to £2,166 a year, until 31 March. Fixed deals do not rise while they last. <a href="https://lefttoit.com/energy/" rel="noopener noreferrer">Check your energy bill</a><br/><span class="dr-src">Source: <a href="https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027" rel="noopener noreferrer" target="_blank">Ofgem: price cap from January 2027</a>. Checked 26 December 2026.</span></li><li data-until="2027-01-01"><b>Friday 1 January 2027</b>: New subscription rules start. New sign-ups only, and not every kind (utilities, insurance and finance are among those left out): reminders, easier cancelling, 14 days to cancel after a trial or long renewal. <a href="https://lefttoit.com/guides/cancel-unused-subscriptions/" rel="noopener noreferrer">Cancel unused subscriptions</a><br/><span class="dr-src">Source: <a href="https://www.legislation.gov.uk/uksi/2026/1275/regulation/1/made" rel="noopener noreferrer" target="_blank">legislation.gov.uk: in force 1 January 2027</a>, <a href="https://www.legislation.gov.uk/uksi/2026/1275/regulation/2/made" rel="noopener noreferrer" target="_blank">legislation.gov.uk: new contracts only</a>, <a href="https://www.legislation.gov.uk/uksi/2026/1365/regulation/2/made" rel="noopener noreferrer" target="_blank">legislation.gov.uk: rules commenced</a>, <a href="https://www.legislation.gov.uk/ukpga/2024/13/schedule/22" rel="noopener noreferrer" target="_blank">legislation.gov.uk: what is left out</a>, <a href="https://www.gov.uk/government/news/pm-starts-roll-out-of-everyday-fixes-on-the-cost-of-living-ending-rip-off-discounts-and-subscription-traps" rel="noopener noreferrer" target="_blank">GOV.UK: what changes</a>. Checked 26 December 2026.</span></li><li data-until="2027-01-04"><b>Monday 4 January 2027</b>: £100 energy payments start (England). Council tax bands A to D, for your main home on 4 January. Pay by direct debit and your council will be able to pay it automatically, in most cases to your bank. <a href="https://lefttoit.com/guides/household-energy-payment/" rel="noopener noreferrer">Will yours arrive by itself?</a><br/><span class="dr-src">Source: <a href="https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households" rel="noopener noreferrer" target="_blank">GOV.UK: energy payment factsheet</a>. Checked 26 December 2026.</span></li><li data-until="2027-01-31"><b>Sunday 31 January 2027</b>: Self Assessment: file your return and pay. Online return and payment by 11:59pm, for the 2025 to 2026 tax year. <a href="https://www.gov.uk/self-assessment-tax-returns/deadlines" rel="noopener noreferrer" target="_blank">GOV.UK: tax return deadlines</a><br/><span class="dr-src">Source: <a href="https://www.gov.uk/self-assessment-tax-returns/deadlines" rel="noopener noreferrer" target="_blank">GOV.UK: Self Assessment deadlines</a>. Checked 26 December 2026.</span></li><li data-until="2027-03-01"><b>Monday 1 March 2027</b>: £100 energy payment (England): last day for bank details. Not on direct debit? Miss it and it can go to your council tax account. <a href="https://lefttoit.com/guides/household-energy-payment/" rel="noopener noreferrer">What to send, and where</a><br/><span class="dr-src">Source: <a href="https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households" rel="noopener noreferrer" target="_blank">GOV.UK: energy payment factsheet</a>. Checked 26 December 2026.</span></li><li data-until="2027-04-05"><b>Monday 5 April 2027</b>: Marriage Allowance: last day to claim 2022 to 2023. Worth up to £252 a tax year. Claims go back 4 tax years. <a href="https://www.gov.uk/marriage-allowance" rel="noopener noreferrer" target="_blank">GOV.UK: Marriage Allowance</a><br/><span class="dr-src">Source: <a href="https://www.gov.uk/marriage-allowance" rel="noopener noreferrer" target="_blank">GOV.UK: back to 6 April 2022</a>, <a href="https://www.gov.uk/hmrc-internal-manuals/repayment-claims-manual/rm5100" rel="noopener noreferrer" target="_blank">GOV.UK: 4-year time limit</a>. Checked 26 December 2026.</span></li><li hidden="" id="dr-none">No national dates listed just now.</li></ul></details>
+<details class="dr-fold"><summary>Where the return and claim days come from</summary><ul>
+<li><a href="https://www.legislation.gov.uk/uksi/2013/3134/regulation/5" rel="noopener noreferrer" target="_blank">Only when buying from a business</a></li>
+<li><a href="https://www.legislation.gov.uk/uksi/2013/3134/regulation/30/made" rel="noopener noreferrer" target="_blank">Online orders: 14 days to cancel</a></li>
+<li><a href="https://www.legislation.gov.uk/uksi/2013/3134/regulation/31/made" rel="noopener noreferrer" target="_blank">Longer if you were not told about cancelling</a></li>
+<li><a href="https://www.legislation.gov.uk/uksi/2013/3134/regulation/28/made" rel="noopener noreferrer" target="_blank">What is left out of the 14 days</a></li>
+<li><a href="https://www.legislation.gov.uk/uksi/2013/3134/regulation/35/made" rel="noopener noreferrer" target="_blank">Then 14 days to send it back</a></li>
+<li><a href="https://www.gov.uk/accepting-returns-and-giving-refunds" rel="noopener noreferrer" target="_blank">GOV.UK: returns, refunds and what is left out</a></li>
+<li><a href="https://www.legislation.gov.uk/ukpga/2015/15/section/22" rel="noopener noreferrer" target="_blank">Faulty goods: 30 days to reject</a></li>
+<li><a href="https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay" rel="noopener noreferrer" target="_blank">GWR Delay Repay: 28 days</a></li>
+<li><a href="https://www.avantiwestcoast.co.uk/help-and-support/delay-repay" rel="noopener noreferrer" target="_blank">Avanti West Coast Delay Repay: 28 days</a></li>
+<li><a href="https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/" rel="noopener noreferrer" target="_blank">National Rail: every operator’s compensation page</a></li>
+<li>Reminding you a month before a gift card runs out, or 30 days before a contract ends, is our suggestion, not a rule. With less than that left, the reminder is for tomorrow, or for today if that is the last day.</li>
+</ul></details>
+<section aria-label="Questions"><h2 id="questions">Questions</h2><details class="dr-fold"><summary>How long do I have to send back an online order?</summary><p>This applies when you buy from a business, not a private seller. Usually you have 14 days, counted from the day after it arrives, to tell the shop you are cancelling. Then 14 days from telling them to send it back. No reason needed. It is longer if the shop never told you about your right to cancel. Some things are left out, including custom-made or perishable goods, sealed health or hygiene items such as underwear once opened, sealed audio, video or software once opened, newspapers and magazines, and bookings for a set date such as hotels, car hire or events, and goods bought at a public auction you could attend in person.</p></details><details class="dr-fold"><summary>Can I return something I bought in a shop?</summary><p>The law gives no right to return it because you changed your mind. Many shops allow it anyway: check the receipt. Faulty goods are different.</p></details><details class="dr-fold"><summary>What if it is faulty?</summary><p>If you bought it from a business, you usually have 30 days from the day after you get it to reject it and have a refund. For things that go off sooner, the time is shorter. After that you can still ask for a repair or replacement.</p></details><details class="dr-fold"><summary>How long do I have to claim Delay Repay?</summary><p>GWR and Avanti West Coast both say 28 days from the journey. Check your own operator for others.</p></details></section>
+<p class="dr-small">Checked 26 December 2026. Not legal or tax advice.</p>
+<script id="dr-data" type="application/json">[{"id": "tax-code", "short": "Tax code", "title": "Last day to file if you want HMRC to take the bill from your pay", "date": "2026-12-30", "until": "2026-12-30", "kind": "last", "remind": 2, "detail": "File online by 11:59pm (paper returns: 31 October). Only if you owe under £3,000 (a part payment to get under does not count) and already pay tax through PAYE (wages or company pension). It can be refused if your PAYE income is too low, it would take over 50% of it, or you would pay more than twice your usual tax.", "action": "https://www.gov.uk/pay-self-assessment-tax-bill/through-your-tax-code", "action_text": "GOV.UK: paying through your tax code", "source": [["GOV.UK: who can pay through their tax code", "https://www.gov.uk/pay-self-assessment-tax-bill/through-your-tax-code"], ["GOV.UK: Self Assessment deadlines", "https://www.gov.uk/self-assessment-tax-returns/deadlines"]], "checked": "2026-12-26", "prompt": "Help me work out whether I can pay my Self Assessment bill through my tax code, and list what I still need for my return. Do not submit anything. Check in with me."}, {"id": "price-cap", "open": true, "short": "Energy", "title": "Energy price cap goes up (Great Britain)", "date": "2027-01-01", "until": "2027-01-01", "kind": "start", "remind": 1, "detail": "Gas and electricity, typical Direct Debit home not on a fixed deal: £1,723 to £2,166 a year, until 31 March. Fixed deals do not rise while they last.", "action": "/energy/", "action_text": "Check your energy bill", "source": [["Ofgem: price cap from January 2027", "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027"]], "checked": "2026-12-26", "prompt": "Find my latest energy bill, tell me my tariff, unit rates and whether I am on a fix, and compare them with the January price cap. Do not switch anything. Check in with me."}, {"id": "subscriptions", "short": "Subscriptions", "title": "New subscription rules start", "date": "2027-01-01", "until": "2027-01-01", "kind": "start", "remind": 1, "detail": "New sign-ups only, and not every kind (utilities, insurance and finance are among those left out): reminders, easier cancelling, 14 days to cancel after a trial or long renewal.", "action": "/guides/cancel-unused-subscriptions/", "action_text": "Cancel unused subscriptions", "source": [["legislation.gov.uk: in force 1 January 2027", "https://www.legislation.gov.uk/uksi/2026/1275/regulation/1/made"], ["legislation.gov.uk: new contracts only", "https://www.legislation.gov.uk/uksi/2026/1275/regulation/2/made"], ["legislation.gov.uk: rules commenced", "https://www.legislation.gov.uk/uksi/2026/1365/regulation/2/made"], ["legislation.gov.uk: what is left out", "https://www.legislation.gov.uk/ukpga/2024/13/schedule/22"], ["GOV.UK: what changes", "https://www.gov.uk/government/news/pm-starts-roll-out-of-everyday-fixes-on-the-cost-of-living-ending-rip-off-discounts-and-subscription-traps"]], "checked": "2026-12-26", "prompt": "Search my email for subscriptions and free trials, with price, sign-up date and next renewal. Do not cancel or contact anyone. Check in with me."}, {"id": "energy-payment", "short": "£100", "title": "£100 energy payments start (England)", "date": "2027-01-04", "until": "2027-01-04", "kind": "start", "remind": 0, "detail": "Council tax bands A to D, for your main home on 4 January. Pay by direct debit and your council will be able to pay it automatically, in most cases to your bank.", "action": "/guides/household-energy-payment/", "action_text": "Will yours arrive by itself?", "source": [["GOV.UK: energy payment factsheet", "https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households"]], "checked": "2026-12-26", "prompt": "Check my email for council tax bills and letters about the £100 Household Energy Payment. Do not click links in messages or send bank details. Check in with me."}, {"id": "self-assessment", "short": "Tax bill", "title": "Self Assessment: file your return and pay", "date": "2027-01-31", "until": "2027-01-31", "kind": "last", "remind": 7, "detail": "Online return and payment by 11:59pm, for the 2025 to 2026 tax year.", "action": "https://www.gov.uk/self-assessment-tax-returns/deadlines", "action_text": "GOV.UK: tax return deadlines", "source": [["GOV.UK: Self Assessment deadlines", "https://www.gov.uk/self-assessment-tax-returns/deadlines"]], "checked": "2026-12-26", "prompt": "List what I need for my 2025 to 2026 Self Assessment return and find the paperwork in my email. Do not submit or pay anything. Check in with me."}, {"id": "bank-details", "short": "£100 form", "title": "£100 energy payment (England): last day for bank details", "date": "2027-03-01", "until": "2027-03-01", "kind": "last", "remind": 7, "detail": "Not on direct debit? Miss it and it can go to your council tax account.", "action": "/guides/household-energy-payment/", "action_text": "What to send, and where", "source": [["GOV.UK: energy payment factsheet", "https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households"]], "checked": "2026-12-26", "prompt": "Find my council's letter about the £100 energy payment and show me the page on the council's own website. Do not enter bank details. Check in with me."}, {"id": "marriage-allowance", "short": "Marriage", "title": "Marriage Allowance: last day to claim 2022 to 2023", "date": "2027-04-05", "until": "2027-04-05", "kind": "last", "remind": 14, "detail": "Worth up to £252 a tax year. Claims go back 4 tax years.", "action": "https://www.gov.uk/marriage-allowance", "action_text": "GOV.UK: Marriage Allowance", "source": [["GOV.UK: back to 6 April 2022", "https://www.gov.uk/marriage-allowance"], ["GOV.UK: 4-year time limit", "https://www.gov.uk/hmrc-internal-manuals/repayment-claims-manual/rm5100"]], "checked": "2026-12-26", "prompt": "Ask me the questions needed to see if we qualify for Marriage Allowance, including back to 2022 to 2023. Do not claim anything. Check in with me."}]</script>
+</main>
+
+<script>
+/* ===== /site/picker.js on lefttoit.com ===== */
+/* Left To It picker: "Who are you with now?" for any checker (phone networks, energy suppliers, ...).
+   Served at /site/picker.js (+ /site/picker.css). Plain ES5, no dependencies, no eval, no inline scripts,
+   no network calls except loading its own JSON from the same site, so it runs under a strict CSP
+   (script-src 'self'; connect-src 'self' if items is a URL). Nothing the visitor types leaves the page.
+
+   HOW IT LOOKS (copied from how the big comparison sites do it, in our own design):
+     1. A row of name tiles for the biggest names, then "Other" and "Not sure".
+     2. "Other" opens a type-ahead box (ARIA combobox): the closest 5 matches as you type,
+        "Not sure / not listed" always last. Arrow keys, Enter, Escape all work.
+     3. After a pick, that item's own options ("children": plans, tariffs) show as tiles,
+        plus "Something else: I'll type it". One row at a time; "Change" goes back.
+
+   USE
+     <div id="who"></div>
+     <link rel="stylesheet" href="/site/picker.css"><script src="/site/picker.js"><\/script>
+     var p = LTIPicker.mount(document.getElementById('who'), {
+       items: '/phone/networks.json',     // URL (same site) or an array; a URL may return {items:[...]} or [...]
+       label: 'Who are you with now?',    // question shown above the tiles
+       topTiles: ['ee', 'o2', 'vodafone', 'three'],  // ids shown as tiles (default: first 8 items)
+       notSure: 'Not sure',               // label for the not-sure tile/option; false to hide it
+       notFound: 'Not found. ...',          // line shown when nothing matches and notSure is false
+       childLabel: 'Which plan?',         // question above the child tiles
+       childOther: 'Something else: I’ll type it',
+       initial: { id: 'o2', child: 'o2-unl' },        // optional, e.g. read from the address after #
+       onPick: function (item, child, how) {}          // see EVENTS
+     });
+     p.get()  -> {item, child}      p.set(id, childId)      p.clear()
+
+   DATA (one object per item)
+     { "id": "vodafone",                       // stable, lower case, used after the #
+       "name": "Vodafone",                     // what people see
+       "aliases": ["vodaphone", "voda"],       // other names and common misspellings
+       "group": "Vodafone",                    // optional (phone: host network; energy: anything)
+       "help": "Where to find your plan ...",  // optional one line shown under the picker after a pick
+       "children": [ { "id": "voda-unl", "label": "Unlimited", "sub": "£23 a month", "values": {...} } ] }
+     Any other fields ride along untouched and come back in onPick.
+
+   MATCHING what people type: lower-case, strip everything but a-z and 0-9 (so "O 2", "o2." and "02" style
+   slips are close), then rank: exact name or alias, then starts with, then contains, then a typo allowance
+   (edit distance 1 for 3-5 letters, 2 for 6+). Ties go to the shorter name. LTIPicker.match(items, text, n)
+   is exported for tests and other pages.
+
+   EVENTS: onPick(item, child, how) and a bubbling 'lti-pick' CustomEvent on el with detail {item, child, how}.
+     how = 'tile' | 'search' | 'child' | 'child-other' | 'not-sure' | 'clear' | 'initial'.
+     item is null for "Not sure"; child is null until a child tile is picked.
+*/
+(function (root) {
+  'use strict';
+  function norm(t) { return String(t || '').toLowerCase().replace(/[^a-z0-9]/g, ''); }
+  function esc(t) { return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function dist(a, b) {
+    if (Math.abs(a.length - b.length) > 2) return 9;
+    var prev = [], cur, i, j;
+    for (j = 0; j <= b.length; j++) prev[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      cur = [i];
+      for (j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = cur;
+    }
+    return prev[b.length];
+  }
+  function match(items, text, n) {
+    var q = norm(text); if (!q) return [];
+    var out = [];
+    items.forEach(function (it) {
+      var keys = [it.name].concat(it.aliases || []).map(norm).filter(Boolean), best = 99;
+      keys.forEach(function (k) {
+        var s = 99;
+        if (k === q) s = 0;
+        else if (k.indexOf(q) === 0) s = 1;
+        else if (q.length >= 2 && k.indexOf(q) > 0) s = 2;
+        else if (q.length >= 3) {
+          var lim = q.length >= 6 ? 2 : 1, d = Math.min(dist(q, k), dist(q, k.slice(0, q.length)));
+          if (d <= lim) s = 3 + d;
+        }
+        if (s < best) best = s;
+      });
+      if (best < 99) out.push({ it: it, s: best });
+    });
+    out.sort(function (a, b) { return (a.s - b.s) || (a.it.name.length - b.it.name.length); });
+    return out.slice(0, n || 5).map(function (o) { return o.it; });
+  }
+
+  var uid = 0;
+  function mount(el, o) {
+    o = o || {}; var n = ++uid, items = [], state = { item: null, child: null, notSure: false }, api;
+    var notSure = o.notSure === false ? '' : (o.notSure || 'Not sure');
+    el.classList.add('ltp');
+    function fire(how) {
+      if (o.onPick) o.onPick(state.item, state.child, how);
+      var ev; try { ev = new CustomEvent('lti-pick', { bubbles: true, detail: { item: state.item, child: state.child, how: how } }); } catch (e) { ev = document.createEvent('CustomEvent'); ev.initCustomEvent('lti-pick', true, false, { item: state.item, child: state.child, how: how }); }
+      el.dispatchEvent(ev);
+    }
+    function byId(id) { for (var i = 0; i < items.length; i++) if (items[i].id === id) return items[i]; return null; }
+    function tiles() {
+      var top = (o.topTiles || items.slice(0, 8).map(function (i) { return i.id; })).map(byId).filter(Boolean);
+      return top.map(function (it) { return '<button type="button" class="ltp-tile" data-id="' + esc(it.id) + '">' + esc(it.name) + '</button>'; }).join('') +
+        '<button type="button" class="ltp-tile ltp-other" aria-expanded="false" aria-controls="ltp-box-' + n + '">' + esc(o.otherLabel || 'Other') + '</button>' +
+        (notSure ? '<button type="button" class="ltp-tile ltp-soft" data-id="">' + esc(notSure) + '</button>' : '');
+    }
+    function render() {
+      var h = '<span class="ltp-q" id="ltp-q-' + n + '">' + esc(o.label || 'Who are you with now?') + '</span>';
+      if (!state.item && !state.notSure) {
+        h += '<div class="ltp-row" role="group" aria-labelledby="ltp-q-' + n + '">' + tiles() + '</div>' +
+          '<div class="ltp-box" id="ltp-box-' + n + '" hidden><label class="ltp-sr" for="ltp-in-' + n + '">Type a name</label>' +
+          '<input id="ltp-in-' + n + '" class="ltp-in" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ltp-list-' + n + '" autocomplete="off" spellcheck="false" placeholder="Start typing, e.g. ' + esc((items[items.length - 1] || { name: '' }).name) + '">' +
+          '<ul class="ltp-list" id="ltp-list-' + n + '" role="listbox" hidden></ul></div>';
+      } else {
+        var it = state.item, kids = it && it.children || [];
+        h += '<div class="ltp-chosen"><b>' + esc(it ? it.name : notSure) + '</b> <button type="button" class="ltp-change">Change</button></div>';
+        if (kids.length) {
+          h += '<span class="ltp-q" id="ltp-c-' + n + '">' + esc(o.childLabel || 'Which one?') + '</span><div class="ltp-row" role="group" aria-labelledby="ltp-c-' + n + '">' +
+            kids.map(function (c) { return '<button type="button" class="ltp-tile ltp-kid" data-kid="' + esc(c.id) + '" aria-pressed="' + (state.child && state.child.id === c.id) + '">' + esc(c.label) + (c.sub ? '<small>' + esc(c.sub) + '</small>' : '') + '</button>'; }).join('') +
+            '<button type="button" class="ltp-tile ltp-soft ltp-kid" data-kid="">' + esc(o.childOther || 'Something else: I’ll type it') + '</button></div>';
+        }
+        if (it && it.help) h += '<p class="ltp-help">' + esc(it.help) + '</p>';
+      }
+      el.innerHTML = h; wire();
+    }
+    function pick(it, how) { state.item = it; state.child = null; state.notSure = !it; render(); fire(how); var f = el.querySelector('.ltp-kid,.ltp-change'); if (f && how !== 'initial') f.focus(); }
+    function wire() {
+      Array.prototype.forEach.call(el.querySelectorAll('[data-id]'), function (b) { b.addEventListener('click', function () { var id = b.getAttribute('data-id'); pick(id ? byId(id) : null, id ? 'tile' : 'not-sure'); }); });
+      Array.prototype.forEach.call(el.querySelectorAll('[data-kid]'), function (b) {
+        b.addEventListener('click', function () {
+          var id = b.getAttribute('data-kid'), kids = state.item && state.item.children || [];
+          state.child = null; for (var i = 0; i < kids.length; i++) if (kids[i].id === id) state.child = kids[i];
+          Array.prototype.forEach.call(el.querySelectorAll('[data-kid]'), function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+          fire(id ? 'child' : 'child-other');
+        });
+      });
+      var ch = el.querySelector('.ltp-change');
+      if (ch) ch.addEventListener('click', function () { state = { item: null, child: null, notSure: false }; render(); fire('clear'); var t = el.querySelector('.ltp-tile'); if (t) t.focus(); });
+      var other = el.querySelector('.ltp-other'), box = el.querySelector('.ltp-box'), input = el.querySelector('.ltp-in'), list = el.querySelector('.ltp-list');
+      if (!other) return;
+      var opts = [], active = -1;
+      other.addEventListener('click', function () { box.hidden = !box.hidden; other.setAttribute('aria-expanded', String(!box.hidden)); if (!box.hidden) input.focus(); });
+      function show() {
+        opts = match(items, input.value, 5);
+        var rows = opts.map(function (it, i) { return '<li role="option" id="ltp-o-' + n + '-' + i + '" data-i="' + i + '" aria-selected="false">' + esc(it.name) + '</li>'; });
+        if (notSure) rows.push('<li role="option" id="ltp-o-' + n + '-x" data-i="-1" aria-selected="false" class="ltp-soft">' + esc(notSure + ' / not listed') + '</li>');
+        if (!rows.length && o.notFound) rows.push('<li role="presentation" class="ltp-none">' + esc(o.notFound) + '</li>');
+        list.innerHTML = input.value ? rows.join('') : ''; list.hidden = !input.value; input.setAttribute('aria-expanded', String(!!input.value)); active = -1; input.removeAttribute('aria-activedescendant');
+        Array.prototype.forEach.call(list.querySelectorAll('[data-i]'), function (li) { li.addEventListener('mousedown', function (e) { e.preventDefault(); choose(+li.getAttribute('data-i')); }); });
+      }
+      function move(d) {
+        var lis = list.querySelectorAll('[role=option]'); if (!lis.length) return;
+        active = (active + d + lis.length) % lis.length;
+        Array.prototype.forEach.call(lis, function (li, i) { li.setAttribute('aria-selected', String(i === active)); });
+        input.setAttribute('aria-activedescendant', lis[active].id);
+      }
+      function choose(i) { pick(i >= 0 ? opts[i] : null, i >= 0 ? 'search' : 'not-sure'); }
+      input.addEventListener('input', show);
+      input.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowDown') { e.preventDefault(); move(1); }
+        else if (e.key === 'ArrowUp') { e.preventDefault(); move(-1); }
+        else if (e.key === 'Enter') { e.preventDefault(); var lis = list.children; if (active >= 0) choose(+lis[active].getAttribute('data-i')); else if (opts.length) choose(0); }
+        else if (e.key === 'Escape') { list.hidden = true; input.setAttribute('aria-expanded', 'false'); }
+      });
+    }
+    function start(data) {
+      items = (data && data.items) || data || [];
+      render();
+      if (o.initial && (o.initial.id || o.initial.notSure)) api.set(o.initial.id, o.initial.child, 'initial');
+    }
+    api = {
+      get: function () { return { item: state.item, child: state.child }; },
+      set: function (id, childId, how) {
+        var it = id ? byId(id) : null; if (id && !it) return;
+        state.item = it; state.notSure = !it; state.child = null;
+        (it && it.children || []).forEach(function (c) { if (c.id === childId) state.child = c; });
+        render(); fire(how || 'tile');
+      },
+      clear: function () { state = { item: null, child: null, notSure: false }; render(); fire('clear'); },
+      items: function () { return items; }
+    };
+    if (typeof o.items === 'string') {
+      start([]); /* Changed in this copy: the line that loads a list from our site is taken out. */
+    } else start(o.items);
+    return api;
+  }
+  root.LTIPicker = { mount: mount, match: match, norm: norm };
+})(window);
+
+</script>
+<script>
+/* ===== /deadline-reminders/deadlines.js on lefttoit.com ===== */
+/* Money dates and reminders. Browser only: nothing stored; only the Google Calendar link sends anything. Calendar code (fold, escape, all-day
+   event, Google link) copied from energy-checker/site/planner.js, which is left as it is. */
+(function (root) {
+  'use strict';
+  var DAY = 86400000, SITE = 'https://lefttoit.com', PAGE = SITE + '/deadline-reminders/';
+  var M = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var GWR = 'https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay';
+  var AVANTI = 'https://www.avantiwestcoast.co.uk/help-and-support/delay-repay';
+  // Each operator's own Delay Repay page, opened 26 December 2026. Those with no address could not be read by
+  // our check, so they go to National Rail's page, which lists every operator's own page or claim form.
+  var RAIL = 'https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/';
+  var OPS = [
+    ['LNER', 'https://www.lner.co.uk/support/delay-repay/', ['london north eastern railway']],
+    ['Northern', '', ['northern rail', 'northern railway', 'northern trains']],
+    ['Southeastern', 'https://www.southeasternrailway.co.uk/help/refunds-and-compensation/delay-repay-compensation', ['southeastern railway', 'southeastern trains']],
+    ['Southern', 'https://www.southernrailway.com/help-and-support/delay-repay-compensation', ['southern rail', 'southern railway']],
+    ['Thameslink', 'https://www.thameslinkrailway.com/help-and-support/delay-repay', ['thameslink railway']],
+    ['South Western Railway', 'https://www.southwesternrailway.com/contact-and-help/delay-repay', ['swr', 'southwestern trains']],
+    ['CrossCountry', '', ['cross country trains', 'xc']],
+    ['TransPennine Express', 'https://www.tpexpress.co.uk/help/delay-repay-compensation', ['tpe']],
+    ['ScotRail', ''],
+    ['Transport for Wales', 'https://tfw.wales/help-and-contact/rail/delay-repay', ['tfw']],
+    ['East Midlands Railway', '', ['emr', 'east midlands trains']],
+    ['Greater Anglia', 'https://greateranglia.delayrepaycompensation.com/', ['abellio greater anglia']],
+    ['Chiltern', 'https://www.chilternrailways.co.uk/compensation', ['chiltern railways']],
+    ['c2c', 'https://www.c2c-online.co.uk/help-feedback/delay-repay/'],
+    ['West Midlands Railway', 'https://www.westmidlandsrailway.co.uk/about-us/delay-repay', ['wmr', 'west midlands trains']]
+  ].map(function (o) { return { id: o[0].toLowerCase().replace(/[^a-z0-9]/g, ''), name: o[0], url: o[1], aliases: o[2] }; });
+
+  // Dates are 'YYYY-MM-DD' strings; sums are done at UTC midnight so clocks changing can't shift a day.
+  function ms(d) { return Date.parse(d + 'T00:00:00Z'); }
+  function iso(t) { return new Date(t).toISOString().slice(0, 10); }
+  function add(d, n) { return iso(ms(d) + n * DAY); }
+  function addMonths(d, n) { // month ends: 31 March less a month is the last day of February
+    var x = new Date(ms(d)), y = x.getUTCFullYear(), m = x.getUTCMonth() + n;
+    var last = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+    return iso(Date.UTC(y, m, Math.min(x.getUTCDate(), last)));
+  }
+  // A date box accepts years such as 20277: anything but a real YYYY-MM-DD date this century is no date.
+  function valid(s) {
+    var t = /^20\d\d-\d\d-\d\d$/.test(s) ? ms(s) : NaN;
+    return isFinite(t) && iso(t) === s ? s : '';
+  }
+  function ukDay(now) {
+    var p = {};
+    new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit' })
+      .formatToParts(now || new Date()).forEach(function (x) { p[x.type] = x.value; });
+    return p.year + '-' + p.month + '-' + p.day;
+  }
+  function fold(line) { // RFC 5545: lines over 75 octets continue on the next line after a space
+    var out = '', cur = '', n = 0;
+    Array.from(line).forEach(function (c) {
+      var b = new TextEncoder().encode(c).length;
+      if (n + b > (out ? 74 : 75)) { out += (out ? '\r\n ' : '') + cur; cur = ''; n = 0; }
+      cur += c; n += b;
+    });
+    return out ? out + '\r\n ' + cur : cur;
+  }
+  function esc(s) { return String(s).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\n/g, '\\n'); }
+  function rrule(d, months) { // keeps a 29th, 30th or 31st on the last day of shorter months instead of skipping them
+    if (!months) return '';
+    var day = +d.slice(8), month = +d.slice(5, 7), rule = months === 12 ? 'FREQ=YEARLY' : 'FREQ=MONTHLY' + (months === 3 ? ';INTERVAL=3' : '');
+    if (months === 12) return day === 29 && month === 2 ? rule + ';BYMONTH=2;BYMONTHDAY=-1' : rule;
+    if (day > 28) { var days = []; for (var i = 28; i <= day; i++) days.push(i); rule += ';BYMONTHDAY=' + days.join(',') + ';BYSETPOS=-1'; }
+    return rule;
+  }
+  // The day the reminder goes in. A usual day that has gone, or is today with the 9am alert already past, moves to
+  // tomorrow, never beyond the last day. It is today and silent only when today is the last day.
+  function remindOn(usual, last, now, rung) {
+    if (usual > now || (usual === now && !rung)) return usual;
+    var next = add(now, 1);
+    return next > last ? last : next;
+  }
+  function compact(d) { return d.replace(/-/g, ''); }
+  function ics(ev) {
+    var L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Left To It//Money dates//EN', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT',
+      'UID:lefttoit-' + compact(ev.on) + '-' + Date.now() + '@lefttoit.com',
+      'DTSTAMP:' + new Date().toISOString().replace(/[-:]|\.\d{3}/g, ''),
+      'DTSTART;VALUE=DATE:' + compact(ev.on), 'DTEND;VALUE=DATE:' + compact(add(ev.on, 1))];
+    if (ev.rule) L.push('RRULE:' + ev.rule);
+    L.push('SUMMARY:' + esc(ev.title), 'DESCRIPTION:' + esc(ev.text),
+      'BEGIN:VALARM', 'TRIGGER:PT9H', 'ACTION:DISPLAY', 'DESCRIPTION:' + esc(ev.title), 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR');
+    return L.map(fold).join('\r\n') + '\r\n';
+  }
+  function google(ev) {
+    return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(ev.title) +
+      '&dates=' + compact(ev.on) + '/' + compact(add(ev.on, 1)) + '&details=' + encodeURIComponent(ev.text) +
+      (ev.rule ? '&recur=' + encodeURIComponent('RRULE:' + ev.rule) : '');
+  }
+  var api = { valid: valid, add: add, addMonths: addMonths, ukDay: ukDay, rrule: rrule, remindOn: remindOn, OPS: OPS, RAIL: RAIL, ics: ics, google: google };
+  if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
+
+  function $(id) { return document.getElementById(id); }
+  function all(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
+  var today = ukDay(), rows = JSON.parse($('dr-data').textContent), st, picker, blob;
+
+  function nice(d) { var x = new Date(ms(d)); return WD[x.getUTCDay()] + ' ' + x.getUTCDate() + ' ' + M[x.getUTCMonth()] + ' ' + x.getUTCFullYear(); }
+  function plain(d) { var x = new Date(ms(d)); return x.getUTCDate() + ' ' + M[x.getUTCMonth()] + ' ' + x.getUTCFullYear(); }
+  function count(d, starts) {
+    var n = Math.round((ms(d) - ms(today)) / DAY);
+    if (n === 0) return starts ? 'Today' : 'Last day today';
+    if (n < 0) return 'Passed';
+    return n + (n === 1 ? ' day ' : ' days ') + (starts ? 'to go' : 'left');
+  }
+  // The alert is 9am UK time, so an entry made for today after that never rings.
+  function rung() { return +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: '2-digit', hourCycle: 'h23' }).format(new Date()) >= 9; }
+  function live() { return rows.filter(function (r) { return r.until >= today; }); }
+  function first(l) { return l.filter(function (r) { return r.open; })[0] || l[0]; } // the row the page opens on
+  function start() {
+    var l = live();
+    st = { tab: l.length ? 'nat' : 'own', id: l.length ? first(l).id : '', type: 'ret', how: 'online', rep: 0, op: 'gwr', mine: {} };
+    $('dr-got').value = add(today, -4); $('dr-told').value = ''; $('dr-window').value = '';
+    $('dr-shop').value = ''; $('dr-expiry').value = add(today, 75);
+    $('dr-journey').value = add(today, -3); $('dr-opdays').value = '';
+    $('dr-ends').value = add(today, 60);
+  }
+
+  // What to show: {label, big, title, date, detail, remind, event, prompt, link, linkText, source, message}
+  function national() {
+    var l = live(), r = l.filter(function (x) { return x.id === st.id; })[0] || first(l);
+    if (!r) return { label: 'Money dates', big: 'No dates', title: 'Use your own date', detail: 'Tap “My own date” above.' };
+    return { label: r === l[0] ? 'Next money date' : 'Money date', big: count(r.date, r.kind === 'start'), title: r.title, date: r.date,
+      detail: r.detail, remind: add(r.date, -r.remind), event: r.title + ': ' + plain(r.date), prompt: r.prompt, link: r.action, linkText: r.action_text, source: r.source[0][1] };
+  }
+  function val(id) { return valid($(id).value); }
+  function days(id, max) { var n = Number($(id).value); return Number.isInteger(n) && n >= 1 && n <= max ? n : 0; }
+  // A message beside the box when what is typed or picked can't be used; what was typed is left there.
+  function warn(id, text) { var p = $(id + '-err'); p.textContent = text; p.hidden = !text; $(id).setAttribute('aria-invalid', String(!!text)); }
+  function errors() {
+    var e = {};
+    [['dr-window', 730], ['dr-opdays', 365]].forEach(function (f) {
+      var el = $(f[0]), bad = (el.value !== '' || el.validity.badInput) && !days(f[0], f[1]);
+      e[f[0]] = bad ? 'Type a whole number of days, 1 to ' + f[1] + '.' : '';
+    });
+    e['dr-told'] = val('dr-told') > today ? 'That date is in the future. Leave this empty until you have told the shop.' : '';
+    return e;
+  }
+  function check() { var e = errors(); Object.keys(e).forEach(function (id) { warn(id, e[id]); }); }
+  // Half-typed values look wrong or passed. A usable answer shows at once; an error, a passed date or a short-notice
+  // line waits until the visitor leaves the box or stops for a second.
+  var wait = 0;
+  function usable() {
+    var v = own(), e = errors();
+    return !!v.date && v.date >= today && !v.note && !Object.keys(e).some(function (id) { return e[id]; });
+  }
+  function typed() {
+    clearTimeout(wait); wait = 0;
+    if (usable()) render(); else wait = setTimeout(render, 1000);
+  }
+  function settle() { if (wait) render(); }
+  // The answer is the visitor's own only once they have put in the date it is worked out from.
+  var KIND = { ret: 'Return', gift: 'Gift card', train: 'Train delay', end: 'Contract end' };
+  var KEY = { 'dr-got': 'ret', 'dr-expiry': 'gift', 'dr-journey': 'train', 'dr-ends': 'end' };
+  function own() {
+    var v = own1();
+    // With no date worked out there is no example to change.
+    v.label = !v.date ? KIND[st.type] : st.mine[st.type] ? 'Your date' : 'Example: change it to yours';
+    return v;
+  }
+  function own1() {
+    var v = {}, d, got, told, win;
+    function none(big, title, detail) { v.big = big; v.title = title; v.detail = detail; v.date = ''; v.message = ''; return v; }
+    function due(date, title, detail, remind) {
+      v.date = date; v.title = title; v.detail = detail; v.big = count(date); v.event = title + ': by ' + plain(date);
+      v.remind = remind; return v;
+    }
+    if (st.type === 'gift') {
+      d = val('dr-expiry'); var shop = $('dr-shop').value.trim();
+      v.link = '/guides/expiring-points-vouchers/'; v.linkText = 'Find other points and vouchers';
+      v.prompt = 'Find gift cards and vouchers in my email, with balance and expiry date. Do not spend anything. Check in with me.';
+      if (!d) return none('No date', 'Gift card or voucher', 'Pick the expiry date on the card.');
+      v.check = 'the balance and expiry date on the card.';
+      due(d, 'Use your ' + (shop ? shop + ' ' : '') + 'gift card', 'We remind you a month before. Check the card’s own terms.', addMonths(d, -1));
+      if (remindOn(v.remind, d, today, rung()) !== v.remind) { v.note = true; v.detail = 'A month or less left, so the reminder is for tomorrow. Check the card’s own terms.'; }
+      if (d === today) { v.note = true; v.detail = 'Use it today. Check the card’s own terms.'; }
+      if (d < today) v.detail = 'The date has gone. Ask the shop anyway: some still honour it.';
+      return v;
+    }
+    if (st.type === 'train') {
+      d = val('dr-journey');
+      var known = st.op === 'gwr' || st.op === 'avanti', n = known ? 28 : days('dr-opdays', 365);
+      v.check = 'any delayed journeys since last time. The claim days run from each journey.';
+      v.link = '/guides/delay-repay-monthly/'; v.linkText = 'Claim Delay Repay';
+      v.prompt = 'Find my train tickets in my email and list delayed journeys I could claim for. Do not submit anything. Check in with me.';
+      v.source = st.op === 'gwr' ? GWR : st.op === 'avanti' ? AVANTI : opPage().url;
+      if (!d) return none('No date', 'Train delay claim', 'Pick the date of the journey.');
+      if (d > today) return none('Not yet', 'That journey is in the future', 'Claim after you travel.');
+      if (!n) return none('Check', 'Check your operator', 'Open the page linked under the claim days box, then type its number of days there, 1 to 365. None shown? Ask the operator.');
+      due(add(d, n), 'Claim your train delay money', (st.op === 'gwr' ? 'GWR: ' : st.op === 'avanti' ? 'Avanti West Coast: ' : 'The days you typed: ') + n + ' days from your journey.', add(d, n - 7));
+      if (v.date < today) v.detail = 'More than ' + n + ' days ago. Ask the operator, but it may refuse.';
+      return v;
+    }
+    if (st.type === 'end') {
+      d = val('dr-ends');
+      v.link = '/guides/renewal-haggler/'; v.linkText = 'Insurance? Haggle the renewal';
+      v.link2 = '/guides/broadband-mobile-contract-end/'; v.linkText2 = 'Phone or broadband? Compare deals';
+      v.prompt = 'Find my contract or renewal letter, tell me the price now, the new price and the end date. Do not cancel or agree anything. Check in with me.';
+      if (!d) return none('No date', 'Contract or insurance end', 'Pick the end date.');
+      v.check = 'the end date and price on your latest renewal letter.';
+      var act = add(d, -30);
+      if (act >= today) {
+        due(act, 'Compare before your contract ends', 'It ends ' + plain(d) + '. This is 30 days before.', act);
+        v.last = d; // the compare day can pass: the contract end cannot
+        v.event = 'Contract or insurance ends ' + plain(d) + ': compare now';
+        v.again = 'Contract or insurance: check the end date and price';
+        // The compare date is only our suggestion, so never call it the last day.
+        var wait = Math.round((ms(act) - ms(today)) / DAY);
+        v.big = wait ? 'Compare in ' + wait + (wait === 1 ? ' day' : ' days') : 'Compare today';
+      } else {
+        v.note = true;
+        due(d, 'Your contract ends', d < today ? 'It has ended. Check if it renewed, and at what price.' : 'Under 30 days away: compare now.', act);
+      }
+      return v;
+    }
+    // returns
+    got = val('dr-got'); told = val('dr-told'); win = days('dr-window', 730);
+    if (st.how === 'online' && win && win <= 14) v.note = true; // may be the first digit of a longer number
+    if (told > today) told = ''; // not told yet: the message beside the box says so
+    v.check = 'whether this return is still open, and the shop\u2019s own terms.';
+    v.link = '/guides/return-refund-deadlines/'; v.linkText = 'Get your return sorted';
+    v.prompt = 'Find the order email, tell me when it was delivered and how this shop takes returns. Do not send anything. Check in with me.';
+    if (!got) return none('No date', 'Return', 'Pick the date you got it.');
+    if (got > today) return none('Not yet', 'That date is in the future', 'Pick the day it arrived.');
+    var order = 'Hello,\n\nOrder number: [add it]\nReceived: ' + (st.mine.ret ? plain(got) : '[add the date]') + '\n\n';
+    if (st.how === 'faulty') {
+      v.source = 'https://www.legislation.gov.uk/ukpga/2015/15/section/22';
+      v.message = order + 'The item is faulty: [say what is wrong]. I am rejecting it under the Consumer Rights Act 2015 and asking for a refund.\n\nThank you.';
+      due(add(got, 30), 'Reject faulty goods', '30 days for most goods, less if they go off sooner.', add(got, 23));
+      if (v.date < today) { v.detail = 'The 30 days have gone. You can still ask for a repair or replacement.'; v.message = order + 'The item is faulty: [say what is wrong]. Please repair or replace it.\n\nThank you.'; }
+      return v;
+    }
+    if (st.how === 'custom') return none('No right', 'Left out of the 14 days', 'Custom or fresh goods, opened sealed hygiene items, audio, video or software, magazines, dated bookings and public auctions you could attend. Faulty? Tap “Faulty”.');
+    if (st.how === 'shop') {
+      if (!win) return none('No legal right', 'Change of mind in a shop', 'The law gives none. If the shop offers it, type its days above, 1 to 730.');
+      v.message = order + 'I would like to return this under your ' + win + '-day returns policy. I have my receipt.\n\nThank you.';
+      due(add(got, win), 'Return it to the shop', 'The shop’s own rule, not the law. Check the receipt.', add(got, win - 3));
+      if (v.date < today) { v.detail = 'The shop’s days have gone. It is up to the shop now.'; v.message = ''; }
+      return v;
+    }
+    v.source = 'https://www.legislation.gov.uk/uksi/2013/3134/regulation/30/made';
+    v.longer = true;
+    v.message = order + 'I am cancelling this order and would like a refund. Please tell me how to send it back.\n\nThank you.';
+    var last = add(got, 14);
+    // Regulation 31(3): at the very longest, 12 months after the usual 14 days.
+    var longest = addMonths(last, 12);
+    function ended() {
+      v.longer = false;
+      return none('Ended', 'The right to cancel has ended', 'At the longest it ran 12 months past the usual 14 days, to ' + plain(longest) + '. Faulty? Tap “Faulty”.');
+    }
+    function shopRule() {
+      if ((told || today) > longest) v.longer = false;
+      due(add(got, win), 'Return it to the shop', 'The shop’s ' + win + ' days, not the law. Check its terms.', add(got, win - 3));
+      v.source = ''; if (v.date < today) v.message = '';
+      return v;
+    }
+    if (told) {
+      v.message = '';
+      if (told < got) return none('Check', 'Check the dates', 'You told the shop before it arrived: check both dates.');
+      if (told > longest) return win > 14 ? shopRule() : ended();
+      if (told > last) return win > 14 ? shopRule() : none('Check', 'Told after 14 days', 'That is after the usual 14 days. Ask the shop, and see below.');
+      v.source = 'https://www.legislation.gov.uk/uksi/2013/3134/regulation/35/made';
+      due(add(told, 14), 'Send your return back', '14 days from the day you told the shop.', add(told, 11));
+      if (v.date < today) v.detail = 'The 14 days to send it back have gone. Contact the shop now.';
+      return v;
+    }
+    if (last < today && win > 14) return shopRule();
+    if (longest < today) return ended();
+    if (last < today) {
+      var letter = v.message;
+      none('Check', 'The usual 14 days have gone', 'You may still have time: see below. Or tap “Faulty” if it is broken.');
+      v.message = letter; return v;
+    }
+    due(last, 'Tell the shop you’re returning it', 'Then 14 days to send it back.' + (win > 14 ? ' Shop’s own days end ' + plain(add(got, win)) + '.' : ''), add(got, 11));
+    return v;
+  }
+
+  // Said right under the box: the date these days give is otherwise only in the full answer, far below. (In a shop,
+  // it is the main date, so the short answer already shows it.)
+  function windowNote() {
+    var win = days('dr-window', 730), got = val('dr-got'), end;
+    if (!win || st.how !== 'online') return '';
+    if (!got || got > today) return 'Check the date you got it, above.';
+    if (win <= 14) return 'Not longer than your legal 14 days, so nothing changes.';
+    end = add(got, win);
+    return (st.mine.ret ? '' : 'Example: ') + 'Shop’s own days ' + (end < today ? 'ended ' : 'end ') + plain(end) + '.';
+  }
+  // Where the chosen operator says how long you have to claim.
+  function opPage() {
+    var o = OPS.filter(function (x) { return x.id === st.op; })[0];
+    if (o && o.url) return { url: o.url, text: o.name + ': Delay Repay ' + (o.id === 'greateranglia' ? 'claim form' : 'page') };
+    return { url: RAIL, text: 'National Rail: find ' + (o ? o.name + '’s' : 'your operator’s') + ' page' };
+  }
+  function link(p, href, text) {
+    // The same link is kept while it changes: a tap that starts on it must end on it to count.
+    var a = p.querySelector('a');
+    if (!href) { p.textContent = ''; return; }
+    if (!a) { a = document.createElement('a'); p.appendChild(a); }
+    a.href = href; a.textContent = text; a.removeAttribute('target'); a.removeAttribute('rel');
+    // My own date is not saved, so leaving in the same tab would lose what was typed.
+    if (/^https:/.test(href) || st.tab === 'own') { a.target = '_blank'; a.rel = 'noopener'; }
+  }
+  function press(sel, fn) { all(sel).forEach(function (b) { b.setAttribute('aria-pressed', String(!!fn(b.dataset))); }); }
+  function render() {
+    clearTimeout(wait); wait = 0;
+    if (st.tab === 'nat') st.rep = 0; // a national date happens once
+    var v = st.tab === 'nat' ? national() : own();
+    press('[data-tab]', function (d) { return d.tab === st.tab; });
+    press('button.dr-d', function (d) { return d.id === st.id; });
+    all('button.dr-d').forEach(function (b) { b.hidden = !live().some(function (r) { return r.id === b.dataset.id; }); });
+    press('[data-type]', function (d) { return d.type === st.type; });
+    press('[data-how]', function (d) { return d.how === st.how; });
+    press('[data-rep]', function (d) { return +d.rep === st.rep; });
+    all('li[data-until]').forEach(function (li) { li.hidden = li.dataset.until < today; });
+    $('dr-none').hidden = live().length > 0;
+    all('[data-hows]').forEach(function (p) { p.hidden = p.dataset.hows.split(' ').indexOf(st.how) < 0; });
+    $('dr-other').hidden = st.op === 'gwr' || st.op === 'avanti';
+    link($('dr-oplink'), opPage().url, opPage().text);
+    check();
+    var note = windowNote(); if ($('dr-window-note').textContent !== note) $('dr-window-note').textContent = note;
+    all('[data-for]').forEach(function (p) { p.hidden = p.dataset.for !== st.type; });
+    $('dr-nat').hidden = st.tab !== 'nat'; $('dr-own').hidden = st.tab !== 'own';
+    $('dr-ex').textContent = v.label; $('dr-big').textContent = v.big; $('dr-title').textContent = v.title;
+    $('dr-date').textContent = v.date ? nice(v.date) : ''; $('dr-date').hidden = !v.date;
+    $('dr-detail').textContent = v.detail || '';
+    link($('dr-next'), v.link, v.linkText);
+    link($('dr-next2'), v.link2, v.linkText2); $('dr-next2').hidden = !v.link2;
+    $('dr-longer').hidden = !(st.tab === 'own' && v.longer);
+    // The short answer stays on screen beside the fields, which push the full one below the fold.
+    $('dr-short').hidden = st.tab !== 'own';
+    $('dr-sbig').textContent = v.big;
+    $('dr-ssub').textContent = (st.mine[st.type] || !v.date ? '' : 'Example: ') + (v.date ? nice(v.date) : v.title);
+    var on = !!v.date && v.date >= today;
+    $('dr-cal').hidden = !on; $('dr-again').hidden = !on; $('dr-reps').hidden = st.tab === 'nat';
+    if (on) {
+      var when = remindOn(v.remind, v.last || v.date, today, rung());
+      var ev = { on: when, title: st.rep ? v.again || (st.tab === 'own' ? v.title : v.event) : v.event, rule: rrule(when, st.rep),
+        text: (st.rep ? 'First date: ' + plain(v.date) + '. Later repeats have their own dates.\nEach time, check: ' + (v.check || 'the next date on the page linked below.') : 'Date: ' + plain(v.date)) + '\n\nAsk your assistant: ' + v.prompt + '\n\nMore: ' + (v.link.charAt(0) === '/' ? SITE + v.link : v.link) + (v.link2 ? '\n' + v.linkText2 + ': ' + SITE + v.link2 : '') +
+          (v.source && v.source !== v.link ? '\nRule: ' + v.source : '') + '\nDays left: ' + PAGE };
+      if (blob) URL.revokeObjectURL(blob);
+      blob = URL.createObjectURL(new Blob([ics(ev)], { type: 'text/calendar;charset=utf-8' }));
+      $('dr-ics').href = blob;
+      $('dr-gcal').href = google(ev);
+      $('dr-today').hidden = when !== today;
+      $('dr-today').textContent = 'This reminder is for today' + (rung() ? ' and will not alert: 9am has passed. Do it now.' : '. It alerts at 9am.');
+      $('dr-when').textContent = 'Reminder: ' + plain(when).replace(/([A-Z][a-z]{2})[a-z]*/, '$1') + (st.rep === 1 ? ', monthly.' : st.rep === 3 ? ', every 3 months.' : st.rep === 12 ? ', yearly.' : '.');
+    }
+    var msg = (st.tab === 'own' && st.type === 'ret' && v.message) || '';
+    $('dr-msg').hidden = !msg;
+    if ($('dr-letter').textContent !== msg) { $('dr-letter').textContent = msg; $('dr-copied').textContent = ''; $('dr-copy').textContent = 'Copy message'; }
+  }
+
+  document.querySelector('.dr-card').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    var d = b.dataset;
+    if (d.tab) { st.tab = d.tab; st.rep = 0; }
+    else if (b.classList.contains('dr-d')) { st.id = d.id; st.rep = 0; }
+    else if (d.type) { st.type = d.type; st.rep = 0; }
+    else if (d.how) st.how = d.how;
+    else if (d.rep !== undefined) st.rep = +d.rep;
+    else return;
+    render();
+  });
+  ['input', 'change'].forEach(function (t) {
+    $('dr-own').addEventListener(t, function (e) { if (e.target.id && e.target.id.indexOf('dr-') === 0) { if (KEY[e.target.id]) st.mine[KEY[e.target.id]] = true; typed(); } });
+  });
+  $('dr-own').addEventListener('focusout', settle);
+  // Phones can leave the box focused when a button is tapped: catch up first, so the tap uses what was typed.
+  document.querySelector('.dr-card').addEventListener('pointerdown', settle, true);
+  $('dr-copy').addEventListener('click', function () {
+    var btn = this, text = $('dr-letter').textContent;
+    function no() {
+      var r = document.createRange(); r.selectNodeContents($('dr-letter'));
+      var s = root.getSelection(); s.removeAllRanges(); s.addRange(r);
+      $('dr-copied').textContent = 'Selected: press and hold to copy.';
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { btn.textContent = 'Copied'; $('dr-copied').textContent = 'Fill in the [gaps], then send it to the shop.'; }, no); else no();
+  });
+  $('dr-reset').addEventListener('click', function () { start(); if (picker) picker.set('gwr', null, 'initial'); render(); });
+  // The short answer sticks just under the site header, so it is never hidden behind it.
+  function headerHeight() {
+    var h = document.querySelector('.lti-h');
+    document.documentElement.style.setProperty('--dr-hdr', (h ? Math.round(h.getBoundingClientRect().height) : 0) + 'px');
+  }
+  headerHeight(); root.addEventListener('resize', headerHeight); root.addEventListener('load', headerHeight);
+  start();
+  if (root.LTIPicker) picker = root.LTIPicker.mount($('dr-op'), {
+    label: 'Train operator', topTiles: ['gwr', 'avanti'], notSure: 'Not sure', initial: { id: 'gwr' },
+    items: [{ id: 'gwr', name: 'GWR', aliases: ['great western', 'great western railway', 'first great western'] }, { id: 'avanti', name: 'Avanti', aliases: ['avanti west coast'] }].concat(OPS),
+    onPick: function (item, child, how) { if (how === 'initial' || how === 'clear') return; /* “Change”: keep the last answer until a new pick */ st.op = item ? item.id : ''; render(); }
+  });
+  render();
+  // In-app browsers often do nothing with a calendar file, so say so right by the button.
+  if (/FBAN|FBAV|Instagram|TikTok|musical_ly|BytedanceWebview|LinkedInApp|Twitter|; wv\)/i.test(navigator.userAgent))
+    $('dr-cal').insertBefore($('dr-inapp'), $('dr-cal').firstChild);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) { today = ukDay(); render(); } // a new day, or 9am has passed
+  });
+})(this);
+
+</script>
+<script>
+/* Only for this saved copy: a link you tap opens the page on lefttoit.com. Nothing runs until you tap. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="/"]');
+  if (a) a.href = 'https://lefttoit.com' + a.getAttribute('href');
+}, true);
+</script>
+</body>
+</html>

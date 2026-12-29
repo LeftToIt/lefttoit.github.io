@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<!--
+  Last day to claim: train, flight, parcel and more. A copy from Left To It, saved 29 December 2026.
+
+  WHAT THIS IS
+  The working part of https://lefttoit.com/claim-deadline/ in one file. The code that works out
+  your answer is the same, line for line. We left out the menu, the pictures,
+  the visit counter and any paid link.
+
+  HOW TO CHECK IT IS PRIVATE
+  1. Turn off your internet. Open this file. It still works.
+  2. Look at the line below that says Content-Security-Policy. The words
+     connect-src 'none' tell your browser to refuse any background send.
+  3. Give this file to an AI assistant you trust. Ask: "Does this file send
+     what I type anywhere?"
+
+  A link you tap still opens a website, as any link does.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://lefttoit.com/claim-deadline/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Last day to claim: train, flight, parcel and more (saved copy) | Left To It</title>
+<style>
+html{-webkit-tap-highlight-color:transparent}
+body{background:#FFD23F;color:#17161C;font:500 17px/1.45 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);margin:0}
+main.cd:has(:is(input,select,textarea):focus){overflow-anchor:none}
+main.cd{max-width:620px;margin:0 auto;padding:8px 16px 56px;box-sizing:border-box}
+html body main [hidden][hidden][hidden][hidden]{display:none!important}
+.cd .cd-err{color:#B3261A;font-size:14px;font-weight:800;margin:6px 0 0}
+.cd h1{font:800 clamp(30px,7vw,52px)/1.08 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);margin:4px 0 12px}
+.cd h2{font:800 24px/1.15 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);margin:24px 0 8px}
+.cd h3{font-size:19px;margin:0 0 4px}
+.cd p{margin:0 0 8px}
+.cd a{color:inherit}
+.cd-res{background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#fff;border-radius:18px;padding:14px 16px 16px;margin:0 0 14px}
+.cd-res .cd-for{font-size:14px;margin:0 0 4px}
+.cd-res .cd-lead{font-weight:800;min-height:2.9em;display:flex;align-items:flex-end}
+.cd-res .cd-big{font:900 27px/1.1 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);color:#FFD23F;margin:0 0 6px;white-space:nowrap;font-variant-numeric:tabular-nums}
+#cd-text{min-height:2.9em}
+.cd-about{margin:0 0 8px;font-size:16px}
+.cd-about ul{margin:0 0 8px;padding-left:20px}
+.cd-about :is(ul,p):empty{display:none}
+.cd-about li{margin:0 0 6px}
+.cd #cd-src{display:inline-flex;align-items:center;min-height:44px}
+.cd .cd-sh{display:flex;margin:0 0 16px}
+.cd .cd-sh .cd-btn{flex:1}
+html body main .cd-bar{margin:12px 0 0;padding:8px 12px;border-radius:14px;background-color:#2E2B38;color:#fff;font-size:14px;line-height:1.3;text-align:center;white-space:nowrap}
+html body main .cd-bar.stick{position:sticky;bottom:8px;z-index:5}
+.cd-bar :is(span,b){display:block}
+.cd-bar b{color:#FFD23F;font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
+.cd .cd-field input{scroll-margin:80px 0 96px}
+.cd-acts{display:flex;gap:8px;margin:10px 0 0!important;padding-bottom:4px}
+.cd-said{font-size:14px;margin:0 0 16px!important;overflow-wrap:anywhere}
+.cd-said:empty{display:none}
+.cd-card{background:#fff;border:2px solid #17161C;border-radius:22px;box-shadow:0 5px 0 #17161C;padding:10px 12px 14px;margin:0 0 20px}
+.cd-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.cd-top p{flex:1;min-width:0;margin:0;font-size:14px;line-height:1.3;font-weight:700}
+.cd .cd-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#FFD23F;font-size:22px;line-height:1;cursor:pointer}
+.cd-row{border:0;margin:8px 0 0;padding:0;min-width:0}
+.cd-row legend, .cd-field label{display:block;font-weight:800;font-size:15px;padding:0;margin:0 0 6px}
+.cd-opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding-bottom:5px}
+.cd-two .cd-opts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cd-field{margin:8px 0 0}
+.cd .cd-field input{width:100%;min-height:48px;box-sizing:border-box;border:2px solid #17161C;border-radius:14px;padding:8px 12px;background:#fff;color:#17161C;font:600 16px var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif)}
+html body main .cd-chip, html body main .cd-btn{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;padding:6px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,"Plus Jakarta Sans",system-ui,sans-serif);color:#17161C;text-decoration:none;cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C}
+html body main .cd-chip[aria-pressed=true], html body main .cd-btn.dk{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F}
+html body main .cd-acts .cd-btn{flex:1 1 0;min-width:0}
+html body main :is(.cd-chip,.cd-btn,.lti-reset):active{transform:translateY(3px)}
+.cd :is(button,a,summary,input):focus-visible{outline:3px solid #17161C;outline-offset:3px}
+.cd .cd-res a:focus-visible{outline-color:#FFD23F}
+html body main .cd-field [aria-invalid=true]{border-color:#B3261A}
+.cd .cd-priv, .cd .cd-small{font-size:14px}
+.cd .cd-priv{margin:12px 0 0}
+.cd-fold{border-top:2px solid #17161C;padding:4px 0}
+.cd-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
+.cd-fold li{margin:0 0 8px}
+@media(max-width:340px){
+html body main .cd-chip{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){
+.cd *{transition:none!important}
+}
+:root{--lti-y:#FFD23F;--lti-ink:#17161C;--lti-card:#FFFFFF;--lti-cream:#FFF5CF;--lti-dim:#F5C22B;--lti-soft:#4D4000;--lti-brake:#B3261A;
+ --lti-disp:"Plus Jakarta Sans","Arial Narrow",Impact,sans-serif;--lti-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--lti-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+ --lti-w:1180px;--lti-pad:clamp(16px,4vw,40px)}
+html{scroll-padding-top:84px}
+@media(max-width:900px){
+html{scroll-padding-top:116px}
+}
+:root{--lti-ease:cubic-bezier(.2,.8,.2,1);--lti-fast:150ms;--lti-med:220ms}
+html{-webkit-tap-highlight-color:transparent}
+::view-transition-old(root), ::view-transition-new(root){animation-duration:180ms;animation-timing-function:var(--lti-ease)}
+main a, main button, main summary{transition:background-color var(--lti-fast) var(--lti-ease),color var(--lti-fast) var(--lti-ease),border-color var(--lti-fast) var(--lti-ease),box-shadow var(--lti-fast) var(--lti-ease),transform var(--lti-fast) var(--lti-ease),opacity var(--lti-fast) var(--lti-ease)}
+.copy, main button{touch-action:manipulation}
+.copy:active, main button:active{transform:scale(.96)}
+:root{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow-y:clip;transition:block-size var(--lti-med) var(--lti-ease),content-visibility var(--lti-med) allow-discrete}
+details[open]::details-content{block-size:auto}
+summary::after, summary::marker{transition:transform var(--lti-med) var(--lti-ease)}
+main :focus-visible{transition:outline-offset var(--lti-fast) var(--lti-ease)}
+@media (prefers-reduced-motion:reduce){
+*, *::before, *::after, ::details-content{transition-duration:0s !important;animation-duration:0s !important;animation-iteration-count:1 !important}
+main button:active{transform:none}
+}
+:root{color-scheme:only light}
+@media(max-width:600px){
+main:not(:has(.lti-goal)):has(>p.lead+.lti-mf+.copy,>p.lead+.lti-mf+p+.copy)>p.lead{display:block}
+main:has(>.lti-adnote)>h1{font-size:clamp(28px,8vw,36px)}
+main:has(>.lti-adnote)>.lead{font-size:17px;line-height:1.35}
+}
+main .copy button{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:44px}
+.lti-tl{position:relative;margin:8px 0 24px}
+.lti-steps{list-style:none;margin:0;padding:0 0 0 30px;position:relative}
+.lti-steps::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:3px;border-radius:2px;background:rgba(0,0,0,.18)}
+.lti-step{position:relative;margin:0 0 22px}
+.lti-step::before{content:"";position:absolute;box-sizing:border-box;left:-28px;top:6px;width:16px;height:16px;border-radius:50%;background:#FFD23F;border:3px solid #17161C;z-index:2}
+.lti-step.in::before, html:not(.lti-tljs) .lti-step::before{background:#2E2B38}
+.lti-step h3{font:800 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 10px;letter-spacing:-.3px}
+@media(max-width:600px){
+.lti-steps{padding-left:26px}
+.lti-steps::before{left:7px}
+.lti-step::before{left:-26px}
+}
+html body main .copy .bar button{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  color:#17161C;text-decoration:none;font-family:Plus Jakarta Sans,system-ui,sans-serif;font-weight:800;border:0;border-radius:16px;min-height:44px;
+  padding:10px 16px;box-sizing:border-box;cursor:pointer;line-height:1.15;vertical-align:middle;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  transition:transform .12s,box-shadow .12s;margin-bottom:5px}
+html body main .copy .bar button::after{content:"";position:absolute;left:10%;right:10%;top:4px;height:40%;border-radius:999px;
+  background:none;pointer-events:none}
+html body main .copy .bar button:active{transform:translateY(4px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+@media (prefers-reduced-motion:reduce){
+html body main a, html body main button{transition:none}
+}
+html body main .copy .bar button{font-size:15px}
+html body main button.copy, html body main button.try{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;
+  padding:10px 16px;font-weight:800;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
+  margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main button.copy:active, html body main button.try:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
+html body main button[data-set]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;margin-bottom:8px}
+html body main button[data-set][aria-pressed="true"]{--c:#2E2B38;--c2:#5c5c5c;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main details.help{background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-bottom:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:10px 0!important}
+html body main details.help>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.help>summary::-webkit-details-marker{display:none}
+html body main details.help>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.help[open]>summary::after{content:"\2212"}
+html body main details.help[open]{padding-bottom:14px!important}
+@media (scripting:none){
+html body main :is(button.lti-prompt-all,.copy .bar button,button[data-lti-copy]):not(#_){display:none!important}
+}
+html body main a.g{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;border:0!important;color:#17161C!important;text-decoration:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;border-radius:18px!important;margin-bottom:10px}
+html body main .lti-gbox{background-image:linear-gradient(#2E2B38,#2E2B38)!important;
+  box-shadow:inset 0 0 0 3px #17161C,0 5px 0 #17161C!important}
+[id]{scroll-margin-top:calc(var(--lti-hdr,64px) + 16px)}
+html body main .lti-gbox, html body .lti-gbox{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+html body{font-family:var(--lti-sans);background-color:var(--lti-y);margin:0}
+html body main h1{font-family:var(--lti-sans)!important;font-weight:800!important;text-transform:none!important;letter-spacing:-.02em!important;
+  font-size:clamp(30px,2.4vw + 21px,52px)!important;line-height:1.08!important}
+html body main h2{text-transform:none!important}
+html body main details:not(.lti-showall)>summary{display:flex!important;align-items:center;
+  justify-content:space-between;gap:12px;min-height:44px;list-style:none!important;cursor:pointer;font-weight:800}
+html body main details:not(.lti-showall)>summary::-webkit-details-marker{display:none}
+html body main details:not(.lti-showall)>summary::after{content:"+"!important;display:block!important;
+  flex:none;margin-left:auto;width:24px;text-align:center;font:800 26px/1 var(--lti-sans)!important;position:static!important;transform:none!important;
+  border:0!important;background:none!important;box-shadow:none!important;height:auto!important}
+html body main details:not(.lti-showall)[open]>summary::after{content:"\2212"!important}
+html body main input:is([type=text],[type=number],[type=email],[type=tel],[type=month],:not([type])):not([role=combobox]):not(#pmx):not([inputmode=numeric][min="1"][max="90"]){-webkit-appearance:none!important;appearance:none!important;border:2px solid #17161C!important;border-radius:14px!important;color:#17161C!important;
+  font:600 17px/1.2 var(--lti-sans)!important;min-height:48px;padding:10px 12px!important;box-sizing:border-box}
+html body main a.g{--c:#2E2B38!important;--c2:#2E2B38!important;--c3:#17161C!important;
+ background:linear-gradient(#2E2B38,#2E2B38) #2E2B38!important;
+ color:#FFD23F!important;border:0!important;border-radius:18px!important;
+ box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important}
+html body main a.g span:not(.chip){color:#f2f2f2!important}
+html body main a.g b, html body main a.g h2, html body main a.g h3{color:#FFD23F!important}
+html body main a.g:focus-visible{outline:3px solid #17161C!important;outline-offset:3px}
+html body main .lti-reset{margin:0;width:48px;height:48px;border:0;border-radius:50%;cursor:pointer;color:#FFD23F;flex:none;
+  display:inline-flex;align-items:center;justify-content:center;font:800 22px/1 var(--lti-sans);padding:0;
+  background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;-webkit-tap-highlight-color:transparent}
+html body main .lti-reset:active{transform:translateY(3px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+:where(main a:not([class])){color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+html body main :is(.ez-act,.bar,.lti-next,.lr-row,.lti-codebar){align-items:center}
+html body main a.g b{text-transform:none!important}
+html body main :is(.copy,.promptbox,.ag-prompt,pre)+:is(button.copy,button.ag-btn){margin-top:14px!important}
+html body main p.next.next{display:block!important;line-height:1.9}
+html body main p.next.next>a{display:inline-flex!important;width:auto!important;margin:2px 4px 10px!important;vertical-align:middle}
+html body main p.next.next{margin-bottom:20px}
+html body main details>summary:has(>b:first-child){justify-content:flex-start!important;gap:4px}
+html body main details>summary:has(>b:first-child)::after{margin-left:auto!important}
+html body main :is(.copy,.lti-action)+p{margin-top:16px!important}
+html body main :is(.three3,.three){gap:12px!important}
+html body main :is(input,select)+p.private{margin-top:14px!important}
+html body main :is(.size,.how,.checks) span.t{padding-left:7px!important;padding-right:7px!important}
+html body main :is(a.l,div.l){margin-bottom:12px}
+html body main p:has(+.card.faq){margin-bottom:18px!important}
+html body main input[name=need_custom]{margin-right:8px}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{display:block}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{font:700 16px/1.28 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 4px}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto!important}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{display:block}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{font:700 16px/1.28 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 4px}
+}
+html body main :is(p,li,dd,blockquote){overflow-wrap:break-word}
+html body main :is(.lti-ai-opens,.lti-ai-br)[hidden]{display:none!important}
+html:root body main :is(.lti-ai-chip.lti-ai-chip,.pmkind.pmkind,.hq-who.hq-who)[data-kind][aria-pressed]::before{content:none!important}
+@media(max-width:350px){
+html:root body main :is(.pmkinds,.hq-whos){display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+}
+:root{--hl-ink:#17161C;--hl-slate:#2E2B38;--hl-slate2:#3D394A;--hl-sun:#FFD23F;--hl-cream:#FFF5CF;--hl-tile:#FFECAA;--hl-on:#F4EDD6;--hl-soft:#3A3000;--hl-ring:inset 0 0 0 2.5px var(--hl-ink);--hl-lip:0 4px 0 var(--hl-ink);--hl-spring:cubic-bezier(.34,1.56,.64,1);
+--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.95'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip):not(.black,.next,.lti-gbox,.lti-gbox *){background:var(--hl-cream);border:3px solid var(--hl-ink)!important;border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.ac-res,.lti-panel,.lti-ask,.hq-out,.card.black,.card.next){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main .lti-gbox:is(.card,.hq-out,.lti-ask,.lti-panel){box-shadow:0 5px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ghost,.lti-prompt-all,.lti-v2task,a.g,.lti-showall>summary,.hq-share,button.showall):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-tile),var(--hl-tile))!important;color:var(--hl-ink)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g) :is(b,span,em):not(.chip){color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a){transition:transform .22s var(--hl-spring),box-shadow .12s}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a):active{transform:translateY(3px);transition-duration:.05s}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{content:""!important;box-sizing:border-box;flex:none;width:34px!important;height:34px!important;margin:0 2px 4px auto!important;border-radius:50%;box-shadow:var(--hl-ring),0 3px 0 var(--hl-ink)!important;transform:none!important;rotate:none;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M17 11.500v11M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))[open]>summary::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main :is(.card,.lti-v2card,.lti-gbox,.lti-ask){--fold:var(--hl-sun)}
+html :is(body,#hl#hl) main details>summary>span[aria-hidden=true]:last-child:not(.lti-ico){display:none}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.dr-top,.lti-receipt,.lv-bar,.wn-row,div.l,table.static){background-color:var(--hl-cream)}
+html :is(body,#hl#hl) main a.l:not(:hover):not(:active){background-color:var(--hl-cream)}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.lv-bar,.pmacts,.sl-acts){box-shadow:0 -3px 0 var(--hl-ink)}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main *{transition:none!important}
+}
+:root{--hl-tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.ac-chip,.copy .bar button,.lti-copy,.lti-ghost,.lti-prompt-all,.lti-next a,.lti-ai-chip,nav.lti-onpage a,.lti-showall>summary,button.showall,.hq-share,button[type=submit]):not(#hl){border-radius:999px!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g):not(#hl){border-radius:18px}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.lti-copy,.lti-next a:first-of-type):not(.lti-ghost,.lti-reset,[aria-pressed],[aria-current],.on,.is-on,#hl){background:var(--hl-gl),linear-gradient(var(--hl-sun),var(--hl-sun))!important;color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip,.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.lti-ai-rows):not(.black,.next,.lti-gbox,.lti-gbox *){background-color:#fff}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{--fold:var(--hl-sun);width:25px!important;height:25px!important;box-shadow:var(--hl-ring),0 2px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ai-chip,.ac-chip,.btn)[aria-pressed=true]:not(:where(#energy-house *))::before{content:"";flex:none;display:inline-block;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is([class*="-chip"],.pmbtn,.pick,.size,.sl-btn,.ltp-tile,.how button,.opts button):is([aria-pressed=true],[aria-checked=true]):not(.lti-ai-chip,.ac-chip,:where(#energy-house *))::before{content:"";flex:none;display:inline-block;position:static;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is(.dk,.sl-dark,button.copy,.go,.lti-freetools a.lti-bk,.cd-btn,.wm-btn,button.lti-share.lti-bk):not([aria-pressed=true],[aria-current],.on,.is-on,:where(#energy-house *)) :is(b,span,em,small,i):not(.chip){color:var(--hl-ink)!important}
+:root{--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(7 3.5) scale(.773)' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(button,a,label,summary):is([aria-pressed=true],[aria-checked=true],.on):not(:where(#energy-house *)){animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main details[open]:not(:where(#energy-house *))>summary::after{animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main :is(input,textarea):not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :focus-visible:not(:where(#energy-house *)){outline:3px solid var(--hl-ink);outline-offset:4px}
+html :is(body,#hl#hl) main :is(.lti-gbox,.lti-ask,.ac-res,.card.black,.card.next) :focus-visible:not(:where(#energy-house *)){outline-color:var(--hl-sun)}
+html :is(body,#hl#hl) main :is([class$="-opts"],.opts,.dr-grid,.dr-row,.tregs,.ltp-row,.hq-wants,.hq-list,.pmtasks,.pmgrps,.pmwhos,.tabs.routes,.sizes,.how,.sl-whos,.sl-by,.wn-nets):not(:where(#energy-house *)){row-gap:14px!important}
+html :is(body,#hl#hl) main :is(.ac-res,.rx-res){margin-bottom:23px}
+html :is(body,#hl#hl) main :is(.hq-reset,.lv-round):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+:root{--hl-knob:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 13' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/svg%3E");
+--hl-ticked:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFD23F' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+--hl-plus:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%2317161C' stroke-width='3.6' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;height:48px;margin:0;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;cursor:pointer;touch-action:pan-y;--hl-at:var(--p,var(--at,0%))}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-runnable-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-progress{background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;box-sizing:border-box;width:36px;height:36px;margin-top:-12px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-thumb{box-sizing:border-box;width:36px;height:36px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-webkit-slider-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-moz-range-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:-2px;border-radius:14px}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-webkit-slider-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-moz-range-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;box-sizing:border-box;flex:none;width:30px;height:30px;min-height:0;margin:0 12px 3px 0;padding:0;border:2.5px solid var(--hl-ink);border-radius:10px;background:#fff;box-shadow:0 3px 0 var(--hl-ink);vertical-align:middle;cursor:pointer}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)){border-radius:50%}
+html :is(body,#hl#hl) main input[type=checkbox]:not(:where(#energy-house *)):checked{background:var(--hl-ticked) center/20px 20px no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)):checked{background:radial-gradient(circle,var(--hl-sun) 5.5px,transparent 6px) center/100% 100% no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main label:has(>input:is([type=checkbox],[type=radio])):not(:where(#energy-house *)){cursor:pointer;min-height:44px;gap:0}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *),[role=combobox]){border:2.5px solid var(--hl-ink)!important;border-radius:14px;background-color:var(--hl-cream)!important;color:var(--hl-ink);min-height:48px;font-weight:700}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main input:not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :is(select,input:not([type=range])):not(:where(#energy-house *)):disabled{border-style:dashed!important;background-color:transparent!important;box-shadow:none!important;color:#544500;cursor:default;-webkit-text-fill-color:currentColor;opacity:1}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled{cursor:default}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-runnable-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main :is(.lti-gbox,.black,.lti-ask) :is(input,select):focus-visible{outline-color:var(--hl-sun)}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main input{animation:none!important}
+html :is(body,#hl#hl) main input[type=range]::-webkit-slider-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-webkit-slider-thumb{transform:none!important}
+html :is(body,#hl#hl) main input[type=range]::-moz-range-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-moz-range-thumb{transform:none!important}
+}
+html :is(body,#hl#hl) main :is(.btn.trs,.rx-reset):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl){gap:6px}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl):not(#hm){gap:8px}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main:not(.lti):not(:where(.eh-main)){max-width:1140px!important;width:auto;padding-left:20px!important;padding-right:20px!important;box-sizing:border-box;margin-left:auto!important;margin-right:auto!important}
+html :is(body,#hl#hl) main .below{max-width:none!important}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page){display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(11,auto) 1fr;column-gap:28px;align-items:start}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>*{grid-column:1/-1;min-width:0}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(p,h1,ul,ol,.lti-mf):not(.lti-tl~*,.sk-fold~*,.sk-group~*,.lti-ask~*,section~*){grid-column:1/span 3}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(.lti-ask,.lti-follow-box,.card.ad,.lti-facts,a.g){grid-column:span 3;align-self:stretch}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(14,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>:is(h1,.lti-next){grid-column:1/-1}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>h1+*{grid-column:1;grid-row:2/span 14}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto) 1fr;column-gap:44px;align-items:start}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>:first-child{grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .below{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main .below>*{min-width:0;grid-column:1/-1}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure)){grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main:has(>.ez), html :is(body,#hl#hl) main>div:has(>.ez){display:flex;flex-wrap:wrap;column-gap:24px;align-items:stretch}
+html :is(body,#hl#hl) main:has(>.ez)>*, html :is(body,#hl#hl) main>div:has(>.ez)>*{flex:1 1 100%;min-width:0}
+html :is(body,#hl#hl) main:has(>.codebox){display:flex;flex-wrap:wrap;column-gap:28px;align-items:flex-start}
+html :is(body,#hl#hl) main:has(>.codebox)>*{flex:1 1 100%;min-width:0;box-sizing:border-box}
+html :is(body,#hl#hl) main:has(>.rx-res){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(12,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:has(>.rx-res)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>.rx-res)>:is(h1,.lti-next){grid-column:1/-1}
+}
+main .copy .bar>span, main p.private, main label.label, main .kind, main fieldset>legend{font-size:14px!important}
+html :is(body,#hl#hl) main>h2, html :is(body,#hl#hl) main section>h2{margin-bottom:16px}
+html :is(body,#hl#hl) main details+h2, html :is(body,#hl#hl) main details+:is(section,div)>h2:first-child{margin-top:32px}
+[data-pic]{display:block;background:#FFECAA;overflow:hidden;line-height:0;flex:none}
+.lti-picht>:last-child{margin-bottom:0}
+html :is(body,#hl#hl) main .lti-picht>h1+p{margin-top:8px}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main>.lti-pich:not(#hl){grid-column:1/-1!important;max-width:none}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>.lti-pich+*{grid-column:1;grid-row:2/span 14}
+.lti-pich{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:36px;align-items:center;margin-bottom:20px}
+}
+
+/* Only for this saved copy */
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0}
+main{max-width:760px!important;margin:0 auto!important;padding:16px!important}
+main .lti-pich{margin-bottom:14px}
+.copy-note{background:#17161C;color:#fff;padding:14px 16px;font:600 16px/1.45 system-ui,sans-serif}
+.copy-note div{max-width:728px;margin:auto}.copy-note a{color:#FFD23F}.copy-note p{margin:4px 0 0;font-weight:400}
+[id$="-share"],.lti-toonpause,.lti-picp,#results-json{display:none!important}
+</style>
+</head>
+<body>
+<div class="copy-note"><div>Your own copy. It works with the internet off.<p>Saved 29 December 2026. Rules and prices change: <a href="https://lefttoit.com/claim-deadline/" rel="noopener noreferrer">get the latest</a>.</p></div></div>
+<main class="cd" id="main">
+<div class="lti-pich"><div class="lti-picht"><h1>What’s your last day to claim?</h1></div></div>
+<div id="cd-tool">
+<section aria-label="Your answer" aria-live="polite" class="cd-res">
+<p class="cd-for" id="cd-for">Example: train delayed 22 Dec 2026</p>
+<p class="cd-lead" id="cd-lead">Last day to claim delay compensation</p>
+<p class="cd-big" id="cd-big">19 January 2027</p>
+<p id="cd-text">21 days left. Don’t leave it to the last day.</p>
+<p class="cd-acts"><a class="cd-btn" href="https://lefttoit.com/guides/delay-repay-monthly/" id="cd-go" rel="noopener noreferrer">Claim Delay Repay</a><a class="cd-btn" download="claim-by.ics" hidden="" id="cd-cal">Add to calendar</a></p>
+</section>
+<section aria-label="Your claim" class="cd-card">
+<div class="cd-top"><p>Tap yours. The answer changes.</p><button aria-label="Reset" class="lti-reset" id="cd-reset" title="Reset" type="button">↺</button></div>
+<fieldset class="cd-row"><legend>What is it?</legend><div class="cd-opts"><button aria-pressed="true" class="cd-chip" data-k="t" data-v="train" type="button">Train</button><button aria-pressed="false" class="cd-chip" data-k="t" data-v="flight" type="button">Flight</button><button aria-pressed="false" class="cd-chip" data-k="t" data-v="bags" type="button">Bags</button><button aria-pressed="false" class="cd-chip" data-k="t" data-v="broadband" type="button">Broadband</button><button aria-pressed="false" class="cd-chip" data-k="t" data-v="parcel" type="button">Parcel</button><button aria-pressed="false" class="cd-chip" data-k="t" data-v="goods" type="button">Faulty item</button></div></fieldset><fieldset class="cd-row cd-two" data-for="train"><legend>Did you travel?</legend><div class="cd-opts"><button aria-pressed="true" class="cd-chip" data-k="train" data-v="went" type="button">Yes, delayed</button><button aria-pressed="false" class="cd-chip" data-k="train" data-v="stayed" type="button">No, didn’t go</button></div></fieldset><fieldset class="cd-row" data-for="bags" hidden=""><legend>What’s wrong?</legend><div class="cd-opts"><button aria-pressed="true" class="cd-chip" data-k="bags" data-v="damaged" type="button">Damaged</button><button aria-pressed="false" class="cd-chip" data-k="bags" data-v="lost" type="button">Missing</button><button aria-pressed="false" class="cd-chip" data-k="bags" data-v="delayed" type="button">Late bag</button></div></fieldset><fieldset class="cd-row" data-for="broadband" hidden=""><legend>Where are you up to?</legend><div class="cd-opts"><button aria-pressed="true" class="cd-chip" data-k="broadband" data-v="fixed" type="button">Fixed</button><button aria-pressed="false" class="cd-chip" data-k="broadband" data-v="complained" type="button">Complaint</button><button aria-pressed="false" class="cd-chip" data-k="broadband" data-v="deadlock" type="button">Deadlock</button></div></fieldset><fieldset class="cd-row cd-two" data-for="parcel" hidden=""><legend>Who do you claim from?</legend><div class="cd-opts"><button aria-pressed="true" class="cd-chip" data-k="parcel" data-v="shop" type="button">A shop</button><button aria-pressed="false" class="cd-chip" data-k="parcel" data-v="tracked" type="button">Royal Mail Tracked</button><button aria-pressed="false" class="cd-chip" data-k="parcel" data-v="royalmail" type="button">Other Royal Mail</button><button aria-pressed="false" class="cd-chip" data-k="parcel" data-v="evri" type="button">Evri</button></div></fieldset><fieldset class="cd-row cd-two" data-for="parcel-evri" hidden=""><legend>Sent to</legend><div class="cd-opts"><button aria-pressed="true" class="cd-chip" data-k="a" data-v="uk" type="button">UK</button><button aria-pressed="false" class="cd-chip" data-k="a" data-v="abroad" type="button">Abroad</button></div></fieldset><fieldset class="cd-row" data-for="flight goods parcel-shop" hidden=""><legend>Where?</legend><div class="cd-opts"><button aria-pressed="true" class="cd-chip" data-k="n" data-v="ew" type="button">Eng &amp; Wales</button><button aria-pressed="false" class="cd-chip" data-k="n" data-v="sco" type="button">Scotland</button><button aria-pressed="false" class="cd-chip" data-k="n" data-v="ni" type="button">N. Ireland</button></div></fieldset><div class="cd-field"><label for="cd-d" id="cd-dl">Journey date</label><input aria-describedby="cd-d-err" id="cd-d" type="date" value="2026-12-22"/><p class="cd-err" hidden="" id="cd-d-err" role="alert"></p></div><div class="cd-field" data-for="flight" hidden=""><label for="cd-r">Airline’s final reply (if any)</label><input aria-describedby="cd-r-err" id="cd-r" type="date" value=""/><p class="cd-err" hidden="" id="cd-r-err" role="alert"></p></div><div class="cd-field" data-for="goods" hidden=""><label for="cd-i">Installation done (if any)</label><input aria-describedby="cd-i-err" id="cd-i" type="date" value=""/><p class="cd-err" hidden="" id="cd-i-err" role="alert"></p></div>
+<p class="cd-priv">We don’t want your data: it stays in your browser.</p>
+<p aria-hidden="true" class="cd-bar lti-gbox" id="cd-bar"><span id="cd-bar-lead">Example: last day to claim</span><b id="cd-bar-big">19 Jan 2027</b></p>
+</section>
+<section aria-label="About this date" aria-live="polite" class="cd-about" id="cd-about">
+<p><b>About this date</b></p>
+<p id="cd-note">The train company may allow longer. Great Britain only, not London Underground or trams.</p>
+<ul id="cd-rows"></ul>
+<p><a href="https://assets.nationalrail.co.uk/e8xgegruud3g/7iflSDtwN50mQZMP6SKWH0/3bded7549df32c2f5eeadefac8bcb5d9/National_Rail_Conditions_of_Travel_July_2026.pdf" id="cd-src" rel="noopener noreferrer" target="_blank">Read the rule</a></p>
+</section>
+<p class="cd-sh"><button class="cd-btn dk" id="cd-share" type="button">Share answer</button></p>
+<p class="cd-said" id="cd-said" role="status"></p>
+
+</div>
+<h2 id="what-to-do-next">What to do next</h2>
+<div class="lti-tl"><ol class="lti-steps">
+<li class="lti-step"><h3 id="keep-your-proof">Keep your proof</h3><p>Ticket, order, receipt, photos and the dates.</p></li>
+<li class="lti-step"><h3 id="claim-in-writing">Claim in writing</h3><p>So you can show when you did it.</p><p><a class="cd-btn dk" href="https://lefttoit.com/guides/write-a-complaint/" rel="noopener noreferrer">Draft it with Muse, Claude or ChatGPT</a></p></li>
+<li class="lti-step"><h3 id="no-answer-follow-up">No answer? Follow up</h3><p>Note the day you claimed and chase it.</p></li>
+</ol></div>
+<section aria-label="Time limits and questions"><h2 id="the-time-limits">The time limits</h2><details class="cd-fold"><summary>Train (Great Britain)</summary><ul><li>Delay compensation: 28 days from the end of the journey. The train company may allow longer.</li><li>Didn’t travel because of a delay or cancellation: write within 28 days of the date you meant to travel.</li></ul></details><details class="cd-fold"><summary>Flight</summary><ul><li>Court claim for delay or cancellation: 6 years in England and Wales, 5 in Scotland. Our reading for Northern Ireland is 6.</li><li>Complaint scheme: within 12 months of the airline’s final reply, if it belongs to one.</li></ul></details><details class="cd-fold"><summary>Bags</summary><ul><li>Damaged bag, or things missing: write to the airline within 7 days.</li><li>Late bag: write within 21 days of getting it.</li></ul></details><details class="cd-fold"><summary>Broadband and landline</summary><ul><li>Automatic compensation from providers in Ofcom’s scheme needs no claim: it is due within 30 days.</li><li>Dispute scheme: 6 weeks after you first complain, or on a deadlock letter, and less than 12 months since that letter.</li><li>A deadlock letter is your provider’s final answer, saying it can’t settle your complaint.</li></ul></details><details class="cd-fold"><summary>Parcel</summary><ul><li>Bought from a business: the parcel is the shop’s risk until you have it, unless you chose your own courier. Ask the shop.</li><li>Royal Mail 1st, 2nd, Signed For and Special Delivery, lost or damaged: 80 days from posting. Sent abroad: 6 months.</li><li>Special Delivery that arrived late: 14 days from posting.</li><li>Royal Mail Tracked, lost or damaged: 37 days from posting. Business accounts differ.</li><li>Evri, sending as a private person: recommended within 28 days of the order (45 abroad). Your legal rights stay.</li></ul></details><details class="cd-fold"><summary>Faulty item bought from a business</summary><ul><li>Full refund: reject within 30 days.</li><li>First 6 months: a fault is taken to have been there at delivery, unless shown otherwise.</li><li>Court claim: 6 years in England, Wales and Northern Ireland, 5 in Scotland.</li></ul></details><details class="cd-fold"><summary>How long do I have to claim for a delayed train?</summary><p>Claim within 28 days of completing the journey. The train company may allow longer. This is for Great Britain, not London Underground or trams.</p></details><details class="cd-fold"><summary>How long do I have to claim for a delayed flight?</summary><p>To go to court: 6 years in England and Wales, 5 in Scotland. Claim from the airline as soon as you can.</p></details><details class="cd-fold"><summary>How long do I have to return something faulty for a full refund?</summary><p>30 days, starting the day after you have it and any installation is done. It is shorter for perishables. After that you can still claim a repair or replacement.</p></details></section>
+<p class="cd-small">Weekends and bank holidays are not added. Returning something because you changed your mind is not covered. Rules read 26 December 2026: <a href="https://assets.nationalrail.co.uk/e8xgegruud3g/7iflSDtwN50mQZMP6SKWH0/3bded7549df32c2f5eeadefac8bcb5d9/National_Rail_Conditions_of_Travel_July_2026.pdf" rel="noopener noreferrer" target="_blank">National Rail Conditions of Travel</a>, <a href="https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-the-caa-can-help/" rel="noopener noreferrer" target="_blank">CAA: help</a>, <a href="https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/" rel="noopener noreferrer" target="_blank">CAA: complaint schemes</a>, <a href="https://www.caa.co.uk/air-passengers/about-your-trip/baggage/lost-delayed-or-damaged-baggage/" rel="noopener noreferrer" target="_blank">CAA: baggage</a>, <a href="https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know" rel="noopener noreferrer" target="_blank">Ofcom: automatic compensation</a>, <a href="https://www.ofcom.org.uk/phones-and-broadband/service-quality/adr-schemes" rel="noopener noreferrer" target="_blank">Ofcom: dispute schemes</a>, <a href="https://help.royalmail.com/personal/s/article/Royal-Mail-Claims-Centre-process-and-options" rel="noopener noreferrer" target="_blank">Royal Mail claims</a>, <a href="https://www.evri.com/terms-and-conditions" rel="noopener noreferrer" target="_blank">Evri terms</a>, <a href="https://www.legislation.gov.uk/ukpga/2015/15/section/19" rel="noopener noreferrer" target="_blank">Consumer Rights Act s19</a>, <a href="https://www.legislation.gov.uk/ukpga/2015/15/section/22" rel="noopener noreferrer" target="_blank">s22</a>, <a href="https://www.legislation.gov.uk/ukpga/2015/15/section/29" rel="noopener noreferrer" target="_blank">s29</a>, <a href="https://www.legislation.gov.uk/ukpga/1980/58/section/5" rel="noopener noreferrer" target="_blank">Time limits: England and Wales</a>, <a href="https://www.legislation.gov.uk/ukpga/1973/52/section/6" rel="noopener noreferrer" target="_blank">Scotland</a>, <a href="https://www.legislation.gov.uk/nisi/1989/1339/article/4" rel="noopener noreferrer" target="_blank">Northern Ireland</a>.</p>
+</main>
+
+<script>
+/* ===== /claim-deadline/logic.js on lefttoit.com ===== */
+/* Last day to claim. Pure functions: no DOM, no storage, no clock. Figures and sources: DATA.md (all read again 26 Dec 2026).
+   Dates are 'YYYY-MM-DD'. Browser: window.ClaimDeadline. Node: require. */
+(function (root) {
+  'use strict';
+  var DAY = 86400000, CHECKED = '2026-12-26';
+  var RM = 'https://help.royalmail.com/personal/s/article/Royal-Mail-Claims-Centre-process-and-options';
+  var SRC = {
+    rail: 'https://assets.nationalrail.co.uk/e8xgegruud3g/7iflSDtwN50mQZMP6SKWH0/3bded7549df32c2f5eeadefac8bcb5d9/National_Rail_Conditions_of_Travel_July_2026.pdf',
+    caa: 'https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-the-caa-can-help/',
+    caaAdr: 'https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/',
+    bags: 'https://www.caa.co.uk/air-passengers/about-your-trip/baggage/lost-delayed-or-damaged-baggage/',
+    ofcomAuto: 'https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know',
+    ofcomAdr: 'https://www.ofcom.org.uk/phones-and-broadband/service-quality/adr-schemes',
+    rm: RM, evri: 'https://www.evri.com/terms-and-conditions',
+    risk: 'https://www.legislation.gov.uk/ukpga/2015/15/section/29',
+    reject: 'https://www.legislation.gov.uk/ukpga/2015/15/section/22',
+    six: 'https://www.legislation.gov.uk/ukpga/2015/15/section/19',
+    ew: 'https://www.legislation.gov.uk/ukpga/1980/58/section/5',
+    sco: 'https://www.legislation.gov.uk/ukpga/1973/52/section/6',
+    ni: 'https://www.legislation.gov.uk/nisi/1989/1339/article/4'
+  };
+  var YEARS = { ew: 6, sco: 5, ni: 6 };
+  var NATION = { ew: 'England and Wales', sco: 'Scotland', ni: 'Northern Ireland' };
+
+  function ms(d) {
+    var t = typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d) ? Date.parse(d + 'T00:00:00Z') : NaN;
+    if (isNaN(t) || new Date(t).toISOString().slice(0, 10) !== d) throw new Error('Not a date: ' + d);
+    return t;
+  }
+  function real(d) { try { ms(d); return true; } catch (e) { return false; } }
+  function addDays(d, n) { return new Date(ms(d) + n * DAY).toISOString().slice(0, 10); }
+  function addMonths(d, n) { // 31 August plus 6 months is the last day of February
+    var x = new Date(ms(d)), y = x.getUTCFullYear(), m = x.getUTCMonth() + n;
+    var last = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+    return new Date(Date.UTC(y, m, Math.min(x.getUTCDate(), last))).toISOString().slice(0, 10);
+  }
+  function nation(n) { n = n || 'ew'; if (!Object.prototype.hasOwnProperty.call(YEARS, n)) throw new Error('Not a nation: ' + n); return n; }
+  // kind: 'last' = last day to act; 'soft' = recommended, not a legal cut-off; 'from' = earliest day; 'due' = they should have paid by
+  function item(kind, id, date, label, src, note) { return { kind: kind, id: id, date: date, label: label, source: src, note: note || '' }; }
+  function court(date, n) {
+    return item('last', 'court', addMonths(date, 12 * YEARS[n]), 'Last day to start a court claim (' + NATION[n] + ', ' + YEARS[n] + ' years)',
+      n === 'sco' ? SRC.sco : n === 'ni' ? SRC.ni : SRC.ew);
+  }
+
+  var RULES = {
+    // { date: journey date, or the date you meant to travel, travelled: true|false }
+    train: function (o) {
+      var t = o.travelled !== false;
+      return [item('last', 'train', addDays(o.date, 28), t ? 'Last day to claim delay compensation' : 'Last day to ask for a refund', SRC.rail,
+        t ? 'The train company may allow longer. Great Britain only, not London Underground or trams.' : 'Write to the train company (season tickets differ). Great Britain only, not London Underground or trams.')];
+    },
+    // { date: flight date, nation, finalReply?: date of the airline's final answer }
+    flight: function (o) {
+      var n = nation(o.nation), c = court(o.date, n), out = [c];
+      if (n === 'ni') c.note = 'For delay or cancellation compensation. Our reading of the Northern Ireland time limit; the CAA page gives none.';
+      else { c.source = SRC.caa; c.note = 'For delay or cancellation compensation.'; }
+      if (o.finalReply) {
+        var a = addDays(addMonths(o.finalReply, 12), -1);
+        out.push(item('last', 'adr', a < c.date ? a : c.date, 'Last day to take it to the airline complaint scheme', SRC.caaAdr,
+          'Only if the airline is signed up to a scheme.'));
+      }
+      return out;
+    },
+    // { date: when you got the bag, problem: 'damaged'|'lost'|'delayed' }
+    bags: function (o) {
+      var days = { damaged: 7, lost: 7, delayed: 21 }[o.problem];
+      if (!days) throw new Error('Not a bag problem: ' + o.problem);
+      return [item('last', 'bags', addDays(o.date, days), 'Last day to write to the airline', SRC.bags,
+        { damaged: '', lost: 'For things missing from your bag, counted from the day you got it. A whole bag that never turns up: tell the airline at once.', delayed: 'Count from the day the late bag reached you.' }[o.problem])];
+    },
+    // { fixed?: date fixed / missed visit / late start, complained?: date, deadlock?: date of deadlock letter }
+    broadband: function (o) {
+      var out = [];
+      if (o.fixed) out.push(item('due', 'credit', addDays(o.fixed, 30), 'Automatic compensation should be on your account by', SRC.ofcomAuto, 'Only providers in Ofcom\'s scheme. No claim needed.'));
+      if (o.complained) out.push(item('from', 'adr-from', addDays(o.complained, 42), 'You can go to the dispute scheme from', SRC.ofcomAdr, 'Sooner if you get a deadlock letter: your provider\'s final answer, saying it can\'t settle your complaint.'));
+      if (o.deadlock) out.push(item('last', 'adr', addDays(addMonths(o.deadlock, 12), -1), 'Last day to take it to the dispute scheme', SRC.ofcomAdr,
+        'A deadlock letter is your provider\'s final answer, saying it can\'t settle your complaint.'));
+      if (!out.length) throw new Error('Give a fixed, complained or deadlock date');
+      return out;
+    },
+    // { date: posting date (Royal Mail) or order date (Evri), or delivery due date (shop), carrier: 'shop'|'royalmail'|'tracked'|'evri', nation, abroad? }
+    parcel: function (o) {
+      if (o.carrier === 'shop') return [court(o.date, nation(o.nation))].map(function (c) {
+        c.note = 'For a claim against the shop. The parcel is the shop\'s risk until you have it, unless you chose your own courier: ask the shop.'; return c;
+      });
+      if (o.carrier === 'royalmail') return [item('last', 'royalmail', addDays(o.date, 80), 'Last day to claim for lost or damaged post', RM, 'For UK post by 1st Class, 2nd Class, Signed For and Special Delivery. Special Delivery arrived late? Claim within 14 days of posting. Sent abroad: 6 months. Lost: you can claim from 10 working days after it was due (Special Delivery: 5). Bought the postage through eBay, Vinted or similar? Claim there.')];
+      if (o.carrier === 'tracked') return [item('last', 'tracked', addDays(o.date, 37), 'Last day to claim for lost or damaged post', RM, 'For Royal Mail Tracked in the UK only. Signed For and Special Delivery have a tracking number too, but count as Other Royal Mail. Lost: you can claim from 7 working days after it was due. Business accounts have their own limit. Bought the postage through eBay, Vinted or similar? Claim there.')];
+      if (o.carrier === 'evri') return [item('soft', 'evri', addDays(o.date, o.abroad ? 45 : 28), 'Evri recommends claiming by', SRC.evri, 'Sending as a private person, this does not remove your legal rights.')];
+      throw new Error('Not a carrier: ' + o.carrier);
+    },
+    // { date: day the goods were delivered, installed?: day the shop said installation was done, nation }
+    goods: function (o) {
+      var n = nation(o.nation), c = court(o.date, n);
+      var start = o.installed && ms(o.installed) > ms(o.date) ? o.installed : o.date; // only the 30 days waits for installation
+      c.note = 'A time limit for going to court, not a promise the goods should last that long.';
+      return [
+        item('last', 'reject', addDays(start, 30), 'Last day to reject faulty goods for a full refund', SRC.reject, 'Shorter for food and other perishables. Paused while a repair or replacement is under way.'),
+        item('last', 'six-months', addDays(addMonths(o.date, 6), -1), 'Up to this day, a fault is taken to have been there at delivery', SRC.six, 'Unless the shop shows otherwise. After it, you can still claim but may need to prove it.'),
+        c
+      ];
+    }
+  };
+
+  // claim(type, opts, today) -> items in date order, each with daysLeft (0 = today) and passed
+  function claim(type, opts, today) {
+    if (!Object.prototype.hasOwnProperty.call(RULES, type)) throw new Error('Not a claim type: ' + type);
+    var now = ms(today);
+    return RULES[type](opts || {}).map(function (x) {
+      x.daysLeft = Math.round((ms(x.date) - now) / DAY);
+      x.passed = x.daysLeft < 0 && x.kind !== 'from'; // an opening date in the past is still open
+      return x;
+    }).sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+  }
+
+  var api = { claim: claim, real: real, addDays: addDays, addMonths: addMonths, SOURCES: SRC, CHECKED: CHECKED, TYPES: Object.keys(RULES) };
+  if (typeof module === 'object' && module.exports) module.exports = api; else root.ClaimDeadline = api;
+})(this);
+
+</script>
+<script>
+/* ===== /claim-deadline/claim.js on lefttoit.com ===== */
+/* Last day to claim: the page. Rules and sums are in logic.js (window.ClaimDeadline). Nothing leaves the page.
+   In Node it exports view() and ics(), so the build writes its example answer from the same code. */
+(function () {
+  'use strict';
+  var node = typeof module === 'object' && !!module.exports;
+  var C = node ? require('./logic.js') : window.ClaimDeadline;
+  var URL_ = 'https://lefttoit.com/claim-deadline/';
+  var COMPLAIN = '/guides/write-a-complaint/';
+  var SUBS = { train: ['went', 'stayed'], bags: ['damaged', 'lost', 'delayed'], broadband: ['fixed', 'complained', 'deadlock'], parcel: ['shop', 'royalmail', 'tracked', 'evri'] };
+  var NATIONS = ['ew', 'sco', 'ni'];
+
+  function start(today) {
+    return { t: 'train', train: 'went', bags: 'damaged', broadband: 'fixed', parcel: 'shop', n: 'ew', a: 'uk', d: C.addDays(today, -7), r: '', i: '' };
+  }
+  function dateLabel(s) {
+    if (s.t === 'train') return s.train === 'went' ? 'Journey date' : 'Date you meant to travel';
+    if (s.t === 'flight') return 'Flight date';
+    if (s.t === 'bags') return { damaged: 'Day you got the bag', lost: 'Day you got the bag', delayed: 'Day the late bag reached you' }[s.bags];
+    if (s.t === 'broadband') return { fixed: 'Day fixed, visit missed or late start', complained: 'Day you first complained', deadlock: 'Date of the deadlock (final) letter' }[s.broadband];
+    if (s.t === 'parcel') return { shop: 'Day it was due', royalmail: 'Day it was posted', tracked: 'Day it was posted', evri: 'Day you ordered the sending' }[s.parcel];
+    return 'Day it was delivered';
+  }
+  function next(s) {
+    if (s.t === 'train') return s.train === 'went' ? ['Claim Delay Repay', '/guides/delay-repay-monthly/'] : ['Write to them', COMPLAIN];
+    if (s.t === 'flight') return ['What you’re owed', '/flight-delay/'];
+    if (s.t === 'bags') return ['Write to them', COMPLAIN];
+    if (s.t === 'broadband') return s.broadband === 'fixed' ? ['Check what’s due', '/guides/broadband-compensation/'] : ['Dispute schemes', C.SOURCES.ofcomAdr];
+    if (s.t === 'parcel') {
+      if (s.parcel === 'shop') return ['Write to the shop', COMPLAIN];
+      return s.parcel === 'evri' ? ['Evri’s terms', C.SOURCES.evri] : ['Royal Mail claims', C.SOURCES.rm];
+    }
+    return ['Write to the shop', COMPLAIN];
+  }
+  function nice(d) {
+    return new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  }
+  function brief(d) { return +d.slice(8) + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][+d.slice(5, 7) - 1] + ' ' + d.slice(0, 4); }
+  // the bar that stays on screen: a few words, one line at 320px
+  function bar(s, x) {
+    if (x.id === 'court' && x.daysLeft > 90 && !(s.t === 'flight' && s.r)) return 'Ask now. Court limit';
+    if (x.id === 'train' && s.train === 'stayed') return 'Last day for a refund';
+    return { train: 'Last day to claim', court: 'Last day to go to court', adr: 'Last day for the scheme', 'adr-from': 'Dispute scheme opens', bags: 'Last day to write to them',
+      credit: 'Money due by', reject: 'Last day for a full refund', 'six-months': 'Fault presumed until' }[x.id] || 'Claim by';
+  }
+  function days(n) { return n + (n === 1 ? ' day' : ' days'); }
+  // over: every date has gone, the court limit too
+  function status(x, s, over) {
+    var n = x.daysLeft;
+    // Years off: lead with asking now, or the date reads as time to wait. Not once the airline has given its final reply.
+    if (x.id === 'court' && n > 90 && !(s.t === 'flight' && s.r)) return 'Ask the ' + (s.t === 'flight' ? 'airline' : 'shop') + ' now. This date is only for going to court.';
+    if (x.kind === 'from') return n <= 0 ? 'Open now.' : 'In ' + days(n) + '.';
+    if (x.kind === 'due') return n < 0 ? 'That was ' + days(-n) + ' ago. Not there? Chase your provider.' : n === 0 ? 'That is today.' : 'In ' + days(n) + '. Check your bill then.';
+    if (x.kind === 'soft') return n < 0 ? days(-n) + ' past that date. Still ask: your legal rights stay.' : n === 0 ? 'That is today. Do it now.' : days(n) + ' left. Don’t leave it to the last day.';
+    // Only the benefit of the doubt ends here (section 19(14)), not the claim, until the court limit has gone too.
+    if (x.id === 'six-months' && n < 0 && !over) return 'That was ' + days(-n) + ' ago. You can still claim, but may need to prove the fault was there.';
+    return n < 0 ? 'Passed ' + days(-n) + ' ago. You can still ask, but they can refuse.' : n === 0 ? 'That is today. Do it now.' : days(n) + ' left. Don’t leave it to the last day.';
+  }
+  function opts(s) {
+    if (s.t === 'train') return { date: s.d, travelled: s.train === 'went' };
+    if (s.t === 'flight') return { date: s.d, nation: s.n, finalReply: s.r };
+    if (s.t === 'bags') return { date: s.d, problem: s.bags };
+    if (s.t === 'broadband') { var o = {}; o[s.broadband] = s.d; return o; }
+    if (s.t === 'parcel') return { date: s.d, carrier: s.parcel, nation: s.n, abroad: s.a === 'abroad' };
+    return { date: s.d, installed: s.i, nation: s.n };
+  }
+  // What is wrong with each date, by box: {d, r, i}. Only boxes this type uses.
+  // s.ours: the main date is still our example, so their other date is never held against it.
+  function problems(s, today) {
+    var p = { d: '', r: '', i: '' }, future = 'That date is in the future', unreal = 'That is not a real date', early = 'Check the year', from = '1990-01-01';
+    var d = s.ours ? '' : s.d;
+    p.d = !s.d ? 'Pick the date' : !C.real(s.d) ? unreal : s.d > today ? future : s.d < from ? early : '';
+    if (s.t === 'flight' && s.r) p.r = !C.real(s.r) ? unreal : s.r > today ? future : s.r < from ? early : d && s.r < d ? 'The reply is before the flight' : '';
+    if (s.t === 'goods' && s.i) p.i = !C.real(s.i) ? unreal : s.i > today ? future : s.i < from ? early : d && s.i < d ? 'Installed before it was delivered' : '';
+    return p;
+  }
+  // what to show for a state: the nearest date still open, or the latest one if all have gone
+  function view(s, today) {
+    var go = next(s), items = null;
+    var p = problems(s, today), err = p.d || p.r || p.i;
+    if (!err) try { items = C.claim(s.t, opts(s), today); } catch (e) { err = 'Check the date'; }
+    if (err) return { lead: 'Your last day', big: 'Check your dates', text: 'Fix the date marked in red below.', bar: 'Fix the date in red', note: '', rows: [], source: '', go: go, item: null };
+    var main = items.filter(function (x) { return !x.passed; })[0] || items[items.length - 1];
+    return { lead: main.label, big: nice(main.date), text: status(main, s), bar: bar(s, main), note: main.note, source: main.source, go: go, item: main,
+      rows: items.filter(function (x) { return x !== main; }).map(function (x) { return x.label + ': ' + nice(x.date) + '. ' + status(x, s, main.passed); }) };
+  }
+  // all-day reminder on the date itself, with a nudge before when there is time for one
+  function ics(x, today) {
+    var day = x.date.replace(/-/g, ''), before = Math.min(7, Math.max(0, x.daysLeft - 1));
+    var text = x.label.replace(/\\/g, '\\\\').replace(/([,;])/g, '\\$1');
+    var out = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Left To It//Claim deadline//EN', 'BEGIN:VEVENT',
+      'UID:claim-' + x.id + '-' + day + '@lefttoit.com', 'DTSTAMP:' + today.replace(/-/g, '') + 'T000000Z',
+      'DTSTART;VALUE=DATE:' + day, 'DTEND;VALUE=DATE:' + C.addDays(x.date, 1).replace(/-/g, ''),
+      'SUMMARY:' + text];
+    if (before && x.kind !== 'from') out.push('BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + text, 'TRIGGER:-P' + before + 'D', 'END:VALARM');
+    out.push('END:VEVENT', 'END:VCALENDAR', '');
+    // RFC 5545: lines of 75 octets at most
+    return out.map(function (l) { return l.replace(/(.{60})(?=.)/g, '$1\r\n '); }).join('\r\n');
+  }
+
+  if (node) { module.exports = { start: start, view: view, problems: problems, ics: ics, dateLabel: dateLabel }; return; }
+
+  var tool = document.getElementById('cd-tool');
+  if (!tool || !C) return;
+  function now() { return new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/London' }); }
+  var today = now();
+  var state = start(today), touched = false, mine = false, blob = null; // mine: the main date is the visitor's, not our example's
+  function $(id) { return document.getElementById(id); }
+
+  function valid(k, v) {
+    if (k === 't') return C.TYPES.indexOf(v) > -1;
+    if (k === 'n') return NATIONS.indexOf(v) > -1;
+    if (k === 'a') return v === 'uk' || v === 'abroad';
+    if (k === 'd' || k === 'r' || k === 'i') return /^\d{4}-\d{2}-\d{2}$/.test(v);
+    return Object.prototype.hasOwnProperty.call(SUBS, k) && SUBS[k].indexOf(v) > -1;
+  }
+  // The day can change while the page is open. True if it has; the caller redraws. Our example moves with the day, their date never does.
+  function newDay() {
+    if (now() === today) return false;
+    today = now(); if (!mine) $('cd-d').value = state.d = C.addDays(today, -7);
+    return true;
+  }
+  // The last day each date box offers. Setting it throws Chrome back to the day part, so never in the box they are typing in.
+  function limit(typing) {
+    ['d', 'r', 'i'].forEach(function (k) { var f = $('cd-' + k); if (f.max !== today && !(typing && document.activeElement === f)) f.max = today; });
+  }
+  function lookAgain() { if (newDay()) show(); limit(); }
+  function hash() {
+    var keys = mine && state.d ? ['t', 'd'] : ['t'];  // our example date stays out, so a reload never passes it off as theirs
+    if (SUBS[state.t]) keys.push(state.t);
+    if (state.t === 'flight' || state.t === 'goods' || (state.t === 'parcel' && state.parcel === 'shop')) keys.push('n');
+    if (state.t === 'parcel' && state.parcel === 'evri') keys.push('a');
+    if (state.t === 'flight' && state.r) keys.push('r');
+    if (state.t === 'goods' && state.i) keys.push('i');
+    return '#' + keys.map(function (k) { return k + '=' + state[k]; }).join('&');
+  }
+  function read() {
+    var s = start(today), found = false;
+    mine = false;
+    location.hash.slice(1).split('&').forEach(function (bit) {
+      var kv = bit.split('=');
+      if (valid(kv[0], kv[1])) { s[kv[0]] = kv[1]; found = true; if (kv[0] === 'd') mine = true; }
+    });
+    state = s; touched = found;
+  }
+
+  /* Half-typed: the last good answer stays and nothing is marked wrong until the visitor leaves the box or pauses. */
+  var waiting = 0;
+  function hold(ms) { clearTimeout(waiting); waiting = setTimeout(settle, ms); }
+  function settle() { if (waiting) { clearTimeout(waiting); waiting = 0; show(); } }
+  /* The box in use stays put on the screen when text above it changes length. */
+  function steady(draw) {
+    var f = document.activeElement, on = !!f && f !== document.body && tool.contains(f), was = on ? f.getBoundingClientRect().top : 0;
+    draw();
+    var by = on && f.getClientRects().length ? f.getBoundingClientRect().top - was : 0;
+    if (by) window.scrollBy({ top: by, behavior: 'instant' });
+  }
+  function show() { steady(draw); }
+  function wrongs() {
+    state.ours = !mine;
+    var w = problems(state, today);
+    ['d', 'r', 'i'].forEach(function (k) { if ($('cd-' + k).validity.badInput) w[k] = 'That is not a real date'; });
+    return w;
+  }
+  function draw() {
+    clearTimeout(waiting); waiting = 0;
+    var wrong = wrongs(), v = view(state, today);
+    $('cd-for').textContent = !touched ? 'Example: train delayed ' + brief(state.d) : mine ? 'Your answer' : 'Example date ' + brief(state.d) + ': add yours';
+    $('cd-lead').textContent = v.lead;
+    $('cd-big').textContent = v.big;
+    $('cd-text').textContent = v.text;
+    $('cd-bar-lead').textContent = (mine || !v.item ? '' : 'Example: ') + (mine || !v.item ? v.bar : v.bar.charAt(0).toLowerCase() + v.bar.slice(1));
+    $('cd-bar-big').textContent = v.item ? (v.item.passed ? 'Passed: ' : '') + brief(v.item.date) : v.big;
+    $('cd-note').textContent = v.note;
+    $('cd-about').hidden = !v.source;
+    $('cd-rows').textContent = '';
+    v.rows.forEach(function (r) { var li = document.createElement('li'); li.textContent = r; $('cd-rows').appendChild(li); });
+    var src = $('cd-src'); src.hidden = !v.source; if (v.source) src.href = v.source;
+    var go = $('cd-go'); go.textContent = v.go[0]; go.href = v.go[1];
+    if (/^https:/.test(v.go[1])) { go.target = '_blank'; go.rel = 'noopener'; } else { go.removeAttribute('target'); go.removeAttribute('rel'); }
+    var cal = $('cd-cal'), has = !!v.item && v.item.daysLeft >= 0;
+    if (blob) { URL.revokeObjectURL(blob); blob = null; }
+    cal.hidden = !has;
+    if (has) { blob = URL.createObjectURL(new Blob([ics(v.item, today)], { type: 'text/calendar' })); cal.href = blob; }
+    $('cd-said').textContent = '';
+    var btns = tool.querySelectorAll('.cd-chip');
+    for (var i = 0; i < btns.length; i++) btns[i].setAttribute('aria-pressed', String(state[btns[i].getAttribute('data-k')] === btns[i].getAttribute('data-v')));
+    var boxes = tool.querySelectorAll('[data-for]');
+    for (var j = 0; j < boxes.length; j++) {
+      var want = boxes[j].getAttribute('data-for').split(' ');
+      boxes[j].hidden = want.indexOf(state.t) < 0 && want.indexOf(state.t + '-' + state[state.t]) < 0;
+    }
+    $('cd-dl').textContent = dateLabel(state);
+    limit(true);
+    ['d', 'r', 'i'].forEach(function (k) {
+      var f = $('cd-' + k);
+      if (document.activeElement !== f && f.value !== state[k]) f.value = state[k];
+      var e = $('cd-' + k + '-err'), says = wrong[k];
+      e.textContent = says ? says + '.' : ''; e.hidden = !says; f.setAttribute('aria-invalid', String(!!says));
+    });
+  }
+  function changed(typing) {
+    touched = true; history.replaceState(null, '', hash());
+    var w = typing ? wrongs() : {};
+    if (w.d || w.r || w.i) hold(1200); else show();
+  }
+
+  tool.addEventListener('click', function (ev) {
+    lookAgain(); // before the phone opens its calendar, so the new day can be picked
+    var b = ev.target.closest ? ev.target.closest('button,#cd-cal') : null;
+    if (!b) return;
+    settle();
+    if (b.id === 'cd-cal') { if (b.hidden) ev.preventDefault(); return; }
+    if (b.id === 'cd-reset') {
+      state = start(today); touched = mine = false;
+      $('cd-d').value = state.d; $('cd-r').value = $('cd-i').value = '';
+      history.replaceState(null, '', location.pathname + location.search); show();
+    } else if (b.classList.contains('cd-chip')) {
+      var k = b.getAttribute('data-k');
+      if (k === 't' && b.getAttribute('data-v') !== state.t) state.r = state.i = $('cd-r').value = $('cd-i').value = '';
+      state[k] = b.getAttribute('data-v'); changed();
+    } else if (b.id === 'cd-share') {
+      var v = view(state, today);
+      if (!v.item) { // no answer, so nothing to share: say so and go to the date that needs fixing
+        var w = wrongs();
+        $('cd-said').textContent = 'Fix the date first.'; $(w.d ? 'cd-d' : w.r ? 'cd-r' : 'cd-i').focus(); return;
+      }
+      var url = URL_ + (touched ? hash() : ''), line = (mine ? '' : 'Example. ') + v.lead + ': ' + v.big + '.', said = $('cd-said');
+      var copy = function () {
+        if (!navigator.clipboard) { said.textContent = url; return; }
+        navigator.clipboard.writeText(line + ' ' + url).then(function () { said.textContent = 'Copied: paste it anywhere.'; }, function () { said.textContent = url; });
+      };
+      if (navigator.share) navigator.share({ title: 'Last day to claim', text: line, url: url }).catch(function (e) { if (e.name !== 'AbortError') copy(); });
+      else copy();
+    }
+  });
+  function typed(ev) {
+    var k = { 'cd-d': 'd', 'cd-r': 'r', 'cd-i': 'i' }[ev.target.id];
+    if (k && state[k] !== ev.target.value) { state[k] = ev.target.value; if (k === 'd') mine = true; newDay(); changed(true); }
+  }
+  tool.addEventListener('input', typed);
+  tool.addEventListener('change', typed);
+  tool.addEventListener('focusin', lookAgain);
+  tool.addEventListener('focusout', function () { if (waiting) hold(200); }); // a beat, so a button being tapped does not move first
+  window.addEventListener('hashchange', function () { newDay(); read(); show(); });
+  // a tab left open overnight: count from the new day when it is looked at again
+  window.addEventListener('visibilitychange', function () {
+    if (!document.hidden) lookAgain();
+  });
+  if (window.IntersectionObserver) new IntersectionObserver(function (seen) {
+    $('cd-bar').classList.toggle('stick', !seen[seen.length - 1].isIntersecting);
+  }).observe($('cd-big'));
+  read();
+  show();
+})();
+
+</script>
+<script>
+/* Only for this saved copy: a link you tap opens the page on lefttoit.com. Nothing runs until you tap. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="/"]');
+  if (a) a.href = 'https://lefttoit.com' + a.getAttribute('href');
+}, true);
+</script>
+</body>
+</html>

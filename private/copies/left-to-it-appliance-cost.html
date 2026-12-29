@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<!--
+  Cost to run a tumble dryer, oven or heater, per use. A copy from Left To It, saved 29 December 2026.
+
+  WHAT THIS IS
+  The working part of https://lefttoit.com/appliance-cost/ in one file. The code that works out
+  your answer is the same, line for line. We left out the menu, the pictures,
+  the visit counter and any paid link.
+
+  HOW TO CHECK IT IS PRIVATE
+  1. Turn off your internet. Open this file. It still works.
+  2. Look at the line below that says Content-Security-Policy. The words
+     connect-src 'none' tell your browser to refuse any background send.
+  3. Give this file to an AI assistant you trust. Ask: "Does this file send
+     what I type anywhere?"
+
+  A link you tap still opens a website, as any link does.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://lefttoit.com/appliance-cost/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cost to run a tumble dryer, oven or heater, per use (saved copy) | Left To It</title>
+<style>
+html{-webkit-tap-highlight-color:transparent}
+body{background:#FFD23F;color:#17161C;font:500 17px/1.45 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:0}
+main.ac:has(:is(input,select,textarea):focus){overflow-anchor:none}
+main.ac{max-width:620px;margin:0 auto;padding:8px 16px 56px;box-sizing:border-box}
+html body main [hidden][hidden][hidden][hidden]{display:none!important}
+.ac h1{font:800 30px/1.08 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:4px 0 12px}
+.ac h2{font:800 24px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:24px 0 8px}
+.ac h3{font-size:19px;margin:0 0 4px}
+.ac p{margin:0 0 8px}
+.ac a{color:inherit}
+.ac-card{background:#fff;border:2px solid #17161C;border-radius:22px;box-shadow:0 5px 0 #17161C;padding:10px 12px 14px;margin:0 0 14px}
+.ac-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ac .ac-top p{flex:1;min-width:0;margin:0;font-size:14px;line-height:1.3;font-weight:700}
+.ac .ac-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#FFD23F;font-size:22px;line-height:1;cursor:pointer}
+.ac fieldset{border:0;margin:8px 0 0;padding:0;min-width:0}
+.ac-kinds{position:relative;padding-top:8px}
+.ac .ac-types{margin:0}
+html body main .ac-kinds>.ac-types[hidden][hidden][hidden][hidden]{display:block!important;visibility:hidden;position:absolute;top:8px;left:0;right:0}
+.ac legend, .ac-field label{display:block;font-weight:800;font-size:15px;padding:0;margin:0 0 6px}
+.ac-opts{display:flex;gap:8px;padding-bottom:5px}
+.ac-opts.ac-two{display:grid;grid-template-columns:1fr 1fr;gap:12px 8px}
+.ac-field{margin:12px 0 0}
+.ac-field input{width:100%;box-sizing:border-box;min-height:48px;padding:8px 12px;border:2px solid #17161C;border-radius:14px;background:#fff;color:#17161C;font:700 18px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif)}
+.ac .ac-err{color:#B3261A;font-size:14px;font-weight:800;margin:6px 0 0}
+.ac .ac-note{font-size:14px;margin:6px 0 0}
+.ac .ac-now{position:sticky;top:calc(var(--ac-hdr,64px) + 6px);z-index:3;display:flex;align-items:center;box-sizing:border-box;height:48px;margin:12px 0 4px;padding:0 14px;border-radius:14px;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#FFD23F;font-weight:900;font-size:19px;line-height:1.1;font-variant-numeric:tabular-nums;box-shadow:0 0 0 6px #fff}
+.ac .ac-now::before{content:"";position:absolute;inset:0;box-shadow:0 0 0 6px #fff;pointer-events:none}
+.ac-card :is(button,input){scroll-margin:88px 0 24px}
+.ac-card input[aria-invalid=true]{scroll-margin-bottom:44px}
+.ac .ac-priv{font-size:14px;margin:14px 0 0}
+html body main .ac-chip, html body main .ac-btn{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;padding:6px 8px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#17161C;text-decoration:none;cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C}
+html body main .ac-chip{flex:1 1 0;min-width:0;padding-left:4px;padding-right:4px;white-space:nowrap}
+html body main .ac-chip[aria-pressed=true], html body main .ac-btn.dk{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F}
+html body main :is(.ac-chip,.ac-btn,.lti-reset):active{transform:translateY(3px)}
+.ac :is(button,a,input,summary):focus-visible{outline:3px solid #17161C;outline-offset:3px}
+.ac .ac-res :is(button,a):focus-visible{outline-color:#FFD23F}
+#ac-tool#ac-tool input[aria-invalid=true]{border-color:#B3261A!important}
+.ac .ac-field input[aria-invalid=true]:focus-visible{outline-color:#B3261A}
+.ac-res{background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#fff;border-radius:18px;padding:14px 16px 16px;margin:0 0 12px}
+.ac .ac-res .ac-small{font-size:14px;min-height:2.9em;margin:0 0 4px}
+.ac .ac-res #ac-for{min-height:0}
+.ac .ac-res .ac-lead{font-weight:800;margin:0}
+@media(max-width:359px){
+.ac .ac-res :is(#ac-for,#ac-lead,#ac-text){min-height:2.9em}
+}
+.ac .ac-res .ac-big{font:900 38px/1.1 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#FFD23F;min-height:1.1em;margin:0 0 6px;font-variant-numeric:tabular-nums}
+.ac .ac-res .ac-big[data-bad=true]{font-size:24px;line-height:41.8px}
+.ac-res .ac-acts{display:flex;gap:8px;margin:10px 0 0;padding-bottom:4px}
+html body main .ac-acts .ac-btn{flex:1 1 0;min-width:0}
+.ac .ac-said{font-size:14px;margin:6px 0 0;overflow-wrap:anywhere}
+.ac .ac-said:empty{display:none}
+.ac .ac-src{font-size:14px;margin-top:12px}
+.ac-fold{border-top:2px solid #17161C;padding:4px 0}
+.ac .lti-tl+.ac-fold{margin-top:32px}
+.ac-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
+.ac-fold li{margin:0 0 8px}
+@media(prefers-reduced-motion:reduce){
+.ac *{transition:none!important}
+}
+:root{--lti-y:#FFD23F;--lti-ink:#17161C;--lti-card:#FFFFFF;--lti-cream:#FFF5CF;--lti-dim:#F5C22B;--lti-soft:#4D4000;--lti-brake:#B3261A;
+ --lti-disp:"Plus Jakarta Sans","Arial Narrow",Impact,sans-serif;--lti-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--lti-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+ --lti-w:1180px;--lti-pad:clamp(16px,4vw,40px)}
+html{scroll-padding-top:84px}
+.lti-h{position:sticky;top:0;z-index:50;background:var(--lti-y);border-bottom:3px solid var(--lti-ink);margin:0;padding:0}
+@media(max-width:900px){
+html{scroll-padding-top:116px}
+}
+:root{--lti-ease:cubic-bezier(.2,.8,.2,1);--lti-fast:150ms;--lti-med:220ms}
+html{-webkit-tap-highlight-color:transparent}
+::view-transition-old(root), ::view-transition-new(root){animation-duration:180ms;animation-timing-function:var(--lti-ease)}
+.lti-h{view-transition-name:lti-header}
+main a, main button, main summary{transition:background-color var(--lti-fast) var(--lti-ease),color var(--lti-fast) var(--lti-ease),border-color var(--lti-fast) var(--lti-ease),box-shadow var(--lti-fast) var(--lti-ease),transform var(--lti-fast) var(--lti-ease),opacity var(--lti-fast) var(--lti-ease)}
+.copy, main button{touch-action:manipulation}
+.copy:active, main button:active{transform:scale(.96)}
+:root{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow-y:clip;transition:block-size var(--lti-med) var(--lti-ease),content-visibility var(--lti-med) allow-discrete}
+details[open]::details-content{block-size:auto}
+summary::after, summary::marker{transition:transform var(--lti-med) var(--lti-ease)}
+main :focus-visible{transition:outline-offset var(--lti-fast) var(--lti-ease)}
+@media (prefers-reduced-motion:reduce){
+*, *::before, *::after, ::details-content{transition-duration:0s !important;animation-duration:0s !important;animation-iteration-count:1 !important}
+main button:active{transform:none}
+}
+:root{color-scheme:only light}
+@media(max-width:600px){
+main p.fine{font-size:12px;line-height:1.4}
+}
+@media(max-width:600px){
+main:not(:has(.lti-goal)):has(>p.lead+.lti-mf+.copy,>p.lead+.lti-mf+p+.copy)>p.lead{display:block}
+main:has(>.lti-adnote)>h1{font-size:clamp(28px,8vw,36px)}
+main:has(>.lti-adnote)>.lead{font-size:17px;line-height:1.35}
+}
+main .copy button{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:44px}
+.lti-tl{position:relative;margin:8px 0 24px}
+.lti-steps{list-style:none;margin:0;padding:0 0 0 30px;position:relative}
+.lti-steps::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:3px;border-radius:2px;background:rgba(0,0,0,.18)}
+.lti-step{position:relative;margin:0 0 22px}
+.lti-step::before{content:"";position:absolute;box-sizing:border-box;left:-28px;top:6px;width:16px;height:16px;border-radius:50%;background:#FFD23F;border:3px solid #17161C;z-index:2}
+.lti-step.in::before, html:not(.lti-tljs) .lti-step::before{background:#2E2B38}
+.lti-step h3{font:800 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 10px;letter-spacing:-.3px}
+@media(max-width:600px){
+.lti-steps{padding-left:26px}
+.lti-steps::before{left:7px}
+.lti-step::before{left:-26px}
+}
+@media (prefers-reduced-motion:reduce){
+html body main a, html body main button{transition:none}
+}
+html body main button.pick{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C;border:0;border-radius:16px;min-height:44px;padding:10px 14px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  font-weight:800;margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main button.pick:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+html body main button.pick[aria-pressed="true"], html body main button.pick.on{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c))}
+html body main button.copy, html body main button.try, html body main .how>button[role=tab]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;
+  padding:10px 16px;font-weight:800;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
+  margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main button.copy:active, html body main button.try:active, html body main .how>button[role=tab]:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
+html body main .how>button[role=tab][aria-selected="true"]{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main details.more:not(.aifoot){background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;
+  padding:0!important;margin:0!important}
+html body main details.more:not(.aifoot):last-of-type{border-bottom:2.5px solid #17161C!important}
+html body main details.more:not(.aifoot)>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;
+  list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.more:not(.aifoot)>summary::-webkit-details-marker{display:none}
+html body main details.more:not(.aifoot)>summary::before{content:none!important;display:none!important}
+html body main details.more:not(.aifoot)>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.more:not(.aifoot)[open]>summary::after{content:"\2212"}
+html body main details.more:not(.aifoot)[open]{padding-bottom:14px!important}
+html body main button[data-set]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;margin-bottom:8px}
+html body main button[data-set][aria-pressed="true"]{--c:#2E2B38;--c2:#5c5c5c;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+@media (max-width:560px){
+html body main .how{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:8px}
+html body main .how>button[role=tab]{width:100%!important;max-width:none!important}
+}
+@media (scripting:none){
+html body main :is(button.lti-prompt-all,.copy .bar button,button[data-lti-copy]):not(#_){display:none!important}
+}
+html body main a.g{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;border:0!important;color:#17161C!important;text-decoration:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;border-radius:18px!important;margin-bottom:10px}
+[id]{scroll-margin-top:calc(var(--lti-hdr,64px) + 16px)}
+html body{font-family:var(--lti-sans);background-color:var(--lti-y);margin:0}
+html body main h1{font-family:var(--lti-sans)!important;font-weight:800!important;text-transform:none!important;letter-spacing:-.02em!important;
+  font-size:clamp(30px,2.4vw + 21px,52px)!important;line-height:1.08!important}
+html body main h2{text-transform:none!important}
+html body main details:not(.lti-showall)>summary{display:flex!important;align-items:center;
+  justify-content:space-between;gap:12px;min-height:44px;list-style:none!important;cursor:pointer;font-weight:800}
+html body main details:not(.lti-showall)>summary::-webkit-details-marker{display:none}
+html body main details:not(.lti-showall)>summary::after{content:"+"!important;display:block!important;
+  flex:none;margin-left:auto;width:24px;text-align:center;font:800 26px/1 var(--lti-sans)!important;position:static!important;transform:none!important;
+  border:0!important;background:none!important;box-shadow:none!important;height:auto!important}
+html body main details:not(.lti-showall)[open]>summary::after{content:"\2212"!important}
+html body main input:is([type=text],[type=number],[type=email],[type=tel],[type=month],:not([type])):not([role=combobox]):not(#pmx):not([inputmode=numeric][min="1"][max="90"]){-webkit-appearance:none!important;appearance:none!important;border:2px solid #17161C!important;border-radius:14px!important;color:#17161C!important;
+  font:600 17px/1.2 var(--lti-sans)!important;min-height:48px;padding:10px 12px!important;box-sizing:border-box}
+html body main a.g{--c:#2E2B38!important;--c2:#2E2B38!important;--c3:#17161C!important;
+ background:linear-gradient(#2E2B38,#2E2B38) #2E2B38!important;
+ color:#FFD23F!important;border:0!important;border-radius:18px!important;
+ box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important}
+html body main a.g h2, html body main a.g h3{color:#FFD23F!important}
+html body main a.g:focus-visible{outline:3px solid #17161C!important;outline-offset:3px}
+html body main .lti-reset{margin:0;width:48px;height:48px;border:0;border-radius:50%;cursor:pointer;color:#FFD23F;flex:none;
+  display:inline-flex;align-items:center;justify-content:center;font:800 22px/1 var(--lti-sans);padding:0;
+  background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;-webkit-tap-highlight-color:transparent}
+html body main .lti-reset:active{transform:translateY(3px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+:where(main a:not([class])){color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+html body main :is(.ez-act,.bar,.lti-next,.lr-row,.lti-codebar){align-items:center}
+html body main :is(.copy,.promptbox,.ag-prompt,pre)+:is(button.copy,button.ag-btn){margin-top:14px!important}
+html body main p.next.next{display:block!important;line-height:1.9}
+html body main p.next.next>a{display:inline-flex!important;width:auto!important;margin:2px 4px 10px!important;vertical-align:middle}
+html body main .how:has(>button[role=tab]){gap:8px!important;border:0!important;border-radius:0!important;overflow:visible!important}
+html body main p.next.next{margin-bottom:20px}
+html body main details>summary:has(>b:first-child){justify-content:flex-start!important;gap:4px}
+html body main details>summary:has(>b:first-child)::after{margin-left:auto!important}
+html body main :is(.copy,.lti-action)+p{margin-top:16px!important}
+html body main :is(.three3,.three){gap:12px!important}
+html body main :is(a.l,div.l){margin-bottom:12px}
+html body main p:has(+.card.faq){margin-bottom:18px!important}
+html body main p.hint:has(+.checks){margin-bottom:8px!important}
+html body main input[name=need_custom]{margin-right:8px}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{display:block}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{font:700 16px/1.28 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 4px}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto!important}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{display:block}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{font:700 16px/1.28 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 4px}
+}
+html body main :is(p,li,dd,blockquote){overflow-wrap:break-word}
+html body main :is(.lti-ai-opens,.lti-ai-br)[hidden]{display:none!important}
+html:root body main :is(.lti-ai-chip.lti-ai-chip,.pmkind.pmkind,.hq-who.hq-who)[data-kind][aria-pressed]::before{content:none!important}
+@media(max-width:350px){
+html:root body main :is(.pmkinds,.hq-whos){display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+}
+:root{--hl-ink:#17161C;--hl-slate:#2E2B38;--hl-slate2:#3D394A;--hl-sun:#FFD23F;--hl-cream:#FFF5CF;--hl-tile:#FFECAA;--hl-on:#F4EDD6;--hl-soft:#3A3000;--hl-ring:inset 0 0 0 2.5px var(--hl-ink);--hl-lip:0 4px 0 var(--hl-ink);--hl-spring:cubic-bezier(.34,1.56,.64,1);
+--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.95'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip):not(.black,.next,.lti-gbox,.lti-gbox *){background:var(--hl-cream);border:3px solid var(--hl-ink)!important;border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.ac-res,.lti-panel,.lti-ask,.hq-out,.card.black,.card.next){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main .ac-now::before{box-shadow:0 0 0 6px var(--hl-cream)}
+html :is(body,#hl#hl) main .ac-now{box-shadow:none!important;border-radius:14px}
+html :is(body,#hl#hl) main :is(.lti-ghost,.lti-prompt-all,.lti-v2task,a.g,.lti-showall>summary,.hq-share,button.showall):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-tile),var(--hl-tile))!important;color:var(--hl-ink)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g) :is(b,span,em):not(.chip){color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a){transition:transform .22s var(--hl-spring),box-shadow .12s}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a):active{transform:translateY(3px);transition-duration:.05s}
+html :is(body,#hl#hl) .lti-h :is(.lti-btn-find,.lti-btn-menu){box-shadow:var(--hl-ring),0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{content:""!important;box-sizing:border-box;flex:none;width:34px!important;height:34px!important;margin:0 2px 4px auto!important;border-radius:50%;box-shadow:var(--hl-ring),0 3px 0 var(--hl-ink)!important;transform:none!important;rotate:none;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M17 11.500v11M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))[open]>summary::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main :is(.card,.lti-v2card,.lti-gbox,.lti-ask){--fold:var(--hl-sun)}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.dr-top,.lti-receipt,.lv-bar,.wn-row,div.l,table.static){background-color:var(--hl-cream)}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.lv-bar,.pmacts,.sl-acts){box-shadow:0 -3px 0 var(--hl-ink)}
+@media (min-width:860px){
+html :is(body,#hl#hl) main #ac-tool::before{height:190px}
+}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main *{transition:none!important}
+}
+:root{--hl-tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.ac-chip,.copy .bar button,.lti-copy,.lti-ghost,.lti-prompt-all,.lti-next a,.lti-ai-chip,nav.lti-onpage a,.lti-showall>summary,button.showall,.hq-share,button[type=submit]):not(#hl){border-radius:999px!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g):not(#hl){border-radius:18px}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.lti-copy,.lti-next a:first-of-type):not(.lti-ghost,.lti-reset,[aria-pressed],[aria-current],.on,.is-on,#hl){background:var(--hl-gl),linear-gradient(var(--hl-sun),var(--hl-sun))!important;color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip,.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.lti-ai-rows):not(.black,.next,.lti-gbox,.lti-gbox *){background-color:#fff}
+html :is(body,#hl#hl) main .ac-now::before{box-shadow:0 0 0 6px #fff}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{--fold:var(--hl-sun);width:25px!important;height:25px!important;box-shadow:var(--hl-ring),0 2px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ai-chip,.ac-chip,.btn)[aria-pressed=true]:not(:where(#energy-house *))::before{content:"";flex:none;display:inline-block;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+@media (max-width:379px){
+html :is(body,#hl#hl) main .ac-chip.ac-chip.ac-chip:not(#hl){border-radius:16px!important;font-size:14px;letter-spacing:-.02em}
+html :is(body,#hl#hl) main .ac-chip.ac-chip[aria-pressed=true]:not(.lti-reset)::before{content:none}
+}
+html :is(body,#hl#hl) main :is([class*="-chip"],.pmbtn,.pick,.size,.sl-btn,.ltp-tile,.how button,.opts button):is([aria-pressed=true],[aria-checked=true]):not(.lti-ai-chip,.ac-chip,:where(#energy-house *))::before{content:"";flex:none;display:inline-block;position:static;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is(.dk,.sl-dark,button.copy,.go,.lti-freetools a.lti-bk,.cd-btn,.wm-btn,button.lti-share.lti-bk):not([aria-pressed=true],[aria-current],.on,.is-on,:where(#energy-house *)) :is(b,span,em,small,i):not(.chip){color:var(--hl-ink)!important}
+:root{--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(7 3.5) scale(.773)' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(button,a,label,summary):is([aria-pressed=true],[aria-checked=true],.on):not(:where(#energy-house *)){animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main details[open]:not(:where(#energy-house *))>summary::after{animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main :is(input,textarea):not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :focus-visible:not(:where(#energy-house *)){outline:3px solid var(--hl-ink);outline-offset:4px}
+html :is(body,#hl#hl) main :is(.lti-gbox,.lti-ask,.ac-res,.card.black,.card.next) :focus-visible:not(:where(#energy-house *)){outline-color:var(--hl-sun)}
+html :is(body,#hl#hl) main :is([class$="-opts"],.opts,.dr-grid,.dr-row,.tregs,.ltp-row,.hq-wants,.hq-list,.pmtasks,.pmgrps,.pmwhos,.tabs.routes,.sizes,.how,.sl-whos,.sl-by,.wn-nets):not(:where(#energy-house *)){row-gap:14px!important}
+html :is(body,#hl#hl) main :is(.ac-res,.rx-res){margin-bottom:23px}
+html :is(body,#hl#hl) main :is(.hq-reset,.lv-round):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+:root{--hl-knob:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 13' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/svg%3E");
+--hl-ticked:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFD23F' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+--hl-plus:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%2317161C' stroke-width='3.6' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;height:48px;margin:0;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;cursor:pointer;touch-action:pan-y;--hl-at:var(--p,var(--at,0%))}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-runnable-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-progress{background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;box-sizing:border-box;width:36px;height:36px;margin-top:-12px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-thumb{box-sizing:border-box;width:36px;height:36px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-webkit-slider-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-moz-range-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:-2px;border-radius:14px}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-webkit-slider-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-moz-range-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;box-sizing:border-box;flex:none;width:30px;height:30px;min-height:0;margin:0 12px 3px 0;padding:0;border:2.5px solid var(--hl-ink);border-radius:10px;background:#fff;box-shadow:0 3px 0 var(--hl-ink);vertical-align:middle;cursor:pointer}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)){border-radius:50%}
+html :is(body,#hl#hl) main input[type=checkbox]:not(:where(#energy-house *)):checked{background:var(--hl-ticked) center/20px 20px no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)):checked{background:radial-gradient(circle,var(--hl-sun) 5.5px,transparent 6px) center/100% 100% no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main label:has(>input:is([type=checkbox],[type=radio])):not(:where(#energy-house *)){cursor:pointer;min-height:44px;gap:0}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *),[role=combobox]){border:2.5px solid var(--hl-ink)!important;border-radius:14px;background-color:var(--hl-cream)!important;color:var(--hl-ink);min-height:48px;font-weight:700}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main input:not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :is(select,input:not([type=range])):not(:where(#energy-house *)):disabled{border-style:dashed!important;background-color:transparent!important;box-shadow:none!important;color:#544500;cursor:default;-webkit-text-fill-color:currentColor;opacity:1}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled{cursor:default}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-runnable-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main :is(.lti-gbox,.black,.lti-ask) :is(input,select):focus-visible{outline-color:var(--hl-sun)}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main input{animation:none!important}
+html :is(body,#hl#hl) main input[type=range]::-webkit-slider-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-webkit-slider-thumb{transform:none!important}
+html :is(body,#hl#hl) main input[type=range]::-moz-range-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-moz-range-thumb{transform:none!important}
+}
+html :is(body,#hl#hl) main :is(.btn.trs,.rx-reset):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl){gap:6px}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl):not(#hm){gap:8px}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main:not(.lti):not(:where(.eh-main)){max-width:1140px!important;width:auto;padding-left:20px!important;padding-right:20px!important;box-sizing:border-box;margin-left:auto!important;margin-right:auto!important}
+html :is(body,#hl#hl) main .below{max-width:none!important}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page){display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(11,auto) 1fr;column-gap:28px;align-items:start}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>*{grid-column:1/-1;min-width:0}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(p,h1,ul,ol,.lti-mf):not(.lti-tl~*,.sk-fold~*,.sk-group~*,.lti-ask~*,section~*){grid-column:1/span 3}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(.lti-ask,.lti-follow-box,.card.ad,.lti-facts,a.g){grid-column:span 3;align-self:stretch}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(14,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>:is(h1,.lti-next){grid-column:1/-1}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>h1+*{grid-column:1;grid-row:2/span 14}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto) 1fr;column-gap:44px;align-items:start}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>:first-child{grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .below{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main .below>*{min-width:0;grid-column:1/-1}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure)){grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main:has(>.ez), html :is(body,#hl#hl) main>div:has(>.ez){display:flex;flex-wrap:wrap;column-gap:24px;align-items:stretch}
+html :is(body,#hl#hl) main:has(>.ez)>*, html :is(body,#hl#hl) main>div:has(>.ez)>*{flex:1 1 100%;min-width:0}
+html :is(body,#hl#hl) main:has(>.codebox){display:flex;flex-wrap:wrap;column-gap:28px;align-items:flex-start}
+html :is(body,#hl#hl) main:has(>.codebox)>*{flex:1 1 100%;min-width:0;box-sizing:border-box}
+html :is(body,#hl#hl) main:has(>.rx-res){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(12,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:has(>.rx-res)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>.rx-res)>:is(h1,.lti-next){grid-column:1/-1}
+}
+main .fine, main label.label, main details.how>summary, main .kind, main fieldset>legend{font-size:14px!important}
+html :is(body,#hl#hl) main>h2, html :is(body,#hl#hl) main section>h2{margin-bottom:16px}
+html :is(body,#hl#hl) main details+h2, html :is(body,#hl#hl) main details+:is(section,div)>h2:first-child{margin-top:32px}
+
+/* Only for this saved copy */
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0}
+main{max-width:760px!important;margin:0 auto!important;padding:16px!important}
+main .lti-pich{margin-bottom:14px}
+.copy-note{background:#17161C;color:#fff;padding:14px 16px;font:600 16px/1.45 system-ui,sans-serif}
+.copy-note div{max-width:728px;margin:auto}.copy-note a{color:#FFD23F}.copy-note p{margin:4px 0 0;font-weight:400}
+[id$="-share"],.lti-toonpause,.lti-picp,#results-json{display:none!important}
+</style>
+</head>
+<body>
+<div class="copy-note"><div>Your own copy. It works with the internet off.<p>Saved 29 December 2026. Rules and prices change: <a href="https://lefttoit.com/appliance-cost/" rel="noopener noreferrer">get the latest</a>.</p></div></div>
+<main class="ac" id="main">
+<h1>What does one use cost?</h1>
+<div id="ac-tool">
+<section aria-label="Your answer" aria-live="polite" class="ac-res">
+<p class="ac-small" id="ac-for">Example: change it to yours below</p>
+<p class="ac-lead" id="ac-lead">Vented dryer, one full load</p>
+<p class="ac-big" id="ac-big">£1.32</p>
+<p id="ac-text">5.02 kWh at 26.32p per kWh.</p>
+<p class="ac-small" id="ac-tip">A smaller load uses less. Tap Heat pump to compare.</p>
+<p class="ac-acts"><a class="ac-btn" href="https://lefttoit.com/energy/compare/" rel="noopener noreferrer">Get energy quotes</a><button class="ac-btn" id="ac-share" type="button">Share</button></p>
+<p class="ac-said" id="ac-said" role="status"></p>
+</section>
+<section aria-label="Your appliance" class="ac-card">
+<div class="ac-top"><p>Tap or type: the price changes.</p><button aria-label="Reset" class="lti-reset" id="ac-reset" title="Reset" type="button">↺</button></div>
+<fieldset><legend>What is it?</legend><div class="ac-opts"><button aria-pressed="true" class="ac-chip" data-g="dryer" type="button">Dryer</button><button aria-pressed="false" class="ac-chip" data-g="oven" type="button">Oven</button><button aria-pressed="false" class="ac-chip" data-g="heater" type="button">Heater</button></div></fieldset><p class="ac-now" id="ac-now">Now: £1.32 a full load</p><div class="ac-kinds"><fieldset class="ac-types" data-for="dryer"><legend>Which kind of dryer?</legend><div class="ac-opts"><button aria-pressed="true" class="ac-chip" data-a="dryer-vented" type="button">Vented</button><button aria-pressed="false" class="ac-chip" data-a="dryer-condenser" type="button">Condenser</button><button aria-pressed="false" class="ac-chip" data-a="dryer-heatpump" type="button">Heat pump</button></div></fieldset><fieldset class="ac-types" data-for="oven" hidden=""><legend>How long at 180C?</legend><div class="ac-opts"><button aria-pressed="false" class="ac-chip" data-a="oven-20" type="button">20 min</button><button aria-pressed="false" class="ac-chip" data-a="oven-30" type="button">30 min</button><button aria-pressed="false" class="ac-chip" data-a="oven-60" type="button">1 hour</button></div></fieldset><fieldset class="ac-types" data-for="heater" hidden=""><legend>Which kind of heater?</legend><div class="ac-opts ac-two"><button aria-pressed="false" class="ac-chip" data-a="fan-heater" type="button">Fan</button><button aria-pressed="false" class="ac-chip" data-a="convector" type="button">Convector</button><button aria-pressed="false" class="ac-chip" data-a="oil-radiator" type="button">Oil radiator</button><button aria-pressed="false" class="ac-chip" data-a="halogen" type="button">Halogen</button></div></fieldset></div>
+<div class="ac-field" id="ac-f-r"><label for="ac-r">Price per kWh (pence)</label><input aria-describedby="ac-e-r" autocomplete="off" id="ac-r" inputmode="decimal" type="text" value="26.32"/><p class="ac-err" hidden="" id="ac-e-r"></p></div>
+<p class="ac-note" id="ac-cap">Filled in: price cap average, until 31 December 2026.</p>
+<p class="ac-note" id="ac-jan">The cap rate goes up to 32.69p on 1 January 2027.</p>
+<div class="ac-field" id="ac-f-k"><label for="ac-k">Electricity per full load (kWh)</label><input aria-describedby="ac-e-k" autocomplete="off" id="ac-k" inputmode="decimal" type="text" value="5.02"/><p class="ac-err" hidden="" id="ac-e-k"></p></div><div class="ac-field" hidden="" id="ac-f-w"><label for="ac-w">Power (watts)</label><input aria-describedby="ac-e-w" autocomplete="off" id="ac-w" inputmode="decimal" type="text" value="2000"/><p class="ac-err" hidden="" id="ac-e-w"></p></div><div class="ac-field" hidden="" id="ac-f-m"><label for="ac-m">Minutes on</label><input aria-describedby="ac-e-m" autocomplete="off" id="ac-m" inputmode="decimal" type="text" value="60"/><p class="ac-err" hidden="" id="ac-e-m"></p></div>
+<p class="ac-priv">We don’t want your data: it stays in your browser.</p>
+</section>
+
+</div>
+<h2 id="what-to-do-next">What to do next</h2>
+<div class="lti-tl"><ol class="lti-steps">
+<li class="lti-step"><h3 id="use-your-own-price">Use your own price</h3><p>Your bill or app shows your electricity price in pence per kWh. Type it in above.</p></li>
+<li class="lti-step"><h3 id="check-your-tariff">Check your tariff</h3><p>A lower price per kWh makes every use cost less, but look at the standing charge too.</p><p><a class="ac-btn dk" href="https://lefttoit.com/energy/compare/" rel="noopener noreferrer">Get energy quotes</a></p></li>
+<li class="lti-step"><h3 id="see-the-price-cap">See the price cap</h3><p>What the cap does to your bill.</p><p><a class="ac-btn dk" href="https://lefttoit.com/energy/price-cap/" rel="noopener noreferrer">Check the price cap</a></p></li>
+</ol></div>
+<details class="ac-fold"><summary>What these figures assume</summary><ul>
+<li>The price filled in is the price cap average for England, Scotland and Wales, paid by Direct Debit on a standard variable tariff. Your region, payment type or a fixed deal can differ.</li>
+<li>The standing charge is not included.</li>
+<li>Electricity only: gas ovens, dryers and fires are not covered.</li>
+<li>Dryers: example models with a full load. A smaller load uses less. The heat pump figure is for an efficient model.</li>
+<li>Ovens: one AEG fan oven at 180C, warm-up included. A bigger oven used 1.27 kWh in an hour at 180C.</li>
+<li>Heaters: full power the whole time. A thermostat makes the real cost lower.</li>
+</ul></details>
+<section aria-label="Questions"><h2 id="questions">Questions</h2><details class="ac-fold"><summary>How much does one tumble dryer load cost?</summary><p>It depends on the type. For a full load, example models can use 5.02 kWh (vented), 4.71 kWh (condenser) and under 1.7 kWh (an efficient heat pump). Multiply by your price per kWh. A smaller load uses less.</p></details><details class="ac-fold"><summary>Why not just multiply the oven’s power rating by the time?</summary><p>An oven’s thermostat switches the heating off and on, so it usually draws less than its rating. The oven figures here were measured, warm-up included.</p></details><details class="ac-fold"><summary>Is the standing charge included?</summary><p>No. You pay it each day whether or not you use the appliance. This is the extra cost of one use.</p></details></section>
+<p class="ac-src">Read 26 December 2026: <a href="https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges" rel="noopener noreferrer" target="_blank">Ofgem: price cap unit rates</a>, <a href="https://www.nea.org.uk/wp-content/uploads/2025/05/Appliance-monitoring-full-report-v2-2.pdf" rel="noopener noreferrer" target="_blank">National Energy Action: appliance monitoring, September 2024 (PDF)</a>, <a href="https://www.cse.org.uk/advice/room-heaters/" rel="noopener noreferrer" target="_blank">Centre for Sustainable Energy: room heaters</a>.</p>
+</main>
+
+<script>
+/* ===== /appliance-cost/logic.js on lefttoit.com ===== */
+/* What one use costs. Pure functions; figures and sources in DATA.md (read 26 December 2026). */
+(function (root) {
+  'use strict';
+  var RATES = [ // p per kWh, Ofgem cap, GB average, Direct Debit
+    { from: '2026-10-01', to: '2026-12-31', p: 26.32 },
+    { from: '2027-01-01', to: '2027-03-31', p: 32.69 }
+  ];
+  var APPLIANCES = {
+    'dryer-vented':    { name: 'Vented tumble dryer', per: 'full load', kwh: 5.02 },
+    'dryer-condenser': { name: 'Condenser tumble dryer', per: 'full load', kwh: 4.71 },
+    'dryer-heatpump':  { name: 'Heat pump tumble dryer (efficient model)', per: 'full load', kwh: 1.7 },
+    'oven-20':         { name: 'Fan oven, 180C', per: '20 minutes', kwh: 0.46 },
+    'oven-30':         { name: 'Fan oven, 180C', per: '30 minutes', kwh: 0.575 },
+    'oven-60':         { name: 'Fan oven, 180C', per: 'hour', kwh: 0.89 },
+    'fan-heater':      { name: 'Fan heater', per: 'hour', watts: 2000, minutes: 60 },
+    'convector':       { name: 'Convector heater', per: 'hour', watts: 2000, minutes: 60 },
+    'oil-radiator':    { name: 'Oil-filled radiator', per: 'hour', watts: 1500, minutes: 60 },
+    'halogen':         { name: 'Halogen heater', per: 'hour', watts: 1200, minutes: 60 }
+  };
+
+  function ukToday() { return new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/London' }); }
+  // today: 'YYYY-MM-DD' in UK time; left out means now. After the last period the newest rate is kept
+  // and marked stale. A date in any other form also gives the newest rate, marked stale.
+  function capRate(today) {
+    if (today === undefined) today = ukToday();
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(today)) today = '9999-12-31';
+    var r = RATES[0], i;
+    for (i = 0; i < RATES.length; i++) if (today >= RATES[i].from) r = RATES[i];
+    return { p: r.p, from: r.from, to: r.to, stale: today > r.to || today < r.from };
+  }
+  var UNIT = { r: /\s*(p|pence)(\s*(\/|per)\s*kwh)?\.?$/i, k: /\s*kwh\.?$/i, w: /\s*(w|watts?)\.?$/i, m: /\s*(m|mins?|minutes?)\.?$/i };
+  // A typed box: a number above 0 and no more than max, else null. box: r price, k kWh, w watts, m minutes.
+  function number(text, max, box) {
+    // The box's own unit after the figure is fine ("26.32p", "1.7 kWh"). Any other is refused: "2kW" is not 2 watts.
+    var t = String(text == null ? '' : text).trim().replace(UNIT[box] || /$/, '');
+    // Commas only as thousands separators: "2,000" is 2000, "1,7" is refused (never read as 17).
+    if (!/^(([1-9]\d{0,2}(,\d{3})+|\d+)(\.\d*)?|\.\d+)$/.test(t)) return null;
+    var n = parseFloat(t.replace(/,/g, ''));
+    return n > 0 && n <= max ? n : null;
+  }
+  function kwhFromWatts(watts, minutes) { return watts / 1000 * minutes / 60; }
+  function money(p) {
+    if (p < 0.5) return 'under 1p';
+    if (Math.round(p) < 100) return Math.round(p) + 'p';
+    return '£' + (Math.round(p) / 100).toFixed(2);
+  }
+  // opts: { rate, kwh } or { rate, watts, minutes }; anything left out comes from the preset.
+  // A per-load preset switches to watts x time only when both watts and minutes are given.
+  // A null box (bad typing) gives null, never a silent default.
+  function cost(id, opts, today) {
+    if (!Object.prototype.hasOwnProperty.call(APPLIANCES, id)) return null;
+    var a = APPLIANCES[id], o = opts || {};
+    var rate = o.rate === undefined ? capRate(today).p : o.rate;
+    var kwh;
+    if (o.kwh !== undefined) kwh = o.kwh;
+    else if (o.watts !== undefined || o.minutes !== undefined || a.watts) {
+      var w = o.watts !== undefined ? o.watts : a.watts, m = o.minutes !== undefined ? o.minutes : a.minutes;
+      if (!(w > 0) || !(m > 0)) return null;
+      kwh = kwhFromWatts(w, m);
+    } else kwh = a.kwh;
+    if (!(kwh > 0) || !(rate > 0)) return null;
+    var p = kwh * rate;
+    return { kwh: kwh, rate: rate, pence: p, text: money(p) };
+  }
+
+  var api = { today: ukToday, RATES: RATES, APPLIANCES: APPLIANCES, capRate: capRate, number: number, kwhFromWatts: kwhFromWatts, money: money, cost: cost };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.ApplianceCost = api;
+})(this);
+
+</script>
+<script>
+/* ===== /appliance-cost/appliance.js on lefttoit.com ===== */
+/* What one use costs: the page. Sums and figures are in logic.js (see DATA.md). Nothing leaves the page. */
+(function () {
+  'use strict';
+  var L = window.ApplianceCost, tool = document.getElementById('ac-tool');
+  if (!L || !tool) return;
+  var START = 'dryer-vented';
+  var FIRST = { dryer: 'dryer-vented', oven: 'oven-60', heater: 'fan-heater' };
+  var MAX = { r: 200, k: 100, w: 20000, m: 1440 };
+  var HINT = { r: 'Type pence per kWh, like 26.32', k: 'Type kWh, like 1.7', w: 'Type watts, like 2000', m: 'Type minutes, up to 1440' };
+  var TIP = {
+    dryer: 'A smaller load uses less. Tap Heat pump to compare.',
+    'dryer-heatpump': 'This is an efficient model. Next, try your own price.',
+    oven: 'One test oven, warm-up included. A bigger oven can use more.',
+    heater: 'Full power the whole time. A thermostat makes it cost less.'
+  };
+  var id = START, typed = {}, touched = false, day = L.today(), named = '';
+  function $(x) { return document.getElementById(x); }
+  function group(a) { return a.indexOf('dryer') === 0 ? 'dryer' : a.indexOf('oven') === 0 ? 'oven' : 'heater'; }
+  function keys() { return group(id) === 'heater' ? ['r', 'w', 'm'] : ['r', 'k']; }
+  function preset(k) {
+    var a = L.APPLIANCES[id];
+    return String(k === 'r' ? L.capRate().p : k === 'k' ? (a.kwh || '') : k === 'w' ? (a.watts || '') : (a.minutes || ''));
+  }
+  function value(k) { return typed[k] === undefined ? preset(k) : typed[k]; }
+
+  // On the page this must stay on one line at 360px wide, whatever is typed, so long names and times are cut; Share gives them in full.
+  function lead(n, full) {
+    var a = L.APPLIANCES[id], g = group(id);
+    if (g === 'dryer') return (full ? a.name : a.name.replace(/ tumble| \(.*\)/g, '')) + ', one full load';
+    if (g === 'oven') return a.name + ', ' + (id === 'oven-60' ? 'one hour' : a.per);
+    return a.name + ', ' + (n.m === null ? 'your time' : n.m === 60 ? 'one hour' : n.m < 1 && !full ? 'under a minute' : tidy(n.m) + (n.m === 1 ? ' minute' : tidy(n.m).length > 5 && !full ? ' min' : ' minutes'));
+  }
+  function tidy(n) { return n < 0.001 ? 'under 0.001' : String(Number(n.toFixed(3))); }
+
+  // What is wrong with a box, or ''. 0.26 is a price in pounds.
+  function fault(k) {
+    var n = L.number(value(k), MAX[k], k);
+    return n === null ? HINT[k] : k === 'r' && n < 1 ? 'Type pence, like 26.32, not pounds' : '';
+  }
+  /* Half-typed: the last good answer stays and nothing is marked wrong until the visitor leaves the box or pauses. */
+  var waiting = 0;
+  function hold(ms) { clearTimeout(waiting); waiting = setTimeout(settle, ms); }
+  function settle() { if (waiting) { clearTimeout(waiting); waiting = 0; show(); reveal(); } }
+  /* The box in use stays put on the screen when text above it changes length. */
+  function steady(draw) {
+    var f = document.activeElement, on = !!f && f !== document.body && tool.contains(f), was = on ? f.getBoundingClientRect().top : 0;
+    draw();
+    var by = on && f.getClientRects().length ? f.getBoundingClientRect().top - was : 0;
+    if (by) window.scrollBy({ top: by, behavior: 'instant' });
+  }
+  function show() { steady(draw); }
+  function draw() {
+    clearTimeout(waiting); waiting = 0;
+    // Page left open into a new day: the price box must follow the cap, like the sum does.
+    if (day !== L.today()) { day = L.today(); if (typed.r === undefined) $('ac-r').value = preset('r'); }
+    var g = group(id), n = {}, opts = {}, bad = false, cap = L.capRate(day);
+    var until = new Date(cap.to + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+    var old = cap.stale && typed.r === undefined; // nobody has given a price that is still good
+    keys().forEach(function (k) {
+      var err = $('ac-e-' + k), says = fault(k);
+      n[k] = says ? null : L.number(value(k), MAX[k], k);
+      err.hidden = !says;
+      err.textContent = says;
+      $('ac-' + k).setAttribute('aria-invalid', String(n[k] === null));
+      if (n[k] === null) bad = true;
+    });
+    opts.rate = n.r;
+    if (g === 'heater') { opts.watts = n.w; opts.minutes = n.m; } else opts.kwh = n.k;
+    var res = L.cost(id, opts);
+    // Which figures are still ours, so the answer never passes them off as the visitor's.
+    var left = keys().filter(function (k) { return typed[k] === undefined; }).map(function (k) { return { r: 'price', k: 'power', w: 'power', m: 'time' }[k]; }).join(', ').replace(/, (\w+)$/, ' and $1');
+    var per = g === 'dryer' ? 'a full load' : g === 'oven' ? 'a cook' : 'for that time';
+    $('ac-for').textContent = old ? 'Old price, ended ' + until.replace(/ \d{4}$/, '') + ': type yours' : !touched ? 'Example: change it to yours below' : left ? 'Your answer, using our ' + left : 'Your answer';
+    $('ac-lead').textContent = lead(n); named = lead(n, true);
+    $('ac-big').textContent = res ? res.text : 'Check your numbers';
+    $('ac-big').setAttribute('data-bad', String(!res));
+    $('ac-text').textContent = res ? tidy(res.kwh) + ' kWh at ' + tidy(res.rate) + (res.kwh < 0.001 ? 'p/kWh.' : 'p per kWh.') : 'Fix the marked box, or tap Reset.';
+    $('ac-tip').textContent = TIP[id] || TIP[g];
+    $('ac-now').textContent = bad || !res ? 'Check the marked box' : (old ? 'Old price: ' : 'Now: ') + res.text + ' ' + per;
+    $('ac-said').textContent = '';
+
+    $('ac-cap').textContent = typed.r !== undefined ? (n.r === null ? '' : 'Using your price. ') + 'Reset brings back the price cap figure.'
+      : cap.stale ? 'Our price cap figure ended on ' + until + '. Type your own price.' : 'Filled in: price cap average, until ' + until + '.';
+    $('ac-jan').hidden = day > '2026-12-31';
+
+    var chips = tool.querySelectorAll('.ac-chip'), i;
+    for (i = 0; i < chips.length; i++) chips[i].setAttribute('aria-pressed', String(chips[i].getAttribute('data-g') === g || chips[i].getAttribute('data-a') === id));
+    var rows = tool.querySelectorAll('.ac-types');
+    for (i = 0; i < rows.length; i++) rows[i].hidden = rows[i].getAttribute('data-for') !== g;
+  }
+
+  // Writes the boxes. Not called while someone types, so their text is never changed under them.
+  function fill() {
+    var use = keys();
+    ['r', 'k', 'w', 'm'].forEach(function (k) {
+      $('ac-f-' + k).hidden = use.indexOf(k) < 0;
+      $('ac-' + k).value = value(k);
+    });
+    $('ac-f-k').querySelector('label').textContent = 'Electricity per ' + (group(id) === 'oven' ? 'cook' : 'full load') + ' (kWh)';
+  }
+
+  // A new appliance gets its own power figures; a typed price is kept.
+  function pick(a) { if (a !== id) { id = a; typed = typed.r === undefined ? {} : { r: typed.r }; } }
+
+  function hash() {
+    var h = '#a=' + id;
+    // Only a figure that passes the box's own check goes in the address, never half-typed or stray text.
+    keys().forEach(function (k) { if (typed[k] !== undefined && !fault(k)) h += '&' + k + '=' + encodeURIComponent(typed[k]); });
+    return h;
+  }
+  // A shared figure says which price it used, so it still makes sense after the price changes.
+  function priced() {
+    if (typed.r !== undefined) return 'at my own price per kWh';
+    var to = L.capRate(day).to;
+    return 'price cap average until ' + new Date(to + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  }
+  function save() { history.replaceState(null, '', hash()); }
+
+  function read() {
+    var q = {};
+    location.hash.slice(1).split('&').forEach(function (bit) {
+      var kv = bit.split('=');
+      try { q[kv[0]] = decodeURIComponent(kv[1] || ''); } catch (e) { /* a broken link: keep the example */ }
+    });
+    if (!Object.prototype.hasOwnProperty.call(L.APPLIANCES, q.a)) return;
+    id = q.a; typed = {}; touched = true;
+    keys().forEach(function (k) { if (L.number(q[k], MAX[k], k) !== null) typed[k] = q[k]; });
+  }
+
+  tool.addEventListener('input', function (ev) {
+    var k = (ev.target.id || '').replace('ac-', '');
+    if (!MAX[k]) return;
+    typed[k] = ev.target.value; touched = true;
+    save();
+    if (fault(k)) hold(1200); else show();
+    reveal();
+  });
+  tool.addEventListener('focusout', function () { if (waiting) hold(200); }); // a beat, so a button being tapped does not move first
+
+  tool.addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('button') : null;
+    if (!b) { reveal(); return; } // back in a box already marked wrong: show its hint
+    settle();
+    if (b.id === 'ac-reset') {
+      id = START; typed = {}; touched = false;
+      history.replaceState(null, '', location.pathname + location.search); fill(); show();
+    } else if (b.classList.contains('ac-chip')) {
+      var g = b.getAttribute('data-g');
+      if (g) { if (g !== group(id)) pick(FIRST[g]); } else pick(b.getAttribute('data-a'));
+      touched = true; save(); fill(); show();
+    } else if (b.id === 'ac-share') {
+      var url = 'https://lefttoit.com/appliance-cost/' + (touched ? hash() : '');
+      var said = $('ac-said');
+      if ($('ac-big').getAttribute('data-bad') === 'true') { said.textContent = 'Fix the marked box first, then share.'; return; }
+      var line = (touched ? '' : 'Example. ') + named + ': ' + $('ac-big').textContent + ' in electricity (' + $('ac-text').textContent.slice(0, -1) + ', ' + priced() + ').';
+      var copy = function () {
+        if (!navigator.clipboard) { said.textContent = url; return; }
+        navigator.clipboard.writeText(line + ' ' + url).then(function () { said.textContent = 'Copied: paste it anywhere.'; }, function () { said.textContent = url; });
+      };
+      if (navigator.share) navigator.share({ title: 'What one use costs', text: line, url: url }).catch(function (e) { if (e.name !== 'AbortError') copy(); });
+      else copy();
+    }
+  });
+  window.addEventListener('hashchange', function () { read(); fill(); show(); });
+  /* The "Now" line sticks just under the site header. With a phone keyboard open the screen can slide down over the page:
+     the line then moves down with it (not while pinch-zoomed). */
+  var vv = window.visualViewport;
+  function under() {
+    var h = document.querySelector('.lti-h'), tall = h && h.getBoundingClientRect ? h.getBoundingClientRect().height : 0;
+    var slid = vv && vv.scale < 1.05 ? vv.offsetTop : 0;
+    tool.style.setProperty('--ac-hdr', Math.round(Math.max(tall, slid)) + 'px');
+  }
+  /* A keyboard opening, or typing, must not leave the box in use, or the line saying how to fix it, behind the keyboard
+     or under the "Now" line. */
+  function reveal() {
+    var f = document.activeElement, k = f && (f.id || '').replace('ac-', '');
+    if (!vv || vv.scale >= 1.05 || !MAX[k]) return;
+    var err = $('ac-e-' + k), box = f.getBoundingClientRect(), end = err.hidden ? box.bottom : err.getBoundingClientRect().bottom, low = vv.offsetTop + vv.height - 12;
+    var high = parseFloat(tool.style.getPropertyValue('--ac-hdr')) + 6 + $('ac-now').offsetHeight + 34; // the line, then the box's label
+    var by = box.top < high ? box.top - high : end > low ? Math.min(end - low, box.top - high) : 0;
+    if (by) window.scrollBy({ top: by, behavior: 'instant' });
+  }
+  function resized() { under(); reveal(); }
+  if (tool.style.setProperty) {
+    under(); window.addEventListener('resize', resized); window.addEventListener('load', under);
+    if (vv) { vv.addEventListener('resize', resized); vv.addEventListener('scroll', under); }
+  }
+  // Left open past midnight, or a phone tab opened again days later: check the date again.
+  function newDay() { if (day !== L.today()) show(); }
+  document.addEventListener('visibilitychange', newDay); window.addEventListener('pageshow', newDay); setInterval(newDay, 60000);
+  read(); fill(); show();
+})();
+
+</script>
+<script>
+/* Only for this saved copy: a link you tap opens the page on lefttoit.com. Nothing runs until you tap. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="/"]');
+  if (a) a.href = 'https://lefttoit.com' + a.getAttribute('href');
+}, true);
+</script>
+</body>
+</html>

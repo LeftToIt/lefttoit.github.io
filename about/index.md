@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/about/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 # Hi, I'm Dan.
 
@@ -47,7 +47,7 @@ The best option comes first, even when it pays us nothing, and we say plainly wh
 
 ****Private** +**
 
-We don't track you: no cookies from us, no account, and our tools forget everything when you close the page.
+No cookies from us and no account. We count visits and link taps, never what you type. [Check it yourself](https://lefttoit.com/private/).
 
 Cloudflare Web Analytics counts visits. We also keep daily totals of taps on paid links, by page and link, and of which website or post of ours sent people here. Our totals hold no cookies, IDs, IP addresses or browser details, and nothing about you. If your browser sends Do Not Track or Global Privacy Control, you are left out of our totals. Once you click through to a company, their rules apply.
 

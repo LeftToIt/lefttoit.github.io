@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<!--
+  Marriage Allowance and uniform tax relief calculator. A copy from Left To It, saved 29 December 2026.
+
+  WHAT THIS IS
+  The working part of https://lefttoit.com/tax-money-back/ in one file. The code that works out
+  your answer is the same, line for line. We left out the menu, the pictures,
+  the visit counter and any paid link.
+
+  HOW TO CHECK IT IS PRIVATE
+  1. Turn off your internet. Open this file. It still works.
+  2. Look at the line below that says Content-Security-Policy. The words
+     connect-src 'none' tell your browser to refuse any background send.
+  3. Give this file to an AI assistant you trust. Ask: "Does this file send
+     what I type anywhere?"
+
+  A link you tap still opens a website, as any link does.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://lefttoit.com/tax-money-back/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marriage Allowance and uniform tax relief calculator (saved copy) | Left To It</title>
+<style>
+:root{--lti-y:#FFD23F;--lti-ink:#17161C;--lti-card:#FFFFFF;--lti-cream:#FFF5CF;--lti-dim:#F5C22B;--lti-soft:#4D4000;--lti-brake:#B3261A;
+ --lti-disp:"Plus Jakarta Sans","Arial Narrow",Impact,sans-serif;--lti-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--lti-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+ --lti-w:1180px;--lti-pad:clamp(16px,4vw,40px)}
+html{scroll-padding-top:84px}
+.lti-copy{background:var(--lti-y);color:var(--lti-ink);border:0;border-radius:999px;padding:9px 14px;font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer;flex:none}
+.lti-btn{display:inline-flex;align-items:center;gap:10px;background:var(--hl-slate,#2E2B38);color:var(--lti-y);text-decoration:none;border-radius:999px;padding:15px 22px;font:700 17px/1 var(--lti-sans);border:2.5px solid var(--lti-ink)}
+.lti-btn:hover{background:var(--lti-card);color:var(--lti-ink)}
+@media(max-width:900px){
+html{scroll-padding-top:116px}
+}
+:root{--lti-ease:cubic-bezier(.2,.8,.2,1);--lti-fast:150ms;--lti-med:220ms}
+html{-webkit-tap-highlight-color:transparent}
+::view-transition-old(root), ::view-transition-new(root){animation-duration:180ms;animation-timing-function:var(--lti-ease)}
+main a, main button, main summary{transition:background-color var(--lti-fast) var(--lti-ease),color var(--lti-fast) var(--lti-ease),border-color var(--lti-fast) var(--lti-ease),box-shadow var(--lti-fast) var(--lti-ease),transform var(--lti-fast) var(--lti-ease),opacity var(--lti-fast) var(--lti-ease)}
+.lti-btn, .btn, .lti-copy, .copy, main button{touch-action:manipulation}
+.lti-btn:active, .btn:active, .lti-copy:active, .copy:active, main button:active{transform:scale(.96)}
+@media (hover:hover){
+a.card:hover{transform:translateY(-2px)}
+}
+a.card:active{transform:translateY(1px) scale(.99)}
+main button.ok{animation:lti-pop 260ms var(--lti-ease)}
+:root{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow-y:clip;transition:block-size var(--lti-med) var(--lti-ease),content-visibility var(--lti-med) allow-discrete}
+details[open]::details-content{block-size:auto}
+summary::after, summary::marker{transition:transform var(--lti-med) var(--lti-ease)}
+main :focus-visible{transition:outline-offset var(--lti-fast) var(--lti-ease)}
+@media (prefers-reduced-motion:reduce){
+*, *::before, *::after, ::details-content{transition-duration:0s !important;animation-duration:0s !important;animation-iteration-count:1 !important}
+.lti-btn:active, .btn:active, main button:active, a.card:active{transform:none}
+}
+:root{color-scheme:only light}
+@media(max-width:600px){
+main:not(:has(.lti-goal)):has(>p.lead+.lti-mf+.copy,>p.lead+.lti-mf+p+.copy)>p.lead{display:block}
+main:has(>.lti-adnote)>h1{font-size:clamp(28px,8vw,36px)}
+main:has(>.lti-adnote)>.lead{font-size:17px;line-height:1.35}
+}
+.lti-copy{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:44px}
+main .copy button{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:44px}
+.lti-tl{position:relative;margin:8px 0 24px}
+.lti-steps{list-style:none;margin:0;padding:0 0 0 30px;position:relative}
+.lti-steps::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:3px;border-radius:2px;background:rgba(0,0,0,.18)}
+.lti-step{position:relative;margin:0 0 22px}
+.lti-step::before{content:"";position:absolute;box-sizing:border-box;left:-28px;top:6px;width:16px;height:16px;border-radius:50%;background:#FFD23F;border:3px solid #17161C;z-index:2}
+.lti-step.in::before, html:not(.lti-tljs) .lti-step::before{background:#2E2B38}
+.lti-steplbl{font:800 14px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.5px;margin:0 0 8px;color:#4D4000}
+.lti-step>section.card{margin-top:0;margin-bottom:0}
+.lti-step h3{font:800 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 10px;letter-spacing:-.3px}
+@media(max-width:600px){
+.lti-steps{padding-left:26px}
+.lti-steps::before{left:7px}
+.lti-step::before{left:-26px}
+}
+html body main a.btn, html body main .lti-btn:not(.lti-ghost), html body main .copy .bar button, html body main button.lti-copy:not(.ez-btn){--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  color:#17161C;text-decoration:none;font-family:Plus Jakarta Sans,system-ui,sans-serif;font-weight:800;border:0;border-radius:16px;min-height:44px;
+  padding:10px 16px;box-sizing:border-box;cursor:pointer;line-height:1.15;vertical-align:middle;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  transition:transform .12s,box-shadow .12s;margin-bottom:5px}
+html body main a.btn::after, html body main .lti-btn:not(.lti-ghost)::after, html body main .copy .bar button::after, html body main button.lti-copy:not(.ez-btn)::after{content:"";position:absolute;left:10%;right:10%;top:4px;height:40%;border-radius:999px;
+  background:none;pointer-events:none}
+html body main a.btn:active, html body main .lti-btn:not(.lti-ghost):active, html body main .copy .bar button:active, html body main button.lti-copy:not(.ez-btn):active{transform:translateY(4px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+@media (prefers-reduced-motion:reduce){
+html body main a, html body main button{transition:none}
+}
+html body main details.fold>summary{display:flex;align-items:center;gap:10px;list-style:none;min-height:44px}
+html body main details.fold>summary::-webkit-details-marker{display:none}
+html body main details.fold>summary::before{content:"+";flex:0 0 auto;font:800 22px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.fold[open]>summary::before{content:"\2212"}
+html body main details.fold>summary h2{margin:0;font-size:22px;line-height:1.1}
+html body main .copy .bar button, html body main button.lti-copy:not(.ez-btn){font-size:15px}
+html body main button.pick{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C;border:0;border-radius:16px;min-height:44px;padding:10px 14px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;
+  font-weight:800;margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main button.pick:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+html body main button.pick[aria-pressed="true"], html body main button.pick.on, html body main button.pick.sel{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c))}
+html body main form.card>button:not([class]), html body main button.copy{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;
+  padding:10px 16px;font-weight:800;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
+  margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main form.card>button:not([class]):active, html body main button.copy:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
+html body main details.fold, html body main details.more:not(.aifoot){background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;
+  padding:0!important;margin:0!important}
+html body main details.fold:last-of-type, html body main details.more:not(.aifoot):last-of-type{border-bottom:2.5px solid #17161C!important}
+html body main details.fold>summary, html body main details.more:not(.aifoot)>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;
+  list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.fold>summary::-webkit-details-marker, html body main details.more:not(.aifoot)>summary::-webkit-details-marker{display:none}
+html body main details.fold>summary::before, html body main details.fold>summary h2::after, html body main details.fold>summary h2::before, html body main details.more:not(.aifoot)>summary::before{content:none!important;display:none!important}
+html body main details.fold>summary::after, html body main details.more:not(.aifoot)>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.fold[open]>summary::after, html body main details.more:not(.aifoot)[open]>summary::after{content:"\2212"}
+html body main details.fold>summary h2{margin:0}
+html body main details.fold[open], html body main details.more:not(.aifoot)[open]{padding-bottom:14px!important}
+html body main button[data-set]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;margin-bottom:8px}
+html body main button[data-set][aria-pressed="true"]{--c:#2E2B38;--c2:#5c5c5c;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+@media (scripting:none){
+html body main :is(button.lti-prompt-all,.copy .bar button,button[data-lti-copy]):not(#_){display:none!important}
+}
+html body main a.g{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;border:0!important;color:#17161C!important;text-decoration:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;border-radius:18px!important;margin-bottom:10px}
+html body main .lti-gbox{background-image:linear-gradient(#2E2B38,#2E2B38)!important;
+  box-shadow:inset 0 0 0 3px #17161C,0 5px 0 #17161C!important}
+[id]{scroll-margin-top:calc(var(--lti-hdr,64px) + 16px)}
+html body main .lti-gbox, html body .lti-gbox{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+html body{font-family:var(--lti-sans);background-color:var(--lti-y);margin:0}
+html body main h1{font-family:var(--lti-sans)!important;font-weight:800!important;text-transform:none!important;letter-spacing:-.02em!important;
+  font-size:clamp(30px,2.4vw + 21px,52px)!important;line-height:1.08!important}
+html body main h2{text-transform:none!important}
+html body main details:not(.lti-showall)>summary{display:flex!important;align-items:center;
+  justify-content:space-between;gap:12px;min-height:44px;list-style:none!important;cursor:pointer;font-weight:800}
+html body main details:not(.lti-showall)>summary::-webkit-details-marker{display:none}
+html body main details:not(.lti-showall)>summary::after{content:"+"!important;display:block!important;
+  flex:none;margin-left:auto;width:24px;text-align:center;font:800 26px/1 var(--lti-sans)!important;position:static!important;transform:none!important;
+  border:0!important;background:none!important;box-shadow:none!important;height:auto!important}
+html body main details:not(.lti-showall)[open]>summary::after{content:"\2212"!important}
+html body main select, html body main input:is([type=text],[type=number],[type=email],[type=tel],[type=month],:not([type])):not([role=combobox]):not(#pmx):not([inputmode=numeric][min="1"][max="90"]){-webkit-appearance:none!important;appearance:none!important;border:2px solid #17161C!important;border-radius:14px!important;color:#17161C!important;
+  font:600 17px/1.2 var(--lti-sans)!important;min-height:48px;padding:10px 12px!important;box-sizing:border-box}
+html body main select{padding-right:42px!important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 9l7 7 7-7' fill='none' stroke='%23111' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center/16px #FFF5CF!important;cursor:pointer}
+html body main a.g{--c:#2E2B38!important;--c2:#2E2B38!important;--c3:#17161C!important;
+ background:linear-gradient(#2E2B38,#2E2B38) #2E2B38!important;
+ color:#FFD23F!important;border:0!important;border-radius:18px!important;
+ box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important}
+html body main a.g span:not(.chip){color:#f2f2f2!important}
+html body main a.g b, html body main a.g h2, html body main a.g h3{color:#FFD23F!important}
+html body main a.g:focus-visible{outline:3px solid #17161C!important;outline-offset:3px}
+html body main .lti-reset{margin:0;width:48px;height:48px;border:0;border-radius:50%;cursor:pointer;color:#FFD23F;flex:none;
+  display:inline-flex;align-items:center;justify-content:center;font:800 22px/1 var(--lti-sans);padding:0;
+  background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;-webkit-tap-highlight-color:transparent}
+html body main .lti-reset:active{transform:translateY(3px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+:where(main a:not([class])){color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+html body main :is(.ez-act,.bar,.lti-next,.lr-row,.lti-codebar){align-items:center}
+html body main a.g b{text-transform:none!important}
+html body main>a.btn+a.btn{margin-left:10px!important}
+html body main .lti-step>.lti-btn{margin-top:14px!important}
+html body main :is(.copy,.promptbox,.ag-prompt,pre)+:is(button.copy,button.ag-btn){margin-top:14px!important}
+html body main .card>p.private{display:flow-root;margin-bottom:14px}
+html body main details>summary:has(>b:first-child){justify-content:flex-start!important;gap:4px}
+html body main details>summary:has(>b:first-child)::after{margin-left:auto!important}
+html body main :is(.copy,.lti-action)+p{margin-top:16px!important}
+html body main :is(.three3,.three){gap:12px!important}
+html body main :is(input,select)+p.private, html body main .row+p.private{margin-top:14px!important}
+html body main :is(.size,.how,.checks) span.t, html body main span.tag{padding-left:7px!important;padding-right:7px!important}
+html body main :is(a.l,div.l){margin-bottom:12px}
+html body main p:has(+.card.faq){margin-bottom:18px!important}
+html body main .row+p.private.private, html body main form.card>p.private:not(:first-child){margin-top:14px!important}
+html body main input[name=need_custom]{margin-right:8px}
+html body main .tag{margin-top:4px}
+@media(max-width:600px){
+html body main .basis li{row-gap:8px!important}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{display:block}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{font:700 16px/1.28 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 4px}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto!important}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{display:block}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{font:700 16px/1.28 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 4px}
+}
+html body main :is(p,li,dd,blockquote){overflow-wrap:break-word}
+html body main :is(.lti-ai-opens,.lti-ai-br)[hidden]{display:none!important}
+html:root body main :is(.lti-ai-chip.lti-ai-chip,.pmkind.pmkind,.hq-who.hq-who)[data-kind][aria-pressed]::before{content:none!important}
+@media(max-width:350px){
+html:root body main :is(.pmkinds,.hq-whos){display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+}
+html{-webkit-tap-highlight-color:transparent}
+body{background:#FFD23F;color:#17161C;font:500 17px/1.5 var(--lti-sans,"Plus Jakarta Sans",sans-serif);margin:0}
+main{max-width:720px;margin:0 auto;padding:16px 16px 64px}
+h1{margin:0 0 8px}
+h2{font:800 22px/1.2 var(--lti-sans,"Plus Jakarta Sans",sans-serif);margin:20px 0 10px}
+h3{display:inline;font-size:17px}
+.sub{font-weight:800;font-size:18px;line-height:1.25;margin:14px 0 6px}
+p{margin:0 0 10px}
+.lead{font-weight:600;margin:0 0 12px}
+.card{background:#fff;border:3px solid #17161C;border-radius:18px;padding:14px;margin:0;box-shadow:0 5px 0 #17161C}
+.res{color:#fff;border-radius:16px;padding:14px 16px;background:#2E2B38}
+.res p{margin:4px 0 0}
+.res p.tag{margin:0 0 4px;color:#FFD23F;font-weight:800;font-size:14px}
+.res b.big{display:block;font:800 46px/1.05 var(--lti-sans,"Plus Jakarta Sans",sans-serif);color:#FFD23F;font-variant-numeric:tabular-nums}
+.res ul{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;text-align:center;font-variant-numeric:tabular-nums}
+.res li span{display:block;font-size:14px;color:#eee}
+.res li b{font-size:16px;color:#FFD23F}
+.small{font-size:15px}
+.tool-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.tool-top b{font-size:18px}
+.q{display:block;font-weight:800;font-size:15px;margin:14px 0 8px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 8px}
+html body main .chips button.pick{padding-left:4px;padding-right:4px}
+button.pick{font:800 15px/1.2 var(--lti-sans,"Plus Jakarta Sans",sans-serif);min-height:52px;cursor:pointer}
+input[type=text], select{display:block;width:100%;box-sizing:border-box;font:600 17px var(--lti-sans,"Plus Jakarta Sans",sans-serif);border:2px solid #17161C;border-radius:14px;background:#fff;color:#17161C;padding:10px 12px;min-height:48px}
+input[aria-invalid=true]{background:#FFD9D4}
+input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible{outline:3px solid #17161C;outline-offset:2px}
+.err{color:#B3261A;font-weight:700;font-size:15px;margin:8px 0 0}
+.err:empty, #tm-cap:empty, #tm-swap:empty, #tm-used:empty, #tm-rate:empty{display:none}
+.check{display:flex;gap:10px;align-items:center;min-height:44px;margin:8px 0 0;font-weight:700;font-size:15px}
+.check input{width:24px;height:24px;flex:none;accent-color:#17161C}
+html body main .bar{position:sticky;bottom:8px;z-index:5;margin:14px 0 0;padding:10px 12px;border-radius:14px;background:#2E2B38;color:#FFD23F;font-weight:800;font-size:16px;text-align:center;font-variant-numeric:tabular-nums}
+main button, main input, main select{scroll-margin-bottom:76px}
+html:has(#tm :focus){scroll-padding-bottom:90px}
+@media(max-height:480px){
+html body main .bar{position:static}
+}
+.note{background:#FFF5CF;border:2px solid #17161C;border-radius:14px;padding:10px 12px;margin:14px 0;font-size:15px}
+.fold{border-top:2px solid #17161C;padding:6px 0}
+.fold summary{cursor:pointer}
+.go{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin:12px 0}
+main a{color:inherit}
+main .go a.lti-btn{color:#17161C}
+html body main .go a.lti-btn, html body main button.lti-copy{min-height:48px;font-size:15px;margin-bottom:5px}
+.inline{display:inline-block;padding:10px 0;min-height:44px;box-sizing:border-box}
+.prompt{white-space:pre-wrap;background:#FFF5CF;border:2px solid #17161C;border-radius:14px;padding:12px 16px;font:500 14px/1.5 "IBM Plex Mono",ui-monospace,monospace;margin:8px 0 12px}
+@media(max-width:520px){
+.res ul{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px 4px}
+.res li{grid-column:span 2}
+.res li:nth-child(4){grid-column:2/span 2}
+}
+@media(max-width:340px){
+.res{padding:14px 10px}
+.res p.tag{letter-spacing:-.3px}
+}
+[hidden]{display:none!important}
+:root{--hl-ink:#17161C;--hl-slate:#2E2B38;--hl-slate2:#3D394A;--hl-sun:#FFD23F;--hl-cream:#FFF5CF;--hl-tile:#FFECAA;--hl-on:#F4EDD6;--hl-soft:#3A3000;--hl-ring:inset 0 0 0 2.5px var(--hl-ink);--hl-lip:0 4px 0 var(--hl-ink);--hl-spring:cubic-bezier(.34,1.56,.64,1);
+--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.95'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip):not(.black,.next,.lti-gbox,.lti-gbox *){background:var(--hl-cream);border:3px solid var(--hl-ink)!important;border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main .card :is(.lvl,tr){background:#fff}
+html :is(body,#hl#hl) main :is(.ac-res,.lti-panel,.lti-ask,.hq-out,.card.black,.card.next){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main .lti-gbox:is(.card,.hq-out,.lti-ask,.lti-panel){box-shadow:0 5px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ghost,.lti-prompt-all,.lti-v2task,a.g,.lti-showall>summary,.hq-share,button.showall):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-tile),var(--hl-tile))!important;color:var(--hl-ink)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g) :is(b,span,em):not(.chip){color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a){transition:transform .22s var(--hl-spring),box-shadow .12s}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a):active{transform:translateY(3px);transition-duration:.05s}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{content:""!important;box-sizing:border-box;flex:none;width:34px!important;height:34px!important;margin:0 2px 4px auto!important;border-radius:50%;box-shadow:var(--hl-ring),0 3px 0 var(--hl-ink)!important;transform:none!important;rotate:none;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M17 11.500v11M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))[open]>summary::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main :is(.card,.lti-v2card,.lti-gbox,.lti-ask){--fold:var(--hl-sun)}
+html :is(body,#hl#hl) main details>summary>span[aria-hidden=true]:last-child:not(.lti-ico){display:none}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.dr-top,.lti-receipt,.lv-bar,.wn-row,div.l,table.static){background-color:var(--hl-cream)}
+html :is(body,#hl#hl) main a.l:not(:hover):not(:active){background-color:var(--hl-cream)}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.lv-bar,.pmacts,.sl-acts){box-shadow:0 -3px 0 var(--hl-ink)}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main *{transition:none!important}
+}
+:root{--hl-tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.ac-chip,.copy .bar button,.lti-copy,.lti-ghost,.lti-prompt-all,.lti-next a,.lti-ai-chip,nav.lti-onpage a,.lti-showall>summary,button.showall,.hq-share,button[type=submit]):not(#hl){border-radius:999px!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g):not(#hl){border-radius:18px}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.lti-copy,.lti-next a:first-of-type):not(.lti-ghost,.lti-reset,[aria-pressed],[aria-current],.on,.is-on,#hl){background:var(--hl-gl),linear-gradient(var(--hl-sun),var(--hl-sun))!important;color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip,.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.lti-ai-rows):not(.black,.next,.lti-gbox,.lti-gbox *){background-color:#fff}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{--fold:var(--hl-sun);width:25px!important;height:25px!important;box-shadow:var(--hl-ring),0 2px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ai-chip,.ac-chip,.btn)[aria-pressed=true]:not(:where(#energy-house *))::before{content:"";flex:none;display:inline-block;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is([class*="-chip"],.pmbtn,.pick,.size,.sl-btn,.ltp-tile,.how button,.opts button):is([aria-pressed=true],[aria-checked=true]):not(.lti-ai-chip,.ac-chip,:where(#energy-house *))::before{content:"";flex:none;display:inline-block;position:static;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is(.dk,.sl-dark,button.copy,.go,.lti-freetools a.lti-bk,.cd-btn,.wm-btn,button.lti-share.lti-bk):not([aria-pressed=true],[aria-current],.on,.is-on,:where(#energy-house *)) :is(b,span,em,small,i):not(.chip){color:var(--hl-ink)!important}
+:root{--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(7 3.5) scale(.773)' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(button,a,label,summary):is([aria-pressed=true],[aria-checked=true],.on):not(:where(#energy-house *)){animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main details[open]:not(:where(#energy-house *))>summary::after{animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main .lti-step>.card+.card{margin-top:23px}
+html :is(body,#hl#hl) main :is(input,textarea):not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :focus-visible:not(:where(#energy-house *)){outline:3px solid var(--hl-ink);outline-offset:4px}
+html :is(body,#hl#hl) main :is(.lti-gbox,.lti-ask,.ac-res,.card.black,.card.next) :focus-visible:not(:where(#energy-house *)){outline-color:var(--hl-sun)}
+html :is(body,#hl#hl) main :is([class$="-opts"],.opts,.dr-grid,.dr-row,.tregs,.ltp-row,.hq-wants,.hq-list,.pmtasks,.pmgrps,.pmwhos,.tabs.routes,.sizes,.how,.sl-whos,.sl-by,.wn-nets):not(:where(#energy-house *)){row-gap:14px!important}
+html :is(body,#hl#hl) main :is(.ac-res,.rx-res){margin-bottom:23px}
+html :is(body,#hl#hl) main>.card+.card{margin-top:23px}
+html :is(body,#hl#hl) main .two{row-gap:23px}
+html :is(body,#hl#hl) main :is(.hq-reset,.lv-round):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main .lti-step>.card+.card{margin-top:26px!important}
+html :is(body,#hl#hl) main .card>.private+:is(h2,h3), html :is(body,#hl#hl) main .card>p+h2{margin-top:18px}
+html :is(body,#hl#hl) main button.lti-reset+select{margin-top:14px}
+:root{--hl-knob:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 13' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/svg%3E");
+--hl-ticked:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFD23F' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+--hl-plus:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%2317161C' stroke-width='3.6' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;height:48px;margin:0;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;cursor:pointer;touch-action:pan-y;--hl-at:var(--p,var(--at,0%))}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-runnable-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-progress{background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;box-sizing:border-box;width:36px;height:36px;margin-top:-12px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-thumb{box-sizing:border-box;width:36px;height:36px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-webkit-slider-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-moz-range-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:-2px;border-radius:14px}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-webkit-slider-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-moz-range-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;box-sizing:border-box;flex:none;width:30px;height:30px;min-height:0;margin:0 12px 3px 0;padding:0;border:2.5px solid var(--hl-ink);border-radius:10px;background:#fff;box-shadow:0 3px 0 var(--hl-ink);vertical-align:middle;cursor:pointer}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)){border-radius:50%}
+html :is(body,#hl#hl) main input[type=checkbox]:not(:where(#energy-house *)):checked{background:var(--hl-ticked) center/20px 20px no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)):checked{background:radial-gradient(circle,var(--hl-sun) 5.5px,transparent 6px) center/100% 100% no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main label:has(>input:is([type=checkbox],[type=radio])):not(:where(#energy-house *)){cursor:pointer;min-height:44px;gap:0}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *),[role=combobox]){border:2.5px solid var(--hl-ink)!important;border-radius:14px;background-color:var(--hl-cream)!important;color:var(--hl-ink);min-height:48px;font-weight:700}
+html :is(body,#hl#hl) main select:not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;padding-right:42px;background:var(--hl-plus) right 11px center/21px 21px no-repeat var(--hl-cream)!important;box-shadow:var(--hl-lip)!important;margin-bottom:4px;text-overflow:ellipsis;cursor:pointer}
+html :is(body,#hl#hl) main select:not(:where(#energy-house *),:disabled):active{transform:translateY(3px);box-shadow:0 1px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main input:not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :is(select,input:not([type=range])):not(:where(#energy-house *)):disabled{border-style:dashed!important;background-color:transparent!important;box-shadow:none!important;color:#544500;cursor:default;-webkit-text-fill-color:currentColor;opacity:1}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled{cursor:default}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-runnable-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main :is(.lti-gbox,.black,.lti-ask) :is(input,select):focus-visible{outline-color:var(--hl-sun)}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main input{animation:none!important}
+html :is(body,#hl#hl) main input[type=range]::-webkit-slider-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-webkit-slider-thumb{transform:none!important}
+html :is(body,#hl#hl) main input[type=range]::-moz-range-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-moz-range-thumb{transform:none!important}
+}
+html :is(body,#hl#hl) main :is(.btn.trs,.rx-reset):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+@media(max-width:430px){
+html :is(body,#hl#hl) main #tm .pick:not(#hl){font-size:14px;padding-left:2px;padding-right:2px}
+}
+@media(max-width:430px){
+html :is(body,#hl#hl) main #tm .row>.pick:not(#hl):not(#hm){padding-left:7px;padding-right:7px}
+}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl){gap:6px}
+@media(max-width:430px){
+html :is(body,#hl#hl) main #tm .pick:not(#hl):not(#hm)::before{display:none!important;content:none!important}
+}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl):not(#hm){gap:8px}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main:not(.lti):not(:where(.eh-main)){max-width:1140px!important;width:auto;padding-left:20px!important;padding-right:20px!important;box-sizing:border-box;margin-left:auto!important;margin-right:auto!important}
+html :is(body,#hl#hl) main .below{max-width:none!important}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page){display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(11,auto) 1fr;column-gap:28px;align-items:start}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>*{grid-column:1/-1;min-width:0}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(p,h1,ul,ol,.lti-mf):not(.lti-tl~*,.sk-fold~*,.sk-group~*,.lti-ask~*,section~*){grid-column:1/span 3}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(.lti-ask,.lti-follow-box,.card.ad,.lti-facts,a.g){grid-column:span 3;align-self:stretch}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(14,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>:is(h1,.lti-next){grid-column:1/-1}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>h1+*{grid-column:1;grid-row:2/span 14}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto) 1fr;column-gap:44px;align-items:start}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>:first-child{grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .below{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main .below>*{min-width:0;grid-column:1/-1}
+html :is(body,#hl#hl) main .below>.fold{grid-column:auto;max-width:none}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure)){grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure))~.fold{grid-column:2}
+html :is(body,#hl#hl) main:has(>.ez), html :is(body,#hl#hl) main>div:has(>.ez){display:flex;flex-wrap:wrap;column-gap:24px;align-items:stretch}
+html :is(body,#hl#hl) main:has(>.ez)>*, html :is(body,#hl#hl) main>div:has(>.ez)>*{flex:1 1 100%;min-width:0}
+html :is(body,#hl#hl) main:has(>.codebox){display:flex;flex-wrap:wrap;column-gap:28px;align-items:flex-start}
+html :is(body,#hl#hl) main:has(>.codebox)>*{flex:1 1 100%;min-width:0;box-sizing:border-box}
+html :is(body,#hl#hl) main:has(>.rx-res){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(12,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:has(>.rx-res)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>.rx-res)>:is(h1,.lti-next){grid-column:1/-1}
+}
+.tt-fold{margin:10px 0 0;border:0!important;border-top:2px solid #17161C!important;border-radius:0!important;background:none!important;box-shadow:none!important;padding:0!important}
+.tt-fold>summary{list-style:none;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700;font-size:16px;cursor:pointer}
+.tt-fold>summary::-webkit-details-marker{display:none}
+.tt-fold>summary::before{content:none!important}
+.tt-fold>summary::after{content:"+"!important;flex:none;width:24px;height:24px;box-sizing:border-box;border:2px solid #17161C;border-radius:50%;background:#FFD23F;color:#17161C;display:grid;place-items:center;font:800 17px/1 "Plus Jakarta Sans",sans-serif;box-shadow:0 2px 0 #17161C;position:static;transform:none}
+.tt-fold[open]>summary::after{content:"\2212"!important}
+main .copy .bar>span, main p.private, main form .label, main label.label{font-size:14px!important}
+html :is(body,#hl#hl) main .lti-steplbl{margin:0 0 12px}
+html :is(body,#hl#hl) main>h2, html :is(body,#hl#hl) main section>h2{margin-bottom:16px}
+html :is(body,#hl#hl) main details+h2, html :is(body,#hl#hl) main details+:is(section,div)>h2:first-child{margin-top:32px}
+[data-pic]{display:block;background:#FFECAA;overflow:hidden;line-height:0;flex:none}
+.lti-picht>:last-child{margin-bottom:0}
+html :is(body,#hl#hl) main .lti-picht>h1+p{margin-top:8px}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main>.lti-pich:not(#hl){grid-column:1/-1!important;max-width:none}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>.lti-pich+*{grid-column:1;grid-row:2/span 14}
+.lti-pich{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:36px;align-items:center;margin-bottom:20px}
+}
+
+/* Only for this saved copy */
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0}
+main{max-width:760px!important;margin:0 auto!important;padding:16px!important}
+main .lti-pich{margin-bottom:14px}
+.copy-note{background:#17161C;color:#fff;padding:14px 16px;font:600 16px/1.45 system-ui,sans-serif}
+.copy-note div{max-width:728px;margin:auto}.copy-note a{color:#FFD23F}.copy-note p{margin:4px 0 0;font-weight:400}
+[id$="-share"],.lti-toonpause,.lti-picp,#results-json{display:none!important}
+</style>
+</head>
+<body>
+<div class="copy-note"><div>Your own copy. It works with the internet off.<p>Saved 29 December 2026. Rules and prices change: <a href="https://lefttoit.com/tax-money-back/" rel="noopener noreferrer">get the latest</a>.</p></div></div>
+<main class="lti-toolfirst" id="main">
+<div class="lti-pich"><div class="lti-picht"><h1>Tax money back in two minutes</h1>
+<p class="lead">Marriage Allowance and uniform or work costs, year by year.</p></div></div>
+<div class="lti-tl">
+<ol class="lti-steps">
+<li class="lti-step"><p class="lti-steplbl">Your answer</p>
+<div aria-live="polite" class="res lti-gbox"><p class="tag" id="tm-tag">Example: nurse £25k, partner £10k</p>
+<b class="big" id="tm-big">£1,385</b>
+<p id="tm-split">Marriage Allowance: £1,260</p><p id="tm-split2">Work costs: £125</p>
+<ul aria-label="Estimate for each tax year"><li><span>22/23</span><b id="tm-y2022">£277</b></li><li><span>23/24</span><b id="tm-y2023">£277</b></li><li><span>24/25</span><b id="tm-y2024">£277</b></li><li><span>25/26</span><b id="tm-y2025">£277</b></li><li><span>26/27</span><b id="tm-y2026">£277</b></li></ul></div></li>
+<li class="lti-step"><p class="lti-steplbl">About you</p>
+<form aria-label="Tax money back estimate" autocomplete="off" class="card" data-lti-action="" id="tm" novalidate="">
+<div class="tool-top"><b>Change the example</b><button aria-label="Reset" class="lti-reset" id="tm-reset" type="button">↺</button></div>
+<p class="small">Each tap or number changes the estimate above and at the foot of this box.</p>
+<span class="q">Where do you live?</span>
+<div class="row"><button aria-pressed="true" class="pick" data-where="uk" type="button">England, Wales or NI</button><button aria-pressed="false" class="pick" data-where="sc" type="button">Scotland</button></div>
+<h2 id="marriage-allowance">Marriage Allowance</h2>
+<span class="q">Married or in a civil partnership?</span>
+<div class="row"><button aria-pressed="true" class="pick" data-married="yes" type="button">Yes</button><button aria-pressed="false" class="pick" data-married="no" type="button">No</button></div>
+<div id="tm-pay">
+<label class="q" for="tm-low">Lower earner: income a year, before tax</label><input aria-describedby="tm-low-err" id="tm-low" inputmode="decimal" type="text" value="10000"/><p class="err" id="tm-low-err" role="alert"></p>
+<label class="q" for="tm-high">Higher earner: income a year, before tax</label><input aria-describedby="tm-high-err" id="tm-high" inputmode="decimal" type="text" value="25000"/><p class="err" id="tm-high-err" role="alert"></p>
+<p aria-live="polite" class="note" id="tm-swap"></p>
+<span class="q">Which years was this true?</span><p class="small" id="tm-myon">5 years on. Tap a year to change it.</p><div class="chips"><button aria-pressed="true" class="pick" data-my="2022" type="button">2022/23</button><button aria-pressed="true" class="pick" data-my="2023" type="button">2023/24</button><button aria-pressed="true" class="pick" data-my="2024" type="button">2024/25</button><button aria-pressed="true" class="pick" data-my="2025" type="button">2025/26</button><button aria-pressed="true" class="pick" data-my="2026" type="button">2026/27</button></div></div>
+<p aria-live="polite" class="note" id="tm-why">You fit the rules: £252 a year.</p>
+<h2 id="uniform-work-clothing-and-tools">Uniform, work clothing and tools</h2>
+<label class="q" for="tm-ind">Your industry</label><select id="tm-ind"><option>Health and care</option></select>
+<div id="tm-jobwrap"><label class="q" for="tm-job">Your job</label><select id="tm-job"><option>Nurses and midwives</option></select></div>
+<p aria-live="polite" class="note" id="tm-jobfull">Nurses and midwives. GOV.UK flat rate: £125 a year.</p>
+<div id="tm-work">
+<div id="tm-nurse"><label class="check"><input id="tm-shoes" type="checkbox"/>My shoes must be one colour or style (+£12)</label>
+<label class="check"><input id="tm-tights" type="checkbox"/>So must my tights or stockings (+£6)</label></div>
+<div id="tm-who"><span class="q">Who had these work costs?</span>
+<div class="row"><button aria-pressed="true" class="pick" data-worker="high" type="button">Higher earner</button><button aria-pressed="false" class="pick" data-worker="low" type="button">Lower earner</button></div></div>
+<div hidden="" id="tm-own"><label class="q" for="tm-income">Your income a year, before tax (optional)</label><input aria-describedby="tm-income-err" id="tm-income" inputmode="decimal" placeholder="e.g. 14000" type="text"/><p class="err" id="tm-income-err" role="alert"></p></div>
+<label class="q" for="tm-band">Highest tax rate you paid</label><select id="tm-band"><option>Basic rate, 20%</option></select>
+<p aria-live="polite" class="note" id="tm-rate"></p>
+<label class="q" for="tm-paid">Employer pays you back, £ a year (optional)</label><input aria-describedby="tm-paid-err" id="tm-paid" inputmode="decimal" placeholder="e.g. 20" type="text"/><p class="err" id="tm-paid-err" role="alert"></p>
+<label class="q" for="tm-spent">Or what you really spent a year, with receipts (optional)</label><input aria-describedby="tm-spent-err" id="tm-spent" inputmode="decimal" placeholder="e.g. 180" type="text"/><p class="err" id="tm-spent-err" role="alert"></p>
+<p aria-live="polite" class="note" id="tm-used"></p>
+<p aria-live="polite" class="note" id="tm-cap"></p>
+<span class="q">Which years did you pay these costs?</span><p class="small" id="tm-wyon">5 years on. Tap a year to change it.</p><div class="chips"><button aria-pressed="true" class="pick" data-wy="2022" type="button">2022/23</button><button aria-pressed="true" class="pick" data-wy="2023" type="button">2023/24</button><button aria-pressed="true" class="pick" data-wy="2024" type="button">2024/25</button><button aria-pressed="true" class="pick" data-wy="2025" type="button">2025/26</button><button aria-pressed="true" class="pick" data-wy="2026" type="button">2026/27</button></div>
+<p class="note">You must have paid tax that year. Not for everyday clothes, protective equipment, the first purchase of clothing or washing your employer offers free.</p><details class="tt-fold"><summary>What counts</summary><p class="small">Counts: cleaning, repairing or replacing a uniform or specialist clothing, and small tools. Not the first purchase of clothing, everyday clothes, protective equipment, or washing your employer would do free. You must have paid tax that year, and the relief cannot be more than the tax you paid.</p></details></div>
+<p class="small"><b>We don't want your data:</b> it stays in your browser and is gone when you close the page.</p>
+<p aria-live="polite" class="bar lti-gbox" id="tm-bar">Example: £1,385</p>
+</form></li>
+<li class="lti-step"><p class="lti-steplbl">Next step</p>
+<div class="card"><h2 id="claim-it-yourself" style="margin-top:0">Claim it yourself</h2>
+<div id="tm-go-m"><p aria-level="3" class="sub" role="heading">Claim Marriage Allowance</p>
+<p>The lower earner applies. For past years, GOV.UK says to apply by post with form MATCF.</p>
+<div class="go"><a class="lti-btn" href="https://www.gov.uk/guidance/apply-for-marriage-allowance-by-post" rel="noopener noreferrer" target="_blank">Past years: GOV.UK by post</a>
+<a class="lti-btn" href="https://www.gov.uk/apply-marriage-allowance" rel="noopener noreferrer" target="_blank">This year: apply on GOV.UK</a></div></div>
+<div id="tm-go-w"><p aria-level="3" class="sub" role="heading">Claim work costs</p>
+<div id="tm-claim">
+<p id="tm-how">Choose "Uniform, work clothing and tools". No receipts are needed for the flat rate.</p>
+<div class="go"><a class="lti-btn" href="https://www.gov.uk/tax-relief-for-employees/uniforms-work-clothing-and-tools" rel="noopener noreferrer" target="_blank">Claim work costs on GOV.UK</a></div>
+<p class="small">Prefer paper? <a class="inline" href="https://www.gov.uk/guidance/send-an-income-tax-relief-claim-for-job-expenses-by-post-or-phone" rel="noopener noreferrer" target="_blank">GOV.UK: claim by post with form P87</a></p></div>
+<p hidden="" id="tm-sa">Your job expenses are over £2,500 a year, so GOV.UK says you need to fill in a Self Assessment tax return. Do not use the online claim or form P87. <a class="inline" href="https://www.gov.uk/guidance/send-an-income-tax-relief-claim-for-job-expenses-by-post-or-phone" rel="noopener noreferrer" target="_blank">GOV.UK: the £2,500 limit</a></p></div>
+<div hidden="" id="tm-go-none"><p aria-level="3" class="sub" id="tm-none" role="heading">Nothing to claim on these answers</p>
+<p>Got savings, dividends or job benefits too, or not sure? HMRC can check.</p>
+<div class="go"><a class="lti-btn" href="https://www.gov.uk/government/organisations/hm-revenue-customs/contact/income-tax-enquiries-for-individuals-pensioners-and-employees" rel="noopener noreferrer" target="_blank">Ask HMRC's tax helpline</a></div></div>
+<p class="note">Send a Self Assessment tax return? Claim work costs on the return instead.</p>
+<div class="go"><button class="lti-copy" id="tm-record" type="button">Copy my estimate</button></div></div>
+<div class="card" style="margin-top:16px"><h2 id="let-your-assistant-find-the-papers" style="margin-top:0">Let your assistant find the papers</h2>
+<p class="small">For an assistant that can read your email, such as Meta's Muse. It gathers, you claim.</p>
+<p class="prompt" data-lti-prompt="" id="tm-prompt">Help me get ready to claim UK tax relief. Look in my email and files for payslips, P60s and receipts from 6 April 2022 to today. For each tax year (6 April to 5 April) list my pay before tax, the tax paid, my job title, and anything I paid to clean, repair or replace a uniform, specialist clothing or work tools, and whether I was paid back for any of it. Then tell me what is missing. Only read: do not sign in to GOV.UK, send, submit or claim anything.</p>
+<button class="lti-copy" id="tm-copy" type="button">Copy the prompt</button></div></li>
+</ol></div>
+<p class="small">An estimate, not a decision by HMRC. It assumes wages or pension only, the same income and job each year, and today's flat rates for every year.</p>
+<section aria-label="Questions"><h2 id="questions">Questions</h2><details class="fold"><summary><h3 id="do-i-need-a-claims-firm">Do I need a claims firm?</h3></summary><p>No. You can make both claims yourself on GOV.UK, and a firm would take some of your money for filling in the same answers.</p></details><details class="fold"><summary><h3 id="how-far-back-can-i-go">How far back can I go?</h3></summary><p>For work costs, the current tax year and the 4 before it, so 2022/23 must be claimed by 5 April 2027. For Marriage Allowance, GOV.UK lets you backdate to 6 April 2022 (read 22 Dec 2026).</p></details><details class="fold"><summary><h3 id="how-does-the-money-arrive">How does the money arrive?</h3></summary><p>For work costs, GOV.UK says this year usually changes your tax code, and earlier years change your code or are refunded. For Marriage Allowance, your partner gets it through their tax code or Self Assessment (read 22 Dec 2026).</p></details><details class="fold"><summary><h3 id="can-unmarried-couples-claim-marriage-allowance">Can unmarried couples claim Marriage Allowance?</h3></summary><p>No. You must be married or in a civil partnership. Born before 6 April 1935? Married Couple’s Allowance may be better.</p></details><details class="fold"><summary><h3 id="what-if-my-partner-has-died">What if my partner has died?</h3></summary><p>GOV.UK says you can still claim for years since April 2022: phone the Income Tax helpline (read 22 Dec 2026).</p></details><details class="fold"><summary><h3 id="what-if-i-send-a-tax-return">What if I send a tax return?</h3></summary><p>Claim work costs on the return, not online or by post. Marriage Allowance also has its own section on the return.</p></details></section>
+<details class="fold"><summary><h2 id="sources-read-22-dec-2026">Sources, read 22 Dec 2026</h2></summary>
+<ul class="small">
+<li><a class="inline" href="https://www.gov.uk/marriage-allowance" rel="noopener noreferrer" target="_blank">Marriage Allowance: £1,260, £252 and who can claim</a></li>
+<li><a class="inline" href="https://www.gov.uk/apply-marriage-allowance" rel="noopener noreferrer" target="_blank">Apply for Marriage Allowance online</a></li>
+<li><a class="inline" href="https://www.gov.uk/guidance/apply-for-marriage-allowance-by-post" rel="noopener noreferrer" target="_blank">Backdating by post, to 6 April 2022</a></li>
+<li><a class="inline" href="https://www.gov.uk/tax-relief-for-employees" rel="noopener noreferrer" target="_blank">Job expenses: relief cannot be more than the tax you paid</a></li>
+<li><a class="inline" href="https://www.gov.uk/tax-relief-for-employees/uniforms-work-clothing-and-tools" rel="noopener noreferrer" target="_blank">Uniforms, work clothing and tools</a></li>
+<li><a class="inline" href="https://www.gov.uk/guidance/job-expenses-for-uniforms-work-clothing-and-tools" rel="noopener noreferrer" target="_blank">Flat rate for each job, £60 if not listed</a></li>
+<li><a class="inline" href="https://www.gov.uk/guidance/send-an-income-tax-relief-claim-for-job-expenses-by-post-or-phone" rel="noopener noreferrer" target="_blank">Claim by post and the 4-year limit</a></li>
+<li><a class="inline" href="https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past" rel="noopener noreferrer" target="_blank">Tax rates, 2023/24 to 2026/27</a></li>
+<li><a class="inline" href="https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2022-to-2023" rel="noopener noreferrer" target="_blank">Tax rates, 2022/23</a></li>
+<li><a class="inline" href="https://www.gov.uk/scottish-income-tax" rel="noopener noreferrer" target="_blank">Scottish Income Tax</a></li>
+</ul></details>
+<script id="tm-flat" type="application/json">{"read": "22 Dec 2026", "source": "https://www.gov.uk/guidance/job-expenses-for-uniforms-work-clothing-and-tools", "default": 60, "industries": {"Agriculture": [["All workers", 100]], "Airlines": [["Pilots, co-pilots, helicopter pilots and uniformed flight deck crew", 1022], ["Cabin crew — stewards and stewardesses", 720]], "Aluminium": [["Continual casting operators, process operators, de-dimplers, driers, drill punchers, dross unloaders, firemen (engaged to light and maintain furnaces), furnace operators and their helpers, leaders, mould-men, pourers, remelt department labourers and roll flatteners", 140], ["Cable hands, case makers, labourers, mates, truck drivers and measurers and storekeepers", 80], ["Apprentices", 60], ["All other workers", 120]], "Armed forces": [["All ranks in the Royal Air Force, Royal Marines and the army", 100], ["Royal Navy", 80]], "Banks and building societies": [["Uniformed doormen and messengers", 60]], "Brass and copper": [["Braziers, coppersmiths, finishers, fitters, moulders, turners and all other workers", 120]], "Building": [["Joiners and carpenters", 140], ["Cement works, roofing felt and asphalt labourers", 80], ["Labourers and navvies", 60], ["All other workers", 120]], "Building materials": [["Stone masons", 120], ["Tilemakers and labourers", 60], ["All other workers", 80]], "Clothing": [["Lacemakers, hosiery bleachers, dyers, scourers and knitters, knitwear bleachers and dyers", 60], ["All other workers", 60]], "Constructional engineering (includes buildings, shipyards, bridges and roads)": [["Blacksmiths and their strikers, burners, caulkers, chippers, drillers, erectors, fitters, holders up, markers off, platers, riggers, riveters, rivet heaters, scaffolders, sheeters, template workers, turners and welders", 140], ["Banksmen, labourers, shop-helpers, slewers and straighteners", 80], ["Apprentices and storekeepers", 60], ["All other workers", 100]], "Electrical and electricity supply": [["Workers incurring laundry costs only", 60], ["All other workers", 120]], "Trades ancillary to engineering": [["Pattern makers", 140], ["Labourers, supervisory and unskilled workers", 80], ["Apprentices and storekeepers", 60], ["Motor mechanics in garage repair shop", 120], ["All other workers", 120]], "Fire service": [["Uniformed fire fighters and fire officers", 80]], "Food": [["All workers", 60]], "Forestry": [["All workers", 100]], "Glass": [["All workers", 80]], "Health and care staff employed by the National Health Service, private hospitals, local authorities and independent care providers": [["Ambulance staff on active service", 185], ["Nurses, midwives, chiropodists, dental nurses, occupational, speech, physiotherapists and other therapists, healthcare assistants, domiciliary care workers, phlebotomists, radiographers and healthcare scientists", 125], ["Plaster room orderlies, hospital porters, ward clerks, sterile supply workers, hospital domestics and hospital catering staff", 125], ["Laboratory staff, pharmacists and pharmacy assistants", 80], ["Uniformed ancillary staff — maintenance workers, grounds staff, drivers, parking attendants and security guards, receptionists and other uniformed staff", 80]], "Heating": [["Pipe fitters and plumbers", 120], ["Coverers, laggers, domestic glaziers, heating engineers and all their mates", 120], ["All gas workers and all other workers", 100]], "Iron mining": [["Fillers, miners and underground workers", 120], ["All other workers", 100]], "Iron and steel": [["Day labourers, general labourers, stockmen, timekeepers, warehouse staff and weighmen", 80], ["Apprentices", 60], ["All other workers", 140]], "Leather": [["Curriers (wet workers), fellmongering workers and tanning operatives (wet)", 80], ["All other workers", 60]], "Particular engineering (work on commercial basis in a factory or workshop producing components such as wire, springs, nails and locks)": [["Pattern makers", 140], ["Chainmakers, cleaners, galvanisers, tinners and wire drawers in the wire drawing industry and toolmakers in the lock making industry", 120], ["Apprentices and storekeepers", 60], ["All other workers", 80]], "Police force": [["Ranks of police officers up to and including chief inspector", 140], ["Community support officers including Metropolitan Police", 140], ["Other police employees (but not special constables)", 60]], "Precious metals": [["All workers", 100]], "Printing": [["Letterpress section — electrical engineers (rotary presses), electrotypers, ink and roller makers, machine minders (rotary), maintenance engineers (rotary presses) and stereotypers", 140], ["Bench hands (periodical and bookbinding section), compositors (letterpress section), readers (letterpress section) telecommunications and electronic section wire room operators, warehousemen (paper box making section)", 60], ["All other workers", 100]], "Prisons": [["Uniformed prison officers", 80]], "Public service — docks and inland waterways": [["Dockers, dredger drivers and hopper steerers", 80], ["All other workers", 60]], "Public service — public transport": [["Garage hands including cleaners", 80], ["Conductors and drivers", 60]], "Quarrying": [["All workers", 100]], "Railways": [["See the appropriate category for craftsmen (for example engineers, vehicles) all other workers", 100]], "Seamen": [["Carpenters, passenger liners", 165], ["Cargo vessels, tankers, coasters and ferries", 140]], "Shipyards": [["Blacksmiths and their strikers, boilermakers, burners, carpenters, caulkers, drillers, furnacemen (platers) holders up, fitters, platers, plumbers, riveters, sheet iron workers, shipwrights, tubers and welders", 140], ["Labourers", 80], ["Apprentices and storekeepers", 60], ["All other workers", 100]], "Textiles and textile printing": [["Carders, carding engineers, overlookers and technicians in spinning mills", 120], ["All other workers", 80]], "Vehicles": [["Builders, railway vehicle repairers and railway wagon lifters", 140], ["Railway vehicle painters, letterers, and builders’ and repairers’ assistants", 80], ["All other workers", 60]], "Wood and furniture": [["Carpenters, cabinetmakers, joiners, wood carvers and woodcutting machinists", 140], ["Artificial limb makers (other than in wood), organ builders and packaging case makers", 120], ["Coopers not providing their own tools, labourers, polishers and upholsterers", 60], ["All other workers", 100]]}}</script>
+</main>
+
+<script>
+/* ===== /tax-money-back/tax.js on lefttoit.com ===== */
+/* Tax money back. Everything runs in this browser: nothing is sent or saved.
+   Figures: GOV.UK pages read 22 Dec 2026 (see README.md). Tax year 2022 means 6 April 2022 to 5 April 2023. */
+(function (root) {
+  'use strict';
+  var YEARS = [2022, 2023, 2024, 2025, 2026];
+  var PA = 12570, TRANSFER = 1260, MA_MAX = 252, FALLBACK = 60, SA_OVER = 2500;
+  var TOP = { uk: 50270, sc: 43662 };   // the higher earner's ceiling, the same in all five years
+
+  function label(y) { return y + '/' + String(y + 1).slice(2); }
+  function money(n) { return '£' + Math.round(n).toLocaleString('en-GB'); }
+  var MOST = 10000000;   // £10 million: more than that is a slip, and no sum here can run to infinity
+  function amount(t) {   // pounds, or thousands as 25k; '' is 0, anything odd is null. '9.' is 9: more may follow
+    t = String(t == null ? '' : t).replace(/^\s+|\s+$/g, '').replace(/^£\s*/, '');
+    if (!t) return 0;
+    if (/^\d{1,3}([, ]\d{3})+(\.\d{0,2})?$/.test(t)) t = t.replace(/[, ]/g, '');   // 25,000 or 25 000, never "1,2" read as 12
+    var n = /^\d+(\.\d{1,3})?\s?k$/i.test(t) ? Math.round(parseFloat(t) * 1000) : /^\d+(\.\d{0,2})?$/.test(t) ? parseFloat(t) : null;
+    return n !== null && n <= MOST ? n : null;
+  }
+  /* One tax year of Marriage Allowance for the couple, net of any extra tax the lower earner pays. */
+  function marriage(where, low, high) {
+    if (low === null || high === null) return { net: 0, why: 'Marriage Allowance not counted: an income above needs fixing.' };
+    if (low === undefined) return { net: 0, why: 'Marriage Allowance not counted: add the lower earner\u2019s income, or 0 if none.' };
+    if (high === undefined) return { net: 0, why: 'Marriage Allowance not counted: add the higher earner\u2019s income.' };
+    if (low >= PA) return { net: 0, why: 'No Marriage Allowance: the lower earner must usually have income below £12,570.' };
+    if (high <= PA) return { net: 0, why: 'No Marriage Allowance: the higher earner pays no tax to reduce.' };
+    if (high > TOP[where]) return { net: 0, why: 'No Marriage Allowance: the higher earner is over ' + money(TOP[where]) + '.' };
+    var rate = where === 'sc' ? 0.19 : 0.2;
+    var saved = Math.min(MA_MAX, (high - PA) * rate);
+    var extra = Math.max(0, low - (PA - TRANSFER)) * rate;
+    var net = Math.max(0, Math.round(saved - extra));
+    if (!net) return { net: 0, why: 'No gain: the extra tax on the lower earner cancels it out.' };
+    return { net: net, saved: saved, extra: extra, why: extra >= 0.5 ? 'Partner saves ' + money(saved) + ', lower earner pays ' + money(extra) + ' more: ' + money(net) + ' a year.' : 'You fit the rules: ' + money(net) + ' a year.' };
+  }
+  function rate(band, year) {
+    var uk = { basic: 0.2, higher: 0.4, additional: 0.45, none: 0 };
+    if (band in uk) return uk[band];
+    var higher = year === 2022 ? 0.41 : 0.42;
+    return { s19: 0.19, s20: 0.2, s21: 0.21, shigh: higher, sadv: year < 2024 ? higher : 0.45, stop: year === 2022 ? 0.46 : year === 2023 ? 0.47 : 0.48 }[band] || 0;
+  }
+  /* The highest band an income reaches in one tax year. Each list is [band, top income in it], allowance included. */
+  function bandFor(where, income, year, free) {
+    if (income <= free) return 'none';
+    var top = year === 2022 ? 150000 : 125140;
+    var list = where !== 'sc' ? [['basic', 50270], ['higher', top], ['additional', Infinity]] :
+      [['s19', { 2024: 14876, 2025: 15397, 2026: 16537 }[year] || 14732], ['s20', { 2024: 26561, 2025: 27491, 2026: 29526 }[year] || 25688], ['s21', 43662]]
+        .concat(year < 2024 ? [['shigh', top]] : [['shigh', 75000], ['sadv', top]], [['stop', Infinity]]);
+    return list.filter(function (b) { return income <= b[1]; })[0][0];
+  }
+  /* The band the income points to, if the one picked fits none of the chosen years. '' if it fits, if the
+     income is not known, or if no tax is due (the tax-paid limit already covers that). */
+  function rateClash(where, income, band, years, free) {
+    if (income === null || income === undefined || !years.length) return '';
+    var fits = years.map(function (y) { return bandFor(where, income, y, free); });
+    var last = fits[fits.length - 1];
+    var same = years.some(function (y, i) { return fits[i] === band || (band !== 'none' && fits[i] !== 'none' && rate(fits[i], y) === rate(band, y)); });
+    return same || last === 'none' ? '' : last;
+  }
+  /* What you can claim on for one year: the flat rate or your own spend, whichever is more, less what
+     the employer paid. Nothing if the employer paid back all that you typed as spent. */
+  function claimable(flat, spent, paid) {
+    if (flat === null || spent === null || paid === null) return 0;
+    if (spent && paid >= spent) return 0;
+    return Math.max(0, Math.max(flat, spent) - paid);
+  }
+  /* The most relief one year can give: the Income Tax the worker paid, after any Marriage Allowance.
+     Infinity if their income is not known. m is null in a year with no Marriage Allowance. */
+  function taxPaid(where, income, worker, m) {
+    if (income === null || income === undefined) return Infinity;
+    var r = where === 'sc' ? 0.19 : 0.2;
+    var free = m && worker === 'low' ? PA - TRANSFER : PA;
+    var tax = Math.max(0, income - free) * r - (m && worker === 'high' ? m.saved : 0);
+    return Math.max(0, Math.round(tax * 100) / 100);
+  }
+  /* s: {where, married, low, high (undefined = left blank, null = cannot be read), example ('low', 'high' or 'both' = that income is still the example, '' = neither), worker ('low' or 'high', if married), income (if not married; null = left blank), badIncome (it is there but cannot be read),
+         mYears:{}, flat (null = no work costs), spent, paid, band, wYears:{}} */
+  function calc(s) {
+    // Typed the wrong way round: the larger income is the higher earner's. "Who had the costs" still means what it says.
+    // Not if one of them is blank or still the example: then there is nothing of theirs to swap.
+    var crossed = !!s.married && s.low !== null && s.high !== null && s.low > s.high;
+    var swapped = crossed && !s.example, waiting = crossed && !!s.example;
+    var low = swapped ? s.high : s.low, high = swapped ? s.low : s.high;
+    // Their one income does not fit with our example: say so and wait for the other, never "no" on a made-up figure.
+    var m = waiting ? { net: 0, why: 'Marriage Allowance not counted yet: the ' + (s.example === 'low' ? 'lower' : 'higher') + ' earner\u2019s income is still our example.' } :
+      s.married ? marriage(s.where, low, high) : { net: 0, why: 'Not married or in a civil partnership: no Marriage Allowance.' };
+    var base = claimable(s.flat, s.spent, s.paid);
+    var worker = s.worker === 'low' ? 'low' : 'high';
+    var income = waiting ? undefined : s.married ? (worker === 'low' ? low : high) : s.income;
+    var capped = false;
+    // The tax that person paid limits the refund. A couple's income is asked for, so with it missing or wrong nothing is counted.
+    var held = s.flat !== null && (s.married ? !waiting && (income === null || income === undefined) : !!s.badIncome);
+    var unread = s.flat !== null && (s.spent === null || s.paid === null);
+    var missing = !!s.married && (s.low === null || s.low === undefined || s.high === null || s.high === undefined);
+    var workYears = YEARS.filter(function (y) { return s.wYears[y]; });
+    var clash = s.flat !== null ? rateClash(s.where, income, s.band, workYears, s.married && worker === 'low' && m.net ? PA - TRANSFER : PA) : '';
+    var rows = YEARS.map(function (y) {
+      var a = s.mYears[y] ? m.net : 0, w = 0;
+      if (s.wYears[y] && !held) {
+        var relief = Math.round(base * rate(s.band, y) * 100) / 100;
+        w = Math.min(relief, taxPaid(s.where, income, s.married ? worker : null, a ? m : null));
+        if (w < relief) capped = true;
+      }
+      return { year: y, marriage: a, work: w, total: a + w };
+    });
+    function sum(k) { return rows.reduce(function (t, r) { return t + r[k]; }, 0); }
+    return { rows: rows, marriage: sum('marriage'), work: sum('work'), total: sum('total'), why: m.why, base: base,
+      swapped: swapped, low: low, high: high, income: income, clash: clash, clashYear: workYears[workYears.length - 1],
+      capped: capped, held: held, unread: unread, missing: missing, unfinished: missing || held || unread,
+      unchecked: !s.married && s.flat !== null && !held && base > 0 && (s.income === null || s.income === undefined), actual: base > 0 && s.spent > s.flat, selfAssessment: base > SA_OVER };
+  }
+  if (typeof module !== 'undefined' && module.exports) { module.exports = { calc: calc, marriage: marriage, rate: rate, amount: amount, bandFor: bandFor }; return; }
+
+  /* ---------- the page ---------- */
+  var $ = function (id) { return document.getElementById(id); };
+  var form = $('tm'); if (!form) return;
+  var data = JSON.parse($('tm-flat').textContent);
+  var names = Object.keys(data.industries);
+  var where, married, worker, mYears, wYears, touched, mine, last, timer, held = false, late = false;
+  var closed2022 = new Date() > new Date(2027, 3, 5, 23, 59);
+  var BANDS = {
+    uk: [['basic', 'Basic rate, 20%'], ['higher', 'Higher rate, 40%'], ['additional', 'Additional rate, 45%'], ['none', 'I paid no tax']],
+    sc: [['s19', 'Starter rate, 19%'], ['s20', 'Basic rate, 20%'], ['s21', 'Intermediate rate, 21%'], ['shigh', 'Higher rate'], ['sadv', 'Advanced rate'], ['stop', 'Top rate'], ['none', 'I paid no tax']]
+  };
+  function each(sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
+  function options(el, list, value) {
+    el.textContent = '';
+    list.forEach(function (o) { var x = document.createElement('option'); x.value = o[0]; x.textContent = o[1]; el.appendChild(x); });
+    if (value !== undefined) el.value = value;
+  }
+  function jobs() {
+    var ind = $('tm-ind').value, list = data.industries[ind];
+    $('tm-jobwrap').hidden = !list;
+    options($('tm-job'), (list || []).map(function (j, i) { return [String(i), j[0]]; }), '0');
+  }
+  function job() { var l = data.industries[$('tm-ind').value]; return l ? l[+$('tm-job').value] : null; }
+  function nurse() { var j = job(); return !!j && j[0].indexOf('Nurses') === 0; }
+  function flat() {
+    var v = $('tm-ind').value;
+    if (v === 'no') return null;
+    var j = job(), f = j ? j[1] : FALLBACK;
+    if (nurse()) f += ($('tm-shoes').checked ? 12 : 0) + ($('tm-tights').checked ? 6 : 0);
+    return f;
+  }
+  function press() {
+    each('[data-where]', function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-where') === where)); });
+    each('[data-married]', function (b) { b.setAttribute('aria-pressed', String((b.getAttribute('data-married') === 'yes') === married)); });
+    each('[data-worker]', function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-worker') === worker)); });
+    each('[data-my]', function (b) { b.setAttribute('aria-pressed', String(!!mYears[b.getAttribute('data-my')])); });
+    each('[data-wy]', function (b) { b.setAttribute('aria-pressed', String(!!wYears[b.getAttribute('data-wy')])); });
+  }
+  function yearsOn(years) {
+    var n = YEARS.filter(function (y) { return years[y]; }).length;
+    return n + (n === 1 ? ' year' : ' years') + ' on. Tap a year to change it.';
+  }
+  /* Says which parts of the answer are still the example, so its figures are never taken for the visitor's own. */
+  function tag(r) {
+    if (!touched) return 'Example: nurse £25k, partner £10k';
+    if (r.unfinished) return blank('tm-low') || blank('tm-high') ? 'Not finished: add an income' : 'Not finished: check a box';
+    var left = [], pay = married ? !mine['tm-low'] + !mine['tm-high'] : 0;
+    if (r.work && !r.actual && !mine.job) left.push('nurse job');
+    if (pay) left.push(pay === 2 ? 'incomes' : 'income');
+    return left.length ? 'Part example: ' + left.join(', ') : r.unchecked ? 'Estimate: income not checked' : 'Your estimate';
+  }
+  function blank(id) { return married && !$(id).value.trim(); }
+  function pct(band, year) { return Math.round(rate(band, year) * 100) + '%'; }
+  function render() {
+    clearTimeout(timer); timer = 0; late = false;
+    var low = amount($('tm-low').value), high = amount($('tm-high').value);
+    var spent = amount($('tm-spent').value), paid = amount($('tm-paid').value);
+    if (blank('tm-low')) low = undefined;   // left blank is not known, not £0
+    if (blank('tm-high')) high = undefined;
+    var income = $('tm-income').value.trim() ? amount($('tm-income').value) : null;
+    var badIncome = !married && $('tm-income').value.trim() !== '' && income === null;
+    [['tm-low', low, 'Type pounds only, such as 9500.'], ['tm-high', high, 'Type pounds only, such as 25000.'],
+      ['tm-income', badIncome ? null : 0, 'Work costs not counted: type pounds only, such as 14000.'],
+      ['tm-paid', paid, 'Work costs not counted: type pounds only, such as 20.'],
+      ['tm-spent', spent, 'Work costs not counted: type pounds only, such as 180.']].forEach(function (p) {
+      if (p[1] === null) $(p[0]).setAttribute('aria-invalid', 'true'); else $(p[0]).removeAttribute('aria-invalid');
+      $(p[0] + '-err').textContent = p[1] === null ? p[2] : '';   // right under the box that is wrong
+    });
+    var f = flat();
+    var r = last = calc({ where: where, married: married, low: low, high: high, example: mine['tm-low'] ? (mine['tm-high'] ? '' : 'high') : mine['tm-high'] ? 'low' : 'both', worker: worker, income: income, badIncome: badIncome, mYears: mYears, flat: f, spent: spent, paid: paid, band: $('tm-band').value, wYears: wYears });
+    $('tm-pay').hidden = !married;
+    $('tm-who').hidden = !married;
+    $('tm-own').hidden = married;
+    $('tm-nurse').hidden = !nurse();
+    $('tm-work').hidden = f === null;
+    var j = job();
+    $('tm-jobfull').textContent = f === null ? 'No work costs counted.' :
+      (j ? j[0] + '. GOV.UK flat rate: ' : 'Job not listed. GOV.UK flat rate: ') + money(f) + ' a year.';
+    // Below both boxes it depends on, so neither moves while it is being typed in.
+    $('tm-used').textContent = f === null || !spent || paid === null ? '' : paid >= spent ? 'Your employer paid back all you spent, so there is nothing to claim.' :
+      spent > f ? 'Your own ' + money(spent) + ' is used, not the ' + money(f) + ' flat rate.' : 'Your own ' + money(spent) + ' is not more than the flat rate, so ' + money(f) + ' is used.';
+    $('tm-cap').textContent = r.held && married ? 'Work costs not counted: add the income of whoever had them.' : r.unchecked ? 'You can only get back tax you paid. Add your income above to check.' :
+      r.capped ? 'Work costs relief is limited to the tax paid that year, after any Marriage Allowance.' : '';
+    $('tm-swap').textContent = r.swapped ? 'These look the wrong way round, so we used ' + money(r.high) + ' as the higher income and ' + money(r.low) + ' as the lower.' : '';
+    $('tm-rate').textContent = r.clash ? 'On ' + money(r.income) + ' a year the highest rate is usually ' + pct(r.clash, r.clashYear) + '. ' +
+      ($('tm-band').value === 'none' ? 'You picked no tax, so work costs show £0.' : 'The estimate uses the ' + pct($('tm-band').value, r.clashYear) + ' you picked.') : '';
+    $('tm-myon').textContent = yearsOn(mYears);
+    $('tm-wyon').textContent = yearsOn(wYears);
+    $('tm-how').textContent = r.actual ?
+      'Your own spend is used, so choose \u201cOther expenses\u201d, not the flat rate. Send copies of receipts or other proof that you paid.' :
+      'Choose \u201cUniform, work clothing and tools\u201d. No receipts are needed for the flat rate.';
+    $('tm-claim').hidden = r.selfAssessment;
+    $('tm-sa').hidden = !r.selfAssessment;
+    $('tm-why').textContent = r.why;
+    $('tm-tag').textContent = tag(r);
+    // No £0 and no "nothing to claim" while a needed box is empty or wrong: a dash, and which part is waiting.
+    var none = r.unfinished && !r.total;
+    $('tm-big').textContent = none ? '\u2013' : money(r.total);
+    $('tm-split').textContent = 'Marriage Allowance: ' + (r.missing ? 'not counted' : money(r.marriage));
+    $('tm-split2').textContent = 'Work costs: ' + (r.held || r.unread ? 'not counted' : money(r.work));
+    r.rows.forEach(function (row) { $('tm-y' + row.year).textContent = none ? '\u2013' : money(row.total); });
+    $('tm-bar').textContent = none ? tag(r) : (!touched ? 'Example: ' : r.unfinished ? 'So far: ' : /^Estimate:/.test(tag(r)) ? 'Estimate, income not checked: ' : tag(r) === 'Your estimate' ? 'Your estimate: ' : 'Part example: ') + money(r.total);
+    $('tm-go-m').hidden = !r.marriage;
+    $('tm-go-w').hidden = !r.work;
+    $('tm-go-none').hidden = !!(r.marriage || r.work);
+    $('tm-none').textContent = r.unfinished ? 'Not finished: fill in the box above first' : 'Nothing to claim on these answers';
+  }
+  function start() {
+    where = 'uk'; married = true; worker = 'high'; mYears = {}; wYears = {}; touched = false; mine = {};
+    YEARS.forEach(function (y) { mYears[y] = wYears[y] = !(closed2022 && y === 2022); });
+    form.reset();
+    var health = names.filter(function (n) { return n.indexOf('Health') === 0; })[0];
+    options($('tm-ind'), [['no', 'No uniform or work tools'], ['other', 'My job is not listed']].concat(names.map(function (n) {
+      return [n, n.indexOf('Health') === 0 ? 'Health and care' : n.replace(/ \(.*\)$/, '')];
+    })), health);
+    jobs();
+    var i = data.industries[health].map(function (j) { return j[0].indexOf('Nurses') === 0; }).indexOf(true);
+    $('tm-job').value = String(i);
+    options($('tm-band'), BANDS.uk, 'basic');
+    press(); render();
+  }
+  function own(el) { mine[/^tm-(ind|job|shoes|tights)$/.test(el.id) ? 'job' : el.id] = true; touched = true; }
+  function changed(el) { if (el) own(el); press(); touched = true; render(); }
+  /* Half a number (4 on the way to 40000) is not an answer: wait for a pause, or for the visitor to leave the box.
+     The short wait on leaving lets a tap land before any note appears and moves what was tapped. */
+  function later(ms) { clearTimeout(timer); late = false; timer = setTimeout(function () { if (held) late = true; else render(); }, ms); }
+  /* A slow press: nothing may move while the button is down, or the click is lost. The update waits for the release. */
+  function release() { if (!held) return; held = false; if (late) later(200); }
+  document.addEventListener('pointerdown', function (e) { held = e.button === 0 && e.target.tagName !== 'SELECT'; if (!held && late) later(200); }, true);
+  ['pointerup', 'pointercancel', 'contextmenu', 'dragend', 'keydown'].forEach(function (t) { document.addEventListener(t, release, true); });
+  document.addEventListener('pointermove', function (e) { if (!e.buttons) release(); }, true);   // let go outside the window
+  function settle() { if (timer) render(); }
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  form.addEventListener('input', function (e) {
+    if (e.target.tagName !== 'INPUT') return;
+    if (e.target.type === 'checkbox') changed(e.target); else { own(e.target); later(900); }
+  });
+  form.addEventListener('change', function (e) { if (e.target.id === 'tm-ind') jobs(); if (e.target.tagName === 'SELECT') changed(e.target); else if (timer) later(200); });
+  form.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    if (b.id === 'tm-reset') { start(); return; }
+    var w = b.getAttribute('data-where'), m = b.getAttribute('data-married'), a = b.getAttribute('data-my'), c = b.getAttribute('data-wy'), k = b.getAttribute('data-worker');
+    if (w && w !== where) { where = w; options($('tm-band'), BANDS[w], w === 'sc' ? 's20' : 'basic'); }
+    if (m) married = m === 'yes';
+    if (k) worker = k;
+    if (a) mYears[a] = !mYears[a];
+    if (c) wYears[c] = !wYears[c];
+    changed();
+  });
+  function copy(text, btn) {
+    var was = btn.getAttribute('data-was') || btn.textContent; btn.setAttribute('data-was', was);
+    function done(ok) { btn.textContent = ok ? 'Copied' : 'Select and copy'; setTimeout(function () { btn.textContent = was; }, 1600); }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+    else done(false);
+  }
+  $('tm-copy').addEventListener('click', function () { copy($('tm-prompt').textContent, this); });
+  $('tm-record').addEventListener('click', function () {
+    settle();
+    copy([$('tm-tag').textContent, 'Estimate: ' + $('tm-big').textContent + ' (' + $('tm-split').textContent + ', ' + $('tm-split2').textContent + ')']
+      .concat(last.rows.map(function (r) { return label(r.year) + ': ' + money(r.total) + ' (marriage ' + money(r.marriage) + ', work ' + money(r.work) + ')'; }),
+        ['An estimate, not a decision by HMRC.']).join('\n'), this);
+  });
+  if (closed2022) each('[data-my="2022"],[data-wy="2022"]', function (b) { b.disabled = true; });
+  start();
+})(typeof window !== 'undefined' ? window : this);
+
+</script>
+<script>
+/* Only for this saved copy: a link you tap opens the page on lefttoit.com. Nothing runs until you tap. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="/"]');
+  if (a) a.href = 'https://lefttoit.com' + a.getAttribute('href');
+}, true);
+</script>
+</body>
+</html>

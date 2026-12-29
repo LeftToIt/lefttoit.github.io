@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<!--
+  Delay Repay calculator: what you get back. A copy from Left To It, saved 29 December 2026.
+
+  WHAT THIS IS
+  The working part of https://lefttoit.com/delay-repay/ in one file. The code that works out
+  your answer is the same, line for line. We left out the menu, the pictures,
+  the visit counter and any paid link.
+
+  HOW TO CHECK IT IS PRIVATE
+  1. Turn off your internet. Open this file. It still works.
+  2. Look at the line below that says Content-Security-Policy. The words
+     connect-src 'none' tell your browser to refuse any background send.
+  3. Give this file to an AI assistant you trust. Ask: "Does this file send
+     what I type anywhere?"
+
+  A link you tap still opens a website, as any link does.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://lefttoit.com/delay-repay/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delay Repay calculator: what you get back (saved copy) | Left To It</title>
+<style>
+html{-webkit-tap-highlight-color:transparent}
+body{background:#FFD23F;color:#17161C;font:500 17px/1.45 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:0}
+main.dr:has(:is(input,select,textarea):focus){overflow-anchor:none}
+main.dr{max-width:620px;margin:0 auto;padding:8px 16px 56px;box-sizing:border-box}
+.dr h1{font:800 30px/1.08 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:4px 0 12px}
+.dr h2{font:800 24px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);margin:24px 0 8px}
+.dr h3{font-size:19px;margin:0 0 4px}
+.dr p{margin:0 0 8px}
+.dr a{color:inherit}
+html body main [hidden][hidden][hidden][hidden]{display:none!important}
+.dr .dr-err{color:#B3261A;font-size:14px;font-weight:800;margin:6px 0 0}
+.dr-res{background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#fff;border-radius:18px;padding:12px 16px 14px;margin:0 0 14px}
+.dr-res p{margin:0 0 4px}
+.dr-res .dr-small{font-size:14px;line-height:1.35}
+.dr-res .dr-lead{font-weight:800}
+.dr-res .dr-big{font:900 34px/1.15 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#FFD23F;margin:0 0 6px;min-height:1.15em}
+.dr-res .dr-big[data-words=true]{font-size:24px;line-height:39.1px}
+#dr-text{font-size:16px;line-height:1.4;min-height:2.8em}
+#dr-by{font-weight:800;min-height:2.9em}
+#dr-for{min-height:2.7em}
+.dr .dr-note{background:#FFF5CF;border:2px solid #17161C;border-radius:14px;padding:8px 12px;margin:12px 0 0;font-size:15px}
+.dr .dr-note:empty{display:none}
+.dr-acts{display:flex;gap:8px;margin:8px 0 0;padding-bottom:4px}
+html body main .dr-btn{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;min-height:48px;padding:6px 8px;border:0;border-radius:16px;font:800 15px/1.2 var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);color:#17161C;text-decoration:none;cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F;box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C}
+html body main .dr-acts .dr-btn{flex:1 1 0;min-width:0}
+html body main .dr-btn.dk{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38;color:#FFD23F}
+html body main :is(.dr-btn,.lti-reset):active{transform:translateY(3px)}
+.dr :is(button,a,summary,input,select):focus-visible{outline:3px solid #B3261A;outline-offset:3px}
+.dr-said{font-size:14px;margin:8px 0 0!important;overflow-wrap:anywhere}
+.dr-said:empty{display:none}
+.dr-card{background:#fff;border:2px solid #17161C;border-radius:22px;box-shadow:0 5px 0 #17161C;padding:10px 12px 14px;margin:0 0 14px}
+.dr-top{position:sticky;top:var(--dr-hdr,0px);z-index:3;display:flex;align-items:center;gap:8px;margin:0 -8px 4px;padding:4px 68px 4px 8px;background:#fff}
+.dr-card{position:relative}
+html body main .dr-card #dr-reset{float:none;position:absolute;top:16px;right:12px;margin:0!important;z-index:4}
+.dr-swap{flex:1 1 0;min-width:0;display:grid;align-items:center}
+.dr-swap>*{grid-area:1/1}
+.dr-top .dr-live{visibility:hidden;height:52px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#fff;border-radius:16px;padding:0 12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.dr-live b{color:#FFD23F;font-size:19px;font-weight:900}
+.dr-live span{display:block}
+.dr-live span span{display:inline}
+.dr-top.live .dr-live{visibility:visible}
+.dr-top.live .dr-hint{visibility:hidden}
+html body main .dr-field :is(input,select){scroll-margin-top:calc(var(--dr-hdr,0px) + 96px)}
+.dr .dr-top p{margin:0;font-size:14px;font-weight:700;line-height:1.3}
+.dr .dr-top .lti-reset{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;color:#FFD23F;font-size:22px;line-height:1;cursor:pointer}
+.dr label{display:block;font-weight:800;font-size:15px;margin:0 0 6px}
+.dr-field{margin:12px 0 0;min-width:0}
+.dr-two{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}
+html body main .dr-field :is(input,select){display:block;width:100%;min-width:0;height:48px;box-sizing:border-box;border:2px solid #17161C;border-radius:14px;background-color:#fff;color:#17161C;padding:0 12px;font:700 17px var(--lti-sans,Plus Jakarta Sans,system-ui,sans-serif);-webkit-appearance:none;appearance:none;text-align:left}
+html body main .dr-field select{padding-right:34px;text-overflow:ellipsis;background-image:linear-gradient(45deg,transparent 50%,#2E2B38 50%),linear-gradient(135deg,#2E2B38 50%,transparent 50%);background-position:right 18px center,right 12px center;background-size:6px 6px;background-repeat:no-repeat}
+.dr .dr-priv, .dr .dr-src{font-size:14px}
+.lti-tl+.dr-fold{margin-top:32px}
+.dr-fold{border-top:2px solid #17161C;padding:4px 0}
+.dr-fold summary{font-weight:800;min-height:44px;cursor:pointer;display:flex;align-items:center}
+.dr-fold li{margin:0 0 8px}
+@media(max-width:340px){
+html body main .dr-acts .dr-btn{font-size:14px;padding:6px 2px}
+}
+@media(min-width:620px){
+#dr-for, #dr-text, #dr-by{min-height:0}
+}
+@media(prefers-reduced-motion:reduce){
+.dr *{transition:none!important}
+}
+:root{--lti-y:#FFD23F;--lti-ink:#17161C;--lti-card:#FFFFFF;--lti-cream:#FFF5CF;--lti-dim:#F5C22B;--lti-soft:#4D4000;--lti-brake:#B3261A;
+ --lti-disp:"Plus Jakarta Sans","Arial Narrow",Impact,sans-serif;--lti-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--lti-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+ --lti-w:1180px;--lti-pad:clamp(16px,4vw,40px)}
+html{scroll-padding-top:84px}
+.lti-h{position:sticky;top:0;z-index:50;background:var(--lti-y);border-bottom:3px solid var(--lti-ink);margin:0;padding:0}
+@media(max-width:900px){
+html{scroll-padding-top:116px}
+}
+:root{--lti-ease:cubic-bezier(.2,.8,.2,1);--lti-fast:150ms;--lti-med:220ms}
+html{-webkit-tap-highlight-color:transparent}
+::view-transition-old(root), ::view-transition-new(root){animation-duration:180ms;animation-timing-function:var(--lti-ease)}
+.lti-h{view-transition-name:lti-header}
+main a, main button, main summary{transition:background-color var(--lti-fast) var(--lti-ease),color var(--lti-fast) var(--lti-ease),border-color var(--lti-fast) var(--lti-ease),box-shadow var(--lti-fast) var(--lti-ease),transform var(--lti-fast) var(--lti-ease),opacity var(--lti-fast) var(--lti-ease)}
+.copy, main button{touch-action:manipulation}
+.copy:active, main button:active{transform:scale(.96)}
+main button.ok{animation:lti-pop 260ms var(--lti-ease)}
+:root{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow-y:clip;transition:block-size var(--lti-med) var(--lti-ease),content-visibility var(--lti-med) allow-discrete}
+details[open]::details-content{block-size:auto}
+summary::after, summary::marker{transition:transform var(--lti-med) var(--lti-ease)}
+main :focus-visible{transition:outline-offset var(--lti-fast) var(--lti-ease)}
+@media (prefers-reduced-motion:reduce){
+*, *::before, *::after, ::details-content{transition-duration:0s !important;animation-duration:0s !important;animation-iteration-count:1 !important}
+main button:active{transform:none}
+}
+:root{color-scheme:only light}
+@media(max-width:600px){
+main:not(:has(.lti-goal)):has(>p.lead+.lti-mf+.copy,>p.lead+.lti-mf+p+.copy)>p.lead{display:block}
+main:has(>.lti-adnote)>h1{font-size:clamp(28px,8vw,36px)}
+main:has(>.lti-adnote)>.lead{font-size:17px;line-height:1.35}
+}
+main .copy button{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:44px}
+.lti-tl{position:relative;margin:8px 0 24px}
+.lti-steps{list-style:none;margin:0;padding:0 0 0 30px;position:relative}
+.lti-steps::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:3px;border-radius:2px;background:rgba(0,0,0,.18)}
+.lti-step{position:relative;margin:0 0 22px}
+.lti-step::before{content:"";position:absolute;box-sizing:border-box;left:-28px;top:6px;width:16px;height:16px;border-radius:50%;background:#FFD23F;border:3px solid #17161C;z-index:2}
+.lti-step.in::before, html:not(.lti-tljs) .lti-step::before{background:#2E2B38}
+.lti-step h3{font:800 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 10px;letter-spacing:-.3px}
+@media(max-width:600px){
+.lti-steps{padding-left:26px}
+.lti-steps::before{left:7px}
+.lti-step::before{left:-26px}
+}
+@media (prefers-reduced-motion:reduce){
+html body main a, html body main button{transition:none}
+}
+html body main button.copy, html body main .how>button[role=tab]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;
+  padding:10px 16px;font-weight:800;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;
+  margin-bottom:6px;transition:transform .12s,box-shadow .12s}
+html body main button.copy:active, html body main .how>button[role=tab]:active{transform:translateY(4px);
+  box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C!important}
+html body main .how>button[role=tab][aria-selected="true"]{--c:#2E2B38;--c2:#555;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main details.more:not(.aifoot){background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;
+  padding:0!important;margin:0!important}
+html body main details.more:not(.aifoot):last-of-type{border-bottom:2.5px solid #17161C!important}
+html body main details.more:not(.aifoot)>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;
+  list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.more:not(.aifoot)>summary::-webkit-details-marker{display:none}
+html body main details.more:not(.aifoot)>summary::before{content:none!important;display:none!important}
+html body main details.more:not(.aifoot)>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.more:not(.aifoot)[open]>summary::after{content:"\2212"}
+html body main details.more:not(.aifoot)[open]{padding-bottom:14px!important}
+html body main button[data-set]{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;color:#17161C!important;border:0!important;border-radius:16px!important;min-height:44px;font-weight:800;text-decoration:none;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;margin-bottom:8px}
+html body main button[data-set][aria-pressed="true"]{--c:#2E2B38;--c2:#5c5c5c;--c3:#17161C;background-color:#2E2B38!important;color:#FFD23F!important}
+html body main details.help{background:none!important;border:0!important;border-top:2.5px solid #17161C!important;border-bottom:2.5px solid #17161C!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:10px 0!important}
+html body main details.help>summary{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0!important;list-style:none;cursor:pointer;font-weight:800;color:#17161C;background:none!important;border:0!important}
+html body main details.help>summary::-webkit-details-marker{display:none}
+html body main details.help>summary::after{content:"+";flex:none;font:800 26px/1 Plus Jakarta Sans,sans-serif;width:24px;text-align:center}
+html body main details.help[open]>summary::after{content:"\2212"}
+html body main details.help[open]{padding-bottom:14px!important}
+@media (max-width:560px){
+html body main .how{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:8px}
+html body main .how>button[role=tab]{width:100%!important;max-width:none!important}
+}
+@media (scripting:none){
+html body main :is(button.lti-prompt-all,.copy .bar button,button[data-lti-copy]):not(#_){display:none!important}
+}
+html body main a.g{--c:#FFD23F;--c2:#FFF0A8;--c3:#17161C;position:relative;border:0!important;color:#17161C!important;text-decoration:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.9'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(var(--c),var(--c)) #FFD23F!important;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important;border-radius:18px!important;margin-bottom:10px}
+html body main .lti-gbox{background-image:linear-gradient(#2E2B38,#2E2B38)!important;
+  box-shadow:inset 0 0 0 3px #17161C,0 5px 0 #17161C!important}
+[id]{scroll-margin-top:calc(var(--lti-hdr,64px) + 16px)}
+html body main .lti-gbox, html body .lti-gbox{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+html body{font-family:var(--lti-sans);background-color:var(--lti-y);margin:0}
+html body main h1{font-family:var(--lti-sans)!important;font-weight:800!important;text-transform:none!important;letter-spacing:-.02em!important;
+  font-size:clamp(30px,2.4vw + 21px,52px)!important;line-height:1.08!important}
+html body main h2{text-transform:none!important}
+html body main details:not(.lti-showall)>summary{display:flex!important;align-items:center;
+  justify-content:space-between;gap:12px;min-height:44px;list-style:none!important;cursor:pointer;font-weight:800}
+html body main details:not(.lti-showall)>summary::-webkit-details-marker{display:none}
+html body main details:not(.lti-showall)>summary::after{content:"+"!important;display:block!important;
+  flex:none;margin-left:auto;width:24px;text-align:center;font:800 26px/1 var(--lti-sans)!important;position:static!important;transform:none!important;
+  border:0!important;background:none!important;box-shadow:none!important;height:auto!important}
+html body main details:not(.lti-showall)[open]>summary::after{content:"\2212"!important}
+html body main select, html body main input:is([type=text],[type=number],[type=email],[type=tel],[type=month],:not([type])):not([role=combobox]):not(#pmx):not([inputmode=numeric][min="1"][max="90"]){-webkit-appearance:none!important;appearance:none!important;border:2px solid #17161C!important;border-radius:14px!important;color:#17161C!important;
+  font:600 17px/1.2 var(--lti-sans)!important;min-height:48px;padding:10px 12px!important;box-sizing:border-box}
+html body main select{padding-right:42px!important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 9l7 7 7-7' fill='none' stroke='%23111' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center/16px #FFF5CF!important;cursor:pointer}
+html body main a.g{--c:#2E2B38!important;--c2:#2E2B38!important;--c3:#17161C!important;
+ background:linear-gradient(#2E2B38,#2E2B38) #2E2B38!important;
+ color:#FFD23F!important;border:0!important;border-radius:18px!important;
+ box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C!important}
+html body main a.g span:not(.chip){color:#f2f2f2!important}
+html body main a.g b, html body main a.g h2, html body main a.g h3{color:#FFD23F!important}
+html body main a.g:focus-visible{outline:3px solid #17161C!important;outline-offset:3px}
+html body main .lti-reset{margin:0;width:48px;height:48px;border:0;border-radius:50%;cursor:pointer;color:#FFD23F;flex:none;
+  display:inline-flex;align-items:center;justify-content:center;font:800 22px/1 var(--lti-sans);padding:0;
+  background:linear-gradient(#2E2B38,#2E2B38) #2E2B38;
+  box-shadow:inset 0 0 0 2.5px #17161C,0 4px 0 #17161C;-webkit-tap-highlight-color:transparent}
+html body main .lti-reset:active{transform:translateY(3px);box-shadow:inset 0 0 0 2.5px #17161C,0 1px 0 #17161C}
+:where(main a:not([class])){color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+html body main :is(.ez-act,.bar,.lti-next,.lr-row,.lti-codebar){align-items:center}
+html body main a.g b{text-transform:none!important}
+html body main :is(.copy,.promptbox,.ag-prompt,pre)+:is(button.copy,button.ag-btn){margin-top:14px!important}
+html body main .how:has(>button[role=tab]){gap:8px!important;border:0!important;border-radius:0!important;overflow:visible!important}
+html body main details>summary:has(>b:first-child){justify-content:flex-start!important;gap:4px}
+html body main details>summary:has(>b:first-child)::after{margin-left:auto!important}
+html body main :is(.copy,.lti-action)+p{margin-top:16px!important}
+html body main :is(.three3,.three){gap:12px!important}
+html body main :is(.size,.how,.checks) span.t{padding-left:7px!important;padding-right:7px!important}
+html body main :is(a.l,div.l){margin-bottom:12px}
+html body main p:has(+.card.faq){margin-bottom:18px!important}
+html body main p.hint:has(+.checks){margin-bottom:8px!important}
+html body main input[name=need_custom]{margin-right:8px}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{display:block}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{font:700 16px/1.28 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 4px}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto!important}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{display:block}
+}
+@media(max-width:600px){
+html body main:not(:has(.lti-goal)):has(>.lti-ai)>p.lead{font:700 16px/1.28 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 4px}
+}
+html body main :is(p,li,dd,blockquote){overflow-wrap:break-word}
+html body main :is(.lti-ai-opens,.lti-ai-br)[hidden]{display:none!important}
+html:root body main :is(.lti-ai-chip.lti-ai-chip,.pmkind.pmkind,.hq-who.hq-who)[data-kind][aria-pressed]::before{content:none!important}
+@media(max-width:350px){
+html:root body main :is(.pmkinds,.hq-whos){display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+}
+:root{--hl-ink:#17161C;--hl-slate:#2E2B38;--hl-slate2:#3D394A;--hl-sun:#FFD23F;--hl-cream:#FFF5CF;--hl-tile:#FFECAA;--hl-on:#F4EDD6;--hl-soft:#3A3000;--hl-ring:inset 0 0 0 2.5px var(--hl-ink);--hl-lip:0 4px 0 var(--hl-ink);--hl-spring:cubic-bezier(.34,1.56,.64,1);
+--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(8 5) scale(.78)' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' opacity='.95'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip):not(.black,.next,.lti-gbox,.lti-gbox *){background:var(--hl-cream);border:3px solid var(--hl-ink)!important;border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.ac-res,.lti-panel,.lti-ask,.hq-out,.card.black,.card.next){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main .lti-gbox:is(.card,.hq-out,.lti-ask,.lti-panel){box-shadow:0 5px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ghost,.lti-prompt-all,.lti-v2task,a.g,.lti-showall>summary,.hq-share,button.showall):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-tile),var(--hl-tile))!important;color:var(--hl-ink)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g) :is(b,span,em):not(.chip){color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a){transition:transform .22s var(--hl-spring),box-shadow .12s}
+html :is(body,#hl#hl) main :is(button,.lti-btn,.btn,.ac-btn,a.g,.lti-v2task,.lti-next a):active{transform:translateY(3px);transition-duration:.05s}
+html :is(body,#hl#hl) .lti-h :is(.lti-btn-find,.lti-btn-menu){box-shadow:var(--hl-ring),0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{content:""!important;box-sizing:border-box;flex:none;width:34px!important;height:34px!important;margin:0 2px 4px auto!important;border-radius:50%;box-shadow:var(--hl-ring),0 3px 0 var(--hl-ink)!important;transform:none!important;rotate:none;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M17 11.500v11M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))[open]>summary::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' stroke='%2317161C' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M11.500 17h11'/%3E%3C/svg%3E") center/100% no-repeat,var(--hl-gl),linear-gradient(var(--fold,var(--hl-tile)),var(--fold,var(--hl-tile)))!important}
+html :is(body,#hl#hl) main :is(.card,.lti-v2card,.lti-gbox,.lti-ask){--fold:var(--hl-sun)}
+html :is(body,#hl#hl) main details>summary>span[aria-hidden=true]:last-child:not(.lti-ico){display:none}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.dr-top,.lti-receipt,.lv-bar,.wn-row,div.l,table.static){background-color:var(--hl-cream)}
+html :is(body,#hl#hl) main :is(.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx){border:3px solid var(--hl-ink);border-radius:20px;box-shadow:0 5px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main :is(.lv-bar,.pmacts,.sl-acts){box-shadow:0 -3px 0 var(--hl-ink)}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main *{transition:none!important}
+}
+:root{--hl-tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.ac-chip,.copy .bar button,.lti-copy,.lti-ghost,.lti-prompt-all,.lti-next a,.lti-ai-chip,nav.lti-onpage a,.lti-showall>summary,button.showall,.hq-share,button[type=submit]):not(#hl){border-radius:999px!important}
+html :is(body,#hl#hl) main :is(.lti-v2task,a.g):not(#hl){border-radius:18px}
+html :is(body,#hl#hl) main :is(.lti-btn,.btn,.ac-btn,.lti-copy,.lti-next a:first-of-type):not(.lti-ghost,.lti-reset,[aria-pressed],[aria-current],.on,.is-on,#hl){background:var(--hl-gl),linear-gradient(var(--hl-sun),var(--hl-sun))!important;color:var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.card,.hq-box,.lti-v2card,.lti-chat,.ac-card,.stat,.strip,.lv-panel,.dr-card,.cd-card,.ep-card,.md-card,.rx-card,.sb-card,section.sl,.sc-card,.st-card,.wm-card,.wn-card,section.tw,section.pm,.ez,.verdict,.bcx,.lti-ai-rows):not(.black,.next,.lti-gbox,.lti-gbox *){background-color:#fff}
+html :is(body,#hl#hl) main details:not(.lti-showall,:where(#energy-house *))>summary::after{--fold:var(--hl-sun);width:25px!important;height:25px!important;box-shadow:var(--hl-ring),0 2px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(.lti-ai-chip,.ac-chip,.btn)[aria-pressed=true]:not(:where(#energy-house *))::before{content:"";flex:none;display:inline-block;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main :is([class*="-chip"],.pmbtn,.pick,.size,.sl-btn,.ltp-tile,.how button,.opts button):is([aria-pressed=true],[aria-checked=true]):not(.lti-ai-chip,.ac-chip,:where(#energy-house *))::before{content:"";flex:none;display:inline-block;position:static;width:15px;height:15px;margin:0 6px 0 0;vertical-align:-2px;background:currentColor;-webkit-mask:var(--hl-tick) center/contain no-repeat;mask:var(--hl-tick) center/contain no-repeat}
+html :is(body,#hl#hl) main button.dr-d:not(#hl){border-radius:16px!important}
+html :is(body,#hl#hl) main button.dr-d.dr-d.dr-d::before{content:none!important}
+html :is(body,#hl#hl) main .dr-card .dr-top{background:none}
+html :is(body,#hl#hl) main :is(.dk,.sl-dark,button.copy,.go,.lti-freetools a.lti-bk,.cd-btn,.wm-btn,button.lti-share.lti-bk):not([aria-pressed=true],[aria-current],.on,.is-on,:where(#energy-house *)) :is(b,span,em,small,i):not(.chip){color:var(--hl-ink)!important}
+:root{--hl-gl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='translate(7 3.5) scale(.773)' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/g%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main :is(button,a,label,summary):is([aria-pressed=true],[aria-checked=true],.on):not(:where(#energy-house *)){animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main details[open]:not(:where(#energy-house *))>summary::after{animation:hl-pop .24s var(--hl-spring)}
+html :is(body,#hl#hl) main :is(input,textarea):not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :focus-visible:not(:where(#energy-house *)){outline:3px solid var(--hl-ink);outline-offset:4px}
+html :is(body,#hl#hl) main :is(.lti-gbox,.lti-ask,.ac-res,.card.black,.card.next) :focus-visible:not(:where(#energy-house *)){outline-color:var(--hl-sun)}
+html :is(body,#hl#hl) main :is([class$="-opts"],.opts,.dr-grid,.dr-row,.tregs,.ltp-row,.hq-wants,.hq-list,.pmtasks,.pmgrps,.pmwhos,.tabs.routes,.sizes,.how,.sl-whos,.sl-by,.wn-nets):not(:where(#energy-house *)){row-gap:14px!important}
+html :is(body,#hl#hl) main :is(.ac-res,.rx-res){margin-bottom:23px}
+html :is(body,#hl#hl) main .two{row-gap:23px}
+html :is(body,#hl#hl) main :is(.hq-reset,.lv-round):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main .dr-top{margin-bottom:12px}
+html :is(body,#hl#hl) main button.lti-reset+select{margin-top:14px}
+:root{--hl-knob:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 13' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M2 11C2.6 5.8 6.5 2.6 12.5 2.2'/%3E%3Cpath d='M18.2 2.2h.6'/%3E%3C/svg%3E");
+--hl-ticked:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFD23F' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+--hl-plus:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%2317161C' stroke-width='3.6' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E")}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;height:48px;margin:0;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;cursor:pointer;touch-action:pan-y;--hl-at:var(--p,var(--at,0%))}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-runnable-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-track{box-sizing:border-box;height:18px;border:3px solid var(--hl-ink);border-radius:999px;background:linear-gradient(90deg,var(--hl-sun) var(--hl-at),#fff var(--hl-at));box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-progress{background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;box-sizing:border-box;width:36px;height:36px;margin-top:-12px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *))::-moz-range-thumb{box-sizing:border-box;width:36px;height:36px;border:3px solid var(--hl-ink);border-radius:50%;background:var(--hl-knob) 5px 4px/17px 10px no-repeat var(--hl-sun);box-shadow:0 3px 0 var(--hl-ink);transition:transform .2s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-webkit-slider-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *),:disabled):active::-moz-range-thumb{transform:scale(1.1)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:-2px;border-radius:14px}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-webkit-slider-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):focus-visible::-moz-range-thumb{box-shadow:0 3px 0 var(--hl-ink)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;box-sizing:border-box;flex:none;width:30px;height:30px;min-height:0;margin:0 12px 3px 0;padding:0;border:2.5px solid var(--hl-ink);border-radius:10px;background:#fff;box-shadow:0 3px 0 var(--hl-ink);vertical-align:middle;cursor:pointer}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)){border-radius:50%}
+html :is(body,#hl#hl) main input[type=checkbox]:not(:where(#energy-house *)):checked{background:var(--hl-ticked) center/20px 20px no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input[type=radio]:not(:where(#energy-house *)):checked{background:radial-gradient(circle,var(--hl-sun) 5.5px,transparent 6px) center/100% 100% no-repeat var(--hl-slate);animation:hl-pop .22s var(--hl-spring)}
+html :is(body,#hl#hl) main input:is([type=checkbox],[type=radio]):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main label:has(>input:is([type=checkbox],[type=radio])):not(:where(#energy-house *)){cursor:pointer;min-height:44px;gap:0}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *),[role=combobox]){border:2.5px solid var(--hl-ink)!important;border-radius:14px;background-color:var(--hl-cream)!important;color:var(--hl-ink);min-height:48px;font-weight:700}
+html :is(body,#hl#hl) main select:not(:where(#energy-house *)){-webkit-appearance:none;appearance:none;padding-right:42px;background:var(--hl-plus) right 11px center/21px 21px no-repeat var(--hl-cream)!important;box-shadow:var(--hl-lip)!important;margin-bottom:4px;text-overflow:ellipsis;cursor:pointer}
+html :is(body,#hl#hl) main select:not(:where(#energy-house *),:disabled):active{transform:translateY(3px);box-shadow:0 1px 0 var(--hl-ink)!important}
+html :is(body,#hl#hl) main :is(select,input:is([type=number],[type=text],[type=date],[type=email],[type=password])):not(:where(#energy-house *)):focus-visible{outline:3px solid var(--hl-ink);outline-offset:3px}
+html :is(body,#hl#hl) main input:not(:where(#energy-house *))::placeholder{color:#6B5B12;opacity:1;font-weight:500}
+html :is(body,#hl#hl) main :is(select,input:not([type=range])):not(:where(#energy-house *)):disabled{border-style:dashed!important;background-color:transparent!important;box-shadow:none!important;color:#544500;cursor:default;-webkit-text-fill-color:currentColor;opacity:1}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled{cursor:default}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-runnable-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-track{border-style:dashed;background:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-webkit-slider-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main input[type=range]:not(:where(#energy-house *)):disabled::-moz-range-thumb{background:var(--hl-tile);box-shadow:none}
+html :is(body,#hl#hl) main :is(.lti-gbox,.black,.lti-ask) :is(input,select):focus-visible{outline-color:var(--hl-sun)}
+@media (prefers-reduced-motion:reduce){
+html :is(body,#hl#hl) main input{animation:none!important}
+html :is(body,#hl#hl) main input[type=range]::-webkit-slider-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-webkit-slider-thumb{transform:none!important}
+html :is(body,#hl#hl) main input[type=range]::-moz-range-thumb{transition:none!important}
+html :is(body,#hl#hl) main input[type=range]:active::-moz-range-thumb{transform:none!important}
+}
+html :is(body,#hl#hl) main :is(.btn.trs,.rx-reset):not(#hl){background:var(--hl-gl),linear-gradient(var(--hl-slate),var(--hl-slate))!important;color:var(--hl-sun)!important;box-shadow:var(--hl-ring),var(--hl-lip)!important}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl){gap:6px}
+html :is(body,#hl#hl) main div:has(>.pmwho):not(#hl):not(#hm){gap:8px}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main:not(.lti):not(:where(.eh-main)){max-width:1140px!important;width:auto;padding-left:20px!important;padding-right:20px!important;box-sizing:border-box;margin-left:auto!important;margin-right:auto!important}
+html :is(body,#hl#hl) main .below{max-width:none!important}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page){display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(11,auto) 1fr;column-gap:28px;align-items:start}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>*{grid-column:1/-1;min-width:0}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(p,h1,ul,ol,.lti-mf):not(.lti-tl~*,.sk-fold~*,.sk-group~*,.lti-ask~*,section~*){grid-column:1/span 3}
+html :is(body,#hl#hl) main:is(.lti-guide,.sk-page)>:is(.lti-ask,.lti-follow-box,.card.ad,.lti-facts,a.g){grid-column:span 3;align-self:stretch}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(14,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm,.wn)>:is(h1,.lti-next){grid-column:1/-1}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>h1+*{grid-column:1;grid-row:2/span 14}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto) 1fr;column-gap:44px;align-items:start}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>#lv-box)>.lti-tl>.lti-steps>:first-child{grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main .below{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main .below>*{min-width:0;grid-column:1/-1}
+html :is(body,#hl#hl) main .below>:is(figure,div:has(>figure)){grid-column:1;grid-row:1/span 6}
+html :is(body,#hl#hl) main:has(>.ez), html :is(body,#hl#hl) main>div:has(>.ez){display:flex;flex-wrap:wrap;column-gap:24px;align-items:stretch}
+html :is(body,#hl#hl) main:has(>.ez)>*, html :is(body,#hl#hl) main>div:has(>.ez)>*{flex:1 1 100%;min-width:0}
+html :is(body,#hl#hl) main:has(>.codebox){display:flex;flex-wrap:wrap;column-gap:28px;align-items:flex-start}
+html :is(body,#hl#hl) main:has(>.codebox)>*{flex:1 1 100%;min-width:0;box-sizing:border-box}
+html :is(body,#hl#hl) main:has(>.rx-res){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(12,auto) 1fr;column-gap:32px;align-items:start}
+html :is(body,#hl#hl) main:has(>.rx-res)>*{grid-column:2;min-width:0}
+html :is(body,#hl#hl) main:has(>.rx-res)>:is(h1,.lti-next){grid-column:1/-1}
+}
+main label.label, main details.how>summary{font-size:14px!important}
+html :is(body,#hl#hl) main>h2, html :is(body,#hl#hl) main section>h2{margin-bottom:16px}
+html :is(body,#hl#hl) main details+h2, html :is(body,#hl#hl) main details+:is(section,div)>h2:first-child{margin-top:32px}
+[data-pic]{display:block;background:#FFECAA;overflow:hidden;line-height:0;flex:none}
+.lti-picht>:last-child{margin-bottom:0}
+html :is(body,#hl#hl) main .lti-picht>h1+p{margin-top:8px}
+@media(min-width:1000px){
+html :is(body,#hl#hl) main>.lti-pich:not(#hl){grid-column:1/-1!important;max-width:none}
+html :is(body,#hl#hl) main:is(.dr,.ac,.cd,.ep,.md,.sb,.sc,.st,.wm)>.lti-pich+*{grid-column:1;grid-row:2/span 14}
+.lti-pich{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:36px;align-items:center;margin-bottom:20px}
+}
+
+/* Only for this saved copy */
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0}
+main{max-width:760px!important;margin:0 auto!important;padding:16px!important}
+main .lti-pich{margin-bottom:14px}
+.copy-note{background:#17161C;color:#fff;padding:14px 16px;font:600 16px/1.45 system-ui,sans-serif}
+.copy-note div{max-width:728px;margin:auto}.copy-note a{color:#FFD23F}.copy-note p{margin:4px 0 0;font-weight:400}
+[id$="-share"],.lti-toonpause,.lti-picp,#results-json{display:none!important}
+</style>
+</head>
+<body>
+<div class="copy-note"><div>Your own copy. It works with the internet off.<p>Saved 29 December 2026. Rules and prices change: <a href="https://lefttoit.com/delay-repay/" rel="noopener noreferrer">get the latest</a>.</p></div></div>
+<main class="dr" id="main">
+<div class="lti-pich"><div class="lti-picht"><h1>Late train? See what you get back</h1></div></div>
+<div id="dr-tool">
+<section aria-label="Your answer" aria-live="polite" class="dr-res">
+<p class="dr-small" id="dr-for">Example: Avanti, 45 minutes late, £40 single. Put yours in below.</p>
+<p class="dr-lead" id="dr-lead">Our estimate</p>
+<p class="dr-big" id="dr-big">£20</p>
+<p id="dr-text">Avanti West Coast pays 50% of a single price at this delay.</p>
+<p id="dr-by">Claim within 28 days of travelling.</p>
+<p class="dr-small dr-check">The train company decides. Check its rules before you claim.</p>
+<p class="dr-acts"><a class="dr-btn" href="https://www.avantiwestcoast.co.uk/help-and-support/delay-repay" id="dr-claim" rel="noopener noreferrer" target="_blank">Their claim page</a><button class="dr-btn" id="dr-share" type="button">Share</button></p>
+<p class="dr-said" id="dr-said" role="status"></p>
+</section>
+<section aria-label="Your delay" class="dr-card">
+<div class="dr-top" id="dr-top"><div class="dr-swap"><p class="dr-hint">These change the answer above.</p><p aria-hidden="true" class="dr-live lti-gbox" id="dr-live"><span><span id="dr-live-lead"></span> <b id="dr-live-big"></b></span><span id="dr-live-by"></span></p></div><button aria-label="Reset" class="lti-reset" id="dr-reset" title="Reset" type="button">↺</button></div>
+<div class="dr-field"><label for="dr-o">Train company</label><select aria-describedby="dr-o-err" id="dr-o"><option selected="" value="avanti">Avanti West Coast</option><option value="c2c">c2c</option><option value="caledonian">Caledonian Sleeper</option><option value="chiltern">Chiltern Railways</option><option value="crosscountry">CrossCountry</option><option value="dlr">DLR</option><option value="emr">East Midlands Railway</option><option value="elizabeth">Elizabeth line</option><option value="gatwick">Gatwick Express</option><option value="grandcentral">Grand Central</option><option value="greatnorthern">Great Northern</option><option value="gwr">Great Western (GWR)</option><option value="greateranglia">Greater Anglia</option><option value="heathrow">Heathrow Express</option><option value="hull">Hull Trains</option><option value="lner">LNER</option><option value="lnr">London Northwestern</option><option value="overground">London Overground</option><option value="tube">London Underground</option><option value="lumo">Lumo</option><option value="merseyrail">Merseyrail</option><option value="northern">Northern</option><option value="scotrail">ScotRail</option><option value="swr">South Western Railway</option><option value="southeastern">Southeastern</option><option value="southern">Southern</option><option value="stansted">Stansted Express</option><option value="thameslink">Thameslink</option><option value="tpe">TransPennine Express</option><option value="tfw">Transport for Wales</option><option value="wmr">West Midlands Railway</option></select><p class="dr-err" hidden="" id="dr-o-err" role="alert"></p></div><div class="dr-two"><div class="dr-field"><label for="dr-m">Minutes late</label><input aria-describedby="dr-m-err" autocomplete="off" id="dr-m" inputmode="numeric" placeholder="e.g. 45" type="text" value="45"/><p class="dr-err" hidden="" id="dr-m-err" role="alert"></p></div><div class="dr-field"><label for="dr-p">Ticket price £</label><input aria-describedby="dr-p-err" autocomplete="off" id="dr-p" inputmode="decimal" placeholder="e.g. 24.50" type="text" value="40"/><p class="dr-err" hidden="" id="dr-p-err" role="alert"></p></div></div><div class="dr-field"><label for="dr-t">Ticket type</label><select aria-describedby="dr-t-err" id="dr-t"><option selected="" value="single">Single</option><option value="ret">Return, one way late</option><option value="week">Weekly season</option><option value="month">Monthly season</option><option value="quarter">3-month season</option><option value="year">Annual season</option></select><p class="dr-err" hidden="" id="dr-t-err" role="alert"></p></div><div class="dr-field"><label for="dr-d">Travel date</label><input aria-describedby="dr-d-err" id="dr-d" type="date" value=""/><p class="dr-err" hidden="" id="dr-d-err" role="alert"></p></div>
+<p aria-live="polite" class="dr-note" id="dr-note"></p>
+<p class="dr-priv" style="margin:12px 0 0">We don’t want your data: it stays in your browser.</p>
+</section>
+
+</div>
+<h2 id="then-do-this">Then do this</h2>
+<div class="lti-tl"><ol class="lti-steps">
+<li class="lti-step"><h3 id="keep-your-ticket">Keep your ticket</h3><p>Note the train you meant to catch and when you arrived.</p></li>
+<li class="lti-step"><h3 id="claim-on-their-page">Claim on their page</h3><p>Use the company that ran the late train. It is free.</p></li>
+<li class="lti-step"><h3 id="find-older-delays">Find older delays</h3><p>Muse, Claude or ChatGPT can look through your tickets.</p><p><a class="dr-btn dk" href="https://lefttoit.com/guides/delay-repay-monthly/" rel="noopener noreferrer">Get the Delay Repay prompt</a></p></li>
+</ol></div>
+<details class="dr-fold"><summary>What this leaves out</summary><ul>
+<li>Flexi season tickets, rovers and area tickets.</li>
+<li>Both halves of a return late: work each one out, or check their page for 2 hours or more.</li>
+<li>Season tickets are often capped or priced differently: their page decides.</li>
+<li>If you did not travel because of the delay, ask for a ticket refund instead. You can’t have both.</li>
+<li>CrossCountry, East Midlands Railway, Greater Anglia, ScotRail and Stansted Express: we could not open their own pages. Caledonian Sleeper’s page gives no amounts. For a single or return we show only the National Rail minimum, from 60 minutes. For anything else, check their page.</li>
+<li>Northern Ireland, Eurostar and trams.</li>
+</ul></details>
+<section aria-label="Questions"><h2 id="questions">Questions</h2><details class="dr-fold"><summary>How long do I have to claim Delay Repay?</summary><p>National Rail rules give 28 days from completing the journey, unless the train company allows longer.</p></details><details class="dr-fold"><summary>My train was late because of engineering works. Can I claim?</summary><p>The delay is measured against the timetable in place on the day, including a replacement one. So you count from the new time, not the usual one.</p></details><details class="dr-fold"><summary>The delay was not the railway’s fault. Do I still get money?</summary><p>From 60 minutes late on a National Rail train you are entitled to compensation whatever the cause. Under 60 minutes a company may not have to pay if the cause was wholly outside the rail industry.</p></details></section>
+<p class="dr-src">Read 26 December 2026, from each company’s own page where we could open it: <a href="https://www.avantiwestcoast.co.uk/help-and-support/delay-repay" rel="noopener noreferrer" target="_blank">Avanti West Coast</a>, <a href="https://www.c2c-online.co.uk/tickets-and-fares/automatic-delay-repay/" rel="noopener noreferrer" target="_blank">c2c</a>, <a href="https://www.sleeper.scot/help-support/after-your-trip/" rel="noopener noreferrer" target="_blank">Caledonian Sleeper</a>, <a href="https://www.chilternrailways.co.uk/sites/default/files/files/timetables/Chiltern%20Railways%20Passenger%20Charter_September_2026.pdf" rel="noopener noreferrer" target="_blank">Chiltern Railways</a>, <a href="https://content.tfl.gov.uk/tfl-conditions-of-carriage.pdf" rel="noopener noreferrer" target="_blank">Transport for London</a>, <a href="https://www.gatwickexpress.com/help-and-support/delay-repay-compensation" rel="noopener noreferrer" target="_blank">Gatwick Express</a>, <a href="https://www.grandcentralrail.com/help/refunds-and-compensation" rel="noopener noreferrer" target="_blank">Grand Central</a>, <a href="https://www.greatnorthernrail.com/help-and-support/delay-repay-compensation" rel="noopener noreferrer" target="_blank">Great Northern</a>, <a href="https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay" rel="noopener noreferrer" target="_blank">Great Western (GWR)</a>, <a href="https://www.heathrowexpress.com/docs/heathrow-express-conditions-of-carriage-july-2026.pdf" rel="noopener noreferrer" target="_blank">Heathrow Express</a>, <a href="https://www.hulltrains.co.uk/support-and-contact/refunds-and-compensation" rel="noopener noreferrer" target="_blank">Hull Trains</a>, <a href="https://www.lner.co.uk/support/delay-repay/" rel="noopener noreferrer" target="_blank">LNER</a>, <a href="https://www.westmidlandsrailway.co.uk/about-us/delay-repay" rel="noopener noreferrer" target="_blank">London Northwestern, West Midlands Railway</a>, <a href="https://www.lumo.co.uk/help/delay-repay" rel="noopener noreferrer" target="_blank">Lumo</a>, <a href="https://merseyrail.org/help-support/refunds-and-compensation/refunds-day-tickets" rel="noopener noreferrer" target="_blank">Merseyrail</a>, <a href="https://help.northernrailway.co.uk/s/article/Delay-Repay" rel="noopener noreferrer" target="_blank">Northern</a>, <a href="https://www.southwesternrailway.com/contact-and-help/delay-repay" rel="noopener noreferrer" target="_blank">South Western Railway</a>, <a href="https://www.southeasternrailway.co.uk/help/support/faqs/refunds/delay-repay" rel="noopener noreferrer" target="_blank">Southeastern</a>, <a href="https://www.southernrailway.com/help-and-support/delay-repay-compensation" rel="noopener noreferrer" target="_blank">Southern</a>, <a href="https://www.thameslinkrailway.com/help-and-support/delay-repay" rel="noopener noreferrer" target="_blank">Thameslink</a>, <a href="https://www.tpexpress.co.uk/help/delay-repay-compensation" rel="noopener noreferrer" target="_blank">TransPennine Express</a>, <a href="https://tfw.wales/help-and-contact/rail/delay-repay" rel="noopener noreferrer" target="_blank">Transport for Wales</a>. <a href="https://assets.nationalrail.co.uk/e8xgegruud3g/7iflSDtwN50mQZMP6SKWH0/3bded7549df32c2f5eeadefac8bcb5d9/National_Rail_Conditions_of_Travel_July_2026.pdf" rel="noopener noreferrer" target="_blank">National Rail Conditions of Travel</a>. Not legal advice.</p>
+</main>
+
+<script>
+/* ===== /delay-repay/delayrepay.js on lefttoit.com ===== */
+/* Delay Repay: what you get and the last day to claim. Rules read 26 December 2026 (sources in README.md).
+   The top half is plain logic (node: test_delay.js and the build); the rest draws it. Nothing leaves the page. */
+(function () {
+  'use strict';
+  var EXAMPLE = { o: 'avanti', m: '45', t: 'single', p: '40', d: '' }; /* d: the page makes it yesterday, so the example never runs out */
+  var TICKETS = { single: 'Single', ret: 'Return, one way late', week: 'Weekly season', month: 'Monthly season', quarter: '3-month season', year: 'Annual season' };
+  var NR = 'https://assets.nationalrail.co.uk/e8xgegruud3g/7iflSDtwN50mQZMP6SKWH0/3bded7549df32c2f5eeadefac8bcb5d9/National_Rail_Conditions_of_Travel_July_2026.pdf';
+
+  /* One entry for each name on the train, in A to Z order, even where one firm runs several: people look for the name they rode.
+     bands: [from minute, % of a single, % of a return price]. season: price divided by this = one journey; both: two
+     journeys from 120 minutes; one: the page says it stays one; neither: the page does not say. per: the season price divided by this is the amount from 60 minutes (twice it below 60).
+     strict: its own page says a claim after 28 days is refused.
+     auto: paid without a claim, smartcard only: 3p at 2 minutes, 6p at 3 (c2c's own example). src: where the figures were read, when that is not the claim page. */
+  var STANDARD = [[15, 25, 12.5], [30, 50, 25], [60, 100, 50], [120, 100, 100]];
+  var THIRTY = [[30, 50, 25], [60, 100, 50]];
+  var TEN = { week: 10, month: 40, year: 464 };
+  var FOUR = { week: 10, month: 40, quarter: 120, year: 464 };
+  var TFL = 'https://content.tfl.gov.uk/tfl-conditions-of-carriage.pdf';
+  var O = [
+    { id: 'avanti', name: 'Avanti West Coast', strict: true, bands: STANDARD, season: FOUR, url: 'https://www.avantiwestcoast.co.uk/help-and-support/delay-repay' },
+    { id: 'c2c', name: 'c2c', bands: STANDARD, url: 'https://www.c2c-online.co.uk/help-feedback/delay-repay/', auto: { from: 2, pence: 3 }, src: 'https://www.c2c-online.co.uk/tickets-and-fares/automatic-delay-repay/', note: 'c2c says more than 15 minutes. With a c2c smartcard, delays of 2 to 14 minutes also pay automatically, from 3p up to 39p.' },
+    { id: 'caledonian', name: 'Caledonian Sleeper', strict: true, from: 30, url: 'https://www.sleeper.scot/help-support/after-your-trip/' },
+    { id: 'chiltern', name: 'Chiltern Railways', bands: STANDARD, season: FOUR, both: true, url: 'https://www.chilternrailways.co.uk/compensation', src: 'https://www.chilternrailways.co.uk/sites/default/files/files/timetables/Chiltern%20Railways%20Passenger%20Charter_September_2026.pdf' },
+    { id: 'crosscountry', name: 'CrossCountry', unread: true, url: 'https://www.crosscountrytrains.co.uk/help-support/delay-repay' },
+    { id: 'dlr', name: 'DLR', short: 'TfL', tfl: 15, url: 'https://tfl.gov.uk/fares/refunds-and-replacements', src: TFL },
+    { id: 'emr', name: 'East Midlands Railway', unread: true, url: 'https://www.eastmidlandsrailway.co.uk/delay-repay' },
+    { id: 'elizabeth', name: 'Elizabeth line', tfl: 30, url: 'https://tfl.gov.uk/fares/refunds-and-replacements', src: TFL },
+    { id: 'gatwick', name: 'Gatwick Express', bands: STANDARD, season: FOUR, both: true, url: 'https://www.gatwickexpress.com/help-and-support/delay-repay-compensation' },
+    { id: 'grandcentral', name: 'Grand Central', bands: [[60, 50, 25], [120, 75, 37.5], [181, 100, 50]], url: 'https://www.grandcentralrail.com/help/refunds-and-compensation' },
+    { id: 'greatnorthern', name: 'Great Northern', bands: STANDARD, season: FOUR, both: true, url: 'https://www.greatnorthernrail.com/help-and-support/delay-repay-compensation' },
+    { id: 'gwr', name: 'Great Western (GWR)', short: 'GWR', strict: true, bands: STANDARD, season: TEN, both: true, url: 'https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay' },
+    { id: 'greateranglia', name: 'Greater Anglia', unread: true, url: 'https://www.greateranglia.co.uk/about-us/our-performance/delay-repay' },
+    { id: 'heathrow', name: 'Heathrow Express', bands: [[30, 25, 25], [60, 50, 50]], url: 'https://www.heathrowexpress.com/docs/heathrow-express-conditions-of-carriage-july-2026.pdf', note: 'Their table is a share of the ticket price and does not split returns: they may work a return out differently. It starts at 30 minutes, though their text says more than 30.' },
+    { id: 'hull', name: 'Hull Trains', strict: true, bands: THIRTY, per: FOUR, url: 'https://www.hulltrains.co.uk/support-and-contact/refunds-and-compensation' },
+    { id: 'lner', name: 'LNER', bands: [[30, 50, 25], [60, 100, 50], [120, 100, 100]], url: 'https://www.lner.co.uk/support/delay-repay/', note: 'LNER’s table starts at 30 minutes, though one line on its page says more than 30.' },
+    { id: 'lnr', name: 'London Northwestern', bands: STANDARD, season: TEN, both: true, url: 'https://www.westmidlandsrailway.co.uk/about-us/delay-repay' },
+    { id: 'overground', name: 'London Overground', tfl: 30, url: 'https://tfl.gov.uk/fares/refunds-and-replacements', src: TFL },
+    { id: 'tube', name: 'London Underground', short: 'TfL', tfl: 15, url: 'https://tfl.gov.uk/fares/refunds-and-replacements', src: TFL },
+    { id: 'lumo', name: 'Lumo', strict: true, bands: THIRTY, per: FOUR, url: 'https://www.lumo.co.uk/help/delay-repay' },
+    { id: 'merseyrail', name: 'Merseyrail', bands: [[30, 100, 50]], weekly: 20, url: 'https://merseyrail.org/help-support/refunds-and-compensation/refunds-day-tickets', note: 'For trips wholly on the Northern or Wirral line. A ticket that also covers other lines may get 20%.' },
+    { id: 'northern', name: 'Northern', bands: STANDARD, season: TEN, one: true, url: 'https://www.northernrailway.co.uk/delay-repay', src: 'https://help.northernrailway.co.uk/s/article/Delay-Repay' },
+    { id: 'scotrail', name: 'ScotRail', unread: true, url: 'https://www.scotrail.co.uk/plan-your-journey/our-delay-repay-guarantee' },
+    { id: 'swr', name: 'South Western Railway', short: 'South Western', strict: true, bands: STANDARD, season: TEN, both: true, url: 'https://www.southwesternrailway.com/contact-and-help/delay-repay' },
+    { id: 'southeastern', name: 'Southeastern', bands: STANDARD, season: FOUR, both: true, url: 'https://www.southeasternrailway.co.uk/help/refunds-and-compensation/delay-repay-compensation', src: 'https://www.southeasternrailway.co.uk/help/support/faqs/refunds/delay-repay' },
+    { id: 'southern', name: 'Southern', bands: STANDARD, season: FOUR, both: true, url: 'https://www.southernrailway.com/help-and-support/delay-repay-compensation' },
+    { id: 'stansted', name: 'Stansted Express', unread: true, url: 'https://www.greateranglia.co.uk/about-us/our-performance/delay-repay' },
+    { id: 'thameslink', name: 'Thameslink', bands: STANDARD, season: FOUR, both: true, url: 'https://www.thameslinkrailway.com/help-and-support/delay-repay' },
+    { id: 'tpe', name: 'TransPennine Express', short: 'TransPennine', bands: STANDARD, season: FOUR, both: true, url: 'https://www.tpexpress.co.uk/help/delay-repay-compensation' },
+    { id: 'tfw', name: 'Transport for Wales', bands: STANDARD, season: TEN, url: 'https://tfw.wales/help-and-contact/rail/delay-repay', note: 'Transport for Wales says more than 15 minutes.' },
+    { id: 'wmr', name: 'West Midlands Railway', short: 'West Midlands', bands: STANDARD, season: TEN, both: true, url: 'https://www.westmidlandsrailway.co.uk/about-us/delay-repay' }
+  ];
+
+  function find(id) { for (var i = 0; i < O.length; i++) if (O[i].id === id) return O[i]; return null; }
+  function ms(iso) {
+    var m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(iso || '');
+    if (!m || +m[1] < 2000 || +m[1] > 2100) return null;
+    var t = Date.UTC(+m[1], +m[2] - 1, +m[3]);
+    return new Date(t).toISOString().slice(0, 10) === iso ? t : null;
+  }
+  function add(iso, days) { return new Date(ms(iso) + days * 864e5).toISOString().slice(0, 10); }
+  function long(iso) {
+    return new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(ms(iso)).replace(',', '');
+  }
+  function gbp(n) { var p = Math.round(n * 100 + 1e-7); return '£' + (p % 100 ? (p / 100).toFixed(2) : String(p / 100)).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function short(op) { return op.short || op.name; }
+  var EST = 'Our estimate';   // never 'You should get': the train company decides (29 Dec 2026)
+  function band(bands, mins) { var hit = null; bands.forEach(function (b) { if (mins >= b[0]) hit = b; }); return hit; }
+
+  /* lead, big, text and byText sit above the controls: keep text and byText to two lines on a 320px phone, so the boxes
+     below never jump. Anything longer goes in note, which is shown under the controls.
+     Returns {lead, big, text, note, by, byText, passed}. today: 'YYYY-MM-DD'. */
+  function answer(st, today) {
+    var op = find(st.o), mins = /^\d{1,4}$/.test(st.m) ? +st.m : null;
+    var price = /^\d{1,5}(\.\d{1,2})?$/.test(st.p) ? +st.p : null;
+    var r = { lead: 'Delay Repay', big: '', text: '', note: '', by: null, byText: '', passed: false };
+    function out(big, text) {
+      r.big = big; r.text = text;
+      if (r.passed && r.by && !(op && (op.tfl || op.strict))) {
+        if (r.lead === EST) r.lead = 'It would have been';
+        r.note += (r.note ? ' ' : '') + 'National Rail rules give 28 days unless the company allows longer. You can still ask.';
+      }
+      return r;
+    }
+    if (!op || !TICKETS[st.t]) return out('Pick your train company', 'Each one has its own rules.');
+
+    if (ms(st.d) !== null && st.d > today) r.byText = 'Pick the day you travelled to see your last day to claim.';
+    else if (ms(st.d) !== null) {
+      r.by = add(st.d, 28);
+      r.passed = r.by < today;
+      r.byText = (r.passed ? 'The 28 days ended on ' : 'Claim by ') + long(r.by) + '.';
+    } else r.byText = 'Add the travel date to see your last day to claim.';
+
+    if (mins === null) return out('Add the minutes late', 'Count how late you arrived at your destination.');
+    if (op.auto && mins >= op.auto.from && mins < op.bands[0][0]) {
+      r.by = null; r.byText = 'No smartcard? Nothing due under ' + op.bands[0][0] + ' minutes.'; r.lead = 'With a ' + op.name + ' smartcard';
+      return out(gbp((mins - op.auto.from + 1) * op.auto.pence / 100), op.auto.pence + 'p a minute from the second minute, paid automatically.');
+    }
+    var first = op.tfl || op.from || (op.unread ? null : op.bands[0][0]);
+    if (first && mins < first) {
+      r.by = null; r.byText = 'No claim to make for this delay.';
+      return out('Nothing due', short(op) + ' pays from ' + first + ' minutes. You put ' + mins + '.');
+    }
+    if ((op.tfl || op.strict) && r.passed) {
+      return out('Too late to claim', op.tfl ? 'TfL allows 28 days from the delayed journey.' : short(op) + ' turns down claims made after 28 days.');
+    }
+    if (price === null || price <= 0) return out('Add the ticket price', 'In pounds, for example 24.50.');
+
+    var season = st.t === 'week' || st.t === 'month' || st.t === 'quarter' || st.t === 'year';
+    r.lead = EST;
+    r.note = op.note || '';
+
+    if (op.tfl) {
+      if (season) { r.lead = 'Delay refund'; return out('One single fare', 'We can’t work out a single fare from a season price.'); }
+      r.note = 'Only for delays within TfL’s control. Strikes and planned works don’t count.';
+      return out(gbp(st.t === 'ret' ? price / 2 : price),
+        (st.t === 'ret' ? 'Half your return price' : 'Your single fare') + ', if the delay was within TfL’s control.');
+    }
+
+    if (op.unread || !op.bands) {
+      var who = op.unread ? 'we could not read their own page' : 'their page gives no amounts';
+      if (mins >= 60 && !season) {
+        r.lead = 'At least';
+        r.note = 'National Rail rules give at least half the price of the late journey from 60 minutes. Their own scheme may pay more.';
+        return out(gbp(price * (st.t === 'ret' ? 0.25 : 0.5)), 'The National Rail minimum: ' + who + '.');
+      }
+      r.lead = 'Delay Repay'; r.note = '';
+      return out('Check their page', 'No figure from us: ' + who + '.');
+    }
+
+    if (season && op.weekly) {
+      if (st.t !== 'week') { r.lead = 'Delay Repay'; r.note = ''; return out('Check their page', 'We found no delay amount for this season ticket.'); }
+      r.note = 'One claim per weekly ticket.';
+      return out(gbp(price * op.weekly / 100), op.weekly + '% of your weekly ticket.');
+    }
+
+    var b = band(op.bands, mins);
+    if (season && op.per) {
+      var by = op.per[st.t] * (mins < 60 ? 2 : 1);
+      return out(gbp(price / by), 'Your season price ÷ ' + by + ', the figure ' + short(op) + ' publishes.');
+    }
+    if (season) {
+      var parts = op.season && op.season[st.t];
+      if (!parts) { r.lead = 'Delay Repay'; r.note = ''; return out('Check their page', 'We did not read how they price this season ticket.'); }
+      var two = mins >= 120;
+      var journeys = two && op.both ? 2 : 1;
+      if (two && !op.both && !op.one) { r.lead = 'At least'; r.note = 'From 2 hours they may count a second journey too.'; }
+      return out(gbp(price / parts * journeys * b[1] / 100),
+        b[1] + '% of ' + (journeys === 2 ? 'two journeys, each' : 'one journey, which is') + ' your price ÷ ' + parts + '.');
+    }
+
+    var pct = st.t === 'ret' ? b[2] : b[1];
+    return out(gbp(price * pct / 100), short(op) + ' pays ' + pct + '% of a ' + (st.t === 'ret' ? 'return' : 'single') + ' price at this delay.');
+  }
+
+  /* What was typed, as the plain number answer() reads, or null when it can't be one. '' stays ''. */
+  function pounds(text) {
+    var v = String(text || '').replace(/[£\s]/g, '');
+    if (/^\d{1,3}(,\d{3})+(\.\d{1,2})?$/.test(v)) v = v.replace(/,/g, ''); /* 1,200 is a thousand; 12,50 is not 1250 */
+    var k = /^(\d{1,2}(?:\.\d{1,3})?)k$/i.exec(v);
+    if (k) v = String(Math.round(+k[1] * 1000));
+    v = v.replace(/^\./, '0.').replace(/\.$/, '');
+    return v === '' || /^\d{1,5}(\.\d{1,2})?$/.test(v) ? v : null;
+  }
+  function minutes(text) {
+    var v = String(text || '').trim().replace(/\s*(m|mins?|minutes?)\.?$/i, '');
+    return v === '' || /^\d{1,4}$/.test(v) ? v : null;
+  }
+
+  var api = { pounds: pounds, minutes: minutes, answer: answer, operators: O, tickets: TICKETS, example: EXAMPLE, add: add, long: long, gbp: gbp, conditions: NR };
+  if (typeof module !== 'undefined') { module.exports = api; return; }
+
+  var tool = document.getElementById('dr-tool');
+  if (!tool) return;
+  function london() { return new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/London' }); }
+  var today = london();
+  EXAMPLE.d = add(today, -1);
+  var state = copy(EXAMPLE), touched = false, mine = {}; /* mine: which of minutes, price and date the visitor has put in */
+  function copy(o) { var r = {}; for (var k in o) r[k] = o[k]; return r; }
+  function $(id) { return document.getElementById(id); }
+
+  /* What was typed stays in state; this is the cleaned copy the sum is worked out from. */
+  function clean() { var c = copy(state); c.m = minutes(state.m) || ''; c.p = pounds(state.p) || ''; return c; }
+  function ours() { return ['m', 'p', 'd'].filter(function (k) { return !mine[k]; }).map(function (k) { return { m: 'minutes', p: 'price', d: 'date' }[k]; }); }
+  function err(k, text) { var p = $('dr-' + k + '-err'); p.textContent = text; p.hidden = !text; $('dr-' + k).setAttribute('aria-invalid', String(!!text)); }
+  /* Is this box half typed, or wrong? 4 on the way to 45 must not flash "Nothing due". */
+  function half(k) {
+    var c = clean();
+    if (k === 'm') return c.m.length < 2 || answer(c, today).big === 'Nothing due';
+    if (k === 'p') return !(+c.p > 0);
+    return k === 'd' && !!dateFault();
+  }
+  function dateFault() { return $('dr-d').validity.badInput || (state.d && ms(state.d) === null) ? 'Pick a real date.' : state.d > today ? 'That date is in the future. Claim once you have travelled.' : ''; }
+  function errors(c) {
+    err('m', c.m ? '' : 'Whole minutes only, like 45.');
+    err('p', +c.p > 0 ? '' : 'Pounds only, like 24.50.');
+    err('d', dateFault());
+  }
+  /* Half-typed: the last good answer stays and nothing is marked wrong until the visitor leaves the box or pauses. */
+  var waiting = 0;
+  function hold(ms) { clearTimeout(waiting); waiting = setTimeout(settle, ms); }
+  function settle() { if (waiting) { clearTimeout(waiting); waiting = 0; show(); } }
+  /* The box in use stays put on the screen when text above it changes length. */
+  function steady(draw) {
+    var f = document.activeElement, on = !!f && f !== document.body && tool.contains(f), was = on ? f.getBoundingClientRect().top : 0;
+    draw();
+    var by = on && f.getClientRects().length ? f.getBoundingClientRect().top - was : 0;
+    if (by) window.scrollBy({ top: by, behavior: 'instant' });
+  }
+  function show() { steady(draw); }
+  function draw() {
+    clearTimeout(waiting); waiting = 0;
+    today = london(); EXAMPLE.d = add(today, -1); /* a page left open past midnight keeps up */
+    if (!mine.d) state.d = EXAMPLE.d;
+    var c = clean(), left = ours(), a = answer(c, today), op = find(state.o);
+    $('dr-for').textContent = !touched ? 'Example: Avanti, 45 minutes late, £40 single. Put yours in below.' : left.length ? short(op) + ', still our example ' + left.join(', ').replace(/, (\w+)$/, ' and $1') : 'Your answer for ' + short(op) + ', from what you put in below.';
+    $('dr-lead').textContent = a.lead;
+    $('dr-big').textContent = a.big;
+    $('dr-big').dataset.words = String(!/^£/.test(a.big));
+    $('dr-text').textContent = a.text;
+    $('dr-by').textContent = a.byText;
+    $('dr-note').textContent = a.note;
+    live(a, left.length);
+    $('dr-claim').href = op.url;
+    ['o', 't', 'm', 'p', 'd'].forEach(function (k) { if ($('dr-' + k).value !== state[k]) $('dr-' + k).value = state[k]; });
+    errors(c);
+  }
+
+  /* The short answer in the row above the boxes. It takes the place of the hint once the amount has gone up off the screen,
+     and that row sticks under the header, so a change always shows. Two short lines at 320px. */
+  function live(a, some) {
+    var amount = /^£/.test(a.big);
+    $('dr-live-lead').textContent = !amount ? '' : !touched ? 'Example' : /smartcard/.test(a.lead) ? 'Smartcard' : a.lead === EST ? (some ? 'So far' : 'Estimate') : a.lead === 'It would have been' ? 'Was' : a.lead;
+    $('dr-live-big').textContent = a.big;
+    $('dr-live-by').textContent = a.by ? (a.passed ? '28 days ended ' : 'Claim by ') + brief(a.by) : a.big === 'Nothing due' ? 'No claim to make' : /smartcard/.test(a.lead) ? 'Paid automatically' : 'Add the travel date';
+  }
+  function brief(iso) { return new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', day: 'numeric', month: 'short', year: 'numeric' }).format(ms(iso)); }
+  function place() {
+    var h = document.querySelector('.lti-h'), tall = h ? Math.round(h.getBoundingClientRect().height) : 0;
+    tool.style.setProperty('--dr-hdr', tall + 'px');
+    $('dr-top').classList.toggle('live', $('dr-big').getBoundingClientRect().top < tall);
+  }
+
+  /* Our example's minutes, price and date stay out of the address, so a reload never passes them off as theirs. */
+  function hash() {
+    var c = clean();
+    return '#' + Object.keys(EXAMPLE).filter(function (k) { return k === 'o' || k === 't' || (mine[k] && c[k]); }).map(function (k) { return k + '=' + encodeURIComponent(c[k]); }).join('&');
+  }
+  function read() {
+    var found = false;
+    state = copy(EXAMPLE); mine = {};
+    location.hash.slice(1).split('&').forEach(function (bit) {
+      var kv = bit.split('='), k = kv[0], v = kv[1] || '';
+      var ok = (k === 'o' && !!find(v)) || (k === 't' && TICKETS.hasOwnProperty(v)) || (k === 'm' && /^\d{1,4}$/.test(v)) ||
+        (k === 'p' && /^\d{1,5}(\.\d{1,2})?$/.test(v)) || (k === 'd' && ms(v) !== null);
+      if (ok) { state[k] = v; found = mine[k] = true; }
+    });
+    touched = found;
+  }
+  function field(ev) {
+    var m = /^dr-([otmpd])$/.exec(ev.target.id || '');
+    if (!m) return;
+    var v = ev.target.value;
+    if (state[m[1]] === v) return;
+    state[m[1]] = v; touched = mine[m[1]] = true; $('dr-said').textContent = '';
+    history.replaceState(null, '', hash());
+    if (half(m[1])) hold(1200); else show();
+  }
+  tool.addEventListener('input', field);
+  tool.addEventListener('change', field);
+  tool.addEventListener('focusout', function () { if (waiting) hold(200); }); // a beat, so a button being tapped does not move first
+  tool.addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('button') : null;
+    if (!b) return;
+    settle();
+    if (b.id === 'dr-reset') {
+      state = copy(EXAMPLE); touched = false; mine = {}; $('dr-said').textContent = '';
+      history.replaceState(null, '', location.pathname + location.search); show();
+    } else if (b.id === 'dr-share') {
+      var url = 'https://lefttoit.com/delay-repay/' + (touched ? hash() : '');
+      var line = (touched && !ours().length ? '' : 'Example. ') + $('dr-lead').textContent + ': ' + $('dr-big').textContent + '. ' + $('dr-by').textContent;
+      var said = $('dr-said');
+      var put = function () {
+        if (!navigator.clipboard) { said.textContent = url; return; }
+        navigator.clipboard.writeText(line + ' ' + url).then(function () { said.textContent = 'Copied: paste it anywhere.'; }, function () { said.textContent = url; });
+      };
+      if (navigator.share) navigator.share({ title: 'Delay Repay', text: line, url: url }).catch(function (e) { if (e.name !== 'AbortError') put(); });
+      else put();
+    }
+  });
+  window.addEventListener('hashchange', function () { read(); show(); });
+  document.addEventListener('visibilitychange', function () { if (london() !== today) show(); });
+  addEventListener('scroll', place, { passive: true });
+  addEventListener('resize', place);
+  read();
+  show();
+  place();
+})();
+
+</script>
+<script>
+/* Only for this saved copy: a link you tap opens the page on lefttoit.com. Nothing runs until you tap. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="/"]');
+  if (a) a.href = 'https://lefttoit.com' + a.getAttribute('href');
+}, true);
+</script>
+</body>
+</html>
