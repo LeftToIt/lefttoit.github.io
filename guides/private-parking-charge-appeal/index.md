@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/private-parking-charge-appeal/
-Updated: 2026-12-23
+Updated: 2026-12-29
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Don't pay yet if you want to appeal: first get your last day to appeal, and a draft to check and send yourself.
 
-Updated 23 Dec 2026
+Updated 29 Dec 2026
 
 Copy this into any AI assistant
 
@@ -104,6 +104,8 @@ You can appeal again, free, to an independent service. The rejection letter shou
 
 - [POPLA](https://www.popla.co.uk/faqs): 28 days from the firm's rejection. You need the 10-digit code in that letter.
 - [Independent Appeals Service](https://theias.org/before-you-appeal) (IAS): 28 days from the rejection for a free appeal. A decision against you does not stop you defending the charge in court.
+
+If the rejection came by email and is hard to follow, [Show it the letter](https://lefttoit.com/show-it-the-letter/) lets you cover your details and ask your assistant for the dates and next step.
 
 Over Christmas, [the IAS says](https://theias.org/) its appeal clocks are frozen from 24 December 2026 to 4 January 2027. POPLA's phones are closed from 24 December and reopen on 4 January; it says it will keep reviewing appeals. Don't assume your deadline with the parking firm has moved.
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/leaving-contract-fees/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 Tasks · Bills · Exit fees · written with AI help (Claude)
 
@@ -37,7 +37,7 @@ Open: [Muse](https://muse.ai/)
 
 [Key facts](https://lefttoit.com/guides/leaving-contract-fees/#facts)
 
-Updated 28 Dec 2026
+Updated 29 Dec 2026
 
 Not tried at home yet
 
@@ -71,6 +71,8 @@ The problem
 - **Other changes that leave you worse off.** Some terms give 30 days to leave, for example [O2's](https://www.o2.co.uk/termsandconditions/mobile/our-latest-pay-monthly-mobile-agreement) and [Vodafone's](https://www.vodafone.co.uk/terms). Read the notice they send.
 - **Slow broadband.** Under [Ofcom's speeds code](https://www.ofcom.org.uk/phones-and-broadband/service-quality/updating-and-clarifying-customers-right-to-exit-contracts-for-broadband-services), you can leave if speed stays below your guaranteed minimum and isn't fixed. Ofcom lists BT, EE, Plusnet, TalkTalk, Utility Warehouse, Virgin Media and Zen. Sky's [broadband page](https://www.sky.com/broadband) says it follows the code too. TalkTalk gives itself 30 days to fix it.
 - **Social tariff.** If you qualify, you [should be able to move to one](https://www.ofcom.org.uk/phones-and-broadband/saving-money/telecoms-price-rises-what-are-your-rights) without a penalty, even mid-contract.
+
+Hard to tell what your price rise notice says? If it's text you can copy, [Show it the letter](https://lefttoit.com/show-it-the-letter/) lets you cover your details and ask your assistant what it means and by when.
 
 -
 

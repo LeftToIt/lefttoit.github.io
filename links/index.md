@@ -1,13 +1,13 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/links/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 # Codes and links
 
 Ad: our codes and links. If our link gets you a bonus, its card says so.
 
-Looking for a phone plan? [Compare SIM-only deals](https://lefttoit.com/phone/) (free checker)
+Looking for a phone plan? [Compare SIM-only deals](https://lefttoit.com/phone/#sim-deals) (free checker)
 
 [Which sign-up bonuses can you still get? Tick what you already use](https://lefttoit.com/bonuses/)
 
@@ -141,7 +141,7 @@ Ad [Admiral insurance referral](https://r.admiral.com/danl-1165) Insurance. Elig
 
 Free checkers, no sign-up
 
-[Compare SIM-only deals See verified prices, actual bills and total cost](https://lefttoit.com/phone/)
+[Compare SIM-only deals See verified prices, actual bills and total cost](https://lefttoit.com/phone/#sim-deals)
 
 [Free energy bill checker Your bill, worked out in your browser](https://lefttoit.com/energy/)
 

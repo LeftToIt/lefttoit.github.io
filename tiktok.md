@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/tiktok.html
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 # Codes and links
 
@@ -111,7 +111,7 @@ Ad [Myprotein refer-a-friend, code DAN-R24G](https://www.myprotein.com/referrals
 
 Free checkers, no sign-up
 
-[Compare SIM-only deals See verified prices, actual bills and total cost](https://lefttoit.com/phone/)
+[Compare SIM-only deals See verified prices, actual bills and total cost](https://lefttoit.com/phone/#sim-deals)
 
 [Free energy bill checker Your bill, worked out in your browser](https://lefttoit.com/energy/)
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/broadband-mobile-contract-end/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 Tasks · Bills · Contract end · written with AI help (Claude)
 
@@ -51,7 +51,7 @@ When does your broadband or mobile contract end? Look for your provider's end-of
 
 Ad **[Vodafone through our link](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
-Updated 28 Dec 2026
+Updated 29 Dec 2026
 
 Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out), checked 22 Dec 2026.
 
@@ -164,6 +164,8 @@ Copy this into the same chat as step 1
 ```
 From now on, whenever a broadband or mobile end-of-contract email or annual best-deal notice arrives, tell me the end date and both prices, find three cheaper deals on providers' own websites, not comparison sites, and check in with me before switching anything. Tell me now that this is set up.
 ```
+
+Not sure what your provider's end-of-contract email means? Paste it into [Show it the letter](https://lefttoit.com/show-it-the-letter/), cover your details and copy a plain-English prompt.
 
 -
 

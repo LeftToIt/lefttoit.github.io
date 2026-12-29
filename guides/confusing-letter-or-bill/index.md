@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/confusing-letter-or-bill/
-Updated: 2026-12-22
+Updated: 2026-12-29
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Cover private numbers, photograph the letter, and an AI assistant can tell you what it says it wants and by when.
 
-Updated 22 Dec 2026
+Updated 29 Dec 2026
 
 Copy this into any AI assistant
 
@@ -84,6 +84,8 @@ Lay a strip of paper or a sticky note over each of these, then take the photo. C
 - Your name and address, plus any barcode or QR code (the square pattern you scan), which may hold your details.
 
 Leave the sender's name, the amounts, the dates and the wording. Those are what you're asking about. Then zoom in on your photo and check nothing shows.
+
+Is it text you can copy, such as an email? [Show it the letter](https://lefttoit.com/show-it-the-letter/) lets you cover private details yourself, then copy a prompt for your assistant.
 
 Google tells Gemini users not to enter confidential information they wouldn't want a human reviewer to see ([Google](https://support.google.com/gemini/answer/13594961)). That's a good rule for any assistant. You can also stop your chats being used for training (making future versions better): in ChatGPT, switch off "Improve the model for everyone" under Settings, then Data controls ([OpenAI](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt)); in Claude, turn Model Improvement off in Privacy Settings ([Anthropic](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training)). Those switches are about training, so still cover up.
 

@@ -41,6 +41,7 @@ html :is(body,#hl#hl#hl) main .lti-v2tools a.lti-vp::before{display:none!importa
 .lti-vpp{height:92px;border-bottom:3px solid #17161C;margin-bottom:9px}
 .lti-vp>span{padding:0 10px}
 @media(max-width:699px){html :is(body,#hl#hl) main .lti-pcs>li:last-child:nth-child(odd){grid-column:1/-1}}
+@media(max-width:374px){.lti-catp>.lti-pct.lti-pct{width:64px;height:52px}}
 @media(max-width:339px){.lti-catp>.lti-pct.lti-pct{width:52px;height:46px}.lti-pct{width:68px;height:54px}}
 @media(min-width:700px){html :is(body,#hl#hl) main .lti-pcs{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 18px}.lti-pcp{height:140px}.lti-pic>[data-pic]{height:150px}html :is(body,#hl#hl#hl) main .lti-v2tools:has(.lti-vp){grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(min-width:1000px){

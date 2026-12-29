@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/january-sales/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 This month · January sales · written with AI help (Claude)
 
@@ -33,7 +33,7 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 Source: [Which?, 24 November 2026](https://www.which.co.uk/policy-and-insight/article/only-one-in-five-deals-on-black-friday-at-lowest-price-of-year-which-finds-aap579s1D2Je): 250,000 daily prices on 756 products at eight UK retailers. Just 22% hit their lowest price of the year in the Black Friday 2025 sales; another 44% only matched a price from earlier in the year.
 
-Updated 28 Dec 2026
+Updated 29 Dec 2026
 
 [How do I check](https://lefttoit.com/guides/january-sales/#how-do-i-check-a-sale-price)
 
@@ -85,7 +85,7 @@ Often, yes. The shop pays it through the cashback site, on top of the sale price
 
 **When do the sales start?**
 
-Each shop picks its own dates. John Lewis says online from 5pm on Thursday 24 December, in most stores from Sunday 27 December, and running to 31 January 2027 ([its sale page](https://www.johnlewis.com/content/lifestyle/guide-to-winter-sale), read 20 December). Ask your assistant to check any other shop's page.
+Each shop picks its own dates. John Lewis started online on Thursday 24 December and in most stores on Sunday 27 December. It ends on 31 January 2027 ([its sale page](https://www.johnlewis.com/content/lifestyle/guide-to-winter-sale), read 29 December). Ask your assistant to check any other shop's page.
 
 **What counts as a real deal?**
 

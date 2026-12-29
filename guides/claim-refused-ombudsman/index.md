@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/claim-refused-ombudsman/
-Updated: 2026-12-23
+Updated: 2026-12-29
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Find the free ombudsman route first, without missing the date it opens to you or the date it closes.
 
-Updated 23 Dec 2026
+Updated 29 Dec 2026
 
 Copy this into your AI assistant Do it once, or have it keep watching?
 
@@ -87,6 +87,8 @@ Ofcom lists NOW, O2, Sky, SMARTY, TalkTalk, Three, Virgin Media, Vodafone and VO
 ## What is a deadlock letter?
 
 It is the business saying it can't do anything more, and that you can now take the dispute to the ombudsman. If a reply reads like a final "no" but doesn't say so, ask them for a deadlock letter or final response.
+
+Not sure whether their reply is a final no? If it's text you can copy, [Show it the letter](https://lefttoit.com/show-it-the-letter/) lets you cover your details and ask your assistant what it says.
 
 -
 

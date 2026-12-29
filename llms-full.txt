@@ -2412,7 +2412,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/broadband-mobile-contract-end/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 Tasks · Bills · Contract end · written with AI help (Claude)
 
@@ -2462,7 +2462,7 @@ When does your broadband or mobile contract end? Look for your provider's end-of
 
 Ad **[Vodafone through our link](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
-Updated 28 Dec 2026
+Updated 29 Dec 2026
 
 Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out), checked 22 Dec 2026.
 
@@ -2575,6 +2575,8 @@ Copy this into the same chat as step 1
 ```
 From now on, whenever a broadband or mobile end-of-contract email or annual best-deal notice arrives, tell me the end date and both prices, find three cheaper deals on providers' own websites, not comparison sites, and check in with me before switching anything. Tell me now that this is set up.
 ```
+
+Not sure what your provider's end-of-contract email means? Paste it into [Show it the letter](https://lefttoit.com/show-it-the-letter/), cover your details and copy a plain-English prompt.
 
 -
 
@@ -5662,7 +5664,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/claim-refused-ombudsman/
-Updated: 2026-12-23
+Updated: 2026-12-29
 
 Left To It guide · written with AI help
 
@@ -5670,7 +5672,7 @@ Left To It guide · written with AI help
 
 Find the free ombudsman route first, without missing the date it opens to you or the date it closes.
 
-Updated 23 Dec 2026
+Updated 29 Dec 2026
 
 Copy this into your AI assistant Do it once, or have it keep watching?
 
@@ -5750,6 +5752,8 @@ Ofcom lists NOW, O2, Sky, SMARTY, TalkTalk, Three, Virgin Media, Vodafone and VO
 ## What is a deadlock letter?
 
 It is the business saying it can't do anything more, and that you can now take the dispute to the ombudsman. If a reply reads like a final "no" but doesn't say so, ask them for a deadlock letter or final response.
+
+Not sure whether their reply is a final no? If it's text you can copy, [Show it the letter](https://lefttoit.com/show-it-the-letter/) lets you cover your details and ask your assistant what it says.
 
 -
 
@@ -6643,7 +6647,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/confusing-letter-or-bill/
-Updated: 2026-12-22
+Updated: 2026-12-29
 
 Left To It guide · written with AI help
 
@@ -6651,7 +6655,7 @@ Left To It guide · written with AI help
 
 Cover private numbers, photograph the letter, and an AI assistant can tell you what it says it wants and by when.
 
-Updated 22 Dec 2026
+Updated 29 Dec 2026
 
 Copy this into any AI assistant
 
@@ -6728,6 +6732,8 @@ Lay a strip of paper or a sticky note over each of these, then take the photo. C
 - Your name and address, plus any barcode or QR code (the square pattern you scan), which may hold your details.
 
 Leave the sender's name, the amounts, the dates and the wording. Those are what you're asking about. Then zoom in on your photo and check nothing shows.
+
+Is it text you can copy, such as an email? [Show it the letter](https://lefttoit.com/show-it-the-letter/) lets you cover private details yourself, then copy a prompt for your assistant.
 
 Google tells Gemini users not to enter confidential information they wouldn't want a human reviewer to see ([Google](https://support.google.com/gemini/answer/13594961)). That's a good rule for any assistant. You can also stop your chats being used for training (making future versions better): in ChatGPT, switch off "Improve the model for everyone" under Settings, then Data controls ([OpenAI](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt)); in Claude, turn Model Improvement off in Privacy Settings ([Anthropic](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training)). Those switches are about training, so still cover up.
 
@@ -12305,7 +12311,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/january-sales/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 This month · January sales · written with AI help (Claude)
 
@@ -12337,7 +12343,7 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 Source: [Which?, 24 November 2026](https://www.which.co.uk/policy-and-insight/article/only-one-in-five-deals-on-black-friday-at-lowest-price-of-year-which-finds-aap579s1D2Je): 250,000 daily prices on 756 products at eight UK retailers. Just 22% hit their lowest price of the year in the Black Friday 2025 sales; another 44% only matched a price from earlier in the year.
 
-Updated 28 Dec 2026
+Updated 29 Dec 2026
 
 [How do I check](https://lefttoit.com/guides/january-sales/#how-do-i-check-a-sale-price)
 
@@ -12389,7 +12395,7 @@ Often, yes. The shop pays it through the cashback site, on top of the sale price
 
 **When do the sales start?**
 
-Each shop picks its own dates. John Lewis says online from 5pm on Thursday 24 December, in most stores from Sunday 27 December, and running to 31 January 2027 ([its sale page](https://www.johnlewis.com/content/lifestyle/guide-to-winter-sale), read 20 December). Ask your assistant to check any other shop's page.
+Each shop picks its own dates. John Lewis started online on Thursday 24 December and in most stores on Sunday 27 December. It ends on 31 January 2027 ([its sale page](https://www.johnlewis.com/content/lifestyle/guide-to-winter-sale), read 29 December). Ask your assistant to check any other shop's page.
 
 **What counts as a real deal?**
 
@@ -12613,7 +12619,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/leaving-contract-fees/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 Tasks · Bills · Exit fees · written with AI help (Claude)
 
@@ -12649,7 +12655,7 @@ Open: [Muse](https://muse.ai/)
 
 [Key facts](https://lefttoit.com/guides/leaving-contract-fees/#facts)
 
-Updated 28 Dec 2026
+Updated 29 Dec 2026
 
 Not tried at home yet
 
@@ -12683,6 +12689,8 @@ The problem
 - **Other changes that leave you worse off.** Some terms give 30 days to leave, for example [O2's](https://www.o2.co.uk/termsandconditions/mobile/our-latest-pay-monthly-mobile-agreement) and [Vodafone's](https://www.vodafone.co.uk/terms). Read the notice they send.
 - **Slow broadband.** Under [Ofcom's speeds code](https://www.ofcom.org.uk/phones-and-broadband/service-quality/updating-and-clarifying-customers-right-to-exit-contracts-for-broadband-services), you can leave if speed stays below your guaranteed minimum and isn't fixed. Ofcom lists BT, EE, Plusnet, TalkTalk, Utility Warehouse, Virgin Media and Zen. Sky's [broadband page](https://www.sky.com/broadband) says it follows the code too. TalkTalk gives itself 30 days to fix it.
 - **Social tariff.** If you qualify, you [should be able to move to one](https://www.ofcom.org.uk/phones-and-broadband/saving-money/telecoms-price-rises-what-are-your-rights) without a penalty, even mid-contract.
+
+Hard to tell what your price rise notice says? If it's text you can copy, [Show it the letter](https://lefttoit.com/show-it-the-letter/) lets you cover your details and ask your assistant what it means and by when.
 
 -
 
@@ -19815,7 +19823,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/private-parking-charge-appeal/
-Updated: 2026-12-23
+Updated: 2026-12-29
 
 Left To It guide · written with AI help
 
@@ -19823,7 +19831,7 @@ Left To It guide · written with AI help
 
 Don't pay yet if you want to appeal: first get your last day to appeal, and a draft to check and send yourself.
 
-Updated 23 Dec 2026
+Updated 29 Dec 2026
 
 Copy this into any AI assistant
 
@@ -19920,6 +19928,8 @@ You can appeal again, free, to an independent service. The rejection letter shou
 
 - [POPLA](https://www.popla.co.uk/faqs): 28 days from the firm's rejection. You need the 10-digit code in that letter.
 - [Independent Appeals Service](https://theias.org/before-you-appeal) (IAS): 28 days from the rejection for a free appeal. A decision against you does not stop you defending the charge in court.
+
+If the rejection came by email and is hard to follow, [Show it the letter](https://lefttoit.com/show-it-the-letter/) lets you cover your details and ask your assistant for the dates and next step.
 
 Over Christmas, [the IAS says](https://theias.org/) its appeal clocks are frozen from 24 December 2026 to 4 January 2027. POPLA's phones are closed from 24 December and reopen on 4 January; it says it will keep reviewing appeals. Don't assume your deadline with the parking firm has moved.
 
