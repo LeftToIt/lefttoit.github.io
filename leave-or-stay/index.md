@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/leave-or-stay/
-Updated: 2026-12-27
+Updated: 2026-12-29
 
 # Leave now or wait?
 
@@ -89,6 +89,8 @@ Text **INFO** to **85075**. It is free and shows any leaving fee.
 Ask your provider for your leaving fee in writing.
 
 [How to switch broadband (Ofcom)](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-broadband-provider)
+
+[Find your contract end date](https://lefttoit.com/guides/broadband-mobile-contract-end/)
 
 Leaving pays on these figures. Compare a few providers first.
 

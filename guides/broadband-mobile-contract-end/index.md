@@ -9,6 +9,8 @@ Tasks · Bills · Contract end · written with AI help (Claude)
 
 Your assistant finds your end dates and three cheaper deals, then helps you switch when you say yes.
 
+Rather do it yourself? [Leave now or wait?](https://lefttoit.com/leave-or-stay/)
+
 Copy this into your AI assistant Do it once, or have it keep watching?
 
 Copy this prompt

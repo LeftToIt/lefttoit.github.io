@@ -9,6 +9,8 @@ Tasks · Bills · Exit fees · written with AI help (Claude)
 
 Your assistant works out what leaving your mobile or broadband contract would cost, so you know whether to go or wait.
 
+Rather do it yourself? [Leave now or wait?](https://lefttoit.com/leave-or-stay/)
+
 Copy this into any AI assistant
 
 Copy this prompt

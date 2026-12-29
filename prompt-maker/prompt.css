@@ -72,3 +72,4 @@ main>section.lti-panel{width:auto!important}
 .pm [hidden],.pmaffcopy[hidden],.pmaffnote[hidden]{display:none!important}.pmaffnote{margin:.6rem 0;font-size:.9rem}.pmaffcopy{white-space:normal}
 
 .pmacts .pmaffwrap[hidden]{display:none!important}
+.pmkinds .pmbtn:disabled{cursor:default;border:2px dashed currentColor!important;box-shadow:none!important;background:transparent!important}

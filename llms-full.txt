@@ -2420,6 +2420,8 @@ Tasks · Bills · Contract end · written with AI help (Claude)
 
 Your assistant finds your end dates and three cheaper deals, then helps you switch when you say yes.
 
+Rather do it yourself? [Leave now or wait?](https://lefttoit.com/leave-or-stay/)
+
 Copy this into your AI assistant Do it once, or have it keep watching?
 
 Copy this prompt
@@ -3205,6 +3207,8 @@ Tasks · Bills · Subscriptions · written with AI help (Claude)
 # Let your AI assistant do the subscription hunt. You decide
 
 Your assistant lists the subscriptions it finds in your email; you pick what to cancel.
+
+Rather do it yourself? [Add up your subscriptions](https://lefttoit.com/subscription-total/)
 
 Copy this into your AI assistant Do it once, or have it keep watching?
 
@@ -7364,6 +7368,8 @@ Tasks · Money back · Delay Repay · written with AI help (Claude)
 
 Ask your assistant to check tickets against each operator’s rules. Review each draft and submit eligible claims yourself.
 
+Rather do it yourself? [Check one late train](https://lefttoit.com/delay-repay/)
+
 Copy this into your AI assistant Do it once, or have it keep watching?
 
 Copy this prompt
@@ -9146,7 +9152,9 @@ More guides
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
-**Done? Next:**[Check if you need an eSIM](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
+**Done? Next:**[Roaming or eSIM? Compare the cost](https://lefttoit.com/roaming-or-esim/)
+
+[Check if you need an eSIM](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
 
 
 ---
@@ -9540,6 +9548,8 @@ Part 2 · Secret menu, entry 1 · written with AI help (Claude)
 # Our AI offered to look for money we were owed. It found £54.96
 
 Your assistant searches your email for unclaimed refunds, cashback and delay pay. Ours found £54.96.
+
+Rather do it yourself? [Check a train](https://lefttoit.com/delay-repay/) or [Check a flight](https://lefttoit.com/flight-delay/)
 
 Copy this into your AI assistant Do it once, or have it keep watching?
 
@@ -12627,6 +12637,8 @@ Tasks · Bills · Exit fees · written with AI help (Claude)
 
 Your assistant works out what leaving your mobile or broadband contract would cost, so you know whether to go or wait.
 
+Rather do it yourself? [Leave now or wait?](https://lefttoit.com/leave-or-stay/)
+
 Copy this into any AI assistant
 
 Copy this prompt
@@ -13347,6 +13359,8 @@ Left To It guide · written with AI help
 One prompt looks for tax money you may be owed. Claim by 5 April 2027 to include 2022 to 2023.
 
 Updated 28 Dec 2026
+
+Rather do it yourself? [Check your tax money back](https://lefttoit.com/tax-money-back/)
 
 Copy this into any AI assistant
 
@@ -21530,6 +21544,8 @@ An online order's 14 days start the day after it arrives, not on Christmas Day. 
 
 Updated 23 Dec 2026
 
+Rather do it yourself? [Find your last day](https://lefttoit.com/send-it-back/)
+
 Copy this into your AI assistant Do it once, or have it keep watching?
 
 Copy this prompt
@@ -23792,6 +23808,8 @@ Tasks · Bills · Tax return · written with AI help (Claude)
 # Let your AI assistant add up your sales before the tax deadline
 
 Your assistant totals sales and gig payments from your email by tax year and lists the gaps. You check on GOV.UK and file yourself.
+
+Rather do it yourself? [Check your online sales](https://lefttoit.com/side-sales-tax-year/)
 
 Copy this into any AI assistant
 

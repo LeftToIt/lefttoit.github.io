@@ -9,6 +9,8 @@ Tasks · Bills · Subscriptions · written with AI help (Claude)
 
 Your assistant lists the subscriptions it finds in your email; you pick what to cancel.
 
+Rather do it yourself? [Add up your subscriptions](https://lefttoit.com/subscription-total/)
+
 Copy this into your AI assistant Do it once, or have it keep watching?
 
 Copy this prompt

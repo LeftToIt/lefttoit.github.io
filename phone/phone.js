@@ -485,16 +485,23 @@
       more:'<p>' + esc(bills(d)) + upfrontToo(d) + '. ' + (sent && handsFree(c) ? 'After the cashback' : 'If the cashback is paid,') + ' it works out at ' + amount(Math.round(afterCash(d)/p.months)) + ' a month.</p>' + cashTerms(c)});
   }
   // Step 3, "Your switch plan": the saving, the PAC code, when to switch, and a reminder for when the new deal's price changes.
+  var LEAVE = '<a href="/leave-or-stay/">leave now or wait?</a>';
+  // We can only say "order now" to someone who told us the old plan is finished: 30-day, pay as you go, or an end month that has passed.
+  function maybeTied(s) { return !(s.type === 'rolling' || s.type === 'payg' || /^\d{4}-\d{2}$/.test(s.end)); }
   Checker.prototype.planFill = function () {
     var sv = this.$('.p-save'), wh = this.$('.p-when'), d = this.cheapest, s = this.s, start = new Date();
     if (sv) sv.innerHTML = !d ? 'No deal fits yet: try less data or any network above.'
-      : (this.save > 0 ? (this.own ? 'You’d save <b>' : 'Against a typical bill you’d save <b>') + gbp(this.save) + ' a year</b>' : 'Your price is already good') + ' with ' + esc(d.brand) + ' ' + gbText(d.data_gb) + ', ' + esc(nowLine(d)) + '.';
+      : (this.save > 0 ? (this.own ? 'You’d save <b>' : 'Against a typical bill you’d save <b>') + gbp(this.save) + ' a year</b>' + (inContract(s, start) || maybeTied(s) ? ' before any exit fee' : '') : 'Your price is already good') + ' with ' + esc(d.brand) + ' ' + gbText(d.data_gb) + ', ' + esc(nowLine(d)) + '.';
     var ends = inContract(s, start);
-    var pac = this.$('.p-pac'); if (pac) pac.hidden = !d || !!s.paid;   // asking for the code is only for someone who is switching now
+    var pac = this.$('.p-pac'); if (pac) pac.hidden = !d || !!s.paid;
+    var tied = !!ends || maybeTied(s);   // not known to be free to go: check first, then ask for the code
+    if (pac && wh && wh.parentNode) wh.parentNode.insertBefore(tied ? wh : pac, tied ? pac : wh);
+   // asking for the code is only for someone who is switching now
     if (wh && s.paid) wh.innerHTML = 'You already paid for your plan. Stay until it ends' + (ends ? ' in ' + esc(ends) : '') + ', or you may lose the months you paid for. Check its end date and what it costs after that.';
     else if (wh && !d) wh.innerHTML = (ends ? 'Your contract ends in ' + esc(ends) + '. Leaving sooner costs an exit fee (text INFO to 85075 to see it). ' : '') +
       (this.cashOnly ? 'The only deal that fits relies on cashback. Read its terms before you decide.' : 'No checked deal fits yet.') + ' Keep your old plan for now.';
-    else if (wh) wh.innerHTML = ends ? 'Switch date: your contract ends in ' + esc(ends) + '. Order the new SIM that month and give them the code; leaving sooner costs an exit fee (text INFO to 85075 to see it).'
+    else if (wh) wh.innerHTML = ends ? 'Switch date: your contract ends in ' + esc(ends) + '. Order the new SIM that month and give them the code; leaving sooner costs an exit fee (text INFO to 85075 to see it): ' + LEAVE
+      : maybeTied(s) ? 'First check your contract has ended and your phone is paid off. Leaving early can cost a fee: ' + LEAVE + ' Then order your new SIM.'
       : 'Order your new SIM and give them the code. Your old plan then ends.';
     var r = this.remindPlan(), n = this.$('.remindnote');
     if (n) n.textContent = r.note;

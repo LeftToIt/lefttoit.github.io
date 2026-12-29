@@ -1,17 +1,19 @@
 Source: https://lefttoit.com/delay-repay/
-Updated: 2026-12-26
+Updated: 2026-12-29
 
 # Late train? See what you get back
 
 Example: Avanti, 45 minutes late, £40 single. Put yours in below.
 
-You should get
+Our estimate
 
 £20
 
 Avanti West Coast pays 50% of a single price at this delay.
 
 Claim within 28 days of travelling.
+
+The train company decides. Check its rules before you claim.
 
 [Their claim page](https://www.avantiwestcoast.co.uk/help-and-support/delay-repay)
 

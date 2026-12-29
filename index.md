@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 # Find refunds, cut bills and stay on top of renewals.
 
@@ -330,7 +330,7 @@ Then you know. You can ask it to check again every month.
 
 Some links and codes pay us a small fee, and each one is clearly labelled. Every task works without them.
 
-Updated 28 Dec 2026
+Updated 29 Dec 2026
 
 ## Ask your own assistant
 

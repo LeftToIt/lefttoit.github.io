@@ -9,6 +9,8 @@ An online order's 14 days start the day after it arrives, not on Christmas Day. 
 
 Updated 23 Dec 2026
 
+Rather do it yourself? [Find your last day](https://lefttoit.com/send-it-back/)
+
 Copy this into your AI assistant Do it once, or have it keep watching?
 
 Copy this prompt

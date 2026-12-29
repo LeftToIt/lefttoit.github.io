@@ -307,4 +307,6 @@ More guides
 
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
-**Done? Next:**[Check if you need an eSIM](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
+**Done? Next:**[Roaming or eSIM? Compare the cost](https://lefttoit.com/roaming-or-esim/)
+
+[Check if you need an eSIM](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)

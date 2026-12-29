@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/easy/
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 # Get money back, freebies and codes in 5 minutes
 
@@ -29,7 +29,7 @@ Ad: pick what happened to you; each card says what you get. Marked links pay us 
 
 From 15 or 30 minutes late; usually claim within 28 days
 
-[Find money you're owed](https://lefttoit.com/guides/find-money-owed/)
+[Check your train](https://lefttoit.com/delay-repay/)
 
 ### New to TopCashback?
 

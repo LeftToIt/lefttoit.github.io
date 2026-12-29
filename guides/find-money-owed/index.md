@@ -9,6 +9,8 @@ Part 2 · Secret menu, entry 1 · written with AI help (Claude)
 
 Your assistant searches your email for unclaimed refunds, cashback and delay pay. Ours found £54.96.
 
+Rather do it yourself? [Check a train](https://lefttoit.com/delay-repay/) or [Check a flight](https://lefttoit.com/flight-delay/)
+
 Copy this into your AI assistant Do it once, or have it keep watching?
 
 Copy this prompt

@@ -49,7 +49,7 @@ We add upfront costs and actual bills, including introductory prices and known r
 
 -
 - Text **PAC to 65075** (free) for the code that keeps your number.
-- Check your minimum term and any exit fee before switching.
+- Check your minimum term and any exit fee before switching: [leave now or wait?](https://lefttoit.com/leave-or-stay/)
 -
 
 A 30-day plan in your name, about 15GB, £5.95/month for the verified rolling pick (offer ends 27 Jan 2027). Check the provider’s adult-content block before handing over the phone.

@@ -9,6 +9,8 @@ One prompt looks for tax money you may be owed. Claim by 5 April 2027 to include
 
 Updated 28 Dec 2026
 
+Rather do it yourself? [Check your tax money back](https://lefttoit.com/tax-money-back/)
+
 Copy this into any AI assistant
 
 Copy this prompt

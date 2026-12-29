@@ -63,7 +63,7 @@ We add upfront costs and actual bills, including introductory prices and known r
 
 -
 - Text **PAC to 65075** (free) for the code that keeps your number.
-- Check your minimum term and any exit fee before switching.
+- Check your minimum term and any exit fee before switching: [leave now or wait?](https://lefttoit.com/leave-or-stay/)
 -
 
 **Extra cash for switching**

@@ -63,6 +63,7 @@
   }
   function gbp(n) { var p = Math.round(n * 100 + 1e-7); return '£' + (p % 100 ? (p / 100).toFixed(2) : String(p / 100)).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
   function short(op) { return op.short || op.name; }
+  var EST = 'Our estimate';   // never 'You should get': the train company decides (29 Dec 2026)
   function band(bands, mins) { var hit = null; bands.forEach(function (b) { if (mins >= b[0]) hit = b; }); return hit; }
 
   /* lead, big, text and byText sit above the controls: keep text and byText to two lines on a 320px phone, so the boxes
@@ -75,7 +76,7 @@
     function out(big, text) {
       r.big = big; r.text = text;
       if (r.passed && r.by && !(op && (op.tfl || op.strict))) {
-        if (r.lead === 'You should get') r.lead = 'It would have been';
+        if (r.lead === EST) r.lead = 'It would have been';
         r.note += (r.note ? ' ' : '') + 'National Rail rules give 28 days unless the company allows longer. You can still ask.';
       }
       return r;
@@ -105,7 +106,7 @@
     if (price === null || price <= 0) return out('Add the ticket price', 'In pounds, for example 24.50.');
 
     var season = st.t === 'week' || st.t === 'month' || st.t === 'quarter' || st.t === 'year';
-    r.lead = 'You should get';
+    r.lead = EST;
     r.note = op.note || '';
 
     if (op.tfl) {
@@ -228,7 +229,7 @@
      and that row sticks under the header, so a change always shows. Two short lines at 320px. */
   function live(a, some) {
     var amount = /^£/.test(a.big);
-    $('dr-live-lead').textContent = !amount ? '' : !touched ? 'Example' : /smartcard/.test(a.lead) ? 'Smartcard' : a.lead === 'You should get' ? (some ? 'So far' : 'You get') : a.lead === 'It would have been' ? 'Was' : a.lead;
+    $('dr-live-lead').textContent = !amount ? '' : !touched ? 'Example' : /smartcard/.test(a.lead) ? 'Smartcard' : a.lead === EST ? (some ? 'So far' : 'Estimate') : a.lead === 'It would have been' ? 'Was' : a.lead;
     $('dr-live-big').textContent = a.big;
     $('dr-live-by').textContent = a.by ? (a.passed ? '28 days ended ' : 'Claim by ') + brief(a.by) : a.big === 'Nothing due' ? 'No claim to make' : /smartcard/.test(a.lead) ? 'Paid automatically' : 'Add the travel date';
   }

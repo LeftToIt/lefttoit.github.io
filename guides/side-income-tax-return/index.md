@@ -9,6 +9,8 @@ Tasks · Bills · Tax return · written with AI help (Claude)
 
 Your assistant totals sales and gig payments from your email by tax year and lists the gaps. You check on GOV.UK and file yourself.
 
+Rather do it yourself? [Check your online sales](https://lefttoit.com/side-sales-tax-year/)
+
 Copy this into any AI assistant
 
 Copy this prompt

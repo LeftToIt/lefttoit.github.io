@@ -9,6 +9,8 @@ Tasks · Money back · Delay Repay · written with AI help (Claude)
 
 Ask your assistant to check tickets against each operator’s rules. Review each draft and submit eligible claims yourself.
 
+Rather do it yourself? [Check one late train](https://lefttoit.com/delay-repay/)
+
 Copy this into your AI assistant Do it once, or have it keep watching?
 
 Copy this prompt
