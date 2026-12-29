@@ -146,7 +146,7 @@ New to Muse, Meta's AI assistant? It's free for most everyday use for UK adults 
 
 More guides
 
-[Related Someone in your home on benefits? Your broadband could cost from £12](https://lefttoit.com/guides/cheaper-broadband-on-benefits/)
+[Related Your broadband bill could drop to £12.50 if someone at home gets benefits](https://lefttoit.com/guides/cheaper-broadband-on-benefits/)
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
