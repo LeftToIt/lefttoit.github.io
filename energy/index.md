@@ -83,11 +83,11 @@ Pay less
 
 Updated 29 Dec 2026
 
-**Today, 29 Dec:** Octopus Agile averages **11.7p** a kWh, 00:00 to 23:00.
+**Today, 30 Dec:** Octopus Agile averages **17.9p** a kWh, 00:00 to 23:00.
 
 **More**
 
-Eastern England. Range 0.7p to 34.2p. Cheapest two hours: 04:30 to 06:30. Octopus adds the last hour in the afternoon.
+Eastern England. Range 1.4p to 42.3p. Cheapest two hours: 03:30 to 05:30. Octopus adds the last hour in the afternoon.
 
 ## Ways you could pay less
 

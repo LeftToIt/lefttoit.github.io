@@ -227,7 +227,7 @@
      when it depends, the network's own page comes first. */
   function nextHtml(D, s, o) {
     var known = D.esim.some(function (c) { return c.id === s.to; });
-    var finder = '/phone/travel-esim/' + (known ? '#to=' + s.to + '&days=' + s.days + '&use=' + s.use : '');
+    var finder = '/phone/travel-esim/' + (known ? '#to=' + s.to + '&days=' + s.days + '&use=' + s.use + '&gb=' + o.need : '');
     var all = '<a href="' + esc(finder) + '" target="_blank" rel="noopener">Compare travel eSIMs</a>';
     var n = D.networks[s.net], netLink = n.url ? ext(n.url, esc(n.name) + ' roaming page') : '';
     var main = '', extra = '';
@@ -268,7 +268,7 @@
       notes: o.notes.map(function (t) { return '<p>' + esc(t) + '</p>'; }).join(''),
       next: nextHtml(D, s, o),
       /* built into the page: no shop button until this script has checked today's date */
-      still: nextHtml(D, s, { roam: o.roam, kind: 'depends' })
+      still: nextHtml(D, s, { roam: o.roam, kind: 'depends', need: o.need })
     };
   }
 

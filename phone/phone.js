@@ -487,7 +487,18 @@
   // Step 3, "Your switch plan": the saving, the PAC code, when to switch, and a reminder for when the new deal's price changes.
   var LEAVE = '<a href="/leave-or-stay/">leave now or wait?</a>';
   // We can only say "order now" to someone who told us the old plan is finished: 30-day, pay as you go, or an end month that has passed.
-  function maybeTied(s) { return !(s.type === 'rolling' || s.type === 'payg' || /^\d{4}-\d{2}$/.test(s.end)); }
+  function currentEndMonth(s, start) {
+    return (s.type === 'contract' || s.type === 'phone') && s.end === start.getFullYear() + '-' + ('0' + (start.getMonth() + 1)).slice(-2);
+  }
+  function maybeTied(s) { return !(s.type === 'rolling' || s.type === 'payg' || /^\d{4}-(0[1-9]|1[0-2])$/.test(s.end)) || currentEndMonth(s, new Date()); }
+  function switchingCaution(s, start) {
+    var ends = inContract(s, start);
+    if (s.paid) return 'You already paid for your plan. Check its end date before switching; you may lose the months you paid for.';
+    if (ends) return 'Your contract ends in ' + esc(ends) + '. Check any exit fee before switching sooner (text INFO to 85075): ' + LEAVE;
+    if (currentEndMonth(s, start)) return 'Your contract ends this month. Check the exact end date and any exit fee before switching (text INFO to 85075): ' + LEAVE;
+    if (maybeTied(s)) return 'First check your contract has ended and your phone is paid off. Leaving early can cost a fee: ' + LEAVE;
+    return '';
+  }
   Checker.prototype.planFill = function () {
     var sv = this.$('.p-save'), wh = this.$('.p-when'), d = this.cheapest, s = this.s, start = new Date();
     if (sv) sv.innerHTML = !d ? 'No deal fits yet: try less data or any network above.'
@@ -501,7 +512,7 @@
     else if (wh && !d) wh.innerHTML = (ends ? 'Your contract ends in ' + esc(ends) + '. Leaving sooner costs an exit fee (text INFO to 85075 to see it). ' : '') +
       (this.cashOnly ? 'The only deal that fits relies on cashback. Read its terms before you decide.' : 'No checked deal fits yet.') + ' Keep your old plan for now.';
     else if (wh) wh.innerHTML = ends ? 'Switch date: your contract ends in ' + esc(ends) + '. Order the new SIM that month and give them the code; leaving sooner costs an exit fee (text INFO to 85075 to see it): ' + LEAVE
-      : maybeTied(s) ? 'First check your contract has ended and your phone is paid off. Leaving early can cost a fee: ' + LEAVE + ' Then order your new SIM.'
+      : maybeTied(s) ? switchingCaution(s, start) + ' Then order your new SIM.'
       : 'Order your new SIM and give them the code. Your old plan then ends.';
     var r = this.remindPlan(), n = this.$('.remindnote');
     if (n) n.textContent = r.note;
@@ -536,7 +547,16 @@
       b.setAttribute('aria-pressed', String(v === b.dataset.val));
     });
     this.$$('[data-filter]').forEach(function (i) { i.checked=!!s[i.dataset.filter]; });
-    if (best) best.innerHTML=resultCard(d,s,c.near.length,c.cash.length,!d && !s.cashback && s.term !== 'any' && shortlist(s,true).length);
+    if (best) {
+      best.innerHTML=resultCard(d,s,c.near.length,c.cash.length,!d && !s.cashback && s.term !== 'any' && shortlist(s,true).length);
+      var caution = switchingCaution(s, new Date());
+      if (caution) {
+        var check = document.createElement('p');
+        check.className = 'hint contract-first';
+        check.innerHTML = caution;
+        best.prepend(check);
+      }
+    }
     if (more) {
       if (key !== this.shownFor) { this.shownFor=key; this.shown=0; }   // a new search starts from the top three again
       more.innerHTML=othersHtml(c,s,this.shown);
@@ -573,7 +593,7 @@
     if (sv) sv.hidden=!!d && !this.own && !s.paid;
     if (sv) sv.textContent=!d ? (this.cashOnly ? 'No deal fits without cashback.' : 'No verified deal fits these settings.') : s.paid && !this.own ? 'You paid '+(s.paid === 'yes' ? '' : gbp(+s.paid)+' ')+'at the start, so there is no monthly bill to save on until that plan ends. To compare, type the monthly price it will cost after that.' :
       s.paid ? (this.save>0 ? 'After your paid plan ends, you could save '+gbp(this.save)+' in the first year.' : 'This deal does not beat the price you typed.') : !this.own ? 'Add your current bill to compare first-year costs.' :
-      (this.save>0 ? 'Estimated first-year saving: '+gbp(this.save)+'.' : 'This deal does not beat your estimated first-year cost.') +
+      (this.save>0 ? 'Estimated first-year saving: '+gbp(this.save)+(inContract(s,new Date()) || maybeTied(s) ? ' before any exit fee.' : '.') : 'This deal does not beat your estimated first-year cost.') +
       (cr && cr.amt === null ? (cr.old ? ' Your April rise is not included: we found no figure for it.' : ' Your current provider’s unverified rise is not included.') : '') +
       (cr && cr.amt && s.type === 'rolling' ? ' ' + cr.text : '') +
       (cr && cr.guess ? ' We’ve used the lower April rise for ' + this.net0.name + ': pick when you joined for yours.' : '');

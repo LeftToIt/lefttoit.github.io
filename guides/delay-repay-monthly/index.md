@@ -57,7 +57,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Example: £40 return. GWR Delay Repay
 
-Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay) (checked 23 Dec)
+Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay) (checked 30 Dec)
 
 **Figures**
 

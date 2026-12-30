@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/easy/
-Updated: 2026-12-29
+Updated: 2026-12-30
 
 # Get money back, freebies and codes in 5 minutes
 
@@ -153,7 +153,7 @@ DAN-R24G [Copy code and open Myprotein](https://www.myprotein.com/referrals.list
 
 [or go to Myprotein directly](https://www.myprotein.com/)
 
-Ad: the cashback sites, switching links and codes pay Left To It if you use it; terms are on each firm's page. Not financial advice. Updated as offers change.
+Ad: marked links pay us unless it says otherwise; terms are on each firm's page. Not financial advice. Updated as offers change.
 
 ## Ask your own assistant
 

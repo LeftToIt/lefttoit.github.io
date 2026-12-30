@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/phone/contract-ended/
-Updated: 2026-12-29
+Updated: 2026-12-30
 
 # My phone contract has ended. What now?
 
@@ -35,13 +35,13 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data, up to your contract length. 210 deals from 33 providers checked 29 Dec 2026.
+Cheapest deals we verified for your data, up to your contract length. 201 deals from 33 providers checked 29 Dec 2026.
 
 | Data needed | Deal | Average and actual bills | Total | Links |
 | --- | --- | --- | --- | --- |
 | 30GB | Talkmobile 30GB30-day plan | £5.95/month£5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £71.40 over 12 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) |
 
-210 deals from 33 providers checked 29 Dec 2026.
+201 deals from 33 providers checked 29 Dec 2026.
 
 **How we compare prices**
 

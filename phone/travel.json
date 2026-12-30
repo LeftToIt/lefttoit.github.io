@@ -6774,7 +6774,7 @@
    "withheld": 0
   }
  ],
- "note": "Travel eSIMs for lefttoit.com/phone/travel-esim/. Written by travel_sweep.py from each provider page in pounds (Simbye: its Shopify product data). Ranked by price only. Simbye pays us through Awin (merchant 107814); Airalo shows our refer-a-friend code; Saily pays nothing (Awin pending). Built only when phone-checker/TRAVEL_LIVE exists.",
+ "note": "Travel eSIMs for lefttoit.com/phone/travel-esim/. Written by travel_sweep.py from each provider page in pounds (Simbye: its Shopify product data). Ranked by price only. Simbye pays us through Awin (merchant 107814); Airalo shows our refer-a-friend code; We also have a Saily affiliate relationship, but its paid links and codes are not enabled in this finder. Saily links here go direct. Built only when phone-checker/TRAVEL_LIVE exists.",
  "top": [
   "spain",
   "france",

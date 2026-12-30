@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/phone/travel-esim/
-Updated: 2026-12-29
+Updated: 2026-12-30
 
 # Travel eSIM finder
 
@@ -108,7 +108,7 @@ We do not rank these providers. Compare their current final prices and any new-c
 
 **How we rank**
 
-Simbye, Airalo and Saily sell travel eSIMs online: a data-only plan you add to your phone, no SIM card to post. We rank on the price anyone pays, for a plan that lasts your trip with at least the data you picked (light 0.3GB a day, normal 0.75GB, heavy 1.5GB). Oldest price check 27 Dec 2026. Check the current price with the provider before buying. Places we don’t price on their own get the cheapest Europe or worldwide plan, marked as such: check your country is on its list. A first-order code shows beside the price but never moves a firm up the list, and neither does who pays us. Simbye pays us when you buy through its link; Airalo gives us credit when you use the code. Saily pays us nothing. [Holafly](https://esim.holafly.com/) and [Ubigi](https://cellulardata.ubigi.com/) aren’t ranked yet: we couldn’t read their pounds prices. We don’t want your data: nothing you pick leaves this page unless you share its address.
+Simbye, Airalo and Saily sell travel eSIMs online: a data-only plan you add to your phone, no SIM card to post. We rank on the price anyone pays, for a plan that lasts your trip with at least the data you picked (light 0.3GB a day, normal 0.75GB, heavy 1.5GB). Oldest price check 27 Dec 2026. Check the current price with the provider before buying. Places we don’t price on their own get the cheapest Europe or worldwide plan, marked as such: check your country is on its list. A first-order code shows beside the price but never moves a firm up the list, and neither does who pays us. Simbye pays us when you buy through its link; Airalo gives us credit when you use the code. We also have a Saily affiliate relationship, but its paid links and codes are not enabled in this finder. Saily links here go direct. [Holafly](https://esim.holafly.com/) and [Ubigi](https://cellulardata.ubigi.com/) aren’t ranked yet: we couldn’t read their pounds prices. We don’t want your data: nothing you pick leaves this page unless you share its address.
 
 ## Questions
 

@@ -93,7 +93,7 @@ Yes, if it can read your email. Muse found two late GWR trains in ours: £54.96 
 
 Example: £40 return. GWR Delay Repay
 
-Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay) (checked 23 Dec)
+Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay) (checked 30 Dec)
 
 **Figures**
 

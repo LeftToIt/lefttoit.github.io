@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/private/
-Updated: 2026-12-29
+Updated: 2026-12-30
 
 # Private. And you can check.
 
@@ -39,7 +39,7 @@ A rule in the file tells your browser to block background sends.
 
 ### 3. Ask your own AI
 
-Download a copy. Give it to [Muse](https://muse.ai/) (Meta’s free AI assistant), [Claude](https://claude.ai/) or [ChatGPT](https://chatgpt.com/) and ask what it sends.
+Download a copy. Before you type anything into it, give that clean file to [Muse](https://muse.ai/) (Meta’s free AI assistant), [Claude](https://claude.ai/) or [ChatGPT](https://chatgpt.com/) and ask what it sends.
 
 The file is plain text, so it can read every line.
 

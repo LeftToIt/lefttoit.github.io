@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/about/
-Updated: 2026-12-29
+Updated: 2026-12-30
 
 # Hi, I'm Dan.
 
@@ -99,7 +99,7 @@ Each guide gives one task: the exact prompt, what the assistant found, what we d
 
 **What gets recorded when you visit.** GitHub hosts this site and logs visitors' IP addresses for security. Cloudflare counts visits, without cookies. We keep daily totals of taps on paid links, and of which site or post sent people here. That counter uses your IP address for a moment to stop abuse, and doesn't save it. Our reason is to keep the site safe and see which pages help. The law calls that "legitimate interests".
 
-**Checkers and buttons.** Checkers work in your browser, and we never see what you type. Some energy checkers ask Octopus Energy for prices or your usage, so your postcode or key goes from your browser straight to Octopus. Share opens your phone's own share menu or copies the link. Calendar buttons download a small file. Neither tells us who you are.
+**Checkers and buttons.** Checkers work in your browser, and we never see what you type. Some energy checkers ask Octopus Energy for prices or your usage, so your postcode or key goes from your browser straight to Octopus. Share opens your phone's own share menu or copies the link. Calendar buttons download a small file. Neither tells us who you are. If you tap Google Calendar, Google gets the reminder you typed.
 
 **Newsletter and email.** You sign up on beehiiv's page, because you asked for the emails. An older sign-up page uses Kit. They hold your address for us and can record which emails you open and which links you tap. Every newsletter has an unsubscribe link. If you email us, it reaches us through Cloudflare and Gmail, and we use it to reply. We keep your address until you ask us to delete it.
 

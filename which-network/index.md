@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/which-network/
-Updated: 2026-12-29
+Updated: 2026-12-30
 
 # Which network works at home, then what it costs
 
@@ -9,7 +9,7 @@ Example: all four good, 10GB
 
 Lyca Mobile, 12GB, 24-month contract on EE
 
-Price read on Lyca Mobile’s own page on 29 December 2026.
+Price read on Lyca Mobile’s own page on 30 December 2026.
 
 [See this plan](https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-12gb-plan/)
 
@@ -47,7 +47,7 @@ EE signal · 12GB · 24-month contract
 
 £5.25 a month on average. £3 for 3 months, then £6. £63 over 12 months, £135 in all
 
-£3 a month for the first 3 months, then £6; Lyca says no mid-contract price increases. Checked 29 December 2026.
+£3 a month for the first 3 months, then £6; Lyca says no mid-contract price increases. Checked 30 December 2026.
 
 [See plan](https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-12gb-plan/)
 
@@ -59,7 +59,7 @@ Three and Vodafone signal · 30GB · 30-day plan
 
 £5.95 a month. £71.40 over 12 months if the price stays the same
 
-Winter Sale price, to 27 January 2027. Using both Three and Vodafone is rolling out by area. Checked 29 December 2026.
+Winter Sale price, to 27 January 2027. Using both Three and Vodafone is rolling out by area. Checked 30 December 2026.
 
 [See plan](https://talkmobile.co.uk/sim-only-deals)
 
@@ -71,7 +71,7 @@ O2 signal · 20GB · 30-day plan
 
 £10 a month. £120 over 12 months if the price stays the same
 
-60GB for 6 months, then 20GB. Offer ends 21 January 2027. Checked 29 December 2026.
+60GB for 6 months, then 20GB. Offer ends 21 January 2027. Checked 30 December 2026.
 
 [See plan](https://www.giffgaff.com/sim-only/deals/monthly-rolling/10pound-golden-goodybag)
 

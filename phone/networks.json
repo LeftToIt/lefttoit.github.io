@@ -378,16 +378,6 @@
      }
     },
     {
-     "id": "tesco-30-24",
-     "label": "30GB",
-     "sub": "£10 a month · 24 months",
-     "values": {
-      "need": 30,
-      "now": 10.0,
-      "months": 24
-     }
-    },
-    {
      "id": "tesco-30-12",
      "label": "30GB",
      "sub": "£15 a month · 12 months, £15.90/mo from Apr 2027",
@@ -414,46 +404,6 @@
      "values": {
       "need": 60,
       "now": 17.5,
-      "months": 12
-     }
-    },
-    {
-     "id": "tesco-100-24",
-     "label": "100GB",
-     "sub": "£12.50 a month · 24 months",
-     "values": {
-      "need": 100,
-      "now": 12.5,
-      "months": 24
-     }
-    },
-    {
-     "id": "tesco-100-12",
-     "label": "100GB",
-     "sub": "£20 a month · 12 months, £21.20/mo from Apr 2027",
-     "values": {
-      "need": 100,
-      "now": 20.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "tesco-250-12",
-     "label": "250GB",
-     "sub": "£16 a month · 12 months",
-     "values": {
-      "need": 250,
-      "now": 16.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "tesco-unl-12",
-     "label": "Unlimited",
-     "sub": "£30 a month · 12 months, £31.80/mo from Apr 2027",
-     "values": {
-      "need": 9999,
-      "now": 30.0,
       "months": 12
      }
     }
@@ -644,16 +594,6 @@
      }
     },
     {
-     "id": "id-30-24",
-     "label": "30GB",
-     "sub": "£7 a month · 24 months",
-     "values": {
-      "need": 30,
-      "now": 7.0,
-      "months": 24
-     }
-    },
-    {
      "id": "id-30",
      "label": "30GB",
      "sub": "£8 a month · 30-day",
@@ -671,36 +611,6 @@
       "need": 50,
       "now": 7.0,
       "months": 12
-     }
-    },
-    {
-     "id": "id-50-24",
-     "label": "50GB",
-     "sub": "£8 a month · 24 months",
-     "values": {
-      "need": 50,
-      "now": 8.0,
-      "months": 24
-     }
-    },
-    {
-     "id": "cpw-id-60-12",
-     "label": "60GB",
-     "sub": "£8 a month · 12 months",
-     "values": {
-      "need": 60,
-      "now": 8.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "id-100-24",
-     "label": "100GB",
-     "sub": "£10 a month · 24 months",
-     "values": {
-      "need": 100,
-      "now": 10.0,
-      "months": 24
      }
     },
     {

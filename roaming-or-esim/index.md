@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/roaming-or-esim/
-Updated: 2026-12-27
+Updated: 2026-12-30
 
 # Roaming or eSIM?
 
@@ -28,7 +28,7 @@ Pass prices are from Three’s guide for plans joined from 19 April 2026: check 
 
 **Next:**[Three roaming page](https://www.three.co.uk/support/roaming-and-calling-abroad/roaming-abroad/go-roam)
 
-[Compare travel eSIMs](https://lefttoit.com/phone/travel-esim/#to=spain&days=7&use=normal)
+[Compare travel eSIMs](https://lefttoit.com/phone/travel-esim/#to=spain&days=7&use=normal&gb=6)
 
 We don't want your data: nothing you pick leaves this page unless you share its address.
 
