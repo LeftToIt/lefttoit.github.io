@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/energy-supplier-compensation/
-Updated: 2026-12-28
+Updated: 2026-12-30
 
 Tasks · Money back · Energy supplier · written with AI help (Claude)
 
@@ -43,7 +43,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 [Key facts](https://lefttoit.com/guides/energy-supplier-compensation/#facts)
 
-Updated 28 Dec 2026
+Updated 30 Dec 2026
 
 -
 
@@ -126,6 +126,8 @@ Watch my email for [supplier]'s answer about my £40. If it pays, tell me the am
 You decide
 
 ## Next: check your last switch
+
+Think an old account still holds your money? [Get back credit from a closed energy account](https://lefttoit.com/guides/old-energy-account-refund/).
 
 Start with the last time you changed supplier: the switch, the final bill and the refund each have their own deadline. Then [check your energy bill](https://lefttoit.com/energy/), or see [what your broadband provider owes you](https://lefttoit.com/guides/broadband-compensation/).
 

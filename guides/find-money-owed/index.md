@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/find-money-owed/
-Updated: 2026-12-28
+Updated: 2026-12-30
 
 Part 2 · Secret menu, entry 1 · written with AI help (Claude)
 
@@ -51,7 +51,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Muse, Meta's AI assistant, offered to search our email for money we were owed. It found £54.96 of train delay pay, now paid. Use this prompt to try yours.
 
-Updated 28 Dec 2026
+Updated 30 Dec 2026
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/find-money-owed/#prompt)
 
@@ -103,6 +103,8 @@ Example: £40 return. [GWR Delay Repay](https://www.gwr.com/help-and-support/ref
 | 30 min | £10 |
 | 1 hour | £20 |
 | Over 2 hrs | £40 |
+
+**Moved home or switched energy supplier?** [Check for credit left on an old energy account](https://lefttoit.com/guides/old-energy-account-refund/).
 
 -
 

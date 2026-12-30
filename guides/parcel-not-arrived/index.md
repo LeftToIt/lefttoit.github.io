@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/parcel-not-arrived/
-Updated: 2026-12-23
+Updated: 2026-12-30
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Ask for your item or your money back, with a clear message to the shop that you only have to check and send.
 
-Updated 23 Dec 2026
+Updated 30 Dec 2026
 
 Copy this into your AI assistant Do it once, or have it keep watching?
 
@@ -62,6 +62,8 @@ We haven't tried this prompt with a real missing parcel yet. Check the dates and
 The shop, if you bought from a business. It is responsible for getting the item to you, even when a courier carries it ([Citizens Advice](https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/if-something-you-ordered-hasnt-been-delivered/)).
 
 There is one main exception. If you hired the courier yourself, rather than picking one the shop offered, the risk passes to you once the courier has the parcel ([section 29](https://www.legislation.gov.uk/ukpga/2015/15/section/29)).
+
+Sent a parcel yourself with Royal Mail or Evri? [Find your last day to claim](https://lefttoit.com/claim-deadline/): pick Parcel, then your courier.
 
 -
 

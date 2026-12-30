@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/bonuses/
-Updated: 2026-12-29
+Updated: 2026-12-30
 
 # You could claim about £83 in sign-up bonuses
 
@@ -61,12 +61,6 @@ Travel eSIM
 
 -
 
-Proton
-
-Email and VPN
-
--
-
 Dropbox
 
 Cloud storage
@@ -83,7 +77,7 @@ Muse
 
 Meta's assistant
 
-12 bonuses for you, about £83
+11 bonuses for you, about £83
 
 Tap what you have: this changes
 
@@ -93,7 +87,7 @@ Tap what you have: this changes
 
 [Still worth it for you ↓](https://lefttoit.com/bonuses/#have-h)
 
-### 12 joining bonuses for you
+### 11 joining bonuses for you
 
 Mobile and eSIM deals count once in the total: the biggest one.
 
@@ -226,21 +220,6 @@ BHPARGIDOAMO [Copy code and open Nomad](https://www.nomadesim.com/) Ad [Go direc
 
 9
 
-### Proton
-
-Private email and VPN
-
-You get US$20 of Proton credit
-
-Pick a paid Proton plan (Mail Plus, VPN Plus, Pass Plus, Drive Plus or Unlimited) and keep it a full month, two if billed monthly. Credit, not cash. We get Proton credit too.
-
-[Get it](https://pr.tn/ref/BMQHJP2E) Ad [Go direct](https://proton.me/)
-
-[Checked 11 Dec 2026 on Proton's terms](https://proton.me/support/referral-program)
--
-
-10
-
 ### Dropbox
 
 Cloud storage
@@ -254,7 +233,7 @@ New to Dropbox: make a free account through the link, install the Dropbox app an
 [Checked 14 Dec 2026 on Dropbox's terms](https://help.dropbox.com/storage-space/earn-space-referring-friends)
 -
 
-11
+10
 
 ### Lovable
 
@@ -269,7 +248,7 @@ New to Lovable: sign up through the link. We get Lovable credits if you later pa
 [Checked 22 Dec 2026 on Lovable's terms](https://docs.lovable.dev/introduction/referral-program)
 -
 
-12
+11
 
 ### Muse
 
@@ -433,22 +412,6 @@ Checked 19 Dec 2026 on Nomad's page
 
 -
 
-#### Proton
-
-Too late to join with a bonus
-
-The credit is for people new to Proton who join through a link.
-
-Refer a friend and you get US$20 of credit for each friend who takes a paid plan.
-
-Added after they've paid for a full month, two if billed monthly. They get the same. Use your own link, not ours.
-
-[Find your Proton link](https://proton.me/support/referral-program)
-
-Checked 19 Dec 2026 on Proton's page
-
--
-
 #### Dropbox
 
 Too late to join with a bonus
@@ -493,7 +456,7 @@ DT9RC2 [Copy code and open Muse](https://muse.ai/join) Ad
 
 **Copy this answer**
 
-Sign-up bonuses you can still get, from Left To It: Vodafone: up to £50 cash; Three: £20 on a 12 or 24-month SIM; Myprotein: £15 off a first order of £45 or more; Quidco: £10 bonus; Tapo: £5 off a first order of £40 or more; Airalo: £2.50 off your first eSIM; Sim Local: 20% off your first eSIM; Nomad: US$5 off your first eSIM; Proton: US$20 of Proton credit; Dropbox: 500 MB extra free storage; Lovable: 10 free Lovable credits; Muse: extra free use of Muse, Meta's AI assistant. These are our referral links and codes: you get the bonus, and we get a reward too. Tick the ones you already have at https://lefttoit.com/bonuses/
+Sign-up bonuses you can still get, from Left To It: Vodafone: up to £50 cash; Three: £20 on a 12 or 24-month SIM; Myprotein: £15 off a first order of £45 or more; Quidco: £10 bonus; Tapo: £5 off a first order of £40 or more; Airalo: £2.50 off your first eSIM; Sim Local: 20% off your first eSIM; Nomad: US$5 off your first eSIM; Dropbox: 500 MB extra free storage; Lovable: 10 free Lovable credits; Muse: extra free use of Muse, Meta's AI assistant. These are our referral links and codes: you get the bonus, and we get a reward too. Tick the ones you already have at https://lefttoit.com/bonuses/
 
 **How we pick and check these**
 

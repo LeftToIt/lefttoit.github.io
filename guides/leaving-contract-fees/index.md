@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/leaving-contract-fees/
-Updated: 2026-12-29
+Updated: 2026-12-30
 
 Tasks · Bills · Exit fees · written with AI help (Claude)
 
@@ -39,9 +39,9 @@ Open: [Muse](https://muse.ai/)
 
 [Key facts](https://lefttoit.com/guides/leaving-contract-fees/#facts)
 
-Updated 29 Dec 2026
+Updated 30 Dec 2026
 
-Not tried at home yet
+23 December 2026: in one Claude run with invented figures, the first prompt calculated an £84.15 exit fee. Its comparison assumed the set-up fee was paid either way. It did not verify the rules with Ofcom or the provider.
 
 -
 
@@ -125,6 +125,8 @@ You do this
 ## How do I get my assistant to work out my fee?
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/leaving-contract-fees/#prompt)
+
+**What happened when we tried the first prompt, 23 December 2026.** In one Claude run with invented broadband details, it calculated the £84.15 exit fee in the example and suggested waiting. Its short-term comparison left out the set-up fee because it assumed the fee would be paid either way. Claude did not verify the rules with Ofcom or the provider. Check the figures against your own contract before deciding.
 
 For a mobile, you can also text INFO to 85075, free, to [check whether you'd pay to leave](https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-mobile-phone-provider). Get your provider's figure before you decide.
 

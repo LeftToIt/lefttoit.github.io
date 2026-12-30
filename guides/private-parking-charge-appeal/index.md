@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/private-parking-charge-appeal/
-Updated: 2026-12-29
+Updated: 2026-12-30
 
 Left To It guide · written with AI help
 
@@ -7,7 +7,7 @@ Left To It guide · written with AI help
 
 Don't pay yet if you want to appeal: first get your last day to appeal, and a draft to check and send yourself.
 
-Updated 29 Dec 2026
+Updated 30 Dec 2026
 
 Copy this into any AI assistant
 
@@ -92,7 +92,7 @@ For parking from 21 December 2026, the new code lists cases where a firm should 
 - a small typing slip in your registration when you paid, such as 0 for the letter O
 - a breakdown, sudden illness or an emergency
 - an overrunning medical appointment, or a childcare delay
-- broken payment machines with no other reasonable way to pay
+- broken payment machines with no other reasonable way to pay, and signs did not say parking was not permitted without payment ([GOV.UK's appeal guidance](https://www.gov.uk/parking-on-private-land/appealing-a-private-parking-charge))
 
 Some slips should cut the charge to £20 instead (to be paid within 14 days), for example not typing your registration into the car park's terminal when you were entitled to park. Attach proof: a receipt, photos of the signs, a repair note or an appointment letter.
 
