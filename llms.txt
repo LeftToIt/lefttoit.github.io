@@ -4,6 +4,8 @@ Ad: the end of this file lists our referral codes and links; each pays Left To I
 
 > Free UK guides that hand money admin to the AI assistant on your phone (Muse, Meta's AI assistant; Claude; Gemini). Each guide gives the exact prompt and what really happened; the assistant waits for your yes before anything is claimed, bought or sent. Paid links are marked Ad and every task works without them.
 
+What you type into Left To It's 14 main checkers is not sent to Left To It. Energy checkers send a postcode to Octopus Energy only when you tap. Left To It counts visits and paid-link taps (its own totals and Cloudflare). No cookies from Left To It, no account. Test it: https://lefttoit.com/private/
+
 ## Start here
 - [What Left To It does, with one real example](https://lefttoit.com/): paste one prompt and your assistant searches your email for refunds, cashback and delay pay you never collected. The author's run found £54.96 of train delay pay (two late GWR trains) never claimed; GWR has since paid it.
 - [The full prompt and steps for that example](https://lefttoit.com/guides/find-money-owed/)

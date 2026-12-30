@@ -23,3 +23,6 @@
  document.documentElement.classList.add('hl-js');
  document.querySelectorAll(boxes).forEach(set);
 })();
+
+/* a page link reached by keyboard is brought fully into view (Dot, 29 Dec 2026) */
+document.addEventListener('focusin',function(e){var a=e.target.closest&&e.target.closest('nav.lti-onpage a');if(a)a.scrollIntoView({block:'nearest',inline:'center'})});
