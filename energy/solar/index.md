@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/energy/solar/
-Updated: 2026-12-26
+Updated: 2026-12-30
 
 # Find out when solar panels would pay for themselves
 
-**From 1 January 2027: 4 kWp saves about £403 a year.**
+**From 1 January 2027: 4 kWp saves about £403 a year.** That counts on using 35% of its power yourself. Out all day? You will likely save less.
 
 [How this works](https://lefttoit.com/energy/solar/#how-this-works)
 
@@ -48,7 +48,7 @@ kWh: the energy units on your bill. Standing charge: the daily fee.
 
 Your saving
 
-A typical 4 kWp system makes about 3,520 kWh a year and saves a typical home about **£403 a year** on its bill at the price cap from 1 January 2027, before any export payments. Worked out 22 December 2026 from Ofgem's published figures.
+A typical 4 kWp system makes about 3,520 kWh a year and saves a typical home about **£403 a year** on its bill at the price cap from 1 January 2027, before any export payments. That counts on using 35% of the power at home; if you are out all day, you will likely save less. Worked out 30 December 2026 from Ofgem's published figures.
 
 -
 
@@ -56,7 +56,7 @@ Next step
 
 **Next:** get quotes from [MCS-certified installers](https://mcscertified.com/find-an-installer/) or [Octopus](https://octopus.energy/order/solar/).
 
-Updated 26 Dec 2026
+Updated 30 Dec 2026
 
 ## How this works
 
@@ -76,7 +76,7 @@ About £403 a year off a typical home's bill at the cap from 1 January 2027, bef
 
 ### What does that assume?
 
-880 kWh a year from each kWp, 35% used at home, 2,500 kWh of electricity a year and no battery.
+880 kWh a year from each kWp, 35% used at home, 2,500 kWh of electricity a year and no battery. The more you are at home in the day, the more you are likely to use; if you are out all day, you will likely save less.
 
 ### What is the price cap from 1 January 2027?
 
