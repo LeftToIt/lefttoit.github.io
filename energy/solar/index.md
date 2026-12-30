@@ -5,6 +5,8 @@ Updated: 2026-12-30
 
 **From 1 January 2027: 4 kWp saves about £403 a year.** That counts on using 35% of its power yourself. Out all day? You will likely save less.
 
+[Solar payback example](https://lefttoit.com/energy/solar/#solar-battery-example)
+
 [How this works](https://lefttoit.com/energy/solar/#how-this-works)
 
 [For AI assistants](https://lefttoit.com/energy/solar/#for-ai-assistants)
@@ -57,6 +59,18 @@ Next step
 **Next:** get quotes from [MCS-certified installers](https://mcscertified.com/find-an-installer/) or [Octopus](https://octopus.energy/order/solar/).
 
 Updated 30 Dec 2026
+
+## Compare solar payback with and without a battery
+
+Worked example with invented quotes and rates. Both runs use 4 kWp, 880 kWh of generation per kWp a year, 3,500 kWh of annual electricity use, 25p/kWh to buy and 10p/kWh to export.
+
+- **Panels only:** £6,000 fitted, 35% of generation used at home. The checker estimates £537 a year from bill savings and export, with simple payback in about 11 years.
+
+- **Panels and battery:** £9,000 fitted, 70% of generation used at home. The checker estimates £709 a year from bill savings and export, with simple payback in about 13 years.
+
+The 35% and 70% shares are illustrative assumptions. The battery setting does not predict how much solar you would use at home. The checker allows for a rough 10% loss on the extra energy used at home. It does not model battery size or power, or replay half-hour usage. Use two fitted quotes and vary the battery setting and assumed share. Keep the other inputs the same if the quotes cover the same panels and rates.
+
+The battery package costs £3,000 more and adds £172 a year in this example. That is about 17 years to recover the extra cost. The 13-year figure is for the whole fitted package. Simple payback assumes the yearly benefit stays the same and excludes finance, maintenance and replacement.
 
 ## How this works
 
