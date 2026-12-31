@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/
-Updated: 2026-12-29
+Updated: 2026-12-31
 
 Left To It guides · written with AI help (Claude)
 
@@ -31,7 +31,7 @@ Left To It guides · written with AI help (Claude)
 
 Choose a task, copy the prompt and check the result before you act. Some sections and guides are specific to an assistant, such as Muse; use the instructions that fit your setup.
 
-Updated 29 Dec 2026
+Updated 31 Dec 2026
 
 Right now
 
@@ -94,7 +94,7 @@ Right now
 - [Travel ### Flight delay claim Landed 3+ hours late and it was the airline's fault? UK law pays £220 to £520 per person.Travel](https://lefttoit.com/guides/flight-delay-claim/)
 - [Money back ### Your Christmas return window may close before Christmas Christmas present to return? Online orders give 14 days to cancel, faulty goods 30 days for a refund.Money back](https://lefttoit.com/guides/return-refund-deadlines/)
 
-**Show all 12**
+**Show all 13**
 
 - [Money back ### Check what your broadband provider owes you, in a minute Broadband down, engineer no-show or late start? Ofcom's scheme pays £10.34 a day, £32.31 a missed visit or £6.46 a day.Money back](https://lefttoit.com/guides/broadband-compensation/)
 - [Money back ### Draft a complaint Parcel never came or item broken? Copy a prompt and your assistant drafts the complaint using your UK consumer rights.Money back](https://lefttoit.com/guides/write-a-complaint/)
@@ -104,6 +104,7 @@ Right now
 - [Money back ### Turn your pothole photos and receipts into a claim letter Pothole damaged your car? Copy one prompt to find who looks after the road, list your evidence and draft a claim. You check it and send it.Money back](https://lefttoit.com/guides/pothole-damage-claim/)
 - [Money back ### You may not need court to challenge a refused refund Refund or complaint refused? Copy a prompt and your assistant finds the right ombudsman, the date you can take your case there and the deadline.Money back](https://lefttoit.com/guides/claim-refused-ombudsman/)
 - [Money back ### Moved house? Your old energy firm may owe you money Moved or switched energy supplier? The old account could still hold your money.Money back](https://lefttoit.com/guides/old-energy-account-refund/)
+- [Money back ### Don't wait for a tax refund cheque HMRC no longer sends most P800 tax refunds automatically.Money back](https://lefttoit.com/guides/tax-refund-claim-p800/)
 
 ## Travel & days out
 

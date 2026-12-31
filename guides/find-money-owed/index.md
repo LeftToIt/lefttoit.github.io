@@ -274,7 +274,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 82**
+**Show all 83**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -368,6 +368,8 @@ More guides
 
 [Guide Can your water bill be capped? Three quick checks for WaterSure](https://lefttoit.com/guides/watersure-water-bill-cap/)
 
+[Guide Don't wait for a tax refund cheque: most must now be claimed](https://lefttoit.com/guides/tax-refund-claim-p800/)
+
 [Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
 [Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
@@ -443,6 +445,8 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 [Flight delay money](https://lefttoit.com/flight-delay/)
 
 [Train delay refunds](https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/)
+
+[Check if HMRC owes you a tax refund](https://lefttoit.com/guides/tax-refund-claim-p800/)
 
 [Moved house? Check your old energy account](https://lefttoit.com/guides/old-energy-account-refund/)
 

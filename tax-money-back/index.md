@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/tax-money-back/
-Updated: 2026-12-26
+Updated: 2026-12-31
 
 # Tax money back in two minutes
 
@@ -110,6 +110,8 @@ Send a Self Assessment tax return? Claim work costs on the return instead.
 For an assistant that can read your email. It gathers, you claim.
 
 Help me get ready to claim UK tax relief. Look in my email and files for payslips, P60s and receipts from 6 April 2022 to today. For each tax year (6 April to 5 April) list my pay before tax, the tax paid, my job title, and anything I paid to clean, repair or replace a uniform, specialist clothing or work tools, and whether I was paid back for any of it. Then tell me what is missing. Only read: do not sign in to GOV.UK, send, submit or claim anything.
+
+[Check your tax code and Marriage Allowance](https://lefttoit.com/guides/marriage-allowance-tax-code-check/)
 
 An estimate, not a decision by HMRC. It assumes wages or pension only, the same income and job each year, and today's flat rates for every year.
 

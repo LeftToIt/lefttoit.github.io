@@ -161,7 +161,7 @@ More guides
 
 [Related Our AI offered to look for money we were owed. It found £54.96](https://lefttoit.com/guides/find-money-owed/)
 
-**Show all 82**
+**Show all 83**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -259,6 +259,8 @@ More guides
 
 [Guide Can your water bill be capped? Three quick checks for WaterSure](https://lefttoit.com/guides/watersure-water-bill-cap/)
 
+[Guide Don't wait for a tax refund cheque: most must now be claimed](https://lefttoit.com/guides/tax-refund-claim-p800/)
+
 [Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
 [Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
@@ -330,6 +332,8 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 **Done? Next:**[Claim Marriage Allowance on GOV.UK](https://www.gov.uk/marriage-allowance)
 
 [Find other money you're owed](https://lefttoit.com/guides/find-money-owed/)
+
+[Letter from HMRC about a refund? How to claim it](https://lefttoit.com/guides/tax-refund-claim-p800/)
 
 [Sell things online? Check if you need a tax return](https://lefttoit.com/guides/side-income-tax-return/)
 

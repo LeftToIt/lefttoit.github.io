@@ -248,6 +248,7 @@ What you type into Left To It's 14 main checkers is not sent to Left To It. Ener
 - [Is it still under warranty?](https://lefttoit.com/guides/skills/warranty-tracker/): It lists guarantee and legal-rights dates and drafts fault claims. A free file for Claude, ChatGPT or Gemini.
 - [Would a water meter save me money?](https://lefttoit.com/guides/skills/water-meter-check/): It weighs up a meter, whether you can switch back, and drafts the request. A free file for Claude, ChatGPT or Gemini.
 - [Can I claim tax relief on work costs?](https://lefttoit.com/guides/skills/work-expenses-relief-check/): It finds costs worth claiming and prepares the free GOV.UK claim. A free file for Claude, ChatGPT or Gemini.
+- [Claim a tax refund](https://lefttoit.com/guides/tax-refund-claim-p800/): Most P800 tax refunds are not sent automatically now. Check for one in the HMRC app, even without the letter, and claim it free.
 - [Water meter trial](https://lefttoit.com/guides/water-meter-switch-back/): Can you go back from a water meter? Company by company rules: two years, 12 months or no going back. Checked 22 Dec 2026.
 - [Water bill cap](https://lefttoit.com/guides/watersure-water-bill-cap/): WaterSure caps your water bill if you have a meter, get certain benefits and have three children or a health condition. Check if you qualify.
 - [Draft a complaint](https://lefttoit.com/guides/write-a-complaint/): Parcel never came or item broken? Copy a prompt and your assistant drafts the complaint using your UK consumer rights. You check it and send it.
