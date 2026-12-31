@@ -135,7 +135,7 @@ May fell within the 1 April–30 June 2026 price-cap period. For a household on 
 
 These are historical national averages, including VAT at 5%, not today's rates or an individual bill limit. Ofgem's then-typical annual dual-fuel figure was £1,641. Actual rates depend on region, meter and payment method. Typical consumption benchmarks and electricity VAT changed later in 2026, so annual headline figures from different periods are not directly comparable.
 
-Source: [Ofgem’s April–June 2026 announcement](https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-april-and-30-june-2026). For a different quarter or payment method, use [Ofgem’s historical cap levels](https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/energy-pricing-rules/energy-price-cap/energy-price-cap-default-tariff-levels). The checker above uses January–March 2027 rates, not historical rates.
+Source: [Ofgem’s April–June 2026 announcement](https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-april-and-30-june-2026). For a different quarter or payment method, use [Ofgem’s historical cap levels](https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/energy-pricing-rules/energy-price-cap/energy-price-cap-default-tariff-levels). The checker above does not use these historical rates.
 
 ## Ask your own assistant
 
