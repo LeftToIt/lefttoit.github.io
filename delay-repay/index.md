@@ -1,9 +1,13 @@
 Source: https://lefttoit.com/delay-repay/
-Updated: 2026-12-29
+Updated: 2026-12-31
 
 # Late train? See what you get back
 
-Example: Avanti, 45 minutes late, £40 single. Put yours in below.
+Example values shown — enter or confirm your own journey details.
+
+We don’t want your data: it stays in your browser.
+
+Example: Avanti, 45 minutes late, £40 single. Put yours in above.
 
 Our estimate
 
@@ -15,11 +19,11 @@ Claim within 28 days of travelling.
 
 The train company decides. Check its rules before you claim.
 
-[Their claim page](https://www.avantiwestcoast.co.uk/help-and-support/delay-repay)
+If you did not travel because of the delay, ask for a ticket refund instead. You can’t have both.
 
-These change the answer above.
+Confirm your own journey details before using the claim link.
 
-We don’t want your data: it stays in your browser.
+Their claim page
 
 ## Then do this
 
@@ -37,7 +41,7 @@ Use the company that ran the late train. It is free.
 
 -
 
-### Find older delays
+### Check other recent journeys
 
 Your assistant can look through your tickets.
 

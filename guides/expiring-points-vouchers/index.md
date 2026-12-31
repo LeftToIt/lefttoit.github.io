@@ -9,6 +9,8 @@ Tasks · Money back · Points · written with AI help (Claude)
 
 Your assistant lists the gift cards and vouchers you have left, and when they expire.
 
+Rather do it yourself? [Set a gift card reminder without AI](https://lefttoit.com/deadline-reminders/)
+
 Copy this into your AI assistant Do it once, or have it keep watching?
 
 Copy this prompt

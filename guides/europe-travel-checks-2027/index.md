@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/europe-travel-checks-2027/
-Updated: 2026-12-29
+Updated: 2026-12-31
 
 Left To It guide · written with AI help (Claude)
 
@@ -35,7 +35,7 @@ Open: [Muse](https://muse.ai/)
 
 [Key facts](https://lefttoit.com/guides/europe-travel-checks-2027/#facts)
 
-Updated 29 Dec 2026
+Updated 31 Dec 2026
 
 Not tried at home yet
 
@@ -93,7 +93,7 @@ You decide
 
 Get your passport out, note the dates and paste the prompt above. Then confirm the result on the GOV.UK page for your destination. If a passport fails either date rule, renew it through GOV.UK before you travel: [adult](https://www.gov.uk/renew-adult-passport) or [child](https://www.gov.uk/get-a-child-passport). Leaving soon? You can pay more to [get a passport urgently](https://www.gov.uk/get-a-passport-urgently), but not for a first adult passport.
 
-Passport fine? Check what your phone will cost there: [compare travel eSIM prices](https://lefttoit.com/phone/travel-esim/).
+Passport fine? [Check whether your UK plan covers roaming and compare costs](https://lefttoit.com/roaming-or-esim/) before buying a travel eSIM. If you need a separate data plan, [compare travel eSIM prices](https://lefttoit.com/phone/travel-esim/).
 
 ## FAQ
 

@@ -174,7 +174,7 @@
   function london() { return new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/London' }); }
   var today = london();
   EXAMPLE.d = add(today, -1);
-  var state = copy(EXAMPLE), touched = false, mine = {}; /* mine: which of minutes, price and date the visitor has put in */
+  var state = copy(EXAMPLE), touched = false, mine = {}, confirmed = false; /* mine: which of minutes, price and date the visitor has put in */
   function copy(o) { var r = {}; for (var k in o) r[k] = o[k]; return r; }
   function $(id) { return document.getElementById(id); }
 
@@ -190,6 +190,36 @@
     return k === 'd' && !!dateFault();
   }
   function dateFault() { return $('dr-d').validity.badInput || (state.d && ms(state.d) === null) ? 'Pick a real date.' : state.d > today ? 'That date is in the future. Claim once you have travelled.' : ''; }
+  // The example stays useful, but cannot enable a claim. Explicit confirmation covers
+  // unchanged example-like values as well as typed values. This never changes answer().
+  function complete(c) {
+    return !!find(c.o) && TICKETS.hasOwnProperty(c.t) && /^\d{1,4}$/.test(c.m) &&
+      +c.p > 0 && ms(c.d) !== null && c.d <= today && !dateFault();
+  }
+  function gate(c, a, op, editing) {
+    var link = $('dr-claim'), status = $('dr-claim-status'), confirm = $('dr-confirm');
+    link.removeAttribute('href'); link.setAttribute('aria-disabled', 'true'); link.tabIndex = -1;
+    link.textContent = 'Their claim page'; confirm.disabled = !!editing || !complete(c) || confirmed;
+    if (editing) { status.textContent = 'Updating your estimate. Check your details again.'; return; }
+    if (!complete(c)) { status.textContent = 'Complete your train, minutes late, ticket price, type and travel date.'; return; }
+    if (!confirmed) { status.textContent = 'Confirm your own journey details before using the claim link.'; return; }
+    if (!a || !op) return;
+    // Date elapsed alone cannot imply a possible claim: short-delay and automatic
+    // smartcard results can retain passed=true even after answer() clears their date.
+    var positive = /^£/.test(a.big) && Number(a.big.replace(/[£,]/g, '')) > 0;
+    var claimable = positive && a.lead === EST && a.by && !a.passed;
+    var check = (a.big === 'Check their page' && !a.passed) ||
+      (positive && a.by && !a.passed && a.lead === 'At least') ||
+      (positive && a.by && a.passed && !op.strict && !op.tfl &&
+        (a.lead === 'It would have been' || a.lead === 'At least'));
+    if (claimable || check) {
+      link.href = op.url; link.removeAttribute('aria-disabled'); link.removeAttribute('tabindex');
+      if (claimable) status.textContent = 'Estimate only — not submitted or paid.';
+      else { link.textContent = 'Check their rules'; status.textContent = 'Check the train company’s rules; this is not a confirmed claim amount.'; }
+    } else if (/smartcard/.test(a.lead)) status.textContent = 'Smartcard compensation is paid automatically if eligible.';
+    else if (a.passed) status.textContent = 'The 28-day claim window has ended.';
+    else status.textContent = 'No claim link for this result. Check the estimate above.';
+  }
   function errors(c) {
     err('m', c.m ? '' : 'Whole minutes only, like 45.');
     err('p', +c.p > 0 ? '' : 'Pounds only, like 24.50.');
@@ -212,7 +242,7 @@
     today = london(); EXAMPLE.d = add(today, -1); /* a page left open past midnight keeps up */
     if (!mine.d) state.d = EXAMPLE.d;
     var c = clean(), left = ours(), a = answer(c, today), op = find(state.o);
-    $('dr-for').textContent = !touched ? 'Example: Avanti, 45 minutes late, £40 single. Put yours in below.' : left.length ? short(op) + ', still our example ' + left.join(', ').replace(/, (\w+)$/, ' and $1') : 'Your answer for ' + short(op) + ', from what you put in below.';
+    $('dr-for').textContent = !touched ? 'Example: Avanti, 45 minutes late, £40 single. Put yours in above.' : left.length ? short(op) + ', still our example ' + left.join(', ').replace(/, (\w+)$/, ' and $1') : 'Your answer for ' + short(op) + ', from what you put in above.';
     $('dr-lead').textContent = a.lead;
     $('dr-big').textContent = a.big;
     $('dr-big').dataset.words = String(!/^£/.test(a.big));
@@ -220,9 +250,11 @@
     $('dr-by').textContent = a.byText;
     $('dr-note').textContent = a.note;
     live(a, left.length);
-    $('dr-claim').href = op.url;
+
     ['o', 't', 'm', 'p', 'd'].forEach(function (k) { if ($('dr-' + k).value !== state[k]) $('dr-' + k).value = state[k]; });
     errors(c);
+    gate(c, a, op, false);
+    place();
   }
 
   /* The short answer in the row above the boxes. It takes the place of the hint once the amount has gone up off the screen,
@@ -237,7 +269,7 @@
   function place() {
     var h = document.querySelector('.lti-h'), tall = h ? Math.round(h.getBoundingClientRect().height) : 0;
     tool.style.setProperty('--dr-hdr', tall + 'px');
-    $('dr-top').classList.toggle('live', $('dr-big').getBoundingClientRect().top < tall);
+    $('dr-top').classList.toggle('live', touched && !waiting);
   }
 
   /* Our example's minutes, price and date stay out of the address, so a reload never passes them off as theirs. */
@@ -247,7 +279,7 @@
   }
   function read() {
     var found = false;
-    state = copy(EXAMPLE); mine = {};
+    state = copy(EXAMPLE); mine = {}; confirmed = false;
     location.hash.slice(1).split('&').forEach(function (bit) {
       var kv = bit.split('='), k = kv[0], v = kv[1] || '';
       var ok = (k === 'o' && !!find(v)) || (k === 't' && TICKETS.hasOwnProperty(v)) || (k === 'm' && /^\d{1,4}$/.test(v)) ||
@@ -261,7 +293,8 @@
     if (!m) return;
     var v = ev.target.value;
     if (state[m[1]] === v) return;
-    state[m[1]] = v; touched = mine[m[1]] = true; $('dr-said').textContent = '';
+    state[m[1]] = v; touched = mine[m[1]] = true; confirmed = false; $('dr-said').textContent = '';
+    gate(clean(), null, null, true); $('dr-top').classList.toggle('live', false);
     history.replaceState(null, '', hash());
     if (half(m[1])) hold(1200); else show();
   }
@@ -272,8 +305,17 @@
     var b = ev.target.closest ? ev.target.closest('button') : null;
     if (!b) return;
     settle();
-    if (b.id === 'dr-reset') {
-      state = copy(EXAMPLE); touched = false; mine = {}; $('dr-said').textContent = '';
+    if (b.id === 'dr-confirm') {
+      var c = clean();
+      if (!complete(c)) return;
+      confirmed = true; touched = true;
+      ['o', 't', 'm', 'p', 'd'].forEach(function(k) { mine[k] = true; });
+      history.replaceState(null, '', hash()); show();
+      // Move keyboard/screen-reader focus to result, not an outbound link.
+      $('dr-lead').setAttribute('tabindex', '-1'); $('dr-lead').focus({preventScroll:true});
+      $('dr-lead').scrollIntoView({block:'center',behavior:'instant'});
+    } else if (b.id === 'dr-reset') {
+      state = copy(EXAMPLE); touched = false; mine = {}; confirmed = false; $('dr-said').textContent = '';
       history.replaceState(null, '', location.pathname + location.search); show();
     } else if (b.id === 'dr-share') {
       var url = 'https://lefttoit.com/delay-repay/' + (touched ? hash() : '');

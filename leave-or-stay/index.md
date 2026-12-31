@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/leave-or-stay/
-Updated: 2026-12-29
+Updated: 2026-12-31
 
 # Leave now or wait?
 
@@ -79,6 +79,8 @@ Your term end date shows here.
 3. Your next step
 
 Best: stay. Add your end date to your calendar, then switch.
+
+[How leaving fees work](https://lefttoit.com/guides/leaving-contract-fees/)
 
 Text **INFO** to **85075**. It is free and shows any leaving fee.
 

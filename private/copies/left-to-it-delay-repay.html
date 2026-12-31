@@ -89,6 +89,12 @@ html body main .dr-acts .dr-btn{font-size:14px;padding:6px 2px}
 @media(prefers-reduced-motion:reduce){
 .dr *{transition:none!important}
 }
+.dr-confirm{margin:12px 0 0!important}
+html body main .dr-confirm .dr-btn{width:100%}
+html body main .dr-btn[aria-disabled="true"], html body main .dr-confirm .dr-btn:disabled{background:#eee!important;color:#3b3b3b!important;border:2px dashed #555!important;
+  box-shadow:none!important;cursor:default!important;transform:none!important}
+.dr-res .dr-note{color:#17161C}
+#dr-lead{scroll-margin-top:calc(var(--dr-hdr,0px) + 12px)}
 :root{--lti-y:#FFD23F;--lti-ink:#17161C;--lti-card:#FFFFFF;--lti-cream:#FFF5CF;--lti-dim:#F5C22B;--lti-soft:#4D4000;--lti-brake:#B3261A;
  --lti-disp:"Plus Jakarta Sans","Arial Narrow",Impact,sans-serif;--lti-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--lti-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
  --lti-w:1180px;--lti-pad:clamp(16px,4vw,40px)}
@@ -377,21 +383,24 @@ main .lti-pich{margin-bottom:14px}
 <main class="dr" id="main">
 <div class="lti-pich"><div class="lti-picht"><h1>Late train? See what you get back</h1></div></div>
 <div id="dr-tool">
+<section aria-label="Your delay" class="dr-card">
+<div class="dr-top" id="dr-top"><div class="dr-swap"><p class="dr-hint">Example values shown — enter or confirm your own journey details.</p><p aria-hidden="true" class="dr-live lti-gbox" id="dr-live"><span><span id="dr-live-lead"></span> <b id="dr-live-big"></b></span><span id="dr-live-by"></span></p></div><button aria-label="Reset" class="lti-reset" id="dr-reset" title="Reset" type="button">↺</button></div>
+<div class="dr-field"><label for="dr-o">Train company</label><select aria-describedby="dr-o-err" id="dr-o"><option selected="" value="avanti">Avanti West Coast</option><option value="c2c">c2c</option><option value="caledonian">Caledonian Sleeper</option><option value="chiltern">Chiltern Railways</option><option value="crosscountry">CrossCountry</option><option value="dlr">DLR</option><option value="emr">East Midlands Railway</option><option value="elizabeth">Elizabeth line</option><option value="gatwick">Gatwick Express</option><option value="grandcentral">Grand Central</option><option value="greatnorthern">Great Northern</option><option value="gwr">Great Western (GWR)</option><option value="greateranglia">Greater Anglia</option><option value="heathrow">Heathrow Express</option><option value="hull">Hull Trains</option><option value="lner">LNER</option><option value="lnr">London Northwestern</option><option value="overground">London Overground</option><option value="tube">London Underground</option><option value="lumo">Lumo</option><option value="merseyrail">Merseyrail</option><option value="northern">Northern</option><option value="scotrail">ScotRail</option><option value="swr">South Western Railway</option><option value="southeastern">Southeastern</option><option value="southern">Southern</option><option value="stansted">Stansted Express</option><option value="thameslink">Thameslink</option><option value="tpe">TransPennine Express</option><option value="tfw">Transport for Wales</option><option value="wmr">West Midlands Railway</option></select><p class="dr-err" hidden="" id="dr-o-err" role="alert"></p></div><div class="dr-two"><div class="dr-field"><label for="dr-m">Minutes late</label><input aria-describedby="dr-m-err" autocomplete="off" id="dr-m" inputmode="numeric" placeholder="e.g. 45" type="text" value="45"/><p class="dr-err" hidden="" id="dr-m-err" role="alert"></p></div><div class="dr-field"><label for="dr-p">Ticket price £</label><input aria-describedby="dr-p-err" autocomplete="off" id="dr-p" inputmode="decimal" placeholder="e.g. 24.50" type="text" value="40"/><p class="dr-err" hidden="" id="dr-p-err" role="alert"></p></div></div><div class="dr-field"><label for="dr-t">Ticket type</label><select aria-describedby="dr-t-err" id="dr-t"><option selected="" value="single">Single</option><option value="ret">Return, one way late</option><option value="week">Weekly season</option><option value="month">Monthly season</option><option value="quarter">3-month season</option><option value="year">Annual season</option></select><p class="dr-err" hidden="" id="dr-t-err" role="alert"></p></div><div class="dr-field"><label for="dr-d">Travel date</label><input aria-describedby="dr-d-err" id="dr-d" type="date" value=""/><p class="dr-err" hidden="" id="dr-d-err" role="alert"></p></div>
+<p class="dr-confirm"><button class="dr-btn" disabled="" id="dr-confirm" type="button">I confirm these are my journey details</button></p>
+<p class="dr-priv" style="margin:12px 0 0">We don’t want your data: it stays in your browser.</p>
+</section>
 <section aria-label="Your answer" aria-live="polite" class="dr-res">
-<p class="dr-small" id="dr-for">Example: Avanti, 45 minutes late, £40 single. Put yours in below.</p>
+<p class="dr-small" id="dr-for">Example: Avanti, 45 minutes late, £40 single. Put yours in above.</p>
 <p class="dr-lead" id="dr-lead">Our estimate</p>
 <p class="dr-big" id="dr-big">£20</p>
 <p id="dr-text">Avanti West Coast pays 50% of a single price at this delay.</p>
 <p id="dr-by">Claim within 28 days of travelling.</p>
 <p class="dr-small dr-check">The train company decides. Check its rules before you claim.</p>
-<p class="dr-acts"><a class="dr-btn" href="https://www.avantiwestcoast.co.uk/help-and-support/delay-repay" id="dr-claim" rel="noopener noreferrer" target="_blank">Their claim page</a><button class="dr-btn" id="dr-share" type="button">Share</button></p>
-<p class="dr-said" id="dr-said" role="status"></p>
-</section>
-<section aria-label="Your delay" class="dr-card">
-<div class="dr-top" id="dr-top"><div class="dr-swap"><p class="dr-hint">These change the answer above.</p><p aria-hidden="true" class="dr-live lti-gbox" id="dr-live"><span><span id="dr-live-lead"></span> <b id="dr-live-big"></b></span><span id="dr-live-by"></span></p></div><button aria-label="Reset" class="lti-reset" id="dr-reset" title="Reset" type="button">↺</button></div>
-<div class="dr-field"><label for="dr-o">Train company</label><select aria-describedby="dr-o-err" id="dr-o"><option selected="" value="avanti">Avanti West Coast</option><option value="c2c">c2c</option><option value="caledonian">Caledonian Sleeper</option><option value="chiltern">Chiltern Railways</option><option value="crosscountry">CrossCountry</option><option value="dlr">DLR</option><option value="emr">East Midlands Railway</option><option value="elizabeth">Elizabeth line</option><option value="gatwick">Gatwick Express</option><option value="grandcentral">Grand Central</option><option value="greatnorthern">Great Northern</option><option value="gwr">Great Western (GWR)</option><option value="greateranglia">Greater Anglia</option><option value="heathrow">Heathrow Express</option><option value="hull">Hull Trains</option><option value="lner">LNER</option><option value="lnr">London Northwestern</option><option value="overground">London Overground</option><option value="tube">London Underground</option><option value="lumo">Lumo</option><option value="merseyrail">Merseyrail</option><option value="northern">Northern</option><option value="scotrail">ScotRail</option><option value="swr">South Western Railway</option><option value="southeastern">Southeastern</option><option value="southern">Southern</option><option value="stansted">Stansted Express</option><option value="thameslink">Thameslink</option><option value="tpe">TransPennine Express</option><option value="tfw">Transport for Wales</option><option value="wmr">West Midlands Railway</option></select><p class="dr-err" hidden="" id="dr-o-err" role="alert"></p></div><div class="dr-two"><div class="dr-field"><label for="dr-m">Minutes late</label><input aria-describedby="dr-m-err" autocomplete="off" id="dr-m" inputmode="numeric" placeholder="e.g. 45" type="text" value="45"/><p class="dr-err" hidden="" id="dr-m-err" role="alert"></p></div><div class="dr-field"><label for="dr-p">Ticket price £</label><input aria-describedby="dr-p-err" autocomplete="off" id="dr-p" inputmode="decimal" placeholder="e.g. 24.50" type="text" value="40"/><p class="dr-err" hidden="" id="dr-p-err" role="alert"></p></div></div><div class="dr-field"><label for="dr-t">Ticket type</label><select aria-describedby="dr-t-err" id="dr-t"><option selected="" value="single">Single</option><option value="ret">Return, one way late</option><option value="week">Weekly season</option><option value="month">Monthly season</option><option value="quarter">3-month season</option><option value="year">Annual season</option></select><p class="dr-err" hidden="" id="dr-t-err" role="alert"></p></div><div class="dr-field"><label for="dr-d">Travel date</label><input aria-describedby="dr-d-err" id="dr-d" type="date" value=""/><p class="dr-err" hidden="" id="dr-d-err" role="alert"></p></div>
+<p class="dr-small">If you did not travel because of the delay, ask for a ticket refund instead. You can’t have both.</p>
 <p aria-live="polite" class="dr-note" id="dr-note"></p>
-<p class="dr-priv" style="margin:12px 0 0">We don’t want your data: it stays in your browser.</p>
+<p class="dr-small" id="dr-claim-status" role="status">Confirm your own journey details before using the claim link.</p>
+<p class="dr-acts"><a aria-disabled="true" class="dr-btn" id="dr-claim" rel="noopener" role="link" tabindex="-1" target="_blank">Their claim page</a><button class="dr-btn" id="dr-share" type="button">Share</button></p>
+<p class="dr-said" id="dr-said" role="status"></p>
 </section>
 
 </div>
@@ -399,7 +408,7 @@ main .lti-pich{margin-bottom:14px}
 <div class="lti-tl"><ol class="lti-steps">
 <li class="lti-step"><h3 id="keep-your-ticket">Keep your ticket</h3><p>Note the train you meant to catch and when you arrived.</p></li>
 <li class="lti-step"><h3 id="claim-on-their-page">Claim on their page</h3><p>Use the company that ran the late train. It is free.</p></li>
-<li class="lti-step"><h3 id="find-older-delays">Find older delays</h3><p>Muse, Claude or ChatGPT can look through your tickets.</p><p><a class="dr-btn dk" href="https://lefttoit.com/guides/delay-repay-monthly/" rel="noopener noreferrer">Get the Delay Repay prompt</a></p></li>
+<li class="lti-step"><h3 id="check-other-recent-journeys">Check other recent journeys</h3><p>Muse, Claude or ChatGPT can look through your tickets.</p><p><a class="dr-btn dk" href="https://lefttoit.com/guides/delay-repay-monthly/" rel="noopener noreferrer">Get the Delay Repay prompt</a></p></li>
 </ol></div>
 <details class="dr-fold"><summary>What this leaves out</summary><ul>
 <li>Flexi season tickets, rovers and area tickets.</li>
@@ -591,7 +600,7 @@ main .lti-pich{margin-bottom:14px}
   function london() { return new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/London' }); }
   var today = london();
   EXAMPLE.d = add(today, -1);
-  var state = copy(EXAMPLE), touched = false, mine = {}; /* mine: which of minutes, price and date the visitor has put in */
+  var state = copy(EXAMPLE), touched = false, mine = {}, confirmed = false; /* mine: which of minutes, price and date the visitor has put in */
   function copy(o) { var r = {}; for (var k in o) r[k] = o[k]; return r; }
   function $(id) { return document.getElementById(id); }
 
@@ -607,6 +616,36 @@ main .lti-pich{margin-bottom:14px}
     return k === 'd' && !!dateFault();
   }
   function dateFault() { return $('dr-d').validity.badInput || (state.d && ms(state.d) === null) ? 'Pick a real date.' : state.d > today ? 'That date is in the future. Claim once you have travelled.' : ''; }
+  // The example stays useful, but cannot enable a claim. Explicit confirmation covers
+  // unchanged example-like values as well as typed values. This never changes answer().
+  function complete(c) {
+    return !!find(c.o) && TICKETS.hasOwnProperty(c.t) && /^\d{1,4}$/.test(c.m) &&
+      +c.p > 0 && ms(c.d) !== null && c.d <= today && !dateFault();
+  }
+  function gate(c, a, op, editing) {
+    var link = $('dr-claim'), status = $('dr-claim-status'), confirm = $('dr-confirm');
+    link.removeAttribute('href'); link.setAttribute('aria-disabled', 'true'); link.tabIndex = -1;
+    link.textContent = 'Their claim page'; confirm.disabled = !!editing || !complete(c) || confirmed;
+    if (editing) { status.textContent = 'Updating your estimate. Check your details again.'; return; }
+    if (!complete(c)) { status.textContent = 'Complete your train, minutes late, ticket price, type and travel date.'; return; }
+    if (!confirmed) { status.textContent = 'Confirm your own journey details before using the claim link.'; return; }
+    if (!a || !op) return;
+    // Date elapsed alone cannot imply a possible claim: short-delay and automatic
+    // smartcard results can retain passed=true even after answer() clears their date.
+    var positive = /^£/.test(a.big) && Number(a.big.replace(/[£,]/g, '')) > 0;
+    var claimable = positive && a.lead === EST && a.by && !a.passed;
+    var check = (a.big === 'Check their page' && !a.passed) ||
+      (positive && a.by && !a.passed && a.lead === 'At least') ||
+      (positive && a.by && a.passed && !op.strict && !op.tfl &&
+        (a.lead === 'It would have been' || a.lead === 'At least'));
+    if (claimable || check) {
+      link.href = op.url; link.removeAttribute('aria-disabled'); link.removeAttribute('tabindex');
+      if (claimable) status.textContent = 'Estimate only — not submitted or paid.';
+      else { link.textContent = 'Check their rules'; status.textContent = 'Check the train company’s rules; this is not a confirmed claim amount.'; }
+    } else if (/smartcard/.test(a.lead)) status.textContent = 'Smartcard compensation is paid automatically if eligible.';
+    else if (a.passed) status.textContent = 'The 28-day claim window has ended.';
+    else status.textContent = 'No claim link for this result. Check the estimate above.';
+  }
   function errors(c) {
     err('m', c.m ? '' : 'Whole minutes only, like 45.');
     err('p', +c.p > 0 ? '' : 'Pounds only, like 24.50.');
@@ -629,7 +668,7 @@ main .lti-pich{margin-bottom:14px}
     today = london(); EXAMPLE.d = add(today, -1); /* a page left open past midnight keeps up */
     if (!mine.d) state.d = EXAMPLE.d;
     var c = clean(), left = ours(), a = answer(c, today), op = find(state.o);
-    $('dr-for').textContent = !touched ? 'Example: Avanti, 45 minutes late, £40 single. Put yours in below.' : left.length ? short(op) + ', still our example ' + left.join(', ').replace(/, (\w+)$/, ' and $1') : 'Your answer for ' + short(op) + ', from what you put in below.';
+    $('dr-for').textContent = !touched ? 'Example: Avanti, 45 minutes late, £40 single. Put yours in above.' : left.length ? short(op) + ', still our example ' + left.join(', ').replace(/, (\w+)$/, ' and $1') : 'Your answer for ' + short(op) + ', from what you put in above.';
     $('dr-lead').textContent = a.lead;
     $('dr-big').textContent = a.big;
     $('dr-big').dataset.words = String(!/^£/.test(a.big));
@@ -637,9 +676,11 @@ main .lti-pich{margin-bottom:14px}
     $('dr-by').textContent = a.byText;
     $('dr-note').textContent = a.note;
     live(a, left.length);
-    $('dr-claim').href = op.url;
+
     ['o', 't', 'm', 'p', 'd'].forEach(function (k) { if ($('dr-' + k).value !== state[k]) $('dr-' + k).value = state[k]; });
     errors(c);
+    gate(c, a, op, false);
+    place();
   }
 
   /* The short answer in the row above the boxes. It takes the place of the hint once the amount has gone up off the screen,
@@ -654,7 +695,7 @@ main .lti-pich{margin-bottom:14px}
   function place() {
     var h = document.querySelector('.lti-h'), tall = h ? Math.round(h.getBoundingClientRect().height) : 0;
     tool.style.setProperty('--dr-hdr', tall + 'px');
-    $('dr-top').classList.toggle('live', $('dr-big').getBoundingClientRect().top < tall);
+    $('dr-top').classList.toggle('live', touched && !waiting);
   }
 
   /* Our example's minutes, price and date stay out of the address, so a reload never passes them off as theirs. */
@@ -664,7 +705,7 @@ main .lti-pich{margin-bottom:14px}
   }
   function read() {
     var found = false;
-    state = copy(EXAMPLE); mine = {};
+    state = copy(EXAMPLE); mine = {}; confirmed = false;
     location.hash.slice(1).split('&').forEach(function (bit) {
       var kv = bit.split('='), k = kv[0], v = kv[1] || '';
       var ok = (k === 'o' && !!find(v)) || (k === 't' && TICKETS.hasOwnProperty(v)) || (k === 'm' && /^\d{1,4}$/.test(v)) ||
@@ -678,7 +719,8 @@ main .lti-pich{margin-bottom:14px}
     if (!m) return;
     var v = ev.target.value;
     if (state[m[1]] === v) return;
-    state[m[1]] = v; touched = mine[m[1]] = true; $('dr-said').textContent = '';
+    state[m[1]] = v; touched = mine[m[1]] = true; confirmed = false; $('dr-said').textContent = '';
+    gate(clean(), null, null, true); $('dr-top').classList.toggle('live', false);
     history.replaceState(null, '', hash());
     if (half(m[1])) hold(1200); else show();
   }
@@ -689,8 +731,17 @@ main .lti-pich{margin-bottom:14px}
     var b = ev.target.closest ? ev.target.closest('button') : null;
     if (!b) return;
     settle();
-    if (b.id === 'dr-reset') {
-      state = copy(EXAMPLE); touched = false; mine = {}; $('dr-said').textContent = '';
+    if (b.id === 'dr-confirm') {
+      var c = clean();
+      if (!complete(c)) return;
+      confirmed = true; touched = true;
+      ['o', 't', 'm', 'p', 'd'].forEach(function(k) { mine[k] = true; });
+      history.replaceState(null, '', hash()); show();
+      // Move keyboard/screen-reader focus to result, not an outbound link.
+      $('dr-lead').setAttribute('tabindex', '-1'); $('dr-lead').focus({preventScroll:true});
+      $('dr-lead').scrollIntoView({block:'center',behavior:'instant'});
+    } else if (b.id === 'dr-reset') {
+      state = copy(EXAMPLE); touched = false; mine = {}; confirmed = false; $('dr-said').textContent = '';
       history.replaceState(null, '', location.pathname + location.search); show();
     } else if (b.id === 'dr-share') {
       var url = 'https://lefttoit.com/delay-repay/' + (touched ? hash() : '');

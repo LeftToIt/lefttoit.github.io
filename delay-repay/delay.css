@@ -62,3 +62,13 @@ html body main .dr-field select{padding-right:34px;text-overflow:ellipsis;backgr
 @media(max-width:340px){html body main .dr-acts .dr-btn{font-size:14px;padding:6px 2px}}
 @media(min-width:620px){#dr-for,#dr-text,#dr-by{min-height:0}}
 @media(prefers-reduced-motion:reduce){.dr *{transition:none!important}}
+
+/* Input-first; clear non-action states (no href, no keyboard tab) and explicit local confirmation. */
+.dr-confirm{margin:12px 0 0!important}
+html body main .dr-confirm .dr-btn{width:100%}
+html body main .dr-btn[aria-disabled="true"],html body main .dr-confirm .dr-btn:disabled{
+  background:#eee!important;color:#3b3b3b!important;border:2px dashed #555!important;
+  box-shadow:none!important;cursor:default!important;transform:none!important
+}
+.dr-res .dr-note{color:#17161C}
+#dr-lead{scroll-margin-top:calc(var(--dr-hdr,0px) + 12px)}
