@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-29",
- "run": "20261230-082555-80127",
+ "checked": "2026-12-30",
+ "run": "20261231-064000-60682",
  "schema_version": 2,
- "note": "Cheapest deals we verified for your data, up to your contract length. 201 deals from 33 providers checked 29 Dec 2026.",
- "deal_count": 201,
- "list_note": "deals lists all 201 checked deals that need no cashback claim, lowest 12-month total first. winners gives the cheapest for each amount of data and contract length.",
+ "note": "Cheapest deals we verified for your data, up to your contract length. 190 deals from 31 providers checked 30 Dec 2026.",
+ "deal_count": 190,
+ "list_note": "deals lists all 190 checked deals that need no cashback claim, lowest 12-month total first. winners gives the cheapest for each amount of data and contract length.",
  "totals_note": "Every total covers the same months: 12, or 24 for a 24-month search. It counts upfront cost, starter prices ending and known price rises. first_year_pence is the 12-month total. A deal with a price of 0 and an upfront cost is paid for once: that one payment at the start covers every month of the plan. A plan shorter than that can win, because you can leave sooner; its total assumes the price stays the same. same_length is the cheapest contract of the exact length asked for, when that is not the winner.",
  "cashback_note": "The deals listed here are ranked by full bills, before any cashback. Deals that cost less only after cashback, and those where the buyer must claim it, are not in this file: use the page or its compare_sim_only_deals tool, which lists them under after_cashback with the terms when include_cashback is true.",
  "deals": [
@@ -21,7 +21,7 @@
    },
    "data_note": "1GB plan plus 2GB extra for 12 months",
    "offer_ends": "2027-01-04",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -67,7 +67,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -115,7 +115,7 @@
    },
    "data_note": "250 UK minutes and 250 texts a month",
    "price_note": "It renews for another 12 months, and you have 14 days after that to cancel",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -162,7 +162,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -194,7 +194,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -243,7 +243,7 @@
    },
    "data_note": "Lebara does not name its host network. 1,000 UK minutes and texts a month",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -289,7 +289,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -336,7 +336,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -384,7 +384,7 @@
     "fixed_term": true
    },
    "price_note": "Asda says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -432,7 +432,7 @@
     "fixed_term": true
    },
    "price_note": "Asda says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -463,7 +463,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -512,7 +512,7 @@
    },
    "data_note": "Lebara does not name its host network. 1,000 UK minutes and texts a month",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -653,7 +653,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -700,7 +700,7 @@
     "type": "none"
    },
    "price_note": "It renews for another 12 months, and you have 14 days after that to cancel",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -746,7 +746,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -794,7 +794,7 @@
     "type": "none"
    },
    "data_note": "Now Mobile does not name its host network. 1,000 UK minutes and 1,000 texts a month",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -842,7 +842,7 @@
     "fixed_term": true
    },
    "price_note": "£3 a month for the first 3 months, then £6; Lyca says no mid-contract price increases",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "intro_price": 3.0,
    "intro_months": 3,
    "price_after": "then £6/mo",
@@ -882,7 +882,7 @@
     "fixed_term": true
    },
    "price_note": "£3 a month for the first month, then £6; Lyca says no mid-contract price increases",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "intro_price": 3.0,
    "intro_months": 1,
    "price_after": "then £6/mo",
@@ -946,7 +946,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -993,7 +993,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1049,7 +1049,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -1097,7 +1097,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -1129,7 +1129,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -1167,7 +1167,7 @@
    "data_note": "5GB plan with 10GB of data for 15 months",
    "price_note": "SMARTY says no annual price rises. UK residents aged 16 or over. Activate the SIM within 14 days. The offer stops if you change plan or miss a renewal by more than 12 hours",
    "offer_ends": "2027-02-01",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1214,7 +1214,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -1260,7 +1260,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1307,7 +1307,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1359,7 +1359,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1409,7 +1409,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1457,7 +1457,7 @@
     "fixed_term": true
    },
    "price_note": "Asda says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -1490,7 +1490,7 @@
     "fixed_term": true
    },
    "price_note": "£4 a month for the first 3 months, then £8; Lyca says no mid-contract price increases",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "intro_price": 4.0,
    "intro_months": 3,
    "price_after": "then £8/mo",
@@ -1538,7 +1538,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -1591,7 +1591,7 @@
    },
    "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
    "can_change": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "intro_price": 2.25,
    "intro_months": 3,
    "price_after": "then £8.95/mo; can change with notice",
@@ -1649,7 +1649,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1697,7 +1697,7 @@
     "type": "none"
    },
    "data_note": "Now Mobile does not name its host network",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1745,7 +1745,7 @@
     "fixed_term": true
    },
    "price_note": "£4 a month for the first month, then £8; Lyca says no mid-contract price increases",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "intro_price": 4.0,
    "intro_months": 1,
    "price_after": "then £8/mo",
@@ -1805,7 +1805,7 @@
    },
    "price_note": "Special Deal",
    "offer_ends": "2027-01-07",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1855,7 +1855,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1907,7 +1907,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1954,7 +1954,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -2000,7 +2000,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -2047,7 +2047,7 @@
     "type": "none"
    },
    "price_note": "iD says no annual price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -2095,7 +2095,7 @@
     "fixed_term": true
    },
    "price_note": "no mid-contract price rises on 18-month plans",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 18,
@@ -2142,7 +2142,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -2180,7 +2180,7 @@
    "data_note": "16GB plan with 60GB of data for 15 months",
    "price_note": "SMARTY says no annual price rises. UK residents aged 16 or over. Activate the SIM within 14 days. The offer stops if you change plan or miss a renewal by more than 12 hours",
    "offer_ends": "2027-01-05",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -2321,7 +2321,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -2368,7 +2368,7 @@
     "type": "none"
    },
    "price_note": "It renews for another 12 months, and you have 14 days after that to cancel",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -2404,102 +2404,6 @@
    "ad": false
   },
   {
-   "id": "eco-3",
-   "brand": "Ecotalk",
-   "network": "EE",
-   "data_gb": 3,
-   "price": 8.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "price_note": "Ecotalk says no yearly price rises",
-   "checked": "2026-12-29",
-   "price_after": "No set rise",
-   "cost": {
-    "months": 12,
-    "total_pence": 9600,
-    "first_year_pence": 9600,
-    "average_pence": 800,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 800
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 19200,
-    "first_year_pence": 9600,
-    "average_pence": 800,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 800
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://www.ecotalk.co.uk/our-deals",
-   "ad": false
-  },
-  {
-   "id": "monzo-10",
-   "brand": "Monzo Mobile",
-   "network": "Not stated",
-   "networks": [],
-   "data_gb": 10,
-   "price": 8.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "data_note": "Monzo does not name its host network",
-   "price_note": "Needs a Monzo current account. You must be 18 or over. Monzo takes 5% off each year you stay; we count the full price",
-   "checked": "2026-12-29",
-   "price_after": "No set rise",
-   "cost": {
-    "months": 12,
-    "total_pence": 9600,
-    "first_year_pence": 9600,
-    "average_pence": 800,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 800
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 19200,
-    "first_year_pence": 9600,
-    "average_pence": 800,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 800
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://monzo.com/mobile",
-   "ad": false
-  },
-  {
    "id": "tesco-2-12",
    "brand": "Tesco Mobile",
    "network": "O2",
@@ -2512,7 +2416,7 @@
     "amount": 0.48,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£8.48/mo from Apr 2027",
    "cost": {
     "months": 12,
@@ -2574,7 +2478,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -2622,7 +2526,7 @@
    },
    "price_note": "half price for the first 3 months, for new customers online. Not if you had this number with Lyca before. Activate within 30 days of ordering or you lose the offer",
    "offer_ends": "2027-01-12",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "intro_price": 5.0,
    "intro_months": 3,
    "price_after": "then £10/mo",
@@ -2681,7 +2585,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -2733,7 +2637,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -2781,7 +2685,7 @@
     "fixed_term": true
    },
    "price_note": "£6 a month for the first 6 months, then £12; Lyca says no mid-contract price increases",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "intro_price": 6.0,
    "intro_months": 6,
    "price_after": "then £12/mo",
@@ -2820,7 +2724,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -2870,7 +2774,7 @@
     "from": "2027-04-01"
    },
    "data_note": "4G only",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£9.50/mo from Apr 2027",
    "cost": {
     "months": 12,
@@ -2934,7 +2838,7 @@
    },
    "data_note": "Lebara does not name its host network",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -2985,7 +2889,7 @@
     "type": "none"
    },
    "price_note": "SMARTY says no annual price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3021,38 +2925,6 @@
    "ad": false
   },
   {
-   "id": "moz-once-10-24",
-   "brand": "Mozillion",
-   "network": "EE",
-   "data_gb": 10,
-   "price": 0,
-   "term_months": 24,
-   "upfront": 108,
-   "rise": {
-    "type": "none"
-   },
-   "price_note": "One payment covers this allowance for 24 months, then the plan ends by itself. Extra data, or a new plan, costs more. You can cancel in the first 14 days, though Mozillion may charge for what you’ve used. If you leave after that, it may charge you, and its terms promise money back only in some cases",
-   "checked": "2026-12-29",
-   "price_after": "no monthly bills for those 24 months",
-   "cost": {
-    "months": 24,
-    "total_pence": 10800,
-    "first_year_pence": 10800,
-    "average_pence": 450,
-    "upfront_pence": 10800,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 0
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://www.mozillion.com/sim-detail/24343",
-   "ad": false
-  },
-  {
    "id": "spusu-30",
    "brand": "spusu",
    "network": "EE",
@@ -3063,7 +2935,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3113,7 +2985,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3162,7 +3034,7 @@
    },
    "data_note": "60GB for 6 months, then 20GB",
    "offer_ends": "2027-01-21",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3210,7 +3082,7 @@
     "fixed_term": true
    },
    "price_note": "no mid-contract price rises on 18-month plans",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 18,
@@ -3257,7 +3129,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3313,7 +3185,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -3359,7 +3231,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3407,7 +3279,7 @@
    },
    "price_note": "VOXI says the price stays the same",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3456,7 +3328,7 @@
    },
    "data_note": "Lebara does not name its host network",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3509,7 +3381,7 @@
    "data_note": "special offer: 40GB plan with 80GB of data for 15 months",
    "price_note": "SMARTY says no annual price rises. UK residents aged 16 or over. The offer stops if you change plan or miss a renewal by more than 12 hours",
    "offer_ends": "2027-02-01",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3697,7 +3569,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3744,7 +3616,7 @@
     "type": "none"
    },
    "price_note": "It renews for another 12 months, and you have 14 days after that to cancel",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -3790,7 +3662,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3840,7 +3712,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3888,7 +3760,7 @@
     "type": "none"
    },
    "data_note": "Now Mobile does not name its host network",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3924,97 +3796,6 @@
    "ad": false
   },
   {
-   "id": "moz-once-30-24",
-   "brand": "Mozillion",
-   "network": "EE",
-   "data_gb": 30,
-   "price": 0,
-   "term_months": 24,
-   "upfront": 120,
-   "rise": {
-    "type": "none"
-   },
-   "price_note": "One payment covers this allowance for 24 months, then the plan ends by itself. Extra data, or a new plan, costs more. You can cancel in the first 14 days, though Mozillion may charge for what you’ve used. If you leave after that, it may charge you, and its terms promise money back only in some cases",
-   "checked": "2026-12-29",
-   "price_after": "no monthly bills for those 24 months",
-   "cost": {
-    "months": 24,
-    "total_pence": 12000,
-    "first_year_pence": 12000,
-    "average_pence": 500,
-    "upfront_pence": 12000,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 0
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://www.mozillion.com/sim-detail/24346",
-   "ad": false
-  },
-  {
-   "id": "eco-10",
-   "brand": "Ecotalk",
-   "network": "EE",
-   "data_gb": 10,
-   "price": 12.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "price_note": "Ecotalk says no yearly price rises. £10 a month for 10 months, then £12",
-   "checked": "2026-12-29",
-   "intro_price": 10.0,
-   "intro_months": 10,
-   "price_after": "then £12/mo",
-   "cost": {
-    "months": 12,
-    "total_pence": 12400,
-    "first_year_pence": 12400,
-    "average_pence": 1033,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 10,
-      "monthly_pence": 1000
-     },
-     {
-      "from_month": 11,
-      "through_month": 12,
-      "monthly_pence": 1200
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 26800,
-    "first_year_pence": 12400,
-    "average_pence": 1117,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 10,
-      "monthly_pence": 1000
-     },
-     {
-      "from_month": 11,
-      "through_month": 24,
-      "monthly_pence": 1200
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://www.ecotalk.co.uk/our-deals",
-   "ad": false
-  },
-  {
    "id": "talk-150-12",
    "brand": "Talkmobile",
    "network": "Vodafone",
@@ -4032,7 +3813,7 @@
    },
    "price_note": "half price for the first 3 months (then £11.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
    "can_change": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "intro_price": 5.97,
    "intro_months": 3,
    "price_after": "then £11.95/mo; can change with notice",
@@ -4092,7 +3873,7 @@
     "fixed_term": true
    },
    "price_note": "£6 a month for the first 3 months, then £12; Lyca says no mid-contract price increases",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "intro_price": 6.0,
    "intro_months": 3,
    "price_after": "then £12/mo",
@@ -4195,7 +3976,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -4216,38 +3997,6 @@
    "ad": false
   },
   {
-   "id": "moz-once-100-24",
-   "brand": "Mozillion",
-   "network": "EE",
-   "data_gb": 100,
-   "price": 0,
-   "term_months": 24,
-   "upfront": 132,
-   "rise": {
-    "type": "none"
-   },
-   "price_note": "One payment covers this allowance for 24 months, then the plan ends by itself. Extra data, or a new plan, costs more. You can cancel in the first 14 days, though Mozillion may charge for what you’ve used. If you leave after that, it may charge you, and its terms promise money back only in some cases",
-   "checked": "2026-12-29",
-   "price_after": "no monthly bills for those 24 months",
-   "cost": {
-    "months": 24,
-    "total_pence": 13200,
-    "first_year_pence": 13200,
-    "average_pence": 550,
-    "upfront_pence": 13200,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 0
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://www.mozillion.com/sim-detail/24349",
-   "ad": false
-  },
-  {
    "id": "three-30-24",
    "brand": "Three",
    "network": "Three",
@@ -4261,7 +4010,7 @@
     "from": "2027-04-01"
    },
    "data_note": "Speeds up to 100Mbps",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£11.90/mo from Apr 2027, £13.80 from Apr 2028",
    "cost": {
     "months": 24,
@@ -4304,7 +4053,7 @@
     "amount": 0.66,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£11.66/mo from Apr 2027",
    "cost": {
     "months": 12,
@@ -4366,7 +4115,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -4477,7 +4226,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -4529,7 +4278,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -4579,7 +4328,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -4626,7 +4375,7 @@
     "type": "none"
    },
    "price_note": "Kindly says no yearly price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -4674,7 +4423,7 @@
     "fixed_term": true
    },
    "price_note": "no mid-contract price rises on 18-month plans",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 18,
@@ -4803,7 +4552,7 @@
     "fixed_term": true
    },
    "price_note": "£8 a month for the first 6 months, then £16; Lyca says no mid-contract price increases",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "intro_price": 8.0,
    "intro_months": 6,
    "price_after": "then £16/mo",
@@ -4841,7 +4590,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -4888,7 +4637,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -4920,7 +4669,7 @@
     "type": "none"
    },
    "price_note": "VOXI says the price stays the same",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -5013,7 +4762,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -5060,7 +4809,7 @@
     "type": "none"
    },
    "price_note": "It renews for another 12 months, and you have 14 days after that to cancel",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -5096,55 +4845,6 @@
    "ad": false
   },
   {
-   "id": "monzo-30",
-   "brand": "Monzo Mobile",
-   "network": "Not stated",
-   "networks": [],
-   "data_gb": 30,
-   "price": 12.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "data_note": "Monzo does not name its host network",
-   "price_note": "Needs a Monzo current account. You must be 18 or over. Monzo takes 5% off each year you stay; we count the full price",
-   "checked": "2026-12-29",
-   "price_after": "No set rise",
-   "cost": {
-    "months": 12,
-    "total_pence": 14400,
-    "first_year_pence": 14400,
-    "average_pence": 1200,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 1200
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 28800,
-    "first_year_pence": 14400,
-    "average_pence": 1200,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 1200
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://monzo.com/mobile",
-   "ad": false
-  },
-  {
    "id": "moz-100-12",
    "brand": "Mozillion",
    "network": "EE",
@@ -5156,7 +4856,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -5205,7 +4905,7 @@
     "amount": 2.5,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£13.50/mo from Apr 2027, £16 from Apr 2028",
    "cost": {
     "months": 24,
@@ -5312,7 +5012,7 @@
    },
    "price_note": "Special Deal",
    "offer_ends": "2027-01-07",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -5359,7 +5059,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -5407,7 +5107,7 @@
     "fixed_term": true
    },
    "price_note": "£9 a month for the first 6 months, then £18; Lyca says no mid-contract price increases",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "intro_price": 9.0,
    "intro_months": 6,
    "price_after": "then £18/mo",
@@ -5448,7 +5148,7 @@
    },
    "data_note": "Lebara does not name its host network",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -5495,7 +5195,7 @@
     "type": "none"
    },
    "price_note": "Honest cuts the price as you stay; we count the full price",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -5592,7 +5292,7 @@
    },
    "price_note": "Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
    "can_change": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise; can change with notice",
    "cost": {
     "months": 12,
@@ -5672,7 +5372,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -5720,7 +5420,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -5756,53 +5456,6 @@
    "ad": false
   },
   {
-   "id": "eco-30",
-   "brand": "Ecotalk",
-   "network": "EE",
-   "data_gb": 30,
-   "price": 14.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "price_note": "Ecotalk says no yearly price rises",
-   "checked": "2026-12-29",
-   "price_after": "No set rise",
-   "cost": {
-    "months": 12,
-    "total_pence": 16800,
-    "first_year_pence": 16800,
-    "average_pence": 1400,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 1400
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 33600,
-    "first_year_pence": 16800,
-    "average_pence": 1400,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 1400
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://www.ecotalk.co.uk/our-deals",
-   "ad": false
-  },
-  {
    "id": "zable-20",
    "brand": "Zable Mobile",
    "network": "Vodafone",
@@ -5813,7 +5466,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -5864,7 +5517,7 @@
     "join_year_after": true
    },
    "price_note": "Rewild does not name its host network",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£14.99/mo from Apr 2027, £16.99 from Apr 2028",
    "cost": {
     "months": 24,
@@ -5908,7 +5561,7 @@
     "amount": 2.5,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£15.50/mo from Apr 2027, £18 from Apr 2028",
    "cost": {
     "months": 24,
@@ -5954,7 +5607,7 @@
     "join_year_after": true
    },
    "price_note": "Rewild does not name its host network",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£15.50/mo from Apr 2027",
    "cost": {
     "months": 12,
@@ -6016,7 +5669,7 @@
     "type": "none"
    },
    "price_note": "Needs a Revolut account",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -6066,7 +5719,7 @@
    "data_note": "100GB plan with an unlimited data boost for the 18 months; join by 15 Jan 2027",
    "price_note": "no mid-contract price rises on 18-month plans",
    "offer_ends": "2027-01-15",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 18,
@@ -6118,7 +5771,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -6164,7 +5817,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -6212,7 +5865,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -6243,7 +5896,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -6291,7 +5944,7 @@
    },
    "price_note": "VOXI says the price stays the same",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -6340,7 +5993,7 @@
    },
    "data_note": "Lebara does not name its host network",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -6479,7 +6132,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -6526,7 +6179,7 @@
     "type": "none"
    },
    "price_note": "It renews for another 12 months, and you have 14 days after that to cancel",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -6577,7 +6230,7 @@
     "type": "none"
    },
    "data_note": "You pick O2 or Vodafone when you order",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -6625,7 +6278,7 @@
     "type": "none"
    },
    "data_note": "Now Mobile does not name its host network",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -6672,7 +6325,7 @@
     "type": "none"
    },
    "price_note": "Chattr says no yearly price rises. Drops to £14 and then £13 if you stay on auto-renew; we count the full price",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -6720,7 +6373,7 @@
     "amount": 0.9,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£15.90/mo from Apr 2027",
    "cost": {
     "months": 12,
@@ -6784,7 +6437,7 @@
     "amount": 2.5,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£16.50/mo from Apr 2027",
    "cost": {
     "months": 12,
@@ -6911,7 +6564,7 @@
     "fixed_term": true
    },
    "price_note": "£9 a month for the first 3 months, then £18; Lyca says no mid-contract price increases",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "intro_price": 9.0,
    "intro_months": 3,
    "price_after": "then £18/mo",
@@ -6970,7 +6623,7 @@
     "type": "none"
    },
    "price_note": "Kindly says no yearly price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -7020,7 +6673,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -7067,7 +6720,7 @@
     "type": "none"
    },
    "price_note": "eSIM only, so your phone must support it",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -7116,7 +6769,7 @@
     "from": "2027-04-01"
    },
    "data_note": "Speeds up to 100Mbps",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£17.30/mo from Apr 2027, £19.60 from Apr 2028",
    "cost": {
     "months": 24,
@@ -7223,7 +6876,7 @@
     "amount": 0.97,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£17.22/mo from Apr 2027",
    "cost": {
     "months": 12,
@@ -7288,7 +6941,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -7335,7 +6988,7 @@
     "type": "none"
    },
    "price_note": "eSIM only, so your phone must support it. You must be 18 or over",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -7387,7 +7040,7 @@
    },
    "price_note": "£17 a month for 15 months, then £20. SMARTY says no annual price rises. UK residents aged 16 or over. Activate the SIM within 14 days. The offer stops if you change plan or miss a renewal by more than 12 hours",
    "offer_ends": "2027-02-01",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "intro_price": 17.0,
    "intro_months": 15,
    "price_after": "then £20/mo",
@@ -7441,7 +7094,7 @@
     "type": "none"
    },
    "price_note": "Honest cuts the price as you stay; we count the full price",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -7534,7 +7187,7 @@
    },
    "data_note": "Lebara does not name its host network",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -7570,53 +7223,6 @@
    "ad": false
   },
   {
-   "id": "eco-100",
-   "brand": "Ecotalk",
-   "network": "EE",
-   "data_gb": 100,
-   "price": 18.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "price_note": "Ecotalk says no yearly price rises",
-   "checked": "2026-12-29",
-   "price_after": "No set rise",
-   "cost": {
-    "months": 12,
-    "total_pence": 21600,
-    "first_year_pence": 21600,
-    "average_pence": 1800,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 1800
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 43200,
-    "first_year_pence": 21600,
-    "average_pence": 1800,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 1800
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://www.ecotalk.co.uk/our-deals",
-   "ad": false
-  },
-  {
    "id": "tesco-60-12",
    "brand": "Tesco Mobile",
    "network": "O2",
@@ -7629,7 +7235,7 @@
     "amount": 1.05,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£18.55/mo from Apr 2027",
    "cost": {
     "months": 12,
@@ -7693,7 +7299,7 @@
     "from": "2027-03-31"
    },
    "data_note": "Speeds up to 100Mbps",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£19.50/mo from 31 Mar 2027, £22 from 31 Mar 2028",
    "cost": {
     "months": 24,
@@ -7799,7 +7405,7 @@
     "type": "none"
    },
    "price_note": "Kindly says no yearly price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -7847,7 +7453,7 @@
     "fixed_term": true
    },
    "price_note": "£11 a month for the first 3 months, then £22; Lyca says no mid-contract price increases",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "intro_price": 11.0,
    "intro_months": 3,
    "price_after": "then £22/mo",
@@ -7969,7 +7575,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -8017,7 +7623,7 @@
     "fixed_term": true
    },
    "price_note": "no mid-contract price rises on 18-month plans",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 18,
@@ -8063,7 +7669,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -8110,7 +7716,7 @@
     "type": "none"
    },
    "price_note": "VOXI says the price stays the same",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -8159,7 +7765,7 @@
    },
    "data_note": "Lebara does not name its host network",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -8251,7 +7857,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -8298,7 +7904,7 @@
     "type": "none"
    },
    "price_note": "It renews for another 12 months, and you have 14 days after that to cancel",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -8344,7 +7950,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -8395,7 +8001,7 @@
     "type": "none"
    },
    "data_note": "You pick O2 or Vodafone when you order",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -8445,7 +8051,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -8493,7 +8099,7 @@
     "type": "none"
    },
    "data_note": "Now Mobile does not name its host network",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -8529,114 +8135,6 @@
    "ad": false
   },
   {
-   "id": "monzo-unl",
-   "brand": "Monzo Mobile",
-   "network": "Not stated",
-   "networks": [],
-   "data_gb": 9999,
-   "price": 20.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "data_note": "Monzo does not name its host network",
-   "price_note": "Needs a Monzo current account. You must be 18 or over. Monzo takes 5% off each year you stay; we count the full price",
-   "checked": "2026-12-29",
-   "price_after": "No set rise",
-   "cost": {
-    "months": 12,
-    "total_pence": 24000,
-    "first_year_pence": 24000,
-    "average_pence": 2000,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 2000
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 48000,
-    "first_year_pence": 24000,
-    "average_pence": 2000,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 2000
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://monzo.com/mobile",
-   "ad": false
-  },
-  {
-   "id": "eco-unl",
-   "brand": "Ecotalk",
-   "network": "EE",
-   "data_gb": 9999,
-   "price": 22.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "price_note": "Ecotalk says no yearly price rises. £20 a month for 3 months, then £22",
-   "checked": "2026-12-29",
-   "intro_price": 20.0,
-   "intro_months": 3,
-   "price_after": "then £22/mo",
-   "cost": {
-    "months": 12,
-    "total_pence": 25800,
-    "first_year_pence": 25800,
-    "average_pence": 2150,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 3,
-      "monthly_pence": 2000
-     },
-     {
-      "from_month": 4,
-      "through_month": 12,
-      "monthly_pence": 2200
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 52200,
-    "first_year_pence": 25800,
-    "average_pence": 2175,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 3,
-      "monthly_pence": 2000
-     },
-     {
-      "from_month": 4,
-      "through_month": 24,
-      "monthly_pence": 2200
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://www.ecotalk.co.uk/our-deals",
-   "ad": false
-  },
-  {
    "id": "three-unl-24",
    "brand": "Three",
    "network": "Three",
@@ -8650,7 +8148,7 @@
     "from": "2027-04-01"
    },
    "data_note": "Speeds up to 100Mbps",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£22.30/mo from Apr 2027, £24.60 from Apr 2028",
    "cost": {
     "months": 24,
@@ -8694,7 +8192,7 @@
     "from": "2027-04-01"
    },
    "offer_ends": "2027-01-06",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£22.49/mo from Apr 2027, £24.99 from Apr 2028",
    "cost": {
     "months": 24,
@@ -8737,7 +8235,7 @@
    },
    "price_note": "half price for the first 3 months, for new customers online. Not if you had this number with Lyca before. Activate within 30 days of ordering or you lose the offer",
    "offer_ends": "2027-01-12",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "intro_price": 12.5,
    "intro_months": 3,
    "price_after": "then £25/mo",
@@ -8798,7 +8296,7 @@
    },
    "data_note": "Lebara does not name its host network",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -8894,7 +8392,7 @@
     "from": "2027-04-01"
    },
    "price_note": "sale price (was £35); £25.50 from 1 Apr 2027, £28 from 1 Apr 2028",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£25.50/mo from Apr 2027, £28 from Apr 2028",
    "cost": {
     "months": 24,
@@ -8938,7 +8436,7 @@
     "from": "2027-04-01"
    },
    "offer_ends": "2027-01-06",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£25.50/mo from Apr 2027, £28 from Apr 2028",
    "cost": {
     "months": 24,
@@ -8981,7 +8479,7 @@
     "amount": 2.5,
     "from": "2027-03-31"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "£25.50/mo from 31 Mar 2027, £28 from 31 Mar 2028",
    "cost": {
     "months": 24,
@@ -9022,7 +8520,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -9069,7 +8567,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -9116,7 +8614,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -9163,7 +8661,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -9197,7 +8695,7 @@
    },
    "data_note": "Lebara does not name its host network",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -9289,7 +8787,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -9337,7 +8835,7 @@
     "type": "none"
    },
    "data_note": "Now Mobile does not name its host network",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -9385,7 +8883,7 @@
    },
    "data_note": "Slows to 3G speeds after 750GB",
    "price_note": "Honest cuts the price as you stay; we count the full price",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -9478,7 +8976,7 @@
    },
    "data_note": "KCOM does not name its host network",
    "price_note": "eSIM only, so your phone must support it. UK use only, no roaming",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -9590,7 +9088,7 @@
    },
    "price_note": "VOXI says the price stays the same",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -9636,7 +9134,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -9684,7 +9182,7 @@
     "type": "none"
    },
    "data_note": "Now Mobile does not name its host network",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -9738,7 +9236,7 @@
     "rise": {
      "type": "none"
     },
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -9794,7 +9292,7 @@
     },
     "data_note": "Lebara does not name its host network. 1,000 UK minutes and texts a month",
     "price_note": "Lebara says no annual price rises",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "price_after": "Fixed price",
     "cost": {
      "months": 12,
@@ -9850,7 +9348,7 @@
     },
     "data_note": "Lebara does not name its host network. 1,000 UK minutes and texts a month",
     "price_note": "Lebara says no annual price rises",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "price_after": "Fixed price",
     "cost": {
      "months": 12,
@@ -9886,35 +9384,43 @@
     "ad": false
    },
    "same_length": {
-    "id": "moz-once-10-24",
-    "brand": "Mozillion",
+    "id": "lyca-12-24",
+    "brand": "Lyca Mobile",
     "network": "EE",
-    "data_gb": 10,
-    "price": 0,
+    "data_gb": 12,
+    "price": 6.0,
     "term_months": 24,
-    "upfront": 108,
+    "upfront": 0,
     "rise": {
-     "type": "none"
+     "type": "none",
+     "fixed_term": true
     },
-    "price_note": "One payment covers this allowance for 24 months, then the plan ends by itself. Extra data, or a new plan, costs more. You can cancel in the first 14 days, though Mozillion may charge for what you’ve used. If you leave after that, it may charge you, and its terms promise money back only in some cases",
-    "checked": "2026-12-29",
-    "price_after": "no monthly bills for those 24 months",
+    "price_note": "£3 a month for the first 3 months, then £6; Lyca says no mid-contract price increases",
+    "checked": "2026-12-31",
+    "intro_price": 3.0,
+    "intro_months": 3,
+    "price_after": "then £6/mo",
     "cost": {
      "months": 24,
-     "total_pence": 10800,
-     "first_year_pence": 10800,
-     "average_pence": 450,
-     "upfront_pence": 10800,
+     "total_pence": 13500,
+     "first_year_pence": 6300,
+     "average_pence": 563,
+     "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
+       "through_month": 3,
+       "monthly_pence": 300
+      },
+      {
+       "from_month": 4,
        "through_month": 24,
-       "monthly_pence": 0
+       "monthly_pence": 600
       }
      ],
      "cashback_pence": null
     },
-    "link": "https://www.mozillion.com/sim-detail/24343",
+    "link": "https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-12gb-plan/",
     "ad": false
    }
   },
@@ -9941,7 +9447,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -9996,7 +9502,7 @@
      "fixed_term": true
     },
     "price_note": "£3 a month for the first month, then £6; Lyca says no mid-contract price increases",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "intro_price": 3.0,
     "intro_months": 1,
     "price_after": "then £6/mo",
@@ -10048,38 +9554,46 @@
    "need_gb": 10,
    "term_months": 24,
    "compared_over_months": 24,
-   "total_pence": 10800,
+   "total_pence": 13500,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=10&term=24",
    "deal": {
-    "id": "moz-once-10-24",
-    "brand": "Mozillion",
+    "id": "lyca-12-24",
+    "brand": "Lyca Mobile",
     "network": "EE",
-    "data_gb": 10,
-    "price": 0,
+    "data_gb": 12,
+    "price": 6.0,
     "term_months": 24,
-    "upfront": 108,
+    "upfront": 0,
     "rise": {
-     "type": "none"
+     "type": "none",
+     "fixed_term": true
     },
-    "price_note": "One payment covers this allowance for 24 months, then the plan ends by itself. Extra data, or a new plan, costs more. You can cancel in the first 14 days, though Mozillion may charge for what you’ve used. If you leave after that, it may charge you, and its terms promise money back only in some cases",
-    "checked": "2026-12-29",
-    "price_after": "no monthly bills for those 24 months",
+    "price_note": "£3 a month for the first 3 months, then £6; Lyca says no mid-contract price increases",
+    "checked": "2026-12-31",
+    "intro_price": 3.0,
+    "intro_months": 3,
+    "price_after": "then £6/mo",
     "cost": {
      "months": 24,
-     "total_pence": 10800,
-     "first_year_pence": 10800,
-     "average_pence": 450,
-     "upfront_pence": 10800,
+     "total_pence": 13500,
+     "first_year_pence": 6300,
+     "average_pence": 563,
+     "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
+       "through_month": 3,
+       "monthly_pence": 300
+      },
+      {
+       "from_month": 4,
        "through_month": 24,
-       "monthly_pence": 0
+       "monthly_pence": 600
       }
      ],
      "cashback_pence": null
     },
-    "link": "https://www.mozillion.com/sim-detail/24343",
+    "link": "https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-12gb-plan/",
     "ad": false
    }
   },
@@ -10106,7 +9620,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -10165,7 +9679,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -10221,7 +9735,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "price_after": "Fixed price",
     "cost": {
      "months": 12,
@@ -10261,38 +9775,98 @@
    "need_gb": 30,
    "term_months": 24,
    "compared_over_months": 24,
-   "total_pence": 12000,
+   "total_pence": 14280,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=30&term=24",
    "deal": {
-    "id": "moz-once-30-24",
-    "brand": "Mozillion",
-    "network": "EE",
+    "id": "talk-30w",
+    "brand": "Talkmobile",
+    "network": "Vodafone",
+    "networks": [
+     "Three",
+     "Vodafone"
+    ],
     "data_gb": 30,
-    "price": 0,
-    "term_months": 24,
-    "upfront": 120,
+    "price": 5.95,
+    "term_months": 1,
+    "upfront": 0,
     "rise": {
      "type": "none"
     },
-    "price_note": "One payment covers this allowance for 24 months, then the plan ends by itself. Extra data, or a new plan, costs more. You can cancel in the first 14 days, though Mozillion may charge for what you’ve used. If you leave after that, it may charge you, and its terms promise money back only in some cases",
-    "checked": "2026-12-29",
-    "price_after": "no monthly bills for those 24 months",
+    "price_note": "Winter Sale price",
+    "offer_ends": "2027-01-27",
+    "checked": "2026-12-31",
+    "price_after": "No set rise",
     "cost": {
-     "months": 24,
-     "total_pence": 12000,
-     "first_year_pence": 12000,
-     "average_pence": 500,
-     "upfront_pence": 12000,
+     "months": 12,
+     "total_pence": 7140,
+     "first_year_pence": 7140,
+     "average_pence": 595,
+     "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
-       "through_month": 24,
-       "monthly_pence": 0
+       "through_month": 12,
+       "monthly_pence": 595
       }
      ],
      "cashback_pence": null
     },
-    "link": "https://www.mozillion.com/sim-detail/24346",
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 14280,
+     "first_year_pence": 7140,
+     "average_pence": 595,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 595
+      }
+     ],
+     "cashback_pence": null
+    },
+    "link": "https://talkmobile.co.uk/sim-only-deals",
+    "ad": false
+   },
+   "same_length": {
+    "id": "lyca-50-24",
+    "brand": "Lyca Mobile",
+    "network": "EE",
+    "data_gb": 50,
+    "price": 8.0,
+    "term_months": 24,
+    "upfront": 0,
+    "rise": {
+     "type": "none",
+     "fixed_term": true
+    },
+    "price_note": "£4 a month for the first 3 months, then £8; Lyca says no mid-contract price increases",
+    "checked": "2026-12-31",
+    "intro_price": 4.0,
+    "intro_months": 3,
+    "price_after": "then £8/mo",
+    "cost": {
+     "months": 24,
+     "total_pence": 18000,
+     "first_year_pence": 8400,
+     "average_pence": 750,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 3,
+       "monthly_pence": 400
+      },
+      {
+       "from_month": 4,
+       "through_month": 24,
+       "monthly_pence": 800
+      }
+     ],
+     "cashback_pence": null
+    },
+    "link": "https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-50gb-plan/",
     "ad": false
    }
   },
@@ -10319,7 +9893,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -10378,7 +9952,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -10434,7 +10008,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "price_after": "Fixed price",
     "cost": {
      "months": 12,
@@ -10474,38 +10048,98 @@
    "need_gb": 50,
    "term_months": 24,
    "compared_over_months": 24,
-   "total_pence": 13200,
+   "total_pence": 16680,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=50&term=24",
    "deal": {
-    "id": "moz-once-100-24",
-    "brand": "Mozillion",
-    "network": "EE",
-    "data_gb": 100,
-    "price": 0,
-    "term_months": 24,
-    "upfront": 132,
+    "id": "talk-60w",
+    "brand": "Talkmobile",
+    "network": "Vodafone",
+    "networks": [
+     "Three",
+     "Vodafone"
+    ],
+    "data_gb": 60,
+    "price": 6.95,
+    "term_months": 1,
+    "upfront": 0,
     "rise": {
      "type": "none"
     },
-    "price_note": "One payment covers this allowance for 24 months, then the plan ends by itself. Extra data, or a new plan, costs more. You can cancel in the first 14 days, though Mozillion may charge for what you’ve used. If you leave after that, it may charge you, and its terms promise money back only in some cases",
-    "checked": "2026-12-29",
-    "price_after": "no monthly bills for those 24 months",
+    "price_note": "Winter Sale price",
+    "offer_ends": "2027-01-27",
+    "checked": "2026-12-31",
+    "price_after": "No set rise",
     "cost": {
-     "months": 24,
-     "total_pence": 13200,
-     "first_year_pence": 13200,
-     "average_pence": 550,
-     "upfront_pence": 13200,
+     "months": 12,
+     "total_pence": 8340,
+     "first_year_pence": 8340,
+     "average_pence": 695,
+     "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
-       "through_month": 24,
-       "monthly_pence": 0
+       "through_month": 12,
+       "monthly_pence": 695
       }
      ],
      "cashback_pence": null
     },
-    "link": "https://www.mozillion.com/sim-detail/24349",
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 16680,
+     "first_year_pence": 8340,
+     "average_pence": 695,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 24,
+       "monthly_pence": 695
+      }
+     ],
+     "cashback_pence": null
+    },
+    "link": "https://talkmobile.co.uk/sim-only-deals",
+    "ad": false
+   },
+   "same_length": {
+    "id": "lyca-50-24",
+    "brand": "Lyca Mobile",
+    "network": "EE",
+    "data_gb": 50,
+    "price": 8.0,
+    "term_months": 24,
+    "upfront": 0,
+    "rise": {
+     "type": "none",
+     "fixed_term": true
+    },
+    "price_note": "£4 a month for the first 3 months, then £8; Lyca says no mid-contract price increases",
+    "checked": "2026-12-31",
+    "intro_price": 4.0,
+    "intro_months": 3,
+    "price_after": "then £8/mo",
+    "cost": {
+     "months": 24,
+     "total_pence": 18000,
+     "first_year_pence": 8400,
+     "average_pence": 750,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 3,
+       "monthly_pence": 400
+      },
+      {
+       "from_month": 4,
+       "through_month": 24,
+       "monthly_pence": 800
+      }
+     ],
+     "cashback_pence": null
+    },
+    "link": "https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-50gb-plan/",
     "ad": false
    }
   },
@@ -10532,7 +10166,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -10592,7 +10226,7 @@
     },
     "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
     "can_change": true,
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "intro_price": 2.25,
     "intro_months": 3,
     "price_after": "then £8.95/mo; can change with notice",
@@ -10644,38 +10278,111 @@
    "need_gb": 100,
    "term_months": 24,
    "compared_over_months": 24,
-   "total_pence": 13200,
+   "total_pence": 19470,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=100&term=24",
    "deal": {
-    "id": "moz-once-100-24",
-    "brand": "Mozillion",
-    "network": "EE",
-    "data_gb": 100,
-    "price": 0,
-    "term_months": 24,
-    "upfront": 132,
+    "id": "talk-120-12",
+    "brand": "Talkmobile",
+    "network": "Vodafone",
+    "networks": [
+     "Three",
+     "Vodafone"
+    ],
+    "data_gb": 120,
+    "price": 8.95,
+    "term_months": 12,
+    "upfront": 0,
     "rise": {
-     "type": "none"
+     "type": "none",
+     "fixed_term": true
     },
-    "price_note": "One payment covers this allowance for 24 months, then the plan ends by itself. Extra data, or a new plan, costs more. You can cancel in the first 14 days, though Mozillion may charge for what you’ve used. If you leave after that, it may charge you, and its terms promise money back only in some cases",
-    "checked": "2026-12-29",
-    "price_after": "no monthly bills for those 24 months",
+    "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
+    "can_change": true,
+    "checked": "2026-12-31",
+    "intro_price": 2.25,
+    "intro_months": 3,
+    "price_after": "then £8.95/mo; can change with notice",
     "cost": {
-     "months": 24,
-     "total_pence": 13200,
-     "first_year_pence": 13200,
-     "average_pence": 550,
-     "upfront_pence": 13200,
+     "months": 12,
+     "total_pence": 8730,
+     "first_year_pence": 8730,
+     "average_pence": 728,
+     "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
-       "through_month": 24,
-       "monthly_pence": 0
+       "through_month": 3,
+       "monthly_pence": 225
+      },
+      {
+       "from_month": 4,
+       "through_month": 12,
+       "monthly_pence": 895
       }
      ],
      "cashback_pence": null
     },
-    "link": "https://www.mozillion.com/sim-detail/24349",
+    "cost_over_24_months": {
+     "months": 24,
+     "total_pence": 19470,
+     "first_year_pence": 8730,
+     "average_pence": 811,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 3,
+       "monthly_pence": 225
+      },
+      {
+       "from_month": 4,
+       "through_month": 24,
+       "monthly_pence": 895
+      }
+     ],
+     "cashback_pence": null
+    },
+    "link": "https://talkmobile.co.uk/sim-only-deals",
+    "ad": false
+   },
+   "same_length": {
+    "id": "lyca-100-24",
+    "brand": "Lyca Mobile",
+    "network": "EE",
+    "data_gb": 100,
+    "price": 12.0,
+    "term_months": 24,
+    "upfront": 0,
+    "rise": {
+     "type": "none",
+     "fixed_term": true
+    },
+    "price_note": "£6 a month for the first 6 months, then £12; Lyca says no mid-contract price increases",
+    "checked": "2026-12-31",
+    "intro_price": 6.0,
+    "intro_months": 6,
+    "price_after": "then £12/mo",
+    "cost": {
+     "months": 24,
+     "total_pence": 25200,
+     "first_year_pence": 10800,
+     "average_pence": 1050,
+     "upfront_pence": 0,
+     "bills": [
+      {
+       "from_month": 1,
+       "through_month": 6,
+       "monthly_pence": 600
+      },
+      {
+       "from_month": 7,
+       "through_month": 24,
+       "monthly_pence": 1200
+      }
+     ],
+     "cashback_pence": null
+    },
+    "link": "https://www.lycamobile.co.uk/paymonthly/en/bundle/24-month-100gb-plan/",
     "ad": false
    }
   },
@@ -10697,7 +10404,7 @@
     "rise": {
      "type": "none"
     },
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -10751,7 +10458,7 @@
     "rise": {
      "type": "none"
     },
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -10799,7 +10506,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "price_after": "Fixed price",
     "cost": {
      "months": 12,
@@ -10853,7 +10560,7 @@
     "rise": {
      "type": "none"
     },
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -10901,7 +10608,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "price_after": "Fixed price",
     "cost": {
      "months": 24,

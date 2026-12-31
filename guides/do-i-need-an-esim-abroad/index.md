@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/do-i-need-an-esim-abroad/
-Updated: 2026-12-29
+Updated: 2026-12-31
 
 Left To It guide · written with AI help
 
@@ -9,7 +9,7 @@ Left To It guide · written with AI help
 
 A week's roaming cost £30 to £56, against £7.50 to £12.50 for a 10GB Airalo eSIM. Check your plan first: some already include roaming.
 
-Updated 29 Dec 2026
+Updated 31 Dec 2026
 
 Copy this into any AI assistant
 
@@ -101,8 +101,6 @@ Install the eSIM at home while you have a good connection, then switch it on whe
 -
 
 ## Is there money off an eSIM?
-
-Yes. Until 30 December, Airalo's own code HAPPY50 takes half off a new customer's first eSIM, up to US$10 ([Airalo's terms](https://www.airalo.com/campaign-terms/winter-promo-2026), checked 29 Dec). It ends sooner once 250,000 new customers have bought. It beats our code on every Airalo plan in the table above, but if it's refused, use ours.
 
 Ad: our code **DANIEL67516** takes £2.50 off your first Airalo purchase, and we get Airalo credit too ([Airalo's referral page](https://www.airalo.com/refer-and-earn)). You can't use it with Airalo's own codes, so pick whichever saves you more. Here's [how to use an Airalo code at checkout](https://lefttoit.com/guides/airalo-referral-code/), or go [straight to Airalo](https://www.airalo.com/) without one.
 

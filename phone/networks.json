@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "note": "Who people are with now: names, other spellings, host network, April rise rule and our checked plans. Used by /site/picker.js.",
  "top": [
   "ee",
@@ -1396,16 +1396,6 @@
      }
     },
     {
-     "id": "moz-once-10-24",
-     "label": "10GB",
-     "sub": "£108 in one payment · 24 months",
-     "values": {
-      "need": 10,
-      "paid": 108,
-      "months": 24
-     }
-    },
-    {
      "id": "moz-30-24",
      "label": "30GB",
      "sub": "£8 a month · 24 months",
@@ -1436,16 +1426,6 @@
      }
     },
     {
-     "id": "moz-once-30-24",
-     "label": "30GB",
-     "sub": "£120 in one payment · 24 months",
-     "values": {
-      "need": 30,
-      "paid": 120,
-      "months": 24
-     }
-    },
-    {
      "id": "moz-80-24",
      "label": "80GB",
      "sub": "£11 a month · 24 months",
@@ -1473,16 +1453,6 @@
       "need": 80,
       "now": 11.9,
       "months": 1
-     }
-    },
-    {
-     "id": "moz-once-100-24",
-     "label": "100GB",
-     "sub": "£132 in one payment · 24 months",
-     "values": {
-      "need": 100,
-      "paid": 132,
-      "months": 24
      }
     },
     {
@@ -1920,58 +1890,7 @@
    "rise": "none",
    "acct": "https://www.ecotalk.co.uk/",
    "help": "Your plan: Ecotalk app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "eco-3",
-     "label": "3GB",
-     "sub": "£8 a month · 30-day",
-     "values": {
-      "need": 3,
-      "now": 8.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "eco-10",
-     "label": "10GB",
-     "sub": "£10 then £12 a month · 30-day",
-     "values": {
-      "need": 10,
-      "now": 12.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "eco-30",
-     "label": "30GB",
-     "sub": "£14 a month · 30-day",
-     "values": {
-      "need": 30,
-      "now": 14.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "eco-100",
-     "label": "100GB",
-     "sub": "£18 a month · 30-day",
-     "values": {
-      "need": 100,
-      "now": 18.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "eco-unl",
-     "label": "Unlimited",
-     "sub": "£20 then £22 a month · 30-day",
-     "values": {
-      "need": 9999,
-      "now": 22.0,
-      "months": 1
-     }
-    }
-   ]
+   "children": []
   },
   {
    "id": "kindly",
@@ -2453,38 +2372,7 @@
    "rise": "none",
    "acct": "https://monzo.com/",
    "help": "Your plan: Monzo Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "monzo-10",
-     "label": "10GB",
-     "sub": "£8 a month · 30-day",
-     "values": {
-      "need": 10,
-      "now": 8.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "monzo-30",
-     "label": "30GB",
-     "sub": "£12 a month · 30-day",
-     "values": {
-      "need": 30,
-      "now": 12.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "monzo-unl",
-     "label": "Unlimited",
-     "sub": "£20 a month · 30-day",
-     "values": {
-      "need": 9999,
-      "now": 20.0,
-      "months": 1
-     }
-    }
-   ]
+   "children": []
   },
   {
    "id": "honest",

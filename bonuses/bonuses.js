@@ -73,7 +73,7 @@
     var q = 'Sign-up bonuses you can still get, from Left To It: ' + data.filter(function (b) { return !used[b.id]; })
       .sort(function (a, b) { return (a.v == null) - (b.v == null) || (b.v || 0) - (a.v || 0); })
       .map(function (b) { return b.name + ': ' + lowerFirst(offer(b)); }).join('; ') +
-      '. These are our referral links and codes: you get the bonus, and we get a reward too. Tick the ones you already have at https://lefttoit.com/bonuses/';
+      '. These are referral links and codes: you get the bonus, and we get a reward too, except on Muse, where the reward goes to the code owner, not us. Tick the ones you already have at https://lefttoit.com/bonuses/';
     var ql = d.querySelector('.quoteline'), qb = d.querySelector('.lv-quote');
     if (ql) ql.textContent = n ? q : 'Every sign-up bonus Left To It has is already claimed. More ways to get money back: https://lefttoit.com/guides/find-money-owed/';
     if (qb) qb.setAttribute('data-lti-copy', ql.textContent);

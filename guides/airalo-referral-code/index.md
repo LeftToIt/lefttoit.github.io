@@ -1,13 +1,13 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/airalo-referral-code/
-Updated: 2026-12-29
+Updated: 2026-12-31
 
 Codes · Airalo referral code · written with AI help (Claude)
 
 # Get £2.50 off your first Airalo eSIM
 
-With our referral code. Airalo's own code HAPPY50 usually saves new customers more, by 30 December while it lasts.
+With our referral code, unless Airalo's own offer saves you more.
 
 Ad Airalo code **DANIEL67516**
 
@@ -19,7 +19,7 @@ Ad Airalo code **DANIEL67516**
 
 [Key facts](https://lefttoit.com/guides/airalo-referral-code/#facts)
 
-Updated 29 Dec 2026
+Updated 31 Dec 2026
 
 **Copy this answer**
 
@@ -48,13 +48,13 @@ The wrong plan costs more than the code saves.
 
 Airalo discount code for the UK (Ad): **DANIEL67516** takes £2.50 off your first Airalo eSIM. Enter it at checkout, first purchase only. We get Airalo credit too.
 
-**Until 30 December, Airalo's own code HAPPY50 usually saves more:** half off a new customer's first eSIM, up to US$10 ([Airalo's terms](https://www.airalo.com/campaign-terms/winter-promo-2026), checked 29 Dec). The £10.50 Spain plan above is £5.25 with HAPPY50, or £8 with ours. It ends on 30 December, or sooner once 250,000 new customers have bought. You can't use both, so if HAPPY50 is refused, use ours. Ours only wins on plans under £5.
+In the Spain example above, £10.50 becomes £8. Airalo sometimes runs a bigger offer of its own, and you can't use both, so check [its homepage](https://www.airalo.com/) first.
 
 -
 
 ## Is there an Airalo discount code or promo code?
 
-Yes, for a first order. A referral code works as one: enter ours, shown above, for £2.50 off your first eSIM ([Airalo](https://www.airalo.com/refer-and-earn), checked 22 Dec). At checkout choose "Use Airmoney or code", then "Code". Airalo's own code, HAPPY50, usually takes off more, until 30 December or sooner once 250,000 new customers have bought. You can't use a code and Airmoney on the same order.
+Yes, for a first order. A referral code works as one: enter ours, shown above, for £2.50 off your first eSIM ([Airalo](https://www.airalo.com/refer-and-earn), checked 22 Dec). At checkout choose "Use Airmoney or code", then "Code". If Airalo has its own voucher or coupon code and it saves you more, use that instead. You can't use a code and Airmoney on the same order.
 
 -
 

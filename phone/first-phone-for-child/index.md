@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/phone/first-phone-for-child/
-Updated: 2026-12-30
+Updated: 2026-12-31
 
 # First phone for my child: which plan?
 
@@ -33,13 +33,13 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data, up to your contract length. 201 deals from 33 providers checked 29 Dec 2026.
+Cheapest deals we verified for your data, up to your contract length. 190 deals from 31 providers checked 30 Dec 2026.
 
 | Data needed | Deal | Average and actual bills | Total | Links |
 | --- | --- | --- | --- | --- |
 | 15GB | Talkmobile 30GB30-day plan | £5.95/month£5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £71.40 over 12 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) |
 
-201 deals from 33 providers checked 29 Dec 2026.
+190 deals from 31 providers checked 30 Dec 2026.
 
 **How we compare prices**
 
@@ -54,7 +54,7 @@ We add upfront costs and actual bills, including introductory prices and known r
 
 A 30-day plan in your name, about 15GB, £5.95/month for the verified rolling pick (offer ends 27 Jan 2027). Check the provider’s adult-content block before handing over the phone.
 
-Checked 29 Dec 2026
+Checked 30 Dec 2026
 
 **Set it up safely in five steps**
 
@@ -96,6 +96,6 @@ Paste this into your assistant, such as Muse (Meta’s free AI assistant):
 
 My child is getting their first phone. Use lefttoit.com/phone/first-phone-for-child to find a cheap 30-day SIM-only plan with about 15GB, and tell me how to turn on content blocks and a spend cap on that network, and what the cap leaves out. Check in with me before you order or switch anything.
 
-Checked 29 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
+Checked 30 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
 
 **Done? Next:**[Compare SIM-only plans](https://lefttoit.com/phone/)

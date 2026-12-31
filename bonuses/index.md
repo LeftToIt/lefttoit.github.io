@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/bonuses/
-Updated: 2026-12-30
+Updated: 2026-12-31
 
 # You could claim about £83 in sign-up bonuses
 
@@ -180,7 +180,7 @@ Travel eSIM
 
 You get £2.50 off your first eSIM
 
-New Airalo customers; type the code at checkout on your first eSIM. We get Airalo credit too. **Better offer?** Airalo's own code HAPPY50 takes 50% off, up to US$10, until 30 December or sooner once 250,000 new customers have bought. Better on plans over about £5. [See it](https://www.airalo.com/campaign-terms/winter-promo-2026).
+New Airalo customers; type the code at checkout on your first eSIM. We get Airalo credit too.
 
 DANIEL67516 [Copy code and open Airalo](https://www.airalo.com/) Ad [Go direct](https://www.airalo.com/)
 
@@ -211,7 +211,7 @@ Travel eSIM
 
 You get US$5 off your first eSIM
 
-New Nomad customers; type the code at checkout. We get Nomad credit too. **Better offer?** Nomad's own code FLASH30 takes 30% off, better on plans over about US$17. Nomad says it's for 4 days only (seen 27 Dec). [See it](https://www.nomadesim.com/).
+New Nomad customers; type the code at checkout. We get Nomad credit too.
 
 BHPARGIDOAMO [Copy code and open Nomad](https://www.nomadesim.com/) Ad [Go direct](https://www.nomadesim.com/)
 
@@ -456,7 +456,7 @@ DT9RC2 [Copy code and open Muse](https://muse.ai/join) Ad
 
 **Copy this answer**
 
-Sign-up bonuses you can still get, from Left To It: Vodafone: up to £50 cash; Three: £20 on a 12 or 24-month SIM; Myprotein: £15 off a first order of £45 or more; Quidco: £10 bonus; Tapo: £5 off a first order of £40 or more; Airalo: £2.50 off your first eSIM; Sim Local: 20% off your first eSIM; Nomad: US$5 off your first eSIM; Dropbox: 500 MB extra free storage; Lovable: 10 free Lovable credits; Muse: extra free use of Muse, Meta's AI assistant. These are our referral links and codes: you get the bonus, and we get a reward too. Tick the ones you already have at https://lefttoit.com/bonuses/
+Sign-up bonuses you can still get, from Left To It: Vodafone: up to £50 cash; Three: £20 on a 12 or 24-month SIM; Myprotein: £15 off a first order of £45 or more; Quidco: £10 bonus; Tapo: £5 off a first order of £40 or more; Airalo: £2.50 off your first eSIM; Sim Local: 20% off your first eSIM; Nomad: US$5 off your first eSIM; Dropbox: 500 MB extra free storage; Lovable: 10 free Lovable credits; Muse: extra free use of Muse, Meta's AI assistant. These are referral links and codes: you get the bonus, and we get a reward too, except on Muse, where the reward goes to the code owner, not us. Tick the ones you already have at https://lefttoit.com/bonuses/
 
 **How we pick and check these**
 

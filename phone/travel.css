@@ -364,3 +364,6 @@ html :is(body,#ts#ts#ts) main .ts1 .tpicked:not([hidden]){margin-top:14px}
  html :is(body,#ts#ts#ts) main .tw .lti-steps .ts1{grid-template-areas:"find globe" "regs globe" "pick globe" "list globe" ". globe"}
  .ts1 .tduo{display:none!important}
 }
+
+/* phones: the steps line would be drawn across the full-width globe, so this page has none (30 Dec 2026) */
+@media (max-width:859px){html :is(body,#ts#ts#ts) main .tw .lti-steps::before,html :is(body,#ts#ts#ts) main .tw .lti-tlfill{display:none}}

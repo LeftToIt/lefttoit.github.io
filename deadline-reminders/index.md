@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/deadline-reminders/
-Updated: 2026-12-26
+Updated: 2026-12-31
 
 # Money dates and reminders
 
@@ -51,9 +51,6 @@ The link under your date opens the matching guide, checker or official page.
 
 **All the money dates**
 
-- **Wednesday 30 December 2026**: Last day to file if you want HMRC to take the bill from your pay. File online by 11:59pm (paper returns: 31 October). Only if you owe under £3,000 (a part payment to get under does not count) and already pay tax through PAYE (wages or company pension). It can be refused if your PAYE income is too low, it would take over 50% of it, or you would pay more than twice your usual tax. [GOV.UK: paying through your tax code](https://www.gov.uk/pay-self-assessment-tax-bill/through-your-tax-code)
-
-Source: [GOV.UK: who can pay through their tax code](https://www.gov.uk/pay-self-assessment-tax-bill/through-your-tax-code), [GOV.UK: Self Assessment deadlines](https://www.gov.uk/self-assessment-tax-returns/deadlines). Checked 26 December 2026.
 - **Friday 1 January 2027**: Energy price cap goes up (Great Britain). Gas and electricity, typical Direct Debit home not on a fixed deal: £1,723 to £2,166 a year, until 31 March. Fixed deals do not rise while they last. [Check your energy bill](https://lefttoit.com/energy/)
 
 Source: [Ofgem: price cap from January 2027](https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027). Checked 26 December 2026.
