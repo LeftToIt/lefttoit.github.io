@@ -17,7 +17,7 @@ I use an AI assistant for [what you use it for], about [how often]. Tell me whet
 I use an AI assistant for [what you use it for], about [how often]. Tell me whether the free plans of ChatGPT, Claude or Gemini in the UK would cover that, and which limit I'd hit first. Only suggest paying if the free plans clearly can't do it. Use lefttoit.com/guides/ai-free-plans-enough/ as the source for what each free plan includes, then show me what you found and check in with me before you act.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

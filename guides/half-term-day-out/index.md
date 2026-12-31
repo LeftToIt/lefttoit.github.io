@@ -23,7 +23,7 @@ Suggest up to three days out that fit the budget. For each, open the venue's own
 Then pick one and write a rough plan with leaving time, travel, food and coming home, plus a wet-weather backup. End with a list headed "Check before you go": the things I still need to confirm myself. Don't book or pay for anything.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

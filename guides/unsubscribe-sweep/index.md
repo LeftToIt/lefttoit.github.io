@@ -19,7 +19,7 @@ Search my email for marketing emails from the last 30 days. List the senders who
 Search my email for marketing emails from the last 30 days. List the senders whose emails I leave unread, with roughly how many each sends a week. Leave out banks, bills, deliveries, security alerts and anyone I've emailed. Show me the list first. When I tick the ones to go, use the unsubscribe link only for brands I recognise. Don't click anything from unknown senders, and don't delete anything.
 ```
 
-Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
+Try it in your assistant. Email access and plan limits vary. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
 Open: [Muse](https://muse.ai/)
 

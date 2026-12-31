@@ -19,7 +19,7 @@ Find free UK prize draws closing in the next 14 days. Read each one's rules and 
 Find free UK prize draws closing in the next 14 days. Read each one's rules and keep only the ones I can enter: free, no purchase, open to UK adults. Don't enter any for me: many draws ban entries made by someone else, by bots or by AI. Give me a short list with the link, the prize, the closing date and what the form asks. Check in with me when the list is ready.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

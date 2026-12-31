@@ -21,7 +21,7 @@ Search my email for every subscription, membership and free trial I'm paying for
 Search my email for every subscription, membership and free trial I'm paying for. List each one with its price, how often it charges, when it renews and how to cancel it. Don't cancel anything: show me the list first.
 ```
 
-Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
+Try it in your assistant. Email access and plan limits vary. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
 Open: [Muse](https://muse.ai/)
 

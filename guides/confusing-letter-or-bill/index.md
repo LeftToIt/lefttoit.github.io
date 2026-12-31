@@ -19,7 +19,7 @@ This is a photo of a letter or bill I don't understand. I've covered some privat
 This is a photo of a letter or bill I don't understand. I've covered some private details on purpose. In plain English, tell me who it says it's from, what it wants me to do, what money is involved, and every date or deadline. Quote the letter's own words for each amount and date. If you can't read something or aren't sure, say so and don't guess. Don't rely on any phone number, web address or QR code in the letter: tell me how to find the sender's official contact details myself, and what to ask them.
 ```
 
-Works in any AI, free. It does the task now, while you wait. Add your photo with the prompt.
+Try it in your assistant. Email access and plan limits vary. Add your photo with the prompt.
 
 Open: [Muse](https://muse.ai/)
 

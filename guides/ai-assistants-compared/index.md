@@ -19,7 +19,7 @@ Tell me exactly what you can do for me in the UK today, in five bullet points: w
 Tell me exactly what you can do for me in the UK today, in five bullet points: which of my apps and accounts you can read, which you can act in, whether you can keep working when I close the app, whether you can run a task on a schedule, and whether you can buy anything. Say which need a paid plan. Then check in with me about the one task you'd start with.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

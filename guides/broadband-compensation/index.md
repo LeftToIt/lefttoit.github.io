@@ -19,7 +19,7 @@ Search my email since 1 April 2026 for three things: broadband or landline fault
 Search my email since 1 April 2026 for three things: broadband or landline faults I reported, engineer visits that were missed or cancelled, and new broadband that started after the agreed date. For each one, note the provider, the dates and any reference. Read Ofcom's page "Automatic compensation: What you need to know" at ofcom.org.uk for the current amounts, the exceptions and which providers have signed up, then work out what each one should have paid. For a dead line, count one payment if it still wasn't fixed at the end of the second full working day after I reported it, then one for each full day after that, weekends included, but not the day it was fixed. If I reported it when the provider's fault line was closed, treat it as reported on the next working day. List the dates you counted. Check my bills from the 60 days after for a credit. List anything that looks unpaid, biggest first, with the email that shows it, and tell me what you couldn't check. Don't contact anyone: check in with me first.
 ```
 
-Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
+Try it in your assistant. Email access and plan limits vary. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
 Open: [Muse](https://muse.ai/)
 

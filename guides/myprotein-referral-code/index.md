@@ -64,7 +64,7 @@ Copy this prompt
 Here's my usual protein order: [items, flavours, sizes]. Price it on myprotein.com today. The £15 referral offer needs a first order of £45 or more, so tell me if my basket is under that. Then check Myprotein's current offers and discount codes on its own site. Show me side by side: the basket price with £15 off for a new customer's referral code, and the basket price with the best site offer. They can't be combined. Link each page, say which is cheaper and by how much. If the referral code is cheaper, ask me for the code and don't look for another one. When I say go, help me set up my account (I'll type the password), apply the cheaper one, show me the final total and wait for my yes before you pay. Then keep the confirmation.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

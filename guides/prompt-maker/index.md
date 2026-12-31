@@ -17,7 +17,7 @@ Look at https://lefttoit.com/prompt-maker/ and pick the one task that would save
 Look at https://lefttoit.com/prompt-maker/ and pick the one task that would save me the most money or time this month. Show me which task you picked, what you need from me and roughly what it could be worth. Check in with me before you buy, book, send, cancel or sign up to anything.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

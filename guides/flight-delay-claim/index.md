@@ -19,7 +19,7 @@ Search my email for flight bookings, then for any delay or cancellation emails a
 Search my email for flight bookings, then for any delay or cancellation emails about them. For each flight, find the airline, route, date and how late I landed, and check it against the CAA's rules at caa.co.uk: does UK law cover it, was it 3+ hours late or cancelled under 14 days before, and did the airline blame extraordinary circumstances? Leave out flights more than six years old (five if I live in Scotland). Work out what I'm owed per person using the CAA's amounts, and link the airline's own claim form. List them, best first, then check in with me.
 ```
 
-Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
+Try it in your assistant. Email access and plan limits vary. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
 Open: [Muse](https://muse.ai/)
 

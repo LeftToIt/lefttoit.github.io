@@ -19,7 +19,7 @@ Go through my connected email and list every household contract and subscription
 Go through my connected email and list every household contract and subscription I pay for: who it's with, what it costs, when the minimum term ends or it renews, and whether it renews automatically. Flag any price rise, anything I'm paying for twice, and anything renewing in the next 60 days. Put anything you couldn't find a date for on a separate "couldn't find" list. Change, cancel and send nothing. Show me the list and check in with me about which one to look at first.
 ```
 
-Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
+Try it in your assistant. Email access and plan limits vary. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
 Open: [Muse](https://muse.ai/)
 

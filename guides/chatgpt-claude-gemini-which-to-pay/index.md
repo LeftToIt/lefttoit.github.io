@@ -17,7 +17,7 @@ Here are the three things I use AI for most: [1], [2], [3]. My email and documen
 Here are the three things I use AI for most: [1], [2], [3]. My email and documents live in [Gmail and Google Docs / Outlook and Word / other]. Based only on that, tell me whether ChatGPT Plus, Claude Pro or Google AI Pro fits me best, and why, in three sentences. Use lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/ as the source for what each plan adds. Show me your pick and check in with me before I pay for anything.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

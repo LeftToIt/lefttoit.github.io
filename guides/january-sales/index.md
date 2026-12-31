@@ -19,7 +19,7 @@ I'm thinking of buying [item] at [shop] for £[price] in the sale. Check what it
 I'm thinking of buying [item] at [shop] for £[price] in the sale. Check what it cost at reputable UK shops over the last six months, using price-history sites or the shops' own pages, and give me the date and page for each price. Add delivery. Tell me if a cashback site pays on this shop today, and how much. Then say buy, wait or skip, and why. Buy nothing; check in with me first.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

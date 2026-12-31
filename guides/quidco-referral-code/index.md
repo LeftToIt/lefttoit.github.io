@@ -72,7 +72,7 @@ Copy this prompt
 I'm about to buy [item] from [shop] for about £[price]. Check the cashback for [shop] on Quidco and on TopCashback today. Show me each rate, what it would pay on this order, how long it takes to become payable, and any conditions (new customers only, excluded items, codes that cancel it). Link both pages. Say which pays more and why. Before I buy, ask me whether I have an account with that site and am signed in. Don't make an account for me. When I say go, click through from that site, put the item in the basket and buy it, then keep the order confirmation and check the cashback tracks. Check in with me before you pay.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

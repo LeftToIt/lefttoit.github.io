@@ -72,7 +72,7 @@ Copy this prompt
 I'm going to [country] from [date] to [date]. My phone is a [phone model] on [network and plan]. Check whether it supports eSIM, what my network charges for roaming there, and the Airalo plans that would cover the trip. Show me the total for each option side by side and say which you'd pick and why. Check in with me before buying anything.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

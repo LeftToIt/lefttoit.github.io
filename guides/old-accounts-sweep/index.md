@@ -19,7 +19,7 @@ Search my email for welcome, verify-your-email, sign-up, password-reset, order-c
 Search my email for welcome, verify-your-email, sign-up, password-reset, order-confirmation and "your account" emails from the last 10 years. List every company I seem to have an account with: name, the date of the first email, and the last time they emailed me. Put the ones I haven't heard from in over a year at the top. Put firms that only send marketing, or where I may have checked out as a guest, in a separate "maybe" list. Tell me which email address you searched. Don't open any links in the emails, don't log in anywhere, and don't send, delete or change anything. Check in with me when the list is ready.
 ```
 
-Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
+Try it in your assistant. Email access and plan limits vary. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
 Open: [Muse](https://muse.ai/)
 

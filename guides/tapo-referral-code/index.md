@@ -69,7 +69,7 @@ Copy this prompt
 I want to buy these Tapo smart home items: [list]. Find each one on uk.store.tapo.com and at two other big UK shops. Show me a table of price and delivery for each, and the total at Tapo after £5 off a first order of £40 or more. Say where you'd buy and why. Check in with me before buying anything.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

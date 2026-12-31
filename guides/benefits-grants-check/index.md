@@ -19,7 +19,7 @@ Help me check what benefits and help I may be entitled to. Use only GOV.UK and t
 Help me check what benefits and help I may be entitled to. Use only GOV.UK and the benefits calculators listed at gov.uk/benefits-calculators, plus mygov.scot, gov.wales, nidirect.gov.uk and my council's website. First ask whether I live in England, Wales, Scotland or Northern Ireland, whether I already get any benefit, whether I've had a Migration Notice letter, and whether my visa or my partner's says "no recourse to public funds". If mine does and I don't live with a partner who can get public funds, tell me to get immigration advice before any claim, even if I've had that letter. Otherwise, if I've had the letter, ask its deadline and remind me of it first: Universal Credit must be claimed by then. If only one of us has that visa, tell me to get advice about it before any other claim. Then name one calculator for me to use, but don't open it or fill it in: I'll do that. Explain what it asks, one question at a time. When I give you the result, list each benefit I may get, the calculator's estimate and the official page to claim. Never guess an amount. Don't start or send any claim.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

@@ -17,7 +17,7 @@ Open https://lefttoit.com/bonuses/ and check each firm against my connected emai
 Open https://lefttoit.com/bonuses/ and check each firm against my connected email to see which ones I already use. List only the bonuses for firms I don't appear to use, ranked biggest first, with the conditions and both our referral link and the plain Go direct link. Sign up for nothing and open no checkout without my approval. Show me the short list and check in with me.
 ```
 
-Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
+Try it in your assistant. Email access and plan limits vary. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
 Open: [Muse](https://muse.ai/)
 

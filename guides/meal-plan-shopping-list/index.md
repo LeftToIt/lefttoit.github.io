@@ -19,7 +19,7 @@ Plan my dinners for the next 7 days and write one shopping list. First ask me, a
 Plan my dinners for the next 7 days and write one shopping list. First ask me, all in one message: how many people are eating and roughly their ages; any allergies, intolerances or foods we won't eat; how long I have to cook on busy nights and quiet nights; my budget for the week; what kit I cook with; and what's already in my fridge, freezer and cupboards, with any use-by dates. Stick to my answers, including my budget as far as you can estimate it. Then show the plan as a short table: day, dinner, minutes to cook. Use what I already have first, soonest use-by date first, and never use anything past its use-by date. Then give one shopping list grouped by supermarket aisle, with rough amounts, leaving out what I have. Don't quote prices as fact; if you estimate the total, say it's a guess. Ask which dinners I want swapped, and after each swap show the whole updated list. Don't order or buy anything.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

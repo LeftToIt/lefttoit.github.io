@@ -19,7 +19,7 @@ Find three car-hire options for [pickup and return locations, dates and local ti
 Find three car-hire options for [pickup and return locations, dates and local times], for a driver aged [age] living in [country]. Before you search, ask me how many people and bags the car must fit, and anything else you need, and wait for my answer. Then compare Discover Cars, using its own AI Search (https://www.discovercars.com/uk/ai-search), with at least one other source. If a site doesn't let you search it, ask me to open it and share the offers. Use only prices for my dates, and don't rank anything until you have them. Show the total price with every fee, the deposit, the excess and the cancellation cutoff (and whether I get money or credit back) separately, with a link to each offer. If an offer has no link, still rank it and say the link is missing. Tell me what you could not verify, rank by price and fit, and stop before booking or paying.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

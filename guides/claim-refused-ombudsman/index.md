@@ -25,7 +25,7 @@ Open the right body's own website and check its current rules: energyombudsman.o
 Then draft my case: what happened in date order, what the business said, what I want and which documents to attach. Don't invent any fact: mark gaps in [square brackets]. Don't send or submit anything.
 ```
 
-Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
+Try it in your assistant. Email access and plan limits vary. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
 Open: [Muse](https://muse.ai/)
 

@@ -21,7 +21,7 @@ Do I need to pay for AI? Ask how I use it, one question at a time. Then say: sta
 If I'm on a free plan, compare staying free with Google AI Plus and ChatGPT Go, at today's prices on each company's own page. Check in with me before I pay for anything.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

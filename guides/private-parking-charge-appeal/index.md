@@ -19,7 +19,7 @@ I've had a parking charge and may want to appeal. I've covered private details I
 I've had a parking charge and may want to appeal. I've covered private details I don't need to share. First tell me whether this is a private Parking Charge Notice or a council or police penalty. If it isn't private, stop and tell me. Then give me the date I parked, the date the notice was issued, the date I got it and how it reached me, asking me for anything missing. Work out my last day to appeal to the parking firm and my last day for the lower price, showing how you got each date. Open the parking code that applied on the day I parked and link it. Ask me what happened and what proof I have. Then draft a short appeal using only what I told you and what the notice says. If I haven't said who was driving, don't say or guess. If you couldn't open a page or aren't sure, say so. Don't send or pay anything.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

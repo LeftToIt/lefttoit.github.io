@@ -19,7 +19,7 @@ Search my email since 2 January 2025 (when the payment became £40) for messages
 Search my email since 2 January 2025 (when the payment became £40) for messages from my gas and electricity suppliers, old and new. Look for: switches, final bills, credit refunds, smart meter requests, meter or display faults I reported, engineer visits, prepayment meter problems and reconnections. For each one, note the supplier, the date it started and the date it was sorted. Then check the dates against the deadlines at lefttoit.com/guides/energy-supplier-compensation/ and the law it links to, including the exceptions. List each deadline that looks missed, the £40 due, whether I was paid, and the emails that show it. Say what you're unsure of. Don't contact anyone: check in with me first.
 ```
 
-Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
+Try it in your assistant. Email access and plan limits vary. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
 Open: [Muse](https://muse.ai/)
 

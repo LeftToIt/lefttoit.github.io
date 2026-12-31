@@ -21,7 +21,7 @@ Search my connected email for refunds promised but unpaid, cashback that never t
 Search my connected email for refunds promised but unpaid, cashback that never tracked, train or flight delay compensation, duplicate charges and group claims I might qualify for. Start with trains from the last 28 days (claims usually close after that), then look back three years for the rest, and six for flights (five in Scotland). List each claim still open with value, deadline and the email that proves it. File nothing and share no details without my approval. Tell me when you're done and what you'd chase first.
 ```
 
-Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
+Try it in your assistant. Email access and plan limits vary. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
 Open: [Muse](https://muse.ai/)
 

@@ -21,7 +21,7 @@ I've already booked a hotel and want to know if I can safely move to a lower pri
 I've already booked a hotel and want to know if I can safely move to a lower price. I'll paste my confirmation below, with the booking reference, PIN and card details already removed. Tell me: can I cancel free, until what date and time (and in which time zone), and what would it cost after that? Then ask me to paste in the new offer I've found. Don't open booking sites yourself. Compare the hotel, dates, guests, room, meals and cancellation terms, and show each total with taxes and fees. Say what's missing or doesn't match, and what I should check on the page. If the new one is cheaper on the same terms, give me the steps in this order: book the new one, check its confirmation, then cancel the old one. Don't book, cancel or pay for anything. Check in with me first.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

@@ -19,7 +19,7 @@ Read https://lefttoit.com/guides/secret-menu/ and suggest three tasks that could
 Read https://lefttoit.com/guides/secret-menu/ and suggest three tasks that could save me time or money. Ask which one to explore before accessing my accounts or taking action.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

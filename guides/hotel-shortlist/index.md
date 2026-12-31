@@ -19,7 +19,7 @@ Find up to three hotels near [place] for [dates] for [number] adults, under £[t
 Find up to three hotels near [place] for [dates] for [number] adults, under £[total budget] and rated 8 out of 10 or higher. Show the total including taxes and fees, anything extra to pay at the hotel, room type, the rating and which site it's from, the cancellation cutoff with its time zone, and a direct offer link. Only use sites that allow you to search them. If you can't check Expedia, ask me to open it and tell you what I see. Rank by price and fit. If fewer than three fit, show fewer or none. List any missing charge or availability as not checked, and don't count that hotel as within budget. Stop before booking or paying.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 

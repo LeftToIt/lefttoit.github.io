@@ -21,7 +21,7 @@ Search my connected email for end-of-contract notices, renewal emails and bills 
 Search my connected email for end-of-contract notices, renewal emails and bills from my broadband and mobile providers. My postcode is [your postcode]. For each one, show who it's with, when the contract ends, what I pay now and what I'll pay after. Then find three cheaper deals for the same speed or data, with links and any price rises written into the contract. Use providers' own websites, not comparison sites. If a site doesn't allow AI assistants, give me its link instead. Put the cheapest first and check with me before doing anything.
 ```
 
-Works in any AI, free. It does the task now, while you wait. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
+Try it in your assistant. Email access and plan limits vary. Connect your email first: in Muse, send “Connect my Gmail”; in the others, look in Settings. Or paste the emails in.
 
 Open: [Muse](https://muse.ai/)
 

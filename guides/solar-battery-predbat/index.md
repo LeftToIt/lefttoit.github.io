@@ -19,7 +19,7 @@ Use lefttoit.com/energy/solar and lefttoit.com/energy/tariff to check whether so
 Use lefttoit.com/energy/solar and lefttoit.com/energy/tariff to check whether solar or a smart tariff would pay for me. Ask me for my bills or meter readings, show me the sums, and check in with me before switching or buying anything.
 ```
 
-Works in any AI, free. It does the task now, while you wait.
+Try it in your assistant. Email access and plan limits vary.
 
 Open: [Muse](https://muse.ai/)
 
