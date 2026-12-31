@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy/price-cap/
-Updated: 2026-12-28
+Updated: 2026-12-31
 
 # See your energy bill under the January price cap
 
@@ -62,7 +62,7 @@ Pay less
 
 **Cut it:** [compare Octopus tariffs on your usage](https://lefttoit.com/energy/tariff/), or [switch supplier (Ofgem)](https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/switch-your-home-energy-supplier).
 
-Updated 28 Dec 2026
+Updated 31 Dec 2026
 
 Oct to Dec
 
@@ -123,6 +123,19 @@ A year for a typical home. Your bill depends on what you use.
 ### Does the cap limit my whole bill?
 
 No. It limits each unit rate and daily charge, so the more you use, the more you pay.
+
+### What was the energy price cap in May 2026?
+
+May fell within the 1 April–30 June 2026 price-cap period. For a household on a standard variable tariff paying by Direct Debit, the Great Britain average was:
+
+| | Unit rate | Daily standing charge |
+| --- | --- | --- |
+| Electricity | 24.67p/kWh | 57.21p |
+| Gas | 5.74p/kWh | 29.09p |
+
+These are historical national averages, including VAT at 5%, not today's rates or an individual bill limit. Ofgem's then-typical annual dual-fuel figure was £1,641. Actual rates depend on region, meter and payment method. Typical consumption benchmarks and electricity VAT changed later in 2026, so annual headline figures from different periods are not directly comparable.
+
+Source: [Ofgem’s April–June 2026 announcement](https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-april-and-30-june-2026). For a different quarter or payment method, use [Ofgem’s historical cap levels](https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/energy-pricing-rules/energy-price-cap/energy-price-cap-default-tariff-levels). The checker above uses January–March 2027 rates, not historical rates.
 
 ## Ask your own assistant
 
