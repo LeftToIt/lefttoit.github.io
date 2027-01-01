@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/energy/agile-today/
-Updated: 2026-12-29
+Updated: 2027-01-01
 
 # Use electricity in today's cheapest Agile hours
 
-Cheapest today, 1 Jan, Eastern England: **20:30 to 22:30** at 21.8p a kWh. Pick your region to change it.
+Cheapest today, 1 Jan so far, up to 11pm, Eastern England: **20:30 to 22:30** at 21.8p a kWh. Pick your region to change it.
 
 [Every region today](https://lefttoit.com/energy/agile-today/#every-region-today)
 
@@ -19,13 +19,13 @@ Cheapest today, 1 Jan, Eastern England: **20:30 to 22:30** at 21.8p a kWh. Pick 
 
 Today's cheapest hours
 
-Cheapest today: **20:30 to 22:30**, 21.8p a kWh.
+Cheapest today so far, up to 11pm: **20:30 to 22:30**, 21.8p a kWh.
 
 Cheapest two hours. Dashed line: the price cap now (GB average). Prices so far run 00:00 to 23:00.
 
 Agile is Octopus's tariff whose price changes every half hour. **We don't want your data:** it runs in your browser.
 
-**27.1p** average **19.8p** lowest **43.1p** highest
+**27.1p** average so far **19.8p** lowest **43.1p** highest
 
 -
 
@@ -41,13 +41,15 @@ Use them
 
 Every morning at 7am, read lefttoit.com/energy/agile-today/?region=A and tell me today's cheapest two hours. Remind me 10 minutes before they start. When Octopus emails me a Saving Session invite, tell me the time and the points, and check with me before you opt me in.
 
-Updated 29 Dec 2026
+Updated 1 Jan 2027
 
-1 Jan 2027. Prices a kWh, including VAT, from Octopus Energy's public prices, read 07:13 UK time. Ofgem cap: 1 January to 31 March 2027.
+1 Jan 2027. Prices a kWh, including VAT, from Octopus Energy's public prices, read 14:04 UK time. Ofgem cap: 1 January to 31 March 2027.
 
 [Would Agile cost you less? Check on your usage](https://lefttoit.com/energy/tariff/)
 
 ## Every region today
+
+Figures so far, up to 11pm.
 
 | Region | Cheapest 2 hours | Then | Average |
 | --- | --- | --- | --- |
@@ -78,11 +80,11 @@ Today's figures for every region as plain data: [today.json](https://lefttoit.co
 
 ### When is Octopus Agile cheapest today?
 
-In Eastern England, 20:30 to 22:30 at 21.8p a kWh on average (1 Jan). Every region is in the table below.
+In Eastern England, 20:30 to 22:30 at 21.8p a kWh on average (1 Jan) so far, up to 11pm. Every region is in the table below.
 
 ### What does Agile cost on average today?
 
-27.1p a kWh in Eastern England, against the 32.69p price cap (GB average, 1 January to 31 March 2027). Range 19.8p to 43.1p.
+27.1p a kWh in Eastern England, against the 32.69p price cap (GB average, 1 January to 31 March 2027). Range 19.8p to 43.1p so far, up to 11pm.
 
 ### When are tomorrow's Agile prices out?
 

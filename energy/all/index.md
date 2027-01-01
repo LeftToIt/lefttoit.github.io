@@ -15,7 +15,7 @@ Updated 1 Jan 2027
 - [Payback years for solar to pay back ### Solar payback Put in your system size, quote and export rate and see yearly generation.Free, on your device](https://lefttoit.com/energy/solar/)
 - [Per mile to charge your car at home ### Electric car charging costs Put in your miles and car's efficiency and see the yearly cost.Free, on your device](https://lefttoit.com/energy/ev/)
 - [Quotes sheet details ready ### Get quotes: your details sheet One sheet with your details, ready to get quotes from suppliers.Free, on your device](https://lefttoit.com/energy/compare/)
-- [Today half-hourly Agile prices ### Agile prices today Octopus Agile today, 1 Jan 2027: cheapest two hours 20:30 to 22:30 at 21.8p in Eastern England.Free, on your device](https://lefttoit.com/energy/agile-today/)
+- [Today half-hourly Agile prices ### Agile prices today Octopus Agile today, 1 Jan 2027: cheapest two hours so far, up to 11pm: 20:30 to 22:30 at 21.8p in Eastern England.Free, on your device](https://lefttoit.com/energy/agile-today/)
 
 For AI assistants such as Muse (Meta's AI assistant) or Claude: every checker is described in [tools.json](https://lefttoit.com/energy/tools.json).
 

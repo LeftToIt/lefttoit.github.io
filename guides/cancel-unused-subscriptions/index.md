@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/cancel-unused-subscriptions/
-Updated: 2026-12-28
+Updated: 2027-01-01
 
 Tasks · Bills · Subscriptions · written with AI help (Claude)
 
@@ -47,7 +47,7 @@ Paste it into the message box and send. [New to AI? Start here](https://lefttoit
 
 Your AI assistant can find the subscriptions in your email, show what each costs and how to cancel, then stop so you pick.
 
-Updated 28 Dec 2026
+Updated 1 Jan 2027
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/cancel-unused-subscriptions/#prompt)
 
@@ -79,17 +79,19 @@ Source: [GOV.UK](https://www.gov.uk/government/consultations/consultation-on-the
 
 -
 
-## What changes from 1 January 2027?
+## What changed on 1 January?
 
-New subscription rules apply from 1 January 2027 ([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2026/1275/regulation/1/made), checked 13 Dec 2026). The government says that from then firms must:
+**New subscription rules apply only to contracts you enter into from 1 January 2027.** Anything you signed up to before that is not covered, even when it renews.
 
-- send reminders, especially before a trial or a 12-month-plus contract renews;
-- make leaving straightforward, and online if you joined online;
-- give you 14 days to change your mind after a trial or a 12-month-plus renewal.
+For a new one, the firm must usually:
 
-**They only cover subscriptions you sign up to on or after 1 January 2027.** Ones you already have aren't covered, even if they renew after that date ([GOV.UK guidance](https://assets.publishing.service.gov.uk/media/6acf97da2de3184ccf8b814e/subscription-contracts-rules-guidance.pdf), checked 22 Dec 2026). For those, set your own reminders, or ask an always-on assistant to watch them.
+- remind you before a free or cheap trial turns into full price, before a renewal of 12 months or more, and about every six months on weekly or monthly ones;
+- make leaving straightforward, and let you leave online if you can sign up online;
+- give you 14 days to cancel after you sign up, and again after a trial ends or a renewal of 12 months or more. You may get some or all of your money back.
 
-Some contracts are left out whenever you sign up, including phone and broadband, energy and water, insurance, and memberships of cultural and heritage charities (same guidance, section 3).
+**The catch:** some things are left out, including phone, mobile and broadband, energy and water, and insurance and other money products ([government guidance](https://assets.publishing.service.gov.uk/media/6b198c6032c9f5eec411ecb6/subscription-contracts-rules-guidance.pdf), checked 1 January 2027).
+
+For your older subscriptions, let your assistant do the reminding (see "Before every renewal" below).
 
 -
 
@@ -165,7 +167,7 @@ Not to make the list: it reads your connected email. Cancelling may need you to 
 
 **From what date do the new subscription rules apply?**
 
-1 January 2027, the regulations say.
+They started on 1 January 2027.
 
 **Do the new rules cover subscriptions I already have?**
 

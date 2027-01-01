@@ -5,7 +5,8 @@
 "cap_p": 32.69,
 "cap_until": "2027-03-31",
 "cap_label": "1 January to 31 March 2027",
-"read": "2027-01-01 07:13",
+"read": "2027-01-01 14:04",
+"note": "A region with fewer half-hours than the whole day has figures so far, not final: see its times.",
 "source": "Octopus Energy public prices (api.octopus.energy), including VAT",
 "regions": {
 "A": {
