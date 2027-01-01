@@ -1,11 +1,11 @@
 Source: https://lefttoit.com/guides/ai-free-plans-enough/
-Updated: 2026-12-26
+Updated: 2027-01-01
 
 Which AI? · Free plans · written with AI help
 
-# Free AI Can Now Research, Make Slides and Even Shop via WhatsApp
+# Do you have to pay for AI apps? Copy a prompt to find out
 
-The free AI plans now make slides, write sourced reports and remember you between chats, so most people can stay free.
+No. ChatGPT, Claude, Gemini and Muse all have free plans in the UK. Ask yours whether free is enough for you.
 
 Copy this into any AI assistant
 
@@ -29,11 +29,17 @@ Open: [Muse](https://muse.ai/)
 
 Paste it, then change the words in [square brackets] to yours before you send.
 
-If you've been wondering whether to pay for ChatGPT, Claude or Gemini, this is the place to start, because the free plans now do a lot. Making a slide deck, getting a sourced research report, having an assistant remember you between chats: each of those is now free on at least one of them. What you pay for, mostly, is using them more. One free assistant, Meta's Muse, will even book and shop for you inside WhatsApp (more below).
+No. ChatGPT, Claude, Gemini and Meta's Muse all have free plans in the UK. Ask yours whether free is enough for you.
 
-Updated 26 Dec 2026
+Updated 1 Jan 2027
 
-[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Claude, Gemini and ChatGPT details checked on their own pricing pages on 22 December 2026. Plans change often, so check before you pay.
+[The prompt is at the top of the page](https://lefttoit.com/guides/ai-free-plans-enough/#prompt)
+
+**Short answer:** you only need to pay if you keep hitting a free plan's limit, or want something only a paid plan has. Making a slide deck, getting a research report with sources, having an assistant remember you between chats: each of those is free on at least one of them. Meta's Muse will even book and shop for you (more below).
+
+[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Prices and limits checked on each company's own page on 1 January 2027. Plans change often, so check before you pay.
+
+[What do you get](https://lefttoit.com/guides/ai-free-plans-enough/#what-do-you-get-free-and-what-does-paying-cost)
 
 [Claude's free plan](https://lefttoit.com/guides/ai-free-plans-enough/#claude-s-free-plan-was-the-surprise)
 
@@ -55,11 +61,22 @@ Updated 26 Dec 2026
 
 -
 
+## What do you get free, and what does paying cost?
+
+| Assistant | Free plan includes | First paid plan |
+| --- | --- | --- |
+| ChatGPT | Text chats with no set limit (fair use), plus limited uploads, pictures, voice chats and deep research | Go, £7 a month |
+| Claude | Chats, web search, memory, slides, documents and sheets, up to a limit every 5 hours and every week | Pro, £18 a month |
+| Gemini | Chats, Deep Research, pictures and talking out loud, up to a limit | Google AI Plus, £4.49 a month |
+| Muse | Tasks, booking and shopping, up to a limit (18 and over) | Power, US$20 a month (Meta lists it in dollars, so check the price in the app) |
+
+-
+
 ## Claude's free plan was the surprise
 
-Anthropic now lists Claude Design, Slides and Docs on its free plan, which means you can ask for a five-slide pitch, a letter or a poster for the school fair and get an actual file back, rather than a wall of text you then have to lay out yourself. Free users also get memory and up to 5 projects. A project is a folder of chats and files Claude keeps in mind, so you stop repeating yourself. For the step-by-step on Claude's free design tools, see [five things to try with them](https://lefttoit.com/guides/claude-free-design-slides/).
+Anthropic lists Claude Design, Slides, Docs and Sheets on its free plan, which means you can ask for a five-slide pitch, a letter or a poster for the school fair and get an actual file back, rather than a wall of text you then have to lay out yourself. Free users also get memory and up to 5 projects. A project is a folder of chats and files Claude keeps in mind, so you stop repeating yourself. For the step-by-step on Claude's free design tools, see [five things to try with them](https://lefttoit.com/guides/claude-free-design-slides/).
 
-The free plan runs on Claude's everyday models. Opus, its stronger model, is paid. So is Research mode (which searches the web and writes you a report), Claude Code for building software, and Claude in Chrome, which works inside your web browser for you. Claude Pro is $20 a month ($17 a month billed yearly) plus VAT. That is listed in dollars and comes to about £19 a month (£16 billed yearly) with 20% VAT, at the 22 December 2026 exchange rate. Your card's rate may differ.
+The free plan runs on Claude's everyday models. Opus, its stronger model, is paid. So is Research mode (which searches the web and writes you a report), Claude Code for building software, and Claude in Chrome, which works inside your web browser for you. Claude Pro is £18 a month, or £180 for a year paid up front, which works out at £15 a month. Both include VAT.
 
 -
 
@@ -67,13 +84,13 @@ The free plan runs on Claude's everyday models. Opus, its stronger model, is pai
 
 Google's free plan includes Deep Research. You ask a question, and it reads web pages and writes you a report with the links, which is exactly what you want before buying a boiler or booking with a holiday company you've never heard of. Free also includes Gemini Live for talking out loud, a writing space called Canvas, and image editing.
 
-The limits bite sooner than on the paid plans, though. Google AI Plus is £4.49 a month for double the use, and AI Pro is £18.99 for four times the use and Google's stronger model.
+The limits bite sooner than on the paid plans, though. Google AI Plus is £4.49 a month for twice the free plan's use, and AI Pro is £18.99 for four times the free plan's use and Google's stronger model.
 
 -
 
 ## ChatGPT free is fine for everyday stuff
 
-Questions, emails, web search and pictures all work on the free plan, and so do limited Codex (for writing code, on desktop) and limited deep research. Wider Codex access and Dots, ChatGPT's always-on assistant, come with Plus. ChatGPT Go costs £7 a month on OpenAI's UK pricing page and Plus £20.
+The free plan has no set limit on text chats, as long as you use it fairly. It also has web search, and limited pictures, file uploads, voice chats, deep research and Codex (for writing code, on desktop). Wider Codex access and Dots, ChatGPT's always-on assistant, come with Plus. ChatGPT Go costs £7 a month on OpenAI's UK pricing page and Plus £20.
 
 -
 
@@ -81,11 +98,19 @@ Questions, emails, web search and pictures all work on the free plan, and so do 
 
 When you keep hitting the free plan's limit. That's the honest test.
 
-A few other reasons hold up. You build software, or you use an assistant for work every single day, in which case £20 is small if it saves you an hour a week. Or you want one that carries tasks on for you rather than just answering: ChatGPT's Dots and Claude's handed-off and scheduled tasks are on paid plans.
+A few other reasons hold up. You build software, or you use an assistant for work every single day, in which case about £20 is small if it saves you an hour a week. Or you want one that carries tasks on for you rather than just answering: ChatGPT's Dots and Claude's handed-off and scheduled tasks are on paid plans.
 
 There's one big exception to that last point. Meta's Muse, the assistant in WhatsApp and its own Muse app, is free in the UK (18 and over only), and can book and shop with partner retailers without a paid plan. The free allowance refills if you use it up. We've written separately about [the rules to give it before you let it pay](https://lefttoit.com/guides/muse-shopping-rules/).
 
 ## FAQ
+
+**Do you have to pay for AI apps?**
+
+No. ChatGPT, Claude, Gemini and Meta's Muse all have a free plan in the UK. Paying gets you more use and some extra features.
+
+**Do you pay for AI tools each time you use them?**
+
+Not on these free plans. When you reach a limit, you wait for it to reset or choose to pay for a plan.
 
 **Is the free version of ChatGPT, Claude or Gemini enough?**
 
@@ -101,9 +126,7 @@ Meta's Muse. It's free in the UK for people aged 18 and over, and can book and s
 
 ## What to do next
 
-[The prompt is at the top of the page](https://lefttoit.com/guides/ai-free-plans-enough/#prompt)
-
-Use the free plans of all three for two weeks on the things you actually do. If one keeps running out, the cheapest step up is Google AI Plus at £4.49 ([our guide to it](https://lefttoit.com/guides/cheapest-paid-ai-plan/) covers what it gets you). Only go to £20 when you know why you need it. The [£20 plans compared side by side](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/) show what each one adds. Ready-to-paste prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/).
+Use the free plans of ChatGPT, Claude and Gemini for two weeks on the things you actually do. If one keeps running out, the cheapest step up is Google AI Plus at £4.49 ([our guide to it](https://lefttoit.com/guides/cheapest-paid-ai-plan/) covers what it gets you). Only go to about £20 when you know why you need it. The [plans around £20 compared side by side](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/) show what each one adds. Ready-to-paste prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/).
 
 ## Ask your own assistant
 
@@ -123,7 +146,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 ## Sources
 
-Sources, checked 22 Dec 2026: [Claude pricing](https://claude.com/pricing), [exchange rate (x-rates)](https://www.x-rates.com/table/?from=USD&amount=1), [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [ChatGPT pricing (OpenAI, UK)](https://chatgpt.com/pricing), [Meta's help page on Muse plans](https://www.meta.com/help/subscriptions/1021145227643680/), Meta's newsroom post introducing Muse in the UK (November 2026).
+Sources, checked 1 January 2027: [Claude pricing](https://claude.com/pricing), [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [ChatGPT pricing (OpenAI, UK)](https://chatgpt.com/pricing), [Meta's help page on Muse plans](https://www.meta.com/help/subscriptions/1021145227643680/). Meta's newsroom post introducing Muse in the UK (November 2026) was read on 22 December 2026.
 
 More guides
 
@@ -133,7 +156,7 @@ More guides
 
 [Related Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 83**
+**Show all 84**
 
 [Guide Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
@@ -227,6 +250,8 @@ More guides
 
 [Guide Don't wait for a tax refund cheque: most must now be claimed](https://lefttoit.com/guides/tax-refund-claim-p800/)
 
+[Guide Big energy catch-up bill? Get your AI to check what you owe](https://lefttoit.com/guides/energy-catch-up-bill/)
+
 [Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
 [Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
@@ -257,7 +282,7 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
-[Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+[Guide Complaint refused? Get your AI to draft a free ombudsman case](https://lefttoit.com/guides/claim-refused-ombudsman/)
 
 [Guide Has your postcode triggered a £25 Cold Weather Payment?](https://lefttoit.com/guides/cold-weather-payment/)
 

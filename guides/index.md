@@ -46,7 +46,7 @@ Right now
 - [New to AI? ### New to AI? New to AI and not a coder? Ten everyday tasks with a sentence to copy for each, what you get free, prices and what to check.New to AI?](https://lefttoit.com/guides/new-to-ai/)
 - [10 of 13 work in the UK. Muse and Manus have free plans ### Personal AI assistants in the UK compared 13 personal AI assistants compared for the UK: Muse, Alexa+, Copilot, ChatGPT, Claude, Grok Bot, Gemini, Perplexity, Manus, Poke, Lindy and OpenClaw.Compare](https://lefttoit.com/guides/ai-assistants-compared/)
 - [AI basics ### Email access can mean sending too Is it safe to let AI read your email? What Muse, ChatGPT and Claude can see and do, the training settings and how to disconnect.AI basics](https://lefttoit.com/guides/is-it-safe-to-let-ai-read-my-email/)
-- [Which AI? ### Free AI Can Now Research, Make Slides and Even Shop via WhatsApp Claude, ChatGPT and Gemini free plans compared for UK users, December 2026: what each does free, and when paying is worth it.Which AI?](https://lefttoit.com/guides/ai-free-plans-enough/)
+- [Which AI? ### Do you have to pay for AI apps? Copy a prompt to find out You don't have to pay for AI apps. See what ChatGPT, Claude, Gemini and Muse do free in the UK.Which AI?](https://lefttoit.com/guides/ai-free-plans-enough/)
 
 **Show all 16**
 
@@ -70,7 +70,7 @@ Right now
 - [Bills ### Car insurance renewal Our Admiral link. Since 1 Jan 2022 your insurer can't charge you more to renew than a new customer buying the same way (FCA).Bills](https://lefttoit.com/guides/car-insurance-renewal/)
 - [Bills ### Let an AI assistant fill in your council tax discount form Live on your own? GOV.UK says you get 25% off council tax.Bills](https://lefttoit.com/guides/council-tax-check/)
 
-**Show all 18**
+**Show all 19**
 
 - [Bills & tax ### Find the price rises already sitting in your inbox Copy one prompt to list April 2027 price rises from your own emails.Bills & tax](https://lefttoit.com/guides/april-bill-rises/)
 - [Bills ### Universal Credit, council tax, energy bills Your assistant asks a few questions, names a free calculator GOV.UK lists and explains it while you fill it in, then lists what you could get.Bills](https://lefttoit.com/guides/benefits-grants-check/)
@@ -83,6 +83,7 @@ Right now
 - [Bills ### Let your AI assistant add up your sales before the tax deadline Sold things or did gigs for over £1,000 in a tax year? What counts, and the 31 January deadline.Bills](https://lefttoit.com/guides/side-income-tax-return/)
 - [Bills ### Some water companies won't let you switch back from a meter Water meter switch-back rules, company by company for England and Wales, checked at source 22 Dec 2026.Bills](https://lefttoit.com/guides/water-meter-switch-back/)
 - [Bills ### £100 energy payment England's £100 Household Energy Payment: who gets it, who is paid automatically.Bills](https://lefttoit.com/guides/household-energy-payment/)
+- [Bills ### Big energy catch-up bill? Get your AI to check what you owe A supplier usually can't charge for energy you used more than 12 months ago if it never billed you properly.Bills](https://lefttoit.com/guides/energy-catch-up-bill/)
 - [Bills ### Cheaper broadband on benefits Social tariffs are cheaper broadband for people on Universal Credit, Pension Credit and some other benefits.Bills](https://lefttoit.com/guides/cheaper-broadband-on-benefits/)
 - [Bills ### Can your water bill be capped? Three quick checks for WaterSure WaterSure caps water bills in England for homes with a meter, a qualifying benefit and either three children or a health condition.Bills](https://lefttoit.com/guides/watersure-water-bill-cap/)
 - [Bills & tax ### A new year money reset Four copy-and-paste prompts for a January money reset in the UK.Bills & tax](https://lefttoit.com/guides/new-year-money-reset/)
@@ -102,7 +103,7 @@ Right now
 - [Money back ### Parcel not arrived Parcel not arrived? Copy a prompt and your assistant finds the order, checks when it was due and drafts the message to the shop.Money back](https://lefttoit.com/guides/parcel-not-arrived/)
 - [Bills ### Turn a photo of your parking charge into an appeal you can send You have 28 days to appeal a private parking charge to the firm. Copy a prompt to check your deadline and draft the appeal before you pay.Bills](https://lefttoit.com/guides/private-parking-charge-appeal/)
 - [Money back ### Turn your pothole photos and receipts into a claim letter Pothole damaged your car? Copy one prompt to find who looks after the road, list your evidence and draft a claim. You check it and send it.Money back](https://lefttoit.com/guides/pothole-damage-claim/)
-- [Money back ### You may not need court to challenge a refused refund Refund or complaint refused? Copy a prompt and your assistant finds the right ombudsman, the date you can take your case there and the deadline.Money back](https://lefttoit.com/guides/claim-refused-ombudsman/)
+- [Money back ### Complaint refused? Get your AI to draft a free ombudsman case Refund or complaint refused? Copy a prompt and your assistant finds the right ombudsman, the date you can take your case there and the deadline.Money back](https://lefttoit.com/guides/claim-refused-ombudsman/)
 - [Money back ### Moved house? Your old energy firm may owe you money Moved or switched energy supplier? The old account could still hold your money.Money back](https://lefttoit.com/guides/old-energy-account-refund/)
 - [Money back ### Don't wait for a tax refund cheque HMRC no longer sends most P800 tax refunds automatically.Money back](https://lefttoit.com/guides/tax-refund-claim-p800/)
 

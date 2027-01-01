@@ -123,7 +123,7 @@ What you type into Left To It's 14 main checkers is not sent to Left To It. Ener
 ## More guides
 
 - [AI assistants compared](https://lefttoit.com/guides/ai-assistants-compared/): 13 personal AI assistants for UK users: Muse, Alexa+, Copilot, ChatGPT, Claude, Grok and more. Which work here, what they cost, what they do.
-- [Are free AI plans enough?](https://lefttoit.com/guides/ai-free-plans-enough/): Claude, ChatGPT and Gemini free plans compared for UK users, December 2026: what each does free, and when paying is worth it.
+- [Are free AI plans enough?](https://lefttoit.com/guides/ai-free-plans-enough/): You don't have to pay for AI apps. See what ChatGPT, Claude, Gemini and Muse do free in the UK, and copy a prompt that checks whether free is enough for you.
 - [April bill rises](https://lefttoit.com/guides/april-bill-rises/): Copy one prompt to list April 2027 price rises from your emails: what you pay now, the new price and the start date.
 - [Benefits and grants check](https://lefttoit.com/guides/benefits-grants-check/): Warm Home Discount: £150 off electricity (GOV.UK). Your assistant helps you check what else you could get with the calculators GOV.UK lists.
 - [Book a table](https://lefttoit.com/guides/book-a-table/): Your assistant finds three restaurants with menus and prices. You book, because OpenTable's rules don't let AI assistants use its site without permission.
@@ -135,13 +135,14 @@ What you type into Left To It's 14 main checkers is not sent to Left To It. Ener
 - [Cheaper broadband on benefits](https://lefttoit.com/guides/cheaper-broadband-on-benefits/): Cheaper broadband if you get Universal Credit, Pension Credit or some other benefits. Who can get it, December 2026 prices and how to ask.
 - [Cheapest paid AI plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/): Google AI Plus is £4.49 a month in the UK. What it adds over free, what it doesn't, and how it compares with ChatGPT Go at £7.
 - [Christmas train delays](https://lefttoit.com/guides/christmas-train-delays/): Christmas 2026 train late or cancelled? What you can claim, and when each operator starts paying.
-- [Which ombudsman?](https://lefttoit.com/guides/claim-refused-ombudsman/): Complaint refused? Copy a prompt and your assistant finds the right ombudsman, the date you can go and the deadline. You check it and send it.
+- [Which ombudsman?](https://lefttoit.com/guides/claim-refused-ombudsman/): Complaint refused, or offered less than you want? Get your assistant to find the right ombudsman and date, or to weigh up the offer. Two prompts to copy.
 - [Free Claude design and slides](https://lefttoit.com/guides/claude-free-design-slides/): Claude's free plan now makes slides, documents and designs. What the tools do, five prompts to try, and what free doesn't cover.
 - [Has your postcode triggered a £25 Cold Weather Payment?](https://lefttoit.com/guides/cold-weather-payment/): £25 for each very cold week if you get certain benefits. Check your postcode on the official site, see when it's due and what to do if it's missing.
 - [Explain a letter or bill](https://lefttoit.com/guides/confusing-letter-or-bill/): Photograph a confusing letter or bill and get it in plain English. What to cover up first, a prompt to copy, and what to check with the sender.
 - [Council tax check](https://lefttoit.com/guides/council-tax-check/): Do you get 25% off council tax if you live alone? Yes, but you have to apply (GOV.UK). Copy a prompt that fills in your council's form.
 - [Check Delay Repay](https://lefttoit.com/guides/delay-repay-monthly/): Delay Repay usually starts at 30 minutes late, or 15 with some firms including GWR. Find tickets in your email and draft claims you submit yourself.
 - [eSIM or roaming?](https://lefttoit.com/guides/do-i-need-an-esim-abroad/): A week of roaming in Japan, Australia or Thailand can cost up to £56. An Airalo 10GB eSIM is £7.50 to £12.50. Prices by UK network.
+- [Energy catch-up bill](https://lefttoit.com/guides/energy-catch-up-bill/): Big catch-up bill after estimated readings? Copy a prompt: your AI checks the 12-month rule, splits the bill and drafts a message to your supplier.
 - [Europe travel checks 2027](https://lefttoit.com/guides/europe-travel-checks-2027/): Going to Europe in 2027? Check your passport dates, the EES border checks and whether ETIAS has a start date, with one prompt for your assistant.
 - [Expiring points and vouchers](https://lefttoit.com/guides/expiring-points-vouchers/): Got gift cards for Christmas? Your AI assistant can find the emailed ones, list each expiry date shown and remind you a month before. You spend them.
 - [Flight delay claim](https://lefttoit.com/guides/flight-delay-claim/): Landed 3+ hours late, airline's fault? UK law pays £220 to £520 each (CAA). Your assistant finds the flights and prepares the claim, and you approve it.

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/energy-catch-up-bill-check/
-Updated: 2026-12-28
+Updated: 2027-01-01
 
 # Do I have to pay this energy catch-up bill?
 
-Updated 28 Dec 2026
+Updated 1 Jan 2027
 
 It checks the 12-month back-billing rule and drafts the complaint.
 
@@ -166,4 +166,6 @@ Each email is one task, with the words to paste into your AI assistant. The firs
 
 Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
-**Next:**[All skill files](https://lefttoit.com/guides/skills/)
+**Next:**[Read the guide: Big energy catch-up bill? Get your AI to check what you owe](https://lefttoit.com/guides/energy-catch-up-bill/)
+
+[All skill files](https://lefttoit.com/guides/skills/)

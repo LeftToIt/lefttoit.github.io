@@ -28,7 +28,7 @@ Match the person's real tasks to the free plans first. Suggest paying only when 
 **Claude** (claude.com/pricing, support.claude.com)
 - Free: usage limits every 5 hours and every week. Includes web search, file creation, memory, app connections, Claude Design, Slides, Docs and Sheets, and up to 5 projects.
 - Not on Free: Research, scheduled tasks, Claude Code, Claude in Chrome.
-- Pro: $20 a month, or $17 a month billed yearly ($200 up front), plus tax.
+- Pro: £18 a month, or £15 a month billed yearly (£180 up front), VAT included (checked 1 January 2027).
 
 **ChatGPT** (chatgpt.com/pricing, help.openai.com)
 - Free (£0): unlimited everyday text chats; limits on uploads, images, voice, deep research, memory and Codex. Ads may appear in some countries.

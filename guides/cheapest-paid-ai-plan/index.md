@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/cheapest-paid-ai-plan/
-Updated: 2026-12-28
+Updated: 2027-01-01
 
 Which AI? · The £4.49 plan · written with AI help
 
@@ -33,9 +33,9 @@ Open: [Muse](https://muse.ai/)
 
 If you've outgrown free AI but don't want to pay £20 a month, pick the plan that fits your day. Google AI Plus costs £4.49 a month and gives you double the free use of Gemini, plus extras in Gmail. If you already use ChatGPT every day, ChatGPT Go costs £7 a month and includes everything on the free plan, your chat history too, with more room for uploads and images and a longer memory (it may show ads).
 
-Updated 28 Dec 2026
+Updated 1 Jan 2027
 
-[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Google's prices are from its UK plans page, and ChatGPT's are from OpenAI's UK pricing page, both checked on 22 December 2026.
+[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/). Google's prices are from its UK plans page, and ChatGPT's are from OpenAI's UK pricing page, both checked on 1 January 2027.
 
 [UK prices](https://lefttoit.com/guides/cheapest-paid-ai-plan/#the-uk-price-ladder-right-now)
 
@@ -65,11 +65,11 @@ Updated 28 Dec 2026
 | --- | --- |
 | Google AI Plus | £4.49 |
 | ChatGPT Go | £7 |
+| Claude Pro | £18 (£15 a month if you pay for a year) |
 | Google AI Pro | £18.99 |
-| Claude Pro | $20 ($17 billed yearly), plus VAT: about £19 (£16 a month billed yearly) |
 | ChatGPT Plus | £20 |
 
-Claude's pricing page shows dollars, so its pound figures here are an estimate, using £0.78248 to the dollar (x-rates, 22 December 2026) and 20% VAT. Its $17 is the monthly price when you pay $200 up front for the year.
+Claude's pricing page now shows pounds with VAT included. Its £15 is the monthly price when you pay £180 up front for the year.
 
 -
 
@@ -139,17 +139,17 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 ## Sources
 
-Sources with the date checked, 22 Dec 2026: [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [ChatGPT pricing (OpenAI, UK)](https://chatgpt.com/pricing), [Claude pricing (shown in dollars)](https://claude.com/pricing), [ChatGPT Go help page](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go), [exchange rate (x-rates)](https://www.x-rates.com/table/?from=USD&amount=1).
+Sources. Prices on the first three pages were checked on 1 Jan 2027, and the rest on 22 Dec 2026: [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [ChatGPT pricing (OpenAI, UK)](https://chatgpt.com/pricing), [Claude pricing](https://claude.com/pricing), [ChatGPT Go help page](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go).
 
 More guides
 
-[Related Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Related Do you have to pay for AI apps? Copy a prompt to find out](https://lefttoit.com/guides/ai-free-plans-enough/)
 
 [Related ChatGPT, Claude or Gemini: which £20 plan, and what each leaves out](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
 [Related Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 83**
+**Show all 84**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -243,6 +243,8 @@ More guides
 
 [Guide Don't wait for a tax refund cheque: most must now be claimed](https://lefttoit.com/guides/tax-refund-claim-p800/)
 
+[Guide Big energy catch-up bill? Get your AI to check what you owe](https://lefttoit.com/guides/energy-catch-up-bill/)
+
 [Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
 [Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
@@ -273,7 +275,7 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
-[Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+[Guide Complaint refused? Get your AI to draft a free ombudsman case](https://lefttoit.com/guides/claim-refused-ombudsman/)
 
 [Guide Has your postcode triggered a £25 Cold Weather Payment?](https://lefttoit.com/guides/cold-weather-payment/)
 

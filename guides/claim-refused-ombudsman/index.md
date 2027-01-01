@@ -1,13 +1,13 @@
 Source: https://lefttoit.com/guides/claim-refused-ombudsman/
-Updated: 2026-12-29
+Updated: 2027-01-01
 
 Left To It guide · written with AI help
 
-# You may not need court to challenge a refused refund
+# Complaint refused? Get your AI to draft a free ombudsman case
 
 Find the free ombudsman route first, without missing the date it opens to you or the date it closes.
 
-Updated 29 Dec 2026
+Updated 1 Jan 2027
 
 Copy this into your AI assistant Do it once, or have it keep watching?
 
@@ -47,9 +47,13 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 **Leave out account numbers and other personal details.** The Communications Ombudsman says not to put them into public AI tools ([its advice on using AI](https://www.commsombudsman.org/advice-for-consumers/using-ai-in-your-communications-dispute), checked 23 Dec). Add them yourself when you send your case.
 
-We haven't tried this prompt yet. Check the dates it gives against the ombudsman's own page.
+We tried this prompt once, in Claude on 1 January 2027, with a made-up broadband complaint. It picked the right ombudsman, counted the 6 weeks correctly and didn't invent a last date. Still check the dates it gives against the ombudsman's own page.
+
+**Has the company offered you something?** [Ask your assistant to weigh up the offer](https://lefttoit.com/guides/claim-refused-ombudsman/#should-i-take-the-company-s-early-offer) before you say yes.
 
 [Which ombudsman takes my complaint](https://lefttoit.com/guides/claim-refused-ombudsman/#which-ombudsman-takes-my-complaint)
+
+[Should I take the](https://lefttoit.com/guides/claim-refused-ombudsman/#should-i-take-the-company-s-early-offer)
 
 [How long does an](https://lefttoit.com/guides/claim-refused-ombudsman/#how-long-does-an-ombudsman-investigation-take)
 
@@ -86,11 +90,39 @@ The problem
 | Rail company or other rail service | [Rail Ombudsman (free to use)](https://www.railombudsman.org/en) | After 40 working days, or on a final response | [Generally 12 months from the final response](https://www.railombudsman.org/en/faq) |
 | Bank, card, payments, insurance or other financial business | [Financial Ombudsman Service](https://www.financial-ombudsman.org.uk/consumers/how-to-complain) | On a final response, or after 8 weeks for most complaints and 15 days for some, such as payments and fraud | [6 months from the date on the final response](https://www.financial-ombudsman.org.uk/consumers/expect/time-limits) |
 
-Complain to the business first and give it the time shown. The money ombudsman's page says "15 days" without saying whether weekends count, so ask the business for its date.
+Complain to the business first and give it the time shown. You don't need a deadlock letter if that time has passed. The money ombudsman's page says "15 days" without saying whether weekends count, so ask the business for its date.
 
 Ofcom lists NOW, O2, Sky, SMARTY, TalkTalk, Three, Virgin Media, Vodafone and VOXI as [CISAS members](https://www.ofcom.org.uk/phones-and-broadband/service-quality/adr-schemes). It lists BT, EE, giffgaff, iD Mobile, Lebara, Lyca Mobile, Plusnet, Tesco Mobile and Utility Warehouse under the Communications Ombudsman. CISAS is an independent scheme that does the same work as an ombudsman.
 
 **Has your energy supplier gone bust?** The Energy Ombudsman may not be able to help with the old one. It [isn't accepting new complaints about PFP Energy](https://www.energyombudsman.org/raise-dispute/pfp-energy), for example. British Gas took on those customers, so complain to British Gas about its own service.
+
+-
+
+## Should I take the company's early offer?
+
+Take it if it puts the problem right and covers what you lost. **Check first: if you accept, the ombudsman may not look at your complaint.** Copy this and your assistant will set the offer beside your complaint:
+
+Copy this
+
+```
+A company has made me an offer to settle my complaint. Help me decide whether to take it. The company: [name]. What went wrong: [what happened, with dates]. What it cost me: [amounts I can prove]. What I asked for: [refund or other fix]. Their offer, word for word: [paste it, without account numbers]. Have I already gone to an ombudsman? [yes or no].
+
+First, list what I lost and can prove, what I asked for, and what the offer covers. Show the gap in pounds. Then read the offer's wording. Tell me if it says "full and final settlement" or anything else that could stop me taking this further, if it has a deadline, and if it fixes the problem or only pays me. Next, open the right ombudsman's own website and tell me what it says about early offers, what it can award, and what happens if I say no. Link each page.
+
+Give me the best reasons to accept and the best reasons to refuse, and say which looks stronger and how sure you are. Don't promise me an ombudsman would give more: it could give less. Then draft two short replies, one that accepts and one that asks for more and says why. Don't invent any fact. Don't send anything.
+```
+
+Know someone who needs this?
+
+What to know before you answer:
+
+- **Saying yes usually ends it.** The [Energy](https://www.energyombudsman.org/what-to-expect) and [Communications](https://www.commsombudsman.org/what-to-expect) Ombudsman both list cases where you agreed it was resolved and accepted an offer among those they can't look at. Both also say they can still look if the company [hasn't put things right](https://www.commsombudsman.org/faqs) or the problem comes back.
+- **You can say no to the company.** If you can't agree, go to the ombudsman on the date in the table above.
+- **A new offer may come after you go.** The company then has up to 10 working days to make you one, at both the [Energy](https://www.energyombudsman.org/facilitated-complaints-resolution) and [Communications](https://www.commsombudsman.org/facilitated-complaints-resolution) Ombudsman. They say they won't pressure you to accept. If you don't, the case carries on.
+- **Saying no is a risk too.** The ombudsman decides on the evidence, so it may award less than the offer. Payments for the trouble caused are typically £50 to £100. The Energy Ombudsman's rules also let it [close a case after investigating](https://www.energyombudsman.org/terms-of-reference/terms-of-reference-post-2015) if the company's offer is already fair.
+- **Watch the last date.** Don't let talks about an offer run past the date in the table above.
+
+We tried this prompt once, in Claude on 1 January 2027. In our made-up case, a supplier had taken £212 too much and the bank had charged £18, and the supplier offered £180 "in full and final settlement". Claude showed the offer was £50 short, explained what those words could mean and drafted both replies.
 
 -
 
@@ -122,7 +154,7 @@ It can tell the company to fix the problem, credit your account, cancel a contra
 
 ## Is the ombudsman's decision legally binding?
 
-Only if you accept it. Then the company has to do what it says: within 28 days for the [Communications](https://www.commsombudsman.org/our-process) and [Energy](https://www.energyombudsman.org/our-process) Ombudsman, or 20 working days for CISAS. For rail, you have [20 working days to accept](https://www.railombudsman.org/en/faq). With the Financial Ombudsman, [if you accept its findings, the business must follow them](https://www.financial-ombudsman.org.uk/consumers/expect).
+Only if you accept it. Then the company has to do what it says: within 28 days for the [Communications](https://www.commsombudsman.org/our-process) and [Energy](https://www.energyombudsman.org/our-process) Ombudsman, or 20 working days for CISAS. For rail, **you** have [20 working days to accept](https://www.railombudsman.org/en/faq). With the Financial Ombudsman, [if you accept its findings, the business must follow them](https://www.financial-ombudsman.org.uk/consumers/expect).
 
 -
 
@@ -169,7 +201,7 @@ You decide
 
 Look up when you first complained, then copy the prompt above. If you haven't complained yet, do that today so the clock starts.
 
-We read the phone, broadband and energy scheme pages on 29 Dec 2026. We read the advice on using AI on 23 Dec, and the other linked pages on 22 Dec.
+We read what the ombudsmen say about early offers on 1 January 2027, and the other phone, broadband and energy scheme pages on 29 Dec 2026. We read the advice on using AI on 23 Dec, and the other linked pages on 22 Dec.
 
 Written with Claude, Anthropic's AI assistant.
 
@@ -201,7 +233,7 @@ Yes. [Its FAQ](https://www.railombudsman.org/en/faq) lists strikes, penalty fare
 
 **How late can I first complain about a money matter?**
 
-Usually [within 6 years of the problem, or 3 years of knowing you had cause](https://www.financial-ombudsman.org.uk/consumers/expect/time-limits).
+Usually [within 6 years of the problem, or 3 years of knowing you had cause](https://www.financial-ombudsman.org.uk/consumers/expect/time-limits), whichever is later.
 
 **Will anything move over Christmas?**
 
@@ -215,7 +247,7 @@ More guides
 
 [Related Your Christmas return window may close before Christmas](https://lefttoit.com/guides/return-refund-deadlines/)
 
-**Show all 83**
+**Show all 84**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -223,7 +255,7 @@ More guides
 
 [Guide Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-[Guide Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Guide Do you have to pay for AI apps? Copy a prompt to find out](https://lefttoit.com/guides/ai-free-plans-enough/)
 
 [Guide Meta's free Muse assistant: three limits to know before signing up](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
 
@@ -315,6 +347,8 @@ More guides
 
 [Guide Don't wait for a tax refund cheque: most must now be claimed](https://lefttoit.com/guides/tax-refund-claim-p800/)
 
+[Guide Big energy catch-up bill? Get your AI to check what you owe](https://lefttoit.com/guides/energy-catch-up-bill/)
+
 [Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
 [Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
@@ -384,5 +418,7 @@ More guides
 Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm named here. Not financial advice. Written with AI help (Claude).
 
 **Done? Next:**[Find money you are owed](https://lefttoit.com/guides/find-money-owed/)
+
+[Big energy catch-up bill? Check it first](https://lefttoit.com/guides/energy-catch-up-bill/)
 
 Free AI file: [Complaint chaser](https://lefttoit.com/guides/skills/complaint-chaser/)

@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/complaint-chaser/
-Updated: 2026-12-28
+Updated: 2027-01-01
 
 # When can I take a complaint to the ombudsman?
 
-Updated 28 Dec 2026
+Updated 1 Jan 2027
 
 It works out the date and drafts the chase or escalation.
 
@@ -161,6 +161,6 @@ Each email is one task, with the words to paste into your AI assistant. The firs
 
 Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
-**Next:**[Read the guide: You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+**Next:**[Read the guide: Complaint refused? Get your AI to draft a free ombudsman case](https://lefttoit.com/guides/claim-refused-ombudsman/)
 
 [All skill files](https://lefttoit.com/guides/skills/)

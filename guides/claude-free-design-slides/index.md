@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/claude-free-design-slides/
-Updated: 2026-12-23
+Updated: 2027-01-01
 
 Which AI? · Claude design · written with AI help
 
@@ -23,7 +23,7 @@ Know someone who needs this?
 
 Until recently, asking an AI assistant for a flyer meant getting a block of text back and then spending twenty minutes in Word or Canva making it look like a flyer, which rather defeated the point. Anthropic, the company behind the Claude assistant, now lists its Design, Slides and Docs tools on the free plan. This article explains what they do and gives you five prompts to try them on everyday tasks.
 
-Updated 23 Dec 2026
+Updated 1 Jan 2027
 
 [Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/), so yes, it's describing itself. Features checked on Claude's pricing page on 22 December 2026.
 
@@ -99,7 +99,7 @@ A simple monthly budget document with income, bills, food, kids and savings, and
 
 ## What free doesn't cover
 
-The free plan uses Claude's everyday models, called Sonnet and Haiku, with usage limits that apply every five hours and every week. Claude Pro ($20 a month, or $17 a month billed yearly, plus VAT: about £19, or £16 a month billed yearly, at the 22 December 2026 exchange rate) adds Opus, its stronger model, plus Research mode and Claude in Chrome, which clicks around websites for you. For a flyer a month, free is plenty.
+The free plan uses Claude's everyday models, called Sonnet and Haiku, with usage limits that apply every five hours and every week. Claude Pro (£18 a month, or £180 for a year, including VAT, checked 1 January 2027) adds Opus, its stronger model, plus Research mode and Claude in Chrome, which clicks around websites for you. For a flyer a month, free is plenty.
 
 -
 
@@ -147,17 +147,17 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 ## Sources
 
-Sources, checked 22 Dec 2026: [Claude pricing](https://claude.com/pricing), [Claude Design help](https://support.claude.com/en/articles/14604416-get-started-with-claude-design), [Claude artifacts and export](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them), [ChatGPT pricing](https://chatgpt.com/pricing), [Google AI plans](https://gemini.google/gb/subscriptions/?hl=en-GB), [exchange rate (x-rates)](https://www.x-rates.com/table/?from=USD&amount=1), [Ofcom automatic compensation](https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know/), [Microsoft Copilot, November 2026 update](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395).
+Sources, checked 22 Dec 2026 (Claude's price checked again on 1 Jan 2027): [Claude pricing](https://claude.com/pricing), [Claude Design help](https://support.claude.com/en/articles/14604416-get-started-with-claude-design), [Claude artifacts and export](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them), [ChatGPT pricing](https://chatgpt.com/pricing), [Google AI plans](https://gemini.google/gb/subscriptions/?hl=en-GB), [Ofcom automatic compensation](https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know/), [Microsoft Copilot, November 2026 update](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395).
 
 More guides
 
 [Related How to Make AI Write in Your Voice (and Stop It Sounding Like a Chatbot)](https://lefttoit.com/guides/make-ai-write-in-your-voice/)
 
-[Related Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Related Do you have to pay for AI apps? Copy a prompt to find out](https://lefttoit.com/guides/ai-free-plans-enough/)
 
 [Related Bills, refunds, tax and tricky letters: 68 free instruction files for your AI](https://lefttoit.com/guides/skills/)
 
-**Show all 83**
+**Show all 84**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -251,6 +251,8 @@ More guides
 
 [Guide Don't wait for a tax refund cheque: most must now be claimed](https://lefttoit.com/guides/tax-refund-claim-p800/)
 
+[Guide Big energy catch-up bill? Get your AI to check what you owe](https://lefttoit.com/guides/energy-catch-up-bill/)
+
 [Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
 [Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
@@ -281,7 +283,7 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
-[Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+[Guide Complaint refused? Get your AI to draft a free ombudsman case](https://lefttoit.com/guides/claim-refused-ombudsman/)
 
 [Guide Has your postcode triggered a £25 Cold Weather Payment?](https://lefttoit.com/guides/cold-weather-payment/)
 

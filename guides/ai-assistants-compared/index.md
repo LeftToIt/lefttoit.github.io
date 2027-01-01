@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/ai-assistants-compared/
-Updated: 2026-12-28
+Updated: 2027-01-01
 
 Start here · Personal AI assistants compared · written with AI help (Claude)
 
@@ -73,7 +73,7 @@ Cost a month in the UK, cheapest first. [Meta, Amazon, Microsoft, OpenAI and xAI
 
 These are assistants that do tasks for you, not just chat: between them they check, book, buy and follow up. Checked 22 December 2026.
 
-Updated 28 Dec 2026
+Updated 1 Jan 2027
 
 -
 
@@ -87,7 +87,7 @@ The problem
 | Alexa+ (Amazon) | Yes, since March 2026 | Free with Prime (£8.99), or £19.99 | Books tables, orders from Amazon, runs your smart home |
 | Copilot (Microsoft) | Yes. Copilot Tasks is becoming Cowork, in preview | Free with limits; Cowork with 365 Premium, £18.99 | Drafts and sends email, manages your calendar and files, asking before sensitive actions |
 | ChatGPT Dots (OpenAI) | Yes, since 2 Dec | With Plus, £20 | Always-on assistant that carries tasks on in the background and chases goals like price-match refunds |
-| Claude Cowork (Anthropic) | Yes | With Claude Pro, $20 ($17 billed yearly), plus tax | Works through files and apps on your computer |
+| Claude Cowork (Anthropic) | Yes | With Claude Pro, £18 (£15 if you pay for a year) | Works through files and apps on your computer |
 | Claude Duet (Anthropic) | Not yet ("next") | Paid Claude plans | Checks your email and diary, picks up tasks |
 | Grok Bot (xAI) | Yes | With X Subscription Premium, US$30 plus tax | Runs scheduled tasks on its own cloud computer |
 | Gemini Task (Google) | No | Not in the UK | Background tasks, shopping and booking |
@@ -191,7 +191,7 @@ Cost Muse is free to start; most others come with a paid plan
 
 More guides
 
-[Related Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Related Do you have to pay for AI apps? Copy a prompt to find out](https://lefttoit.com/guides/ai-free-plans-enough/)
 
 [Related ChatGPT, Claude or Gemini: which £20 plan, and what each leaves out](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/)
 
@@ -199,7 +199,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 83**
+**Show all 84**
 
 [Guide Meta's free Muse assistant: three limits to know before signing up](https://lefttoit.com/guides/muse-uk-free-safe-calls/)
 
@@ -291,6 +291,8 @@ More guides
 
 [Guide Don't wait for a tax refund cheque: most must now be claimed](https://lefttoit.com/guides/tax-refund-claim-p800/)
 
+[Guide Big energy catch-up bill? Get your AI to check what you owe](https://lefttoit.com/guides/energy-catch-up-bill/)
+
 [Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
 [Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
@@ -321,7 +323,7 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
-[Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+[Guide Complaint refused? Get your AI to draft a free ombudsman case](https://lefttoit.com/guides/claim-refused-ombudsman/)
 
 [Guide Has your postcode triggered a £25 Cold Weather Payment?](https://lefttoit.com/guides/cold-weather-payment/)
 

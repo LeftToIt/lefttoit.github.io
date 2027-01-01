@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/free-ai-plan-picker/
-Updated: 2026-12-28
+Updated: 2027-01-01
 
 # Do I need to pay for an AI assistant?
 
-Updated 28 Dec 2026
+Updated 1 Jan 2027
 
 It checks whether a free plan covers what you actually do.
 
@@ -37,7 +37,7 @@ Facts to know (Left To It read these on 22 December 2026, re-read before quoting
 
 - Free: usage limits every 5 hours and every week. Includes web search, file creation, memory, app connections, Claude Design, Slides, Docs and Sheets, and up to 5 projects.
 - Not on Free: Research, scheduled tasks, Claude Code, Claude in Chrome.
-- Pro: $20 a month, or $17 a month billed yearly ($200 up front), plus tax.
+- Pro: £18 a month, or £15 a month billed yearly (£180 up front), VAT included (checked 1 January 2027).
 
 **ChatGPT** (chatgpt.com/pricing, help.openai.com)
 
@@ -108,7 +108,7 @@ Match the person's real tasks to the free plans first. Suggest paying only when 
 **Claude** (claude.com/pricing, support.claude.com)
 - Free: usage limits every 5 hours and every week. Includes web search, file creation, memory, app connections, Claude Design, Slides, Docs and Sheets, and up to 5 projects.
 - Not on Free: Research, scheduled tasks, Claude Code, Claude in Chrome.
-- Pro: $20 a month, or $17 a month billed yearly ($200 up front), plus tax.
+- Pro: £18 a month, or £15 a month billed yearly (£180 up front), VAT included (checked 1 January 2027).
 
 **ChatGPT** (chatgpt.com/pricing, help.openai.com)
 - Free (£0): unlimited everyday text chats; limits on uploads, images, voice, deep research, memory and Codex. Ads may appear in some countries.
@@ -187,6 +187,6 @@ Each email is one task, with the words to paste into your AI assistant. The firs
 
 Free, and you can stop any time. You type your email on beehiiv's page, not ours, then tap the link in the email they send.
 
-**Next:**[Read the guide: Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+**Next:**[Read the guide: Do you have to pay for AI apps? Copy a prompt to find out](https://lefttoit.com/guides/ai-free-plans-enough/)
 
 [All skill files](https://lefttoit.com/guides/skills/)

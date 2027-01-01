@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/
-Updated: 2026-12-23
+Updated: 2027-01-01
 
 Which AI? · The £20 plans · written with AI help
 
@@ -29,11 +29,11 @@ Open: [Muse](https://muse.ai/)
 
 Paste it, then change the words in [square brackets] to yours before you send.
 
-This is for people who already know the free plans won't do and want to choose one £20 plan. Every week one of these three gets called the best AI in the world by somebody, usually on the strength of a benchmark most of us will never care about, and a fortnight later it's someone else's turn. They cost about the same here: £18.99 for Gemini, £20 for ChatGPT and $20 plus tax for Claude. What differs is what each one fits around.
+This is for people who already know the free plans won't do and want to choose one £20 plan. Every week one of these three gets called the best AI in the world by somebody, usually on the strength of a benchmark most of us will never care about, and a fortnight later it's someone else's turn. They cost about the same here: £18.99 for Gemini, £20 for ChatGPT and £18 for Claude. What differs is what each one fits around.
 
-Updated 23 Dec 2026
+Updated 1 Jan 2027
 
-[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/), which is one of the three, so read the Claude section with that in mind. Prices checked on 22 December 2026, features on 23 December. None of these companies pays us anything.
+[Written with Claude, Anthropic's AI assistant](https://lefttoit.com/guides/make-ai-write-in-your-voice/), which is one of the three, so read the Claude section with that in mind. Prices checked on 1 January 2027, features on 23 December 2026. None of these companies pays us anything.
 
 [The short answer](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/#the-short-answer)
 
@@ -69,15 +69,15 @@ Claude, if it's the one you already like using and you want its stronger Opus mo
 | --- | --- | --- |
 | ChatGPT Plus | £20 | ChatGPT Pro, from £89 |
 | Google AI Pro (Gemini) | £18.99 | Google AI Ultra, from £79.99 |
-| Claude Pro | $20 ($17 billed yearly), plus tax | Claude Max, $100, and Claude Ultra, $200, plus tax |
+| Claude Pro | £18 (£15 if you pay for a year) | Claude Max, £90, and Claude Ultra, £180 |
 
-ChatGPT prices are from OpenAI's UK pricing page. Claude bills in dollars, and its $17 is the monthly price when you pay $200 up front for the year. With 20% VAT that comes to about £19 a month, or £16 billed yearly, at the 22 December 2026 exchange rate. Your card's rate may differ.
+ChatGPT prices are from OpenAI's UK pricing page. Claude's prices now show in pounds and include VAT. Its £15 is the monthly price when you pay £180 up front for the year.
 
 -
 
 ## Claude: a stronger model and more use
 
-Paying adds Opus, a stronger Claude model, and more use, plus Research mode, which searches the web and writes you a report, Claude Code for building software and Claude in Chrome, which can work inside your web browser for you. Its tools for making slides, documents and designs are free for everyone, so you don't need Pro for those. What Pro leaves out: it still has usage limits, and Anthropic's top model, Fable, costs extra. The heavier-use plans, Max ($100) and Ultra ($200), plus tax, cost far more than £20, per [Claude's pricing page](https://claude.com/pricing). [Five things to try with them on the free plan](https://lefttoit.com/guides/claude-free-design-slides/) are in our slides and designs guide.
+Paying adds Opus, a stronger Claude model, and more use, plus Research mode, which searches the web and writes you a report, Claude Code for building software and Claude in Chrome, which can work inside your web browser for you. Its tools for making slides, documents and designs are free for everyone, so you don't need Pro for those. What Pro leaves out: it still has usage limits, and Anthropic's top model, Fable, costs extra. The heavier-use plans, Max (£90) and Ultra (£180), cost far more than £20, per [Claude's pricing page](https://claude.com/pricing). [Five things to try with them on the free plan](https://lefttoit.com/guides/claude-free-design-slides/) are in our slides and designs guide.
 
 The browser tool needs care, as do all assistants that can click around for you, because a web page can hide instructions that trick an assistant into doing something you didn't ask for. In Anthropic's own testing of its 2025 trial version, 11.2% of these attacks (about 1 in 9) still worked after its defences were added ([Anthropic](https://claude.com/resources/articles/claude-for-chrome)). Its [August 2026 tests](https://claude.com/blog/claude-in-chrome-generally-available) were far better: with the latest safeguards on, none worked against Sonnet 5 or Opus 5, and 0.3% worked against Fable 5. Those are Anthropic's own tests, and no assistant is safe from every trick. So keep it away from banking and anything you can't undo.
 
@@ -119,7 +119,7 @@ Claude if you already like using it and want its stronger Opus model, more use o
 
 **How much is Claude Pro in the UK?**
 
-Claude bills in dollars: $20 a month, or $17 a month billed yearly, plus tax. With VAT that's about £19 a month, or £16 billed yearly, at the 22 December 2026 exchange rate.
+Claude Pro is £18 a month, or £180 for a year, which works out at £15 a month. VAT is included.
 
 **Do I need Claude Pro to make slides and documents?**
 
@@ -149,11 +149,11 @@ More guides
 
 [Related Live in Gmail? Google's £4.49 AI. Live in ChatGPT? Its £7 plan](https://lefttoit.com/guides/cheapest-paid-ai-plan/)
 
-[Related Free AI Can Now Research, Make Slides and Even Shop via WhatsApp](https://lefttoit.com/guides/ai-free-plans-enough/)
+[Related Do you have to pay for AI apps? Copy a prompt to find out](https://lefttoit.com/guides/ai-free-plans-enough/)
 
 [Related Personal AI assistants in the UK compared: 13 assistants, prices and what they do (December 2026)](https://lefttoit.com/guides/ai-assistants-compared/)
 
-**Show all 83**
+**Show all 84**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -247,6 +247,8 @@ More guides
 
 [Guide Don't wait for a tax refund cheque: most must now be claimed](https://lefttoit.com/guides/tax-refund-claim-p800/)
 
+[Guide Big energy catch-up bill? Get your AI to check what you owe](https://lefttoit.com/guides/energy-catch-up-bill/)
+
 [Guide Refunds, bills, bookings: 12 prompts to give Meta's Muse](https://lefttoit.com/guides/muse-menu/)
 
 [Guide From train refunds to junk mail: nine tasks for Meta's Muse](https://lefttoit.com/guides/secret-menu/)
@@ -277,7 +279,7 @@ More guides
 
 [Guide Turn your Christmas train tickets into a list of claims and deadlines](https://lefttoit.com/guides/christmas-train-delays/)
 
-[Guide You may not need court to challenge a refused refund](https://lefttoit.com/guides/claim-refused-ombudsman/)
+[Guide Complaint refused? Get your AI to draft a free ombudsman case](https://lefttoit.com/guides/claim-refused-ombudsman/)
 
 [Guide Has your postcode triggered a £25 Cold Weather Payment?](https://lefttoit.com/guides/cold-weather-payment/)
 
