@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "note": "Who people are with now: names, other spellings, host network, April rise rule and our checked plans. Used by /site/picker.js.",
  "top": [
   "ee",
@@ -644,36 +644,6 @@
      }
     },
     {
-     "id": "id-150-12",
-     "label": "150GB",
-     "sub": "£12 a month · 12 months",
-     "values": {
-      "need": 150,
-      "now": 12.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "id-175-24",
-     "label": "175GB",
-     "sub": "£12 a month · 24 months",
-     "values": {
-      "need": 175,
-      "now": 12.0,
-      "months": 24
-     }
-    },
-    {
-     "id": "id-300-24",
-     "label": "300GB",
-     "sub": "£14 a month · 24 months",
-     "values": {
-      "need": 300,
-      "now": 14.0,
-      "months": 24
-     }
-    },
-    {
      "id": "cpw-id-unl-1",
      "label": "Unlimited",
      "sub": "£14 a month · 30-day",
@@ -1280,7 +1250,7 @@
     {
      "id": "rewild-unl-24",
      "label": "Unlimited",
-     "sub": "£12.99 a month · 24 months, £14.99/mo from Apr 2027, £16.99 from Apr 2028",
+     "sub": "£12.99 a month · 24 months, £14.99/mo from Apr 2028",
      "values": {
       "need": 9999,
       "now": 12.99,
@@ -1290,7 +1260,7 @@
     {
      "id": "rewild-unl-12",
      "label": "Unlimited",
-     "sub": "£13.50 a month · 12 months, £15.50/mo from Apr 2027",
+     "sub": "£13.50 a month · 12 months, £15.50/mo from Apr 2028",
      "values": {
       "need": 9999,
       "now": 13.5,
@@ -1583,138 +1553,7 @@
    "rise": "none",
    "acct": "https://mobile.talk-home.com/",
    "help": "Your plan: Talk Home app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "th-5",
-     "label": "4GB",
-     "sub": "£5 a month · 30-day",
-     "values": {
-      "need": 4,
-      "now": 5.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "th-7-12",
-     "label": "5GB",
-     "sub": "£5 a month · 12 months",
-     "values": {
-      "need": 5,
-      "now": 5.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "th-15",
-     "label": "8GB",
-     "sub": "£8 a month · 30-day",
-     "values": {
-      "need": 8,
-      "now": 8.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "th-20-12",
-     "label": "10GB",
-     "sub": "£8 a month · 12 months",
-     "values": {
-      "need": 10,
-      "now": 8.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "th-30",
-     "label": "20GB",
-     "sub": "£10 a month · 30-day",
-     "values": {
-      "need": 20,
-      "now": 10.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "th-40-12",
-     "label": "25GB",
-     "sub": "£10 a month · 12 months",
-     "values": {
-      "need": 25,
-      "now": 10.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "th-50",
-     "label": "50GB",
-     "sub": "£15 a month · 30-day",
-     "values": {
-      "need": 50,
-      "now": 15.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "th-60-12",
-     "label": "60GB",
-     "sub": "£12 a month · 12 months",
-     "values": {
-      "need": 60,
-      "now": 12.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "th-100-xmas",
-     "label": "100GB",
-     "sub": "£10 a month · 30-day",
-     "values": {
-      "need": 100,
-      "now": 10.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "th-100",
-     "label": "100GB",
-     "sub": "£20 a month · 30-day",
-     "values": {
-      "need": 100,
-      "now": 20.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "th-120-12",
-     "label": "120GB",
-     "sub": "£15 a month · 12 months",
-     "values": {
-      "need": 120,
-      "now": 15.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "th-unl-12",
-     "label": "Unlimited",
-     "sub": "£22.50 a month · 12 months",
-     "values": {
-      "need": 9999,
-      "now": 22.5,
-      "months": 12
-     }
-    },
-    {
-     "id": "th-unl",
-     "label": "Unlimited",
-     "sub": "£25 a month · 30-day",
-     "values": {
-      "need": 9999,
-      "now": 25.0,
-      "months": 1
-     }
-    }
-   ]
+   "children": []
   },
   {
    "id": "rwg",
@@ -2008,118 +1847,7 @@
    "rise": "check",
    "acct": "https://grademobile.co.uk/",
    "help": "Your plan: Grade Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "grade-10-24",
-     "label": "10GB",
-     "sub": "£9 a month · 24 months, £11.50/mo from Apr 2027, £14 from Apr 2028",
-     "values": {
-      "need": 10,
-      "now": 9.0,
-      "months": 24
-     }
-    },
-    {
-     "id": "grade-10-12",
-     "label": "10GB",
-     "sub": "£10 a month · 12 months, £12.50/mo from Apr 2027",
-     "values": {
-      "need": 10,
-      "now": 10.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "grade-10",
-     "label": "10GB",
-     "sub": "£11 a month · 30-day, £13.50/mo from Apr 2027",
-     "values": {
-      "need": 10,
-      "now": 11.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "grade-30-24",
-     "label": "30GB",
-     "sub": "£12 a month · 24 months, £14.50/mo from Apr 2027, £17 from Apr 2028",
-     "values": {
-      "need": 30,
-      "now": 12.0,
-      "months": 24
-     }
-    },
-    {
-     "id": "grade-30-12",
-     "label": "30GB",
-     "sub": "£14 a month · 12 months, £16.50/mo from Apr 2027",
-     "values": {
-      "need": 30,
-      "now": 14.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "grade-30",
-     "label": "30GB",
-     "sub": "£15 a month · 30-day, £17.50/mo from Apr 2027",
-     "values": {
-      "need": 30,
-      "now": 15.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "grade-100-24",
-     "label": "100GB",
-     "sub": "£16 a month · 24 months, £18.50/mo from Apr 2027, £21 from Apr 2028",
-     "values": {
-      "need": 100,
-      "now": 16.0,
-      "months": 24
-     }
-    },
-    {
-     "id": "grade-100-12",
-     "label": "100GB",
-     "sub": "£17 a month · 12 months, £19.50/mo from Apr 2027",
-     "values": {
-      "need": 100,
-      "now": 17.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "grade-100",
-     "label": "100GB",
-     "sub": "£18 a month · 30-day, £20.50/mo from Apr 2027",
-     "values": {
-      "need": 100,
-      "now": 18.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "grade-unl-24",
-     "label": "Unlimited",
-     "sub": "£24 a month · 24 months, £26.50/mo from Apr 2027, £29 from Apr 2028",
-     "values": {
-      "need": 9999,
-      "now": 24.0,
-      "months": 24
-     }
-    },
-    {
-     "id": "grade-unl-12",
-     "label": "Unlimited",
-     "sub": "£25 a month · 12 months, £27.50/mo from Apr 2027",
-     "values": {
-      "need": 9999,
-      "now": 25.0,
-      "months": 12
-     }
-    }
-   ]
+   "children": []
   },
   {
    "id": "everton",

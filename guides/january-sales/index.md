@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/january-sales/
-Updated: 2026-12-29
+Updated: 2027-01-01
 
 This month · January sales · written with AI help (Claude)
 
@@ -33,7 +33,7 @@ Paste it, then change the words in [square brackets] to yours before you send.
 
 Source: [Which?, 24 November 2026](https://www.which.co.uk/policy-and-insight/article/only-one-in-five-deals-on-black-friday-at-lowest-price-of-year-which-finds-aap579s1D2Je): 250,000 daily prices on 756 products at eight UK retailers. Just 22% hit their lowest price of the year in the Black Friday 2025 sales; another 44% only matched a price from earlier in the year.
 
-Updated 29 Dec 2026
+Updated 1 Jan 2027
 
 [How do I check](https://lefttoit.com/guides/january-sales/#how-do-i-check-a-sale-price)
 
@@ -97,7 +97,7 @@ No. Any assistant that browses can do step 1. Steps 2 and 3 need one that runs d
 
 Ad
 
-Cashback sites: [Quidco](https://quidco.com/raf/357087/), or go to [quidco.com](https://www.quidco.com/) directly: join through our link and you get £10 once you've earned £5 cashback (Quidco pays the amount shown when you join), and we get a bonus too. New to TopCashback? Until 31 December, [its own sign-up page](https://www.topcashback.co.uk/inf-26sep-za/) gives new members £15 once they've spent £15 or more in one purchase through it. Takeaways don't count, and TopCashback can end it early (checked 23 Dec). It pays us nothing.
+Cashback sites: [Quidco](https://quidco.com/raf/357087/), or go to [quidco.com](https://www.quidco.com/) directly: join through our link and you get £10 once you've earned £5 cashback (Quidco pays the amount shown when you join), and we get a bonus too. New to TopCashback? Ad: [join through our link](https://www.topcashback.co.uk/ref/quantic), or [go direct](https://www.topcashback.co.uk/). Join through ours by 31 January 2027 and get £10 extra once you've earned £10 of cashback within 180 days ([its terms](https://www.topcashback.co.uk/referrals/terms/), checked 23 Dec). We get a bonus too.
 
 ## Ask your own assistant
 
@@ -305,7 +305,9 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 
 [or go to Quidco directly](https://www.quidco.com/)
 
-[TopCashback: £15 for new members](https://www.topcashback.co.uk/inf-26sep-za/)
+[TopCashback (Ad)](https://www.topcashback.co.uk/ref/quantic)
+
+[or go to TopCashback directly](https://www.topcashback.co.uk/)
 
 [Watch a price daily](https://lefttoit.com/guides/price-drop-watch/)
 

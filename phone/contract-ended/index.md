@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/phone/contract-ended/
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # My phone contract has ended. What now?
 
@@ -35,13 +35,13 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data, up to your contract length. 190 deals from 31 providers checked 30 Dec 2026.
+Cheapest deals we verified for your data, up to your contract length. 163 deals from 29 providers checked 31 Dec 2026.
 
 | Data needed | Deal | Average and actual bills | Total | Links |
 | --- | --- | --- | --- | --- |
 | 30GB | Talkmobile 30GB30-day plan | £5.95/month£5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £71.40 over 12 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) |
 
-190 deals from 31 providers checked 30 Dec 2026.
+163 deals from 29 providers checked 31 Dec 2026.
 
 **How we compare prices**
 
@@ -60,7 +60,7 @@ Switching to Vodafone or Three? New customers can get cash with our referral lin
 
 Go SIM-only: verified rolling pick 30GB, £5.95/month (offer ends 27 Jan 2027). Text **PAC to 65075** to keep your number.
 
-Checked 30 Dec 2026
+Checked 31 Dec 2026
 
 **Switch in four steps**
 
@@ -107,7 +107,7 @@ Paste this into your assistant, such as Muse (Meta’s free AI assistant):
 
 My phone contract has ended. Check my email for my end date and what I pay. Then use lefttoit.com/phone/contract-ended to find a SIM-only deal with enough data and tell me how to get my PAC code. Check in with me before you order or switch anything.
 
-Checked 30 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
+Checked 31 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
 
 **Done? Next:**[Compare SIM-only plans](https://lefttoit.com/phone/)
 

@@ -31,7 +31,9 @@ Ad [Join Muse, add code DT9RC2](https://muse.ai/join) Muse is Meta's AI assistan
 
 **Cashback 2**
 
-[TopCashback: £15 for new members](https://www.topcashback.co.uk/inf-26sep-za/) Free cashback site. Join on its own page by 31 December and spend £15 or more in one purchase through it. Takeaways don’t count, and it can end early. It pays us nothing.
+Ad [TopCashback, free cashback site](https://www.topcashback.co.uk/ref/quantic)
+
+[or go to TopCashback directly](https://www.topcashback.co.uk/) **You get £10 once you have earned £10 cashback within 180 days, if you join by 31 January 2027** with our link. Direct: nothing extra. Same price. Free cashback site. New members who join by 31 January 2027 get £10 once they’ve earned £10 cashback within 180 days; we get a bonus too. https://www.topcashback.co.uk/ref/quantic
 
 Ad [Quidco, £10 once your first £5 cashback is confirmed](https://quidco.com/raf/357087/)
 

@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 Left To It guides · written with AI help (Claude)
 
@@ -31,13 +31,13 @@ Left To It guides · written with AI help (Claude)
 
 Choose a task, copy the prompt and check the result before you act. Some sections and guides are specific to an assistant, such as Muse; use the instructions that fit your setup.
 
-Updated 31 Dec 2026
+Updated 1 Jan 2027
 
 Right now
 
 ## For this time of year
 
-- [Right now ### Is that sale price real? Your AI assistant checks before you buy Our Quidco referral link. A copy-and-paste prompt that has your AI assistant check a Boxing Day or January sale price against the last six.Right now](https://lefttoit.com/guides/january-sales/)
+- [Right now ### Is that sale price real? Your AI assistant checks before you buy Our Quidco and TopCashback referral links.Right now](https://lefttoit.com/guides/january-sales/)
 - [Right now ### Christmas train delays Christmas 2026 train late or cancelled? What you can claim, and when each operator starts paying.Right now](https://lefttoit.com/guides/christmas-train-delays/)
 - [Money back ### Turn a messy inbox into a list of vouchers left to spend Got gift cards for Christmas? Your assistant can find the emailed ones, list the expiry dates shown and remind you a month before.Money back](https://lefttoit.com/guides/expiring-points-vouchers/)
 
@@ -125,7 +125,7 @@ Right now
 
 - [Money back ### Turn a messy inbox into a list of vouchers left to spend Got gift cards for Christmas? Your assistant can find the emailed ones, list the expiry dates shown and remind you a month before.Money back](https://lefttoit.com/guides/expiring-points-vouchers/)
 - [14 days to cancel most online orders ### Price-drop watch Online, you usually have 14 days after delivery to change your mind.Secret menu 6](https://lefttoit.com/guides/price-drop-watch/)
-- [Shopping & vouchers ### Is that sale price real? Your AI assistant checks before you buy Our Quidco referral link. A copy-and-paste prompt that has your AI assistant check a Boxing Day or January sale price against the last six.Shopping & vouchers](https://lefttoit.com/guides/january-sales/)
+- [Shopping & vouchers ### Is that sale price real? Your AI assistant checks before you buy Our Quidco and TopCashback referral links.Shopping & vouchers](https://lefttoit.com/guides/january-sales/)
 - [Shopping & vouchers ### Up to about £83 in UK sign-up bonuses could still be yours UK sign-up bonuses you haven't claimed yet: up to about £83, ranked biggest first.Shopping & vouchers](https://lefttoit.com/guides/sign-up-bonuses/)
 
 **Show all 7**

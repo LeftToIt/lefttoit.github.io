@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/appliance-cost/
-Updated: 2026-12-27
+Updated: 2027-01-01
 
 # What does one use cost?
 
@@ -7,9 +7,9 @@ Example: change it to yours below
 
 Vented dryer, one full load
 
-£1.32
+£1.64
 
-5.02 kWh at 26.32p per kWh.
+5.02 kWh at 32.69p per kWh.
 
 A smaller load uses less. Tap Heat pump to compare.
 
@@ -19,7 +19,7 @@ Tap or type: the price changes.
 
 What is it?
 
-Now: £1.32 a full load
+Now: £1.64 a full load
 
 Which kind of dryer?
 
@@ -27,7 +27,7 @@ How long at 180C?
 
 Which kind of heater?
 
-Filled in: price cap average, until 31 December 2026.
+Filled in: price cap average, until 31 March 2027.
 
 The cap rate goes up to 32.69p on 1 January 2027.
 

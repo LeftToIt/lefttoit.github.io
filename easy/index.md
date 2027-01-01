@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/easy/
-Updated: 2026-12-30
+Updated: 2027-01-01
 
 # Get money back, freebies and codes in 5 minutes
 
@@ -31,12 +31,6 @@ From 15 or 30 minutes late; usually claim within 28 days
 
 [Check your train](https://lefttoit.com/delay-repay/)
 
-### New to TopCashback?
-
-£15 for new members who spend £15 through it, by 31 December. Pays us nothing.
-
-[Join for the £15](https://www.topcashback.co.uk/inf-26sep-za/)
-
 Ad
 
 ### Quidco cashback
@@ -48,6 +42,18 @@ Free to join. [How it works](https://lefttoit.com/guides/quidco-referral-code/)
 [Get it](https://quidco.com/raf/357087/)
 
 [or go to Quidco directly](https://www.quidco.com/)
+
+Ad
+
+### TopCashback
+
+£10 once you’ve earned £10 cashback
+
+New members who join by 31 January 2027 and earn it within 180 days. We get a bonus too.
+
+[Get it](https://www.topcashback.co.uk/ref/quantic)
+
+[or go to TopCashback directly](https://www.topcashback.co.uk/)
 
 ## Cash when you switch
 

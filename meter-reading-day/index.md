@@ -1,15 +1,13 @@
 Source: https://lefttoit.com/meter-reading-day/
-Updated: 2026-12-26
+Updated: 2027-01-01
 
 # Meter reading day: when to read yours
 
-Read your meter on
+Read your meter
 
-Thursday 31 December
+When your prices change
 
-Energy prices go up on 1 January. A reading helps you pay the old price for what you use before then.
-
-E.ON Next says: “from 5 days before the price cap changes to 5 days after”
+A reading helps you pay the right price for what you use before then.
 
 [Send reading](https://www.eonnext.com/dashboard/dashboard-services/meter-reading)
 
@@ -23,7 +21,7 @@ Your meter
 
 Your tariff
 
-Example: Thu 31 December
+Example: when prices change
 
 We don’t want your data: nothing you pick is sent to us. Great Britain only.
 

@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/broadband-mobile-contract-end/
-Updated: 2026-12-29
+Updated: 2027-01-01
 
 Tasks · Bills · Contract end · written with AI help (Claude)
 
@@ -53,7 +53,7 @@ When does your broadband or mobile contract end? Look for your provider's end-of
 
 Ad **[Vodafone through our link](https://aklam.io/ke1R4CuM)** [or go to Vodafone directly](https://www.vodafone.co.uk/)
 
-Updated 29 Dec 2026
+Updated 1 Jan 2027
 
 Source: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out), checked 22 Dec 2026.
 
@@ -113,7 +113,9 @@ Lightning Fibre serves parts of the South East, including Eastbourne and Hasting
 
 Yes. If your phone is paid off, [compare SIMs for an ended contract](https://lefttoit.com/phone/contract-ended/). Ask your assistant for the actual bills, average monthly cost and minimum term. Sign in or place the order yourself if your provider needs you to.
 
-**Taking a new SIM? Check cashback first. On a SIM, it can pay more than our Three or Vodafone link.** TopCashback, a free cashback site, has pages for [Three](https://www.topcashback.co.uk/three-sim-contracts/) and [Vodafone](https://www.topcashback.co.uk/vodafone-sim-only/) SIMs, and either can beat the £20 our links pay new customers. It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
+**Taking a new SIM? Check cashback first. On a SIM, it can pay more than our Three or Vodafone link.** TopCashback, a free cashback site, has pages for [Three](https://www.topcashback.co.uk/three-sim-contracts/) and [Vodafone](https://www.topcashback.co.uk/vodafone-sim-only/) SIMs, and either can beat the £20 our links pay new customers. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
+
+New to TopCashback? Ad: [join through our link](https://www.topcashback.co.uk/ref/quantic), or [go direct](https://www.topcashback.co.uk/). Join through ours by 31 January 2027 and get £10 extra once you've earned £10 of cashback within 180 days (giffgaff, SMARTY, VOXI and Lyca Mobile don't count) ([its terms](https://www.topcashback.co.uk/referrals/terms/), checked 23 Dec 2026). We get a bonus too.
 
 Ad: looking at Three for the SIM? [£20 for you on a 12 or 24-month SIM through our link](https://aklam.io/qg8821fc), or [go to Three directly](https://www.three.co.uk/). New customers; you need a PayPal or bank account for the cash, and it can't be added to an order you've already placed ([Three](https://www.three.co.uk/terms-conditions/refer-a-friend/offer), checked 23 Dec 2026).
 

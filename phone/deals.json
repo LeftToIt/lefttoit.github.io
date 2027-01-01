@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-30",
- "run": "20261231-064000-60682",
+ "checked": "2026-12-31",
+ "run": "20270101-064000-6959",
  "schema_version": 2,
- "note": "Cheapest deals we verified for your data, up to your contract length. 190 deals from 31 providers checked 30 Dec 2026.",
- "deal_count": 190,
- "list_note": "deals lists all 190 checked deals that need no cashback claim, lowest 12-month total first. winners gives the cheapest for each amount of data and contract length.",
+ "note": "Cheapest deals we verified for your data, up to your contract length. 163 deals from 29 providers checked 31 Dec 2026.",
+ "deal_count": 163,
+ "list_note": "deals lists all 163 checked deals that need no cashback claim, lowest 12-month total first. winners gives the cheapest for each amount of data and contract length.",
  "totals_note": "Every total covers the same months: 12, or 24 for a 24-month search. It counts upfront cost, starter prices ending and known price rises. first_year_pence is the 12-month total. A deal with a price of 0 and an upfront cost is paid for once: that one payment at the start covers every month of the plan. A plan shorter than that can win, because you can leave sooner; its total assumes the price stays the same. same_length is the cheapest contract of the exact length asked for, when that is not the winner.",
  "cashback_note": "The deals listed here are ranked by full bills, before any cashback. Deals that cost less only after cashback, and those where the buyer must claim it, are not in this file: use the page or its compare_sim_only_deals tool, which lists them under after_cashback with the terms when include_cashback is true.",
  "deals": [
@@ -21,7 +21,7 @@
    },
    "data_note": "1GB plan plus 2GB extra for 12 months",
    "offer_ends": "2027-01-04",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -162,7 +162,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -194,7 +194,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -243,7 +243,7 @@
    },
    "data_note": "Lebara does not name its host network. 1,000 UK minutes and texts a month",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -289,7 +289,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -336,7 +336,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -384,7 +384,7 @@
     "fixed_term": true
    },
    "price_note": "Asda says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -432,7 +432,7 @@
     "fixed_term": true
    },
    "price_note": "Asda says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -463,7 +463,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -512,7 +512,7 @@
    },
    "data_note": "Lebara does not name its host network. 1,000 UK minutes and texts a month",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -545,101 +545,6 @@
     "cashback_pence": null
    },
    "link": "https://www.lebara.co.uk/en/best-sim-only-deals.html",
-   "ad": false
-  },
-  {
-   "id": "th-5",
-   "brand": "Talk Home",
-   "network": "EE",
-   "data_gb": 4,
-   "price": 5.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "data_note": "Talk Home is giving 5GB for now, with no end date. We count its usual 4GB",
-   "checked": "2026-12-30",
-   "price_after": "No set rise",
-   "cost": {
-    "months": 12,
-    "total_pence": 6000,
-    "first_year_pence": 6000,
-    "average_pence": 500,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 500
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 12000,
-    "first_year_pence": 6000,
-    "average_pence": 500,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 500
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://mobile.talk-home.com/sim-only-deals/monthly",
-   "ad": false
-  },
-  {
-   "id": "th-7-12",
-   "brand": "Talk Home",
-   "network": "EE",
-   "data_gb": 5,
-   "price": 5.0,
-   "term_months": 12,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "data_note": "Talk Home is giving 7GB for now, with no end date. We count its usual 5GB",
-   "price_note": "Talk Home says no yearly price rises. It renews for another 12 months, and you have 14 days after that to cancel",
-   "checked": "2026-12-30",
-   "price_after": "Fixed price",
-   "cost": {
-    "months": 12,
-    "total_pence": 6000,
-    "first_year_pence": 6000,
-    "average_pence": 500,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 500
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 12000,
-    "first_year_pence": 6000,
-    "average_pence": 500,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 500
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://mobile.talk-home.com/sim-only-deals/12-month-plan",
    "ad": false
   },
   {
@@ -842,7 +747,7 @@
     "fixed_term": true
    },
    "price_note": "£3 a month for the first 3 months, then £6; Lyca says no mid-contract price increases",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "intro_price": 3.0,
    "intro_months": 3,
    "price_after": "then £6/mo",
@@ -882,7 +787,7 @@
     "fixed_term": true
    },
    "price_note": "£3 a month for the first month, then £6; Lyca says no mid-contract price increases",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "intro_price": 3.0,
    "intro_months": 1,
    "price_after": "then £6/mo",
@@ -946,7 +851,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -993,7 +898,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1049,7 +954,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -1097,7 +1002,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -1129,7 +1034,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -1214,7 +1119,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -1260,7 +1165,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1307,7 +1212,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1359,7 +1264,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1409,7 +1314,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1457,7 +1362,7 @@
     "fixed_term": true
    },
    "price_note": "Asda says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -1490,7 +1395,7 @@
     "fixed_term": true
    },
    "price_note": "£4 a month for the first 3 months, then £8; Lyca says no mid-contract price increases",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "intro_price": 4.0,
    "intro_months": 3,
    "price_after": "then £8/mo",
@@ -1538,7 +1443,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -1591,7 +1496,7 @@
    },
    "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
    "can_change": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "intro_price": 2.25,
    "intro_months": 3,
    "price_after": "then £8.95/mo; can change with notice",
@@ -1745,7 +1650,7 @@
     "fixed_term": true
    },
    "price_note": "£4 a month for the first month, then £8; Lyca says no mid-contract price increases",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "intro_price": 4.0,
    "intro_months": 1,
    "price_after": "then £8/mo",
@@ -1805,7 +1710,7 @@
    },
    "price_note": "Special Deal",
    "offer_ends": "2027-01-07",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1855,7 +1760,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1907,7 +1812,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -1954,7 +1859,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -2000,7 +1905,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -2047,7 +1952,7 @@
     "type": "none"
    },
    "price_note": "iD says no annual price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -2095,7 +2000,7 @@
     "fixed_term": true
    },
    "price_note": "no mid-contract price rises on 18-month plans",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 18,
@@ -2142,7 +2047,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -2213,101 +2118,6 @@
     "cashback_pence": null
    },
    "link": "https://smarty.co.uk/all-plans",
-   "ad": false
-  },
-  {
-   "id": "th-15",
-   "brand": "Talk Home",
-   "network": "EE",
-   "data_gb": 8,
-   "price": 8.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "data_note": "Talk Home is giving 15GB for now, with no end date. We count its usual 8GB",
-   "checked": "2026-12-30",
-   "price_after": "No set rise",
-   "cost": {
-    "months": 12,
-    "total_pence": 9600,
-    "first_year_pence": 9600,
-    "average_pence": 800,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 800
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 19200,
-    "first_year_pence": 9600,
-    "average_pence": 800,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 800
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://mobile.talk-home.com/sim-only-deals/monthly",
-   "ad": false
-  },
-  {
-   "id": "th-20-12",
-   "brand": "Talk Home",
-   "network": "EE",
-   "data_gb": 10,
-   "price": 8.0,
-   "term_months": 12,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "data_note": "Talk Home is giving 20GB for now, with no end date. We count its usual 10GB",
-   "price_note": "Talk Home says no yearly price rises. It renews for another 12 months, and you have 14 days after that to cancel",
-   "checked": "2026-12-30",
-   "price_after": "Fixed price",
-   "cost": {
-    "months": 12,
-    "total_pence": 9600,
-    "first_year_pence": 9600,
-    "average_pence": 800,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 800
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 19200,
-    "first_year_pence": 9600,
-    "average_pence": 800,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 800
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://mobile.talk-home.com/sim-only-deals/12-month-plan",
    "ad": false
   },
   {
@@ -2416,22 +2226,22 @@
     "amount": 0.48,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "£8.48/mo from Apr 2027",
    "cost": {
     "months": 12,
-    "total_pence": 9984,
-    "first_year_pence": 9984,
-    "average_pence": 832,
+    "total_pence": 10032,
+    "first_year_pence": 10032,
+    "average_pence": 836,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 800
      },
      {
-      "from_month": 5,
+      "from_month": 4,
       "through_month": 12,
       "monthly_pence": 848
      }
@@ -2440,23 +2250,23 @@
    },
    "cost_over_24_months": {
     "months": 24,
-    "total_pence": 20544,
-    "first_year_pence": 9984,
-    "average_pence": 856,
+    "total_pence": 20640,
+    "first_year_pence": 10032,
+    "average_pence": 860,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 800
      },
      {
-      "from_month": 5,
-      "through_month": 16,
+      "from_month": 4,
+      "through_month": 15,
       "monthly_pence": 848
      },
      {
-      "from_month": 17,
+      "from_month": 16,
       "through_month": 24,
       "monthly_pence": 896
      }
@@ -2478,7 +2288,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -2526,7 +2336,7 @@
    },
    "price_note": "half price for the first 3 months, for new customers online. Not if you had this number with Lyca before. Activate within 30 days of ordering or you lose the offer",
    "offer_ends": "2027-01-12",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "intro_price": 5.0,
    "intro_months": 3,
    "price_after": "then £10/mo",
@@ -2585,7 +2395,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -2637,7 +2447,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -2685,7 +2495,7 @@
     "fixed_term": true
    },
    "price_note": "£6 a month for the first 6 months, then £12; Lyca says no mid-contract price increases",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "intro_price": 6.0,
    "intro_months": 6,
    "price_after": "then £12/mo",
@@ -2724,7 +2534,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -2760,71 +2570,6 @@
    "ad": false
   },
   {
-   "id": "cpw-voda-60-12",
-   "brand": "Vodafone",
-   "seller": "Carphone Warehouse",
-   "network": "Vodafone",
-   "data_gb": 60,
-   "price": 8.0,
-   "term_months": 12,
-   "upfront": 0,
-   "rise": {
-    "type": "fixed",
-    "amount": 1.5,
-    "from": "2027-04-01"
-   },
-   "data_note": "4G only",
-   "checked": "2026-12-31",
-   "price_after": "£9.50/mo from Apr 2027",
-   "cost": {
-    "months": 12,
-    "total_pence": 10800,
-    "first_year_pence": 10800,
-    "average_pence": 900,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 800
-     },
-     {
-      "from_month": 5,
-      "through_month": 12,
-      "monthly_pence": 950
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 23400,
-    "first_year_pence": 10800,
-    "average_pence": 975,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 800
-     },
-     {
-      "from_month": 5,
-      "through_month": 16,
-      "monthly_pence": 950
-     },
-     {
-      "from_month": 17,
-      "through_month": 24,
-      "monthly_pence": 1100
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://www.carphonewarehouse.com/vodafone-sim-only-deals/deals",
-   "ad": false
-  },
-  {
    "id": "leb-30-12",
    "brand": "Lebara",
    "network": "Not stated",
@@ -2838,7 +2583,7 @@
    },
    "data_note": "Lebara does not name its host network",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -2925,6 +2670,71 @@
    "ad": false
   },
   {
+   "id": "cpw-voda-60-12",
+   "brand": "Vodafone",
+   "seller": "Carphone Warehouse",
+   "network": "Vodafone",
+   "data_gb": 60,
+   "price": 8.0,
+   "term_months": 12,
+   "upfront": 0,
+   "rise": {
+    "type": "fixed",
+    "amount": 1.5,
+    "from": "2027-04-01"
+   },
+   "data_note": "4G only",
+   "checked": "2027-01-01",
+   "price_after": "£9.50/mo from Apr 2027",
+   "cost": {
+    "months": 12,
+    "total_pence": 10950,
+    "first_year_pence": 10950,
+    "average_pence": 913,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 3,
+      "monthly_pence": 800
+     },
+     {
+      "from_month": 4,
+      "through_month": 12,
+      "monthly_pence": 950
+     }
+    ],
+    "cashback_pence": null
+   },
+   "cost_over_24_months": {
+    "months": 24,
+    "total_pence": 23700,
+    "first_year_pence": 10950,
+    "average_pence": 988,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 3,
+      "monthly_pence": 800
+     },
+     {
+      "from_month": 4,
+      "through_month": 15,
+      "monthly_pence": 950
+     },
+     {
+      "from_month": 16,
+      "through_month": 24,
+      "monthly_pence": 1100
+     }
+    ],
+    "cashback_pence": null
+   },
+   "link": "https://www.carphonewarehouse.com/vodafone-sim-only-deals/deals",
+   "ad": false
+  },
+  {
    "id": "spusu-30",
    "brand": "spusu",
    "network": "EE",
@@ -2935,7 +2745,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -2985,7 +2795,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3034,7 +2844,7 @@
    },
    "data_note": "60GB for 6 months, then 20GB",
    "offer_ends": "2027-01-21",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3082,7 +2892,7 @@
     "fixed_term": true
    },
    "price_note": "no mid-contract price rises on 18-month plans",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 18,
@@ -3129,7 +2939,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3185,7 +2995,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -3231,7 +3041,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3279,7 +3089,7 @@
    },
    "price_note": "VOXI says the price stays the same",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3328,7 +3138,7 @@
    },
    "data_note": "Lebara does not name its host network",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3414,148 +3224,6 @@
     "cashback_pence": null
    },
    "link": "https://smarty.co.uk/all-plans",
-   "ad": false
-  },
-  {
-   "id": "th-100-xmas",
-   "brand": "Talk Home",
-   "network": "EE",
-   "data_gb": 100,
-   "price": 10.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "price_note": "Christmas offer, was £20. Talk Home says it stays £10, and gives no last day to order",
-   "checked": "2026-12-30",
-   "price_after": "No set rise",
-   "cost": {
-    "months": 12,
-    "total_pence": 12000,
-    "first_year_pence": 12000,
-    "average_pence": 1000,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 1000
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 24000,
-    "first_year_pence": 12000,
-    "average_pence": 1000,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 1000
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://mobile.talk-home.com/dashboard/order-sim/st14/details?plan=324",
-   "ad": false
-  },
-  {
-   "id": "th-30",
-   "brand": "Talk Home",
-   "network": "EE",
-   "data_gb": 20,
-   "price": 10.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "data_note": "Talk Home is giving 30GB for now, with no end date. We count its usual 20GB",
-   "checked": "2026-12-30",
-   "price_after": "No set rise",
-   "cost": {
-    "months": 12,
-    "total_pence": 12000,
-    "first_year_pence": 12000,
-    "average_pence": 1000,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 1000
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 24000,
-    "first_year_pence": 12000,
-    "average_pence": 1000,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 1000
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://mobile.talk-home.com/sim-only-deals/monthly",
-   "ad": false
-  },
-  {
-   "id": "th-40-12",
-   "brand": "Talk Home",
-   "network": "EE",
-   "data_gb": 25,
-   "price": 10.0,
-   "term_months": 12,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "data_note": "Talk Home is giving 40GB for now, with no end date. We count its usual 25GB",
-   "price_note": "Talk Home says no yearly price rises. It renews for another 12 months, and you have 14 days after that to cancel",
-   "checked": "2026-12-30",
-   "price_after": "Fixed price",
-   "cost": {
-    "months": 12,
-    "total_pence": 12000,
-    "first_year_pence": 12000,
-    "average_pence": 1000,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 1000
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 24000,
-    "first_year_pence": 12000,
-    "average_pence": 1000,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 1000
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://mobile.talk-home.com/sim-only-deals/12-month-plan",
    "ad": false
   },
   {
@@ -3712,7 +3380,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -3813,7 +3481,7 @@
    },
    "price_note": "half price for the first 3 months (then £11.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
    "can_change": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "intro_price": 5.97,
    "intro_months": 3,
    "price_after": "then £11.95/mo; can change with notice",
@@ -3873,7 +3541,7 @@
     "fixed_term": true
    },
    "price_note": "£6 a month for the first 3 months, then £12; Lyca says no mid-contract price increases",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "intro_price": 6.0,
    "intro_months": 3,
    "price_after": "then £12/mo",
@@ -3921,50 +3589,6 @@
    "ad": false
   },
   {
-   "id": "grade-10-24",
-   "brand": "Grade Mobile",
-   "network": "EE",
-   "data_gb": 10,
-   "price": 9.0,
-   "term_months": 24,
-   "upfront": 0,
-   "rise": {
-    "type": "fixed",
-    "amount": 2.5,
-    "from": "2027-04-01"
-   },
-   "price_note": "Grade’s terms put the price up £2.50 each April; its plan page doesn’t say so",
-   "checked": "2026-12-30",
-   "price_after": "£11.50/mo from Apr 2027, £14 from Apr 2028",
-   "cost": {
-    "months": 24,
-    "total_pence": 28600,
-    "first_year_pence": 12800,
-    "average_pence": 1192,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 900
-     },
-     {
-      "from_month": 5,
-      "through_month": 16,
-      "monthly_pence": 1150
-     },
-     {
-      "from_month": 17,
-      "through_month": 24,
-      "monthly_pence": 1400
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://grademobile.co.uk/sim-offers",
-   "ad": false
-  },
-  {
    "id": "moz-80-24",
    "brand": "Mozillion",
    "network": "EE",
@@ -3976,7 +3600,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -4010,27 +3634,27 @@
     "from": "2027-04-01"
    },
    "data_note": "Speeds up to 100Mbps",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "£11.90/mo from Apr 2027, £13.80 from Apr 2028",
    "cost": {
     "months": 24,
-    "total_pence": 29320,
-    "first_year_pence": 13520,
-    "average_pence": 1222,
+    "total_pence": 29700,
+    "first_year_pence": 13710,
+    "average_pence": 1238,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 1000
      },
      {
-      "from_month": 5,
-      "through_month": 16,
+      "from_month": 4,
+      "through_month": 15,
       "monthly_pence": 1190
      },
      {
-      "from_month": 17,
+      "from_month": 16,
       "through_month": 24,
       "monthly_pence": 1380
      }
@@ -4053,22 +3677,22 @@
     "amount": 0.66,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "£11.66/mo from Apr 2027",
    "cost": {
     "months": 12,
-    "total_pence": 13728,
-    "first_year_pence": 13728,
-    "average_pence": 1144,
+    "total_pence": 13794,
+    "first_year_pence": 13794,
+    "average_pence": 1150,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 1100
      },
      {
-      "from_month": 5,
+      "from_month": 4,
       "through_month": 12,
       "monthly_pence": 1166
      }
@@ -4077,23 +3701,23 @@
    },
    "cost_over_24_months": {
     "months": 24,
-    "total_pence": 28248,
-    "first_year_pence": 13728,
-    "average_pence": 1177,
+    "total_pence": 28380,
+    "first_year_pence": 13794,
+    "average_pence": 1183,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 1100
      },
      {
-      "from_month": 5,
-      "through_month": 16,
+      "from_month": 4,
+      "through_month": 15,
       "monthly_pence": 1166
      },
      {
-      "from_month": 17,
+      "from_month": 16,
       "through_month": 24,
       "monthly_pence": 1232
      }
@@ -4115,7 +3739,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -4151,70 +3775,6 @@
    "ad": false
   },
   {
-   "id": "grade-10-12",
-   "brand": "Grade Mobile",
-   "network": "EE",
-   "data_gb": 10,
-   "price": 10.0,
-   "term_months": 12,
-   "upfront": 0,
-   "rise": {
-    "type": "fixed",
-    "amount": 2.5,
-    "from": "2027-04-01"
-   },
-   "price_note": "Grade’s terms put the price up £2.50 each April; its plan page doesn’t say so",
-   "checked": "2026-12-30",
-   "price_after": "£12.50/mo from Apr 2027",
-   "cost": {
-    "months": 12,
-    "total_pence": 14000,
-    "first_year_pence": 14000,
-    "average_pence": 1167,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1000
-     },
-     {
-      "from_month": 5,
-      "through_month": 12,
-      "monthly_pence": 1250
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 31000,
-    "first_year_pence": 14000,
-    "average_pence": 1292,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1000
-     },
-     {
-      "from_month": 5,
-      "through_month": 16,
-      "monthly_pence": 1250
-     },
-     {
-      "from_month": 17,
-      "through_month": 24,
-      "monthly_pence": 1500
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://grademobile.co.uk/sim-offers",
-   "ad": false
-  },
-  {
    "id": "moz-80-1",
    "brand": "Mozillion",
    "network": "EE",
@@ -4226,7 +3786,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -4278,7 +3838,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -4328,7 +3888,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -4375,7 +3935,7 @@
     "type": "none"
    },
    "price_note": "Kindly says no yearly price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -4423,7 +3983,7 @@
     "fixed_term": true
    },
    "price_note": "no mid-contract price rises on 18-month plans",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 18,
@@ -4459,87 +4019,6 @@
    "ad": false
   },
   {
-   "id": "id-150-12",
-   "brand": "iD Mobile",
-   "network": "Three",
-   "data_gb": 150,
-   "price": 12.0,
-   "term_months": 12,
-   "upfront": 0,
-   "rise": {
-    "type": "none",
-    "fixed_term": true
-   },
-   "price_note": "iD says no annual price rises",
-   "checked": "2026-12-30",
-   "price_after": "Fixed price",
-   "cost": {
-    "months": 12,
-    "total_pence": 14400,
-    "first_year_pence": 14400,
-    "average_pence": 1200,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 1200
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 28800,
-    "first_year_pence": 14400,
-    "average_pence": 1200,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 1200
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://www.idmobile.co.uk/sim-only-deals",
-   "ad": false
-  },
-  {
-   "id": "id-175-24",
-   "brand": "iD Mobile",
-   "network": "Three",
-   "data_gb": 175,
-   "price": 12.0,
-   "term_months": 24,
-   "upfront": 0,
-   "rise": {
-    "type": "none",
-    "fixed_term": true
-   },
-   "price_note": "iD says no annual price rises",
-   "checked": "2026-12-30",
-   "price_after": "Fixed price",
-   "cost": {
-    "months": 24,
-    "total_pence": 28800,
-    "first_year_pence": 14400,
-    "average_pence": 1200,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 1200
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://www.idmobile.co.uk/sim-only-deals",
-   "ad": false
-  },
-  {
    "id": "lyca-120-24",
    "brand": "Lyca Mobile",
    "network": "EE",
@@ -4552,7 +4031,7 @@
     "fixed_term": true
    },
    "price_note": "£8 a month for the first 6 months, then £16; Lyca says no mid-contract price increases",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "intro_price": 8.0,
    "intro_months": 6,
    "price_after": "then £16/mo",
@@ -4590,7 +4069,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -4637,7 +4116,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -4669,7 +4148,7 @@
     "type": "none"
    },
    "price_note": "VOXI says the price stays the same",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -4702,53 +4181,6 @@
     "cashback_pence": null
    },
    "link": "https://www.voxi.co.uk/sim-only-plans",
-   "ad": false
-  },
-  {
-   "id": "th-60-12",
-   "brand": "Talk Home",
-   "network": "EE",
-   "data_gb": 60,
-   "price": 12.0,
-   "term_months": 12,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "price_note": "Talk Home says no yearly price rises. It renews for another 12 months, and you have 14 days after that to cancel",
-   "checked": "2026-12-30",
-   "price_after": "Fixed price",
-   "cost": {
-    "months": 12,
-    "total_pence": 14400,
-    "first_year_pence": 14400,
-    "average_pence": 1200,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 1200
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 28800,
-    "first_year_pence": 14400,
-    "average_pence": 1200,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 1200
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://mobile.talk-home.com/sim-only-deals/12-month-plan",
    "ad": false
   },
   {
@@ -4856,7 +4288,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -4905,27 +4337,27 @@
     "amount": 2.5,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "£13.50/mo from Apr 2027, £16 from Apr 2028",
    "cost": {
     "months": 24,
-    "total_pence": 33400,
-    "first_year_pence": 15200,
-    "average_pence": 1392,
+    "total_pence": 33900,
+    "first_year_pence": 15450,
+    "average_pence": 1413,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 1100
      },
      {
-      "from_month": 5,
-      "through_month": 16,
+      "from_month": 4,
+      "through_month": 15,
       "monthly_pence": 1350
      },
      {
-      "from_month": 17,
+      "from_month": 16,
       "through_month": 24,
       "monthly_pence": 1600
      }
@@ -4933,70 +4365,6 @@
     "cashback_pence": null
    },
    "link": "https://www.carphonewarehouse.com/vodafone-sim-only-deals/deals",
-   "ad": false
-  },
-  {
-   "id": "grade-10",
-   "brand": "Grade Mobile",
-   "network": "EE",
-   "data_gb": 10,
-   "price": 11.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "fixed",
-    "amount": 2.5,
-    "from": "2027-04-01"
-   },
-   "price_note": "Grade’s terms put the price up £2.50 each April; its plan page doesn’t say so",
-   "checked": "2026-12-30",
-   "price_after": "£13.50/mo from Apr 2027",
-   "cost": {
-    "months": 12,
-    "total_pence": 15200,
-    "first_year_pence": 15200,
-    "average_pence": 1267,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1100
-     },
-     {
-      "from_month": 5,
-      "through_month": 12,
-      "monthly_pence": 1350
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 33400,
-    "first_year_pence": 15200,
-    "average_pence": 1392,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1100
-     },
-     {
-      "from_month": 5,
-      "through_month": 16,
-      "monthly_pence": 1350
-     },
-     {
-      "from_month": 17,
-      "through_month": 24,
-      "monthly_pence": 1600
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://grademobile.co.uk/sim-offers",
    "ad": false
   },
   {
@@ -5012,7 +4380,7 @@
    },
    "price_note": "Special Deal",
    "offer_ends": "2027-01-07",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -5059,7 +4427,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -5095,6 +4463,103 @@
    "ad": false
   },
   {
+   "id": "rewild-unl-24",
+   "brand": "Rewild Mobile",
+   "network": "Not stated",
+   "networks": [],
+   "data_gb": 9999,
+   "price": 12.99,
+   "term_months": 24,
+   "upfront": 0,
+   "rise": {
+    "type": "fixed",
+    "amount": 2.0,
+    "from": "2028-04-01",
+    "join_year_after": true
+   },
+   "price_note": "Rewild does not name its host network",
+   "checked": "2027-01-01",
+   "price_after": "£14.99/mo from Apr 2028",
+   "cost": {
+    "months": 24,
+    "total_pence": 32976,
+    "first_year_pence": 15588,
+    "average_pence": 1374,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 15,
+      "monthly_pence": 1299
+     },
+     {
+      "from_month": 16,
+      "through_month": 24,
+      "monthly_pence": 1499
+     }
+    ],
+    "cashback_pence": null
+   },
+   "link": "https://rewildmobile.com/price-list",
+   "ad": false
+  },
+  {
+   "id": "rewild-unl-12",
+   "brand": "Rewild Mobile",
+   "network": "Not stated",
+   "networks": [],
+   "data_gb": 9999,
+   "price": 13.5,
+   "term_months": 12,
+   "upfront": 0,
+   "rise": {
+    "type": "fixed",
+    "amount": 2.0,
+    "from": "2028-04-01",
+    "join_year_after": true
+   },
+   "price_note": "Rewild does not name its host network",
+   "checked": "2027-01-01",
+   "price_after": "£15.50/mo from Apr 2028",
+   "cost": {
+    "months": 12,
+    "total_pence": 16200,
+    "first_year_pence": 16200,
+    "average_pence": 1350,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 12,
+      "monthly_pence": 1350
+     }
+    ],
+    "cashback_pence": null
+   },
+   "cost_over_24_months": {
+    "months": 24,
+    "total_pence": 34200,
+    "first_year_pence": 16200,
+    "average_pence": 1425,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 15,
+      "monthly_pence": 1350
+     },
+     {
+      "from_month": 16,
+      "through_month": 24,
+      "monthly_pence": 1550
+     }
+    ],
+    "cashback_pence": null
+   },
+   "link": "https://rewildmobile.com/price-list",
+   "ad": false
+  },
+  {
    "id": "lyca-unl-24",
    "brand": "Lyca Mobile",
    "network": "EE",
@@ -5107,7 +4572,7 @@
     "fixed_term": true
    },
    "price_note": "£9 a month for the first 6 months, then £18; Lyca says no mid-contract price increases",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "intro_price": 9.0,
    "intro_months": 6,
    "price_after": "then £18/mo",
@@ -5148,7 +4613,7 @@
    },
    "data_note": "Lebara does not name its host network",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -5231,50 +4696,6 @@
    "ad": false
   },
   {
-   "id": "grade-30-24",
-   "brand": "Grade Mobile",
-   "network": "EE",
-   "data_gb": 30,
-   "price": 12.0,
-   "term_months": 24,
-   "upfront": 0,
-   "rise": {
-    "type": "fixed",
-    "amount": 2.5,
-    "from": "2027-04-01"
-   },
-   "price_note": "Grade’s terms put the price up £2.50 each April; its plan page doesn’t say so",
-   "checked": "2026-12-30",
-   "price_after": "£14.50/mo from Apr 2027, £17 from Apr 2028",
-   "cost": {
-    "months": 24,
-    "total_pence": 35800,
-    "first_year_pence": 16400,
-    "average_pence": 1492,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1200
-     },
-     {
-      "from_month": 5,
-      "through_month": 16,
-      "monthly_pence": 1450
-     },
-     {
-      "from_month": 17,
-      "through_month": 24,
-      "monthly_pence": 1700
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://grademobile.co.uk/sim-offers",
-   "ad": false
-  },
-  {
    "id": "talk-200-12",
    "brand": "Talkmobile",
    "network": "Vodafone",
@@ -5292,7 +4713,7 @@
    },
    "price_note": "Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
    "can_change": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise; can change with notice",
    "cost": {
     "months": 12,
@@ -5328,39 +4749,6 @@
    "ad": false
   },
   {
-   "id": "id-300-24",
-   "brand": "iD Mobile",
-   "network": "Three",
-   "data_gb": 300,
-   "price": 14.0,
-   "term_months": 24,
-   "upfront": 0,
-   "rise": {
-    "type": "none",
-    "fixed_term": true
-   },
-   "price_note": "iD says no annual price rises",
-   "checked": "2026-12-30",
-   "price_after": "Fixed price",
-   "cost": {
-    "months": 24,
-    "total_pence": 33600,
-    "first_year_pence": 16800,
-    "average_pence": 1400,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 1400
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://www.idmobile.co.uk/sim-only-deals",
-   "ad": false
-  },
-  {
    "id": "cpw-id-unl-1",
    "brand": "iD Mobile",
    "seller": "Carphone Warehouse",
@@ -5372,7 +4760,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -5420,7 +4808,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -5502,52 +4890,6 @@
    "ad": false
   },
   {
-   "id": "rewild-unl-24",
-   "brand": "Rewild Mobile",
-   "network": "Not stated",
-   "networks": [],
-   "data_gb": 9999,
-   "price": 12.99,
-   "term_months": 24,
-   "upfront": 0,
-   "rise": {
-    "type": "fixed",
-    "amount": 2.0,
-    "from": "2027-04-01",
-    "join_year_after": true
-   },
-   "price_note": "Rewild does not name its host network",
-   "checked": "2026-12-31",
-   "price_after": "£14.99/mo from Apr 2027, £16.99 from Apr 2028",
-   "cost": {
-    "months": 24,
-    "total_pence": 36776,
-    "first_year_pence": 17188,
-    "average_pence": 1532,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1299
-     },
-     {
-      "from_month": 5,
-      "through_month": 16,
-      "monthly_pence": 1499
-     },
-     {
-      "from_month": 17,
-      "through_month": 24,
-      "monthly_pence": 1699
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://rewildmobile.com/price-list",
-   "ad": false
-  },
-  {
    "id": "cpw-voda-200-24",
    "brand": "Vodafone",
    "seller": "Carphone Warehouse",
@@ -5561,27 +4903,27 @@
     "amount": 2.5,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "£15.50/mo from Apr 2027, £18 from Apr 2028",
    "cost": {
     "months": 24,
-    "total_pence": 38200,
-    "first_year_pence": 17600,
-    "average_pence": 1592,
+    "total_pence": 38700,
+    "first_year_pence": 17850,
+    "average_pence": 1613,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 1300
      },
      {
-      "from_month": 5,
-      "through_month": 16,
+      "from_month": 4,
+      "through_month": 15,
       "monthly_pence": 1550
      },
      {
-      "from_month": 17,
+      "from_month": 16,
       "through_month": 24,
       "monthly_pence": 1800
      }
@@ -5589,72 +4931,6 @@
     "cashback_pence": null
    },
    "link": "https://www.carphonewarehouse.com/vodafone-sim-only-deals/deals",
-   "ad": false
-  },
-  {
-   "id": "rewild-unl-12",
-   "brand": "Rewild Mobile",
-   "network": "Not stated",
-   "networks": [],
-   "data_gb": 9999,
-   "price": 13.5,
-   "term_months": 12,
-   "upfront": 0,
-   "rise": {
-    "type": "fixed",
-    "amount": 2.0,
-    "from": "2027-04-01",
-    "join_year_after": true
-   },
-   "price_note": "Rewild does not name its host network",
-   "checked": "2026-12-31",
-   "price_after": "£15.50/mo from Apr 2027",
-   "cost": {
-    "months": 12,
-    "total_pence": 17800,
-    "first_year_pence": 17800,
-    "average_pence": 1483,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1350
-     },
-     {
-      "from_month": 5,
-      "through_month": 12,
-      "monthly_pence": 1550
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 38000,
-    "first_year_pence": 17800,
-    "average_pence": 1583,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1350
-     },
-     {
-      "from_month": 5,
-      "through_month": 16,
-      "monthly_pence": 1550
-     },
-     {
-      "from_month": 17,
-      "through_month": 24,
-      "monthly_pence": 1750
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://rewildmobile.com/price-list",
    "ad": false
   },
   {
@@ -5669,7 +4945,7 @@
     "type": "none"
    },
    "price_note": "Needs a Revolut account",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -5719,7 +4995,7 @@
    "data_note": "100GB plan with an unlimited data boost for the 18 months; join by 15 Jan 2027",
    "price_note": "no mid-contract price rises on 18-month plans",
    "offer_ends": "2027-01-15",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 18,
@@ -5771,7 +5047,7 @@
    },
    "price_note": "Winter Sale price",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -5817,7 +5093,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -5865,7 +5141,7 @@
     "type": "none",
     "fixed_term": true
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -5896,7 +5172,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -5944,7 +5220,7 @@
    },
    "price_note": "VOXI says the price stays the same",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -5993,7 +5269,7 @@
    },
    "data_note": "Lebara does not name its host network",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -6026,99 +5302,6 @@
     "cashback_pence": null
    },
    "link": "https://www.lebara.co.uk/en/best-sim-only-deals.html",
-   "ad": false
-  },
-  {
-   "id": "th-50",
-   "brand": "Talk Home",
-   "network": "EE",
-   "data_gb": 50,
-   "price": 15.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "checked": "2026-12-30",
-   "price_after": "No set rise",
-   "cost": {
-    "months": 12,
-    "total_pence": 18000,
-    "first_year_pence": 18000,
-    "average_pence": 1500,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 1500
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 36000,
-    "first_year_pence": 18000,
-    "average_pence": 1500,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 1500
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://mobile.talk-home.com/sim-only-deals/monthly",
-   "ad": false
-  },
-  {
-   "id": "th-120-12",
-   "brand": "Talk Home",
-   "network": "EE",
-   "data_gb": 120,
-   "price": 15.0,
-   "term_months": 12,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "price_note": "Talk Home says no yearly price rises. It renews for another 12 months, and you have 14 days after that to cancel",
-   "checked": "2026-12-30",
-   "price_after": "Fixed price",
-   "cost": {
-    "months": 12,
-    "total_pence": 18000,
-    "first_year_pence": 18000,
-    "average_pence": 1500,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 1500
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 36000,
-    "first_year_pence": 18000,
-    "average_pence": 1500,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 1500
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://mobile.talk-home.com/sim-only-deals/12-month-plan",
    "ad": false
   },
   {
@@ -6373,22 +5556,22 @@
     "amount": 0.9,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "£15.90/mo from Apr 2027",
    "cost": {
     "months": 12,
-    "total_pence": 18720,
-    "first_year_pence": 18720,
-    "average_pence": 1560,
+    "total_pence": 18810,
+    "first_year_pence": 18810,
+    "average_pence": 1568,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 1500
      },
      {
-      "from_month": 5,
+      "from_month": 4,
       "through_month": 12,
       "monthly_pence": 1590
      }
@@ -6397,23 +5580,23 @@
    },
    "cost_over_24_months": {
     "months": 24,
-    "total_pence": 38520,
-    "first_year_pence": 18720,
-    "average_pence": 1605,
+    "total_pence": 38700,
+    "first_year_pence": 18810,
+    "average_pence": 1613,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 1500
      },
      {
-      "from_month": 5,
-      "through_month": 16,
+      "from_month": 4,
+      "through_month": 15,
       "monthly_pence": 1590
      },
      {
-      "from_month": 17,
+      "from_month": 16,
       "through_month": 24,
       "monthly_pence": 1680
      }
@@ -6421,134 +5604,6 @@
     "cashback_pence": null
    },
    "link": "https://www.tescomobile.com/shop/sim-only",
-   "ad": false
-  },
-  {
-   "id": "cpw-voda-200-12",
-   "brand": "Vodafone",
-   "seller": "Carphone Warehouse",
-   "network": "Vodafone",
-   "data_gb": 200,
-   "price": 14.0,
-   "term_months": 12,
-   "upfront": 0,
-   "rise": {
-    "type": "fixed",
-    "amount": 2.5,
-    "from": "2027-04-01"
-   },
-   "checked": "2026-12-31",
-   "price_after": "£16.50/mo from Apr 2027",
-   "cost": {
-    "months": 12,
-    "total_pence": 18800,
-    "first_year_pence": 18800,
-    "average_pence": 1567,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1400
-     },
-     {
-      "from_month": 5,
-      "through_month": 12,
-      "monthly_pence": 1650
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 40600,
-    "first_year_pence": 18800,
-    "average_pence": 1692,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1400
-     },
-     {
-      "from_month": 5,
-      "through_month": 16,
-      "monthly_pence": 1650
-     },
-     {
-      "from_month": 17,
-      "through_month": 24,
-      "monthly_pence": 1900
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://www.carphonewarehouse.com/vodafone-sim-only-deals/deals",
-   "ad": false
-  },
-  {
-   "id": "grade-30-12",
-   "brand": "Grade Mobile",
-   "network": "EE",
-   "data_gb": 30,
-   "price": 14.0,
-   "term_months": 12,
-   "upfront": 0,
-   "rise": {
-    "type": "fixed",
-    "amount": 2.5,
-    "from": "2027-04-01"
-   },
-   "price_note": "Grade’s terms put the price up £2.50 each April; its plan page doesn’t say so",
-   "checked": "2026-12-30",
-   "price_after": "£16.50/mo from Apr 2027",
-   "cost": {
-    "months": 12,
-    "total_pence": 18800,
-    "first_year_pence": 18800,
-    "average_pence": 1567,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1400
-     },
-     {
-      "from_month": 5,
-      "through_month": 12,
-      "monthly_pence": 1650
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 40600,
-    "first_year_pence": 18800,
-    "average_pence": 1692,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1400
-     },
-     {
-      "from_month": 5,
-      "through_month": 16,
-      "monthly_pence": 1650
-     },
-     {
-      "from_month": 17,
-      "through_month": 24,
-      "monthly_pence": 1900
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://grademobile.co.uk/sim-offers",
    "ad": false
   },
   {
@@ -6564,7 +5619,7 @@
     "fixed_term": true
    },
    "price_note": "£9 a month for the first 3 months, then £18; Lyca says no mid-contract price increases",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "intro_price": 9.0,
    "intro_months": 3,
    "price_after": "then £18/mo",
@@ -6612,6 +5667,70 @@
    "ad": false
   },
   {
+   "id": "cpw-voda-200-12",
+   "brand": "Vodafone",
+   "seller": "Carphone Warehouse",
+   "network": "Vodafone",
+   "data_gb": 200,
+   "price": 14.0,
+   "term_months": 12,
+   "upfront": 0,
+   "rise": {
+    "type": "fixed",
+    "amount": 2.5,
+    "from": "2027-04-01"
+   },
+   "checked": "2027-01-01",
+   "price_after": "£16.50/mo from Apr 2027",
+   "cost": {
+    "months": 12,
+    "total_pence": 19050,
+    "first_year_pence": 19050,
+    "average_pence": 1588,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 3,
+      "monthly_pence": 1400
+     },
+     {
+      "from_month": 4,
+      "through_month": 12,
+      "monthly_pence": 1650
+     }
+    ],
+    "cashback_pence": null
+   },
+   "cost_over_24_months": {
+    "months": 24,
+    "total_pence": 41100,
+    "first_year_pence": 19050,
+    "average_pence": 1713,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 3,
+      "monthly_pence": 1400
+     },
+     {
+      "from_month": 4,
+      "through_month": 15,
+      "monthly_pence": 1650
+     },
+     {
+      "from_month": 16,
+      "through_month": 24,
+      "monthly_pence": 1900
+     }
+    ],
+    "cashback_pence": null
+   },
+   "link": "https://www.carphonewarehouse.com/vodafone-sim-only-deals/deals",
+   "ad": false
+  },
+  {
    "id": "kindly-20",
    "brand": "Kindly Mobile",
    "network": "O2",
@@ -6623,7 +5742,7 @@
     "type": "none"
    },
    "price_note": "Kindly says no yearly price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -6673,7 +5792,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -6720,7 +5839,7 @@
     "type": "none"
    },
    "price_note": "eSIM only, so your phone must support it",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -6769,27 +5888,27 @@
     "from": "2027-04-01"
    },
    "data_note": "Speeds up to 100Mbps",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "£17.30/mo from Apr 2027, £19.60 from Apr 2028",
    "cost": {
     "months": 24,
-    "total_pence": 42440,
-    "first_year_pence": 19840,
-    "average_pence": 1768,
+    "total_pence": 42900,
+    "first_year_pence": 20070,
+    "average_pence": 1788,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 1500
      },
      {
-      "from_month": 5,
-      "through_month": 16,
+      "from_month": 4,
+      "through_month": 15,
       "monthly_pence": 1730
      },
      {
-      "from_month": 17,
+      "from_month": 16,
       "through_month": 24,
       "monthly_pence": 1960
      }
@@ -6797,133 +5916,6 @@
     "cashback_pence": null
    },
    "link": "https://www.three.co.uk/shop/sim-only/pay-monthly",
-   "ad": false
-  },
-  {
-   "id": "grade-30",
-   "brand": "Grade Mobile",
-   "network": "EE",
-   "data_gb": 30,
-   "price": 15.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "fixed",
-    "amount": 2.5,
-    "from": "2027-04-01"
-   },
-   "price_note": "Grade’s terms put the price up £2.50 each April; its plan page doesn’t say so",
-   "checked": "2026-12-30",
-   "price_after": "£17.50/mo from Apr 2027",
-   "cost": {
-    "months": 12,
-    "total_pence": 20000,
-    "first_year_pence": 20000,
-    "average_pence": 1667,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1500
-     },
-     {
-      "from_month": 5,
-      "through_month": 12,
-      "monthly_pence": 1750
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 43000,
-    "first_year_pence": 20000,
-    "average_pence": 1792,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1500
-     },
-     {
-      "from_month": 5,
-      "through_month": 16,
-      "monthly_pence": 1750
-     },
-     {
-      "from_month": 17,
-      "through_month": 24,
-      "monthly_pence": 2000
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://grademobile.co.uk/sim-offers",
-   "ad": false
-  },
-  {
-   "id": "tesco-45-12",
-   "brand": "Tesco Mobile",
-   "network": "O2",
-   "data_gb": 45,
-   "price": 16.25,
-   "term_months": 12,
-   "upfront": 0,
-   "rise": {
-    "type": "fixed",
-    "amount": 0.97,
-    "from": "2027-04-01"
-   },
-   "checked": "2026-12-31",
-   "price_after": "£17.22/mo from Apr 2027",
-   "cost": {
-    "months": 12,
-    "total_pence": 20276,
-    "first_year_pence": 20276,
-    "average_pence": 1690,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1625
-     },
-     {
-      "from_month": 5,
-      "through_month": 12,
-      "monthly_pence": 1722
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 41716,
-    "first_year_pence": 20276,
-    "average_pence": 1738,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1625
-     },
-     {
-      "from_month": 5,
-      "through_month": 16,
-      "monthly_pence": 1722
-     },
-     {
-      "from_month": 17,
-      "through_month": 24,
-      "monthly_pence": 1819
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://www.tescomobile.com/shop/sim-only",
    "ad": false
   },
   {
@@ -6941,7 +5933,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -6977,6 +5969,69 @@
    "ad": false
   },
   {
+   "id": "tesco-45-12",
+   "brand": "Tesco Mobile",
+   "network": "O2",
+   "data_gb": 45,
+   "price": 16.25,
+   "term_months": 12,
+   "upfront": 0,
+   "rise": {
+    "type": "fixed",
+    "amount": 0.97,
+    "from": "2027-04-01"
+   },
+   "checked": "2027-01-01",
+   "price_after": "£17.22/mo from Apr 2027",
+   "cost": {
+    "months": 12,
+    "total_pence": 20373,
+    "first_year_pence": 20373,
+    "average_pence": 1698,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 3,
+      "monthly_pence": 1625
+     },
+     {
+      "from_month": 4,
+      "through_month": 12,
+      "monthly_pence": 1722
+     }
+    ],
+    "cashback_pence": null
+   },
+   "cost_over_24_months": {
+    "months": 24,
+    "total_pence": 41910,
+    "first_year_pence": 20373,
+    "average_pence": 1746,
+    "upfront_pence": 0,
+    "bills": [
+     {
+      "from_month": 1,
+      "through_month": 3,
+      "monthly_pence": 1625
+     },
+     {
+      "from_month": 4,
+      "through_month": 15,
+      "monthly_pence": 1722
+     },
+     {
+      "from_month": 16,
+      "through_month": 24,
+      "monthly_pence": 1819
+     }
+    ],
+    "cashback_pence": null
+   },
+   "link": "https://www.tescomobile.com/shop/sim-only",
+   "ad": false
+  },
+  {
    "id": "cf-unl",
    "brand": "Community Fibre Mobile",
    "network": "Three",
@@ -6988,7 +6043,7 @@
     "type": "none"
    },
    "price_note": "eSIM only, so your phone must support it. You must be 18 or over",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -7130,50 +6185,6 @@
    "ad": false
   },
   {
-   "id": "grade-100-24",
-   "brand": "Grade Mobile",
-   "network": "EE",
-   "data_gb": 100,
-   "price": 16.0,
-   "term_months": 24,
-   "upfront": 0,
-   "rise": {
-    "type": "fixed",
-    "amount": 2.5,
-    "from": "2027-04-01"
-   },
-   "price_note": "Grade’s terms put the price up £2.50 each April; its plan page doesn’t say so",
-   "checked": "2026-12-30",
-   "price_after": "£18.50/mo from Apr 2027, £21 from Apr 2028",
-   "cost": {
-    "months": 24,
-    "total_pence": 45400,
-    "first_year_pence": 21200,
-    "average_pence": 1892,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1600
-     },
-     {
-      "from_month": 5,
-      "through_month": 16,
-      "monthly_pence": 1850
-     },
-     {
-      "from_month": 17,
-      "through_month": 24,
-      "monthly_pence": 2100
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://grademobile.co.uk/sim-offers",
-   "ad": false
-  },
-  {
    "id": "leb-100-12",
    "brand": "Lebara",
    "network": "Not stated",
@@ -7187,7 +6198,7 @@
    },
    "data_note": "Lebara does not name its host network",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -7235,22 +6246,22 @@
     "amount": 1.05,
     "from": "2027-04-01"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "£18.55/mo from Apr 2027",
    "cost": {
     "months": 12,
-    "total_pence": 21840,
-    "first_year_pence": 21840,
-    "average_pence": 1820,
+    "total_pence": 21945,
+    "first_year_pence": 21945,
+    "average_pence": 1829,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 1750
      },
      {
-      "from_month": 5,
+      "from_month": 4,
       "through_month": 12,
       "monthly_pence": 1855
      }
@@ -7259,23 +6270,23 @@
    },
    "cost_over_24_months": {
     "months": 24,
-    "total_pence": 44940,
-    "first_year_pence": 21840,
-    "average_pence": 1873,
+    "total_pence": 45150,
+    "first_year_pence": 21945,
+    "average_pence": 1881,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 1750
      },
      {
-      "from_month": 5,
-      "through_month": 16,
+      "from_month": 4,
+      "through_month": 15,
       "monthly_pence": 1855
      },
      {
-      "from_month": 17,
+      "from_month": 16,
       "through_month": 24,
       "monthly_pence": 1960
      }
@@ -7299,27 +6310,27 @@
     "from": "2027-03-31"
    },
    "data_note": "Speeds up to 100Mbps",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "£19.50/mo from 31 Mar 2027, £22 from 31 Mar 2028",
    "cost": {
     "months": 24,
-    "total_pence": 47800,
-    "first_year_pence": 22400,
-    "average_pence": 1992,
+    "total_pence": 48300,
+    "first_year_pence": 22650,
+    "average_pence": 2013,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 1700
      },
      {
-      "from_month": 5,
-      "through_month": 16,
+      "from_month": 4,
+      "through_month": 15,
       "monthly_pence": 1950
      },
      {
-      "from_month": 17,
+      "from_month": 16,
       "through_month": 24,
       "monthly_pence": 2200
      }
@@ -7327,70 +6338,6 @@
     "cashback_pence": null
    },
    "link": "https://ee.co.uk/mobile/sim-only-deals",
-   "ad": false
-  },
-  {
-   "id": "grade-100-12",
-   "brand": "Grade Mobile",
-   "network": "EE",
-   "data_gb": 100,
-   "price": 17.0,
-   "term_months": 12,
-   "upfront": 0,
-   "rise": {
-    "type": "fixed",
-    "amount": 2.5,
-    "from": "2027-04-01"
-   },
-   "price_note": "Grade’s terms put the price up £2.50 each April; its plan page doesn’t say so",
-   "checked": "2026-12-30",
-   "price_after": "£19.50/mo from Apr 2027",
-   "cost": {
-    "months": 12,
-    "total_pence": 22400,
-    "first_year_pence": 22400,
-    "average_pence": 1867,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1700
-     },
-     {
-      "from_month": 5,
-      "through_month": 12,
-      "monthly_pence": 1950
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 47800,
-    "first_year_pence": 22400,
-    "average_pence": 1992,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1700
-     },
-     {
-      "from_month": 5,
-      "through_month": 16,
-      "monthly_pence": 1950
-     },
-     {
-      "from_month": 17,
-      "through_month": 24,
-      "monthly_pence": 2200
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://grademobile.co.uk/sim-offers",
    "ad": false
   },
   {
@@ -7405,7 +6352,7 @@
     "type": "none"
    },
    "price_note": "Kindly says no yearly price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -7453,7 +6400,7 @@
     "fixed_term": true
    },
    "price_note": "£11 a month for the first 3 months, then £22; Lyca says no mid-contract price increases",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "intro_price": 11.0,
    "intro_months": 3,
    "price_after": "then £22/mo",
@@ -7501,70 +6448,6 @@
    "ad": false
   },
   {
-   "id": "grade-100",
-   "brand": "Grade Mobile",
-   "network": "EE",
-   "data_gb": 100,
-   "price": 18.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "fixed",
-    "amount": 2.5,
-    "from": "2027-04-01"
-   },
-   "price_note": "Grade’s terms put the price up £2.50 each April; its plan page doesn’t say so",
-   "checked": "2026-12-30",
-   "price_after": "£20.50/mo from Apr 2027",
-   "cost": {
-    "months": 12,
-    "total_pence": 23600,
-    "first_year_pence": 23600,
-    "average_pence": 1967,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1800
-     },
-     {
-      "from_month": 5,
-      "through_month": 12,
-      "monthly_pence": 2050
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 50200,
-    "first_year_pence": 23600,
-    "average_pence": 2092,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 1800
-     },
-     {
-      "from_month": 5,
-      "through_month": 16,
-      "monthly_pence": 2050
-     },
-     {
-      "from_month": 17,
-      "through_month": 24,
-      "monthly_pence": 2300
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://grademobile.co.uk/sim-offers",
-   "ad": false
-  },
-  {
    "id": "giffgaff-100",
    "brand": "giffgaff",
    "network": "O2",
@@ -7575,7 +6458,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -7623,7 +6506,7 @@
     "fixed_term": true
    },
    "price_note": "no mid-contract price rises on 18-month plans",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 18,
@@ -7669,7 +6552,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -7716,7 +6599,7 @@
     "type": "none"
    },
    "price_note": "VOXI says the price stays the same",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -7765,7 +6648,7 @@
    },
    "data_note": "Lebara does not name its host network",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -7798,52 +6681,6 @@
     "cashback_pence": null
    },
    "link": "https://www.lebara.co.uk/en/best-sim-only-deals.html",
-   "ad": false
-  },
-  {
-   "id": "th-100",
-   "brand": "Talk Home",
-   "network": "EE",
-   "data_gb": 100,
-   "price": 20.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "checked": "2026-12-30",
-   "price_after": "No set rise",
-   "cost": {
-    "months": 12,
-    "total_pence": 24000,
-    "first_year_pence": 24000,
-    "average_pence": 2000,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 2000
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 48000,
-    "first_year_pence": 24000,
-    "average_pence": 2000,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 2000
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://mobile.talk-home.com/sim-only-deals/monthly",
    "ad": false
   },
   {
@@ -8051,7 +6888,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -8148,27 +6985,27 @@
     "from": "2027-04-01"
    },
    "data_note": "Speeds up to 100Mbps",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "£22.30/mo from Apr 2027, £24.60 from Apr 2028",
    "cost": {
     "months": 24,
-    "total_pence": 54440,
-    "first_year_pence": 25840,
-    "average_pence": 2268,
+    "total_pence": 54900,
+    "first_year_pence": 26070,
+    "average_pence": 2288,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 2000
      },
      {
-      "from_month": 5,
-      "through_month": 16,
+      "from_month": 4,
+      "through_month": 15,
       "monthly_pence": 2230
      },
      {
-      "from_month": 17,
+      "from_month": 16,
       "through_month": 24,
       "monthly_pence": 2460
      }
@@ -8196,23 +7033,23 @@
    "price_after": "£22.49/mo from Apr 2027, £24.99 from Apr 2028",
    "cost": {
     "months": 24,
-    "total_pence": 54976,
-    "first_year_pence": 25988,
-    "average_pence": 2291,
+    "total_pence": 55476,
+    "first_year_pence": 26238,
+    "average_pence": 2312,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 1999
      },
      {
-      "from_month": 5,
-      "through_month": 16,
+      "from_month": 4,
+      "through_month": 15,
       "monthly_pence": 2249
      },
      {
-      "from_month": 17,
+      "from_month": 16,
       "through_month": 24,
       "monthly_pence": 2499
      }
@@ -8235,7 +7072,7 @@
    },
    "price_note": "half price for the first 3 months, for new customers online. Not if you had this number with Lyca before. Activate within 30 days of ordering or you lose the offer",
    "offer_ends": "2027-01-12",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "intro_price": 12.5,
    "intro_months": 3,
    "price_after": "then £25/mo",
@@ -8296,7 +7133,7 @@
    },
    "data_note": "Lebara does not name its host network",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -8332,53 +7169,6 @@
    "ad": false
   },
   {
-   "id": "th-unl-12",
-   "brand": "Talk Home",
-   "network": "EE",
-   "data_gb": 9999,
-   "price": 22.5,
-   "term_months": 12,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "price_note": "Talk Home says no yearly price rises. It renews for another 12 months, and you have 14 days after that to cancel",
-   "checked": "2026-12-30",
-   "price_after": "Fixed price",
-   "cost": {
-    "months": 12,
-    "total_pence": 27000,
-    "first_year_pence": 27000,
-    "average_pence": 2250,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 2250
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 54000,
-    "first_year_pence": 27000,
-    "average_pence": 2250,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 2250
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://mobile.talk-home.com/sim-only-deals/12-month-plan",
-   "ad": false
-  },
-  {
    "id": "vodafone-unl-24",
    "brand": "Vodafone",
    "network": "Vodafone",
@@ -8396,23 +7186,23 @@
    "price_after": "£25.50/mo from Apr 2027, £28 from Apr 2028",
    "cost": {
     "months": 24,
-    "total_pence": 62200,
-    "first_year_pence": 29600,
-    "average_pence": 2592,
+    "total_pence": 62700,
+    "first_year_pence": 29850,
+    "average_pence": 2613,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 2300
      },
      {
-      "from_month": 5,
-      "through_month": 16,
+      "from_month": 4,
+      "through_month": 15,
       "monthly_pence": 2550
      },
      {
-      "from_month": 17,
+      "from_month": 16,
       "through_month": 24,
       "monthly_pence": 2800
      }
@@ -8440,23 +7230,23 @@
    "price_after": "£25.50/mo from Apr 2027, £28 from Apr 2028",
    "cost": {
     "months": 24,
-    "total_pence": 62200,
-    "first_year_pence": 29600,
-    "average_pence": 2592,
+    "total_pence": 62700,
+    "first_year_pence": 29850,
+    "average_pence": 2613,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 2300
      },
      {
-      "from_month": 5,
-      "through_month": 16,
+      "from_month": 4,
+      "through_month": 15,
       "monthly_pence": 2550
      },
      {
-      "from_month": 17,
+      "from_month": 16,
       "through_month": 24,
       "monthly_pence": 2800
      }
@@ -8479,27 +7269,27 @@
     "amount": 2.5,
     "from": "2027-03-31"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "£25.50/mo from 31 Mar 2027, £28 from 31 Mar 2028",
    "cost": {
     "months": 24,
-    "total_pence": 62200,
-    "first_year_pence": 29600,
-    "average_pence": 2592,
+    "total_pence": 62700,
+    "first_year_pence": 29850,
+    "average_pence": 2613,
     "upfront_pence": 0,
     "bills": [
      {
       "from_month": 1,
-      "through_month": 4,
+      "through_month": 3,
       "monthly_pence": 2300
      },
      {
-      "from_month": 5,
-      "through_month": 16,
+      "from_month": 4,
+      "through_month": 15,
       "monthly_pence": 2550
      },
      {
-      "from_month": 17,
+      "from_month": 16,
       "through_month": 24,
       "monthly_pence": 2800
      }
@@ -8520,7 +7310,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -8567,7 +7357,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -8614,7 +7404,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 12,
@@ -8661,7 +7451,7 @@
     "type": "none"
    },
    "price_note": "Mozillion says no mid-contract price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "Fixed price",
    "cost": {
     "months": 24,
@@ -8695,7 +7485,7 @@
    },
    "data_note": "Lebara does not name its host network",
    "price_note": "Lebara says no annual price rises",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -8728,52 +7518,6 @@
     "cashback_pence": null
    },
    "link": "https://www.lebara.co.uk/en/best-sim-only-deals.html",
-   "ad": false
-  },
-  {
-   "id": "th-unl",
-   "brand": "Talk Home",
-   "network": "EE",
-   "data_gb": 9999,
-   "price": 25.0,
-   "term_months": 1,
-   "upfront": 0,
-   "rise": {
-    "type": "none"
-   },
-   "checked": "2026-12-30",
-   "price_after": "No set rise",
-   "cost": {
-    "months": 12,
-    "total_pence": 30000,
-    "first_year_pence": 30000,
-    "average_pence": 2500,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 12,
-      "monthly_pence": 2500
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 60000,
-    "first_year_pence": 30000,
-    "average_pence": 2500,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 24,
-      "monthly_pence": 2500
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://mobile.talk-home.com/sim-only-deals/monthly",
    "ad": false
   },
   {
@@ -8919,50 +7663,6 @@
    "ad": false
   },
   {
-   "id": "grade-unl-24",
-   "brand": "Grade Mobile",
-   "network": "EE",
-   "data_gb": 9999,
-   "price": 24.0,
-   "term_months": 24,
-   "upfront": 0,
-   "rise": {
-    "type": "fixed",
-    "amount": 2.5,
-    "from": "2027-04-01"
-   },
-   "price_note": "Grade’s terms put the price up £2.50 each April; its plan page doesn’t say so",
-   "checked": "2026-12-30",
-   "price_after": "£26.50/mo from Apr 2027, £29 from Apr 2028",
-   "cost": {
-    "months": 24,
-    "total_pence": 64600,
-    "first_year_pence": 30800,
-    "average_pence": 2692,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 2400
-     },
-     {
-      "from_month": 5,
-      "through_month": 16,
-      "monthly_pence": 2650
-     },
-     {
-      "from_month": 17,
-      "through_month": 24,
-      "monthly_pence": 2900
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://grademobile.co.uk/sim-offers",
-   "ad": false
-  },
-  {
    "id": "kcom-unl",
    "brand": "KCOM",
    "network": "Not stated",
@@ -8976,7 +7676,7 @@
    },
    "data_note": "KCOM does not name its host network",
    "price_note": "eSIM only, so your phone must support it. UK use only, no roaming",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -9012,70 +7712,6 @@
    "ad": false
   },
   {
-   "id": "grade-unl-12",
-   "brand": "Grade Mobile",
-   "network": "EE",
-   "data_gb": 9999,
-   "price": 25.0,
-   "term_months": 12,
-   "upfront": 0,
-   "rise": {
-    "type": "fixed",
-    "amount": 2.5,
-    "from": "2027-04-01"
-   },
-   "price_note": "Grade’s terms put the price up £2.50 each April; its plan page doesn’t say so",
-   "checked": "2026-12-30",
-   "price_after": "£27.50/mo from Apr 2027",
-   "cost": {
-    "months": 12,
-    "total_pence": 32000,
-    "first_year_pence": 32000,
-    "average_pence": 2667,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 2500
-     },
-     {
-      "from_month": 5,
-      "through_month": 12,
-      "monthly_pence": 2750
-     }
-    ],
-    "cashback_pence": null
-   },
-   "cost_over_24_months": {
-    "months": 24,
-    "total_pence": 67000,
-    "first_year_pence": 32000,
-    "average_pence": 2792,
-    "upfront_pence": 0,
-    "bills": [
-     {
-      "from_month": 1,
-      "through_month": 4,
-      "monthly_pence": 2500
-     },
-     {
-      "from_month": 5,
-      "through_month": 16,
-      "monthly_pence": 2750
-     },
-     {
-      "from_month": 17,
-      "through_month": 24,
-      "monthly_pence": 3000
-     }
-    ],
-    "cashback_pence": null
-   },
-   "link": "https://grademobile.co.uk/sim-offers",
-   "ad": false
-  },
-  {
    "id": "voxi-unl",
    "brand": "VOXI",
    "network": "Vodafone",
@@ -9088,7 +7724,7 @@
    },
    "price_note": "VOXI says the price stays the same",
    "offer_ends": "2027-01-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -9134,7 +7770,7 @@
    "rise": {
     "type": "none"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "price_after": "No set rise",
    "cost": {
     "months": 12,
@@ -9236,7 +7872,7 @@
     "rise": {
      "type": "none"
     },
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -9292,7 +7928,7 @@
     },
     "data_note": "Lebara does not name its host network. 1,000 UK minutes and texts a month",
     "price_note": "Lebara says no annual price rises",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "price_after": "Fixed price",
     "cost": {
      "months": 12,
@@ -9348,7 +7984,7 @@
     },
     "data_note": "Lebara does not name its host network. 1,000 UK minutes and texts a month",
     "price_note": "Lebara says no annual price rises",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "price_after": "Fixed price",
     "cost": {
      "months": 12,
@@ -9396,7 +8032,7 @@
      "fixed_term": true
     },
     "price_note": "£3 a month for the first 3 months, then £6; Lyca says no mid-contract price increases",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "intro_price": 3.0,
     "intro_months": 3,
     "price_after": "then £6/mo",
@@ -9447,7 +8083,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -9502,7 +8138,7 @@
      "fixed_term": true
     },
     "price_note": "£3 a month for the first month, then £6; Lyca says no mid-contract price increases",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "intro_price": 3.0,
     "intro_months": 1,
     "price_after": "then £6/mo",
@@ -9569,7 +8205,7 @@
      "fixed_term": true
     },
     "price_note": "£3 a month for the first 3 months, then £6; Lyca says no mid-contract price increases",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "intro_price": 3.0,
     "intro_months": 3,
     "price_after": "then £6/mo",
@@ -9620,7 +8256,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -9679,7 +8315,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -9735,7 +8371,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "price_after": "Fixed price",
     "cost": {
      "months": 12,
@@ -9794,7 +8430,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -9842,7 +8478,7 @@
      "fixed_term": true
     },
     "price_note": "£4 a month for the first 3 months, then £8; Lyca says no mid-contract price increases",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "intro_price": 4.0,
     "intro_months": 3,
     "price_after": "then £8/mo",
@@ -9893,7 +8529,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -9952,7 +8588,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -10008,7 +8644,7 @@
      "type": "none",
      "fixed_term": true
     },
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "price_after": "Fixed price",
     "cost": {
      "months": 12,
@@ -10067,7 +8703,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -10115,7 +8751,7 @@
      "fixed_term": true
     },
     "price_note": "£4 a month for the first 3 months, then £8; Lyca says no mid-contract price increases",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "intro_price": 4.0,
     "intro_months": 3,
     "price_after": "then £8/mo",
@@ -10166,7 +8802,7 @@
     },
     "price_note": "Winter Sale price",
     "offer_ends": "2027-01-27",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -10226,7 +8862,7 @@
     },
     "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
     "can_change": true,
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "intro_price": 2.25,
     "intro_months": 3,
     "price_after": "then £8.95/mo; can change with notice",
@@ -10298,7 +8934,7 @@
     },
     "price_note": "£2.25 a month for the first 3 months (then £8.95 a month). Talkmobile’s terms let it change charges during the contract; if a change leaves you worse off, you can usually leave without an exit fee",
     "can_change": true,
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "intro_price": 2.25,
     "intro_months": 3,
     "price_after": "then £8.95/mo; can change with notice",
@@ -10358,7 +8994,7 @@
      "fixed_term": true
     },
     "price_note": "£6 a month for the first 6 months, then £12; Lyca says no mid-contract price increases",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "intro_price": 6.0,
     "intro_months": 6,
     "price_after": "then £12/mo",
@@ -10404,7 +9040,7 @@
     "rise": {
      "type": "none"
     },
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "price_after": "No set rise",
     "cost": {
      "months": 12,
@@ -10444,101 +9080,62 @@
    "need_gb": 9999,
    "term_months": 12,
    "compared_over_months": 12,
-   "total_pence": 16800,
+   "total_pence": 16200,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=9999&term=12",
    "deal": {
-    "id": "cpw-id-unl-1",
-    "brand": "iD Mobile",
-    "seller": "Carphone Warehouse",
-    "network": "Three",
+    "id": "rewild-unl-12",
+    "brand": "Rewild Mobile",
+    "network": "Not stated",
+    "networks": [],
     "data_gb": 9999,
-    "price": 14.0,
-    "term_months": 1,
-    "upfront": 0,
-    "rise": {
-     "type": "none"
-    },
-    "checked": "2026-12-31",
-    "price_after": "No set rise",
-    "cost": {
-     "months": 12,
-     "total_pence": 16800,
-     "first_year_pence": 16800,
-     "average_pence": 1400,
-     "upfront_pence": 0,
-     "bills": [
-      {
-       "from_month": 1,
-       "through_month": 12,
-       "monthly_pence": 1400
-      }
-     ],
-     "cashback_pence": null
-    },
-    "cost_over_24_months": {
-     "months": 24,
-     "total_pence": 33600,
-     "first_year_pence": 16800,
-     "average_pence": 1400,
-     "upfront_pence": 0,
-     "bills": [
-      {
-       "from_month": 1,
-       "through_month": 24,
-       "monthly_pence": 1400
-      }
-     ],
-     "cashback_pence": null
-    },
-    "link": "https://www.carphonewarehouse.com/id-sim-only-deals/deals",
-    "ad": false
-   },
-   "same_length": {
-    "id": "cpw-id-unl-12",
-    "brand": "iD Mobile",
-    "seller": "Carphone Warehouse",
-    "network": "Three",
-    "data_gb": 9999,
-    "price": 14.0,
+    "price": 13.5,
     "term_months": 12,
     "upfront": 0,
     "rise": {
-     "type": "none",
-     "fixed_term": true
+     "type": "fixed",
+     "amount": 2.0,
+     "from": "2028-04-01",
+     "join_year_after": true
     },
-    "checked": "2026-12-31",
-    "price_after": "Fixed price",
+    "price_note": "Rewild does not name its host network",
+    "checked": "2027-01-01",
+    "price_after": "£15.50/mo from Apr 2028",
     "cost": {
      "months": 12,
-     "total_pence": 16800,
-     "first_year_pence": 16800,
-     "average_pence": 1400,
+     "total_pence": 16200,
+     "first_year_pence": 16200,
+     "average_pence": 1350,
      "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
        "through_month": 12,
-       "monthly_pence": 1400
+       "monthly_pence": 1350
       }
      ],
      "cashback_pence": null
     },
     "cost_over_24_months": {
      "months": 24,
-     "total_pence": 33600,
-     "first_year_pence": 16800,
-     "average_pence": 1400,
+     "total_pence": 34200,
+     "first_year_pence": 16200,
+     "average_pence": 1425,
      "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
+       "through_month": 15,
+       "monthly_pence": 1350
+      },
+      {
+       "from_month": 16,
        "through_month": 24,
-       "monthly_pence": 1400
+       "monthly_pence": 1550
       }
      ],
      "cashback_pence": null
     },
-    "link": "https://www.carphonewarehouse.com/id-sim-only-deals/deals",
+    "link": "https://rewildmobile.com/price-list",
     "ad": false
    }
   },
@@ -10546,86 +9143,47 @@
    "need_gb": 9999,
    "term_months": 24,
    "compared_over_months": 24,
-   "total_pence": 33600,
+   "total_pence": 32976,
    "open_on_lefttoit": "https://lefttoit.com/phone/#need=9999&term=24",
    "deal": {
-    "id": "cpw-id-unl-1",
-    "brand": "iD Mobile",
-    "seller": "Carphone Warehouse",
-    "network": "Three",
+    "id": "rewild-unl-24",
+    "brand": "Rewild Mobile",
+    "network": "Not stated",
+    "networks": [],
     "data_gb": 9999,
-    "price": 14.0,
-    "term_months": 1,
-    "upfront": 0,
-    "rise": {
-     "type": "none"
-    },
-    "checked": "2026-12-31",
-    "price_after": "No set rise",
-    "cost": {
-     "months": 12,
-     "total_pence": 16800,
-     "first_year_pence": 16800,
-     "average_pence": 1400,
-     "upfront_pence": 0,
-     "bills": [
-      {
-       "from_month": 1,
-       "through_month": 12,
-       "monthly_pence": 1400
-      }
-     ],
-     "cashback_pence": null
-    },
-    "cost_over_24_months": {
-     "months": 24,
-     "total_pence": 33600,
-     "first_year_pence": 16800,
-     "average_pence": 1400,
-     "upfront_pence": 0,
-     "bills": [
-      {
-       "from_month": 1,
-       "through_month": 24,
-       "monthly_pence": 1400
-      }
-     ],
-     "cashback_pence": null
-    },
-    "link": "https://www.carphonewarehouse.com/id-sim-only-deals/deals",
-    "ad": false
-   },
-   "same_length": {
-    "id": "cpw-id-unl-24",
-    "brand": "iD Mobile",
-    "seller": "Carphone Warehouse",
-    "network": "Three",
-    "data_gb": 9999,
-    "price": 15.0,
+    "price": 12.99,
     "term_months": 24,
     "upfront": 0,
     "rise": {
-     "type": "none",
-     "fixed_term": true
+     "type": "fixed",
+     "amount": 2.0,
+     "from": "2028-04-01",
+     "join_year_after": true
     },
-    "checked": "2026-12-31",
-    "price_after": "Fixed price",
+    "price_note": "Rewild does not name its host network",
+    "checked": "2027-01-01",
+    "price_after": "£14.99/mo from Apr 2028",
     "cost": {
      "months": 24,
-     "total_pence": 36000,
-     "first_year_pence": 18000,
-     "average_pence": 1500,
+     "total_pence": 32976,
+     "first_year_pence": 15588,
+     "average_pence": 1374,
      "upfront_pence": 0,
      "bills": [
       {
        "from_month": 1,
+       "through_month": 15,
+       "monthly_pence": 1299
+      },
+      {
+       "from_month": 16,
        "through_month": 24,
-       "monthly_pence": 1500
+       "monthly_pence": 1499
       }
      ],
      "cashback_pence": null
     },
-    "link": "https://www.carphonewarehouse.com/id-sim-only-deals/deals",
+    "link": "https://rewildmobile.com/price-list",
     "ad": false
    }
   }

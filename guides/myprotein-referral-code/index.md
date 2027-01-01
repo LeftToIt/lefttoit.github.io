@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/myprotein-referral-code/
-Updated: 2026-12-28
+Updated: 2027-01-01
 
 Tasks · Money back · Myprotein · written with AI help (Claude)
 
@@ -21,7 +21,7 @@ Ad [Open Myprotein with our link](https://www.myprotein.com/referrals.list?apply
 
 [Key facts](https://lefttoit.com/guides/myprotein-referral-code/#facts)
 
-Updated 28 Dec 2026
+Updated 1 Jan 2027
 
 **Copy this answer**
 

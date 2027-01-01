@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/roaming-or-esim/
-Updated: 2026-12-30
+Updated: 2027-01-01
 
 # Roaming or eSIM?
 
@@ -11,7 +11,7 @@ Three roaming **£12** with a pass
 
 Cheapest eSIM **£10** Simbye 10GB, 30 days
 
-Roaming read 26 Dec 2026 · eSIM price 27 Dec 2026
+Roaming read 1 Jan 2027 · eSIM price 27 Dec 2026
 
 Data use
 

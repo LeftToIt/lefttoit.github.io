@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/leaving-contract-fees/
-Updated: 2026-12-30
+Updated: 2027-01-01
 
 Tasks · Bills · Exit fees · written with AI help (Claude)
 
@@ -39,7 +39,7 @@ Open: [Muse](https://muse.ai/)
 
 [Key facts](https://lefttoit.com/guides/leaving-contract-fees/#facts)
 
-Updated 30 Dec 2026
+Updated 1 Jan 2027
 
 23 December 2026: in one Claude run with invented figures, the first prompt calculated an £84.15 exit fee. Its comparison assumed the set-up fee was paid either way. It did not verify the rules with Ofcom or the provider.
 
@@ -57,7 +57,9 @@ A bigger saving or a longer time left can change the answer. Count any discount 
 
 If leaving wins and you pick Vodafone or Three, new customers can get money back.
 
-**Check cashback first. On a SIM, it can pay more than our Three or Vodafone link.** TopCashback, a free cashback site, has pages for [Three](https://www.topcashback.co.uk/three-sim-contracts/) and [Vodafone](https://www.topcashback.co.uk/vodafone-sim-only/) SIMs, and either can beat the £20 our links pay new customers. It pays us nothing. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
+**Check cashback first. On a SIM, it can pay more than our Three or Vodafone link.** TopCashback, a free cashback site, has pages for [Three](https://www.topcashback.co.uk/three-sim-contracts/) and [Vodafone](https://www.topcashback.co.uk/vodafone-sim-only/) SIMs, and either can beat the £20 our links pay new customers. Rates change and cashback isn't guaranteed. It can take months; our Three reward can take up to 90 days too. Use a cashback site or our Vodafone or Three link for an order, not both.
+
+New to TopCashback? Ad: [join through our link](https://www.topcashback.co.uk/ref/quantic), or [go direct](https://www.topcashback.co.uk/). Join through ours by 31 January 2027 and get £10 extra once you've earned £10 of cashback within 180 days (giffgaff, SMARTY, VOXI and Lyca Mobile don't count) ([its terms](https://www.topcashback.co.uk/referrals/terms/), checked 23 Dec). We get a bonus too.
 
 Ad: [Vodafone through our link](https://aklam.io/ke1R4CuM), £50 on broadband, £40 on a phone or £20 on a SIM, or [go to Vodafone directly](https://www.vodafone.co.uk). Ad: [Three through our link](https://aklam.io/qg8821fc), £20 on a 12 or 24-month SIM, or [go to Three directly](https://www.three.co.uk/). We get a reward too. Choose on the full cost of the deal first, then count the cash.
 

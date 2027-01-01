@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/renewal-haggler/
-Updated: 2026-12-28
+Updated: 2027-01-01
 
 Part 2 · Secret menu, entry 4 · written with AI help (Claude)
 
@@ -49,7 +49,7 @@ Muse is Meta's free AI assistant in the UK.
 
 Some end dates won't be in your email, so the list shows those as gaps for you to fill.
 
-Updated 28 Dec 2026
+Updated 1 Jan 2027
 
 -
 
@@ -99,7 +99,7 @@ For the renewal you just flagged, show me the like-for-like prices you found, wi
 
 Switching instead? See if a cashback site pays on the new deal. Ad: [Quidco through our link](https://quidco.com/raf/357087/) gives new members £10 once their first £5 of cashback is confirmed, and we get a bonus too; or [go to Quidco directly](https://www.quidco.com/). Pick the deal that is cheapest without the cashback, in case it never arrives.
 
-Until 31 December, [TopCashback's own sign-up page](https://www.topcashback.co.uk/inf-26sep-za/) has a bigger offer: £15 for new members who spend £15 or more in one purchase through it. Takeaways don't count, and TopCashback can end it early (checked 23 Dec). It pays us nothing.
+New to TopCashback? Ad: [join through our link](https://www.topcashback.co.uk/ref/quantic), or [go direct](https://www.topcashback.co.uk/). Join through ours by 31 January 2027 and get £10 extra once you've earned £10 of cashback within 180 days ([its terms](https://www.topcashback.co.uk/referrals/terms/), checked 23 Dec). We get a bonus too.
 
 -
 

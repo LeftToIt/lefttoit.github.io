@@ -50,7 +50,6 @@
       });
     } else if (net === 'vodafone') {
       if (has(n.zoneA, to)) { r.fee = 0; r.cap = n.cap; }
-      else if (to === 'switzerland') r.note = 'We have not confirmed Vodafone’s zone for this place. Check your price with Vodafone.';
       else if (eu) {
         r.fee = plan === 'paid' ? n.europeFee : 0; r.passes = plan === 'paid' ? n.passes : []; r.cap = n.cap;
         if (plan === 'old') r.note = 'Vodafone says roaming on these older plans has not changed. We show £0: check your own plan.';
@@ -188,7 +187,7 @@
     if (s.net === 'vodafone' && !own && !old) {
       var vn = D.networks.vodafone;
       if (s.plan === 'old' && has(vn.zoneC, s.to)) o.notes.push('The £6 a day applies only if your older plan does not already include this country: check your plan.');
-      if (has(D.europe, s.to) && s.to !== 'europe' && s.to !== 'switzerland' && !has(vn.zoneA, s.to) && !has(vn.named, s.to)) o.notes.push('We have priced this as Vodafone’s Europe zone, but the pages we read do not name this country: check with Vodafone.');
+      if (has(D.europe, s.to) && s.to !== 'europe' && !has(vn.zoneA, s.to) && !has(vn.named, s.to)) o.notes.push('We have priced this as Vodafone’s Europe zone, but the pages we read do not name this country: check with Vodafone.');
     }
     if (s.net === 'vodafone' && s.days > 62 && !shipOrOther && !old) o.notes.push('Vodafone may charge extra after more than 62 days of roaming in four months.');
     if (long3) o.notes.push('Three says that if you roam only in Go Roam places for any two complete months in a rolling 12 months, it may suspend your roaming.');
@@ -206,6 +205,11 @@
     else if (o.pass && !eeAway) o.notes.push('Roaming total uses a multi-day pass: add it before you go.');
     else if (o.pass) o.notes.push('Roaming total uses a multi-day pass.');
     if (o.pass && eeAway) o.notes.push('EE says you can only buy its passes here once you arrive, and it texts you how. Some can be booked early if you log in.');
+    /* 1 Jan 2027: EE's price guide has a 15-day pass for these places, its country pages showed only 24-hour and 7-day ones */
+    if (o.pass && eeAway && ['zone1', 'zone2'].some(function (z) { return has(D.networks.ee[z].no15, s.to); })) {
+      var no15 = total(fee, R.passes.filter(function (p) { return p[0] !== 15; }), s.days).c;
+      if (no15 > T.c) o.notes.push('The roaming total uses EE’s 15-day pass. It is in EE’s price guide, but EE’s page for this country did not show it on 1 January 2027. Without it, roaming is ' + gbp(no15) + '.');
+    }
     if (o.pass && s.net === 'three') o.notes.push('Pass prices are from Three’s guide for plans joined from 19 April 2026: check yours in the Three app.');
     if (s.to === 'europe') o.notes.push('Several countries: check each one is on both your network’s list and the eSIM’s list.');
 

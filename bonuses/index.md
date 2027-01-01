@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/bonuses/
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # You could claim about £83 in sign-up bonuses
 
@@ -148,7 +148,7 @@ Cashback
 
 You get £10 bonus
 
-New Quidco members; paid once your first £5 of cashback is confirmed. We get a bonus. **Better offer?** TopCashback gives new members £15 after a £15 spend, until 31 December. [See it](https://www.topcashback.co.uk/inf-26sep-za/).
+New Quidco members; paid once your first £5 of cashback is confirmed. We get a bonus.
 
 [Get it](https://quidco.com/raf/357087/) Ad [Go direct](https://www.quidco.com/)
 
