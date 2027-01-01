@@ -16,11 +16,11 @@ I've had a big catch-up bill for gas or electricity. Help me work out whether I 
 ```
 I've had a big catch-up bill for gas or electricity. Help me work out whether I have to pay all of it. I'll paste or attach the bill and any earlier bills I have. Cover or leave out my account number, meter numbers and bank details, and don't ask me for them.
 
-Ask me these one at a time if the bills don't show them: where in the UK I live, the date on the new bill, the dates it covers, whether I was billed for the same energy before, whether those bills used estimated readings, and whether anyone was ever refused access to the meter.
+Ask me these one at a time if the bills don't show them: where in the UK I live, the date on the new bill, the dates it covers, whether a previous bill or statement of account asked for the same money, whether those bills used estimated readings or my Direct Debit was too low, and whether anyone was ever refused access to the meter.
 
-Check the current rule on the regulator's own website before you use it: Ofgem for England, Scotland and Wales, or the Utility Regulator for Northern Ireland, which has a different limit. Then do four things. 1. Count back from the date on the new bill and show me the cut-off date. 2. Split the bill into energy used after the cut-off, energy used before it that I was never properly billed for, and energy used before it that I was billed for and didn't pay. Use only figures on the bill. If it gives one total for a long period, don't guess the split: tell me to ask for a breakdown by month with the readings. 3. Check the sums, the readings and whether my payments were taken off. 4. Tell me honestly if an exception could apply to me.
+Check the current rule on the regulator's own website before you use it: Ofgem for England, Scotland and Wales, or the Utility Regulator for Northern Ireland, which has a different limit. Then do four things. 1. Count back from the date on the new bill and show me the cut-off date. 2. Split the bill into energy used after the cut-off, energy used before it that I was never properly billed for, and energy used before it that I was billed for and didn't pay. Use only figures on the bill. If it gives one total for a long period, don't guess the split: tell me to ask for a breakdown by month with the readings. 3. Check the sums and readings, take off payments I've made and credit on my account, and mark any unclear amount as unclear, not owed. 4. Tell me honestly if an exception could apply to me.
 
-Then draft a short message to my supplier that gives the cut-off date, asks it to remove older charges and work out the bill again, and asks for the breakdown. Say "may not have to pay", not "don't owe". Tell me which part I still owe. Don't tell me to cancel my Direct Debit. Don't send anything.
+Then draft a short message to my supplier that gives the cut-off date, asks it to remove older charges the rule doesn't allow and work out the bill again, and asks for the breakdown. Say "may not have to pay", not "don't owe". Tell me which part I may still have to pay if the figures are right. Don't tell me to cancel my Direct Debit. Don't send anything.
 ```
 
 Try it in your assistant. Email access and plan limits vary.
@@ -41,7 +41,7 @@ Updated 1 Jan 2027
 
 We tried this prompt once, in Claude on 1 January 2027, with [a made-up bill](https://lefttoit.com/guides/energy-catch-up-bill/#what-should-my-ai-give-me-back). It got the cut-off date and the split right, and spotted a £20 mistake we'd hidden in the total.
 
-**Short answer:** in England, Scotland and Wales, [Ofgem's rules](https://www.ofgem.gov.uk/information-consumers/energy-advice-households/what-do-if-you-get-back-bill) mean a supplier usually can't bill you for energy you used more than 12 months before the date on the new bill, if it never billed you accurately for it. You still owe for the last 12 months. In Northern Ireland the limit is 13 months.
+**Short answer:** in England, Scotland and Wales, [Ofgem's rules](https://www.ofgem.gov.uk/information-consumers/energy-advice-households/what-do-if-you-get-back-bill) mean a supplier usually can't bill you for energy you used more than 12 months before the date on the new bill, if it never billed you accurately for it. You may still have to pay for the last 12 months, if the charges are right and you haven't already paid them. In Northern Ireland the limit is usually 13 months, with exceptions.
 
 [What should my AI](https://lefttoit.com/guides/energy-catch-up-bill/#what-should-my-ai-give-me-back)
 
@@ -72,7 +72,7 @@ Here's our made-up bill. It's dated 15 December 2026 and covers two years of ele
 | Energy used | Amount on the bill | What to do |
 | --- | --- | --- |
 | 1 December 2024 to 14 December 2025 | £640 | More than 12 months before the bill: ask the supplier to remove it |
-| 15 December 2025 to 30 November 2026 | £710 | Within 12 months: still owed |
+| 15 December 2025 to 30 November 2026 | £710 | Within 12 months: you may have to pay this, if it's right and not already paid |
 | Not explained | £20 | The total said £1,370, but the two parts add up to £1,350: ask why |
 
 The cut-off date is 15 December 2025, one year back from the date on the new bill. That's how the [Energy Ombudsman](https://www.energyombudsman.org/advice-for-consumers/what-is-back-billing) counts it. It says the limit covers standing charges too.
@@ -111,7 +111,7 @@ It means you owe the supplier money. "In credit" means the supplier is holding m
 
 ## What if I live in Northern Ireland?
 
-The limit is [13 months, not 12](https://www.uregni.gov.uk/news-centre/back-billing-ni-retail-energy-market), for gas and electricity. If your supplier doesn't put it right, go to the Consumer Council for Northern Ireland, not the Energy Ombudsman.
+The usual limit is [13 months, not 12](https://www.uregni.gov.uk/news-centre/back-billing-ni-retail-energy-market), for gas and electricity. There are exceptions, so check with the regulator. If your supplier doesn't put it right, go to the Consumer Council for Northern Ireland, not the Energy Ombudsman.
 
 -
 

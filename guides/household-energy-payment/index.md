@@ -7,7 +7,7 @@ Tasks · Bills · Energy payment · written with AI help
 
 For your main home in England on 4 January 2027, in council tax band A to D (or E with a disabled band reduction). No Direct Debit? Give your council your bank details by 1 March.
 
-Rather do it yourself? [Read the GOV.UK factsheet](https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households)
+Rather do it yourself? [Check your £100 payment](https://lefttoit.com/energy-payment-check/) or [Read the GOV.UK factsheet](https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households)
 
 Copy this into your AI assistant Do it once, or have it keep watching?
 

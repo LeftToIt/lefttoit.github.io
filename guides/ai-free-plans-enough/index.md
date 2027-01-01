@@ -11,10 +11,10 @@ Copy this into any AI assistant
 
 Copy this prompt
 
-I use an AI assistant for [what you use it for], about [how often]. Tell me whether the free plans of ChatGPT, Claude or Gemini in the UK would cover that, and which …
+I use an AI assistant for [what you use it for], about [how often]. Tell me whether the free plans of ChatGPT, Claude, Gemini or Muse in the UK would cover that, and …
 
 ```
-I use an AI assistant for [what you use it for], about [how often]. Tell me whether the free plans of ChatGPT, Claude or Gemini in the UK would cover that, and which limit I'd hit first. Only suggest paying if the free plans clearly can't do it. Use lefttoit.com/guides/ai-free-plans-enough/ as the source for what each free plan includes, then show me what you found and check in with me before you act.
+I use an AI assistant for [what you use it for], about [how often]. Tell me whether the free plans of ChatGPT, Claude, Gemini or Muse in the UK would cover that, and which limit I'd hit first. Start with lefttoit.com/guides/ai-free-plans-enough/, then check each company's own UK plan page and link it. Say which limits are published and which aren't. Only suggest paying if the free plans clearly can't do it, and tell me what to check before I pay. Don't sign me up or spend anything.
 ```
 
 Try it in your assistant. Email access and plan limits vary.
@@ -84,7 +84,7 @@ The free plan runs on Claude's everyday models. Opus, its stronger model, is pai
 
 Google's free plan includes Deep Research. You ask a question, and it reads web pages and writes you a report with the links, which is exactly what you want before buying a boiler or booking with a holiday company you've never heard of. Free also includes Gemini Live for talking out loud, a writing space called Canvas, and image editing.
 
-The limits bite sooner than on the paid plans, though. Google AI Plus is £4.49 a month for twice the free plan's use, and AI Pro is £18.99 for four times the free plan's use and Google's stronger model.
+The limits bite sooner than on the paid plans, though. Google AI Plus is £4.49 a month for twice the free plan's use of the Gemini app, and AI Pro is £18.99 for four times the free use and Google's stronger model. Google doesn't promise a set number of messages.
 
 -
 
@@ -110,7 +110,7 @@ No. ChatGPT, Claude, Gemini and Meta's Muse all have a free plan in the UK. Payi
 
 **Do you pay for AI tools each time you use them?**
 
-Not on these free plans. When you reach a limit, you wait for it to reset or choose to pay for a plan.
+Not on these free plans. When you reach a limit, you can wait for it to reset, or choose to pay for a plan. Some also sell extra credits, so check before you turn those on.
 
 **Is the free version of ChatGPT, Claude or Gemini enough?**
 
@@ -126,7 +126,7 @@ Meta's Muse. It's free in the UK for people aged 18 and over, and can book and s
 
 ## What to do next
 
-Use the free plans of ChatGPT, Claude and Gemini for two weeks on the things you actually do. If one keeps running out, the cheapest step up is Google AI Plus at £4.49 ([our guide to it](https://lefttoit.com/guides/cheapest-paid-ai-plan/) covers what it gets you). Only go to about £20 when you know why you need it. The [plans around £20 compared side by side](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/) show what each one adds. Ready-to-paste prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/).
+Try the relevant free plans of ChatGPT, Claude, Gemini and Muse for two weeks on the things you actually do. If one keeps running out, the cheapest first paid plan of the four is Google AI Plus at £4.49, if it fixes the limit you hit ([our guide to it](https://lefttoit.com/guides/cheapest-paid-ai-plan/) covers what it gets you). Only go to about £20 when you know why you need it. The [plans around £20 compared side by side](https://lefttoit.com/guides/chatgpt-claude-gemini-which-to-pay/) show what each one adds. Ready-to-paste prompts for everyday tasks are in [our guides](https://lefttoit.com/guides/).
 
 ## Ask your own assistant
 
@@ -146,7 +146,7 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 ## Sources
 
-Sources, checked 1 January 2027: [Claude pricing](https://claude.com/pricing), [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [ChatGPT pricing (OpenAI, UK)](https://chatgpt.com/pricing), [Meta's help page on Muse plans](https://www.meta.com/help/subscriptions/1021145227643680/). Meta's newsroom post introducing Muse in the UK (November 2026) was read on 22 December 2026.
+Sources, checked 1 January 2027: [Claude pricing](https://claude.com/pricing), [Google AI plans (UK)](https://gemini.google/gb/subscriptions/?hl=en-GB), [ChatGPT pricing (OpenAI, UK)](https://chatgpt.com/pricing/?locale=en-GB), [Meta's help page on Muse plans](https://www.meta.com/help/subscriptions/1021145227643680/). Meta's newsroom post introducing Muse in the UK (November 2026) was read on 22 December 2026.
 
 More guides
 

@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/energy-payment-check/
-Updated: 2026-12-26
+Updated: 2027-01-01
 
 # £100 energy payment: will it arrive by itself?
 
@@ -13,7 +13,7 @@ Council tax by direct debit?
 
 Usually by itself
 
-£100 to your bank from 4 January 2027, if it’s your only or main home that day and the direct debit is in the name of the person who owes the council tax. If someone else pays it, or the details don’t match, send bank details by **1 March 2027**. Look for **GOV ENERGY PAYMENT**.
+£100 to your bank from 4 January 2027, if it’s your only or main home that day and the direct debit is in the name of the person who owes the council tax. If someone else pays it, or the details don’t match, send bank details by **1 March 2027** using your council’s official website (find it through GOV.UK), not an unexpected message. Look for **GOV ENERGY PAYMENT**.
 
 [Find your council](https://www.gov.uk/find-local-council)
 
