@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/cheaper-broadband-on-benefits/
-Updated: 2026-12-29
+Updated: 2027-01-02
 
 Tasks · Bills · Cheaper broadband · written with AI help
 
@@ -31,13 +31,13 @@ Open: [Muse](https://muse.ai/)
 
 This is for you if you or someone you live with gets Universal Credit, Pension Credit or certain other benefits. Paste this into an AI assistant to see what you could switch to.
 
-Updated 29 Dec 2026
+Updated 2 Jan 2027
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/cheaper-broadband-on-benefits/#prompt)
 
 **Short answer:** Social tariffs are ordinary broadband at a lower price, for people on certain benefits. Prices for home broadband start at about £12.50 a month, depending on where you live. If you qualify and your provider sells one, you can move to it free, even in the middle of a contract. If it doesn't, you may be able to switch to a provider that does.
 
-We haven't tried this prompt yet, so check its answers against the provider's own page. Don't want to tell an AI about your benefits? Use [Ofcom's list](https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs) yourself. Ofcom is the UK's phone and broadband regulator.
+We tried this with a made-up BT customer. Claude found BT's own cheaper deal, £13 to £16 a month less than they paid. It couldn't check what reaches their home, so check its answers against the provider's own page. Don't want to tell an AI about your benefits? Use [Ofcom's list](https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs) yourself. Ofcom is the UK's phone and broadband regulator.
 
 [How do I ask](https://lefttoit.com/guides/cheaper-broadband-on-benefits/#how-do-i-ask-for-it)
 
@@ -84,7 +84,7 @@ These are some of the home broadband deals on Ofcom's list, which it updated on 
 
 | Deal | Price a month | Average speed |
 | --- | --- | --- |
-| Virgin Media Essential Broadband | £12.50 | 54 Mbit/s |
+| Virgin Media Essential Broadband | £12.50 | 54 Mbit/s (15 until your line is upgraded, by early 2027) |
 | Hyperoptic Fair Fibre, only in places its network reaches | £13 | 150 Mbit/s |
 | BT Home Essentials, for people on Universal Credit with no income | £16.50 | 36 Mbit/s |
 | Sky Superfast 35 | £20 | 35 Mbit/s |

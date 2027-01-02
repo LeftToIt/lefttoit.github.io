@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/watersure-water-bill-cap/
-Updated: 2026-12-29
+Updated: 2027-01-02
 
 Tasks · Bills · Water bill cap · written with AI help
 
@@ -29,13 +29,13 @@ Open: [Muse](https://muse.ai/)
 
 This is for homes in England with a water meter where someone gets Universal Credit or another qualifying benefit. You also need three or more children under 19, or a health condition that uses a lot of water. Paste this into an AI assistant to check.
 
-Updated 29 Dec 2026
+Updated 2 Jan 2027
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/watersure-water-bill-cap/#prompt)
 
 **Short answer:** WaterSure means you pay no more than your water company's average household bill, however much water you need. If you normally pay less than that, you keep paying less. You have to apply to your water company.
 
-We haven't tried this prompt yet, so check its answers against your water company's own page. Don't want to tell an AI about your health or benefits? Do it yourself with the three tests below.
+We tried this with a made-up Severn Trent customer. Claude said they seem to qualify and found this year's cap. Part of the company's page didn't load, so check the benefits list yourself on your water company's own page. Don't want to tell an AI about your health or benefits? Do it yourself with the three tests below.
 
 [How do I apply](https://lefttoit.com/guides/watersure-water-bill-cap/#how-do-i-apply)
 

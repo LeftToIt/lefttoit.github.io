@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/tax-refund-claim-p800/
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 Tasks · Money back · Tax refund · written with AI help
 
@@ -31,13 +31,13 @@ Open: [Muse](https://muse.ai/)
 
 This is for you if tax comes out of your wages or pension, and you may have paid too much in an earlier year. Paste this into an AI assistant to look for signs of a refund.
 
-Updated 31 Dec 2026
+Updated 2 Jan 2027
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/tax-refund-claim-p800/#prompt)
 
 **Short answer:** HMRC says that for most people taxed through their work or pension, [refunds are no longer sent automatically by cheque](https://www.gov.uk/government/publications/employer-bulletin-december-2026/december-2026-issue-of-the-employer-bulletin). You have to claim. It's free, and you can check in the HMRC app even if you never saw a letter.
 
-We haven't tried this prompt yet, so check its answers against GOV.UK. No assistant? Go straight to the steps below.
+We tried this with a made-up person and no email access. Claude picked the right tax year to check, and didn't claim they were owed money. Check its answers against GOV.UK. No assistant? Go straight to the steps below.
 
 [How do I check](https://lefttoit.com/guides/tax-refund-claim-p800/#how-do-i-check-and-claim)
 

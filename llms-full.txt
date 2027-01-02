@@ -5181,7 +5181,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/cheaper-broadband-on-benefits/
-Updated: 2026-12-29
+Updated: 2027-01-02
 
 Tasks · Bills · Cheaper broadband · written with AI help
 
@@ -5213,13 +5213,13 @@ Open: [Muse](https://muse.ai/)
 
 This is for you if you or someone you live with gets Universal Credit, Pension Credit or certain other benefits. Paste this into an AI assistant to see what you could switch to.
 
-Updated 29 Dec 2026
+Updated 2 Jan 2027
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/cheaper-broadband-on-benefits/#prompt)
 
 **Short answer:** Social tariffs are ordinary broadband at a lower price, for people on certain benefits. Prices for home broadband start at about £12.50 a month, depending on where you live. If you qualify and your provider sells one, you can move to it free, even in the middle of a contract. If it doesn't, you may be able to switch to a provider that does.
 
-We haven't tried this prompt yet, so check its answers against the provider's own page. Don't want to tell an AI about your benefits? Use [Ofcom's list](https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs) yourself. Ofcom is the UK's phone and broadband regulator.
+We tried this with a made-up BT customer. Claude found BT's own cheaper deal, £13 to £16 a month less than they paid. It couldn't check what reaches their home, so check its answers against the provider's own page. Don't want to tell an AI about your benefits? Use [Ofcom's list](https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs) yourself. Ofcom is the UK's phone and broadband regulator.
 
 [How do I ask](https://lefttoit.com/guides/cheaper-broadband-on-benefits/#how-do-i-ask-for-it)
 
@@ -5266,7 +5266,7 @@ These are some of the home broadband deals on Ofcom's list, which it updated on 
 
 | Deal | Price a month | Average speed |
 | --- | --- | --- |
-| Virgin Media Essential Broadband | £12.50 | 54 Mbit/s |
+| Virgin Media Essential Broadband | £12.50 | 54 Mbit/s (15 until your line is upgraded, by early 2027) |
 | Hyperoptic Fair Fibre, only in places its network reaches | £13 | 150 Mbit/s |
 | BT Home Essentials, for people on Universal Credit with no income | £16.50 | 36 Mbit/s |
 | Sky Superfast 35 | £20 | 35 Mbit/s |
@@ -39828,7 +39828,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/tax-refund-claim-p800/
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 Tasks · Money back · Tax refund · written with AI help
 
@@ -39860,13 +39860,13 @@ Open: [Muse](https://muse.ai/)
 
 This is for you if tax comes out of your wages or pension, and you may have paid too much in an earlier year. Paste this into an AI assistant to look for signs of a refund.
 
-Updated 31 Dec 2026
+Updated 2 Jan 2027
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/tax-refund-claim-p800/#prompt)
 
 **Short answer:** HMRC says that for most people taxed through their work or pension, [refunds are no longer sent automatically by cheque](https://www.gov.uk/government/publications/employer-bulletin-december-2026/december-2026-issue-of-the-employer-bulletin). You have to claim. It's free, and you can check in the HMRC app even if you never saw a letter.
 
-We haven't tried this prompt yet, so check its answers against GOV.UK. No assistant? Go straight to the steps below.
+We tried this with a made-up person and no email access. Claude picked the right tax year to check, and didn't claim they were owed money. Check its answers against GOV.UK. No assistant? Go straight to the steps below.
 
 [How do I check](https://lefttoit.com/guides/tax-refund-claim-p800/#how-do-i-check-and-claim)
 
@@ -40949,7 +40949,7 @@ Left To It. Independent: not run by or endorsed by Meta, Anthropic or any firm n
 ---
 
 Source: https://lefttoit.com/guides/watersure-water-bill-cap/
-Updated: 2026-12-29
+Updated: 2027-01-02
 
 Tasks · Bills · Water bill cap · written with AI help
 
@@ -40979,13 +40979,13 @@ Open: [Muse](https://muse.ai/)
 
 This is for homes in England with a water meter where someone gets Universal Credit or another qualifying benefit. You also need three or more children under 19, or a health condition that uses a lot of water. Paste this into an AI assistant to check.
 
-Updated 29 Dec 2026
+Updated 2 Jan 2027
 
 [The prompt is at the top of the page](https://lefttoit.com/guides/watersure-water-bill-cap/#prompt)
 
 **Short answer:** WaterSure means you pay no more than your water company's average household bill, however much water you need. If you normally pay less than that, you keep paying less. You have to apply to your water company.
 
-We haven't tried this prompt yet, so check its answers against your water company's own page. Don't want to tell an AI about your health or benefits? Do it yourself with the three tests below.
+We tried this with a made-up Severn Trent customer. Claude said they seem to qualify and found this year's cap. Part of the company's page didn't load, so check the benefits list yourself on your water company's own page. Don't want to tell an AI about your health or benefits? Do it yourself with the three tests below.
 
 [How do I apply](https://lefttoit.com/guides/watersure-water-bill-cap/#how-do-i-apply)
 
