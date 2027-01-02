@@ -1,11 +1,11 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/guides/airalo-referral-code/
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 Codes · Airalo referral code · written with AI help (Claude)
 
-# Get £2.50 off your first Airalo eSIM
+# A week in Spain: an £8 Airalo eSIM or your own roaming?
 
 With our referral code, unless Airalo's own offer saves you more.
 
@@ -19,7 +19,7 @@ Ad Airalo code **DANIEL67516**
 
 [Key facts](https://lefttoit.com/guides/airalo-referral-code/#facts)
 
-Updated 31 Dec 2026
+Updated 2 Jan 2027
 
 **Copy this answer**
 
@@ -35,7 +35,7 @@ With a referral code
 
 Example: Spain, 10 GB for 7 days, first eSIM. Airalo
 
-Example: Spain, 10 GB for 7 days, first eSIM. [Airalo](https://www.airalo.com/spain-esim) (checked 22 Dec)
+Example: Spain, 10 GB for 7 days, first eSIM. [Airalo](https://www.airalo.com/spain-esim) (checked 2 Jan)
 
 **Figures**
 
@@ -44,17 +44,17 @@ Example: Spain, 10 GB for 7 days, first eSIM. [Airalo](https://www.airalo.com/sp
 | Without a code | £10.50 |
 | With a referral code | £8.00 |
 
-The wrong plan costs more than the code saves.
+If roaming in Spain is included and gives you enough data, stay with your own network. If you'd pay more than £8 for the week, this eSIM costs less.
 
 Airalo discount code for the UK (Ad): **DANIEL67516** takes £2.50 off your first Airalo eSIM. Enter it at checkout, first purchase only. We get Airalo credit too.
 
-In the Spain example above, £10.50 becomes £8. Airalo sometimes runs a bigger offer of its own, and you can't use both, so check [its homepage](https://www.airalo.com/) first.
+For example, [Airalo's 10 GB, 7-day Spain eSIM](https://www.airalo.com/spain-esim) is £10.50 (checked 2 Jan 2027), so £8 with our code. Airalo sometimes runs a bigger offer of its own, and you can't use both, so check [its homepage](https://www.airalo.com/) first.
 
 -
 
 ## Is there an Airalo discount code or promo code?
 
-Yes, for a first order. A referral code works as one: enter ours, shown above, for £2.50 off your first eSIM ([Airalo](https://www.airalo.com/refer-and-earn), checked 22 Dec). At checkout choose "Use Airmoney or code", then "Code". If Airalo has its own voucher or coupon code and it saves you more, use that instead. You can't use a code and Airmoney on the same order.
+Yes, for a first order. A referral code works as one: enter ours, shown above, for £2.50 off your first eSIM ([Airalo](https://www.airalo.com/refer-and-earn), checked 2 Jan 2027). At checkout choose "Use Airmoney or code", then "Code". If Airalo has its own voucher or coupon code and it saves you more, use that instead. You can't use a code and Airmoney on the same order.
 
 -
 
@@ -119,7 +119,7 @@ What it finds
 - **Us:** Airalo credit. That's why this is an ad.
 - **Catch:** you can't use it with Airalo's own codes, so pick whichever saves you more.
 
-Also worth pricing: Sim Local. Ad: [a discount on your first eSIM through our link](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266) (20% when checked 22 Dec, usually 10%), or [go to Sim Local directly](https://www.simlocal.com/). Our link gets us a little Sim Local credit.
+Also worth pricing: Sim Local. Ad: [a discount on your first eSIM through our link](https://www.simlocal.com/referrals/3148d049a5c7499bb35c30ee9041d266) (20% when checked 2 Jan 2027, usually 10%), or [go to Sim Local directly](https://www.simlocal.com/). Our link gets us a little Sim Local credit.
 
 -
 
@@ -169,11 +169,11 @@ Free, and you can stop any time. You type your email on beehiiv's page, not ours
 
 **£2.50** off your first eSIM with a referral code. Picking the wrong plan costs more
 
-**TL;DR:** £2.50 off your first Airalo eSIM with a code.
+**TL;DR:** A code takes £2.50 off your first Airalo eSIM, so a week in Spain with 10 GB costs £8.
 
 **More**
 
-Have your assistant check the trip first: an eSIM doesn't always beat your own roaming.
+If your own contract includes roaming there, you may not need it. Have your assistant check first.
 
 Time 5 minutes before you travel
 
@@ -191,7 +191,7 @@ More guides
 
 [Related Muse invite code UK, redeem it inside 48 hours](https://lefttoit.com/guides/muse-invite-code/)
 
-**Show all 84**
+**Show all 85**
 
 [Guide Think AI is just for coders? Here's what the rest of us get out of it.](https://lefttoit.com/guides/new-to-ai/)
 
@@ -320,6 +320,8 @@ More guides
 [Guide Has your postcode triggered a £25 Cold Weather Payment?](https://lefttoit.com/guides/cold-weather-payment/)
 
 [Guide Your energy bill, HMRC letter or parking notice, in plain English](https://lefttoit.com/guides/confusing-letter-or-bill/)
+
+[Guide Flight time changed? Get your AI to check what else it breaks](https://lefttoit.com/guides/flight-time-changed/)
 
 [Guide Stuck for half-term? Your assistant plans a day out and lists what to check before you go](https://lefttoit.com/guides/half-term-day-out/)
 

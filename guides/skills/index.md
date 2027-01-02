@@ -1,9 +1,9 @@
 Source: https://lefttoit.com/guides/skills/
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 # Bills, refunds, tax and tricky letters: 68 free instruction files for your AI
 
-Updated 1 Jan 2027
+Updated 2 Jan 2027
 
 68 free files, no sign-up. Copy one into any chat, or download it. Each asks before it sends or pays.
 

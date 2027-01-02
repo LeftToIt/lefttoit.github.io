@@ -1,9 +1,9 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/
-Updated: 2026-12-29
+Updated: 2027-01-02
 
-# Find refunds, cut bills and stay on top of renewals.
+# Get your AI to do your money admin.
 
 Check a bill or a delayed flight yourself, or build a prompt for your AI assistant. You decide what to do next.
 
@@ -330,7 +330,7 @@ Then you know. You can ask it to check again every month.
 
 Some links and codes pay us a small fee, and each one is clearly labelled. Every task works without them.
 
-Updated 29 Dec 2026
+Updated 2 Jan 2027
 
 ## Ask your own assistant
 

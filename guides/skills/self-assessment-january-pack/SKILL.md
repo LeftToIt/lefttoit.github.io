@@ -40,7 +40,7 @@ Build one folder list for the tax return: every figure found, where it came from
 **Dates for 2025 to 2026**
 - Paper return: was due 31 October 2026. Online return: 11:59pm on 31 January 2027. Payment: 11:59pm on 31 January 2027.
 - **31 January 2027 is a Sunday.** If the deadline falls on a weekend, the money must reach HMRC on the last working day before (Friday 29 January), unless paying by Faster Payments or debit card (or corporate card). Allow 3 working days for Bacs or an existing HMRC Direct Debit, 5 for a new HMRC Direct Debit. Personal credit cards are not accepted (GOV.UK Simple Assessment page says the same for that bill).
-- To collect the bill through a tax code: online return by 30 December 2026, owe less than £3,000, and already pay tax through PAYE. A part payment to get under £3,000 does not count.
+- To collect the bill through a tax code, the online return had to be in by 30 December 2026. That date has passed. The rules were: filed by then, owe less than £3,000, and already pay tax through PAYE. A part payment to get under £3,000 does not count.
 - First time, or not sent one for 2024 to 2025: HMRC should have been told by 5 October 2026. If registering later, HMRC gives a return date 3 months from its letter, but the tax is still due 31 January 2027, or there may be a "failure to notify" penalty on what is unpaid.
 - Second payment on account: 31 July 2027.
 - **Sold UK residential property with Capital Gains Tax to pay:** it must be reported and paid within 60 days of completion, without waiting for 31 January, and still goes on the return.

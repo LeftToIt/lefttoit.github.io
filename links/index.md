@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/links/
-Updated: 2026-12-29
+Updated: 2027-01-02
 
 # Codes and links
 
@@ -65,7 +65,7 @@ Ad [Vodafone, up to £50](https://aklam.io/ke1R4CuM)
 
 Ad [Fastr full fibre, York city centre only](https://tidd.ly/49Rdh7l)
 
-[or go to Fastr directly](https://fastrbroadband.co.uk/) **Same price either way.** Our link gets us a payment, which helps keep the lights on. Full fibre broadband only for homes and businesses inside York's city walls. From £35.99 a month (150 Mbps), 24-month contract with no price rises during it (Fastr's page, read 12 Dec 2026). https://tidd.ly/49Rdh7l
+[or go to Fastr directly](https://fastrbroadband.co.uk/) **Same price either way.** Our link gets us a payment, which helps keep the lights on. Full fibre broadband only for homes and businesses inside York's city walls. From £35.99 a month (150 Mbps), 24-month contract with no price rises during it (Fastr's page, read 2 Jan 2027). https://tidd.ly/49Rdh7l
 
 **Travel 6**
 

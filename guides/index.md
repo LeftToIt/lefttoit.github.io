@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/guides/
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 Left To It guides · written with AI help (Claude)
 
@@ -31,7 +31,7 @@ Left To It guides · written with AI help (Claude)
 
 Choose a task, copy the prompt and check the result before you act. Some sections and guides are specific to an assistant, such as Muse; use the instructions that fit your setup.
 
-Updated 1 Jan 2027
+Updated 2 Jan 2027
 
 Right now
 
@@ -114,11 +114,12 @@ Right now
 - [Travel ### Up to £56 to roam for a week Do you need an eSIM for Japan, Australia or Thailand? A week of roaming can cost up to £56, an Airalo 10GB eSIM £7.50 to £12.50.Travel](https://lefttoit.com/guides/do-i-need-an-esim-abroad/)
 - [Travel ### Don't pay £192 for a fast passport until you check your dates Renewing a UK passport online costs £102 and usually takes up to 3 weeks. Check your trip dates before you pay £192 for the 1 week service.Travel](https://lefttoit.com/guides/passport-renewal/)
 
-**Show all 9**
+**Show all 10**
 
 - [Travel ### Your AI assistant can do the restaurant research Your assistant finds three restaurants with menus, prices and how to book.Travel](https://lefttoit.com/guides/book-a-table/)
 - [Money back ### Christmas train delays Christmas 2026 train late or cancelled? What you can claim, and when each operator starts paying.Money back](https://lefttoit.com/guides/christmas-train-delays/)
 - [Travel ### Europe travel checks 2027 Going to Europe in 2027? Check your passport dates, the EES border checks and whether ETIAS has a start date.Travel](https://lefttoit.com/guides/europe-travel-checks-2027/)
+- [Travel ### Flight time changed? Get your AI to check what else it breaks Airline changed your flight time? Copy a prompt and your assistant finds which transfers, hotel check-ins and tickets no longer fit, and drafts the messages.Travel](https://lefttoit.com/guides/flight-time-changed/)
 - [Travel ### Half-term day out Stuck for something to do at half-term? Copy a prompt and your assistant suggests days out that fit your budget, with sources.Travel](https://lefttoit.com/guides/half-term-day-out/)
 - [Travel ### Hotel price drop Hotel price dropped after booking? Check your booking cancels free, book the lower rate, check the confirmation, then cancel the old one.Travel](https://lefttoit.com/guides/hotel-price-drop-after-booking/)
 
