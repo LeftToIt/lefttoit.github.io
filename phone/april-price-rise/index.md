@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/phone/april-price-rise/
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 # How much will my phone bill go up in April?
 
@@ -25,7 +25,7 @@ Pick your network
 
 Newer plans: **+£2.50 a month** on EE SIM-only, O2 and Vodafone; **+£1.80 to £2.30** on Three. If you joined earlier, your rise is often lower, but EE handset plans rise £4. **EE minimum term over?** You get its latest amount, from 1 March.
 
-Checked 31 Dec 2026
+Checked 2 Jan 2027
 
 ## Deals with no scheduled rise
 
@@ -47,13 +47,13 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data, up to your contract length. 163 deals from 29 providers checked 31 Dec 2026.
+Cheapest deals we verified for your data, up to your contract length. 129 deals from 22 providers checked 2 Jan 2027.
 
 | Data needed | Deal | Average and actual bills | Total | Links |
 | --- | --- | --- | --- | --- |
 | 15GB | Talkmobile 30GB30-day plan | £5.95/month£5.95/mo; No set rise; offer ends 27 Jan 2027. Winter Sale price | £71.40 over 12 months if the price stays the same | [See deal](https://talkmobile.co.uk/sim-only-deals) |
 
-163 deals from 29 providers checked 31 Dec 2026.
+129 deals from 22 providers checked 2 Jan 2027.
 
 **How we compare prices**
 
@@ -118,6 +118,6 @@ Paste this into your assistant, such as Muse (Meta’s free AI assistant):
 
 Find my phone provider’s price change email or letter. Tell me what I’ll pay from April 2027. Then use lefttoit.com/phone/april-price-rise to check if a SIM-only deal with no rise would cost less. Check in with me before you order or switch anything.
 
-Checked 31 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
+Checked 2 Jan 2027 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
 
 **Done? Next:**[Check your contract terms](https://lefttoit.com/guides/broadband-mobile-contract-end/)

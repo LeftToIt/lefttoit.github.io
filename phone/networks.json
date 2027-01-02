@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-02",
  "note": "Who people are with now: names, other spellings, host network, April rise rule and our checked plans. Used by /site/picker.js.",
  "top": [
   "ee",
@@ -62,28 +62,7 @@
    "rise": "O2",
    "acct": "https://www.o2.co.uk/myo2",
    "help": "Your plan: O2 app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "o2-100-24",
-     "label": "100GB",
-     "sub": "£19.99 a month · 24 months, £22.49/mo from Apr 2027, £24.99 from Apr 2028",
-     "values": {
-      "need": 100,
-      "now": 19.99,
-      "months": 24
-     }
-    },
-    {
-     "id": "o2-unl-24",
-     "label": "Unlimited",
-     "sub": "£23 a month · 24 months, £25.50/mo from Apr 2027, £28 from Apr 2028",
-     "values": {
-      "need": 9999,
-      "now": 23.0,
-      "months": 24
-     }
-    }
-   ]
+   "children": []
   },
   {
    "id": "vodafone",
@@ -610,6 +589,16 @@
      "values": {
       "need": 50,
       "now": 7.0,
+      "months": 12
+     }
+    },
+    {
+     "id": "cpw-id-60-12",
+     "label": "60GB",
+     "sub": "£8 a month · 12 months",
+     "values": {
+      "need": 60,
+      "now": 8.0,
       "months": 12
      }
     },
@@ -1565,158 +1554,7 @@
    "rise": "none",
    "acct": "https://rwgmobile.wales/",
    "help": "Your plan: RWG Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "rwg-2",
-     "label": "2GB",
-     "sub": "£3.50 a month · 30-day",
-     "values": {
-      "need": 2,
-      "now": 3.5,
-      "months": 1
-     }
-    },
-    {
-     "id": "rwg-2-12",
-     "label": "2GB",
-     "sub": "£3.50 a month · 12 months",
-     "values": {
-      "need": 2,
-      "now": 3.5,
-      "months": 12
-     }
-    },
-    {
-     "id": "rwg-5",
-     "label": "5GB",
-     "sub": "£5 a month · 30-day",
-     "values": {
-      "need": 5,
-      "now": 5.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "rwg-7-12",
-     "label": "7GB",
-     "sub": "£5 a month · 12 months",
-     "values": {
-      "need": 7,
-      "now": 5.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "rwg-30",
-     "label": "30GB",
-     "sub": "£8 a month · 30-day",
-     "values": {
-      "need": 30,
-      "now": 8.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "rwg-40-12",
-     "label": "40GB",
-     "sub": "£8 a month · 12 months",
-     "values": {
-      "need": 40,
-      "now": 8.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "rwg-50",
-     "label": "50GB",
-     "sub": "£10 a month · 30-day",
-     "values": {
-      "need": 50,
-      "now": 10.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "rwg-70-12",
-     "label": "70GB",
-     "sub": "£10 a month · 12 months",
-     "values": {
-      "need": 70,
-      "now": 10.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "rwg-80",
-     "label": "80GB",
-     "sub": "£12 a month · 30-day",
-     "values": {
-      "need": 80,
-      "now": 12.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "rwg-100-12",
-     "label": "100GB",
-     "sub": "£12 a month · 12 months",
-     "values": {
-      "need": 100,
-      "now": 12.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "rwg-100",
-     "label": "100GB",
-     "sub": "£15 a month · 30-day",
-     "values": {
-      "need": 100,
-      "now": 15.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "rwg-150-12",
-     "label": "150GB",
-     "sub": "£15 a month · 12 months",
-     "values": {
-      "need": 150,
-      "now": 15.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "rwg-200",
-     "label": "200GB",
-     "sub": "£20 a month · 30-day",
-     "values": {
-      "need": 200,
-      "now": 20.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "rwg-unl-12",
-     "label": "Unlimited",
-     "sub": "£20 a month · 12 months",
-     "values": {
-      "need": 9999,
-      "now": 20.0,
-      "months": 12
-     }
-    },
-    {
-     "id": "rwg-unl",
-     "label": "Unlimited",
-     "sub": "£25 a month · 30-day",
-     "values": {
-      "need": 9999,
-      "now": 25.0,
-      "months": 1
-     }
-    }
-   ]
+   "children": []
   },
   {
    "id": "eco",
@@ -1784,58 +1622,7 @@
    "rise": "none",
    "acct": "https://zable.co.uk/",
    "help": "Your plan: Zable Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "zable-3",
-     "label": "3GB",
-     "sub": "£5 a month · 30-day",
-     "values": {
-      "need": 3,
-      "now": 5.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "zable-5",
-     "label": "5GB",
-     "sub": "£7.50 a month · 30-day",
-     "values": {
-      "need": 5,
-      "now": 7.5,
-      "months": 1
-     }
-    },
-    {
-     "id": "zable-10",
-     "label": "10GB",
-     "sub": "£10 a month · 30-day",
-     "values": {
-      "need": 10,
-      "now": 10.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "zable-20",
-     "label": "20GB",
-     "sub": "£14 a month · 30-day",
-     "values": {
-      "need": 20,
-      "now": 14.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "zable-unl",
-     "label": "Unlimited",
-     "sub": "£20 a month · 30-day",
-     "values": {
-      "need": 9999,
-      "now": 20.0,
-      "months": 1
-     }
-    }
-   ]
+   "children": []
   },
   {
    "id": "grade",
@@ -1859,28 +1646,7 @@
    "rise": "none",
    "acct": "https://evertonmobile.com/",
    "help": "Your plan: Everton Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "everton-25",
-     "label": "25GB",
-     "sub": "£15 a month · 30-day",
-     "values": {
-      "need": 25,
-      "now": 15.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "everton-unl",
-     "label": "Unlimited",
-     "sub": "£20 a month · 30-day",
-     "values": {
-      "need": 9999,
-      "now": 20.0,
-      "months": 1
-     }
-    }
-   ]
+   "children": []
   },
   {
    "id": "millwall",
@@ -1936,78 +1702,7 @@
    "rise": "none",
    "acct": "https://nowmobile.co.uk/",
    "help": "Your plan: Now Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "now-4",
-     "label": "4GB",
-     "sub": "£5 a month · 30-day",
-     "values": {
-      "need": 4,
-      "now": 5.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "now-10",
-     "label": "10GB",
-     "sub": "£7.50 a month · 30-day",
-     "values": {
-      "need": 10,
-      "now": 7.5,
-      "months": 1
-     }
-    },
-    {
-     "id": "now-20",
-     "label": "20GB",
-     "sub": "£10 a month · 30-day",
-     "values": {
-      "need": 20,
-      "now": 10.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "now-50",
-     "label": "50GB",
-     "sub": "£15 a month · 30-day",
-     "values": {
-      "need": 50,
-      "now": 15.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "now-100",
-     "label": "100GB",
-     "sub": "£20 a month · 30-day",
-     "values": {
-      "need": 100,
-      "now": 20.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "now-150",
-     "label": "150GB",
-     "sub": "£25 a month · 30-day",
-     "values": {
-      "need": 150,
-      "now": 25.0,
-      "months": 1
-     }
-    },
-    {
-     "id": "now-200",
-     "label": "200GB",
-     "sub": "£35 a month · 30-day",
-     "values": {
-      "need": 200,
-      "now": 35.0,
-      "months": 1
-     }
-    }
-   ]
+   "children": []
   },
   {
    "id": "kcom",
@@ -2112,38 +1807,7 @@
    "rise": "none",
    "acct": "https://honestmobile.com/",
    "help": "Your plan: Honest Mobile app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "honest-4",
-     "label": "4GB",
-     "sub": "£13.50 a month · 30-day",
-     "values": {
-      "need": 4,
-      "now": 13.5,
-      "months": 1
-     }
-    },
-    {
-     "id": "honest-10",
-     "label": "10GB",
-     "sub": "£17.50 a month · 30-day",
-     "values": {
-      "need": 10,
-      "now": 17.5,
-      "months": 1
-     }
-    },
-    {
-     "id": "honest-unl",
-     "label": "Unlimited",
-     "sub": "£25 a month · 30-day",
-     "values": {
-      "need": 9999,
-      "now": 25.0,
-      "months": 1
-     }
-    }
-   ]
+   "children": []
   },
   {
    "id": "chattr",
@@ -2156,18 +1820,7 @@
    "rise": "none",
    "acct": "https://www.chattr.co.uk/",
    "help": "Your plan: Chattr app or latest bill. End date and exit fee: text INFO to 85075.",
-   "children": [
-    {
-     "id": "chattr-unl",
-     "label": "Unlimited",
-     "sub": "£15 a month · 30-day",
-     "values": {
-      "need": 9999,
-      "now": 15.0,
-      "months": 1
-     }
-    }
-   ]
+   "children": []
   }
  ]
 }

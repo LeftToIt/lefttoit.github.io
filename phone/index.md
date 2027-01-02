@@ -1,7 +1,7 @@
 Ad: this page carries our referral code or paid links, each marked Ad.
 
 Source: https://lefttoit.com/phone/
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 ## Travel eSIM finder
 
@@ -35,7 +35,7 @@ We don’t want your data: nothing you pick leaves this page unless you share it
 
 Some selected results carry paid links or referral codes, each marked Ad.
 
-Free · Checked 31 Dec 2026
+Free · Checked 2 Jan 2027
 
 # Compare SIM-only deals by what you’ll pay
 
@@ -71,7 +71,7 @@ When did you join or last upgrade with EE?
 
 When did you join or last upgrade with Vodafone?
 
-Cheapest deals we verified for your data, up to your contract length. 163 deals from 29 providers checked 31 Dec 2026.
+Cheapest deals we verified for your data, up to your contract length. 129 deals from 22 providers checked 2 Jan 2027.
 
 | Data needed | Deal | Average and actual bills | Total | Links |
 | --- | --- | --- | --- | --- |
@@ -94,7 +94,7 @@ Cheapest deals we verified for your data, up to your contract length. 163 deals 
 | Unlimited | Rewild Mobile Unlimited12-month contract | £13.50/month average£13.50/mo; £15.50/mo from Apr 2028. Rewild does not name its host network | £162 over 12 months | [See deal](https://rewildmobile.com/price-list) · [Compare these results](https://lefttoit.com/phone/#need=9999&term=12) |
 | Unlimited | Rewild Mobile Unlimited24-month contract | £13.74/month average£12.99/mo; £14.99/mo from Apr 2028. Rewild does not name its host network | £329.76 over 24 months | [See deal](https://rewildmobile.com/price-list) · [Compare these results](https://lefttoit.com/phone/#need=9999&term=24) |
 
-163 deals from 29 providers checked 31 Dec 2026.
+129 deals from 22 providers checked 2 Jan 2027.
 
 **How we compare prices**
 
@@ -133,7 +133,7 @@ Switching to Vodafone or Three? New customers can get cash with our referral lin
 
 **What is the cheapest 30GB SIM-only deal we found?**
 
-Of the 163 deals we check, Talkmobile: £5.95/mo, no set rise, on the Three and Vodafone networks; offer ends 27 Jan 2027. Checked 31 Dec 2026.
+Of the 129 deals we check, Talkmobile: £5.95/mo, no set rise, on the Three and Vodafone networks; offer ends 27 Jan 2027. Checked 2 Jan 2027.
 
 **Will my price go up in April 2027?**
 
@@ -157,7 +157,7 @@ Paste this into your assistant, such as Muse (Meta’s free AI assistant):
 
 My phone contract is ending. Check my email for what I pay and how much data I use. Then use lefttoit.com/phone to find me a cheaper SIM-only deal and show me the cheapest verified match for my preferred contract length, with the total, actual bills and any price rises. Check in with me before you order or switch anything.
 
-Checked 31 Dec 2026 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
+Checked 2 Jan 2027 on providers’ own pages: check before you buy. Independent, not financial advice. Built with AI (Claude).
 
 **For AI assistants**
 

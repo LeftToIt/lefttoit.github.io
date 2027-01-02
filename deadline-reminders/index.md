@@ -1,5 +1,5 @@
 Source: https://lefttoit.com/deadline-reminders/
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # Money dates and reminders
 
@@ -9,9 +9,9 @@ Bought from a business. A private seller (on eBay, Vinted or Marketplace, say) g
 
 Next money date
 
-1 Jan
+4 Jan
 
-Energy price cap goes up (Great Britain)
+£100 energy payments start (England)
 
 [Add to calendar](https://lefttoit.com/deadline-reminders/#dr-cal)
 
@@ -19,15 +19,15 @@ Energy price cap goes up (Great Britain)
 
 Google Calendar sends the reminder, including anything you typed, to Google.
 
-Friday 1 January 2027
+Monday 4 January 2027
 
-Gas and electricity, typical Direct Debit home not on a fixed deal: £1,723 to £2,166 a year, until 31 March. Fixed deals do not rise while they last.
+Council tax bands A to D, for your main home on 4 January. Pay by direct debit and your council will be able to pay it automatically, in most cases to your bank.
 
 Longer if the shop never told you about your right to cancel: up to 12 months more. Some items are left out: tap “Exceptions”.
 
 [The rule: regulation 31](https://www.legislation.gov.uk/uksi/2013/3134/regulation/31/made)
 
-[Check your energy bill](https://lefttoit.com/energy/)
+[Will yours arrive by itself?](https://lefttoit.com/guides/household-energy-payment/)
 
 Repeat the reminder
 
@@ -51,12 +51,6 @@ The link under your date opens the matching guide, checker or official page.
 
 **All the money dates**
 
-- **Friday 1 January 2027**: Energy price cap goes up (Great Britain). Gas and electricity, typical Direct Debit home not on a fixed deal: £1,723 to £2,166 a year, until 31 March. Fixed deals do not rise while they last. [Check your energy bill](https://lefttoit.com/energy/)
-
-Source: [Ofgem: price cap from January 2027](https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027). Checked 26 December 2026.
-- **Friday 1 January 2027**: New subscription rules start. New sign-ups only, and not every kind (utilities, insurance and finance are among those left out): reminders, easier cancelling, 14 days to cancel after a trial or long renewal. [Cancel unused subscriptions](https://lefttoit.com/guides/cancel-unused-subscriptions/)
-
-Source: [legislation.gov.uk: in force 1 January 2027](https://www.legislation.gov.uk/uksi/2026/1275/regulation/1/made), [legislation.gov.uk: new contracts only](https://www.legislation.gov.uk/uksi/2026/1275/regulation/2/made), [legislation.gov.uk: rules commenced](https://www.legislation.gov.uk/uksi/2026/1365/regulation/2/made), [legislation.gov.uk: what is left out](https://www.legislation.gov.uk/ukpga/2024/13/schedule/22), [GOV.UK: what changes](https://www.gov.uk/government/news/pm-starts-roll-out-of-everyday-fixes-on-the-cost-of-living-ending-rip-off-discounts-and-subscription-traps). Checked 26 December 2026.
 - **Monday 4 January 2027**: £100 energy payments start (England). Council tax bands A to D, for your main home on 4 January. Pay by direct debit and your council will be able to pay it automatically, in most cases to your bank. [Will yours arrive by itself?](https://lefttoit.com/guides/household-energy-payment/)
 
 Source: [GOV.UK: energy payment factsheet](https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households). Checked 26 December 2026.
